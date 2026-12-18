@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 1.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
@@ -46,6 +46,7 @@
 - Среди гонок есть на выбывание, на уничтожение, грунтовые, овальные, уличные, внедорожные и кольцевые. Источники: [TheGamer, Racing Guide For GTA 6](https://www.thegamer.com/grand-theft-auto-6-complete-racing-guide/), [gta.wiki, Unique Races](https://gta.wiki/w/Unique_Races). Уверенность: низкая.
 - Гоночных испытаний 13, у каждого бронза, серебро и золото, для 100% нужно 10 золотых. Источники: [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [Game Rant, 100% Checklist](https://gamerant.com/gta-6-100-percent-checklist/). Уверенность: средняя.
 - У каждого фургона Top Fun Drones три заезда на время, и следующий открывается, когда побит норматив. Источники: [TheGamer, How To Fly Drones In Grand Theft Auto 6](https://www.thegamer.com/grand-theft-auto-6-complete-guide-drone-races/), [gta.wiki, Top Fun Drone](https://gta.wiki/w/Top_Fun_Drone), [The Click, GTA 6 Drone Races: All 14 Top Fun Locations](https://www.theclick.gg/gta-6-drone-races/). Уверенность: средняя.
+- Вход на гонку дронов стоит $250, одинаково на всех 14 точках. Источники: [Game Rant, All Top Fun Drones Races in GTA 6](https://gamerant.com/gta-6-all-top-fun-drones-locations-races/), [Insider Gaming, How to Win Drone Races in GTA 6](https://insider-gaming.com/drone-races-gta-6/), [Vandal, GTA 6: Todas las carreras de Drones Top Fun](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/drones-top-fun), [AllThings.How, GTA 6 Top Fun Drones Locations](https://allthings.how/?p=373238). Уверенность: средняя.
 - Три заезда серии платят $750, $1 500 и $3 000. Источники: [Game Rant, All Top Fun Drones Races in GTA 6](https://gamerant.com/gta-6-all-top-fun-drones-locations-races/), [TheGamer, How To Fly Drones In Grand Theft Auto 6](https://www.thegamer.com/grand-theft-auto-6-complete-guide-drone-races/), [Insider Gaming, How to Win Drone Races in GTA 6](https://insider-gaming.com/drone-races-gta-6/). Уверенность: средняя.
 - Top Fun это бронзовый трофей за победу на каждой из 14 площадок. Источники: [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [gta.wiki, Top Fun (achievement)](https://gta.wiki/w/Top_Fun_(achievement)). Уверенность: средняя.
 - Трюки бывают четырёх видов: 130 трюковых прыжков, 202 пролёта под мостом, 40 пролётов ножом между зданиями и 25 бейсджампов, всего 397, и в трофей и 100% идёт любая смесь. Источники: [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [The Click, GTA 6 Stunt Jumps Not Registering](https://www.theclick.gg/gta-6-stunt-jumps-not-registering/). Уверенность: средняя.
@@ -66,6 +67,3 @@
 
 - Вариант 1: В первой гонке у Сантьяго в Salton выбирают одну из трёх машин, за первое место платят $3 000. Источники: [Push Square, GTA 6: Join a Street Race (Yago) Walkthrough](https://www.pushsquare.com/guides/gta-6-join-a-street-race-yago-walkthrough), [GTA BOOM, Shoreline Race Walkthrough](https://www.gtaboom.com/gta-6-shoreline-race-walkthrough-4848), [FinalBoss, GTA 6 Yago Questline Guide](https://finalboss.io/gta-6-yago-questline), [PowerPyx, GTA 6 Join a Street Race Walkthrough](https://www.powerpyx.com/?p=369787).
 - Вариант 2: За первое место в Shoreline платят $1 500. Источники: [Game Rant, All Car Meet Locations in Vice City](https://gamerant.com/gta-6-all-car-meet-locations-vice-city-hit-run-races/).
-
-- Вариант 1: Вход на гонку дронов стоит $250 за точку. Источники: [Game Rant, All Top Fun Drones Races in GTA 6](https://gamerant.com/gta-6-all-top-fun-drones-locations-races/), [Insider Gaming, How to Win Drone Races in GTA 6](https://insider-gaming.com/drone-races-gta-6/), [Vandal, GTA 6: Todas las carreras de Drones Top Fun](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/drones-top-fun).
-- Вариант 2: Вход стоит $500, его платят сканом QR-кода у фургона. Источники: [TheGamer, How To Fly Drones In Grand Theft Auto 6](https://www.thegamer.com/grand-theft-auto-6-complete-guide-drone-races/).

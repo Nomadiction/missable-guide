@@ -171,3 +171,39 @@
   origin: gtaboom
   licence: all rights reserved
   accessed_at: 2026-12-18
+
+- id: dexerto-zorrusso
+  name: "Dexerto, GTA 6 Granforma Zorrusso: Stats, Handling & Specs"
+  url: https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/granforma-zorrusso/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: allthings-drone-locations
+  name: "AllThings.How, GTA 6 Top Fun Drones Locations"
+  url: https://allthings.how/?p=373238
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: theclick-pause
+  name: "The Click, GTA 6 How to Pause on PS5 and Xbox"
+  url: https://www.theclick.gg/?p=121305
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: ofzen-pause
+  name: "Of Zen and Computing, How to Pause GTA 6"
+  url: https://www.ofzenandcomputing.com/how-to-pause-gta-6/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-18

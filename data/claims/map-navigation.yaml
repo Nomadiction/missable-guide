@@ -118,10 +118,19 @@ claims:
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: allthings-open-map
-        note: "Первый источник"
+        note: "Три вкладки, L3 и R3"
+    variants:
+      - statement:
+          ru: "Вкладок четыре: перед MAP, BRIEF и PROGRESS стоит ещё Jason & Lucia, листают их L1 и R1."
+          en: "There are four tabs: Jason & Lucia comes before MAP, BRIEF and PROGRESS, and L1 and R1 switch them."
+        sources:
+          - source: theclick-pause
+            note: "Четыре вкладки, L1 и R1"
+          - source: ofzen-pause
+            note: "Четыре вкладки"
 
   - id: map-faint-area-labels
     statement:

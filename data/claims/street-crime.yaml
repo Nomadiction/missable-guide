@@ -193,17 +193,19 @@ claims:
 
   - id: crime-keyless-list
     statement:
-      ru: "По сканам NiaDB бесключевых машин около 30, среди них Pegassi Toros, Granforma Zorrusso и Invetero Coquette D10 с продвинутым трекером, а Pegassi Vitello и Übermacht Cypher без трекера."
-      en: "NiaDB's scans list about 30 keyless cars, among them the Pegassi Toros, Granforma Zorrusso and Invetero Coquette D10 with advanced trackers, and the Pegassi Vitello and Übermacht Cypher with none."
+      ru: "По сканам NiaDB без ключа около 30 машин. Продвинутый трекер у Pegassi Toros, Granforma Zorrusso и Invetero Coquette D10, у Pegassi Vitello и Übermacht Cypher трекера нет. У отдельных версий одной модели трекер бывает другим."
+      en: "NiaDB's scans list about 30 keyless cars: Pegassi Toros, Granforma Zorrusso and Invetero Coquette D10 with advanced trackers, Pegassi Vitello and Übermacht Cypher with none. Individual variants of a model can differ."
     status: unverified
     confidence: low
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: meowdb-key-cloner
-        note: "30 машин с трекерами"
+        note: "30 машин с трекерами, у Lipgloss Vitello трекер продвинутый"
+      - source: dexerto-zorrusso
+        note: "Марка Granforma, о ключе и трекере ничего"
 
   - id: crime-keyless-bike
     statement:
