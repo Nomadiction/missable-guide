@@ -1,4 +1,4 @@
-import { useCallback } from 'react';
+import { useCallback, useRef } from 'react';
 import { Link, Outlet, useLocation, useNavigate } from 'react-router';
 
 import { useDocumentLanguage } from '../libs/i18n/useDocumentLanguage';
@@ -10,6 +10,7 @@ import { findSection } from '../libs/routing/findSection';
 import { hasHistoryBehind } from '../libs/routing/hasHistoryBehind';
 import { useTelegramBackButton } from '../libs/telegram/useTelegramBackButton';
 import './appLayout.css';
+import { useKeepFocusOutOfBars } from './useKeepFocusOutOfBars';
 
 export function AppLayout() {
   const strings = useStrings();
@@ -29,9 +30,12 @@ export function AppLayout() {
     [navigate],
   );
   useTelegramBackButton(pathname !== ROUTES.home && pathname !== ROUTES.welcome, goBack);
+  const headerRef = useRef<HTMLElement>(null);
+  const tabsRef = useRef<HTMLElement>(null);
+  useKeepFocusOutOfBars(headerRef, tabsRef);
   return (
     <div className="app-layout" data-tabs={!isWelcome}>
-      <header className="app-layout-header">
+      <header className="app-layout-header" ref={headerRef}>
         <Link className="app-layout-home" to={buildPath('home')}>
           {strings.appTitle}
         </Link>
@@ -48,7 +52,7 @@ export function AppLayout() {
       </main>
       <footer className="app-layout-footer">{strings.unofficial}</footer>
       {!isWelcome && (
-        <nav className="app-layout-tabs" aria-label={strings.sections}>
+        <nav className="app-layout-tabs" aria-label={strings.sections} ref={tabsRef}>
           {tabs.map((tab) => (
             <Link key={tab.section} to={tab.to} aria-current={section === tab.section ? 'page' : undefined}>
               {tab.label}
