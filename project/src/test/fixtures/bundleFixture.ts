@@ -31,6 +31,7 @@ export const MANIFEST: BundleManifest = {
   files: { ru: MAIN_FILE_RU, en: MAIN_FILE_EN },
   sources: SOURCES_FILE,
   maps: { ru: { state: MAP_STATE_FILE }, en: { state: MAP_STATE_FILE_EN } },
+  map_heights: { state: 80 },
   replacements: [],
   attribution: 'gtadb.org and all contributors, CC BY 4.0',
 };

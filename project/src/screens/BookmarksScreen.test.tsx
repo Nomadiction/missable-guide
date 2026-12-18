@@ -1,5 +1,5 @@
 import { screen, waitFor, within } from '@testing-library/react';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { BOOKMARKS_KEY } from '../libs/bookmarks/constants/bookmarksKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
@@ -8,6 +8,10 @@ import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBund
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
 import { renderAppAt } from '../test/renderAppAt';
+import { tapFeedback } from '../libs/telegram/tapFeedback';
+
+// jsdom has no haptics, so the test checks that a tap asks Telegram for the tick.
+vi.mock('../libs/telegram/tapFeedback', () => ({ tapFeedback: vi.fn() }));
 
 function buildStorage(bookmarks?: string) {
   return createMemoryStorage({
@@ -27,6 +31,7 @@ function findFactCard(text: string): HTMLElement {
 describe('bookmarks', () => {
   let server: FakeBundleServer;
   beforeEach(() => {
+    vi.clearAllMocks();
     server = installFakeBundleServer();
   });
 
@@ -40,6 +45,7 @@ describe('bookmarks', () => {
     await user.click(toggle);
     expect(toggle).toHaveAttribute('aria-pressed', 'true');
     expect(JSON.parse(storage.values.get(BOOKMARKS_KEY) ?? '{}')).toEqual({ facts: ['safe-buy'], missions: [] });
+    expect(tapFeedback).toHaveBeenCalledTimes(1);
     await router.navigate('/bookmarks');
     const facts = await screen.findByRole('region', { name: 'Факты' });
     expect(within(facts).getByText('Квартиру лучше купить до третьей главы.')).toBeInTheDocument();
@@ -89,6 +95,7 @@ describe('bookmarks', () => {
     await user.click(within(card).getByRole('button', { name: 'В закладки' }));
     expect(within(card).getByRole('button', { name: 'В закладки' })).toHaveAttribute('aria-pressed', 'false');
     expect(within(card).getByRole('status')).toHaveTextContent(/Закладок слишком много/);
+    expect(tapFeedback).not.toHaveBeenCalled();
     expect(storage.values.get(BOOKMARKS_KEY)).toBe(stored);
   });
 

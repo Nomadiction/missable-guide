@@ -4,16 +4,23 @@ import { useBundleRetry } from '../../../libs/bundle/useBundleRetry';
 import { useStrings } from '../../../libs/i18n/useStrings';
 import { ErrorState } from '../../../libs/kit/ErrorState';
 import { SchemeFigure } from '../../../libs/kit/SchemeFigure';
+import { SchemeSkeleton } from '../../../libs/kit/SchemeSkeleton';
 import { ScreenSkeleton } from '../../../libs/kit/ScreenSkeleton';
 import { useMapSchemeApi } from '../api/useMapSchemeApi';
 import { usePlacePath } from '../hooks/usePlacePath';
 
-// About the height of a drawn scheme on a phone, so the list below does not jump when it arrives.
+// Stands in only when the manifest has no height for the drawing, which an older manifest lacks.
 const SCHEME_SKELETON_LINES = 3;
 
 // The scheme of one grid, built at bundle time. A tap on a plate opens that place; the list below it does the same
 // for a keyboard and a screen reader, so the picture itself is hidden from them.
-export function MapScheme({ fileName, caption }: { fileName: string; caption: string }) {
+export interface MapSchemeProps {
+  fileName: string;
+  caption: string;
+  height: number | undefined;
+}
+
+export function MapScheme({ fileName, caption, height }: MapSchemeProps) {
   const strings = useStrings();
   const navigate = useNavigate();
   const buildPlacePath = usePlacePath();
@@ -30,7 +37,11 @@ export function MapScheme({ fileName, caption }: { fileName: string; caption: st
     );
   }
   if (!scheme.data) {
-    return <ScreenSkeleton label={strings.loadingMap} lines={SCHEME_SKELETON_LINES} />;
+    return height === undefined ? (
+      <ScreenSkeleton label={strings.loadingMap} lines={SCHEME_SKELETON_LINES} />
+    ) : (
+      <SchemeSkeleton label={strings.loadingMap} caption={caption} height={height} />
+    );
   }
   return (
     <SchemeFigure

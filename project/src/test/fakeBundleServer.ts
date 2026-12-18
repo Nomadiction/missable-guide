@@ -31,6 +31,8 @@ export interface FakeBundleServer {
   missing: Set<string>;
   // While set, every answer waits for it, so a test can look at a request in flight.
   gate: Promise<void> | null;
+  // Names held by the gate. Empty holds every answer.
+  gated: Set<string>;
   // What manifest.json answers. A test deploys a new bundle by renaming files here and in `renamed`.
   manifest: BundleManifest;
   // New file name to the old one whose content it serves, as after a deploy with the same data.
@@ -45,6 +47,7 @@ export function installFakeBundleServer(): FakeBundleServer {
     failing: new Set(),
     missing: new Set(),
     gate: null,
+    gated: new Set(),
     manifest: MANIFEST,
     renamed: new Map(),
   };
@@ -52,7 +55,9 @@ export function installFakeBundleServer(): FakeBundleServer {
     const fileName = String(input).split('/').pop() ?? '';
     server.requests.push(fileName);
     server.cacheModes.set(fileName, init?.cache);
-    await server.gate;
+    if (server.gated.size === 0 || server.gated.has(fileName)) {
+      await server.gate;
+    }
     const body = fileName === 'manifest.json' ? server.manifest : RESPONSES[server.renamed.get(fileName) ?? fileName];
     if (body === undefined || server.missing.has(fileName)) {
       return new Response('', { status: 404 });

@@ -187,8 +187,8 @@ function ChapterIndex({ data, stage }: { data: MainFile; stage: StoryStage }) {
         <>
           <HintText>{strings.pregameHint}</HintText>
           <RowList label={strings.pregameTitle}>
-            <LinkRow to={buildPath('controls')} title={strings.controlsTitle} />
-            <LinkRow to={buildPath('gameSettings')} title={strings.gameSettingsTitle} />
+            <LinkRow to={buildPath('controls')} title={strings.controlsTitle} icon="controls" />
+            <LinkRow to={buildPath('gameSettings')} title={strings.gameSettingsTitle} icon="gameSettings" />
           </RowList>
           {pregameTopics.length > 0 && (
             <Section title={strings.pregameTopicsTitle}>

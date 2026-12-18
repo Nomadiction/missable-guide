@@ -1,4 +1,4 @@
-import { act, fireEvent, screen, within } from '@testing-library/react';
+import { act, fireEvent, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { FakeResizeObserver } from '../test/FakeResizeObserver';
@@ -9,6 +9,17 @@ import { renderAppAt } from '../test/renderAppAt';
 
 // The test bundle has its own places, so one of them gets a frame here instead of the real files.
 vi.mock('../modules/map/constants/placeArt', () => ({ PLACE_ART: { harbor: '/harbor.webp' } }));
+
+// The caption shows while the drawing loads too, so a test of the drawing waits for its picture.
+async function findDrawnSchemeCaption(): Promise<HTMLElement> {
+  return waitFor(() => {
+    const caption = screen.getByText(/Схема своя и условная/);
+    if (!caption.closest('figure')?.querySelector('svg')) {
+      throw new Error('The scheme is still loading.');
+    }
+    return caption;
+  });
+}
 
 const readRows = (name: string) =>
   within(screen.getByRole('list', { name }))
@@ -30,6 +41,15 @@ describe('map', () => {
     expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 1 точка']);
   });
 
+  it('holds the height of the scheme and its caption while the drawing loads', async () => {
+    server.gated.add(MAP_STATE_FILE);
+    server.gate = new Promise(() => undefined);
+    renderAppAt('/map');
+    const waiting = await screen.findByRole('status', { name: 'Загружаем схему' });
+    expect(waiting).toHaveStyle({ height: '80px' });
+    expect(screen.getByText(/Схема своя и условная/)).toBeInTheDocument();
+  });
+
   it('draws the scheme in the language of the guide', async () => {
     renderAppAt('/map', { ...CHAPTER_TWO, language: 'en' });
     expect(await screen.findByText(/Our own rough map/)).toBeInTheDocument();
@@ -39,7 +59,7 @@ describe('map', () => {
 
   it('says the scheme scrolls sideways only while it is wider than the screen', async () => {
     renderAppAt('/map', CHAPTER_TWO);
-    const caption = await screen.findByText(/Схема своя и условная/);
+    const caption = await findDrawnSchemeCaption();
     act(() => FakeResizeObserver.resizeAll(150));
     expect(caption).toHaveTextContent(/Схема шире экрана, её можно листать вбок\.$/);
     // The test scheme is 200 units wide, so a box of exactly that width shows it whole.
@@ -49,7 +69,7 @@ describe('map', () => {
 
   it('stops watching the width of the scheme once the map closes', async () => {
     const { router } = renderAppAt('/map', CHAPTER_TWO);
-    await screen.findByText(/Схема своя и условная/);
+    await findDrawnSchemeCaption();
     expect(FakeResizeObserver.countWatching()).toBe(1);
     await act(() => router.navigate('/settings'));
     expect(FakeResizeObserver.countWatching()).toBe(0);
@@ -57,7 +77,7 @@ describe('map', () => {
 
   it('opens a place by a tap on its plate', async () => {
     const { router } = renderAppAt('/map');
-    const caption = await screen.findByText(/Схема своя и условная/);
+    const caption = await findDrawnSchemeCaption();
     const plate = caption.closest('figure')?.querySelector('[data-place="east"] rect');
     if (!plate) {
       throw new Error('The scheme has no plate for East County.');

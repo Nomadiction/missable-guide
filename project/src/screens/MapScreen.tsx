@@ -3,6 +3,7 @@ import { useParams, useSearchParams } from 'react-router';
 
 import { BundleView, type ReadyBundle } from '../libs/bundle/BundleView';
 import { readSchemeFile } from '../libs/bundle/readSchemeFile';
+import { readSchemeHeight } from '../libs/bundle/readSchemeHeight';
 import { useStrings } from '../libs/i18n/useStrings';
 import { Button } from '../libs/kit/Button';
 import { CheckboxField } from '../libs/kit/CheckboxField';
@@ -84,6 +85,7 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
         }))}
         value={layer}
         onChange={(next) => setSearchParam(SEARCH_PARAMS.layer, next)}
+        look="chips"
       />
       {canHideVehicles && (
         <CheckboxField
@@ -101,7 +103,13 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
         </Notice>
       )}
       <div ref={contentRef} tabIndex={-1}>
-        {schemeFile && <MapScheme fileName={schemeFile} caption={strings.mapAttribution(manifest.attribution)} />}
+        {schemeFile && (
+          <MapScheme
+            fileName={schemeFile}
+            caption={strings.mapAttribution(manifest.attribution)}
+            height={readSchemeHeight(manifest, placeId)}
+          />
+        )}
         {children.length > 0 && (
           <Section title={strings.mapPlacesTitle}>
             <PlaceList

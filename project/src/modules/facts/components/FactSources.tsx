@@ -15,7 +15,7 @@ export interface FactSourcesProps {
   sourcesFile: string;
 }
 
-// Mounted inside the "Where this comes from" disclosure, so the sources file loads on its first opening.
+// Mounted inside the sources disclosure, so the sources file loads on its first opening.
 export function FactSources({ fact, patchTitle, sourcesFile }: FactSourcesProps) {
   const strings = useStrings();
   const sources = useSourcesApi(sourcesFile);

@@ -45,7 +45,7 @@ test('a disputed fact shows the other version and its sources on demand', async 
   // The intro line is the first paragraph of the note; the other version is the next one.
   await expect(otherVersion.locator('p').nth(1)).toBeVisible();
 
-  await disputed.getByRole('button', { name: 'Откуда' }).click();
+  await disputed.getByRole('button', { name: /источник/ }).click();
   await expect(disputed.getByRole('link').first()).toBeVisible();
   // Any patch number: the line must survive the next title update.
   await expect(disputed.getByText(/Проверено \d{1,2} [а-я]+ \d{4} г\., обновление \d+(\.\d+)+/)).toBeVisible();

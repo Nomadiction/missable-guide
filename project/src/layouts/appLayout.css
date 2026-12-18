@@ -6,7 +6,7 @@ html {
       var(--tg-viewport-safe-area-inset-top, 0px) + var(--tg-viewport-content-safe-area-inset-top, 0px)
   );
   scroll-padding-bottom: calc(
-    var(--target-control) + 1px + var(--space-tight) +
+    var(--target-row) + 1px + var(--space-tight) +
       var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
       var(--tg-viewport-content-safe-area-inset-bottom, 0px)
   );
@@ -39,19 +39,29 @@ html {
     var(--space-item) + var(--tg-viewport-safe-area-inset-top, 0px) +
       var(--tg-viewport-content-safe-area-inset-top, 0px)
   );
-  border-bottom: 1px solid var(--color-border);
-  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-separator);
+  /* The page colour, which Telegram's own header above is set to as well, so the two read as one bar. */
+  background: var(--color-page);
 }
 
 .app-layout-header nav {
   display: flex;
-  gap: var(--space-item);
+  margin-inline-end: calc(-1 * var(--space-item));
 }
 
-.app-layout-header a {
+/* Icon links with hidden names: the square is the target, the icon is drawn in the link colour. */
+.app-layout-header nav a {
   display: inline-flex;
   align-items: center;
-  min-height: var(--target-control);
+  justify-content: center;
+  width: var(--target-control);
+  height: var(--target-control);
+  border-radius: var(--radius-control);
+  color: var(--color-link);
+}
+
+.app-layout-header nav a:active {
+  background: var(--color-pressed);
 }
 
 /* On the narrowest phone a long title is cut with an ellipsis instead of breaking or pushing the links off screen. */
@@ -96,8 +106,8 @@ html {
   z-index: var(--layer-header);
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  border-top: 1px solid var(--color-border);
-  background: var(--color-bg);
+  border-top: 1px solid var(--color-separator);
+  background: var(--color-bar);
   /* The tabs sit on the bottom edge, so the device and Telegram insets go under them instead of under the page. */
   padding-bottom: calc(
     var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
@@ -109,13 +119,17 @@ html {
   padding-bottom: 0;
 }
 
+/* Icon over a short label at a row's height, the shape of Telegram's own tab bar. */
 .app-layout-tabs a {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: var(--target-control);
-  color: var(--color-text);
-  font-size: var(--font-size-small);
+  gap: var(--space-hairline);
+  min-height: var(--target-row);
+  color: var(--color-hint);
+  font-size: var(--font-size-tab);
+  line-height: var(--line-height-tight);
   text-decoration: none;
 }
 

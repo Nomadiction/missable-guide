@@ -1,5 +1,5 @@
 import { screen, waitFor } from '@testing-library/react';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { MISSIONS_KEY } from '../libs/progress/constants/progressKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
@@ -8,9 +8,14 @@ import { installFakeBundleServer } from '../test/fakeBundleServer';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
 import { renderAppAt } from '../test/renderAppAt';
+import { tapFeedback } from '../libs/telegram/tapFeedback';
+
+// jsdom has no haptics, so the test checks that a tap asks Telegram for the tick.
+vi.mock('../libs/telegram/tapFeedback', () => ({ tapFeedback: vi.fn() }));
 
 describe('mission', () => {
   beforeEach(() => {
+    vi.clearAllMocks();
     installFakeBundleServer();
   });
 
@@ -41,6 +46,7 @@ describe('mission', () => {
     expect(done).not.toBeChecked();
     await user.click(done);
     expect(done).toBeChecked();
+    expect(tapFeedback).toHaveBeenCalledTimes(1);
     await waitFor(() => expect(storage.values.get(MISSIONS_KEY)).toBe('["side-job"]'));
     await user.click(done);
     await waitFor(() => expect(storage.values.get(MISSIONS_KEY)).toBe('[]'));

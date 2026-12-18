@@ -1,4 +1,4 @@
-import { backButton, init, isTMA, miniApp, retrieveLaunchParams } from '@tma.js/sdk-react';
+import { backButton, init, isTMA, miniApp, retrieveLaunchParams, settingsButton } from '@tma.js/sdk-react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { initTelegram } from './initTelegram';
@@ -8,8 +8,15 @@ vi.mock('@tma.js/sdk-react', () => ({
   isTMA: vi.fn(),
   retrieveLaunchParams: vi.fn(() => ({})),
   backButton: { mount: vi.fn() },
+  settingsButton: { mount: vi.fn() },
   themeParams: { mount: vi.fn(), bindCssVars: vi.fn() },
-  miniApp: { mount: vi.fn(), ready: vi.fn() },
+  miniApp: {
+    mount: vi.fn(),
+    ready: vi.fn(),
+    setHeaderColor: { ifAvailable: vi.fn() },
+    setBgColor: { ifAvailable: vi.fn() },
+    setBottomBarColor: { ifAvailable: vi.fn() },
+  },
   viewport: { mount: vi.fn(() => Promise.resolve()), bindCssVars: vi.fn() },
 }));
 
@@ -42,6 +49,15 @@ describe('initTelegram', () => {
     expect(initTelegram()).toBe(true);
     // Telegram keeps its loader on screen until ready() comes.
     expect(miniApp.ready).toHaveBeenCalled();
+  });
+
+  it("paints Telegram's header and background in the page colour and mounts its settings item", () => {
+    isTelegram.mockReturnValue(true);
+    initTelegram();
+    expect(miniApp.setHeaderColor.ifAvailable).toHaveBeenCalledWith('secondary_bg_color');
+    expect(miniApp.setBgColor.ifAvailable).toHaveBeenCalledWith('secondary_bg_color');
+    expect(miniApp.setBottomBarColor.ifAvailable).toHaveBeenCalledWith('bottom_bar_bg_color');
+    expect(settingsButton.mount).toHaveBeenCalled();
   });
 
   it('opens the screen a startapp link asks for', () => {

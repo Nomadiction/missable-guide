@@ -26,6 +26,8 @@ export interface BundleManifest {
   sources: string;
   // A drawing per language, so the Russian one can name the kind of place in Russian, then per grid.
   maps: Record<BundleLanguage, Record<string, string>>;
+  // Height of each grid's drawing in pixels, so its place is held while the file loads.
+  map_heights: Record<string, number>;
   replacements: IdReplacement[];
   attribution: string;
 }

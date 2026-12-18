@@ -1,5 +1,8 @@
 import { Link } from 'react-router';
 
+import type { TileIconName } from './constants/icons';
+import { Icon } from './Icon';
+import { IconTile } from './IconTile';
 import { VisuallyHidden } from './VisuallyHidden';
 
 export interface LinkRowProps {
@@ -8,18 +11,24 @@ export interface LinkRowProps {
   meta?: string;
   // Words only a screen reader hears, for rows whose visible words repeat down a list (the topic of every trophy).
   hiddenContext?: string;
+  // The plate of a section, for rows that lead to a part of the guide rather than to one record.
+  icon?: TileIconName;
 }
 
 // A row of a RowList that opens another screen.
-export function LinkRow({ to, title, meta, hiddenContext }: LinkRowProps) {
+export function LinkRow({ to, title, meta, hiddenContext, icon }: LinkRowProps) {
   return (
     <li>
       <Link className="kit-link-row" to={to}>
-        <span>{title}</span>
+        {icon && <IconTile name={icon} />}
+        <span className="kit-link-row-title">{title}</span>
         {/* The space keeps the title and the count apart in the link's accessible name. */}
         {meta && ' '}
         {meta && <span className="kit-link-row-meta">{meta}</span>}
         {hiddenContext && <VisuallyHidden> {hiddenContext}</VisuallyHidden>}
+        <span className="kit-link-row-chevron">
+          <Icon name="chevron" />
+        </span>
       </Link>
     </li>
   );

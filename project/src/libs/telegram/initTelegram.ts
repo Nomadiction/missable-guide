@@ -1,4 +1,4 @@
-import { backButton, init, isTMA, miniApp, themeParams, viewport } from '@tma.js/sdk-react';
+import { backButton, init, isTMA, miniApp, settingsButton, themeParams, viewport } from '@tma.js/sdk-react';
 
 import { ROUTES } from '../routing/constants/routes';
 import { resolveStartLink } from '../routing/resolveStartLink';
@@ -30,7 +30,14 @@ function mountTelegram(): boolean {
     // Theme colours become --tg-theme-* variables, which the design tokens read with browser fallbacks.
     themeParams.bindCssVars();
   });
-  tryPart(() => miniApp.mount());
+  tryPart(() => settingsButton.mount());
+  tryPart(() => {
+    miniApp.mount();
+    // Telegram's header and the page behind it take the page colour, so the client's bar and the app read as one.
+    miniApp.setHeaderColor.ifAvailable('secondary_bg_color');
+    miniApp.setBgColor.ifAvailable('secondary_bg_color');
+    miniApp.setBottomBarColor.ifAvailable('bottom_bar_bg_color');
+  });
   tryPart(
     () =>
       void viewport

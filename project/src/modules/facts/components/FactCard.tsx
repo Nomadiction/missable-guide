@@ -1,6 +1,6 @@
 import { useId } from 'react';
 
-import { BookmarkToggle } from '../../../libs/bookmarks/BookmarkToggle';
+import { useBookmarkToggle } from '../../../libs/bookmarks/useBookmarkToggle';
 import type { Fact } from '../../../libs/bundle/bundleTypes';
 import { BEFORE_STORY } from '../../../libs/bundle/constants/chapters';
 import { useStrings } from '../../../libs/i18n/useStrings';
@@ -8,6 +8,8 @@ import { Badge } from '../../../libs/kit/Badge';
 import { BadgeList } from '../../../libs/kit/BadgeList';
 import { Card } from '../../../libs/kit/Card';
 import { Disclosure } from '../../../libs/kit/Disclosure';
+import { IconToggle } from '../../../libs/kit/IconToggle';
+import { LiveRegion } from '../../../libs/kit/LiveRegion';
 import { Notice } from '../../../libs/kit/Notice';
 import { FactSources } from './FactSources';
 
@@ -24,8 +26,23 @@ export function FactCard({ fact, patchTitle, sourcesFile }: FactCardProps) {
   const disputed = fact.status === 'disputed';
   const hasChapterBadge = fact.from_chapter > BEFORE_STORY;
   const hasBadges = hasChapterBadge || fact.missable || disputed;
+  const bookmark = useBookmarkToggle('facts', fact.id);
+  // A disputed fact counts the sources of every variant, since the disclosure lists them all.
+  const sourceCount = new Set([...fact.sources, ...fact.variants.flatMap((variant) => variant.sources)]).size;
   return (
-    <Card>
+    <Card
+      action={
+        bookmark && (
+          <IconToggle
+            label={strings.bookmarkToggle}
+            icon="bookmark"
+            pressed={bookmark.pressed}
+            describedBy={textId}
+            onClick={bookmark.toggle}
+          />
+        )
+      }
+    >
       {hasBadges && (
         <BadgeList label={strings.factTags}>
           {hasChapterBadge && <Badge text={strings.fromChapter(fact.from_chapter)} />}
@@ -42,8 +59,8 @@ export function FactCard({ fact, patchTitle, sourcesFile }: FactCardProps) {
           ))}
         </Notice>
       )}
-      <BookmarkToggle kind="facts" id={fact.id} describedBy={textId} />
-      <Disclosure label={strings.whereFrom}>
+      <LiveRegion>{bookmark?.isFull ? strings.bookmarksFull : ''}</LiveRegion>
+      <Disclosure label={strings.sourceCount(sourceCount)}>
         <FactSources fact={fact} patchTitle={patchTitle} sourcesFile={sourcesFile} />
       </Disclosure>
     </Card>

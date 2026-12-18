@@ -1,5 +1,5 @@
 import { act, screen, waitFor, within } from '@testing-library/react';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { PROGRESS_KEY } from '../libs/progress/constants/progressKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
@@ -8,6 +8,10 @@ import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBund
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
 import { renderAppAt } from '../test/renderAppAt';
+import { tapFeedback } from '../libs/telegram/tapFeedback';
+
+// jsdom has no haptics, so the test checks that a tap asks Telegram for the tick.
+vi.mock('../libs/telegram/tapFeedback', () => ({ tapFeedback: vi.fn() }));
 
 const readFields = (region: HTMLElement) => {
   const terms = within(region)
@@ -29,6 +33,7 @@ describe('progress', () => {
   let server: FakeBundleServer;
 
   beforeEach(() => {
+    vi.clearAllMocks();
     server = installFakeBundleServer();
   });
 
@@ -104,6 +109,7 @@ describe('progress', () => {
     const cards = await screen.findByRole('region', { name: 'Карты' });
     await user.click(within(cards).getByRole('button', { name: '+1 к счётчику "Красный набор"' }));
     expect(readFields(cards)[0]).toBe('Собрано: 1 из 48');
+    expect(tapFeedback).toHaveBeenCalledTimes(1);
     const blue = within(cards).getByRole('spinbutton', { name: 'Синий набор' });
     await user.clear(blue);
     await user.type(blue, '24{Enter}');

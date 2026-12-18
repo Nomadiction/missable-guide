@@ -40,11 +40,15 @@ class BundleFile(NamedTuple):
 
 
 class ContentFiles(NamedTuple):
-    """The files the manifest names: one main file per language, the sources, one drawing per language and grid."""
+    """The files the manifest names: one main file per language, the sources, one drawing per language and grid.
+
+    The drawing heights go with them, so the app can hold a drawing's place on screen before the file arrives.
+    """
 
     main_by_lang: dict[str, BundleFile]
     sources: BundleFile
     maps_by_lang: dict[str, dict[str, BundleFile]]
+    map_heights: dict[str, int]
 
 
 def main(data_dir: Path = PROJECT_ROOT / "data", out_dir: Path = PROJECT_ROOT / "build" / "bundle") -> int:
@@ -67,10 +71,12 @@ def main(data_dir: Path = PROJECT_ROOT / "data", out_dir: Path = PROJECT_ROOT / 
 
 def build_bundle_files(dataset: Dataset, registry: dict, built_at: str) -> list[BundleFile]:
     """Return every file of the bundle, the manifest last; the same dataset, registry and time give the same bytes."""
+    grids = map_scheme_svg.group_cells_by_grid(bundle_content.select_shown_map_cells(dataset), dataset.regions)
     content = ContentFiles(
         main_by_lang={lang: _build_main_bundle_file(dataset, lang) for lang in LANGUAGES},
         sources=_build_hashed_file("sources", "json", _encode_compact(bundle_content.build_sources_file(dataset))),
-        maps_by_lang={lang: _build_map_files(dataset, lang) for lang in LANGUAGES},
+        maps_by_lang={lang: _build_map_files(grids, dataset, lang) for lang in LANGUAGES},
+        map_heights={grid_id: map_scheme_svg.measure_grid(cells)[1] for grid_id, cells in grids.items()},
     )
     manifest = _build_manifest(dataset, registry, content, built_at)
     return [*_list_content_files(content), BundleFile(MANIFEST_FILE_NAME, _encode_manifest(manifest))]
@@ -91,8 +97,7 @@ def _build_main_bundle_file(dataset: Dataset, lang: str) -> BundleFile:
     return _build_hashed_file(f"data.{lang}", "json", _encode_compact(bundle_content.build_main_file(dataset, lang)))
 
 
-def _build_map_files(dataset: Dataset, lang: str) -> dict[str, BundleFile]:
-    grids = map_scheme_svg.group_cells_by_grid(bundle_content.select_shown_map_cells(dataset), dataset.regions)
+def _build_map_files(grids: dict[str, list[dict]], dataset: Dataset, lang: str) -> dict[str, BundleFile]:
     return {
         grid_id: _build_hashed_file(f"map.{lang}.{grid_id}", "svg", _encode_svg(cells, dataset, lang))
         for grid_id, cells in grids.items()
@@ -138,6 +143,7 @@ def _build_manifest(dataset: Dataset, registry: dict, content: ContentFiles, bui
             lang: {grid_id: bundle_file.name for grid_id, bundle_file in grid_files.items()}
             for lang, grid_files in content.maps_by_lang.items()
         },
+        "map_heights": content.map_heights,
         "replacements": registry.get(id_stability.REPLACEMENTS_KEY, []),
         "attribution": GTADB_ATTRIBUTION,
     }

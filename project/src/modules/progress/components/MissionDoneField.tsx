@@ -3,6 +3,7 @@ import { CheckboxField } from '../../../libs/kit/CheckboxField';
 import { ErrorState } from '../../../libs/kit/ErrorState';
 import { ProgressSaveNotice } from '../../../libs/progress/ProgressSaveNotice';
 import { useProgress } from '../../../libs/progress/useProgress';
+import { tapFeedback } from '../../../libs/telegram/tapFeedback';
 
 export interface MissionDoneFieldProps {
   missionId: string;
@@ -23,7 +24,10 @@ export function MissionDoneField({ missionId }: MissionDoneFieldProps) {
       <CheckboxField
         label={strings.missionDoneLabel}
         checked={progress.doneMissions.has(missionId)}
-        onChange={(done) => progress.markMission(missionId, done)}
+        onChange={(done) => {
+          tapFeedback();
+          progress.markMission(missionId, done);
+        }}
       />
       <ProgressSaveNotice />
     </>

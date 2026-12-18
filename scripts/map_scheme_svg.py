@@ -38,10 +38,16 @@ def group_cells_by_grid(cells: list[dict], regions: dict[str, dict]) -> dict[str
     return {grid_id: grid_cells for grid_id, grid_cells in grids.items() if grid_cells}
 
 
-def render_grid_svg(cells: list[dict], regions: dict[str, dict], lang: str) -> str:
-    """Return the SVG text of one grid labelled in lang; cells must not be empty and each must name a place."""
+def measure_grid(cells: list[dict]) -> tuple[int, int]:
+    """Return the width and height of one grid's drawing in viewBox units, which the app draws one to a pixel."""
     width = _measure_extent(max(cell[COLUMN] for cell in cells), TILE_WIDTH)
     height = _measure_extent(max(cell[ROW] for cell in cells), TILE_HEIGHT)
+    return width, height
+
+
+def render_grid_svg(cells: list[dict], regions: dict[str, dict], lang: str) -> str:
+    """Return the SVG text of one grid labelled in lang; cells must not be empty and each must name a place."""
+    width, height = measure_grid(cells)
     tiles = [_render_tile(cell, regions[cell["id"]]["title"][lang]) for cell in cells]
     return "\n".join([
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '

@@ -288,6 +288,13 @@ class BundleMap(unittest.TestCase):
         drawing = read_named_file(self.files, maps["en"]["vice-dale"]).decode("utf-8")
         self.assertEqual(re.findall(r'data-place="([^"]+)"', drawing), ["vice-city"])
 
+    def test_manifest_holds_each_drawing_height_as_drawn(self):
+        manifest = read_manifest(self.files)
+        for grid_id, file_name in manifest["maps"]["ru"].items():
+            drawing = read_named_file(self.files, file_name).decode("utf-8")
+            view_box_height = int(re.search(r'viewBox="0 0 \d+ (\d+)"', drawing).group(1))
+            self.assertEqual(manifest["map_heights"][grid_id], view_box_height)
+
     def test_russian_drawing_names_the_kind_of_place_in_russian(self):
         maps = read_manifest(self.files)["maps"]
         labels = {lang: read_named_file(self.files, maps[lang]["state"]).decode("utf-8") for lang in ("ru", "en")}

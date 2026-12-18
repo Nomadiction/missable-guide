@@ -15,6 +15,9 @@ import { ExternalLink } from '../libs/telegram/ExternalLink';
 import { FieldList } from '../libs/kit/FieldList';
 import { Fieldset } from '../libs/kit/Fieldset';
 import { HintText } from '../libs/kit/HintText';
+import { ICON_PATHS, ICON_TILE_TONES, type IconName, type TileIconName } from '../libs/kit/constants/icons';
+import { Icon } from '../libs/kit/Icon';
+import { IconToggle } from '../libs/kit/IconToggle';
 import { KeyCap } from '../libs/kit/KeyCap';
 import { KeyCombo } from '../libs/kit/KeyCombo';
 import { LinkRow } from '../libs/kit/LinkRow';
@@ -26,6 +29,7 @@ import { PairRow } from '../libs/kit/PairRow';
 import { RevealNotice } from '../libs/kit/RevealNotice';
 import { RowList } from '../libs/kit/RowList';
 import { SchemeFigure } from '../libs/kit/SchemeFigure';
+import { SchemeSkeleton } from '../libs/kit/SchemeSkeleton';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { SearchField } from '../libs/kit/SearchField';
 import { Section } from '../libs/kit/Section';
@@ -38,8 +42,9 @@ import { buildPath } from '../libs/routing/buildPath';
 import { useStrings } from '../libs/i18n/useStrings';
 
 const COLOUR_TOKENS = [
-  '--color-bg',
+  '--color-page',
   '--color-surface',
+  '--color-bar',
   '--color-text',
   '--color-hint',
   '--color-link',
@@ -49,11 +54,24 @@ const COLOUR_TOKENS = [
   '--color-warning-fill',
   '--color-warning-text',
   '--color-border',
+  '--color-separator',
+  '--color-section-header',
+  '--color-pressed',
   '--color-focus',
   '--color-scrim',
   '--color-on-scrim',
   '--color-picture-base',
+  '--color-on-tile',
+  '--color-tile-blue',
+  '--color-tile-green',
+  '--color-tile-violet',
+  '--color-tile-orange',
+  '--color-tile-red',
+  '--color-tile-teal',
+  '--color-tile-gray',
 ];
+const ICON_NAMES = Object.keys(ICON_PATHS) as IconName[];
+const TILE_ICON_NAMES = Object.keys(ICON_TILE_TONES) as TileIconName[];
 // A stand-in picture for the pictured tile, drawn inline so the reference needs no file.
 const SAMPLE_PICTURE =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f4b860'/%3E%3Cstop offset='1' stop-color='%23126e82'/%3E%3C/linearGradient%3E%3Crect width='3' height='2' fill='url(%23g)'/%3E%3C/svg%3E";
@@ -64,19 +82,30 @@ const SCALE_TOKENS = [
   '--font-size-body',
   '--font-size-section',
   '--font-size-title',
+  '--font-size-tab',
   '--line-height',
+  '--line-height-tight',
   '--space-tight',
   '--space-item',
   '--space-section',
   '--space-screen',
+  '--space-hairline',
   '--target-control',
   '--target-row',
   '--target-list-link',
+  '--target-chip',
+  '--icon-size',
+  '--icon-tile-size',
+  '--icon-tile-glyph',
+  '--icon-stroke',
+  '--icon-tile-stroke',
   '--layout-max-width',
   '--border-accent',
   '--radius-control',
   '--radius-card',
   '--radius-badge',
+  '--radius-tile',
+  '--radius-chip',
   '--layer-header',
   '--focus-ring',
 ];
@@ -116,6 +145,22 @@ export function KitScreen() {
           {strings.bookmarkToggle}
         </Button>
       </Section>
+      <Section title="Icons">
+        <HintText>
+          Own outline drawings, always next to words that name the control, seen or hidden. Filled marks the on state of
+          a toggle.
+        </HintText>
+        <ul className="kit-token-list" aria-label="Icons">
+          {ICON_NAMES.map((name) => (
+            <li key={name} className="kit-token">
+              <Icon name={name} />
+              <code>{name}</code>
+            </li>
+          ))}
+        </ul>
+        <IconToggle label={strings.bookmarkToggle} icon="bookmark" pressed={false} onClick={NOOP} />
+        <IconToggle label={strings.bookmarkToggle} icon="bookmark" pressed onClick={NOOP} />
+      </Section>
       <Section title="Rows">
         <HintText>
           A link row opens another screen, the meta on the right is a count, never an action. A text row keeps the place
@@ -126,6 +171,15 @@ export function KitScreen() {
           <LinkRow to={buildPath('kit')} title={strings.endingTopicTitle} />
           <LinkRow to={buildPath('kit')} title="Topic" meta="Topic" hiddenContext="(for the Trust trophy)" />
           <TextRow>{strings.lockedTopic(3)}</TextRow>
+        </RowList>
+        <HintText>
+          A row that leads to a part of the guide carries its icon plate; a row of one record (a mission, a topic) has
+          none, so the plates mark the way around the guide.
+        </HintText>
+        <RowList label="Example section rows">
+          {TILE_ICON_NAMES.map((name) => (
+            <LinkRow key={name} to={buildPath('kit')} title={name} icon={name} />
+          ))}
         </RowList>
       </Section>
       <Section title="Tiles">
@@ -161,14 +215,14 @@ export function KitScreen() {
         <HintText>
           Neutral for a chapter, warning for missable, danger for disputed: one badge per fact property.
         </HintText>
-        <Card>
+        <Card action={<IconToggle label={strings.bookmarkToggle} icon="bookmark" pressed={false} onClick={NOOP} />}>
           <BadgeList label="Example badges">
             <Badge text={strings.fromChapter(2)} />
             <Badge text={strings.missable} tone="warning" />
             <Badge text={strings.disputed} tone="danger" />
           </BadgeList>
-          <p>A fact card holds the fact text, its badges and the "Where this comes from" disclosure.</p>
-          <Disclosure label={strings.whereFrom}>
+          <p>A fact card holds the fact text, its badges, the bookmark on the right and the count of its sources.</p>
+          <Disclosure label={strings.sourceCount(2)}>
             <p>Sources load when this opens for the first time.</p>
           </Disclosure>
         </Card>
@@ -211,6 +265,19 @@ export function KitScreen() {
           value="a"
           onChange={NOOP}
         />
+        <HintText>
+          Chips for a long list of choices that would push the screen's subject down, such as map layers.
+        </HintText>
+        <ChoiceGroup
+          legend={strings.mapLayerLegend}
+          choices={[
+            { value: 'all', label: strings.allLayers },
+            { value: 'garage', label: strings.layerName('garage') },
+          ]}
+          value="all"
+          onChange={NOOP}
+          look="chips"
+        />
         <Fieldset legend={strings.filters}>
           <CheckboxField label={strings.onlyMissable} checked={false} onChange={NOOP} />
         </Fieldset>
@@ -234,6 +301,8 @@ export function KitScreen() {
           widerHint="Scroll it sideways."
           onPick={NOOP}
         />
+        <HintText>While the drawing loads, its height from the manifest and its caption hold the place.</HintText>
+        <SchemeSkeleton label="Loading the scheme" caption="Our own rough scheme, not to scale." height={76} />
       </Section>
       <Section title="Emphasis and neighbours">
         <HintText>

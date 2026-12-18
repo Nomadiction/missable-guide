@@ -36,9 +36,9 @@ export function SettingsScreen() {
       </Section>
       <Section title={strings.aboutGuideTitle}>
         <RowList label={strings.aboutGuideTitle}>
-          <LinkRow to={buildPath('sources')} title={strings.sourcesPageTitle} />
-          <LinkRow to={buildPath('patches')} title={strings.patchesTitle} />
-          <LinkRow to={buildPath('about')} title={strings.aboutTitle} />
+          <LinkRow to={buildPath('sources')} title={strings.sourcesPageTitle} icon="sources" />
+          <LinkRow to={buildPath('patches')} title={strings.patchesTitle} icon="patches" />
+          <LinkRow to={buildPath('about')} title={strings.aboutTitle} icon="about" />
         </RowList>
       </Section>
     </>

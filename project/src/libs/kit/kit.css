@@ -6,7 +6,7 @@
 
 body {
   margin: 0;
-  background: var(--color-bg);
+  background: var(--color-page);
   color: var(--color-text);
   font-family: var(--font-body);
   font-size: var(--font-size-body);
@@ -36,9 +36,17 @@ a {
   margin-block: var(--space-section);
 }
 
+/* A caption over its group, as in Telegram's settings, so the groups carry the screen. */
 .kit-section-title {
-  margin: 0 0 var(--space-item);
-  font-size: var(--font-size-section);
+  margin: 0 0 var(--space-tight);
+  color: var(--color-section-header);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+}
+
+/* Over a group the caption lines up with the words in its rows. */
+.kit-section:has(> .kit-row-list) > .kit-section-title {
+  padding-inline: var(--space-item);
 }
 
 .kit-text-hint {
@@ -94,19 +102,142 @@ a {
   background: var(--color-surface);
 }
 
-.kit-row-list > li + li {
-  border-top: 1px solid var(--color-border);
+.kit-row-list > li {
+  position: relative;
+}
+
+/* The line starts under the words, after the icon plate if there is one, as Telegram draws its own lists. */
+.kit-row-list > li + li::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: var(--space-item);
+  border-top: 1px solid var(--color-separator);
+}
+
+.kit-row-list > li:has(.kit-icon-tile) + li:has(.kit-icon-tile)::before {
+  left: calc(2 * var(--space-item) + var(--icon-tile-size));
 }
 
 .kit-link-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: var(--space-item);
   min-height: var(--target-row);
   padding: var(--space-item);
   color: var(--color-text);
   text-decoration: none;
+}
+
+.kit-link-row-title {
+  flex: 1;
+  min-width: 0;
+}
+
+.kit-link-row:active {
+  background: var(--color-pressed);
+}
+
+.kit-row-list > li:first-child .kit-link-row {
+  border-start-start-radius: var(--radius-card);
+  border-start-end-radius: var(--radius-card);
+}
+
+.kit-row-list > li:last-child .kit-link-row {
+  border-end-start-radius: var(--radius-card);
+  border-end-end-radius: var(--radius-card);
+}
+
+.kit-link-row-chevron {
+  display: inline-flex;
+  flex-shrink: 0;
+  margin-inline-end: calc(-1 * var(--space-tight));
+  color: var(--color-hint);
+}
+
+.kit-icon {
+  width: var(--icon-size);
+  height: var(--icon-size);
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: var(--icon-stroke);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.kit-icon[data-filled='true'] {
+  fill: currentColor;
+}
+
+.kit-icon-tile {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--icon-tile-size);
+  height: var(--icon-tile-size);
+  border-radius: var(--radius-tile);
+  color: var(--color-on-tile);
+}
+
+.kit-icon-tile .kit-icon {
+  width: var(--icon-tile-glyph);
+  height: var(--icon-tile-glyph);
+  stroke-width: var(--icon-tile-stroke);
+}
+
+.kit-icon-tile[data-tone='blue'] {
+  background: var(--color-tile-blue);
+}
+
+.kit-icon-tile[data-tone='green'] {
+  background: var(--color-tile-green);
+}
+
+.kit-icon-tile[data-tone='violet'] {
+  background: var(--color-tile-violet);
+}
+
+.kit-icon-tile[data-tone='orange'] {
+  background: var(--color-tile-orange);
+}
+
+.kit-icon-tile[data-tone='red'] {
+  background: var(--color-tile-red);
+}
+
+.kit-icon-tile[data-tone='teal'] {
+  background: var(--color-tile-teal);
+}
+
+.kit-icon-tile[data-tone='gray'] {
+  background: var(--color-tile-gray);
+}
+
+/* The whole square is the target, while the icon inside stays the size of a line of text. */
+.kit-icon-toggle {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--target-control);
+  height: var(--target-control);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-control);
+  background: none;
+  color: var(--color-hint);
+  cursor: pointer;
+}
+
+.kit-icon-toggle[aria-pressed='true'] {
+  color: var(--color-link);
+}
+
+.kit-icon-toggle:active {
+  background: var(--color-pressed);
 }
 
 .kit-tile-grid {
@@ -197,6 +328,24 @@ a {
 
 .kit-card p {
   margin: 0 0 var(--space-tight);
+}
+
+/* The action keeps a column of its own on the right, so the text never runs under it or moves when it loads. */
+.kit-card:has(> .kit-card-action) {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-tight);
+}
+
+.kit-card-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.kit-card-action {
+  min-width: var(--target-control);
+  margin-block-start: calc(-1 * var(--space-tight));
+  margin-inline-end: calc(-1 * var(--space-tight));
 }
 
 .kit-badge-list {
@@ -307,6 +456,60 @@ a {
   accent-color: var(--color-accent);
 }
 
+/* Chips: one line that scrolls sideways, so a long list of choices does not push the screen's subject down. */
+/* A fieldset is as wide as its content by default, which would stretch the page instead of scrolling the row. */
+.kit-fieldset[data-look='chips'] {
+  min-inline-size: 0;
+}
+
+.kit-fieldset[data-look='chips'] .kit-choice-list {
+  display: flex;
+  gap: var(--space-tight);
+  margin-inline: calc(-1 * var(--space-screen));
+  padding: var(--space-tight) var(--space-screen);
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.kit-fieldset[data-look='chips'] .kit-choice {
+  position: relative;
+  flex-shrink: 0;
+  gap: 0;
+  min-height: var(--target-chip);
+}
+
+/* The radio lies unseen over its chip, so a tap lands on it and the keyboard and screen readers keep it. */
+.kit-fieldset[data-look='chips'] .kit-choice input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.kit-fieldset[data-look='chips'] .kit-choice label {
+  padding: 0 var(--space-item);
+  border-radius: var(--radius-chip);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--font-size-small);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.kit-fieldset[data-look='chips'] .kit-choice input:checked + label {
+  background: var(--color-accent);
+  color: var(--color-accent-text);
+  font-weight: 600;
+}
+
+.kit-fieldset[data-look='chips'] .kit-choice input:focus-visible + label {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
 .kit-field label {
   display: block;
   margin-bottom: var(--space-tight);
@@ -319,7 +522,7 @@ a {
   padding: 0 var(--space-item);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-control);
-  background: var(--color-bg);
+  background: var(--color-surface);
   color: var(--color-text);
   font: inherit;
 }
@@ -377,13 +580,20 @@ a {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-badge);
 }
+/* A group like a row list, so the terms of a record read as one block on the page. */
 .kit-field-list {
   margin: 0 0 var(--space-section);
+  padding: 0 var(--space-item);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
 }
 
 .kit-field-list-row {
-  padding: var(--space-tight) 0;
-  border-bottom: 1px solid var(--color-border);
+  padding: var(--space-item) 0;
+}
+
+.kit-field-list-row + .kit-field-list-row {
+  border-top: 1px solid var(--color-separator);
 }
 
 .kit-field-list dt {
@@ -415,10 +625,21 @@ a {
   margin-bottom: var(--space-section);
 }
 
+/* A pill on the section background, so a step through a sequence reads as a control. */
 .kit-pager a {
   display: inline-flex;
   align-items: center;
   min-height: var(--target-control);
+  padding: 0 var(--space-item);
+  border-radius: var(--radius-chip);
+  background: var(--color-surface);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.kit-pager a:active {
+  background: var(--color-pressed);
 }
 
 /* With no previous link the next one still sits on the right, where "next" reads. */
@@ -517,7 +738,7 @@ a {
   padding: 0 var(--space-item);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-control);
-  background: var(--color-bg);
+  background: var(--color-surface);
   color: var(--color-text);
   font: inherit;
 }
@@ -539,6 +760,11 @@ a {
 
 .kit-scheme {
   margin: 0 0 var(--space-section);
+}
+
+.kit-scheme-placeholder {
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
 }
 
 /* The scheme is drawn in currentColor, so the theme's text colour draws its plates. */

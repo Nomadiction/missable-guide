@@ -124,7 +124,6 @@ const RU = {
   disputed: 'Спорный',
   disputedIntro: (count: number): string =>
     count === 1 ? 'Источники расходятся. Другой вариант:' : 'Источники расходятся. Другие варианты:',
-  whereFrom: 'Откуда',
   sources: 'Источники',
   sourcesOfMain: 'За основной вариант',
   sourcesOfVariant: (text: string) => `За вариант "${text}"`,
@@ -544,7 +543,6 @@ const EN: Strings = {
   disputed: 'Disputed',
   disputedIntro: (count: number): string =>
     count === 1 ? 'Sources disagree. The other version:' : 'Sources disagree. Other versions:',
-  whereFrom: 'Where this comes from',
   sources: 'Sources',
   sourcesOfMain: 'Supporting the main version',
   sourcesOfVariant: (text: string) => `Supporting "${text}"`,

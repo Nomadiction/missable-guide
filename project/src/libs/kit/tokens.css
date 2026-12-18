@@ -1,14 +1,19 @@
 /*
   Design tokens. Colours come from the Telegram theme (--tg-theme-*, bound by libs/telegram) with fallbacks
-  for the browser. Fallback contrast, worst case of page and surface background (WCAG ratio, floor 4.5:1):
+  for the browser. The page sits on the secondary background and sections on the section background, the pairing
+  Telegram documents for settings-like screens. Fallback contrast, worst case of page and section background
+  (WCAG ratio, floor 4.5:1):
   light text 15.2, hint 4.75, link 4.98, danger 5.85, warning 7.08, button text 5.56;
   dark text 14.0, hint 6.25, link 7.25, danger 6.86, warning 9.42, button text 4.88.
+  Icon plates carry a white icon at 3.6:1 or more (orange 3.61, teal 3.80, green 3.96, blue 3.98, gray 4.08,
+  violet 4.56, red 4.66), above the 3:1 floor for graphics, and are the same in both themes as in Telegram.
   Inside Telegram the theme wins even where its hint colour is below 4.5:1 (some built-in themes are), since the
   hint then matches the rest of the client the player chose. Main text and links never use the hint colour.
 */
 :root {
-  --color-bg: var(--tg-theme-bg-color, #ffffff);
-  --color-surface: var(--tg-theme-secondary-bg-color, #f2f2f6);
+  --color-page: var(--tg-theme-secondary-bg-color, #f2f2f6);
+  --color-surface: var(--tg-theme-section-bg-color, #ffffff);
+  --color-bar: var(--tg-theme-bottom-bar-bg-color, var(--color-surface));
   --color-text: var(--tg-theme-text-color, #1c1c1e);
   --color-hint: var(--tg-theme-hint-color, #6b6b70);
   --color-link: var(--tg-theme-link-color, #1f66c6);
@@ -18,6 +23,18 @@
   --color-warning-fill: #fff1cc;
   --color-warning-text: #6e4a00;
   --color-border: color-mix(in srgb, var(--color-text) 14%, transparent);
+  --color-separator: var(--tg-theme-section-separator-color, var(--color-border));
+  --color-section-header: var(--tg-theme-section-header-text-color, var(--color-hint));
+  /* A tap darkens or lightens a row by the text colour, so the press reads in any theme. */
+  --color-pressed: color-mix(in srgb, var(--color-text) 8%, transparent);
+  --color-on-tile: #ffffff;
+  --color-tile-blue: #2f7bf5;
+  --color-tile-green: #26924d;
+  --color-tile-violet: #7a5af5;
+  --color-tile-orange: #d9650f;
+  --color-tile-red: #d63a30;
+  --color-tile-teal: #1b8fa6;
+  --color-tile-gray: #7d7d85;
   --color-focus: var(--color-link);
   /* Behind words laid over a picture, in both themes. */
   --color-scrim: rgb(0 0 0 / 75%);
@@ -29,18 +46,31 @@
   --font-size-body: 1rem;
   --font-size-title: 1.375rem;
   --font-size-section: 1.0625rem;
+  --font-size-tab: 0.6875rem;
   --line-height: 1.45;
+  --line-height-tight: 1.2;
 
   /* Vertical rhythm by name: inside a block, between items of a list, between sections of a screen. */
   --space-tight: 0.25rem;
   --space-item: 0.75rem;
   --space-section: 1.5rem;
   --space-screen: 1rem;
+  /* Between an icon and its label in a tab, tighter than any gap of the text. */
+  --space-hairline: 0.125rem;
 
   /* Tap targets: a control a finger aims at, a full-width row, and the WCAG 2.5.8 floor for a link in a list. */
   --target-control: 2.75rem;
   --target-row: 3rem;
   --target-list-link: 1.5rem;
+  /* A chip in a sideways row: above the 1.5rem floor, lower than a control so the row stays one line of the screen. */
+  --target-chip: 2rem;
+
+  /* Icons: drawn at the text size of a row, and the plate around a section icon. */
+  --icon-size: 1.375rem;
+  --icon-tile-size: 1.875rem;
+  --icon-tile-glyph: 1.125rem;
+  --icon-stroke: 1.75;
+  --icon-tile-stroke: 2;
 
   /* Width of the reading column on a tablet or desktop. A phone uses its whole width. */
   --layout-max-width: 40rem;
@@ -49,6 +79,8 @@
   --radius-control: 0.625rem;
   --radius-card: 0.875rem;
   --radius-badge: 0.375rem;
+  --radius-tile: 0.5rem;
+  --radius-chip: 999px;
 
   /* Layers: the only stacking levels in the app. */
   --layer-header: 10;
@@ -58,8 +90,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-bg: var(--tg-theme-bg-color, #17181c);
-    --color-surface: var(--tg-theme-secondary-bg-color, #222329);
+    --color-page: var(--tg-theme-secondary-bg-color, #17181c);
+    --color-surface: var(--tg-theme-section-bg-color, #222329);
     --color-text: var(--tg-theme-text-color, #f2f2f5);
     --color-hint: var(--tg-theme-hint-color, #a3a3ab);
     --color-link: var(--tg-theme-link-color, #7fb2ff);

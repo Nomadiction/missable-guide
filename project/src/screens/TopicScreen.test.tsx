@@ -36,6 +36,16 @@ describe('topic', () => {
     expect(within(disputed).getByText('Доля фиксированная.')).toBeInTheDocument();
   });
 
+  it('counts the sources of every version on the sources button of a disputed fact', async () => {
+    renderAppAt('/topic/money-ch2');
+    const plain = (await screen.findByText('Квартиру лучше купить до третьей главы.')).closest(
+      'article',
+    ) as HTMLElement;
+    expect(within(plain).getByRole('button', { name: '1 источник' })).toBeInTheDocument();
+    const disputed = screen.getByText('Доля в ограблении зависит от команды.').closest('article') as HTMLElement;
+    expect(within(disputed).getByRole('button', { name: '2 источника' })).toBeInTheDocument();
+  });
+
   it('keeps the filters in the address, so a reload lands on the same list', async () => {
     const { router, user } = renderAppAt('/topic/money-ch2');
     await user.click(await screen.findByLabelText('Только то, что можно пропустить'));
@@ -52,13 +62,13 @@ describe('topic', () => {
     ]);
   });
 
-  it('loads the sources only when "Where this comes from" opens, and retries after a failure', async () => {
+  it('loads the sources only when the sources disclosure opens, and retries after a failure', async () => {
     const { user } = renderAppAt('/topic/money-ch2');
     const card = (await screen.findByText('Квартиру лучше купить до третьей главы.')).closest('article') as HTMLElement;
     expect(server.requests).not.toContain(SOURCES_FILE);
 
     server.failing.add(SOURCES_FILE);
-    const toggle = within(card).getByRole('button', { name: 'Откуда' });
+    const toggle = within(card).getByRole('button', { name: /источник/ });
     await user.click(toggle);
     expect(toggle).toHaveAttribute('aria-expanded', 'true');
     expect(await within(card).findByRole('alert')).toHaveTextContent('Не удалось загрузить источники.');
@@ -79,7 +89,7 @@ describe('topic', () => {
   it('names the sources of each version of a disputed fact', async () => {
     const { user } = renderAppAt('/topic/money-ch2');
     const card = (await screen.findByText('Доля в ограблении зависит от команды.')).closest('article') as HTMLElement;
-    await user.click(within(card).getByRole('button', { name: 'Откуда' }));
+    await user.click(within(card).getByRole('button', { name: /источник/ }));
     expect(await within(card).findByRole('list', { name: 'За основной вариант' })).toBeInTheDocument();
     const variant = within(card).getByRole('list', { name: 'За вариант "Доля фиксированная."' });
     expect(within(variant).getByRole('link', { name: 'Example forum (откроется в браузере)' })).toBeInTheDocument();
@@ -128,7 +138,7 @@ describe('topic', () => {
   it('points the sources button at its panel only while the panel is open', async () => {
     const { user } = renderAppAt('/topic/money-ch2');
     const card = (await screen.findByText('Квартиру лучше купить до третьей главы.')).closest('article') as HTMLElement;
-    const button = within(card).getByRole('button', { name: 'Откуда' });
+    const button = within(card).getByRole('button', { name: /источник/ });
     expect(button).not.toHaveAttribute('aria-controls');
     await user.click(button);
     const panelId = button.getAttribute('aria-controls') ?? '';
@@ -139,7 +149,7 @@ describe('topic', () => {
     const { user } = renderAppAt('/topic/money-ch2');
     const card = (await screen.findByText('Квартиру лучше купить до третьей главы.')).closest('article') as HTMLElement;
     server.missing.add(SOURCES_FILE);
-    await user.click(within(card).getByRole('button', { name: 'Откуда' }));
+    await user.click(within(card).getByRole('button', { name: /источник/ }));
     expect(await within(card).findByRole('alert')).toHaveTextContent('Не удалось загрузить источники.');
 
     const deployed = 'sources.000000000009.json';
@@ -156,7 +166,7 @@ describe('topic', () => {
     const { user } = renderAppAt('/topic/money-ch2');
     const card = (await screen.findByText('Квартиру лучше купить до третьей главы.')).closest('article') as HTMLElement;
     server.missing.add(SOURCES_FILE);
-    await user.click(within(card).getByRole('button', { name: 'Откуда' }));
+    await user.click(within(card).getByRole('button', { name: /источник/ }));
     expect(await within(card).findByRole('alert')).toHaveTextContent('Не удалось загрузить источники.');
 
     const manifestReads = server.requests.filter((name) => name === 'manifest.json').length;

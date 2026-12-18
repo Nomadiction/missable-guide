@@ -12,6 +12,7 @@ import { Section } from '../../../libs/kit/Section';
 import type { CollectedCounts } from '../../../libs/progress/progressTypes';
 import { buildPath } from '../../../libs/routing/buildPath';
 import { SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
+import { tapFeedback } from '../../../libs/telegram/tapFeedback';
 import { countFullSets } from '../helpers/countFullSets';
 import { sumCollected } from '../helpers/sumCollected';
 
@@ -106,7 +107,10 @@ function SetCounter({ counter, label, closed, counts, onCount }: SetCounterProps
       max={counter.total}
       addOneLabel={strings.addOne(counter.title)}
       rangeHint={strings.countRange(counter.total)}
-      onChange={(value) => onCount(counter.id, value)}
+      onChange={(value) => {
+        tapFeedback();
+        onCount(counter.id, value);
+      }}
     />
   );
 }
