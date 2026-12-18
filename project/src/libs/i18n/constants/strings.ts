@@ -182,6 +182,7 @@ const RU = {
   fanDatabasesTitle: 'Фанатские базы',
   mapDataTitle: 'Данные карты',
   mapDataAttribution: (attribution: string) => `Ориентиры точек на схеме взяты из gtadb.org: ${attribution}.`,
+  mapTilesAttribution: 'Подложка карты: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org.',
   licenceCcBy: 'лицензия CC BY 4.0',
   patchesTitle: 'Обновления игры',
   patchesIntro: 'Новости в справочнике только одни: обновления игры из официальных заметок Rockstar.',
@@ -245,6 +246,9 @@ const RU = {
   mapAttribution: (attribution: string) =>
     `Схема своя и условная, не в масштабе. Места с пометкой "Место приблизительное" взяты у ориентиров gtadb.org (${attribution}).`,
   schemeWiderHint: 'Схема шире экрана, её можно листать вбок.',
+  mapTilesCaption: (attribution: string, drawn: number, total: number) =>
+    `Карта: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. На карте ${drawn} из ${total} точек, их место взято у ориентиров gtadb.org (${attribution}) и приблизительное, остальные только в списке ниже.`,
+  mapPickedTitle: 'Выбранная точка',
   rockstarFrameCredit: 'Официальный кадр, © Rockstar Games.',
   mapSchemeFailed: 'Не удалось загрузить схему. Места ниже доступны и без неё.',
   loadingMap: 'Загружаем схему',
@@ -600,6 +604,7 @@ const EN: Strings = {
   fanDatabasesTitle: 'Fan databases',
   mapDataTitle: 'Map data',
   mapDataAttribution: (attribution: string) => `Marker anchors on the map come from gtadb.org: ${attribution}.`,
+  mapTilesAttribution: 'Map tiles: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org.',
   licenceCcBy: 'CC BY 4.0 licence',
   patchesTitle: 'Game updates',
   patchesIntro: "The only news in the guide: game updates from Rockstar's official notes.",
@@ -661,6 +666,9 @@ const EN: Strings = {
   mapAttribution: (attribution: string) =>
     `Our own rough map, not to scale. Markers tagged "Approximate spot" come from gtadb.org anchors (${attribution}).`,
   schemeWiderHint: 'The scheme is wider than the screen; scroll it sideways.',
+  mapTilesCaption: (attribution: string, drawn: number, total: number) =>
+    `Map: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. ${drawn} of ${total} markers are drawn, placed at gtadb.org landmarks (${attribution}) and approximate; the rest are only in the list below.`,
+  mapPickedTitle: 'Picked marker',
   rockstarFrameCredit: 'Official screenshot, © Rockstar Games.',
   mapSchemeFailed: 'The map did not load. The places below work without it.',
   loadingMap: 'Loading the map',

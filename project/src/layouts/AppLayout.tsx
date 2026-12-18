@@ -1,10 +1,11 @@
-import { useCallback, useRef } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import { Link, Outlet, useLocation, useNavigate } from 'react-router';
 
 import { useDocumentLanguage } from '../libs/i18n/useDocumentLanguage';
 import { useStrings } from '../libs/i18n/useStrings';
 import type { IconName } from '../libs/kit/constants/icons';
 import { Icon } from '../libs/kit/Icon';
+import { riseIn } from '../libs/kit/riseIn';
 import { VisuallyHidden } from '../libs/kit/VisuallyHidden';
 import { buildPath } from '../libs/routing/buildPath';
 import { ROUTES } from '../libs/routing/constants/routes';
@@ -38,6 +39,8 @@ export function AppLayout() {
   useTelegramSettingsButton(!isWelcome, openSettings);
   const headerRef = useRef<HTMLElement>(null);
   const tabsRef = useRef<HTMLElement>(null);
+  const screenRef = useRef<HTMLElement>(null);
+  useEffect(() => riseIn(screenRef.current), [pathname]);
   useKeepFocusOutOfBars(headerRef, tabsRef);
   return (
     <div className="app-layout" data-tabs={!isWelcome}>
@@ -59,7 +62,7 @@ export function AppLayout() {
           </nav>
         )}
       </header>
-      <main className="app-layout-main">
+      <main className="app-layout-main" ref={screenRef}>
         <Outlet />
       </main>
       <footer className="app-layout-footer">{strings.unofficial}</footer>

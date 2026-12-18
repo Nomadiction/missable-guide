@@ -6,9 +6,12 @@ import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBund
 import { MAP_STATE_FILE, MAP_STATE_FILE_EN } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { renderAppAt } from '../test/renderAppAt';
+import { stubTiles } from '../test/StubLeafletTileMap';
 
 // The test bundle has its own places, so one of them gets a frame here instead of the real files.
 vi.mock('../modules/map/constants/placeArt', () => ({ PLACE_ART: { harbor: '/harbor.webp' } }));
+// jsdom has no layout for Leaflet, so a stub stands in; its tiles fail unless a test lets them load.
+vi.mock('../libs/tileMap/LeafletTileMap', () => import('../test/StubLeafletTileMap'));
 
 // The caption shows while the drawing loads too, so a test of the drawing waits for its picture.
 async function findDrawnSchemeCaption(): Promise<HTMLElement> {
@@ -32,6 +35,48 @@ describe('map', () => {
 
   beforeEach(() => {
     server = installFakeBundleServer();
+    stubTiles.load = false;
+  });
+
+  it('draws the points with a spot on the tile map, credits gtadb and fetches no scheme', async () => {
+    stubTiles.load = true;
+    renderAppAt('/map', CHAPTER_TWO);
+    const caption = await screen.findByText(/GTA VI Map Tiles \(CC BY 4\.0\), map\.gtadb\.org/);
+    expect(caption).toHaveTextContent('На карте 1 из 5 точек');
+    expect(
+      await screen.findByRole('button', { name: 'pier-card violet -1200.5,840', hidden: true }),
+    ).toBeInTheDocument();
+    expect(server.requests).not.toContain(MAP_STATE_FILE);
+  });
+
+  it('lays the card of a tapped point over the map and lets it go on a tap at sea', async () => {
+    stubTiles.load = true;
+    renderAppAt('/map', CHAPTER_TWO);
+    fireEvent.click(await screen.findByRole('button', { name: /^pier-card/, hidden: true }));
+    expect(
+      within(screen.getByRole('list', { name: 'Выбранная точка' })).getByText('Карта у пирса'),
+    ).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'sea', hidden: true }));
+    expect(screen.queryByRole('list', { name: 'Выбранная точка' })).not.toBeInTheDocument();
+  });
+
+  it('draws and counts only the points inside the level on screen', async () => {
+    stubTiles.load = true;
+    renderAppAt('/map/east', CHAPTER_TWO);
+    expect(await screen.findByText(/GTA VI Map Tiles/)).toHaveTextContent('На карте 1 из 4 точек');
+  });
+
+  it('leaves a county without a point with a spot to its scheme', async () => {
+    stubTiles.load = true;
+    renderAppAt('/map/west', CHAPTER_TWO);
+    expect(await screen.findByRole('heading', { level: 1, name: /West County/ })).toBeInTheDocument();
+    expect(screen.queryByText(/GTA VI Map Tiles/)).not.toBeInTheDocument();
+  });
+
+  it('shows the scheme instead of the map when the tiles do not load', async () => {
+    renderAppAt('/map', CHAPTER_TWO);
+    expect(await screen.findByText(/Схема своя и условная/)).toBeInTheDocument();
+    expect(screen.queryByText(/GTA VI Map Tiles/)).not.toBeInTheDocument();
   });
 
   it('shows the state as counties with the points in each, under our own scheme and its caption', async () => {

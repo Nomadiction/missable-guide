@@ -22,7 +22,9 @@ git, аккаунты GitHub и Telegram и выкладка за ним. Аге
    в конце политики приватности. Текст в `docs/design/05-legal-texts.md` поправить так же.
 5. Вписать свой контакт в `FEEDBACK_ACCOUNT` (`project/src/libs/telegram/constants/feedbackAccount.ts`), если это не
    `@stashowner`, и в описание бота в `05-legal-texts.md`.
-6. Прогнать локально все проверки по порядку из `AGENTS.md`, потом `npm run check` и `npm run e2e` в `project/`.
+6. Прогнать локально все проверки по порядку из `AGENTS.md`, потом `python scripts/fetch_map_tiles.py` (тайлы карты,
+   первый раз около 6 минут, потом пропускается) и `npm run check` и `npm run e2e` в `project/`. Без тайлов
+   `npm run dev` и `npm run build` останавливаются с подсказкой, какой скрипт запустить.
 
 ## GitHub
 
@@ -37,7 +39,7 @@ git, аккаунты GitHub и Telegram и выкладка за ним. Аге
    запустить руками: Actions → CI → Run workflow.
 5. После выкладки открыть адрес вида `https://<аккаунт>.github.io/<репозиторий>/` в браузере телефона: приложение
    должно открыться на трёх первых вопросах.
-6. Версии действий в workflow (`actions/checkout@v5`, `setup-python@v6`, `setup-node@v6`, `upload-artifact@v5`,
+6. Версии действий в workflow (`actions/checkout@v5`, `setup-python@v6`, `setup-node@v6`, `cache@v6`, `upload-artifact@v5`,
    `download-artifact@v6`, `upload-pages-artifact@v4`, `deploy-pages@v4`) выходили в конце 2025 года, новее
    могут уже быть. Устаревшими их GitHub пока не помечает, а если пометит, поднять номер и перезапустить.
 

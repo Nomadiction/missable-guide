@@ -14,6 +14,10 @@
   landmark_hint:
     ru: "Rockridge, рядом с больницей Vice City."
     en: "Rockridge, near Vice City hospital."
+  coord_source: gtadb-anchor
+  anchor: L196
+  x: -1611.6
+  y: 1047.4
 
 - id: landmark-vice-city-hospital
   title:
@@ -29,6 +33,10 @@
   landmark_hint:
     ru: "Rockridge, рядом со стадионом Fleeca Field."
     en: "Rockridge, near Fleeca Field stadium."
+  coord_source: gtadb-anchor
+  anchor: L2760
+  x: -1052.9
+  y: 912.1
 
 - id: landmark-jack-of-hearts
   title:
@@ -44,6 +52,10 @@
   landmark_hint:
     ru: "Северная часть Crosstown."
     en: "The north side of Crosstown."
+  coord_source: gtadb-anchor
+  anchor: L172
+  x: -684.3
+  y: 1200.1
 
 - id: landmark-sinfrontera-bank
   title:
@@ -59,3 +71,7 @@
   landmark_hint:
     ru: "Tequesta, банк из The Cartel Heist."
     en: "Tequesta, the bank of The Cartel Heist."
+  coord_source: gtadb-anchor
+  anchor: L3211
+  x: -963.4
+  y: -1244.7

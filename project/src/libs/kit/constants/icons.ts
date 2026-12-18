@@ -25,7 +25,7 @@ export const ICON_PATHS = {
 
 export type IconName = keyof typeof ICON_PATHS;
 
-// The plate colours, one data-tone selector each in kit.css.
+// The plate colours, one data-tone row each in the colour table of kit.css.
 export type IconTileTone = 'blue' | 'green' | 'violet' | 'orange' | 'red' | 'teal' | 'gray';
 
 // The plate colour belongs to the icon, as in Telegram's own settings, so the same section looks the same everywhere.

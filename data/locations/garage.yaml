@@ -17,6 +17,11 @@
     ru: "Округ Kelly у Port Gellhorn, покупается в приложении за $5 000."
     en: "Kelly County near Port Gellhorn, bought in the app for $5,000."
   available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L4079
+  x: -5441.8
+  y: 3594.7
+
 - id: garage-7th-avenue
   title:
     ru: "Гараж 7th Avenue"
@@ -34,6 +39,11 @@
     ru: "Salton, покупается в приложении за $15 000."
     en: "Salton, bought in the app for $15,000."
   available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L1268
+  x: -1405.9
+  y: -682.8
+
 - id: garage-store-n-bolt
   title:
     ru: "Гараж Store n' Bolt"
@@ -50,6 +60,11 @@
     ru: "Ambrosia, покупается в приложении за $21 000."
     en: "Ambrosia, bought in the app for $21,000."
   available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L5922
+  x: -2923.0
+  y: 4213.2
+
 - id: garage-wyatt-motors
   title:
     ru: "Гараж Wyatt Motors"
@@ -66,6 +81,11 @@
     ru: "Ambrosia, покупается в приложении за $27 000."
     en: "Ambrosia, bought in the app for $27,000."
   available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L5921
+  x: -2682.3
+  y: 4024.6
+
 - id: garage-atlantic-court
   title:
     ru: "Гараж Atlantic Court"
@@ -84,6 +104,11 @@
     ru: "Ocean Beach, самый дорогой гараж в приложении, $50 000."
     en: "Ocean Beach, the most expensive garage in the app at $50,000."
   available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L5918
+  x: 1821.7
+  y: 1021.2
+
 - id: garage-thompson-court
   title:
     ru: "Гараж Thompson Court"
@@ -99,6 +124,11 @@
     ru: "Ocean Beach, два места, бесплатно после миссии Company Cars."
     en: "Ocean Beach, two spaces, free after the mission Company Cars."
   available_from: chapter-4
+  coord_source: gtadb-anchor
+  anchor: L5917
+  x: 1659.5
+  y: 442.9
+
 - id: garage-ne-15th-street
   title:
     ru: "Гараж NE 15th Street"
@@ -114,6 +144,11 @@
     ru: "Stockyard, два места, бесплатно после Operation Savage Glory."
     en: "Stockyard, two spaces, free after Operation Savage Glory."
   available_from: chapter-5
+  coord_source: gtadb-anchor
+  anchor: L5916
+  x: -344.1
+  y: 1712.8
+
 - id: garage-pegassi-residences
   title:
     ru: "Гараж Pegassi Residences"
@@ -130,6 +165,7 @@
     ru: "Tequesta Retreat, остров восточнее Tequesta; три места, самый большой гараж в игре, бесплатно после Operation Savage Glory."
     en: "Tequesta Retreat, the island east of Tequesta; three spaces, the largest garage in the game, free after Operation Savage Glory."
   available_from: chapter-5
+
 - id: garage-caledonia-boulevard
   title:
     ru: "Гараж Caledonia Boulevard"
@@ -146,6 +182,7 @@
     ru: "Crosstown, одно место, только с подпиской GTA+."
     en: "Crosstown, one space, only with a GTA+ subscription."
   available_from: chapter-3
+
 - id: garage-shore-court
   title:
     ru: "Гараж Shore Court"
@@ -161,6 +198,11 @@
   landmark_hint:
     ru: "Ocean Beach, из набора Vintage Vice City Pack."
     en: "Ocean Beach, from the Vintage Vice City Pack."
+  coord_source: gtadb-anchor
+  anchor: L5919
+  x: 1945.3
+  y: 859.2
+
 - id: garage-station
   title:
     ru: "Гараж Station"
@@ -176,6 +218,11 @@
     ru: "Port Gellhorn, одно место, бесплатно после миссии Daily Driver."
     en: "Port Gellhorn, one space, free after the mission Daily Driver."
   available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L807
+  x: -6630.4
+  y: 3664.3
+
 - id: garage-del-rio-boulevard
   title:
     ru: "Гараж на Del Rio Boulevard"
@@ -192,3 +239,7 @@
     ru: "У Auntie's Place в La Perle, одно место с розовым Pfister Growler; открывает ноутбук Ванессы."
     en: "By Auntie's Place in La Perle, one space with the pink Pfister Growler; Vanessa's laptop opens it."
   available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L4610
+  x: -977.7
+  y: 1372.9

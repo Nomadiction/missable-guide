@@ -246,6 +246,9 @@ export const MAIN_FILE: MainFile = {
     buildLocation('pier-card', 'Карта у пирса', 'collectible', 'harbor', {
       district: 'old-town',
       coord_source: 'gtadb-anchor',
+      anchor: 'L1',
+      x: -1200.5,
+      y: 840,
       collectible: 'cards-red',
     }),
     buildLocation('dock-car', 'Машина у дока', 'vehicle', 'harbor', { vehicle: 'dock-runner' }),

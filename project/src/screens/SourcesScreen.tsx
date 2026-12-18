@@ -64,6 +64,7 @@ function SourceCounts({ bundle }: { bundle: ReadyBundle }) {
       </Section>
       <Section title={strings.mapDataTitle}>
         <p>{strings.mapDataAttribution(bundle.manifest.attribution)}</p>
+        <p>{strings.mapTilesAttribution}</p>
         <p>
           <ExternalLink href={GTADB_URL}>gtadb.org</ExternalLink>
           {strings.listSeparator}

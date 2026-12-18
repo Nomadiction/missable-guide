@@ -33,6 +33,7 @@ describe('sources page', () => {
       'https://www.fanwiki.example',
     );
     expect(screen.getByText(/gtadb.org and all contributors/)).toBeInTheDocument();
+    expect(screen.getByText('Подложка карты: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org.')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'gtadb.org (откроется в браузере)' })).toHaveAttribute(
       'href',
       'https://gtadb.org',

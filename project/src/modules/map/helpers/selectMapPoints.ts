@@ -2,7 +2,6 @@ import type { Collectible, Location, MainFile } from '../../../libs/bundle/bundl
 import { isPointOfCollection } from '../../../libs/bundle/isPointOfCollection';
 import type { PlayerChapter } from '../../../libs/settings/settingsTypes';
 import { ALL_LAYERS } from '../constants/mapLayers';
-import { STATE_PLACE } from '../constants/mapPlaces';
 import { countPointsIn } from './countPointsIn';
 import { isVehicleTakeable } from './isVehicleTakeable';
 
@@ -38,7 +37,6 @@ export function selectMapPoints(data: MainFile, filters: MapPointFilters): MapPo
       (!collection || isPointOfCollection(location, collection.id, collectiblesById)),
   );
   const untakeable = chosenPoints.filter((location) => !isTakeable(location));
-  const canHideVehicles =
-    placeId === STATE_PLACE ? untakeable.length > 0 : countPointsIn(placeId, untakeable, regionsById) > 0;
+  const canHideVehicles = countPointsIn(placeId, untakeable, regionsById) > 0;
   return { points: onlyTakeable ? chosenPoints.filter(isTakeable) : chosenPoints, canHideVehicles };
 }

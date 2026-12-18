@@ -1,5 +1,5 @@
 import { screen, waitFor, within } from '@testing-library/react';
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { MISSIONS_KEY } from '../libs/progress/constants/progressKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
@@ -7,6 +7,11 @@ import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBund
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
 import { renderAppAt } from '../test/renderAppAt';
+
+// The test chapters get a frame here instead of the real files, so a chapter without one can be checked too.
+vi.mock('../modules/chapters/constants/chapterArt', () => ({
+  CHAPTER_ART: { 'chapter-2': '/chapter-2.webp', 'chapter-4': '/chapter-4.webp' },
+}));
 
 const readRows = (name: string) =>
   within(screen.getByRole('list', { name }))
@@ -82,6 +87,19 @@ describe('chapter home', () => {
     );
   });
 
+  it('heads an opened chapter with its official frame and credit, and a chapter without a frame with none', async () => {
+    const { user } = renderAppAt('/');
+    const heading = await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' });
+    const hero = heading.closest('figure');
+    expect(hero?.querySelector('img')).toHaveAttribute('src', '/chapter-2.webp');
+    expect(within(hero as HTMLElement).getByText('Официальный кадр, © Rockstar Games.')).toBeInTheDocument();
+    await user.click(
+      within(screen.getByRole('navigation', { name: 'Другие главы' })).getByRole('link', { name: 'Глава 1' }),
+    );
+    expect(await screen.findByRole('heading', { level: 1, name: 'Глава 1: название' })).toBeInTheDocument();
+    expect(screen.queryByText('Официальный кадр, © Rockstar Games.')).not.toBeInTheDocument();
+  });
+
   it('switches to a neighbouring chapter and keeps a later one closed', async () => {
     const { user } = renderAppAt('/');
     const switcher = await screen.findByRole('navigation', { name: 'Другие главы' });
@@ -126,8 +144,11 @@ describe('chapter home', () => {
     const { user } = renderAppAt('/chapter/4', { language: 'ru', chapter: 'done', spoilerMode: 'all' });
     expect(await screen.findByRole('heading', { level: 1, name: 'Глава 4' })).toBeInTheDocument();
     expect(screen.queryByText(/Кирк уходит/)).not.toBeInTheDocument();
+    expect(document.querySelector('img[src="/chapter-4.webp"]')).toBeNull();
     await user.click(screen.getByRole('button', { name: /Показать спойлер/ }));
     expect(await screen.findByText('Глава 4: Кирк уходит')).toBeInTheDocument();
+    // The frame of an ending chapter shows only once the chapter is opened.
+    expect(document.querySelector('img[src="/chapter-4.webp"]')).not.toBeNull();
   });
 
   it('lists every chapter at home when the player chapter is not in this bundle', async () => {

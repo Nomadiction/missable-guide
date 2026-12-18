@@ -1,0 +1,30 @@
+.tile-map-figure {
+  display: grid;
+  gap: var(--space-tight);
+  margin: 0;
+}
+
+/* The box holds its height before Leaflet loads, so nothing below moves, and keeps Leaflet's layers inside it. */
+.tile-map {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  height: var(--map-height);
+  border-radius: var(--radius-card);
+  background: var(--color-map-sea);
+}
+
+.tile-map-picture {
+  position: absolute;
+  inset: 0;
+}
+
+/* Above Leaflet's panes, which the map box keeps inside its own stacking context. */
+.tile-map-overlay {
+  position: absolute;
+  inset-inline: var(--space-item);
+  bottom: var(--space-item);
+  z-index: var(--layer-map-overlay);
+  box-shadow: var(--shadow-marker);
+  border-radius: var(--radius-card);
+}

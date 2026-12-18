@@ -234,6 +234,10 @@ export interface Location {
   collectible?: string;
   vehicle?: string;
   coord_source?: string;
+  // Game metres, present with coord_source; the gtadb landmark the spot was taken from, for coord_source gtadb-anchor.
+  x?: number;
+  y?: number;
+  anchor?: string;
   disputed: boolean;
 }
 

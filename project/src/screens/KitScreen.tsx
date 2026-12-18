@@ -7,7 +7,7 @@ import { Card } from '../libs/kit/Card';
 import { CountField } from '../libs/kit/CountField';
 import { CardList } from '../libs/kit/CardList';
 import { CheckboxField } from '../libs/kit/CheckboxField';
-import { CreditedPicture } from '../libs/kit/CreditedPicture';
+import { ScreenHero, ScreenHeroText } from '../libs/kit/ScreenHero';
 import { ChoiceGroup } from '../libs/kit/ChoiceGroup';
 import { Disclosure } from '../libs/kit/Disclosure';
 import { ErrorState } from '../libs/kit/ErrorState';
@@ -61,6 +61,8 @@ const COLOUR_TOKENS = [
   '--color-scrim',
   '--color-on-scrim',
   '--color-picture-base',
+  '--color-map-sea',
+  '--color-hero-tint',
   '--color-on-tile',
   '--color-tile-blue',
   '--color-tile-green',
@@ -82,6 +84,7 @@ const SCALE_TOKENS = [
   '--font-size-body',
   '--font-size-section',
   '--font-size-title',
+  '--font-size-hero',
   '--font-size-tab',
   '--line-height',
   '--line-height-tight',
@@ -99,14 +102,23 @@ const SCALE_TOKENS = [
   '--icon-tile-glyph',
   '--icon-stroke',
   '--icon-tile-stroke',
+  '--map-height',
   '--layout-max-width',
   '--border-accent',
+  '--border-marker',
+  '--shadow-marker',
   '--radius-control',
   '--radius-card',
   '--radius-badge',
   '--radius-tile',
   '--radius-chip',
+  '--motion-press',
+  '--motion-screen',
+  '--motion-ease',
+  '--motion-rise',
+  '--motion-press-scale',
   '--layer-header',
+  '--layer-map-overlay',
   '--focus-ring',
 ];
 const NOOP = () => undefined;
@@ -198,11 +210,18 @@ export function KitScreen() {
           <LinkTile to={buildPath('kit')} title="Topic" meta={strings.topicCount(1)} />
         </TileGrid>
       </Section>
-      <Section title="Credited picture">
+      <Section title="Screen hero">
         <HintText>
-          A decorative picture over a screen with its owner named under it, as an official frame needs.
+          The head of a main screen: a band tinted with the accent, or an official frame with its owner named under it
+          and the title on its darkened edge. A screen puts its ScreenTitle inside; ScreenHeroText is the title that is
+          not a heading.
         </HintText>
-        <CreditedPicture imageUrl={SAMPLE_PICTURE} credit={strings.rockstarFrameCredit} />
+        <ScreenHero>
+          <ScreenHeroText text="Topics" />
+        </ScreenHero>
+        <ScreenHero picture={{ imageUrl: SAMPLE_PICTURE, credit: strings.rockstarFrameCredit }}>
+          <ScreenHeroText text="Vice City" />
+        </ScreenHero>
       </Section>
       <Section title="External link">
         <HintText>

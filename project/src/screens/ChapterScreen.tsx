@@ -14,6 +14,7 @@ import { HintText } from '../libs/kit/HintText';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { Notice } from '../libs/kit/Notice';
 import { RowList } from '../libs/kit/RowList';
+import { ScreenHero, ScreenHeroText, toRockstarFrame } from '../libs/kit/ScreenHero';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
@@ -24,6 +25,7 @@ import { STORY_DONE } from '../libs/settings/constants/storyDone';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
 import { ChapterSwitch } from '../modules/chapters/components/ChapterSwitch';
+import { CHAPTER_ART } from '../modules/chapters/constants/chapterArt';
 import { POSTGAME_TOPIC_IDS, PREGAME_TOPIC_GROUP } from '../modules/chapters/constants/chapterBlocks';
 import { selectChapterView } from '../modules/chapters/helpers/selectChapterView';
 import { selectHomeChapter } from '../modules/chapters/helpers/selectHomeChapter';
@@ -76,15 +78,22 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
       </>
     );
   }
+  const chapterPicture = toRockstarFrame(CHAPTER_ART[view.chapter.id], strings.rockstarFrameCredit);
   if (view.visibility === 'ending') {
-    // An ending chapter opens by a tap in every mode, and only then says its name.
+    // An ending chapter opens by a tap in every mode, and only then says its name and shows its frame.
     return (
       <>
         <ScreenTitle text={strings.chapter(number)} />
         {chapterSwitch}
         {/* The key closes the spoiler again when the chapter switch leads to another ending chapter. */}
         <EndingSpoiler key={number} number={SOLE_SPOILER_NUMBER}>
-          <HintText>{view.chapter.title}</HintText>
+          {chapterPicture ? (
+            <ScreenHero picture={chapterPicture}>
+              <ScreenHeroText text={view.chapter.title} />
+            </ScreenHero>
+          ) : (
+            <HintText>{view.chapter.title}</HintText>
+          )}
           <ChapterBody view={view} bundle={bundle} />
         </EndingSpoiler>
       </>
@@ -92,7 +101,9 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
   }
   return (
     <>
-      <ScreenTitle text={view.chapter.title} />
+      <ScreenHero picture={chapterPicture}>
+        <ScreenTitle text={view.chapter.title} />
+      </ScreenHero>
       {chapterSwitch}
       <ChapterBody view={view} bundle={bundle} />
     </>

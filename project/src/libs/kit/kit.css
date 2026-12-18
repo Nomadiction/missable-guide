@@ -66,6 +66,11 @@ a {
   font: inherit;
   font-weight: 600;
   cursor: pointer;
+  transition: transform var(--motion-press) var(--motion-ease);
+}
+
+.kit-button:active {
+  transform: scale(var(--motion-press-scale));
 }
 
 .kit-button[data-variant='primary'] {
@@ -179,6 +184,7 @@ a {
   width: var(--icon-tile-size);
   height: var(--icon-tile-size);
   border-radius: var(--radius-tile);
+  background: var(--tone-fill, var(--color-tile-gray));
   color: var(--color-on-tile);
 }
 
@@ -188,32 +194,33 @@ a {
   stroke-width: var(--icon-tile-stroke);
 }
 
-.kit-icon-tile[data-tone='blue'] {
-  background: var(--color-tile-blue);
+/* One colour table for every plate and marker: a tone names its fill, the piece paints with it. */
+[data-tone='blue'] {
+  --tone-fill: var(--color-tile-blue);
 }
 
-.kit-icon-tile[data-tone='green'] {
-  background: var(--color-tile-green);
+[data-tone='green'] {
+  --tone-fill: var(--color-tile-green);
 }
 
-.kit-icon-tile[data-tone='violet'] {
-  background: var(--color-tile-violet);
+[data-tone='violet'] {
+  --tone-fill: var(--color-tile-violet);
 }
 
-.kit-icon-tile[data-tone='orange'] {
-  background: var(--color-tile-orange);
+[data-tone='orange'] {
+  --tone-fill: var(--color-tile-orange);
 }
 
-.kit-icon-tile[data-tone='red'] {
-  background: var(--color-tile-red);
+[data-tone='red'] {
+  --tone-fill: var(--color-tile-red);
 }
 
-.kit-icon-tile[data-tone='teal'] {
-  background: var(--color-tile-teal);
+[data-tone='teal'] {
+  --tone-fill: var(--color-tile-teal);
 }
 
-.kit-icon-tile[data-tone='gray'] {
-  background: var(--color-tile-gray);
+[data-tone='gray'] {
+  --tone-fill: var(--color-tile-gray);
 }
 
 /* The whole square is the target, while the icon inside stays the size of a line of text. */
@@ -250,6 +257,7 @@ a {
 }
 
 .kit-link-tile {
+  transition: transform var(--motion-press) var(--motion-ease);
   position: relative;
   display: flex;
   flex-direction: column;
@@ -262,6 +270,10 @@ a {
 }
 
 /* The solid base keeps the words readable while the picture loads or when it is not kept offline. */
+.kit-link-tile:active {
+  transform: scale(var(--motion-press-scale));
+}
+
 .kit-link-tile-pictured {
   background: var(--color-picture-base);
   color: var(--color-on-scrim);
@@ -414,6 +426,7 @@ a {
 .kit-disclosure-panel {
   margin-top: var(--space-tight);
   font-size: var(--font-size-small);
+  animation: kit-rise var(--motion-screen) var(--motion-ease);
 }
 
 /* Source lists sit close together, so each row keeps the minimum height of a target on its own. */
@@ -743,19 +756,49 @@ a {
   font: inherit;
 }
 
-.kit-credited-picture {
+.kit-screen-hero {
   margin: 0 0 var(--space-section);
+  padding: var(--space-section) var(--space-screen) var(--space-item);
+  border-radius: var(--radius-card);
+  background: linear-gradient(135deg, var(--color-hero-tint), var(--color-surface) 70%);
+}
+
+.kit-screen-hero .kit-screen-title {
+  margin: 0;
+  font-size: var(--font-size-hero);
+  line-height: var(--line-height-tight);
+}
+
+.kit-screen-hero[data-picture] {
+  display: grid;
+  gap: var(--space-tight);
+  padding: 0;
+  background: none;
 }
 
 /* The ratio holds the space before the file arrives and the solid base fills it, so the screen does not jump. */
-.kit-credited-picture-image {
-  display: block;
-  width: 100%;
-  height: auto;
+.kit-screen-hero-frame {
+  position: relative;
+  overflow: hidden;
   aspect-ratio: 16 / 9;
   border-radius: var(--radius-card);
   background: var(--color-picture-base);
+}
+
+.kit-screen-hero-image {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+}
+
+/* The lower edge darkens to the scrim under the title, so white words read on any frame. */
+.kit-screen-hero-title {
+  position: absolute;
+  inset: auto 0 0;
+  padding: var(--space-section) var(--space-screen) var(--space-item);
+  background: linear-gradient(to top, var(--color-scrim) 45%, transparent);
+  color: var(--color-on-scrim);
 }
 
 .kit-scheme {
@@ -781,4 +824,12 @@ a {
 
 .kit-scheme-picture [data-place] {
   cursor: pointer;
+}
+
+/* An opened panel rises into place as it fades in; a new screen does the same through riseIn. */
+@keyframes kit-rise {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-rise));
+  }
 }

@@ -93,6 +93,10 @@
   landmark_hint:
     ru: "Stockyard; только в Ultimate Edition."
     en: "Stockyard; Ultimate Edition only."
+  coord_source: gtadb-anchor
+  anchor: L1482
+  x: -378.6
+  y: 1839.6
 
 - id: shop-stock-305
   title:
@@ -109,6 +113,10 @@
   landmark_hint:
     ru: "Stockyard; только в Ultimate Edition, продаёт и маски."
     en: "Stockyard; Ultimate Edition only, also sells masks."
+  coord_source: gtadb-anchor
+  anchor: L1488
+  x: -343.3
+  y: 1770.6
 
 - id: shop-saras-salon
   title:
@@ -123,3 +131,7 @@
   landmark_hint:
     ru: "Hamlet; только в Ultimate Edition."
     en: "Hamlet; Ultimate Edition only."
+  coord_source: gtadb-anchor
+  anchor: L360
+  x: -2553.8
+  y: -3404.2

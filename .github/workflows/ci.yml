@@ -45,10 +45,18 @@ jobs:
       - run: python scripts/build_bundle.py
       - run: python scripts/style_lint.py
       - run: python -m unittest discover -s scripts/tests
+      # The script pins the gtadb commit and the levels, so its own hash names the cache and any change fetches anew.
+      - uses: actions/cache@v6
+        with:
+          path: build/tiles
+          key: gtadb-tiles-${{ hashFiles('scripts/fetch_map_tiles.py') }}
+      - run: python scripts/fetch_map_tiles.py
       - uses: actions/upload-artifact@v5
         with:
           name: bundle
-          path: build/bundle
+          path: |
+            build/bundle
+            build/tiles
           retention-days: 7
 
   app:
@@ -63,7 +71,7 @@ jobs:
       - uses: actions/download-artifact@v6
         with:
           name: bundle
-          path: build/bundle
+          path: build
       - uses: actions/setup-node@v6
         with:
           node-version: '24'

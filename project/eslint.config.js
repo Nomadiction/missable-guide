@@ -63,13 +63,17 @@ export default tseslint.config(
               message:
                 'The Telegram SDK is reached only through src/libs/telegram, so an SDK upgrade touches one folder.',
             },
+            {
+              group: ['leaflet', 'leaflet/*'],
+              message: 'Leaflet is reached only through src/libs/tileMap, so the map library stays in one lazy chunk.',
+            },
           ],
         },
       ],
     },
   },
   {
-    files: ['src/libs/telegram/**'],
+    files: ['src/libs/telegram/**', 'src/libs/tileMap/**'],
     rules: { 'no-restricted-imports': 'off' },
   },
   {

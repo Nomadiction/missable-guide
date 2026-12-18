@@ -1,5 +1,6 @@
 import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
+import { ScreenHero } from '../libs/kit/ScreenHero';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { ReferenceGroupList } from '../modules/reference/components/ReferenceGroupList';
@@ -9,7 +10,9 @@ export function ReferenceScreen() {
   const settings = useChosenSettings();
   return (
     <>
-      <ScreenTitle text={strings.referenceTitle} />
+      <ScreenHero>
+        <ScreenTitle text={strings.referenceTitle} />
+      </ScreenHero>
       <BundleView language={settings.language}>
         {({ data }) => <ReferenceGroupList groups={data.groups} topics={data.topics} />}
       </BundleView>

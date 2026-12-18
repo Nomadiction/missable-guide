@@ -1,8 +1,18 @@
-import { backButton, init, isTMA, miniApp, settingsButton, themeParams, viewport } from '@tma.js/sdk-react';
+import {
+  backButton,
+  init,
+  isTMA,
+  miniApp,
+  settingsButton,
+  swipeBehavior,
+  themeParams,
+  viewport,
+} from '@tma.js/sdk-react';
 
 import { ROUTES } from '../routing/constants/routes';
 import { resolveStartLink } from '../routing/resolveStartLink';
 import { readStartParam } from './readStartParam';
+import { tryTelegramCall } from './tryTelegramCall';
 
 // Hash addresses of the app start with "#/". Telegram puts its launch parameters in the hash instead.
 const ROUTE_HASH_PREFIX = '#/';
@@ -22,40 +32,34 @@ export function initTelegram(): boolean {
 
 // Once init() has worked the app is inside Telegram and keeps CloudStorage, whatever part fails after it: falling
 // back to localStorage there would hide the player's stored answers and split the marks between two stores.
+// A part that fails leaves browser defaults for that part only: design tokens cover a missing theme, in-app links a
+// missing back button, and the page shows without ready().
 function mountTelegram(): boolean {
   init();
-  tryPart(() => backButton.mount());
-  tryPart(() => {
+  tryTelegramCall(() => backButton.mount());
+  tryTelegramCall(() => {
     themeParams.mount();
     // Theme colours become --tg-theme-* variables, which the design tokens read with browser fallbacks.
     themeParams.bindCssVars();
   });
-  tryPart(() => settingsButton.mount());
-  tryPart(() => {
+  tryTelegramCall(() => settingsButton.mount());
+  tryTelegramCall(() => swipeBehavior.mount());
+  tryTelegramCall(() => {
     miniApp.mount();
     // Telegram's header and the page behind it take the page colour, so the client's bar and the app read as one.
     miniApp.setHeaderColor.ifAvailable('secondary_bg_color');
     miniApp.setBgColor.ifAvailable('secondary_bg_color');
     miniApp.setBottomBarColor.ifAvailable('bottom_bar_bg_color');
   });
-  tryPart(
+  tryTelegramCall(
     () =>
       void viewport
         .mount()
         .then(() => viewport.bindCssVars())
         .catch(() => undefined),
   );
-  tryPart(() => miniApp.ready());
+  tryTelegramCall(() => miniApp.ready());
   return true;
-}
-
-// A part of the client the SDK cannot mount leaves the app with browser defaults for that part only.
-function tryPart(mount: () => void): void {
-  try {
-    mount();
-  } catch {
-    // Design tokens cover a missing theme, in-app links a missing back button, and the page shows without ready().
-  }
 }
 
 // The hash router would read "#tgWebAppData=..." as an unknown path. The SDK has read the parameters by now and

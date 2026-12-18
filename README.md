@@ -40,6 +40,7 @@ pip install -r scripts/requirements.txt
 python scripts/validate_data.py
 python scripts/build_manual.py
 python scripts/build_bundle.py
+python scripts/fetch_map_tiles.py
 python -m unittest discover -s scripts/tests
 ```
 
@@ -65,7 +66,10 @@ contributors").
 Лицензия проекта не распространяется на картинки. Картинки групп тем в
 `project/src/modules/reference/assets/groups/` владелец сгенерировал сам. Кадры мест в
 `project/src/modules/map/assets/places/` официальные, со страницы Rockstar "Media & Artwork", они принадлежат Rockstar
-Games, и под каждым в приложении стоит "© Rockstar Games" (решение владельца от 2026-12-18).
+Games, и под каждым в приложении стоит "© Rockstar Games" (решение владельца от 2026-12-18). Так же устроены кадры глав
+в `project/src/modules/chapters/assets/frames/`. Тайлы карты в репозиторий не входят: CI качает их из
+rolux/gtadb.org, они под CC BY 4.0 с подписью "GTA VI Map Tiles (CC BY 4.0), map.gtadb.org", которая стоит под картой
+и на странице источников.
 
 ## Ошибка в факте
 

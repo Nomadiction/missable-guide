@@ -2,8 +2,9 @@ node_modules/
 dist/
 # The end-to-end build, made by npm run e2e.
 dist-e2e/
-# Copied from build/bundle/ before every dev run and build, see tools/copyBundle.mjs.
+# Copied from build/bundle/ and build/tiles/ before every dev run and build, see tools/copyBundle.mjs.
 public/bundle/
+public/tiles/
 e2e/test-results/
 e2e/report/
 e2e/screenshots/

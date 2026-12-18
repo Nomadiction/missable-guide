@@ -19,6 +19,7 @@
   anchor: L131
   x: -5.0
   y: -958.3
+
 - id: vehicle-firebug-la-cascara
   title:
     ru: Firebug Dominator у мотеля La Cascara
@@ -37,6 +38,7 @@
   anchor: L806
   x: -6866.5
   y: 3958.5
+
 - id: vehicle-caracara-june-warehouse
   title:
     ru: Caracara 4x4 у June Warehouse
@@ -51,6 +53,7 @@
   landmark_hint:
     ru: В огороженном дворе у June Warehouse в Port Gellhorn.
     en: In a fenced yard by June Warehouse in Port Gellhorn.
+
 - id: vehicle-kamacho-leonida-carrier
   title:
     ru: Kamacho Gunrunner на складе Leonida Carrier
@@ -66,6 +69,7 @@
   landmark_hint:
     ru: На складе Leonida Carrier Warehouse в Balsero.
     en: At the Leonida Carrier Warehouse in Balsero.
+
 - id: vehicle-tempesta-domestic-timbers
   title:
     ru: Tempesta в гараже Domestic Timbers
@@ -81,6 +85,7 @@
   landmark_hint:
     ru: В гараже Domestic Timbers в Balsero, с главы 4 после задания Рэнди Delivery Day.
     en: In the Domestic Timbers garage in Balsero, from Chapter 4 after Randy's job Delivery Day.
+
 - id: vehicle-growler-auntie
   title:
     ru: Growler Ванессы у Auntie's Place
@@ -100,6 +105,7 @@
   anchor: L4787
   x: -989.3
   y: 1405.1
+
 - id: vehicle-sultan-moses
   title:
     ru: Sultan у мастерской Мозеса
@@ -114,6 +120,7 @@
   landmark_hint:
     ru: Маленький гараж у мастерской Мозеса в Port Gellhorn, после всех его заказов.
     en: The small garage beside Moses' shop in Port Gellhorn, after all his requests.
+
 - id: vehicle-buggy-paradise-garage
   title:
     ru: Dominator Buggy в Paradise Garage
@@ -132,6 +139,7 @@
   anchor: L1495
   x: -3989.4
   y: -2997.3
+
 - id: vehicle-maverick-pegassi-roof
   title:
     ru: Maverick на крыше Pegassi Residences
@@ -147,6 +155,7 @@
   landmark_hint:
     ru: На крыше Pegassi Residences, после главной миссии главы 5; башня в источниках не названа.
     en: On the Pegassi Residences roof after the main Chapter 5 mission; sources do not name the tower.
+
 - id: vehicle-ganado-mcclane
   title:
     ru: Ganado Джейсона в гараже McClane
@@ -165,6 +174,7 @@
   anchor: L6113
   x: -2375.9
   y: -3397.7
+
 - id: vehicle-thrax-starfish
   title:
     ru: Thrax в особняке на Starfish Island
@@ -179,6 +189,7 @@
   landmark_hint:
     ru: В гараже особняка на Starfish Island; какого особняка, источники не уточняют.
     en: In a mansion garage on Starfish Island; sources do not say which mansion.
+
 - id: vehicle-penumbra-vespucci
   title:
     ru: Penumbra FF на вилле Vespucci Island
@@ -193,6 +204,7 @@
   landmark_hint:
     ru: В гараже виллы на Vespucci Island; какой виллы, источники не уточняют.
     en: In a villa garage on Vespucci Island; sources do not say which villa.
+
 - id: vehicle-dodo-sherwin
   title:
     ru: Dodo у Sherwin Boatworks
@@ -208,6 +220,11 @@
   landmark_hint:
     ru: У Sherwin Boatworks в Southwind, с главы 1.
     en: At Sherwin Boatworks in Southwind, from Chapter 1.
+  coord_source: gtadb-anchor
+  anchor: L1202
+  x: -6373.5
+  y: -6703.3
+
 - id: vehicle-maverick-sherwin
   title:
     ru: Maverick у Sherwin Boatworks
@@ -223,3 +240,7 @@
   landmark_hint:
     ru: У Sherwin Boatworks в Southwind, с главы 1.
     en: At Sherwin Boatworks in Southwind, from Chapter 1.
+  coord_source: gtadb-anchor
+  anchor: L1202
+  x: -6373.5
+  y: -6703.3

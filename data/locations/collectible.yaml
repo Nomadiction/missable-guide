@@ -19,6 +19,7 @@
   anchor: L266
   x: -2351.5
   y: -5530.0
+
 - id: meditation-smooth-sand
   title:
     ru: Медитация Smooth Sand
@@ -35,6 +36,7 @@
       камнями.
     en: Sandbar at the northern tip of Belpoint, west of Capri; the mat is ringed
       by stones.
+
 - id: meditation-swamp
   title:
     ru: Медитация Swamp
@@ -52,8 +54,9 @@
     en: Wooden dock by the large lookout tower in the middle of Buckskin Swamp.
   coord_source: gtadb-anchor
   anchor: L4094
-  x: -3845.4
-  y: 1432.1
+  x: -3830.6
+  y: 1423.1
+
 - id: meditation-worn-stone
   title:
     ru: Медитация Worn Stone
@@ -70,6 +73,11 @@
       Swamp.
     en: Camp Moonflower on the Emerald River bank, by a colourful van, north-west
       of Swamp.
+  coord_source: gtadb-anchor
+  anchor: L6601
+  x: -4115.0
+  y: 1876.6
+
 - id: meditation-red-rocks
   title:
     ru: Медитация Red Rocks
@@ -88,6 +96,7 @@
   anchor: L1341
   x: -4990.3
   y: 5126.7
+
 - id: meditation-water-wheel
   title:
     ru: Медитация Water Wheel
@@ -103,6 +112,7 @@
     ru: Развалины бумажной фабрики Lawton Co., тропа на север от заправки West Kalaga
       24/7.
     en: Lawton Co. paper mill ruins, trail north from the West Kalaga 24/7 gas station.
+
 - id: meditation-jutting-cliff
   title:
     ru: Медитация Jutting Cliff
@@ -122,6 +132,7 @@
   anchor: L3818
   x: -3162.1
   y: 6954.3
+
 - id: meditation-waterfall
   title:
     ru: Медитация Waterfall
@@ -138,8 +149,9 @@
     en: Rocky platform in the river by the waterfall, north-east end of Kalaga Reservoir.
   coord_source: gtadb-anchor
   anchor: L5222
-  x: -2297.2
-  y: 7621.3
+  x: -2300.2
+  y: 7626.3
+
 - id: meditation-seaside
   title:
     ru: Медитация Seaside
@@ -154,6 +166,7 @@
   landmark_hint:
     ru: Конец скалистого мыса на Vinewood Beach, восточнее Waning Sands.
     en: Tip of a rocky outcrop on Vinewood Beach, east of Waning Sands.
+
 - id: meditation-ascent
   title:
     ru: Медитация Ascent
@@ -171,6 +184,7 @@
       источники расходятся.
     en: Opens after every other spot; Mount Kalaga summit or the ponds nearby, sources
       differ.
+
 - id: kenton-site-noche
   title:
     ru: Крушение Nuestra Señora de la Noche
@@ -185,6 +199,7 @@
   landmark_hint:
     ru: У южной оконечности Key Lento, юго-восточнее; один гайд пишет восточнее. Лодка и акваланг.
     en: Off the southern tip of Key Lento, to the south-east; one guide says east. Boat and scuba gear.
+
 - id: kenton-site-etica-laxa
   title:
     ru: Крушение Ética Laxa
@@ -199,6 +214,7 @@
   landmark_hint:
     ru: Южнее Noche, у острова Abismo Key за дамбой Keylime Causeway.
     en: South of La Noche, off Abismo Key beyond the Keylime Causeway.
+
 - id: kenton-site-cinco-torres
   title:
     ru: Крушение Urca de Cinco Torres
@@ -213,6 +229,7 @@
   landmark_hint:
     ru: У юго-восточного берега Key Lento, среди зелёных островков, сразу восточнее островка-крючка.
     en: Off Key Lento's south-east coast among green islets, just east of the hook-shaped islet.
+
 - id: kenton-site-lujuriosa
   title:
     ru: Крушение Lujuriosa
@@ -227,6 +244,7 @@
   landmark_hint:
     ru: Те же островки у юго-востока Key Lento, юго-западнее островка-крючка.
     en: The same islets off south-east Key Lento, south-west of the hook-shaped islet.
+
 - id: kenton-site-santa-sierra
   title:
     ru: Крушение Urca de Santa Sierra
@@ -241,6 +259,7 @@
   landmark_hint:
     ru: Открытая вода восточнее Key Lento, дальше островков с Cinco Torres и Lujuriosa.
     en: Open water east of Key Lento, beyond the islets with Cinco Torres and Lujuriosa.
+
 - id: kenton-site-belpoint-strait
   title:
     ru: Место погружения Belpoint Strait
@@ -255,6 +274,7 @@
   landmark_hint:
     ru: Глубокий желоб у южной оконечности Belpoint, западнее Bobcat Bight; плыть от Capri.
     en: A deep trench off Belpoint's southern tip, west of Bobcat Bight; set out from Capri.
+
 - id: kenton-site-bobcat
   title:
     ru: Место погружения Bobcat
@@ -269,6 +289,7 @@
   landmark_hint:
     ru: Открытое море западнее Bobcat Key; лодку с аквалангом привести свою.
     en: Open sea west of Bobcat Key; bring your own boat with scuba gear.
+
 - id: peewees-billboard-mariana
   title:
     ru: Билборд Peewees в Mariana
@@ -283,6 +304,7 @@
   landmark_hint:
     ru: Между полосами US-82 на северном краю Grassrivers, у Richardson Hunting Supplies.
     en: In the US-82 median on the northern edge of Grassrivers, by Richardson Hunting Supplies.
+
 - id: peewees-billboard-vice-dale
   title:
     ru: Билборд Peewees в Balsero
@@ -298,6 +320,7 @@
   landmark_hint:
     ru: Южная сторона съезда с US-35 на US-10, северо-западнее Randy's Leonida Auto World.
     en: South side of the US-35 ramp onto US-10, north-west of Randy's Leonida Auto World.
+
 - id: peewees-billboard-leonard
   title:
     ru: Билборд Peewees у Lake Leonida
@@ -312,6 +335,7 @@
   landmark_hint:
     ru: Восточная обочина SR-27 у восточного берега Lake Leonida, у северо-западного угла Mount Hailes Club.
     en: East side of SR-27 by Lake Leonida's east shore, at the north-west corner of Mount Hailes Club.
+
 - id: peewees-billboard-lummox
   title:
     ru: Билборд Peewees у Grayson

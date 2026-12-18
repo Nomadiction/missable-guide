@@ -6,8 +6,8 @@
   y: -5530.0
 - id: L4094
   name: Buckskin Swamp
-  x: -3845.4
-  y: 1432.1
+  x: -3830.6
+  y: 1423.1
 - id: L1341
   name: Manifest Canyon, Kelly County
   x: -4990.3
@@ -18,8 +18,8 @@
   y: 6954.3
 - id: L5222
   name: Waterfall, Lummox County
-  x: -2297.2
-  y: 7621.3
+  x: -2300.2
+  y: 7626.3
 - id: L131
   name: Pegassi Residences East Tower, Tequesta Retreat, Vice City
   x: -5.0
@@ -40,3 +40,83 @@
   name: McClane Garage, Hamlet
   x: -2375.9
   y: -3397.7
+- id: L196
+  name: Fleeca Field, Rockridge, Vice City
+  x: -1611.6
+  y: 1047.4
+- id: L2760
+  name: Vice City Hospital, Rockridge, Vice City
+  x: -1052.9
+  y: 912.1
+- id: L172
+  name: Jack of Hearts, Mirimar Dr, Crosstown, Vice City
+  x: -684.3
+  y: 1200.1
+- id: L3211
+  name: Sinfrontera National Bank, South Vice Ave, Tequesta, Vice City
+  x: -963.4
+  y: -1244.7
+- id: L1268
+  name: 7th Avenue Garage, 7th Ave, Salton, Vice City
+  x: -1405.9
+  y: -682.8
+- id: L5922
+  name: "Store n' Bolt, Ambrosia"
+  x: -2923.0
+  y: 4213.2
+- id: L5921
+  name: Wyatt Motors, Ambrosia
+  x: -2682.3
+  y: 4024.6
+- id: L5918
+  name: Atlantic Court Garage, Atlantic Ct, Ocean Beach, Vice Beach
+  x: 1821.7
+  y: 1021.2
+- id: L5917
+  name: Thompson Court Garage, Thompson Ct, Ocean Beach, Vice Beach
+  x: 1659.5
+  y: 442.9
+- id: L5916
+  name: NE 15th Street Garage, NE 15th St, Stockyard, Vice City
+  x: -344.1
+  y: 1712.8
+- id: L5919
+  name: Shore Court Garage, Shore Ct, Ocean Beach, Vice Beach
+  x: 1945.3
+  y: 859.2
+- id: L807
+  name: Port Gellhorn Station Garage, Port Gellhorn
+  x: -6630.4
+  y: 3664.3
+- id: L4610
+  name: Del Rio Boulevard Garage, Del Rio Blvd, La Perle, Vice City
+  x: -977.7
+  y: 1372.9
+- id: L1482
+  name: Electric Fang Tattoo, Stockyard, Vice City
+  x: -378.6
+  y: 1839.6
+- id: L1488
+  name: Stock 305, Stockyard, Vice City
+  x: -343.3
+  y: 1770.6
+- id: L360
+  name: "Sara's Unisex Salon, Cicada Ave, Hamlet"
+  x: -2553.8
+  y: -3404.2
+- id: L1202
+  name: Sherwin Boatworks, Southwind
+  x: -6373.5
+  y: -6703.3
+- id: L4079
+  name: Mitchel Auto Center, Kelly County
+  x: -5441.8
+  y: 3594.7
+- id: L3307
+  name: Bargain World Thrift Store, Port Gellhorn
+  x: -6366.3
+  y: 2774.0
+- id: L6601
+  name: Camp Moonflower, Emerald Springs
+  x: -4115.0
+  y: 1876.6

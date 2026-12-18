@@ -9,6 +9,7 @@ import { HintText } from '../libs/kit/HintText';
 import { PairRow } from '../libs/kit/PairRow';
 import { RowList } from '../libs/kit/RowList';
 import { LinkRow } from '../libs/kit/LinkRow';
+import { ScreenHero } from '../libs/kit/ScreenHero';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
 import { ScreenSkeleton } from '../libs/kit/ScreenSkeleton';
@@ -26,7 +27,9 @@ export function ProgressScreen() {
   const settings = useChosenSettings();
   return (
     <>
-      <ScreenTitle text={strings.progressTitle} />
+      <ScreenHero>
+        <ScreenTitle text={strings.progressTitle} />
+      </ScreenHero>
       <HintText>{strings.progressHint}</HintText>
       <BundleView language={settings.language}>
         {({ data, manifest }) => <ProgressContent data={data} manifest={manifest} />}

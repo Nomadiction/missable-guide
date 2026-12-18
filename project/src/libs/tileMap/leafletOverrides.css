@@ -1,0 +1,45 @@
+/* Imported right after leaflet.css in the same chunk, so these rules come later and win at equal specificity. */
+.tile-map-canvas {
+  position: absolute;
+  inset: 0;
+  background: var(--color-map-sea);
+  font: inherit;
+}
+
+.tile-map-marker {
+  border: 0;
+  background: none;
+}
+
+.tile-map-dot {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  border: var(--border-marker) solid var(--color-on-tile);
+  border-radius: 50%;
+  background: var(--tone-fill, var(--color-tile-gray));
+  box-shadow: var(--shadow-marker);
+}
+
+/* The picked point grows, and only by transform, so the press costs no layout. */
+.tile-map-dot[data-picked] {
+  transform: scale(1.35);
+}
+
+.tile-map .leaflet-control-zoom {
+  border: 0;
+  border-radius: var(--radius-control);
+  overflow: hidden;
+  box-shadow: var(--shadow-marker);
+}
+
+.tile-map .leaflet-control-zoom a {
+  width: var(--target-control);
+  height: var(--target-control);
+  line-height: var(--target-control);
+  font-size: var(--font-size-title);
+  color: var(--color-text);
+  background: var(--color-surface);
+  border-bottom-color: var(--color-separator);
+}

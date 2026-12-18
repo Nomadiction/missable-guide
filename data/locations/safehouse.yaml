@@ -17,6 +17,11 @@
     en: "The house in the Leonida Keys with a fishing dock, given by Brian."
   available_from: chapter-1
   available_until: chapter-1
+  coord_source: gtadb-anchor
+  anchor: L266
+  x: -2351.5
+  y: -5530.0
+
 - id: safehouse-starlet-motel
   title:
     ru: "Номер в мотеле Starlet"
@@ -32,6 +37,7 @@
     en: "The Starlet Motel in Port Gellhorn; the room is left for good in the mission Checking Out."
   available_from: chapter-2
   available_until: chapter-2
+
 - id: safehouse-bayside-apartments
   title:
     ru: "Квартира 201 в Bayside Apartments"
@@ -50,6 +56,7 @@
     en: "Bayside Apartments in the north of Vice City, apartment 201; it is left in the first Chapter 4 mission."
   available_from: chapter-3
   available_until: chapter-3
+
 - id: safehouse-y-hotel
   title:
     ru: "Номер 701 в Y Hotel"
@@ -66,6 +73,7 @@
     en: "The seventh floor of the Y Hotel; sources disagree on which neighbourhood the hotel is in."
   available_from: chapter-4
   available_until: chapter-4
+
 - id: safehouse-pegassi-penthouse
   title:
     ru: "Пентхаус Джорджо"

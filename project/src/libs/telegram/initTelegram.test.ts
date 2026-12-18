@@ -1,4 +1,12 @@
-import { backButton, init, isTMA, miniApp, retrieveLaunchParams, settingsButton } from '@tma.js/sdk-react';
+import {
+  backButton,
+  init,
+  isTMA,
+  miniApp,
+  retrieveLaunchParams,
+  settingsButton,
+  swipeBehavior,
+} from '@tma.js/sdk-react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { initTelegram } from './initTelegram';
@@ -9,6 +17,7 @@ vi.mock('@tma.js/sdk-react', () => ({
   retrieveLaunchParams: vi.fn(() => ({})),
   backButton: { mount: vi.fn() },
   settingsButton: { mount: vi.fn() },
+  swipeBehavior: { mount: vi.fn() },
   themeParams: { mount: vi.fn(), bindCssVars: vi.fn() },
   miniApp: {
     mount: vi.fn(),
@@ -58,6 +67,7 @@ describe('initTelegram', () => {
     expect(miniApp.setBgColor.ifAvailable).toHaveBeenCalledWith('secondary_bg_color');
     expect(miniApp.setBottomBarColor.ifAvailable).toHaveBeenCalledWith('bottom_bar_bg_color');
     expect(settingsButton.mount).toHaveBeenCalled();
+    expect(swipeBehavior.mount).toHaveBeenCalled();
   });
 
   it('opens the screen a startapp link asks for', () => {

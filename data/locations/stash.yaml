@@ -14,3 +14,7 @@
   landmark_hint:
     ru: "Сгоревший дом Джейсона в Key Lento, ящик под полом, ровно $5 000."
     en: "Jason's burnt house in Key Lento, a box under the floor, exactly $5,000."
+  coord_source: gtadb-anchor
+  anchor: L266
+  x: -2351.5
+  y: -5530.0

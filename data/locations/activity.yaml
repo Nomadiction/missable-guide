@@ -16,6 +16,7 @@
   landmark_hint:
     ru: "Balsero; шесть заданий, пропуск $5 у служащего."
     en: "Balsero; six challenges, a $5 waiver from the attendant."
+
 - id: activity-rodgers-ranch-range
   title:
     ru: "Тир Rodgers Ranch & Shooting Range"
@@ -32,6 +33,7 @@
     ru: "У Port Gellhorn; шесть заданий, открывается по сюжету главы 2."
     en: "Near Port Gellhorn; six challenges, opens with the Chapter 2 story."
   available_from: chapter-2
+
 - id: activity-bargain-world-arcade
   title:
     ru: "Автомат Bang For Your Buck у Bargain World"
@@ -46,6 +48,10 @@
   landmark_hint:
     ru: "У магазина Bargain World в Port Gellhorn; быстрее всего для трофея Stick Fiddler."
     en: "Outside Bargain World in Port Gellhorn; the quickest route to the Stick Fiddler trophy."
+  coord_source: gtadb-anchor
+  anchor: L3307
+  x: -6366.3
+  y: 2774.0
 
 - id: activity-circles-of-hell
   title:
