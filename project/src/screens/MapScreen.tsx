@@ -6,6 +6,7 @@ import { readSchemeFile } from '../libs/bundle/readSchemeFile';
 import { useStrings } from '../libs/i18n/useStrings';
 import { Button } from '../libs/kit/Button';
 import { CheckboxField } from '../libs/kit/CheckboxField';
+import { CreditedPicture } from '../libs/kit/CreditedPicture';
 import { ChoiceGroup } from '../libs/kit/ChoiceGroup';
 import { HintText } from '../libs/kit/HintText';
 import { Notice } from '../libs/kit/Notice';
@@ -20,6 +21,7 @@ import { MapScheme } from '../modules/map/components/MapScheme';
 import { PlaceList } from '../modules/map/components/PlaceList';
 import { ALL_LAYERS } from '../modules/map/constants/mapLayers';
 import { STATE_PLACE } from '../modules/map/constants/mapPlaces';
+import { PLACE_ART } from '../modules/map/constants/placeArt';
 import { findShownCollection } from '../modules/map/helpers/findShownCollection';
 import { findLocationPlace } from '../modules/map/helpers/findLocationPlace';
 import { selectMapPoints } from '../modules/map/helpers/selectMapPoints';
@@ -64,6 +66,7 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
   const children = data.regions.filter((region) => region.parent === place?.id);
   const here = points.filter((location) => findLocationPlace(location) === placeId);
   const schemeFile = readSchemeFile(manifest, settings.language, placeId);
+  const placeArt = PLACE_ART[placeId];
   const showAllPoints = () => {
     setSearchParam(SEARCH_PARAMS.collection, null);
     // The pressed button goes with its notice, so focus moves to the places it widened instead of the page.
@@ -72,6 +75,7 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
   return (
     <>
       <ScreenTitle text={place ? place.title : strings.mapTitle} />
+      {placeArt && <CreditedPicture imageUrl={placeArt} credit={strings.rockstarFrameCredit} />}
       <ChoiceGroup
         legend={strings.mapLayerLegend}
         choices={[ALL_LAYERS, ...layers].map((value) => ({

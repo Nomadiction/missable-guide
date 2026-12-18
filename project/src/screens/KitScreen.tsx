@@ -7,6 +7,7 @@ import { Card } from '../libs/kit/Card';
 import { CountField } from '../libs/kit/CountField';
 import { CardList } from '../libs/kit/CardList';
 import { CheckboxField } from '../libs/kit/CheckboxField';
+import { CreditedPicture } from '../libs/kit/CreditedPicture';
 import { ChoiceGroup } from '../libs/kit/ChoiceGroup';
 import { Disclosure } from '../libs/kit/Disclosure';
 import { ErrorState } from '../libs/kit/ErrorState';
@@ -142,6 +143,12 @@ export function KitScreen() {
           />
           <LinkTile to={buildPath('kit')} title="Topic" meta={strings.topicCount(1)} />
         </TileGrid>
+      </Section>
+      <Section title="Credited picture">
+        <HintText>
+          A decorative picture over a screen with its owner named under it, as an official frame needs.
+        </HintText>
+        <CreditedPicture imageUrl={SAMPLE_PICTURE} credit={strings.rockstarFrameCredit} />
       </Section>
       <Section title="External link">
         <HintText>

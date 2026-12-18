@@ -1,10 +1,14 @@
-import { fireEvent, screen, within } from '@testing-library/react';
+import { act, fireEvent, screen, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
+import { FakeResizeObserver } from '../test/FakeResizeObserver';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
 import { MAP_STATE_FILE, MAP_STATE_FILE_EN } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { renderAppAt } from '../test/renderAppAt';
+
+// The test bundle has its own places, so one of them gets a frame here instead of the real files.
+vi.mock('../modules/map/constants/placeArt', () => ({ PLACE_ART: { harbor: '/harbor.webp' } }));
 
 const readRows = (name: string) =>
   within(screen.getByRole('list', { name }))
@@ -34,15 +38,21 @@ describe('map', () => {
   });
 
   it('says the scheme scrolls sideways only while it is wider than the screen', async () => {
-    const width = (name: 'scrollWidth' | 'clientWidth', value: number) =>
-      vi.spyOn(HTMLElement.prototype, name, 'get').mockReturnValue(value);
-    width('scrollWidth', 600);
-    const client = width('clientWidth', 375);
     renderAppAt('/map', CHAPTER_TWO);
-    expect(await screen.findByText(/Схема шире экрана, её можно листать вбок\.$/)).toBeInTheDocument();
-    client.mockReturnValue(600);
-    fireEvent(window, new Event('resize'));
-    expect(await screen.findByText(/Схема своя и условная/)).not.toHaveTextContent('шире экрана');
+    const caption = await screen.findByText(/Схема своя и условная/);
+    act(() => FakeResizeObserver.resizeAll(150));
+    expect(caption).toHaveTextContent(/Схема шире экрана, её можно листать вбок\.$/);
+    // The test scheme is 200 units wide, so a box of exactly that width shows it whole.
+    act(() => FakeResizeObserver.resizeAll(200));
+    expect(caption).not.toHaveTextContent('шире экрана');
+  });
+
+  it('stops watching the width of the scheme once the map closes', async () => {
+    const { router } = renderAppAt('/map', CHAPTER_TWO);
+    await screen.findByText(/Схема своя и условная/);
+    expect(FakeResizeObserver.countWatching()).toBe(1);
+    await act(() => router.navigate('/settings'));
+    expect(FakeResizeObserver.countWatching()).toBe(0);
   });
 
   it('opens a place by a tap on its plate', async () => {
@@ -55,6 +65,15 @@ describe('map', () => {
     fireEvent.click(plate);
     expect(await screen.findByRole('heading', { level: 1, name: 'East County' })).toBeInTheDocument();
     expect(router.state.location.pathname).toBe('/map/east');
+  });
+
+  it('shows the official frame of a place with its credit and no frame where the place has none', async () => {
+    const { router } = renderAppAt('/map/harbor');
+    const credit = await screen.findByText('Официальный кадр, © Rockstar Games.');
+    expect(credit.closest('figure')?.querySelector('img')).toHaveAttribute('src', '/harbor.webp');
+    await router.navigate('/map/old-town');
+    expect(await screen.findByRole('heading', { level: 1, name: 'Old Town' })).toBeInTheDocument();
+    expect(screen.queryByText('Официальный кадр, © Rockstar Games.')).not.toBeInTheDocument();
   });
 
   it('lists the points of a place with their marks and keeps a later point closed', async () => {

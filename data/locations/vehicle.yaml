@@ -126,8 +126,8 @@
   vehicle: wyman-dominator-buggy
   region: grassrivers
   landmark_hint:
-    ru: Paradise Garage; гайды пишут Grassrivers, gtadb подписывает место Watson Bay.
-    en: Paradise Garage; guides say Grassrivers, gtadb labels the spot Watson Bay.
+    ru: Paradise Garage на северо-восточной окраине Watson Bay, у Grassrivers.
+    en: Paradise Garage on the north-eastern edge of Watson Bay, near Grassrivers.
   coord_source: gtadb-anchor
   anchor: L1495
   x: -3989.4

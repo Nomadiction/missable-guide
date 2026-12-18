@@ -60,6 +60,28 @@ SVG собирает `scripts/map_scheme_svg.py` при сборке бандл�
 открывает его карточку по тапу. В рисунок попадают только показанные места, тот же набор ячеек, что в `map_layout`.
 Сделано 2026-12-11, план в `memory/map-svg-plan.md`.
 
+## Кадры мест
+
+Под заголовком экрана места стоит официальный кадр Rockstar с подписью "Официальный кадр, © Rockstar Games.", если в
+`project/src/modules/map/assets/places/` лежит файл `<id места>.webp`. С 2026-12-18 их шесть: Vice City, Leonida Keys,
+Grassrivers, Port Gellhorn, Ambrosia и Mount Kalaga, по первому кадру каждого места со страницы "Media & Artwork".
+Кадр обрезан до 16:9 и сжат в WebP шириной 720 точек, 20 до 46 КБ на файл. Картинка декоративная, без
+альтернативного текста: название места уже стоит в заголовке. Место без файла показывается без кадра, так что новое
+место не требует правки кода, а убрать кадр можно удалением файла.
+
+Откуда каждый файл. Все скачаны 2026-12-18 с разрешения владельца со страницы
+`https://www.rockstargames.com/VI/media/screenshots` в ширине 1280 точек (параметр `imwidth=1280` у адреса картинки),
+потом обрезаны по центру до 16:9 и сжаты, на кадре ничего не дорисовано.
+
+| Файл | Название на странице | Исходная картинка |
+| --- | --- | --- |
+| `vice-city.webp` | Vice City 01 | `https://www.rockstargames.com/VI/_next/static/media/Vice_City_01.135x56yoeu.6t.jpg` |
+| `leonida-keys.webp` | Leonida Keys 01 | `https://www.rockstargames.com/VI/_next/static/media/Leonida_Keys_01.0zgz7tveur6y8.jpg` |
+| `grassrivers.webp` | Grassrivers 01 | `https://www.rockstargames.com/VI/_next/static/media/Grassrivers_01.1096rw4lbjur_.jpg` |
+| `port-gellhorn.webp` | Port Gellhorn 01 | `https://www.rockstargames.com/VI/_next/static/media/Port_Gellhorn_01.0fmisvza-5-cq.jpg` |
+| `ambrosia.webp` | Ambrosia 01 | `https://www.rockstargames.com/VI/_next/static/media/Ambrosia_01.0rqphs0gazkm..jpg` |
+| `mount-kalaga.webp` | Mount Kalaga National Park 01 | `https://www.rockstargames.com/VI/_next/static/media/Mount_Kalaga_National_Park_01.0v5fl0f83hjv_.jpg` |
+
 ## Фильтры
 
 1. Слой (`Location.layer`): сейчас заполнены два, коллекции и машины. Остальные (тайники, гаражи, магазины,

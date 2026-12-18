@@ -41,3 +41,6 @@ Sources disagree, so every variant is shown.
 
 - Variant 1: From Chapter 3 a Sahara courier by a wrecked truck may ask you to deliver three packages, for $438 via BuckMe, a Focus boost and a positive profile mark. Sources: [Game Rant, Sahara Driver Guide In GTA 6](https://gamerant.com/gta-6-sahara-delivery-driver-random-encounter-package-location/).
 - Variant 2: The Sahara courier pays $700 via BuckMe, and a Sahara Mirage Cap arrives later. Sources: [VGC, GTA 6 Full Sahara Driver secret mission walkthrough](https://videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough), [The Click, GTA 6 Sahara Driver](https://www.theclick.gg/gta-6-sahara-driver/).
+
+- Variant 1: Helping a stranger counts as positive even when the help is a crime, such as helping steal a car. Sources: [VICE, How to Lower Criminal Profile](https://www.vice.com/en/article/gta-6-how-to-lower-criminal-profile/).
+- Variant 2: Assisting criminals in random events pushes your profile toward Hardened, the negative side. Sources: [gta.wiki, Criminal Profile](https://gta.wiki/w/Criminal_Profile).

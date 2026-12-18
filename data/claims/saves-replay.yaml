@@ -48,17 +48,19 @@ claims:
 
   - id: save-autosave-purchases
     statement:
-      ru: "Автосохранение, судя по наблюдениям редакции, срабатывает и после дорогих покупок."
-      en: "Based on the editors' play, the autosave also fires after expensive purchases."
-    status: unverified
-    confidence: low
+      ru: "Автосохранение срабатывает и после крупных покупок в магазинах и заведениях."
+      en: "The autosave also fires after major purchases at stores and businesses."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: engadget-autosave
         note: "После дорогих покупок"
+      - source: gamerant-autosave
+        note: "Крупная покупка в магазине или заведении запускает автосохранение"
 
   - id: save-autosave-icon
     statement:

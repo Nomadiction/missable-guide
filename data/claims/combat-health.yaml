@@ -311,15 +311,22 @@ claims:
     statement:
       ru: "Разбитый жилет меняют на запасной из колеса, если жилетов два и больше."
       en: "A broken vest is swapped for a spare from the wheel when you own two or more."
-    status: unverified
+    status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: beebom-body-armor
-        note: "Первый источник"
+        note: "При двух и больше жилетах разбитый меняется прямо из колеса, о багажнике ничего"
+    variants:
+      - statement:
+          ru: "Если жилет разбит, запасной берут из багажника своей машины, там помещается до трёх жилетов."
+          en: "When the vest breaks, a spare is taken from your vehicle's trunk, which holds up to three vests."
+        sources:
+          - source: thegamer-body-armor
+            note: "Запасной жилет берут из багажника, там до трёх; о запасном при себе ничего"
 
   - id: melee-stamina
     statement:

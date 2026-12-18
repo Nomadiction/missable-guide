@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState, type MouseEvent } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type MouseEvent } from 'react';
 
 export interface SchemeFigureProps {
   // SVG markup from our own bundle, drawn in currentColor so it follows the theme.
@@ -25,15 +25,21 @@ export function SchemeFigure({ markup, caption, widerHint, onPick }: SchemeFigur
       svg.setAttribute('height', String(box.height));
     }
   }, [markup]);
-  useLayoutEffect(() => {
+  // An observer reads the box width after the browser's layout, so opening the map forces no extra layout.
+  useEffect(() => {
     const picture = pictureRef.current;
-    if (!picture) {
+    const schemeWidth = picture?.querySelector('svg')?.viewBox.baseVal.width ?? 0;
+    if (!picture || schemeWidth <= 0) {
+      setIsWider(false);
       return undefined;
     }
-    const measure = () => setIsWider(picture.scrollWidth > picture.clientWidth);
-    measure();
-    window.addEventListener('resize', measure);
-    return () => window.removeEventListener('resize', measure);
+    const observer = new ResizeObserver(([entry]) => {
+      if (entry) {
+        setIsWider(schemeWidth > entry.contentRect.width);
+      }
+    });
+    observer.observe(picture);
+    return () => observer.disconnect();
   }, [markup]);
   const pick = (event: MouseEvent<HTMLDivElement>) => {
     const plate = (event.target as Element).closest('[data-place]');

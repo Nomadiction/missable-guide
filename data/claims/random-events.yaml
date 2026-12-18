@@ -318,15 +318,22 @@ claims:
     statement:
       ru: "Помощь прохожему идёт в плюс к профилю, даже когда сама помощь преступна, например помочь угнать машину."
       en: "Helping a stranger counts as positive even when the help is a crime, such as helping steal a car."
-    status: unverified
+    status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: vice-profile
-        note: "Плюс за помощь с угоном"
+        note: "Люсия помогла угнать машину и получила плюс к профилю"
+    variants:
+      - statement:
+          ru: "Помощь преступникам в случайных событиях сдвигает профиль в сторону Hardened, то есть в минус."
+          en: "Assisting criminals in random events pushes your profile toward Hardened, the negative side."
+        sources:
+          - source: gtawiki-criminal-profile
+            note: "Помощь преступникам в их делах числится среди действий Hardened"
 
   - id: re-hunter-laird
     statement:

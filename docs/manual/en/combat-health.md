@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 1.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-11.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -55,6 +55,9 @@ Sources disagree, so every variant is shown.
 
 - Variant 1: The vest price depends on design and colour, from $250. Sources: [Beebom, GTA 6 Body Armor](https://beebom.com/gta-6-body-armor/).
 - Variant 2: Every style costs the same. Sources: [Insider Gaming, How to equip armor in GTA 6](https://insider-gaming.com/armor-equip-gta-6/).
+
+- Variant 1: A broken vest is swapped for a spare from the wheel when you own two or more. Sources: [Beebom, GTA 6 Body Armor](https://beebom.com/gta-6-body-armor/).
+- Variant 2: When the vest breaks, a spare is taken from your vehicle's trunk, which holds up to three vests. Sources: [TheGamer, How To Equip Body Armor In GTA 6](https://www.thegamer.com/grand-theft-auto-6-equip-body-armor-location-buy-unequip-bulletproof-vest-gta-guide/).
 
 - Variant 1: Circles of Hell is available from midnight to 4 AM game time. Sources: [VGC, GTA 6 Hell Mission Guide](https://www.videogameschronicle.com/guide/gta-6-hell-mission-guide-how-to-get-a-permanent-health-boost/), [Game Rant, GTA 6 permanent stat upgrades](https://gamerant.com/gta-6-all-permanent-stat-upgrades-health-stamina-focus-boosts-grand-theft-auto-6/).
 - Variant 2: From 10 PM to 4 AM. Sources: [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/).

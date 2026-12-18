@@ -2,7 +2,7 @@
 
 Страница собрана скриптом из `data/`. Руками не править: правка делается в данных.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Схема Default
 
@@ -67,16 +67,16 @@
 | Сильный удар | удерживать □ |
 | Блок | удерживать ✕ |
 | Контрудар или уклон перед ударом | ✕ |
-| Захват противника (спорно) | удерживать R2 |
+| Захват противника | удерживать R2 |
 
-Источники: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [Gaming Bible, 19 Helpful Hidden Controller Inputs](https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Xbox Play, GTA 6 all combat moves, wrestling combos, controls](https://xboxplay.games/gta-6/gta-6-all-combat-moves-wrestling-combos-controls-77854).
+Источники: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [Gaming Bible, 19 Helpful Hidden Controller Inputs](https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Xbox Play, GTA 6 all combat moves, wrestling combos, controls](https://xboxplay.games/gta-6/gta-6-all-combat-moves-wrestling-combos-controls-77854), [GTA BOOM, GTA 6 Fighting Moves Guide](https://www.gtaboom.com/gta-6-fighting-moves-guide-4e50).
 
 ### Машины, мотоциклы и лодки
 
 | Действие | Кнопки |
 | --- | --- |
 | Руль | левый стик |
-| Крикнуть на водителя (спорно) | R3 |
+| Крикнуть на водителя | R3 |
 | Выйти, не глуша мотор | дважды △ |
 | Газ | R2 |
 | Тормоз и задний ход | L2 |
@@ -164,5 +164,3 @@
 | Пригнуться | удерживать □ |
 
 Источники: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [Output Lag, GTA 6 Controls](https://outputlag.com/guides/gta-6-controls/).
-
-Пометка "(спорно)" значит, что запись опирается на спорный факт: оба варианта есть на странице темы.

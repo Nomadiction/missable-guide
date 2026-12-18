@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 3.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-11.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -22,6 +22,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-11.
 - Abe's second fee of $150,000 is paid through BuckMe from checking, and Protective Custody stays locked without it. Sources: [VICE, GTA 6 Chapter 5 Mission List](https://www.vice.com/en/article/gta-6-chapter-5-mission-list/), [PowerPyx, Pay Abe's Fee Walkthrough](https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/), [GTA BOOM, Pay Abe's Fee Walkthrough](https://www.gtaboom.com/gta-6-pay-abes-fee-walkthrough-1145). Confidence: medium.
 - At the start of Chapter 5 the checking account is frozen. Sources: [VGC, Starting From Zero Walkthrough](https://www.videogameschronicle.com/guide/gta-6-starting-from-zero-walkthrough/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/). Confidence: medium.
 - After Operation Savage Glory Giorgio pays $50,000 through BuckMe. Sources: [PowerPyx, Operation Savage Glory Walkthrough](https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/), [GTA BOOM, Operation Savage Glory Walkthrough](https://gtaboom.com/gta-6-operation-savage-glory-walkthrough-5aab), [gta.wiki, Operation Savage Glory](https://gta.wiki/w/Operation_Savage_Glory). Confidence: medium.
+- After Operation Savage Glory the checking account unfreezes. Sources: [GTA BOOM, Operation Savage Glory Walkthrough](https://gtaboom.com/gta-6-operation-savage-glory-walkthrough-5aab), [AllThings.How, GTA 6 Operation Savage Glory walkthrough](https://allthings.how/gta-6-operation-savage-glory-walkthrough/), [PowerPyx, Operation Savage Glory Walkthrough](https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/). Confidence: low.
 - Family Savings money cannot be withdrawn: it is never spent or lost there. Sources: [Beebom, GTA 6 Best Ending](https://beebom.com/gta-6-best-ending/), [Player.One, Family Savings Guide](https://www.player.one/gta-6-family-savings-guide-explains-whether-depositing-2-million-buckme-worth-it-164727), [KeenGamer, BuckMe Guide](https://www.keengamer.com/articles/guides/gta-6-buckme-guide-all-tiers-and-how-to-raise-your-limit/). Confidence: medium.
 - Cash first goes into Checking at an ATM, then the BuckMe app's Buck Yourself button moves it into Family Savings, where it cannot be withdrawn. Sources: [Beebom, GTA 6 Best Ending](https://beebom.com/gta-6-best-ending/), [KeenGamer, BuckMe Guide](https://www.keengamer.com/articles/guides/gta-6-buckme-guide-all-tiers-and-how-to-raise-your-limit/), [Player.One, Family Savings Guide](https://www.player.one/gta-6-family-savings-guide-explains-whether-depositing-2-million-buckme-worth-it-164727), [meowdb, BuckMe](https://meowdb.com/gta6/buckme). Confidence: medium.
 - Operation Savage Glory unlocks the Pegassi Residences safehouse, Giorgio's penthouse. Sources: [Beebom, GTA 6 Safehouse Locations](https://beebom.com/gta-6-safehouse-locations/), [PowerPyx, Operation Savage Glory Walkthrough](https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/), [GTA BOOM, Operation Savage Glory Walkthrough](https://gtaboom.com/gta-6-operation-savage-glory-walkthrough-5aab). Confidence: medium.

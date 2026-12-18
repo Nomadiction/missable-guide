@@ -437,17 +437,19 @@ claims:
 
   - id: ch5-honest-abe-savings
     statement:
-      ru: "В Honest Abe Эйб велит перевести как можно больше денег в Family Savings: деньги на текущем счёте пропадут, а сбережения он вернёт через пару лет."
-      en: "In Honest Abe, Abe says to move as much money as possible into Family Savings: checking will be lost, and he will release the savings after a couple of years."
-    status: unverified
-    confidence: low
+      ru: "В Honest Abe стоит перевести как можно больше денег в Family Savings: деньги вне сбережений к финалу можно потерять."
+      en: "In Honest Abe, move as much money as you can into Family Savings: money outside the savings can be lost by the finale."
+    status: verified
+    confidence: medium
     spoiler: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
+      - source: vice-ch5-missions
+        note: "Советует перевести свободные деньги в Family Savings, наличные к началу финала можно потерять"
       - source: gtawiki-honest-abe
-        note: "Текущий пропадёт"
+        note: "Эйб велит перевести как можно больше в Family Savings, текущий счёт пропадёт"
       - source: allthings-honest-abe
         note: "То же"
 

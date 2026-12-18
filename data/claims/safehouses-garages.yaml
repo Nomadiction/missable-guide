@@ -737,7 +737,7 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: keengamer-impound
         note: "Три доставки и одна стоянка"
@@ -745,11 +745,11 @@ claims:
         note: "Три доставки и одна со штрафстоянки"
     variants:
       - statement:
-          ru: "Premium даёт три доставки в день, а возвращение со штрафстоянки тратит все оставшиеся."
-          en: "Premium gives three deliveries a day, and an impound retrieval uses up all that remain."
+          ru: "Возврат со штрафстоянки Premium не покрывает, за него берут доплату."
+          en: "Premium does not cover impound retrieval, it costs extra."
         sources:
-          - source: meowdb-garages
-            note: "Три кредита"
+          - source: gamerant-spend-money
+            note: "Три кредита в день (пять с GTA+) на доставки и ремонт, возврат со штрафстоянки за отдельную плату"
 
   - id: registered-car-recover
     statement:

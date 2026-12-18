@@ -32,17 +32,17 @@ claims:
 
   - id: controls-screens-count
     statement:
-      ru: "Раскладка в игре разбита на восемь экранов: пешком, прицел, ближний бой, наземный и водный транспорт, велосипед, авиация, плавание, парашют. Лодки и мотоциклы управляются по экрану транспорта."
-      en: "The in-game layout is split into eight screens: on foot, aiming, melee, land and water vehicles, bicycle, aircraft, swimming, parachute. Boats and motorbikes use the vehicles screen."
-    status: disputed
-    confidence: low
+      ru: "Раскладка в игре разбита на восемь экранов: пешком, прицел, ближний бой, наземный и водный транспорт, велосипед, авиация, плавание, парашют. Лодки управляются по экрану транспорта."
+      en: "The in-game layout is split into eight screens: on foot, aiming, melee, land and water vehicles, bicycle, aircraft, swimming, parachute. Boats use the vehicles screen."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: beebom-controls
-        note: "Восемь экранов по снимку схемы"
+        note: "Восемь экранов по снимку схемы, лодки в общей таблице наземного и водного транспорта"
       - source: gtabase-controls
         note: "Те же восемь групп и общий раздел"
       - source: spawningpoint-controller
@@ -53,13 +53,6 @@ claims:
         note: "Восемь групп, лодки и мотоциклы в транспорте"
       - source: shacknews-controls
         note: "Восемь разделов, те же названия"
-    variants:
-      - statement:
-          ru: "Экранов девять."
-          en: "There are nine screens."
-        sources:
-          - source: gtatop-controls
-            note: "Пишет про девять экранов, сам видел шесть"
 
   - id: controls-default-general
     statement:
@@ -145,12 +138,12 @@ claims:
     statement:
       ru: "Захват противника в ближнем бою: удержание R2."
       en: "Grapple in melee: hold R2."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: keengamer-hidden-controls
         note: "Удержание R2"
@@ -160,15 +153,8 @@ claims:
         note: "Удержание R2"
       - source: xboxplay-combat
         note: "Удержать R2"
-    variants:
-      - statement:
-          ru: "Захват нажатием R2."
-          en: "Grapple with a press of R2."
-        sources:
-          - source: beebom-controls
-            note: "В таблице PS5 простое нажатие R2"
-          - source: shacknews-controls
-            note: "R2 без пометки Hold"
+      - source: gtaboom-fighting-moves
+        note: "Захват удержанием R2 и в таблице, и в пошаговом разборе"
 
   - id: controls-default-vehicle
     statement:
@@ -350,12 +336,12 @@ claims:
     statement:
       ru: "Крикнуть на водителя из машины: нажать R3."
       en: "Yell at a driver from your vehicle: press R3."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: keengamer-hidden-controls
         note: "R3"
@@ -367,13 +353,8 @@ claims:
         note: "Нажать R3"
       - source: playerone-hidden-controls
         note: "Нажатие R3 в машине"
-    variants:
-      - statement:
-          ru: "Крикнуть: дважды нажать R3."
-          en: "Yell: double-tap R3."
-        sources:
-          - source: gamingbible-hidden-inputs
-            note: "Двойное нажатие R3"
+      - source: beebom-controls
+        note: "Нажатие R3 в машине, крик на пешеходов и водителей"
 
   - id: control-default-exit-engine-running
     statement:
@@ -716,12 +697,12 @@ claims:
     statement:
       ru: "Motion Blur Strength по умолчанию стоит на 3 по шкале от 0 до 10."
       en: "Motion Blur Strength defaults to 3 on a 0 to 10 scale."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: engadget-motion-blur
         note: "3 из 10"
@@ -731,13 +712,6 @@ claims:
         note: "3 на вкладке Display"
       - source: spawningpoint-controller
         note: "3 из 10"
-    variants:
-      - statement:
-          ru: "Motion Blur Strength по умолчанию 10."
-          en: "Motion Blur Strength defaults to 10."
-        sources:
-          - source: gtabase-settings
-            note: "10"
 
   - id: setting-focus-rebind
     statement:

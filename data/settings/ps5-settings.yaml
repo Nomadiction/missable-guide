@@ -55,7 +55,7 @@
   chapter_min: 0
   claims: [setting-motion-blur-path, setting-motion-blur-default-10]
   path: ["Settings", "Display", "Visual Effects", "Motion Blur Strength"]
-  default: 10
+  default: 3
   recommended: 0
   reason: {ru: "Картинка становится чётче, хотя размытие сглаживает 30 кадров в секунду.", en: "The picture gets sharper, though blur smooths the 30 FPS."}
   audience: all

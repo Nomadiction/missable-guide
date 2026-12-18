@@ -685,12 +685,12 @@ claims:
     statement:
       ru: "Premium в Scooter Bros стоит $12 500."
       en: "Scooter Bros Premium costs $12,500."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: thegamer-scooter-bros
         note: "$12500"
@@ -702,15 +702,8 @@ claims:
         note: "Кнопка Upgrade за $12500"
       - source: gametyrant-scooter-premium
         note: "$12500 разово"
-    variants:
-      - statement:
-          ru: "Premium стоит $12 000."
-          en: "Premium costs $12,000."
-        sources:
-          - source: gamerant-scooter-premium
-            note: "$12000"
-          - source: gamerant-spend-money
-            note: "То же"
+      - source: keengamer-impound
+        note: "Разовая покупка за $12500"
 
   - id: vehicles-scooter-repair
     statement:
@@ -763,28 +756,23 @@ claims:
 
   - id: vehicles-bonus-garages
     statement:
-      ru: "Бонусные гаражи: Shore Court за предзаказ, Paradise в Watson Bay в Ultimate Edition и Crosstown с GTA+ с главы 3."
-      en: "Bonus garages: Shore Court for pre-order, Paradise in Watson Bay in the Ultimate Edition and Crosstown with GTA+ from Chapter 3."
-    status: disputed   # место Paradise расходится с story-dominator-buggy
+      ru: "Бонусные гаражи: Shore Court за предзаказ, Paradise на северо-восточной окраине Watson Bay у Grassrivers в Ultimate Edition и Crosstown с GTA+."
+      en: "Bonus garages: Shore Court for pre-order, Paradise on the north-eastern edge of Watson Bay near Grassrivers in the Ultimate Edition, and Crosstown with GTA+."
+    status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-12
+    checked_at: 2026-12-18
     sources:
       - source: vice-garages
-        note: "Бонусные гаражи"
+        note: "Shore Court за предзаказ, Paradise в Watson Bay в Ultimate Edition, Crosstown с GTA+"
       - source: redbull-garages
-        note: "То же"
+        note: "Paradise в Watson Bay в Ultimate Edition, Crosstown с GTA+; Shore Court называет наградой Vintage Vice City Pack"
       - source: gamerant-garages
-        note: "То же"
-    variants:
-      - statement:
-          ru: "Paradise Garage стоит в Grassrivers."
-          en: "Paradise Garage is in Grassrivers."
-        sources:
-          - source: allthings-dominator-buggy
-            note: "Paradise Garage в Grassrivers"
+        note: "Shore Court за предзаказ, Paradise на северо-востоке Watson Bay у Grassrivers в Ultimate Edition"
+      - source: allthings-dominator-buggy
+        note: "Paradise у северо-восточного угла Watson Bay, в районе Grassrivers"
 
   - id: vehicles-buckme-gold-garage-discount
     statement:

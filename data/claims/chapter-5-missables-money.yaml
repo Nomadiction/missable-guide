@@ -192,17 +192,19 @@ claims:
     statement:
       ru: "После Operation Savage Glory текущий счёт размораживается."
       en: "After Operation Savage Glory the checking account unfreezes."
-    status: unverified
+    status: verified
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-18
     sources:
       - source: gtaboom-savage-glory
-        note: "Первый источник"
+        note: "Джорджо присылает $50000, текущий счёт снова активен"
       - source: allthings-savage-glory
         note: "Checking Account reactivated"
+      - source: powerpyx-savage-glory
+        note: "В конце миссии возвращается всё, что отобрали до главы 5; счёт прямо не назван, фраза засчитана как его возврат, docs/decisions/2026-12-18_recheck-majority.md"
 
   - id: ch5-family-savings-no-withdraw
     statement:

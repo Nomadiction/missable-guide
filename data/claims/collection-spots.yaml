@@ -371,3 +371,19 @@ claims:
         note: "Акулы под водой, патроны Arras Bullhead беречь для них"
       - source: gamesgg-underwater-sharks
         note: "Arras Bullhead против акул, патронов мало"
+
+  - id: kenton-site-ocio
+    statement:
+      ru: "Крушение Nuestra Señora del Ocio из миссии Island Dreams лежит восточнее Key Lento: от лавки Кентона на северо-восток, за небольшим островком у берега."
+      en: "The Nuestra Señora del Ocio wreck from Island Dreams lies east of Key Lento: north-east of Kenton's shop, beyond a small offshore islet."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: slashgear-treasure
+        note: "Крушение Ocio за островом к северо-востоку от лавки Кентона, к востоку от Key Lento. SlashGear в данных уровня D, как и другой его источник"
+      - source: gtaboom-diving-1
+        note: "Ocio к северо-востоку от жёлтой лавки Island Dreams Boat Charters, за островком у берега; страница засчитана по обновлению 2026-11-24"

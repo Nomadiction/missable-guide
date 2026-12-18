@@ -586,7 +586,7 @@ claims:
     statement:
       ru: "Если пропустить подсказку Exit после Swim For It, концовка может стать плохой (Failed Escape)."
       en: "Missing the Exit prompt after Swim For It can turn the ending into Failed Escape."
-    status: unverified
+    status: verified
     confidence: medium
     spoiler: 3
     platforms: [ps5]
@@ -594,9 +594,11 @@ claims:
     checked_at: 2026-12-18
     sources:
       - source: vgc-endings
-        note: "Failed Escape бывает и при пропущенной подсказке Exit"
+        note: "Пропущенная подсказка Exit второй путь к Failed Escape: Джейсон выходит с оружием, полиция убивает обоих"
       - source: screenrant-endings
         note: "В Failed Escape при истёкшей подсказке Exit гибнет и Люсия"
+      - source: gtaboom-endings
+        note: "Профиль Violent и хуже вместе с истёкшей Exit ведут к провальному побегу"
 
   - id: ending-stay-down-outcome
     statement:

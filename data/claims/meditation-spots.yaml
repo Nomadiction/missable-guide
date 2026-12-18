@@ -470,24 +470,19 @@ claims:
 
   - id: meditation-northern-half
     statement:
-      ru: "Почти все места на северной половине карты, на юге только Smooth Sand и дом Джейсона."
-      en: "Almost every spot is in the northern half of the map; only Smooth Sand and Jason's house are in the south."
-    status: unverified
-    confidence: low
+      ru: "Из постоянных мест медитации только Smooth Sand лежит в округе Mariana, у Capri; остальные в округах Kelly и Lummox и у Waning Sands на востоке Leonard. Медитация у дома Джейсона в Key Lento бывает только в главе 1."
+      en: "Of the regular meditation spots only Smooth Sand is in Mariana County, near Capri; the rest are in Kelly and Lummox counties and at Waning Sands in eastern Leonard. The meditation at Jason's house in Key Lento happens only in Chapter 1."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-12
+    checked_at: 2026-12-18
     sources:
-      - source: gtabase-meditation-guide
-        note: "Первый источник"
-    variants:
-      - statement:
-          ru: "Девять мест лежат в Mariana, Kelly, Lummox и Leonard, а причал Джейсона в Key Lento только обучение."
-          en: "The nine spots are in Mariana, Kelly, Lummox and Leonard, and Jason's dock in Key Lento is only the tutorial."
-        sources:
-          - source: vgc-meditation
-            note: "Девять мест, причал в Key Lento обучение, деления на север и юг нет"
+      - source: vgc-meditation
+        note: "Smooth Sand в Mariana, остальные в Kelly, Lummox и Leonard; причал в Key Lento только обучение"
+      - source: beebom-meditation
+        note: "Smooth Sand в Mariana на западном берегу Capri, остальные в Kelly и Lummox, Seaside у Waning Sands к востоку от Leonard; дом Джейсона только в главе 1"
 
   - id: meditation-ascent-reward
     statement:

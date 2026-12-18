@@ -1,0 +1,173 @@
+# Источники перепроверки неподтверждённых и спорных фактов от 2026-12-18 и шести новых фактов из того же прохода.
+# Страницы не раньше 2026-11-19: дата публикации или обновления видна на самой странице.
+
+- id: gtaboom-endings
+  name: "GTA BOOM, GTA 6 Endings Guide"
+  url: https://www.gtaboom.com/gta-6-endings-guide-f0c7
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: gamerant-autosave
+  name: "Game Rant, GTA 6 Autosave Has a Fairly Major Limitation"
+  url: https://gamerant.com/gta-6-autosave-grand-theft-auto-6/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: libertycity-buckme
+  name: "LibertyCity.net, GTA 6 BuckMe Guide: Bank Accounts, ATM Deposits, and Family Savings"
+  url: https://libertycity.net/guides/gta-6/10654-gta-6-buckme-guide-bank-accounts-atm.html
+  tier: C
+  kind: guide
+  origin: libertycity
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: gamerant-strippers-spent
+  name: "Game Rant, How to Check How Much You've Spent on Strippers in GTA 6"
+  url: https://gamerant.com/gta-6-money-spent-on-strippers-grand-theft-auto-6/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: meowdb-money
+  name: "NiaDB, How to Make Money in GTA 6"
+  url: https://meowdb.com/gta6/money
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: gamerant-standout-register
+  name: "Game Rant, Should You Register or Sell Standout Vehicles in GTA 6?"
+  url: https://gamerant.com/gta-6-standout-vehicles-sell-register/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: meowdb-register-car
+  name: "NiaDB, How to Register a Car in GTA 6: Steps and Costs"
+  url: https://meowdb.com/gta6/register-a-car
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: thegamer-body-armor
+  name: "TheGamer, How To Equip Body Armor In GTA 6"
+  url: https://www.thegamer.com/grand-theft-auto-6-equip-body-armor-location-buy-unequip-bulletproof-vest-gta-guide/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: gameriv-scuba
+  name: "GameRiv, GTA 6: Where to Find Scuba Gear After Losing Jason's Boat"
+  url: https://gameriv.com/gta-6-scuba-gear-locations-after-chapter-1/
+  tier: D
+  kind: guide
+  origin: gameriv
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: beebom-plane-early
+  name: "Beebom, How to Get a Plane Early in GTA 6"
+  url: https://beebom.com/how-to-get-plane-in-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: gtaboom-fighting-moves
+  name: "GTA BOOM, GTA 6 Fighting Moves Guide"
+  url: https://www.gtaboom.com/gta-6-fighting-moves-guide-4e50
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: pushsquare-map-fog
+  name: "Push Square, GTA 6: Map Fog Explained & How to Clear It"
+  url: https://www.pushsquare.com/guides/gta-6-map-fog-explained-and-how-to-clear-it
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: screenrant-halifax-statue
+  name: "Screen Rant, GTA 6: Should You Give Halifax The Statue In Dubious Provenance"
+  url: https://screenrant.com/gta-6-should-halifax-statue-dubious-provenance/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: beebom-discharge-time
+  name: "Beebom, GTA 6 Discharge Time Mission Guide"
+  url: https://beebom.com/gta-6-discharge-time-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: gtaboom-discharge-time
+  name: "GTA BOOM, GTA 6 Discharge Time Walkthrough and Hospital Escape Guide"
+  url: https://www.gtaboom.com/gta-6-discharge-time-walkthrough-05d7
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: gtawiki-discharge-time
+  name: "gta.wiki, Discharge Time"
+  url: https://gta.wiki/w/Discharge_Time
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: slashgear-treasure
+  name: "SlashGear, You Can Make Easy Money Early In GTA 6 By Finding Sunken Treasure"
+  url: https://www.slashgear.com/2322274/gta-6-how-to-make-money-early-underwater-shipwreck-treasure-dives-locations/
+  tier: D
+  kind: guide
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: gamerant-heders-surf-turf
+  name: "Game Rant, GTA 6 Meet the Heders: What Happens If You Don't Choose Surf & Turf?"
+  url: https://gamerant.com/gta-6-meet-the-heders-choose-surf-turf/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-18
+
+- id: gtaboom-meet-the-heders
+  name: "GTA BOOM, How to Complete Meet the Heders and Keep the SCOOP Tool in GTA 6"
+  url: https://www.gtaboom.com/gta-6-meet-the-heders-walkthrough-4c06
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-18

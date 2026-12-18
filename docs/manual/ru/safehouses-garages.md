@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
@@ -66,7 +66,7 @@
 - Вариант 2: Bonita Court стоит в Washington Beach. Источники: [NiaDB, GTA 6 Garages: Prices, Locations and Safehouses](https://meowdb.com/gta6/garages).
 
 - Вариант 1: Scooter Bros Premium даёт три бесплатные доставки и одну бесплатную доставку со штрафстоянки в день. Источники: [KeenGamer, How to Get Your Impounded Car Back From Every Lot](https://www.keengamer.com/articles/guides/gta-6-how-to-get-your-impounded-car-back-from-every-lot/), [Beebom, Get Your Car Back from Impound](https://beebom.com/gta-6-get-car-back-from-impound/).
-- Вариант 2: Premium даёт три доставки в день, а возвращение со штрафстоянки тратит все оставшиеся. Источники: [NiaDB, GTA 6 Garages: Prices, Locations and Safehouses](https://meowdb.com/gta6/garages).
+- Вариант 2: Возврат со штрафстоянки Premium не покрывает, за него берут доплату. Источники: [Game Rant, What to Spend Money On](https://gamerant.com/gta-6-what-to-spend-money-on/).
 
 - Вариант 1: Штрафстоянок 11, они в пяти округах. Источники: [KeenGamer, How to Get Your Impounded Car Back From Every Lot](https://www.keengamer.com/articles/guides/gta-6-how-to-get-your-impounded-car-back-from-every-lot/), [LibertyCity.net, GTA 6 map, impound lots](https://libertycity.net/map/gta6/impound-lots/).
 - Вариант 2: Штрафстоянок четыре: Key Lento, Hamlet, Port Gellhorn и Vice City Parking Department. Источники: [Beebom, Get Your Car Back from Impound](https://beebom.com/gta-6-get-car-back-from-impound/), [Of Zen and Computing, How to Get Impounded Car Back in GTA 6](https://www.ofzenandcomputing.com/how-to-get-impounded-car-back-gta-6-impound-locations-fee/).

@@ -25,6 +25,7 @@ const SCREENS = [
   { path: '#/cheats', heading: 'Чит-коды' },
   { path: '#/map', heading: 'Карта' },
   { path: '#/map/mariana', heading: 'Округ Mariana' },
+  { path: '#/map/vice-city', heading: 'Vice City' },
   { path: '#/progress', heading: 'Прогресс' },
   { path: '#/bookmarks', heading: 'Закладки' },
   { path: '#/search?q=деньги', heading: 'Поиск' },

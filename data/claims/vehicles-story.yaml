@@ -294,29 +294,26 @@ claims:
 
   - id: story-dominator-buggy
     statement:
-      ru: "Dominator Buggy '67 Уаймана стоит в Paradise Garage в Grassrivers и открывается в главе 2 после Thrillbillies."
-      en: "Wyman's '67 Dominator Buggy waits in Paradise Garage in Grassrivers and unlocks in Chapter 2 after Thrillbillies."
-    status: disputed   # место Paradise Garage расходится с vehicles-bonus-garages
-    confidence: low
+      ru: "Dominator Buggy '67 Уаймана стоит в Paradise Garage на северо-восточной окраине Watson Bay у Grassrivers и открывается в главе 2 после Thrillbillies."
+      en: "Wyman's '67 Dominator Buggy waits in Paradise Garage on the north-eastern edge of Watson Bay near Grassrivers and unlocks in Chapter 2 after Thrillbillies."
+    status: verified
+    confidence: medium
     spoiler: 2
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-12
+    checked_at: 2026-12-18
     sources:
       - source: keengamer-garages
         note: "После Thrillbillies"
       - source: allthings-dominator-buggy
-        note: "Paradise Garage, только Ultimate Edition"
-    variants:
-      - statement:
-          ru: "Paradise Garage стоит в Watson Bay."
-          en: "Paradise Garage is in Watson Bay."
-        sources:
-          - source: vice-garages
-            note: "Paradise в Watson Bay"
-          - source: redbull-garages
-            note: "То же"
+        note: "Paradise Garage у северо-восточного угла Watson Bay, в районе Grassrivers, только Ultimate Edition"
+      - source: vice-garages
+        note: "Paradise в Watson Bay"
+      - source: redbull-garages
+        note: "Paradise в Watson Bay, открывается после поездки с Уайманом в Mud Club"
+      - source: gamerant-garages
+        note: "Paradise на северо-востоке Watson Bay у Grassrivers, Ultimate Edition"
 
   - id: story-dominator-ultimate
     statement:

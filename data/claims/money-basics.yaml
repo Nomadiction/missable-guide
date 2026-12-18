@@ -44,19 +44,19 @@ claims:
 
   - id: money-app-icon-balances
     statement:
-      ru: "У BuckMe фиолетовый значок B, и на главном экране приложения видны оба баланса: текущий счёт и Family Savings."
-      en: "BuckMe has a purple B icon, and the app's home screen shows both balances: Checking and Family Savings."
-    status: unverified
-    confidence: low
+      ru: "У приложения BuckMe фиолетовый значок с большой буквой B."
+      en: "The BuckMe app has a purple icon with a large B."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-18
     sources:
       - source: keengamer-buckme-guide
-        note: "Фиолетовая B, о балансах ничего"
-      - source: meowdb-buckme
-        note: "Оба баланса на главном экране, значок не назван"
+        note: "Фиолетовая B"
+      - source: libertycity-buckme
+        note: "Фиолетовый значок с большой B"
 
   - id: money-hud-wheel
     statement:
@@ -206,19 +206,21 @@ claims:
 
   - id: money-map-cash-deposits-row
     statement:
-      ru: "В категории Personal банкоматы стоят строкой Cash Deposits."
-      en: "Within Personal, ATMs are the Cash Deposits row."
-    status: unverified
-    confidence: low
+      ru: "В указателе карты банкоматы стоят в категории Personal."
+      en: "In the map index, ATMs are listed under the Personal category."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-18
     sources:
+      - source: beebom-atm-locations
+        note: "Банкоматы в категории Personal указателя карты, рядом с убежищами и гаражами"
       - source: meowdb-buckme
-        note: "Personal, Cash Deposits"
+        note: "Personal, строка Cash Deposits"
       - source: theclick-atm
-        note: "Personal, Cash Deposits. Источник уровня C и D, а для пути трёх источников нужны два уровня C"
+        note: "Personal, Cash Deposits"
 
   - id: money-zero-cash-pays-buckme
     statement:
@@ -444,17 +446,19 @@ claims:
 
   - id: money-stats
     statement:
-      ru: "В Progress > Stats есть денежная статистика: сколько заработано, сколько потрачено по категориям и сколько потеряно при смерти и аресте."
-      en: "Progress > Stats tracks money: total earned, spending by category, and amounts lost on death and arrest."
-    status: unverified
-    confidence: low
+      ru: "В меню Progress, раздел Stats, есть страница Spending: траты разбиты по категориям, например оружие, машины и услуги."
+      en: "Progress > Stats has a Spending page that breaks spending down by category, such as weapons, vehicles and services."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
-      - source: playday-stats
-        note: "Earned, Spent, Lost on Death"
+      - source: gamerant-strippers-spent
+        note: "Stats в меню Progress, страница Spending, внутри раздел Services"
+      - source: meowdb-money
+        note: "Страница Spending по категориям: оружие, машины, транспорт, покупки, услуги"
 
   - id: money-cash-purchase-cap
     statement:

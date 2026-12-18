@@ -1,5 +1,10 @@
 import { expect, test } from '@playwright/test';
 
+import { buildStoredSettings, SETTINGS_KEY } from './storedSettings';
+
+// Place ids from data/regions that have an official frame, so a file named off its id shows up here.
+const PLACES_WITH_FRAMES = ['vice-city', 'leonida-keys', 'grassrivers', 'port-gellhorn', 'ambrosia', 'mount-kalaga'];
+
 test('the map opens a place from its plate and the list, and filters by layer', async ({ page }) => {
   await page.goto('./#/welcome');
   await page.getByRole('button', { name: 'Начать' }).click();
@@ -48,4 +53,18 @@ test('progress fits a 320 px screen with the longest counter name', async ({ pag
   // The word must also wrap inside its own column instead of running under the number field.
   const label = page.locator('label', { hasText: 'Достопримечательности' });
   expect(await label.evaluate((element) => element.scrollWidth - element.clientWidth)).toBeLessThanOrEqual(0);
+});
+
+test('every place with an official frame shows the loaded picture with its credit', async ({ page }) => {
+  await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+    key: SETTINGS_KEY,
+    value: buildStoredSettings('ru', 'done', 'all'),
+  });
+  for (const placeId of PLACES_WITH_FRAMES) {
+    await page.goto(`./#/map/${placeId}`);
+    const frame = page.locator('figure').filter({ hasText: 'Официальный кадр, © Rockstar Games.' });
+    await expect(frame).toBeVisible();
+    // A decoded picture has a natural width, a broken or missing file has none.
+    await expect.poll(() => frame.locator('img').evaluate((image: HTMLImageElement) => image.naturalWidth)).toBe(720);
+  }
 });

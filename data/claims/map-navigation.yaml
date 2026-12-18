@@ -368,3 +368,35 @@ claims:
         note: "Видна за рулём и при отмеченной цели"
       - source: gamerant-minimap-gps
         note: "Скрыта, пока не сядешь за руль или не поставишь точку"
+
+  - id: map-fog-segments
+    statement:
+      ru: "Туман на карте сходит участками, а не кругом вокруг героя: достаточно попасть в участок, и он открывается целиком, объезжать каждый угол не нужно."
+      en: "Map fog clears by segments, not in a circle around you: entering a segment uncovers all of it, so you need not cover every corner."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-unfog
+        note: "Туман сходит участками, а не по радиусу; проезд через участок открывает его весь"
+      - source: pushsquare-map-fog
+        note: "Первый заезд в область снимает целый кусок тумана, каждый угол посещать не нужно"
+
+  - id: map-hourglass-timed
+    statement:
+      ru: "Песочные часы на значке необязательного задания на карте значат, что у задания есть срок: если долго не браться, оно пропадает навсегда."
+      en: "An hourglass on an optional job's map icon means the job is timed: leave it too long and it is gone for good."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: comicbook-missable-rewards
+        note: "Песочные часы отмечают задание со сроком, если ждать, оно пропадёт навсегда"
+      - source: beebom-ch4-missables
+        note: "Задание со сроком на карте с песочными часами, если его игнорировать, пропадает навсегда"

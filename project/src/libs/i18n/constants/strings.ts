@@ -246,6 +246,7 @@ const RU = {
   mapAttribution: (attribution: string) =>
     `Схема своя и условная, не в масштабе. Места с пометкой "Место приблизительное" взяты у ориентиров gtadb.org (${attribution}).`,
   schemeWiderHint: 'Схема шире экрана, её можно листать вбок.',
+  rockstarFrameCredit: 'Официальный кадр, © Rockstar Games.',
   mapSchemeFailed: 'Не удалось загрузить схему. Места ниже доступны и без неё.',
   loadingMap: 'Загружаем схему',
   progressTitle: 'Прогресс',
@@ -662,6 +663,7 @@ const EN: Strings = {
   mapAttribution: (attribution: string) =>
     `Our own rough map, not to scale. Markers tagged "Approximate spot" come from gtadb.org anchors (${attribution}).`,
   schemeWiderHint: 'The scheme is wider than the screen; scroll it sideways.',
+  rockstarFrameCredit: 'Official screenshot, © Rockstar Games.',
   mapSchemeFailed: 'The map did not load. The places below work without it.',
   loadingMap: 'Loading the map',
   progressTitle: 'Progress',

@@ -2,7 +2,7 @@
 
 This page is built by a script from `data/`. Do not edit by hand: change the data.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-11.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Default scheme
 
@@ -67,16 +67,16 @@ Sources: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGame
 | Heavy attack | hold □ |
 | Block | hold ✕ |
 | Counter or dodge before a hit | ✕ |
-| Grapple (disputed) | hold R2 |
+| Grapple | hold R2 |
 
-Sources: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [Gaming Bible, 19 Helpful Hidden Controller Inputs](https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Xbox Play, GTA 6 all combat moves, wrestling combos, controls](https://xboxplay.games/gta-6/gta-6-all-combat-moves-wrestling-combos-controls-77854).
+Sources: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [Gaming Bible, 19 Helpful Hidden Controller Inputs](https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Xbox Play, GTA 6 all combat moves, wrestling combos, controls](https://xboxplay.games/gta-6/gta-6-all-combat-moves-wrestling-combos-controls-77854), [GTA BOOM, GTA 6 Fighting Moves Guide](https://www.gtaboom.com/gta-6-fighting-moves-guide-4e50).
 
 ### Cars, motorbikes and boats
 
 | Action | Buttons |
 | --- | --- |
 | Steer | left stick |
-| Yell at a driver (disputed) | R3 |
+| Yell at a driver | R3 |
 | Exit with the engine running | double-tap △ |
 | Accelerate | R2 |
 | Brake and reverse | L2 |
@@ -164,5 +164,3 @@ Sources: [Beebom, GTA 6 Best Controller Settings](https://beebom.com/gta-6-best-
 | Duck | hold □ |
 
 Sources: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [Output Lag, GTA 6 Controls](https://outputlag.com/guides/gta-6-controls/).
-
-"(disputed)" means the record rests on a disputed fact: both variants are on the topic page.

@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-13.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Facts
 
@@ -27,6 +27,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-13.
 - A mod shop cannot make an ordinary car bulletproof; that protection comes only from special cars with factory protected parts. Sources: [KeenGamer, All Bulletproof Car Locations](https://www.keengamer.com/articles/guides/gta-6-all-bulletproof-car-locations-and-how-to-get-them/), [Spawning Point, GTA 6 Car Customisation Guide](https://spawningpoint.com/article/gta-6-car-customization-mod-shops-tuning-builds-guide-2026), [games.gg, All Bulletproof Car Locations GTA 6](https://games.gg/grand-theft-auto-vi/guides/all-bulletproof-car-locations-gta-6/). Confidence: medium.
 - A winch can be fitted at a mod shop (Bodywork > Towing) on some pickups and off-roaders. Sources: [NiaDB, GTA 6 owning cars](https://meowdb.com/gta6/owning-cars), [gta.wiki, Caracara 4x4](https://gta.wiki/w/Caracara_4x4), [GamerTweak, How to get and use a winch in GTA 6](https://gamertweak.com/get-use-winch-in-gta-6/), [GTABoss, GTA 6 Car Customization](https://www.gtaboss.gg/gta-6/guides/gta-6-car-customization). Confidence: low.
 - Coastal Auto Care is run by the mechanic Joey; he repairs the engine (Full Engine) for free, and if you call he repairs or delivers the car. Sources: [Game Rant, How to Fix Your Car for Free in GTA 6](https://gamerant.com/gta-6-fix-car-engine-how-free/), [Beebom, GTA 6 Just a Scratch mission](https://beebom.com/gta-6-just-a-scratch-mission/), [NiaDB, Joey](https://meowdb.com/gta6/npcs/joey), [KeenGamer, All 14 Mod Shop Locations](https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/). Confidence: medium.
+- Registering a Standout car removes its unique name. Sources: [Game Rant, Should You Register or Sell Standout Vehicles in GTA 6?](https://gamerant.com/gta-6-standout-vehicles-sell-register/), [NiaDB, How to Register a Car in GTA 6: Steps and Costs](https://meowdb.com/gta6/register-a-car). Confidence: medium.
 - Money spent on the Chapter 1 Ganado is not lost for good: the car is gone at the end of Chapter 1 and waits in the McClane Garage in Hamlet after the finale with its mods. Sources: [KeenGamer, All 14 Mod Shop Locations](https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/), [KeenGamer, How to Get Jason's Car Back in GTA 6](https://www.keengamer.com/articles/guides/how-to-get-jasons-car-back-in-gta-6-after-chapter-1-vapid-70-ganado/), [Insider Gaming, Can You Get Jason's Car Back in GTA 6](https://insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained/), [Gamertweak, Get Jason's Car, Bike, Stash Cash Back After Chapter 1](https://gamertweak.com/get-jasons-car-bike-stash-cash-back-after-chapter-1-gta-6/). Confidence: medium.
 
 ## Disputed

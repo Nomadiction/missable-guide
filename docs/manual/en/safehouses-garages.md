@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-11.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -66,7 +66,7 @@ Sources disagree, so every variant is shown.
 - Variant 2: Bonita Court is in Washington Beach. Sources: [NiaDB, GTA 6 Garages: Prices, Locations and Safehouses](https://meowdb.com/gta6/garages).
 
 - Variant 1: Scooter Bros Premium gives three free deliveries and one free impound retrieval a day. Sources: [KeenGamer, How to Get Your Impounded Car Back From Every Lot](https://www.keengamer.com/articles/guides/gta-6-how-to-get-your-impounded-car-back-from-every-lot/), [Beebom, Get Your Car Back from Impound](https://beebom.com/gta-6-get-car-back-from-impound/).
-- Variant 2: Premium gives three deliveries a day, and an impound retrieval uses up all that remain. Sources: [NiaDB, GTA 6 Garages: Prices, Locations and Safehouses](https://meowdb.com/gta6/garages).
+- Variant 2: Premium does not cover impound retrieval, it costs extra. Sources: [Game Rant, What to Spend Money On](https://gamerant.com/gta-6-what-to-spend-money-on/).
 
 - Variant 1: There are 11 impound lots across five counties. Sources: [KeenGamer, How to Get Your Impounded Car Back From Every Lot](https://www.keengamer.com/articles/guides/gta-6-how-to-get-your-impounded-car-back-from-every-lot/), [LibertyCity.net, GTA 6 map, impound lots](https://libertycity.net/map/gta6/impound-lots/).
 - Variant 2: There are four impound lots: Key Lento, Hamlet, Port Gellhorn and the Vice City Parking Department. Sources: [Beebom, Get Your Car Back from Impound](https://beebom.com/gta-6-get-car-back-from-impound/), [Of Zen and Computing, How to Get Impounded Car Back in GTA 6](https://www.ofzenandcomputing.com/how-to-get-impounded-car-back-gta-6-impound-locations-fee/).

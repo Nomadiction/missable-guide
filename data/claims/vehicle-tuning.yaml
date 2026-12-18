@@ -432,19 +432,35 @@ claims:
 
   - id: standout-registration
     statement:
-      ru: "Если зарегистрировать уникальную машину (золотой значок), она теряет своё имя и номер, а исходную окраску можно вернуть в мастерской за плату."
-      en: "Registering a Standout car (gold icon) strips its unique name and plate; its original paint can be restored at a mod shop for a fee."
+      ru: "Если зарегистрировать уникальную машину (Standout), она теряет своё уникальное имя."
+      en: "Registering a Standout car removes its unique name."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: gamerant-standout-register
+        note: "Регистрация снимает уникальное имя, уникальные детали остаются"
+      - source: meowdb-register-car
+        note: "Игра предупреждает о потере имени, Firebug Dominator становится Jason's Dominator"
+
+  - id: standout-registration-plate-paint
+    statement:
+      ru: "Номер после регистрации уникальной машины, по сообщениям игроков, меняется на случайный, а исходную окраску и номер, по тем же сообщениям, возвращает Wasteland Off-Road в Port Gellhorn."
+      en: "Players report that registering a Standout car replaces its plate with a random one, and that Wasteland Off-Road in Port Gellhorn can put back the original paint and plate."
     status: unverified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: gamesfuze-registration
         note: "Имя и номер пропадают"
-      - source: meowdb-paint-plates
-        note: "Restore Finish за плату"
+      - source: meowdb-register-car
+        note: "Смена номера и возврат окраски и номера в Wasteland Off-Road помечены как сообщения игроков"
 
   - id: ganado-upgrades-lost
     statement:

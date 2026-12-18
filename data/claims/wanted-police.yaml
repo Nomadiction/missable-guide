@@ -119,7 +119,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: pushsquare-wanted
         note: "Серые"
@@ -132,14 +132,16 @@ claims:
           ru: "Звёзды мигают белым."
           en: "The stars flash white."
         sources:
-          - source: keengamer-lose-cops
-            note: "Белые"
           - source: redbull-wanted-system
             note: "Белые, английская страница Red Bull пишет серые"
-          - source: gtawiki-wanted-vi
-            note: "Белые"
           - source: stealthygaming-wanted
             note: "Мигающие белые звёзды"
+      - statement:
+          ru: "Звёзды сплошные красные, пока героя ищут."
+          en: "Solid red stars while the hero is searched for."
+        sources:
+          - source: gtawiki-wanted-vi
+            note: "Сплошные красные звёзды, пока герой в зоне поиска; раньше писал белые"
 
   - id: wanted-red-stars
     statement:
@@ -561,7 +563,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: allthings-arrested
         note: "Примеры сборов"
@@ -581,7 +583,7 @@ claims:
           - source: gamerant-die-or-surrender
             note: "До $843"
           - source: gamerant-arrested
-            note: "То же"
+            note: "Больше не пишет $843: с главы 2 небольшой сбор без суммы, в главе 1 сбора нет"
 
   - id: arrest-bank-protects
     statement:
@@ -625,12 +627,12 @@ claims:
     statement:
       ru: "Узнанную полицией личную машину могут эвакуировать и когда её бросили, и когда героя арестовали в ней."
       en: "A personal car the police recognised can be impounded both when you abandon it and when you are arrested in it."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: gamespot-arrested
         note: "Даже брошенную"
@@ -646,13 +648,10 @@ claims:
         note: "При аресте или если бросить"
       - source: keengamer-police-guide
         note: "При аресте машина на штрафстоянку"
-    variants:
-      - statement:
-          ru: "Если выйти из машины до ареста, она в безопасности; эвакуируют, если вытащили с водительского места."
-          en: "If you leave the car before the arrest it is safe; it is towed if you are pulled from the driver's seat."
-        sources:
-          - source: gamerant-die-or-surrender
-            note: "Только с водительского места"
+      - source: keengamer-impound
+        note: "Арест или смерть в машине, а также машина, оставленная в зоне поиска, даже если герой ушёл пешком"
+      - source: gamerant-die-or-surrender
+        note: "Три случая: смерть в машине, машину нашла полиция при поиске и герой потом погиб, героя вытащили с водительского места и арестовали; выйти до ареста, по его словам, безопасно"
 
   - id: arrest-respawn-place
     statement:
@@ -742,28 +741,23 @@ claims:
 
   - id: surrender-violent
     statement:
-      ru: "При профиле Violent сдаться нельзя, даже при одной звезде."
-      en: "With a Violent profile you cannot surrender, even at one star."
-    status: disputed
+      ru: "При профиле Violent сдаться ещё можно; возможность сдаться пропадает с профиля Psycho."
+      en: "With a Violent profile you can still surrender; the option goes away from the Psycho profile up."
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
-      - source: gamerant-die-or-surrender
-        note: "Ниже Violent"
-      - source: gtawiki-criminal-profile
-        note: "При Violent сдаться нельзя"
-    variants:
-      - statement:
-          ru: "При профиле Violent сдаться можно."
-          en: "With a Violent profile you can surrender."
-        sources:
-          - source: redbull-profile
-            note: "Можно"
-          - source: keengamer-police-guide
-            note: "Сдача пропадает только с Psycho"
+      - source: redbull-profile
+        note: "При Professional, Hardened и Violent сдаться можно, с Psycho и Irredeemable нельзя"
+      - source: keengamer-police-guide
+        note: "Сдача пропадает с Psycho и Irredeemable"
+      - source: vgc-profile
+        note: "С Psycho сдаться уже нельзя, о Violent такого не пишет"
+      - source: svg-profile
+        note: "Psycho не может сдаться, у других профилей запрета нет"
 
   - id: surrender-profile-unchanged
     statement:
@@ -815,17 +809,17 @@ claims:
 
   - id: wanted-store-robbery-stars
     statement:
-      ru: "Звёзды за ограбление магазина зависят от хода: без выстрелов одна, с выстрелом две, до трёх."
-      en: "Stars for a store robbery depend on how it goes: one without shots, two with a shot, up to three."
+      ru: "Звёзды за ограбление магазина зависят от хода: без выстрелов одна, с выстрелом две."
+      en: "Stars for a store robbery depend on how it goes: one without shots, two with a shot."
     status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-18
     sources:
       - source: gtawiki-wanted-vi
-        note: "Одна, две или три"
+        note: "Одна без выстрелов, две с выстрелом"
     variants:
       - statement:
           ru: "Ограбление магазина даёт 3 звезды."

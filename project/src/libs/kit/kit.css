@@ -522,6 +522,21 @@ a {
   font: inherit;
 }
 
+.kit-credited-picture {
+  margin: 0 0 var(--space-section);
+}
+
+/* The ratio holds the space before the file arrives and the solid base fills it, so the screen does not jump. */
+.kit-credited-picture-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-card);
+  background: var(--color-picture-base);
+  object-fit: cover;
+}
+
 .kit-scheme {
   margin: 0 0 var(--space-section);
 }

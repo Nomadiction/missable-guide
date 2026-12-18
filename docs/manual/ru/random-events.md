@@ -41,3 +41,6 @@
 
 - Вариант 1: С главы 3 курьер Sahara у разбитого грузовика может попросить развезти три посылки: за это $438 через BuckMe, прибавка Focus и плюс к профилю. Источники: [Game Rant, Sahara Driver Guide In GTA 6](https://gamerant.com/gta-6-sahara-delivery-driver-random-encounter-package-location/).
 - Вариант 2: Курьер Sahara платит $700 через BuckMe, а позже приходит кепка Sahara Mirage Cap. Источники: [VGC, GTA 6 Full Sahara Driver secret mission walkthrough](https://videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough), [The Click, GTA 6 Sahara Driver](https://www.theclick.gg/gta-6-sahara-driver/).
+
+- Вариант 1: Помощь прохожему идёт в плюс к профилю, даже когда сама помощь преступна, например помочь угнать машину. Источники: [VICE, How to Lower Criminal Profile](https://www.vice.com/en/article/gta-6-how-to-lower-criminal-profile/).
+- Вариант 2: Помощь преступникам в случайных событиях сдвигает профиль в сторону Hardened, то есть в минус. Источники: [gta.wiki, Criminal Profile](https://gta.wiki/w/Criminal_Profile).

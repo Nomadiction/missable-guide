@@ -28,15 +28,19 @@ claims:
 
   - id: flying-no-licence
     statement:
-      ru: "Лётной школы и лицензии пилота нет: любой угнанный самолёт или вертолёт можно сразу поднять в воздух."
-      en: "There is no flight school or pilot licence: any stolen plane or helicopter can be flown at once."
-    status: unverified
-    confidence: low
+      ru: "Самолёт можно угнать и сразу поднять в воздух уже в главе 1."
+      en: "A plane can be stolen and flown right away as early as Chapter 1."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
+      - source: keengamer-fighter-jet
+        note: "Угнанный истребитель можно поднять сразу, даже в главе 1, без особых миссий"
+      - source: beebom-plane-early
+        note: "Bottcher Duster можно взять в главе 1 и сразу взлететь"
       - source: spawningpoint-aircraft
         note: "Лицензии и школы нет"
       - source: ofzen-plane-early
@@ -257,26 +261,21 @@ claims:
 
   - id: scuba-gear-jason-boat
     statement:
-      ru: "После Island Dreams Кентон оставляет комплект акваланга на лодке Джейсона."
-      en: "After Island Dreams Kenton leaves a scuba set on Jason's boat."
-    status: unverified
-    confidence: low
+      ru: "После Island Dreams снаряжение для дайвинга можно взять на лодке Кентона."
+      en: "After Island Dreams, scuba gear can be taken on Kenton's boat."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-12
+    checked_at: 2026-12-18
     sources:
-      - source: allthings-scuba
-        note: "Кентон оставит снаряжение"
-      - source: dtgre-scuba
-        note: "У удочек на лодке"
-    variants:
-      - statement:
-          ru: "Кентон оставляет снаряжение на своей лодке в Key Lento."
-          en: "Kenton leaves the gear on his own boat in Key Lento."
-        sources:
-          - source: insidergaming-scuba
-            note: "Лодка Кентона, дальше в тексте сам себе противоречит"
+      - source: insidergaming-scuba
+        note: "Лодка Кентона в Key Lento, дальше в тексте сам себе противоречит"
+      - source: playerone-underwater
+        note: "Снаряжение берут в Island Dreams или на лодке Кентона Huntress"
+      - source: gameriv-scuba
+        note: "После главы 1 снаряжение на лодке Кентона у Island Dreams Boat Charters; лодка Джейсона пропадает"
 
   - id: dodo-water-landing
     statement:

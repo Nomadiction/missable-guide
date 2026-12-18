@@ -250,3 +250,60 @@ claims:
         note: "Тюрьма Hamlet Correctional, потом Rusty Anchor в Key Lento"
       - source: allthings-prison
         note: "Hamlet Correctional, потом Rusty Anchor в Key Lento; миссию называет Pick Up Lucia, а не Coming Home"
+
+  - id: story-dubious-provenance-capri
+    statement:
+      ru: "Миссия главы 3 Dubious Provenance идёт в Capri: антикварная лавка Evelyn Andrews Antiques и дом в Capri, откуда начинается погоня."
+      en: "The Chapter 3 mission Dubious Provenance plays out in Capri: the Evelyn Andrews Antiques shop and a house in Capri where the chase starts."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: keengamer-halifax
+        note: "Лавка на South Cunningham Drive в Capri, рядом Sweetbay Inn, погоня от дома на северо-западе Capri"
+      - source: vgc-halifax
+        note: "Evelyn Andrews Antiques в Capri, погоня начинается у другого дома в Capri"
+      - source: screenrant-halifax-statue
+        note: "Evelyn Andrews Antiques в Capri"
+
+  - id: story-discharge-time-hospital
+    statement:
+      ru: "В Discharge Time, последней миссии главы 1, Люсия ищет Джейсона в Vice City Hospital: он лежит в палате 203 на втором этаже."
+      en: "In Discharge Time, the last Chapter 1 mission, Lucia looks for Jason at Vice City Hospital: he is in Room 203 on the second floor."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-discharge-time
+        note: "Vice City Hospital, палата 203 на втором этаже в коридоре реанимации"
+      - source: gtaboom-discharge-time
+        note: "Палата 203, по лестнице из холла, больница не названа"
+      - source: gtawiki-discharge-time
+        note: "Vice City Hospital в Rockridge, палата 203 на втором этаже"
+
+  - id: story-heders-effluvia
+    statement:
+      ru: "В Meet the Heders пара ужинает с Брайаном и Лори на крыше бара Effluvia в Vice City."
+      en: "In Meet the Heders the pair have dinner with Brian and Lori at the Effluvia rooftop bar in Vice City."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: gamerant-heders-surf-turf
+        note: "Ужин в дорогом баре на крыше, название не дано"
+      - source: gtawiki-meet-the-heders
+        note: "Бар на крыше Effluvia в районе Ocean Beach"
+      - source: gtaboom-meet-the-heders
+        note: "Бар Effluvia на крыше на восточной стороне Vice City, подъём на лифте"

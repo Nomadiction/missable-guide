@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 3.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
@@ -22,6 +22,7 @@
 - Второй гонорар Эйба $150 000 платится через BuckMe с текущего счёта, без него Protective Custody не открывается. Источники: [VICE, GTA 6 Chapter 5 Mission List](https://www.vice.com/en/article/gta-6-chapter-5-mission-list/), [PowerPyx, Pay Abe's Fee Walkthrough](https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/), [GTA BOOM, Pay Abe's Fee Walkthrough](https://www.gtaboom.com/gta-6-pay-abes-fee-walkthrough-1145). Уверенность: средняя.
 - В начале главы 5 текущий счёт заморожен. Источники: [VGC, Starting From Zero Walkthrough](https://www.videogameschronicle.com/guide/gta-6-starting-from-zero-walkthrough/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/). Уверенность: средняя.
 - После Operation Savage Glory Джорджо платит $50 000 через BuckMe. Источники: [PowerPyx, Operation Savage Glory Walkthrough](https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/), [GTA BOOM, Operation Savage Glory Walkthrough](https://gtaboom.com/gta-6-operation-savage-glory-walkthrough-5aab), [gta.wiki, Operation Savage Glory](https://gta.wiki/w/Operation_Savage_Glory). Уверенность: средняя.
+- После Operation Savage Glory текущий счёт размораживается. Источники: [GTA BOOM, Operation Savage Glory Walkthrough](https://gtaboom.com/gta-6-operation-savage-glory-walkthrough-5aab), [AllThings.How, GTA 6 Operation Savage Glory walkthrough](https://allthings.how/gta-6-operation-savage-glory-walkthrough/), [PowerPyx, Operation Savage Glory Walkthrough](https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/). Уверенность: низкая.
 - Деньги из Family Savings не снять: там они не тратятся и не теряются. Источники: [Beebom, GTA 6 Best Ending](https://beebom.com/gta-6-best-ending/), [Player.One, Family Savings Guide](https://www.player.one/gta-6-family-savings-guide-explains-whether-depositing-2-million-buckme-worth-it-164727), [KeenGamer, BuckMe Guide](https://www.keengamer.com/articles/guides/gta-6-buckme-guide-all-tiers-and-how-to-raise-your-limit/). Уверенность: средняя.
 - Наличные сначала кладутся на текущий счёт через банкомат, потом в приложении BuckMe кнопкой Buck Yourself переводятся в Family Savings, и снять их оттуда нельзя. Источники: [Beebom, GTA 6 Best Ending](https://beebom.com/gta-6-best-ending/), [KeenGamer, BuckMe Guide](https://www.keengamer.com/articles/guides/gta-6-buckme-guide-all-tiers-and-how-to-raise-your-limit/), [Player.One, Family Savings Guide](https://www.player.one/gta-6-family-savings-guide-explains-whether-depositing-2-million-buckme-worth-it-164727), [meowdb, BuckMe](https://meowdb.com/gta6/buckme). Уверенность: средняя.
 - После Operation Savage Glory открывается убежище Pegassi Residences, пентхаус Джорджо. Источники: [Beebom, GTA 6 Safehouse Locations](https://beebom.com/gta-6-safehouse-locations/), [PowerPyx, Operation Savage Glory Walkthrough](https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/), [GTA BOOM, Operation Savage Glory Walkthrough](https://gtaboom.com/gta-6-operation-savage-glory-walkthrough-5aab). Уверенность: средняя.

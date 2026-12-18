@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 1.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
@@ -55,6 +55,9 @@
 
 - Вариант 1: Цена жилета зависит от фасона и цвета, начиная с $250. Источники: [Beebom, GTA 6 Body Armor](https://beebom.com/gta-6-body-armor/).
 - Вариант 2: Все фасоны стоят одинаково. Источники: [Insider Gaming, How to equip armor in GTA 6](https://insider-gaming.com/armor-equip-gta-6/).
+
+- Вариант 1: Разбитый жилет меняют на запасной из колеса, если жилетов два и больше. Источники: [Beebom, GTA 6 Body Armor](https://beebom.com/gta-6-body-armor/).
+- Вариант 2: Если жилет разбит, запасной берут из багажника своей машины, там помещается до трёх жилетов. Источники: [TheGamer, How To Equip Body Armor In GTA 6](https://www.thegamer.com/grand-theft-auto-6-equip-body-armor-location-buy-unequip-bulletproof-vest-gta-guide/).
 
 - Вариант 1: Circles of Hell доступна с полуночи до 4 утра по игровому времени. Источники: [VGC, GTA 6 Hell Mission Guide](https://www.videogameschronicle.com/guide/gta-6-hell-mission-guide-how-to-get-a-permanent-health-boost/), [Game Rant, GTA 6 permanent stat upgrades](https://gamerant.com/gta-6-all-permanent-stat-upgrades-health-stamina-focus-boosts-grand-theft-auto-6/).
 - Вариант 2: С 22:00 до 4 утра. Источники: [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/).
