@@ -1,12 +1,14 @@
 import { AccentBlock } from '../libs/kit/AccentBlock';
 import { Badge } from '../libs/kit/Badge';
 import { BulletList } from '../libs/kit/BulletList';
+import { RecordActions } from '../libs/kit/RecordActions';
 import { BadgeList } from '../libs/kit/BadgeList';
 import { Button } from '../libs/kit/Button';
 import { Card } from '../libs/kit/Card';
 import { CountField } from '../libs/kit/CountField';
 import { CardList } from '../libs/kit/CardList';
 import { CheckboxField } from '../libs/kit/CheckboxField';
+import { LegendList } from '../libs/kit/LegendList';
 import { ScreenHero, ScreenHeroText } from '../libs/kit/ScreenHero';
 import { ChoiceGroup } from '../libs/kit/ChoiceGroup';
 import { Disclosure } from '../libs/kit/Disclosure';
@@ -97,6 +99,7 @@ const SCALE_TOKENS = [
   '--target-row',
   '--target-list-link',
   '--target-chip',
+  '--legend-dot-size',
   '--icon-size',
   '--icon-tile-size',
   '--icon-tile-glyph',
@@ -209,6 +212,30 @@ export function KitScreen() {
           />
           <LinkTile to={buildPath('kit')} title="Topic" meta={strings.topicCount(1)} />
         </TileGrid>
+      </Section>
+      <Section title="Record actions">
+        <HintText>
+          The controls a record screen opens with, one item gap apart and a section gap above the content.
+        </HintText>
+        <RecordActions>
+          <CheckboxField label={strings.missionDoneLabel} checked={false} onChange={NOOP} />
+          <Button variant="secondary" onClick={NOOP}>
+            {strings.bookmarkMissionToggle}
+          </Button>
+        </RecordActions>
+      </Section>
+      <Section title="Legend list">
+        <HintText>
+          What each marker colour means, under a picture of coloured markers. Layers of one colour share a line.
+        </HintText>
+        <LegendList
+          label="Marker colours"
+          entries={[
+            { tone: 'violet', label: 'Collectibles' },
+            { tone: 'blue', label: 'Vehicles' },
+            { tone: 'gray', label: 'Landmarks, stashes' },
+          ]}
+        />
       </Section>
       <Section title="Screen hero">
         <HintText>

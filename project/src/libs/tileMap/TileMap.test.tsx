@@ -14,6 +14,8 @@ describe('tile map', () => {
     render(
       <TileMap
         points={[]}
+        frame={[]}
+        legend={null}
         pickedId={null}
         onPick={vi.fn()}
         onClearPick={vi.fn()}

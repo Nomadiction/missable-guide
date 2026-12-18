@@ -6,7 +6,14 @@ import type { LeafletTileMapProps } from '../libs/tileMap/tileMapTypes';
 export const stubTiles = { load: false };
 
 // jsdom draws no tiles, so the stub lays each point out as a button the test can press.
-export default function StubLeafletTileMap({ points, pickedId, onPick, onClearPick, onFail }: LeafletTileMapProps) {
+export default function StubLeafletTileMap({
+  points,
+  frame,
+  pickedId,
+  onPick,
+  onClearPick,
+  onFail,
+}: LeafletTileMapProps) {
   useEffect(() => {
     if (!stubTiles.load) {
       onFail();
@@ -22,6 +29,7 @@ export default function StubLeafletTileMap({ points, pickedId, onPick, onClearPi
       <button type="button" onClick={onClearPick}>
         sea
       </button>
+      <p>{`frame ${frame.map((spot) => `${spot.x},${spot.y}`).join(' ')}`}</p>
     </div>
   );
 }

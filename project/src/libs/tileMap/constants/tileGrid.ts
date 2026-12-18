@@ -18,8 +18,9 @@ export const MAX_ZOOM = MAX_NATIVE_ZOOM + 1;
 export const MIN_ZOOM = -1;
 // Zoom steps a fitted view rounds to, fine enough for the state to fill a phone screen.
 export const ZOOM_SNAP = 0.25;
-// Zoom a screen opens at when its points are a single spot.
-export const POINT_ZOOM = 4;
+// Closest zoom a fitted view opens at, so a single point shows a few kilometres around it and the player sees
+// where it is; level 2 is 8 game metres per pixel.
+export const POINT_ZOOM = 2;
 // Land of the state in game metres, west, south, east, north: the view a screen without points opens at.
 export const STATE_BOUNDS_M = { west: -10300, south: -9200, east: 4100, north: 10600 };
 // Failed tiles, with none loaded, after which the map gives way to the scheme: one failure can be a blip.

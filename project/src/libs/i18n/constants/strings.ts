@@ -247,8 +247,9 @@ const RU = {
     `Схема своя и условная, не в масштабе. Места с пометкой "Место приблизительное" взяты у ориентиров gtadb.org (${attribution}).`,
   schemeWiderHint: 'Схема шире экрана, её можно листать вбок.',
   mapTilesCaption: (attribution: string, drawn: number, total: number) =>
-    `Карта: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. На карте ${drawn} из ${total} точек, их место взято у ориентиров gtadb.org (${attribution}) и приблизительное, остальные только в списке ниже.`,
+    `Карта: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. Точек на карте: ${drawn} из ${total}. Их место взято у ориентиров gtadb.org (${attribution}) и приблизительное. Точки без точного места есть только в списках ниже.`,
   mapPickedTitle: 'Выбранная точка',
+  mapLegendTitle: 'Цвета точек',
   rockstarFrameCredit: 'Официальный кадр, © Rockstar Games.',
   mapSchemeFailed: 'Не удалось загрузить схему. Места ниже доступны и без неё.',
   loadingMap: 'Загружаем схему',
@@ -667,8 +668,9 @@ const EN: Strings = {
     `Our own rough map, not to scale. Markers tagged "Approximate spot" come from gtadb.org anchors (${attribution}).`,
   schemeWiderHint: 'The scheme is wider than the screen; scroll it sideways.',
   mapTilesCaption: (attribution: string, drawn: number, total: number) =>
-    `Map: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. ${drawn} of ${total} markers are drawn, placed at gtadb.org landmarks (${attribution}) and approximate; the rest are only in the list below.`,
+    `Map: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. Markers on the map: ${drawn} of ${total}. Their spots come from gtadb.org landmarks (${attribution}) and are approximate. Markers without an exact spot are only in the lists below.`,
   mapPickedTitle: 'Picked marker',
+  mapLegendTitle: 'Marker colours',
   rockstarFrameCredit: 'Official screenshot, © Rockstar Games.',
   mapSchemeFailed: 'The map did not load. The places below work without it.',
   loadingMap: 'Loading the map',

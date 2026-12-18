@@ -31,7 +31,7 @@ import { NotFoundScreen } from './NotFoundScreen';
 
 // Leonida by levels: the state, a county, a region, a district. Each level draws the points inside it that have
 // coordinates on the map, lists its places with the number of points in them, and the points known right there.
-// Without the map's tiles, or where no point inside has a spot, the level shows its scheme of plates instead.
+// Without the map's tiles the level shows its scheme of plates instead.
 export function MapScreen() {
   const settings = useChosenSettings();
   return <BundleView language={settings.language}>{(bundle) => <MapContent bundle={bundle} />}</BundleView>;
@@ -109,6 +109,7 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
         <MapPicture
           key={placeId}
           points={placePoints}
+          framePoints={data.locations.filter((location) => isPointInPlace(placeId, location, regionsById))}
           settings={settings}
           schemeFile={readSchemeFile(manifest, settings.language, placeId)}
           schemeHeight={readSchemeHeight(manifest, placeId)}

@@ -26,6 +26,12 @@ describe('riseIn', () => {
     );
   });
 
+  it('reads a duration the build wrote in seconds', () => {
+    const { box, animate } = buildBox('.18s');
+    riseIn(box);
+    expect(animate).toHaveBeenCalledWith(expect.any(Array), expect.objectContaining({ duration: 180 }));
+  });
+
   it('does not move at all when the motion tokens are at zero for reduced motion', () => {
     const { box, animate } = buildBox('0ms');
     riseIn(box);

@@ -7,6 +7,7 @@ import type { Mission } from '../libs/bundle/bundleTypes';
 import type { ReadyBundle } from '../libs/bundle/BundleView';
 import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
+import { RecordActions } from '../libs/kit/RecordActions';
 import { FieldList } from '../libs/kit/FieldList';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { buildPath } from '../libs/routing/buildPath';
@@ -60,8 +61,10 @@ function MissionDetails({ bundle, mission, missionsById }: MissionDetailsProps) 
   const lines = describeMission(mission, missionsById, settings, strings);
   return (
     <>
-      <MissionDoneField missionId={mission.id} />
-      <BookmarkToggle kind="missions" id={mission.id} />
+      <RecordActions>
+        <MissionDoneField missionId={mission.id} />
+        <BookmarkToggle kind="missions" id={mission.id} />
+      </RecordActions>
       <FieldList items={lines.map((line) => ({ term: line.term, value: <MissionLineValue parts={line.parts} /> }))} />
       <RecordFacts
         factIds={mission.facts}

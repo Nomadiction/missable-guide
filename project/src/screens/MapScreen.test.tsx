@@ -42,7 +42,7 @@ describe('map', () => {
     stubTiles.load = true;
     renderAppAt('/map', CHAPTER_TWO);
     const caption = await screen.findByText(/GTA VI Map Tiles \(CC BY 4\.0\), map\.gtadb\.org/);
-    expect(caption).toHaveTextContent('На карте 1 из 5 точек');
+    expect(caption).toHaveTextContent('Точек на карте: 1 из 5');
     expect(
       await screen.findByRole('button', { name: 'pier-card violet -1200.5,840', hidden: true }),
     ).toBeInTheDocument();
@@ -63,14 +63,26 @@ describe('map', () => {
   it('draws and counts only the points inside the level on screen', async () => {
     stubTiles.load = true;
     renderAppAt('/map/east', CHAPTER_TWO);
-    expect(await screen.findByText(/GTA VI Map Tiles/)).toHaveTextContent('На карте 1 из 4 точек');
+    expect(await screen.findByText(/GTA VI Map Tiles/)).toHaveTextContent('Точек на карте: 1 из 4');
   });
 
-  it('leaves a county without a point with a spot to its scheme', async () => {
+  it('keeps the tile map on a layer without spots and frames the place by its other points', async () => {
     stubTiles.load = true;
-    renderAppAt('/map/west', CHAPTER_TWO);
-    expect(await screen.findByRole('heading', { level: 1, name: /West County/ })).toBeInTheDocument();
-    expect(screen.queryByText(/GTA VI Map Tiles/)).not.toBeInTheDocument();
+    renderAppAt('/map/east?layer=vehicle', CHAPTER_TWO);
+    expect(await screen.findByText(/GTA VI Map Tiles/)).toHaveTextContent('Точек на карте: 0 из 2');
+    expect(await screen.findByText('frame -1200.5,840')).toBeInTheDocument();
+    expect(screen.queryByText(/Схема своя и условная/)).not.toBeInTheDocument();
+  });
+
+  it('names the colour of every drawn layer under the map', async () => {
+    stubTiles.load = true;
+    renderAppAt('/map', CHAPTER_TWO);
+    const legend = await screen.findByRole('list', { name: 'Цвета точек', hidden: true });
+    expect(
+      within(legend)
+        .getAllByRole('listitem', { hidden: true })
+        .map((entry) => entry.textContent),
+    ).toEqual(['Коллекции']);
   });
 
   it('shows the scheme instead of the map when the tiles do not load', async () => {

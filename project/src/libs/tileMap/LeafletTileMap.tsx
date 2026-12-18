@@ -19,7 +19,8 @@ import {
   TILE_URL_TEMPLATE,
   ZOOM_SNAP,
 } from './constants/tileGrid';
-import type { LeafletTileMapProps, TileMapPoint } from './tileMapTypes';
+import { shouldRefit } from './shouldRefit';
+import type { LeafletTileMapProps, TileMapPoint, TileMapSpot } from './tileMapTypes';
 
 // Game metres to level-0 pixels: x grows east, y grows north while screen rows grow down.
 const GRID_CRS: L.CRS = L.Util.extend({}, L.CRS.Simple, {
@@ -45,10 +46,12 @@ const FIT_PADDING_PX = 32;
 const MARKER_SIZE_PX = 28;
 
 // The only module that knows Leaflet: the screen gives points in game metres and gets ids back.
-export default function LeafletTileMap({ points, pickedId, onPick, onClearPick, onFail }: LeafletTileMapProps) {
+export default function LeafletTileMap({ points, frame, pickedId, onPick, onClearPick, onFail }: LeafletTileMapProps) {
   const elementRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<L.Map | null>(null);
   const markersRef = useRef<L.LayerGroup | null>(null);
+  // Whether the current map has had its first fit; a new map, as in a StrictMode remount, starts unfitted.
+  const hasFittedRef = useRef(false);
   // Leaflet keeps the listeners it was given, so they read the screen's latest handlers through these.
   const pickPoint = useEffectEvent(onPick);
   const failTiles = useEffectEvent(onFail);
@@ -63,6 +66,7 @@ export default function LeafletTileMap({ points, pickedId, onPick, onClearPick, 
     const map = createMap(element, () => failTiles());
     map.on('click', () => clearPick());
     mapRef.current = map;
+    hasFittedRef.current = false;
     markersRef.current = L.layerGroup().addTo(map);
     return () => {
       map.remove();
@@ -74,10 +78,17 @@ export default function LeafletTileMap({ points, pickedId, onPick, onClearPick, 
   const pointKey = points.map((point) => point.id).join(' ');
   useEffect(() => {
     const map = mapRef.current;
-    if (map) {
-      fitPoints(map, points);
+    if (!map) {
+      return;
     }
-    // The view moves when the set of points changes, not when a point is picked.
+    if (!hasFittedRef.current) {
+      // A level without a drawn point still opens on its own place, framed by the spots of its other points.
+      fitSpots(map, points.length > 0 ? points : frame);
+      hasFittedRef.current = true;
+    } else if (shouldRefit(map.getBounds(), points.map(toLatLng))) {
+      fitSpots(map, points);
+    }
+    // The view may move when the set of points changes, never when a point is picked.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pointKey]);
 
@@ -150,12 +161,12 @@ function watchTileFailures(tiles: L.TileLayer, onFail: () => void): void {
   });
 }
 
-function fitPoints(map: L.Map, points: TileMapPoint[]): void {
-  if (points.length === 0) {
+function fitSpots(map: L.Map, spots: TileMapSpot[]): void {
+  if (spots.length === 0) {
     map.fitBounds(STATE_BOUNDS);
     return;
   }
-  const bounds = L.latLngBounds(points.map(toLatLng));
+  const bounds = L.latLngBounds(spots.map(toLatLng));
   map.fitBounds(bounds, { padding: [FIT_PADDING_PX, FIT_PADDING_PX], maxZoom: POINT_ZOOM });
 }
 
@@ -170,6 +181,6 @@ function buildMarker(point: TileMapPoint, isPicked: boolean, onPick: (id: string
   return marker;
 }
 
-function toLatLng(point: TileMapPoint): L.LatLng {
-  return L.latLng(point.y, point.x);
+function toLatLng(spot: TileMapSpot): L.LatLng {
+  return L.latLng(spot.y, spot.x);
 }

@@ -23,6 +23,11 @@ a {
   color: var(--color-link);
 }
 
+/* Plain paragraphs keep the item gap of the kit; the browser's own 1em on both sides would sit off the scale. */
+p {
+  margin: 0 0 var(--space-item);
+}
+
 .kit-screen-title {
   margin: 0 0 var(--space-item);
   font-size: var(--font-size-title);
@@ -360,6 +365,31 @@ a {
   margin-inline-end: calc(-1 * var(--space-tight));
 }
 
+.kit-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-tight) var(--space-item);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--font-size-small);
+}
+
+.kit-legend-entry {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-tight);
+}
+
+/* The same colour table as the markers, so a dot here matches a dot on the map. */
+.kit-legend-dot {
+  flex-shrink: 0;
+  width: var(--legend-dot-size);
+  height: var(--legend-dot-size);
+  border-radius: 50%;
+  background: var(--tone-fill, var(--color-tile-gray));
+}
+
 .kit-badge-list {
   display: flex;
   flex-wrap: wrap;
@@ -473,6 +503,8 @@ a {
 /* A fieldset is as wide as its content by default, which would stretch the page instead of scrolling the row. */
 .kit-fieldset[data-look='chips'] {
   min-inline-size: 0;
+  /* Chips filter what follows, so they stay close to it. */
+  margin-bottom: var(--space-item);
 }
 
 .kit-fieldset[data-look='chips'] .kit-choice-list {
@@ -630,6 +662,46 @@ a {
 .kit-accent-block {
   border-left: var(--border-accent) solid var(--color-danger);
   border-radius: var(--radius-card);
+}
+
+/* A stack spaces its children by its own gap, so the margins they carry elsewhere are dropped here. */
+.kit-accent-block,
+.kit-record-actions {
+  display: grid;
+  gap: var(--space-item);
+}
+
+.kit-accent-block > *,
+.kit-record-actions > * {
+  margin: 0;
+}
+
+.kit-record-actions {
+  margin: 0 0 var(--space-section);
+}
+
+/* A button keeps the width of its words; the rows around it fill the line, so a whole row toggles its control. */
+.kit-record-actions > .kit-button {
+  justify-self: start;
+}
+
+/* Nothing to act on yet (marks still loading, no bookmark): no box, so no gap above the content. */
+.kit-record-actions:empty {
+  display: none;
+}
+
+/* An empty live region waits for its message out of the flow, so it adds no gap; it stays in the page to be heard. */
+.kit-record-actions > .kit-live-region:empty {
+  position: absolute;
+}
+
+/* A checkbox on its own stands one item gap above the content it changes; in a group the group spaces it. */
+.kit-checkbox-field {
+  margin: 0 0 var(--space-item);
+}
+
+.kit-fieldset .kit-checkbox-field {
+  margin: 0;
 }
 
 .kit-pager {

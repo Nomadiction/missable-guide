@@ -19,12 +19,14 @@ export interface TileMapProps extends LeafletTileMapProps {
   caption: string;
   // Laid over the bottom of the map, where the eye already is after a tap: the card of the picked point.
   overlay: ReactNode;
+  // Under the map and over its caption: what the marker colours mean.
+  legend: ReactNode;
 }
 
 // The map over the gtadb tiles with our points. The screen lists the same points as cards, so the picture is hidden
 // from a screen reader, as the scheme is. Its frame stays beside Leaflet, which it only ever wraps, so the kit keeps
 // no map library; KitScreen lists its tokens.
-export function TileMap({ caption, overlay, ...mapProps }: TileMapProps) {
+export function TileMap({ caption, overlay, legend, ...mapProps }: TileMapProps) {
   return (
     <figure className="tile-map-figure">
       <div className="tile-map">
@@ -35,6 +37,8 @@ export function TileMap({ caption, overlay, ...mapProps }: TileMapProps) {
         </div>
         {overlay && <div className="tile-map-overlay">{overlay}</div>}
       </div>
+      {/* The colours explain a picture hidden from a screen reader, so they are hidden with it. */}
+      {legend && <div aria-hidden="true">{legend}</div>}
       <figcaption className="kit-text-hint">{caption}</figcaption>
     </figure>
   );

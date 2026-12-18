@@ -253,7 +253,14 @@ export const MAIN_FILE: MainFile = {
     }),
     buildLocation('dock-car', 'Машина у дока', 'vehicle', 'harbor', { vehicle: 'dock-runner' }),
     buildLocation('club-bike-spot', 'Байк у клуба', 'vehicle', 'west', { vehicle: 'club-bike' }),
-    buildLocation('late-car', 'Машина третьей главы', 'vehicle', 'harbor', { spoiler: 2, chapter_min: 3 }),
+    buildLocation('late-car', 'Машина третьей главы', 'vehicle', 'harbor', {
+      spoiler: 2,
+      chapter_min: 3,
+      coord_source: 'gtadb-anchor',
+      anchor: 'L2',
+      x: 300,
+      y: 400,
+    }),
     buildLocation('hover-pad', 'Площадка', 'helipad', 'harbor', {
       district: 'old-town',
       disputed: true,

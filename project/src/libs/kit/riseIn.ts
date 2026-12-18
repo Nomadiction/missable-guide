@@ -6,7 +6,7 @@ export function riseIn(element: HTMLElement | null): void {
     return;
   }
   const style = getComputedStyle(element);
-  const duration = Number.parseFloat(style.getPropertyValue('--motion-screen'));
+  const duration = readMilliseconds(style.getPropertyValue('--motion-screen'));
   if (!(duration > 0)) {
     return;
   }
@@ -18,4 +18,10 @@ export function riseIn(element: HTMLElement | null): void {
     ],
     { duration, easing: style.getPropertyValue('--motion-ease').trim() || 'ease-out' },
   );
+}
+
+// The build minifies "180ms" to ".18s", so a token may come in either unit.
+function readMilliseconds(token: string): number {
+  const value = Number.parseFloat(token);
+  return token.trim().endsWith('ms') ? value : value * 1000;
 }
