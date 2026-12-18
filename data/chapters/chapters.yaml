@@ -1,0 +1,57 @@
+# Сгенерировано из утверждений тем story-chapter-1..4, глав 5, финала и Strangers & Freaks.
+
+- id: chapter-1
+  title:
+    ru: 'Глава 1: Just Like Paradise'
+    en: 'Chapter 1: Just Like Paradise'
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-name
+  - ch1-point-of-no-return
+  number: 1
+  point_of_no_return: tourist-trap
+- id: chapter-2
+  title:
+    ru: 'Глава 2: Paradise Lost'
+    en: 'Chapter 2: Paradise Lost'
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-name
+  - checking-out-point-of-no-return
+  number: 2
+  point_of_no_return: checking-out
+- id: chapter-3
+  title:
+    ru: 'Глава 3: Tits Ass Drug Money'
+    en: 'Chapter 3: Tits Ass Drug Money'
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-name
+  - sc3-cartel-heist
+  number: 3
+  point_of_no_return: the-cartel-heist
+- id: chapter-4
+  title:
+    ru: 'Глава 4: Vice City, Baby'
+    en: 'Chapter 4: Vice City, Baby'
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-name
+  - ch4-point-of-no-return
+  number: 4
+  point_of_no_return: sunset
+- id: chapter-5
+  title:
+    ru: 'Глава 5: Top of the World, Ma'
+    en: 'Chapter 5: Top of the World, Ma'
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - ch5-name
+  - ch5-point-of-no-return
+  number: 5
+  point_of_no_return: protective-custody

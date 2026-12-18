@@ -1,0 +1,244 @@
+# Источники темы "Глава 4: сюжетные миссии". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: allthings-photo-shoot
+  name: "AllThings.How, GTA 6 Photo Shoot"
+  url: https://allthings.how/gta-6-photo-shoot-walkthrough/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-raul-fate
+  name: "Beebom, GTA 6 Raul Fate"
+  url: https://beebom.com/does-raul-die-in-gta-6/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-close-surveillance
+  name: "GTA BOOM, GTA 6 Close Surveillance"
+  url: https://www.gtaboom.com/gta-6-close-surveillance-walkthrough-367c
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-headliners
+  name: "GTA BOOM, GTA 6 Headliners"
+  url: https://www.gtaboom.com/gta-6-headliners-walkthrough-08b1
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-vcia-takedown
+  name: "GTA BOOM, GTA 6 Vcia Takedown"
+  url: https://www.gtaboom.com/gta-6-vcia-takedown-walkthrough-how-to-complete-the-airport-heist-38a5
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-babysitting
+  name: "gta.wiki, GTA 6 Babysitting"
+  url: https://gta.wiki/w/Adventures_in_Babysitting
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-cash-injections
+  name: "gta.wiki, GTA 6 Cash Injections"
+  url: https://gta.wiki/w/Cash_Injections
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-lawyer-up
+  name: "gta.wiki, GTA 6 Lawyer Up"
+  url: https://gta.wiki/w/Lawyer_Up
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-party-hard
+  name: "gta.wiki, GTA 6 Party Hard"
+  url: https://gta.wiki/w/Party_Hard
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-sunset
+  name: "gta.wiki, GTA 6 Sunset"
+  url: https://gta.wiki/w/Sunset
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-team-building
+  name: "gta.wiki, GTA 6 Team Building"
+  url: https://gta.wiki/w/Team_Building
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-watch-it
+  name: "gta.wiki, GTA 6 Watch It"
+  url: https://gta.wiki/w/Watch_It
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-childs-play
+  name: "PowerPyx, GTA 6 Childs Play"
+  url: https://www.powerpyx.com/?p=373315
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-close-surveillance
+  name: "PowerPyx, GTA 6 Close Surveillance"
+  url: https://www.powerpyx.com/gta-6-close-surveillance/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-fresh-evidence
+  name: "PowerPyx, GTA 6 Fresh Evidence"
+  url: https://powerpyx.com/gta-6-fresh-evidence-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-power-play
+  name: "PowerPyx, GTA 6 Power Play"
+  url: https://www.powerpyx.com/gta-6-power-play/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-team-building
+  name: "PowerPyx, GTA 6 Team Building"
+  url: https://www.powerpyx.com/gta-6-team-building/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-babysitting
+  name: "VGC, GTA 6 Babysitting"
+  url: https://www.videogameschronicle.com/guide/gta-6-adventures-in-babysitting-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-cash-injections
+  name: "VGC, GTA 6 Cash Injections"
+  url: https://www.videogameschronicle.com/guide/gta-6-cash-injections-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-close-surveillance
+  name: "VGC, GTA 6 Close Surveillance"
+  url: https://www.videogameschronicle.com/guide/gta-6-close-surveillance-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-dirty-work
+  name: "VGC, GTA 6 Dirty Work"
+  url: https://www.videogameschronicle.com/guide/gta-6-dirty-work-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-fresh-evidence
+  name: "VGC, GTA 6 Fresh Evidence"
+  url: https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-walkthrough-how-to-complete-the-puzzle/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-party-hard
+  name: "VGC, GTA 6 Party Hard"
+  url: https://www.videogameschronicle.com/guide/gta-6-party-hard-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-photo-shoot
+  name: "VGC, GTA 6 Photo Shoot"
+  url: https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-power-play
+  name: "VGC, GTA 6 Power Play"
+  url: https://www.videogameschronicle.com/guide/gta-6-power-play-walkthrough-how-to-get-the-40000/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-sunset
+  name: "VGC, GTA 6 Sunset"
+  url: https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough-psa-for-gta-6-chapter-4-point-of-no-return/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-team-building
+  name: "VGC, GTA 6 Team Building"
+  url: https://www.videogameschronicle.com/guide/gta-6-team-building-walkthrough-how-to-beat-the-cage-fight/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11

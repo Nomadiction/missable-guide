@@ -1,0 +1,339 @@
+# Трофеи PS5, о которых есть проверенный факт: ранг, скрытый ли, миссия. Названия как в игре, на английском:
+# Rockstar их не переводит. Описаний из игры здесь нет, как получить трофей, говорят утверждения из claims.
+# hidden нет у трофея, о котором ни один проверенный факт не говорит, скрытый ли он. chapter_min учитывает и
+# инструменты и точки банд, которые трофей требует, а не только его миссию.
+
+- id: vice-got-a-price
+  title:
+    ru: "Vice Got a Price!"
+    en: "Vice Got a Price!"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophies-platinum
+  grade: platinum
+- id: just-like-paradise
+  title:
+    ru: "Just Like Paradise"
+    en: "Just Like Paradise"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophies-story-chapters
+  grade: bronze
+  hidden: true
+  missions:
+  - gone-fishing
+- id: paradise-lost
+  title:
+    ru: "Paradise Lost"
+    en: "Paradise Lost"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophies-story-chapters
+  - trophies-chapter-timing
+  grade: bronze
+  hidden: true
+- id: tits-ass-drug-money
+  title:
+    ru: "Tits Ass Drug Money"
+    en: "Tits Ass Drug Money"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - trophies-story-chapters
+  grade: bronze
+  hidden: true
+- id: vice-city-baby
+  title:
+    ru: "Vice City, Baby!"
+    en: "Vice City, Baby!"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - trophies-story-chapters
+  grade: bronze
+  hidden: true
+- id: top-of-the-world-ma
+  title:
+    ru: "Top Of The World, Ma"
+    en: "Top Of The World, Ma"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - trophies-story-chapters
+  grade: bronze
+  hidden: true
+- id: trust
+  title:
+    ru: "Trust"
+    en: "Trust"
+  spoiler: 2
+  chapter_min: 2
+  # The title is also a character's name or a plain word, so it counts as a name only next to its kind's word.
+  title_is_common: true
+  claims:
+  - trophies-story-missions
+  grade: bronze
+  hidden: true
+  missions:
+  - breakfast-run
+- id: break-the-bank
+  title:
+    ru: "Break the Bank"
+    en: "Break the Bank"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - trophies-story-missions
+  grade: bronze
+  hidden: true
+  missions:
+  - the-cartel-heist
+- id: family-matters
+  title:
+    ru: "Family Matters"
+    en: "Family Matters"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - trophies-story-missions
+  grade: bronze
+  hidden: true
+  missions:
+  - childs-play
+- id: dwnfall
+  title:
+    ru: "DWNFALL"
+    en: "DWNFALL"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - trophies-story-missions
+  grade: bronze
+  hidden: true
+  missions:
+  - headliners
+- id: hi-jacked
+  title:
+    ru: "Hi-Jacked"
+    en: "Hi-Jacked"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - trophies-story-missions
+  grade: bronze
+  hidden: true
+  missions:
+  - vcia-takedown
+- id: snow-storm
+  title:
+    ru: "Snow Storm"
+    en: "Snow Storm"
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - trophies-story-missions
+  grade: bronze
+  hidden: true
+  missions:
+  - operation-savage-glory
+- id: the-lone-rider
+  title:
+    ru: "The Lone Rider"
+    en: "The Lone Rider"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - trophy-lone-rider
+  grade: bronze
+  hidden: true
+  missions:
+  - billy-chain
+- id: road-to-rehabilitation
+  title:
+    ru: "Road to Rehabilitation"
+    en: "Road to Rehabilitation"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - trophy-road-to-rehabilitation
+  grade: bronze
+  hidden: true
+  missions:
+  - andy-chain
+- id: spin-on-this
+  title:
+    ru: "Spin On This!"
+    en: "Spin On This!"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - trophy-spin-on-this
+  - sf-tyrone
+  grade: bronze
+  hidden: true
+- id: one-last-thing
+  title:
+    ru: "One Last Thing"
+    en: "One Last Thing"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-one-last-thing
+  grade: bronze
+- id: gunslinger
+  title:
+    ru: "Gunslinger"
+    en: "Gunslinger"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-gunslinger
+  grade: bronze
+- id: catch-me-if-you-can
+  title:
+    ru: "Catch Me If You Can"
+    en: "Catch Me If You Can"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-catch-me-if-you-can
+  grade: bronze
+  hidden: true
+- id: challenging-tank
+  title:
+    ru: "Challenging Tank"
+    en: "Challenging Tank"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-challenging-tank
+  grade: bronze
+  hidden: true
+- id: sneakthief
+  title:
+    ru: "Sneakthief"
+    en: "Sneakthief"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - trophy-sneakthief
+  grade: bronze
+- id: a-classic-blitz-play
+  title:
+    ru: "A Classic Blitz Play"
+    en: "A Classic Blitz Play"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-classic-blitz
+  grade: bronze
+- id: the-goodtime-state
+  title:
+    ru: "The Goodtime State"
+    en: "The Goodtime State"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-goodtime-state
+  grade: bronze
+- id: pest-control
+  title:
+    ru: "Pest Control"
+    en: "Pest Control"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - trophy-pest-control
+  - gang-ops-gradual
+  grade: bronze
+- id: in-the-beginning
+  title:
+    ru: "In The Beginning..."
+    en: "In The Beginning..."
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-in-the-beginning
+  grade: bronze
+  hidden: true
+- id: capital-offense
+  title:
+    ru: "Capital Offense"
+    en: "Capital Offense"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - trophy-capital-offense
+  grade: bronze
+  hidden: true
+- id: lets-go-bowling
+  title:
+    ru: "Let's Go Bowling"
+    en: "Let's Go Bowling"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - trophy-lets-go-bowling
+  - gang-ops-gradual
+  grade: bronze
+  hidden: true
+- id: personal-best
+  title:
+    ru: "Personal Best"
+    en: "Personal Best"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-personal-best
+  grade: bronze
+- id: actions-speak-louder
+  title:
+    ru: "Actions Speak Louder"
+    en: "Actions Speak Louder"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-actions-speak-louder
+  grade: bronze
+  hidden: true
+- id: the-truth-is-out-there
+  title:
+    ru: "The Truth Is Out There"
+    en: "The Truth Is Out There"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - trophy-truth-is-out-there
+  grade: bronze
+  hidden: true
+- id: ten-pin
+  title:
+    ru: "Ten Pin"
+    en: "Ten Pin"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-ten-pin
+  grade: bronze
+  hidden: true
+- id: dime-on-the-dollar
+  title:
+    ru: "Dime on the Dollar"
+    en: "Dime on the Dollar"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - trophy-dime-on-the-dollar
+  grade: bronze
+- id: treat-yo-self
+  title:
+    ru: "Treat Yo Self"
+    en: "Treat Yo Self"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-treat-yo-self
+  grade: bronze

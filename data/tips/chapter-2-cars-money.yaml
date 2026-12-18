@@ -1,0 +1,63 @@
+- id: tip-ch2-first-registration
+  topic: chapter-2-cars-money
+  priority: 1
+  advice:
+    ru: "Первую регистрацию у Мозеса потратьте на машину, которую хотите оставить: она бесплатная, а следующие платные."
+    en: "Spend your first registration with Moses on a car you want to keep: it is free, and the later ones are not."
+  based_on: [registration-unlocks-ch2, first-registration-free]
+
+- id: tip-ch2-scan-before-stealing
+  topic: chapter-2-cars-money
+  priority: 2
+  advice:
+    ru: "Перед угоном просканируйте машину в WAiNK: с трекером Мозес её не возьмёт, а Pay 'n' Spray откроется только в главе 3."
+    en: "Scan a car in WAiNK before you steal it: Moses will not take one with a tracker, and Pay 'n' Spray only opens in Chapter 3."
+  based_on: [moses-no-tracker-only, standard-tracker-pay-n-spray]
+
+- id: tip-ch2-daily-driver
+  topic: chapter-2-cars-money
+  priority: 3
+  advice:
+    ru: "Daily Driver пройдите пораньше: миссия даёт бесплатный гараж и открывает покупку остальных восьми."
+    en: "Do Daily Driver early: it gives a free garage and opens the other eight for purchase."
+  based_on: [daily-driver-free-garage, garages-for-sale-eight]
+
+- id: tip-ch2-garage-budget
+  topic: chapter-2-cars-money
+  priority: 4
+  advice:
+    ru: "На самый дешёвый гараж закладывайте $5 000: источники расходятся, и это верхняя из двух названных цен."
+    en: "Budget $5,000 for the cheapest garage: sources disagree, and this is the higher of the two prices given."
+  based_on: [garage-prices]
+
+- id: tip-ch2-save-15000
+  topic: chapter-2-cars-money
+  priority: 5
+  advice:
+    ru: "Копите $15 000 с начала главы: без них финал не откроется, а гаражи и регистрация оплачиваются из тех же денег."
+    en: "Save toward $15,000 from the start of the chapter: the finale will not open without it, and garages and registration are paid from the same money."
+  based_on: [prepare-for-vice-city-15000, first-registration-free, garages-for-sale-eight]
+
+- id: tip-ch2-save-before-checking-out
+  topic: chapter-2-cars-money
+  priority: 6
+  advice:
+    ru: "Перед Checking Out сделайте ручное сохранение и заберите из мотеля всё нужное: номер закроется навсегда."
+    en: "Before Checking Out, make a manual save and take everything you need from the motel: the room closes for good."
+  based_on: [checking-out-point-of-no-return, no-mission-replay]
+
+- id: tip-ch2-keep-the-money
+  topic: chapter-2-cars-money
+  priority: 7
+  advice:
+    ru: "Тратить всё перед переездом не нужно: в отличие от конца главы 1, деньги переходят в главу 3."
+    en: "There is no need to spend everything before the move: unlike the end of Chapter 1, money carries over to Chapter 3."
+  based_on: [ch2-money-kept, ch1-money-lost]
+
+- id: tip-ch2-bank-the-15000
+  topic: chapter-2-cars-money
+  priority: 8
+  advice:
+    ru: "Держите $15 000 на счёте BuckMe, а не в кармане."
+    en: "Keep the $15,000 in your BuckMe account, not in your pocket."
+  based_on: [prepare-for-vice-city-banked]

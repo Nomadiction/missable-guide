@@ -1,0 +1,244 @@
+# Источники темы "Коллекции: карты, сокровища, журналы, фламинго, стили". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: keengamer-cards
+  name: "KeenGamer, All Collectible Cards in GTA 6: Locations, Sets, Prices, and Rewards"
+  url: https://www.keengamer.com/articles/guides/all-collectible-cards-in-gta-6-locations-sets-prices-and-rewards/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-cards
+  name: "Push Square, GTA 6: Collectible Card Locations"
+  url: https://www.pushsquare.com/guides/gta-6-collectible-card-locations
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-cards
+  name: "Game Rant, What To Do With Collectible Cards In GTA 6"
+  url: https://gamerant.com/gta-6-what-do-collectible-cards-how-sell-where/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-delights-cards
+  name: "Game Rant, All Delights Card Locations in GTA 6"
+  url: https://gamerant.com/gta-6-all-delights-dancers-cards-locations/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-deck-trophy
+  name: "Screen Rant, Three Easiest Trading Card Sets For Don't Touch My Deck"
+  url: https://screenrant.com/gta-6-dont-touch-my-deck-trophy/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-kenton
+  name: "PowerPyx, GTA 6 All Kenton Sets Locations"
+  url: https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-bobcat
+  name: "Game Rant, All Bobcat Dive Site Treasure Locations In GTA 6"
+  url: https://gamerant.com/gta-6-bobcat-dive-site-treasure-location-where-find/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-underwater
+  name: "Push Square, GTA 6: All Underwater Discoveries Locations & Kenton's Treasures"
+  url: https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-underwater
+  name: "PowerPyx, GTA 6 All Underwater Discoveries Locations"
+  url: https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-burg
+  name: "Game Rant, GTA 6 BURG Underwater Research Facility Safe Code"
+  url: https://gamerant.com/gta-6-underwater-meteorite-research-facility-locations-code/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-magazines
+  name: "PowerPyx, GTA 6 All Magazines, Books & Comics Locations"
+  url: https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-magazines
+  name: "Push Square, GTA 6: Magazines, Books, & Comics Locations"
+  url: https://www.pushsquare.com/guides/gta-6-magazines-books-and-comics-locations
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-ch1-missables
+  name: "Screen Rant, GTA 6: All Missables In Chapter 1"
+  url: https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-ch3-missables
+  name: "Screen Rant, GTA 6: All Missables In Chapter 3"
+  url: https://screenrant.com/gta-6-chapter-3-missable-items-quests-weapons/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-ch3-before
+  name: "Game Rant, Do These 3 Things Before Finishing Chapter 3"
+  url: https://gamerant.com/gta-6-chapter-3-collectibles-growler-what-to-do/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-jason-house
+  name: "GTA BOOM, Jason's House Missables Before Tourist Trap"
+  url: https://www.gtaboom.com/gta-6-jasons-house-missables-six-things-to-do-before-the-end-of-chapter-1-c96f
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-flamingos
+  name: "PowerPyx, GTA 6 All Cocaine Flamingo Locations"
+  url: https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-styles
+  name: "PowerPyx, GTA 6 All Styles Locations"
+  url: https://www.powerpyx.com/gta-6-all-styles-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-tattoo-magazines
+  name: "KeenGamer, GTA 6: All Tattoo Magazine Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-tattoo-magazine-locations/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-lucia-styles
+  name: "Game Rant, Lucia Magazine Style Locations In GTA 6"
+  url: https://gamerant.com/gta-6-all-lucia-magazine-styles-locations-where-find/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-watches
+  name: "Beebom, All GTA 6 Luxury Watches and Where to Find Them"
+  url: https://beebom.com/gta-6-luxury-watches-locations/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: xboxplay-cards
+  name: "Xbox Play, What to Do With Collectible Cards"
+  url: https://xboxplay.games/gta-6/gta-6-what-to-do-with-collectible-cards-rewards-guide-77558
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-money-spots
+  name: "Beebom, Best Early Money Spots in GTA 6"
+  url: https://beebom.com/gta-6-best-money-spots/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-flamingos
+  name: "gta.wiki, Cocaine Flamingos"
+  url: https://gta.wiki/w/Cocaine_Flamingos
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: beebom-sell-watches
+  name: "Beebom, Can You Sell Watches in GTA 6"
+  url: https://beebom.com/gta-6-sell-watches/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-cards
+  name: "NiaDB, GTA 6 Collectible Cards"
+  url: https://meowdb.com/gta6/collectibles/cards
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: playerone-underwater
+  name: "Player.One, GTA 6 Underwater Treasure Guide"
+  url: https://www.player.one/gta-6-underwater-treasure-guide-reveals-how-find-hidden-wrecks-complete-all-33-discoveries-164733
+  tier: B
+  kind: guide
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-11

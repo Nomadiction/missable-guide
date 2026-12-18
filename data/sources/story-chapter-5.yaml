@@ -1,0 +1,235 @@
+# Источники темы "Глава 5: сюжетные миссии". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: vgc-bird-in-the-hand
+  name: "VGC, GTA 6 Bird in the Hand walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-bird-in-the-hand-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-bird-in-the-hand
+  name: "PowerPyx, GTA 6 Bird in the Hand Walkthrough"
+  url: https://powerpyx.com/gta-6-bird-in-the-hand-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-bird-in-the-hand
+  name: "GTA BOOM, GTA 6 Bird in the Hand walkthrough"
+  url: https://www.gtaboom.com/gta-6-bird-in-the-hand-walkthrough-2376
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-bird-in-the-hand
+  name: "gta.wiki, Bird in the Hand"
+  url: https://gta.wiki/w/Bird_in_the_Hand
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA
+  accessed_at: 2026-12-11
+
+- id: vgc-taking-liberties
+  name: "VGC, GTA 6 Taking Liberties walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-taking-liberties-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-taking-liberties
+  name: "PowerPyx, GTA 6 Taking Liberties Walkthrough"
+  url: https://powerpyx.com/gta-6-taking-liberties-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-taking-liberties
+  name: "gta.wiki, Taking Liberties"
+  url: https://gta.wiki/w/Taking_Liberties
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA
+  accessed_at: 2026-12-11
+
+- id: beebom-niko
+  name: "Beebom, Is Niko Bellic in GTA 6? Answered"
+  url: https://beebom.com/gta-6-niko-bellic/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: playerone-niko
+  name: "Player.One, Niko Bellic Cameo Was Never Planned"
+  url: https://www.player.one/gta-6s-niko-bellic-cameo-was-never-planned-says-rockstar-164646
+  tier: B
+  kind: editorial
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-vc-baby
+  name: "VGC, GTA 6 VC Baby walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-vc-baby-walkthrough-should-you-help-mattia/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-vc-baby
+  name: "PowerPyx, GTA 6 VC Baby (Talk to Mattia) Walkthrough"
+  url: https://www.powerpyx.com/?p=369860
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-vc-baby
+  name: "gta.wiki, VC Baby"
+  url: https://gta.wiki/w/VC_Baby
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA
+  accessed_at: 2026-12-11
+
+- id: gtawiki-mattia
+  name: "gta.wiki, Mattia Tauro"
+  url: https://gta.wiki/w/Mattia_Tauro
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA
+  accessed_at: 2026-12-11
+
+- id: vgc-doggie-bag
+  name: "VGC, GTA 6 Doggie Bag walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-doggie-bag-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-doggie-bag
+  name: "PowerPyx, GTA 6 Doggie Bag (Meet Vinny) Walkthrough"
+  url: https://powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-doggie-bag
+  name: "GTA BOOM, GTA 6 Doggie Bag walkthrough"
+  url: https://www.gtaboom.com/gta-6-doggie-bag-walkthrough-28b5
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-honest-abe
+  name: "games.gg, Honest Abe mission walkthrough"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-honest-abe-mission-walkthrough/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-honest-abe
+  name: "allthings.how, GTA 6 Honest Abe walkthrough"
+  url: https://allthings.how/gta-6-honest-abe-walkthrough/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-honest-abe
+  name: "gta.wiki, Honest Abe"
+  url: https://gta.wiki/w/Honest_Abe
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA
+  accessed_at: 2026-12-11
+
+- id: powerpyx-unfinished-business
+  name: "PowerPyx, GTA 6 Unfinished Business Walkthrough"
+  url: https://www.powerpyx.com/?p=369863
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-shoot-mendez
+  name: "VGC, Should you shoot Mendez in GTA 6?"
+  url: https://www.videogameschronicle.com/guide/gta-6-should-you-shoot-mendez-in-gta-6/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-end-of-the-road
+  name: "VGC, GTA 6 The End of the Road walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-end-of-the-road
+  name: "PowerPyx, GTA 6 The End of the Road Walkthrough"
+  url: https://www.powerpyx.com/?p=369873
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-end-of-the-road
+  name: "GTA BOOM, GTA 6 End of the Road walkthrough"
+  url: https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-end-of-the-road
+  name: "games.gg, The End of the Road walkthrough (bridge choice)"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-end-of-the-road-walkthrough-bridge-choice/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-all-endings
+  name: "PowerPyx, GTA 6 All Endings"
+  url: https://www.powerpyx.com/gta-6-all-endings/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11

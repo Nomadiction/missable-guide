@@ -1,0 +1,820 @@
+# Источники перепроверки спорного и неподтверждённого от 2026-12-11.
+
+- id: keengamer-police-guide
+  name: "KeenGamer, GTA 6 Police Guide: Agencies, Capri Cops and Robbery Escapes"
+  url: https://www.keengamer.com/articles/guides/gta-6-police-guide-agencies-capri-cops-and-robbery-escapes/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: stealthygaming-wanted
+  name: "StealthyGaming, GTA 6 Wanted Level"
+  url: https://stealthygaming.com/gta-6-wanted-level/
+  tier: D
+  kind: guide
+  origin: stealthygaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: rankedboost-robberies
+  name: "RankedBoost, GTA 6 Robberies"
+  url: https://rankedboost.com/gta/robberies/
+  tier: D
+  kind: guide
+  origin: rankedboost
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-buckme-limit
+  name: "AllThings.How, GTA 6 BuckMe limit"
+  url: https://allthings.how/?p=362114
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-fences
+  name: "gta.wiki, Fences"
+  url: https://gta.wiki/w/Fences
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-stickups
+  name: "AllThings.How, GTA 6 Stick Up Locations: Security and Take Values"
+  url: https://allthings.how/?p=367081
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-smash
+  name: "AllThings.How, GTA 6 Smash 'n' Grabs: Every Pawn Shop and Jewelry Store"
+  url: https://allthings.how/?p=369961
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: xboxplay-illegal-ops
+  name: "xboxplay.games, GTA 6 Illegal Operation Locations: All 40 Spots & Payouts"
+  url: https://xboxplay.games/gta-6/gta-6-illegal-operation-locations-all-40-spots-payouts-77760
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-skip-time
+  name: "KeenGamer, How to Skip Time and Sleep in GTA 6"
+  url: https://www.keengamer.com/articles/guides/how-to-skip-time-and-sleep-in-gta-6-day-length-and-best-time-for-crimes/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-heal
+  name: "KeenGamer, How to Heal in GTA 6"
+  url: https://www.keengamer.com/articles/guides/how-to-heal-in-gta-6-health-regen-zombix-and-street-food/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-aim-settings
+  name: "Game Rant, GTA 6: Best Aim Settings"
+  url: https://gamerant.com/gta-6-best-aim-settings-casual-realistic-gameplay/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-zombix-adrenaline
+  name: "Game Rant, How To Get More Zombix And Adrenaline in GTA 6"
+  url: https://gamerant.com/gta-6-how-get-more-zombix-adrenaline/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-stat-boosts
+  name: "Game Rant, GTA 6 permanent stat upgrades"
+  url: https://gamerant.com/gta-6-all-permanent-stat-upgrades-health-stamina-focus-boosts-grand-theft-auto-6/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: pcgames-satan
+  name: "PC Games, GTA 6: Satan-Mission"
+  url: https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Satan-Mission-1561705/
+  tier: B
+  kind: editorial
+  origin: pcgames
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: tech4gamers-non-lethal
+  name: "Tech4Gamers, GTA 6 Non-Lethal Combat"
+  url: https://gta.tech4gamers.com/gta-6/guides/non-lethal-combat/
+  tier: D
+  kind: guide
+  origin: tech4gamers
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: tech4gamers-time-sleep
+  name: "Tech4Gamers, Time of Day and Sleeping in GTA 6"
+  url: https://gta.tech4gamers.com/gta-6/gameplay/time-of-day-and-sleeping/
+  tier: D
+  kind: guide
+  origin: tech4gamers
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtavibes-skip-time
+  name: "GTA Vibes, GTA 6: How to Skip Time"
+  url: https://www.gtavibes.com/guides/gta-6-how-to-skip-time-sleep-day-length
+  tier: D
+  kind: guide
+  origin: gtavibes
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaguide-hud-icons
+  name: "gta.guide, On-screen icons in GTA 6"
+  url: https://gta.guide/gta-6/guides/gta-6-hud-icons
+  tier: D
+  kind: guide
+  origin: gtaguide
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-stealth
+  name: "AllThings.How, GTA 6: How to Crouch and Do a Stealth Takedown"
+  url: https://allthings.how/gta-6-stealth-takedown-how-to-crouch/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-food
+  name: "AllThings.How, GTA 6: How to Buy Food and Eat"
+  url: https://allthings.how/gta-6-how-to-buy-food-eat/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-iguana
+  name: "games.gg, GTA 6 Iguana Shooting Challenge"
+  url: https://games.gg/grand-theft-auto-vi/guides/how-to-complete-iguana-shooting-challenge-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: igeeksblog-iguana
+  name: "iGeeksBlog, GTA 6 Iguana Shooting Challenge"
+  url: https://www.igeeksblog.com/gta-6-iguana-shooting-challenge/
+  tier: D
+  kind: guide
+  origin: igeeksblog
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: respec-criminal-profiles
+  name: "respec.net, All Criminal Profiles in GTA 6"
+  url: https://www.respec.net/guide/316-gta-6-criminal-profiles-view-change-professional-irredeemable
+  tier: D
+  kind: guide
+  origin: respec
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: ozc-wasted-busted
+  name: "Of Zen and Computing, GTA 6 Wasted and Busted"
+  url: https://www.ofzenandcomputing.com/gta-6-wasted-and-busted/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-cheats
+  name: "PowerPyx, GTA 6 All Cheats"
+  url: https://www.powerpyx.com/gta-6-all-cheats/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: shacknews-controls
+  name: "Shacknews, GTA 6 PS5 controls"
+  url: https://www.shacknews.com/article/151396/gta6-ps5-controls
+  tier: D
+  kind: guide
+  origin: shacknews
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gameta-moses
+  name: "gameta, How to Sell Stolen Cars to Moses in GTA 6"
+  url: https://gameta.gg/gta6/guides/selling-cars-to-moses/
+  tier: D
+  kind: guide
+  origin: gameta
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabites-moses
+  name: "GTA Bites, Most Expensive Cars to Sell in GTA 6"
+  url: https://www.gtabites.com/guides/gta-6-most-expensive-cars-to-sell
+  tier: D
+  kind: guide
+  origin: gtabites
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-car-damage
+  name: "KeenGamer, GTA VI Car Damage Explained"
+  url: https://www.keengamer.com/articles/guides/gta-vi-car-damage-explained-and-how-to-fix-cars/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-scooter-bros
+  name: "AllThings.How, GTA 6 Scooter Bros App"
+  url: https://allthings.how/?p=367428
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gametyrant-scooter-premium
+  name: "GameTyrant, Is Scooter Bros Premium Worth Buying in GTA 6?"
+  url: https://gametyrant.com/news/is-scooter-bros-premium-worth-buying-in-gta-6
+  tier: D
+  kind: editorial
+  origin: gametyrant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-la-perle-garage
+  name: "KeenGamer, GTA 6 La Perle Garage Code, Location and Free Car"
+  url: https://www.keengamer.com/articles/guides/gta-6-la-perle-garage-code-location-and-free-car/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-toros
+  name: "AllThings.How, GTA 6 Pegassi Toros Location"
+  url: https://allthings.how/?p=370236
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: altchar-toros
+  name: "AltChar, Grand Theft Auto 6: How to Find the Pegassi Toros"
+  url: https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-pegassi-toros-aFLPc4p7txmC
+  tier: D
+  kind: guide
+  origin: altchar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-garages
+  name: "PowerPyx, GTA 6 All Garage Locations"
+  url: https://powerpyx.com/gta-6-all-garage-locations
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-ahol
+  name: "PowerPyx, GTA 6 All Ahol Street Art Locations"
+  url: https://powerpyx.com/gta-6-all-ahol-street-art-locations-geographies-of-trash
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: xboxplay-garages
+  name: "xboxplay.games, GTA 6 All Garage Locations & Prices"
+  url: https://xboxplay.games/gta-6/gta-6-all-garage-locations-amp-prices-full-map-guide-77414
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: ofzen-impound
+  name: "Of Zen and Computing, How to Get Impounded Car Back in GTA 6"
+  url: https://www.ofzenandcomputing.com/how-to-get-impounded-car-back-gta-6-impound-locations-fee/
+  tier: D
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: libertycity-impound
+  name: "LibertyCity.net, GTA 6 map, impound lots"
+  url: https://libertycity.net/map/gta6/impound-lots/
+  tier: C
+  kind: fan_db
+  origin: libertycity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-meditation
+  name: "PowerPyx, GTA 6 All Meditation Spot Locations"
+  url: https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-pool
+  name: "PowerPyx, GTA 6 All Pool Opponent Locations"
+  url: https://www.powerpyx.com/gta-6-all-pool-opponent-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-join-street-race
+  name: "PowerPyx, GTA 6 Join a Street Race Walkthrough"
+  url: https://www.powerpyx.com/?p=369787
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-freddie
+  name: "PowerPyx, GTA 6 Retest Freddie's Defenses"
+  url: https://www.powerpyx.com/gta-6-retest-freddies-defenses/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-trophy-list
+  name: "Beebom, GTA 6 Trophy & Achievements List"
+  url: https://beebom.com/gta-6-trophy-achievements-list/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-trophy-list
+  name: "Insider Gaming, Complete GTA 6 Trophy List"
+  url: https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/
+  tier: B
+  kind: editorial
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: kotaku-accessibility
+  name: "Kotaku, GTA 6 accessibility options"
+  url: https://kotaku.com/gta-6-has-an-impressive-number-of-accessibility-options-to-make-the-game-less-frustrating-2000758984
+  tier: B
+  kind: editorial
+  origin: kotaku
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: kotaku-24h-shops
+  name: "Kotaku, Here's why you can get a haircut at 3 AM in GTA 6"
+  url: https://kotaku.com/heres-why-you-can-get-a-haircut-at-3-am-in-gta-6-2000757815
+  tier: B
+  kind: editorial
+  origin: kotaku
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vandal-drones
+  name: "Vandal, GTA 6: Todas las carreras de Drones Top Fun"
+  url: https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/drones-top-fun
+  tier: B
+  kind: editorial
+  origin: vandal
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-freddie
+  name: "gta.wiki, Retest Freddie's Defenses"
+  url: https://gta.wiki/?diff=2348575
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: theclick-buckme-interest
+  name: "The Click, GTA 6 BuckMe interest not working"
+  url: https://www.theclick.gg/gta-6-buckme-interest-not-working/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-save-future
+  name: "PowerPyx, GTA 6 Save for the Future Walkthrough"
+  url: https://powerpyx.com/gta-6-save-for-the-future-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: thegamer-ch1-ponr
+  name: "TheGamer, Make Sure To Do These Things Before Completing GTA 6's First Chapter"
+  url: https://www.thegamer.com/gta-6s-act-1-has-a-big-point-of-no-return-and-youll-lose-everything/
+  tier: B
+  kind: editorial
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: completegta6-trophies
+  name: "completegta6, GTA 6 trophies: missable and platinum roadmap"
+  url: https://completegta6.com/how-to/gta-6-trophies-missable-platinum-roadmap/
+  tier: D
+  kind: guide
+  origin: completegta6
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: ofzen-ch3-missables
+  name: "Of Zen and Computing, GTA 6 Chapter 3 Missables"
+  url: https://www.ofzenandcomputing.com/gta-6-chapter-3-missables-and-items-to-get-before-it-ends/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: svg-endings-explained
+  name: "SVG, Every Confirmed GTA 6 Ending Explained"
+  url: https://www.svg.com/2334860/gta-6-endings-explained/
+  tier: B
+  kind: guide
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: comicbook-endings
+  name: "ComicBook.com, Every Known Ending of GTA 6 Explained"
+  url: https://comicbook.com/gaming/list/every-known-ending-of-gta-6-explained-how-to-unlock-each-of-them/
+  tier: B
+  kind: guide
+  origin: comicbook
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-making-gainz
+  name: "PowerPyx, GTA 6 Making Gainz Walkthrough"
+  url: https://powerpyx.com/gta-6-making-gainz-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-photomode
+  name: "Insider Gaming, Does GTA 6 Have Photomode? Photo Studio and Snapmatic"
+  url: https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/
+  tier: B
+  kind: editorial
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: stealthygaming-photo-mode
+  name: "StealthyGaming, GTA 6 Photo Mode"
+  url: https://stealthygaming.com/gta-6-photo-mode/
+  tier: D
+  kind: guide
+  origin: stealthygaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-photo-studio-controls
+  name: "AllThings.How, GTA 6 Photo Studio controls on PS5"
+  url: https://allthings.how/?p=361849
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-hurricane
+  name: "KeenGamer, GTA 6: How to Unlock Hurricane Weather"
+  url: https://www.keengamer.com/articles/guides/gta-6-hurricane-weather-guide-freddies-questline-walkthrough/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-parachute
+  name: "games.gg, GTA 6: How to Get a Parachute"
+  url: https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-get-a-parachute/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gameriv-ch3-missables
+  name: "GameRiv, GTA 6: All Missable Content in Chapter 3"
+  url: https://gameriv.com/gta-6-chapter-3-all-missables/
+  tier: D
+  kind: guide
+  origin: gameriv
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-wrestling
+  name: "Beebom, All GTA 6 Wrestling Moves"
+  url: https://beebom.com/all-gta-6-wrestling-moves/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-nonlethal-run
+  name: "Insider Gaming, GTA 6 non-lethal run"
+  url: https://insider-gaming.com/gta-6-nonlethal-run-confirmed/
+  tier: B
+  kind: editorial
+  origin: polygon
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: bloxodes-boat
+  name: "Bloxodes, GTA 6 How to Get a Boat"
+  url: https://bloxodes.com/articles/gta-6-how-to-get-a-boat
+  tier: D
+  kind: guide
+  origin: bloxodes
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-boats
+  name: "FinalBoss, GTA 6 Boat and Jet Ski Locations"
+  url: https://finalboss.io/gta-6-boats-marinas-jet-skis
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-vcia-takedown
+  name: "PowerPyx, GTA 6 VCIA Takedown Walkthrough"
+  url: https://www.powerpyx.com/?p=369851
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-character-deaths
+  name: "Beebom, Who Dies in GTA 6? All Main Character Deaths Explained"
+  url: https://beebom.com/all-gta-6-character-deaths/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-backseat-pilot
+  name: "PowerPyx, GTA 6 The Last Mile: Backseat Pilot Walkthrough"
+  url: https://www.powerpyx.com/?p=372375
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-backseat-pilot
+  name: "GTA BOOM, GTA 6 Backseat Pilot walkthrough"
+  url: https://www.gtaboom.com/gta-6-backseat-pilot-walkthrough-a3d0
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-cellerichain
+  name: "PowerPyx, GTA 6 Climbing the Cellerichain Walkthrough"
+  url: https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-bulletproof
+  name: "games.gg, All Bulletproof Car Locations GTA 6"
+  url: https://games.gg/grand-theft-auto-vi/guides/all-bulletproof-car-locations-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-caracara-4x4
+  name: "gta.wiki, Caracara 4x4"
+  url: https://gta.wiki/w/Caracara_4x4
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamertweak-winch
+  name: "GamerTweak, How to get and use a winch in GTA 6"
+  url: https://gamertweak.com/get-use-winch-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamertweak
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboss-customization
+  name: "GTABoss, GTA 6 Car Customization"
+  url: https://www.gtaboss.gg/gta-6/guides/gta-6-car-customization
+  tier: D
+  kind: guide
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-just-a-scratch
+  name: "Beebom, GTA 6 Just a Scratch mission"
+  url: https://beebom.com/gta-6-just-a-scratch-mission/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-joey
+  name: "NiaDB, Joey"
+  url: https://meowdb.com/gta6/npcs/joey
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gameoverdrive-la-perle
+  name: "Game Overdrive, GTA 6 La Perle: bairro, onde fica"
+  url: https://gameoverdrive.com.br/gta-6-la-perle-bairro-onde-fica/
+  tier: D
+  kind: editorial
+  origin: gameoverdrive
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-cash-injections
+  name: "PowerPyx, GTA 6 Cash Injections Walkthrough"
+  url: https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-photo-mode-selfie
+  name: "Game Rant, How to Use Photo Mode in GTA 6"
+  url: https://gamerant.com/gta-6-photo-mode-selfie-camera/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: screenrant-dumpster-lawyer
+  name: "Screen Rant, GTA 6: Should You Pay The Dumpster Lawyer Or Refuse?"
+  url: https://screenrant.com/gta-6-pay-refuse-dumpster-lawyer/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-sahara-driver
+  name: "VGC, GTA 6 Full Sahara Driver secret mission walkthrough"
+  url: https://videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: theclick-sahara-driver
+  name: "The Click, GTA 6 Sahara Driver"
+  url: https://www.theclick.gg/gta-6-sahara-driver/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-fitness
+  name: "Insider Gaming, How Fitness Works in GTA 6"
+  url: https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-clear-skies
+  name: "Beebom, GTA 6 Clear Skies Mission Guide"
+  url: https://beebom.com/gta-6-clear-skies-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: nerdschalk-swamped
+  name: "NerdsChalk, rescue Lori in Swamped"
+  url: https://nerdschalk.com/rescue-lori-swamped-mission-gta-6/
+  tier: D
+  kind: guide
+  origin: nerdschalk
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-caught-slipping
+  name: "PowerPyx, GTA 6 Caught Slipping Walkthrough"
+  url: https://www.powerpyx.com/?p=369808
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-sinfrontera
+  name: "PowerPyx, GTA 6 Sinfrontera National Bank Walkthrough"
+  url: https://www.powerpyx.com/?p=369806
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-security-expert
+  name: "PowerPyx, GTA 6 Security Expert Walkthrough"
+  url: https://www.powerpyx.com/?p=369807
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-sinfrontera
+  name: "gta.wiki, Sinfrontera National Bank (mission)"
+  url: https://gta.wiki/wiki/Sinfrontera_National_Bank_(mission)
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11

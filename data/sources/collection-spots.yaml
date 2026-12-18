@@ -1,0 +1,100 @@
+# Источники темы "Места коллекций: сокровища Кентона и билборды Peewees". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gamerant-noche
+  name: "Game Rant, All Treasures in Nuestra Senora de la Noche"
+  url: https://gamerant.com/gta-6-nuestra-senora-de-la-noche-treasure-locations/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-etica-laxa
+  name: "Game Rant, All Treasures in Nuestra Senora de la Etica Laxa"
+  url: https://gamerant.com/gta-6-nuestra-senora-de-la-etica-laxa-treasure-locations/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-cinco-torres
+  name: "Game Rant, All Treasures in Urca de Cinco Torres"
+  url: https://gamerant.com/gta-6-urca-de-cinco-torres-treasure-locations/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-lujuriosa
+  name: "Game Rant, All Treasures in Nuestra Senora Lujuriosa"
+  url: https://gamerant.com/gta-6-nuestra-senora-lujuriosa-treasure-locations/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-diving-1
+  name: "GTA BOOM, Treasure Diving: Kenton's Shipwreck Locations"
+  url: https://www.gtaboom.com/gta-6-treasure-hunting-2b73
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-diving-2
+  name: "GTA BOOM, Treasure Diving Part 2"
+  url: https://www.gtaboom.com/gta-6-kenton-treasure-diving-part-2-6889
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-belpoint
+  name: "GTA BOOM, Belpoint Strait Dive Site"
+  url: https://www.gtaboom.com/gta-6-belpoint-strait-dive-treasure-locations-88cd
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-bobcat
+  name: "GTA BOOM, Bobcat Dive Site"
+  url: https://www.gtaboom.com/gta-6-bobcat-dive-site-treasure-locations-4db2
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-kenton
+  name: "FinalBoss, Kenton Diving Guide"
+  url: https://finalboss.io/gta-6-kenton-underwater-discoveries
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-key-lento
+  name: "gta.wiki, Key Lento"
+  url: https://gta.wiki/w/Key_Lento
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-kenton-wrecks
+  name: "NiaDB, GTA 6 Kenton wrecks"
+  url: https://meowdb.com/gta6/collectibles/kenton-wrecks
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-13

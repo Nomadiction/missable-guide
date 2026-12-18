@@ -1,0 +1,847 @@
+id: safehouses-garages
+title:
+  ru: "Убежища и гаражи"
+  en: "Safehouses and garages"
+spoiler: 2
+chapter_min: 1
+group: world
+order: 50
+
+claims:
+  - id: safehouses-five-no-buying
+    statement:
+      ru: "Убежищ пять, по одному на главу, и купить дом нельзя: из недвижимости продаются только гаражи."
+      en: "There are five safehouses, one per chapter, and no home can be bought: garages are the only property for sale."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-property
+        note: "Дом купить нельзя, только гаражи"
+      - source: gamerant-apartments
+        note: "Новое жильё в начале каждой главы"
+      - source: screenrant-safehouses
+        note: "Пять убежищ по главам"
+
+  - id: safehouse-old-closed
+    statement:
+      ru: "После переезда прежнее убежище недоступно, оставить его нельзя."
+      en: "Once you move, the previous safehouse is closed and cannot be kept."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-apartments
+        note: "Старым пользоваться нельзя"
+      - source: vgc-property
+        note: "Каждое покидают в своей миссии"
+
+  - id: safehouse-jason-house
+    statement:
+      ru: "Дом Джейсона в Leonida Keys отдаёт ему Брайан, и он служит убежищем всю главу 1."
+      en: "Jason's house in the Leonida Keys is given to him by Brian and serves as the safehouse through Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-safehouses
+        note: "Leonida Keys Safehouse, вся глава 1"
+      - source: vgc-property
+        note: "Покидают в Home, Sweet Home"
+      - source: insidergaming-new-safehouse
+        note: "Конец после главы 1"
+
+  - id: safehouse-jason-house-features
+    statement:
+      ru: "В доме Джейсона есть кровать, шкаф, холодильник, тренажёры на веранде, баскетбольное кольцо и причал для рыбалки."
+      en: "Jason's house has a bed, a wardrobe, a fridge, a deck gym, a basketball hoop and a dock for fishing."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-ch1-house
+        note: "Полный список"
+      - source: gamerant-apartments
+        note: "Список удобств"
+      - source: redbull-daily-routine
+        note: "Бесплатный зал на веранде"
+
+  - id: stash-floorboard
+    statement:
+      ru: "Тайник под половицей у кровати Джейсона: по треугольнику туда кладут и оттуда берут наличные."
+      en: "The floorboard stash by Jason's bed takes and gives back cash with Triangle."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-ch1-house
+        note: "Половица у кровати"
+      - source: gtawiki-jasons-stash
+        note: "Тайник с деньгами и фото"
+
+  - id: stash-cap-20000
+    statement:
+      ru: "Лимит $20 000 относится к наличным при себе, лимит тайника под половицей источники не называют."
+      en: "The $20,000 cap applies to cash on your person; sources give no cap for the floorboard stash."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pcgamer-bank-cash
+        note: "$20000 при себе, лишнее в тайник"
+      - source: allthings-cash-limit
+        note: "$20000 при себе"
+      - source: gamertagmythras-bank
+        note: "То же"
+
+  - id: house-repairs-count
+    statement:
+      ru: "Ремонтов у дома Джейсона четыре; на карте задач пять, так как стена и её покраска в один из трёх цветов идут отдельными строками, но делаются вместе."
+      en: "Jason's house has four repairs; the map shows five tasks because the wall and its paint job (one of three colours) are listed separately but done together."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-jasons-house
+        note: "Четыре проекта"
+      - source: svg-jason-house
+        note: "Четыре проекта"
+      - source: gamesradar-ch1-house
+        note: "Пять работ, считая покраску отдельно"
+      - source: gtabase-house-repairs
+        note: "Пять задач на карте, стена и покраска вместе"
+
+  - id: safehouse-starlet-motel
+    statement:
+      ru: "Убежище главы 2 это номер в мотеле Starlet в Port Gellhorn, его покидают навсегда в миссии Checking Out."
+      en: "The Chapter 2 safehouse is a room at the Starlet Motel in Port Gellhorn, left for good in the mission Checking Out."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-property
+        note: "Мотель до Checking Out"
+      - source: screenrant-safehouses
+        note: "Мотель главы 2"
+      - source: insidergaming-new-safehouse
+        note: "После Discharge Time"
+
+  - id: bayside-leave-ocean-beach
+    statement:
+      ru: "Квартиру в Bayside покидают в первой миссии главы 4 Ocean Beach: она начинается, когда после The Cartel Heist возвращаешься в квартиру."
+      en: "The Bayside apartment is left in Ocean Beach, the first Chapter 4 mission, which starts when you return to the flat after The Cartel Heist."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-ocean-beach
+        note: "Сборы и отъезд в Ocean Beach"
+      - source: timesaver-safehouses
+        note: "Начало главы 4"
+
+  - id: safehouse-console
+    statement:
+      ru: "Приставку в доме Джейсона (в игре её зовут и JoySystem, и JoyStation) Кэл подключает в миссии Feng Shui главы 1. На ней три игры: Tenebrae Lux, Street Trash III и Time Jackers: Rewind. По ходу сюжета доступ к ней на время пропадает."
+      en: "Cal sets up the console at Jason's house (called both JoySystem and JoyStation in game) in the Chapter 1 mission Feng Shui. It has three games: Tenebrae Lux, Street Trash III and Time Jackers: Rewind. Access is lost for parts of the story."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesgg-tv-games
+        note: "Первый источник"
+      - source: gamesradar-ch1-feng-shui
+        note: "Кэл подключает в Feng Shui"
+      - source: pushsquare-trophy
+        note: "Три игры с главы 1"
+      - source: insidergaming-arcade
+        note: "Те же три игры"
+
+  - id: y-hotel-room-701
+    statement:
+      ru: "Номер 701 на седьмом этаже Y Hotel становится домом в первой миссии главы 4, Ocean Beach."
+      en: "Room 701 on the seventh floor of the Y Hotel becomes home in Ocean Beach, the first Chapter 4 mission."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-ocean-beach
+        note: "Заселение в Ocean Beach"
+      - source: allthings-y-hotel
+        note: "Седьмой этаж, конец коридора"
+      - source: gamerant-apartments
+        note: "Номер главы 4"
+
+  - id: y-hotel-features
+    statement:
+      ru: "В номере 701 гардероб с новыми нарядами главы 4, две спальни, балкон и полка с коллекционными картами."
+      en: "Room 701 has a wardrobe with new Chapter 4 outfits, two bedrooms, a balcony and a shelf with your collectible cards."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-ocean-beach
+        note: "Новые наряды в гардеробе"
+      - source: allthings-y-hotel
+        note: "Список удобств"
+      - source: timesaver-safehouses
+        note: "Две спальни, балкон"
+
+  - id: y-hotel-call-car
+    statement:
+      ru: "В Y Hotel машину подают по телефону из номера или через служащего у входа."
+      en: "At the Y Hotel your car is brought round by the room phone or by the staff at the entrance."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-safehouses
+        note: "Телефон или служащий"
+      - source: allthings-y-hotel
+        note: "Меню парковщика"
+
+  - id: y-hotel-old-cars-thompson
+    statement:
+      ru: "Прежние машины при заселении Валентина перегоняет в гараж Thompson Court."
+      en: "On moving in, Valentina has your old cars moved to Thompson Court Garage."
+    status: unverified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: allthings-y-hotel
+        note: "Первый источник"
+
+  - id: y-hotel-fridge-paid
+    statement:
+      ru: "Еда и напитки из холодильника в Y Hotel платные."
+      en: "Food and drink from the Y Hotel fridge cost money."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-apartments
+        note: "Fridge (Costs Extra)"
+      - source: allthings-y-hotel
+        note: "$12 до $18"
+
+  - id: y-hotel-gym
+    statement:
+      ru: "Абонемент в зал Y Hotel стоит $1 200, а номер 701 (убежище главы 4) даёт бесплатный доступ."
+      en: "The Y Hotel gym membership costs $1,200; Room 701 (the Chapter 4 safehouse) includes free access."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-gyms
+        note: "$1200"
+      - source: allthings-y-hotel
+        note: "$1200 в списке залов"
+      - source: gamerant-apartments
+        note: "Номер 701 даёт бесплатный зал"
+      - source: everyeye-gyms
+        note: "Бесплатно для жильцов"
+      - source: gamesgg-gyms
+        note: "$1200"
+      - source: xboxplay-gyms
+        note: "$1200"
+
+  - id: penthouse-place
+    statement:
+      ru: "Пентхаус Джорджо стоит в Pegassi Residences в Tequesta Retreat и служит домом в главе 5."
+      en: "Giorgio's penthouse is in Pegassi Residences in Tequesta Retreat and is home in Chapter 5."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-penthouse
+        note: "Tequesta Retreat, глава 5"
+      - source: powerpyx-giorgio
+        note: "Pegassi Residences Penthouse"
+      - source: vgc-property
+        note: "Пентхаус в главе 5"
+
+  - id: penthouse-features
+    statement:
+      ru: "В пентхаусе есть спортзал, бассейн, гардероб, оружейный шкаф, гараж с суперкарами Джорджо и вертолётная площадка."
+      en: "The penthouse has a gym, a pool, a wardrobe, a gun locker, a garage with Giorgio's supercars and a helipad."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-penthouse
+        note: "Поэтажный список"
+      - source: vgc-property
+        note: "Гиперкары и вертолёт"
+
+  - id: penthouse-skygarage-register
+    statement:
+      ru: "Машины Джорджо из гаража пентхауса можно регистрировать на себя."
+      en: "Giorgio's cars in the penthouse garage can be registered to you."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-penthouse
+        note: "Брать, регистрировать, продавать"
+      - source: allthings-giorgio-penthouse
+        note: "Thrax за $100000"
+
+  - id: penthouse-after-story
+    statement:
+      ru: "После титров игра возвращает к моменту перед финалом, поэтому пентхаус Джорджо снова цел и остаётся убежищем."
+      en: "After the credits the game takes you back to just before the finale, so Giorgio's penthouse is intact again and stays your safehouse."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-giorgio
+        note: "Первый источник"
+      - source: gamerant-points-of-no-return
+        note: "Возврат к точке невозврата главы 5"
+      - source: gamingbible-ponr
+        note: "Перед кабинетом Эйба"
+      - source: redbull-garages
+        note: "Последний дом до титров"
+
+  - id: wardrobe-outfits-trunk
+    statement:
+      ru: "В гардеробе 10 мест под свои наряды, и до пяти нарядов можно положить в багажник личной машины."
+      en: "The wardrobe keeps 10 custom outfits, and up to five outfits can go in your personal vehicle's trunk."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-customisation
+        note: "10 мест, 5 в багажнике"
+      - source: gamesradar-ch1-house
+        note: "До пяти в машине"
+      - source: allthings-y-hotel
+        note: "5/5 outfits in trunk"
+
+  - id: safehouse-sleep
+    statement:
+      ru: "Сон в кровати убежища переносит время вперёд, к выбранной части суток."
+      en: "Sleeping in a safehouse bed skips time ahead to a chosen part of the day."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-ch1-house
+        note: "Перенос времени сном"
+      - source: redbull-daily-routine
+        note: "Сон и выносливость"
+      - source: allthings-y-hotel
+        note: "Rest, Sleep"
+      - source: gamesradar-skip-time
+        note: "Четыре варианта, sleep-four-presets"
+
+  - id: safehouse-shower
+    statement:
+      ru: "Душ в убежище даёт прибавку к Focus."
+      en: "A safehouse shower gives a Focus boost."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-daily-routine
+        note: "Focus"
+      - source: allthings-y-hotel
+        note: "Focus buffed"
+      - source: gfinity-fitness-wellbeing
+        note: "Focus; выносливость даёт сон"
+      - source: ofzen-stats
+        note: "Небольшая прибавка Focus"
+    variants:
+      - statement:
+          ru: "Душ даёт прибавку к выносливости."
+          en: "The shower gives a stamina boost."
+        sources:
+          - source: gamesradar-ch1-house
+            note: "Выносливость"
+
+  - id: rydeme-home
+    statement:
+      ru: "В RydeMe можно выбрать текущее убежище точкой поездки, а пропуск дороги стоит $100."
+      en: "RydeMe lets you pick your current safehouse as the destination, and skipping the journey costs $100."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: playerone-fast-travel
+        note: "Убежище, пропуск $100"
+      - source: digit-fast-travel
+        note: "То же"
+
+  - id: garages-unlock-gradually
+    statement:
+      ru: "Не все восемь гаражей продаются сразу: часть появляется в приложении по ходу сюжета."
+      en: "Not all eight garages are on sale at once: some appear in the app as the story goes on."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-property
+        note: "Открываются по ходу сюжета"
+      - source: meowdb-garages
+        note: "В начале главы 2 в списке семь"
+    variants:
+      - statement:
+          ru: "Все восемь гаражей можно купить сразу после Daily Driver."
+          en: "All eight garages can be bought right after Daily Driver."
+        sources:
+          - source: gtabase-garages
+            note: "Все сразу"
+          - source: keengamer-garages
+            note: "Все восемь после Daily Driver"
+          - source: powerpyx-garages
+            note: "Все гаражи в приложении сразу"
+
+  - id: garage-price-list
+    statement:
+      ru: "Полные цены гаражей: Mitchell Auto Center $5 000, Persistence Road $9 500, 7th Avenue $15 000, Store n' Bolt $21 000, Wyatt Motors $27 000, Vela Rota Drive $30 000, Bonita Court $42 500, Atlantic Court $50 000. Со скидкой BuckMe Gold каждый гараж на 20% дешевле, отсюда второй список от $4 000 до $40 000."
+      en: "Full garage prices: Mitchell Auto Center $5,000, Persistence Road $9,500, 7th Avenue $15,000, Store n' Bolt $21,000, Wyatt Motors $27,000, Vela Rota Drive $30,000, Bonita Court $42,500, Atlantic Court $50,000. The BuckMe Gold discount takes 20% off each, which gives the second list of $4,000 to $40,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-garages
+        note: "Видно в игре"
+      - source: keengamer-garages
+        note: "Те же цены"
+      - source: insidergaming-family-savings
+        note: "20% на гаражи у BuckMe Gold"
+      - source: gtabase-money-safe
+        note: "То же"
+      - source: gtabase-garages
+        note: "Нижний список, ровно 80%"
+      - source: vgc-property
+        note: "От $4000 до $40000"
+
+  - id: garage-gold-price
+    statement:
+      ru: "С BuckMe Gold приложение показывает цены гаражей на 20% ниже, например Bonita Court за $34 000 вместо $42 500: отсюда второй список цен в гайдах."
+      en: "With BuckMe Gold the app shows garage prices 20% lower, Bonita Court at $34,000 instead of $42,500, which explains the second price list in guides."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: meowdb-garages
+        note: "Видно в игре: $34000 вместо $42500"
+      - source: keengamer-garages
+        note: "Mitchell за $4000 с Gold"
+
+  - id: garage-locations
+    statement:
+      ru: "Mitchell Auto Center стоит в Kelly County у Port Gellhorn, Persistence Road в Belville, 7th Avenue в Salton, Store n' Bolt и Wyatt Motors в Ambrosia, Vela Rota Drive в Capri, Atlantic Court в Ocean Beach."
+      en: "Mitchell Auto Center is in Kelly County near Port Gellhorn, Persistence Road in Belville, 7th Avenue in Salton, Store n' Bolt and Wyatt Motors in Ambrosia, Vela Rota Drive in Capri, Atlantic Court in Ocean Beach."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-garages
+        note: "Таблица мест"
+      - source: meowdb-garages
+        note: "То же"
+      - source: vgc-property
+        note: "То же"
+
+  - id: garage-bonita-district
+    statement:
+      ru: "Bonita Court стоит на Washington Island."
+      en: "Bonita Court is on Washington Island."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-property
+        note: "Washington Island"
+      - source: giga-garages
+        note: "То же"
+      - source: beebom-garages
+        note: "Bay Harbor на Washington Island, к северу от Washington Beach"
+      - source: keengamer-garages
+        note: "Washington Island, Vice Beach"
+      - source: xboxplay-garages
+        note: "В центре Washington Island"
+    variants:
+      - statement:
+          ru: "Bonita Court стоит в Washington Beach."
+          en: "Bonita Court is in Washington Beach."
+        sources:
+          - source: meowdb-garages
+            note: "Washington Beach"
+
+  - id: garage-little-boxes
+    statement:
+      ru: "Бронзовый трофей Little Boxes дают за покупку всех восьми гаражей из приложения, бесплатные не считаются."
+      en: "The bronze trophy Little Boxes is for buying all eight app garages; free garages do not count."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-garages
+        note: "Все восемь покупных"
+      - source: meowdb-garages
+        note: "То же"
+      - source: playerone-laptop-puzzle
+        note: "Del Rio не считается"
+
+  - id: garage-thompson-court
+    statement:
+      ru: "Thompson Court в Ocean Beach на два места дают бесплатно после миссии главы 4 Company Cars."
+      en: "Thompson Court in Ocean Beach, two spaces, comes free after the Chapter 4 mission Company Cars."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-garages
+        note: "После Company Cars, 2 места"
+      - source: giga-garages
+        note: "То же"
+      - source: meowdb-garages
+        note: "Бесплатный гараж в главе 4"
+
+  - id: garage-ch5-pair
+    statement:
+      ru: "После Operation Savage Glory бесплатно открываются NE 15th Street в Stockyard на два места и гараж Pegassi Residences на три, самый большой в игре."
+      en: "Operation Savage Glory gives NE 15th Street in Stockyard, two spaces, and the Pegassi Residences garage, three spaces, the largest in the game."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-garages
+        note: "2 и 3 места"
+      - source: keengamer-garages
+        note: "То же"
+      - source: giga-garages
+        note: "То же"
+
+  - id: garage-southside-storage
+    statement:
+      ru: "Гараж с Cheetah от 1010 называется Southside Storage, открывается кодом 1010 и вмещает одну машину."
+      en: "The 1010 Cheetah's garage is Southside Storage, opened with code 1010, with one space."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-1010-murals
+        note: "Код 1010"
+      - source: giga-garages
+        note: "Одно место"
+
+  - id: garage-diablo-roofing
+    statement:
+      ru: "Гараж Diablo Roofing на одно место дают за все 112 рисунков Ahol."
+      en: "The one-space Diablo Roofing garage is the reward for all 112 Ahol street art pieces."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: giga-garages
+        note: "Первый источник"
+      - source: powerpyx-garages
+        note: "Одно место, награда за Ahol"
+      - source: powerpyx-ahol
+        note: "Всего 112 работ Ahol"
+
+  - id: garage-caledonia
+    statement:
+      ru: "Гараж GTA+ называется Caledonia Boulevard Garage: Crosstown, одно место, с главы 3 при активной подписке."
+      en: "The GTA+ garage is Caledonia Boulevard Garage: Crosstown, one space, from Chapter 3 with an active subscription."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: meowdb-garages
+        note: "Название на карте"
+      - source: playerone-gtaplus
+        note: "Crosstown, одна машина, глава 3"
+
+  - id: garage-shore-court-pack
+    statement:
+      ru: "Shore Court в Ocean Beach с '55 Vapid Stanier входит в набор Vintage Vice City Pack: он был бонусом предзаказа, а теперь продаётся за $4.99."
+      en: "Shore Court in Ocean Beach with the '55 Vapid Stanier is part of the Vintage Vice City Pack, a pre-order bonus now sold for $4.99."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-vintage-pack
+        note: "$4.99, гараж и Stanier"
+      - source: insidergaming-vintage-pack
+        note: "Гараж в Ocean Beach, $4.99"
+      - source: beebom-garages
+        note: "Набор предзаказа со Stanier; эксклюзив Ultimate это Paradise Garage"
+      - source: playerone-vintage-pack
+        note: "Stanier и Shore Court, $4.99"
+      - source: gtaboom-vintage-pack
+        note: "Не часть Ultimate"
+
+  - id: garage-bonus-lockers
+    statement:
+      ru: "В бонусных гаражах Paradise, Shore Court и Caledonia Boulevard есть шкаф для оружия и место для сбыта краденого."
+      en: "The bonus garages Paradise, Shore Court and Caledonia Boulevard have a weapon locker and a place to fence stolen goods."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-vintage-pack
+        note: "Шкаф и сбыт в Shore Court"
+      - source: playerone-gtaplus
+        note: "То же в Caledonia"
+      - source: meowdb-garages
+        note: "Шкаф в части гаражей"
+
+  - id: scooter-bros-delivery
+    statement:
+      ru: "Приложение Scooter Bros привозит любую свою машину за плату, а текущую отгоняет на хранение."
+      en: "The Scooter Bros app delivers any car you own for a fee and takes the current one back to storage."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-personal-vehicles
+        note: "Доставка и возврат"
+      - source: meowdb-garages
+        note: "То же"
+      - source: keengamer-garages
+        note: "Забрать через приложение"
+
+  - id: scooter-bros-premium
+    statement:
+      ru: "Scooter Bros Premium даёт три бесплатные доставки и одну бесплатную доставку со штрафстоянки в день."
+      en: "Scooter Bros Premium gives three free deliveries and one free impound retrieval a day."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-impound
+        note: "Три доставки и одна стоянка"
+      - source: beebom-impound
+        note: "Три доставки и одна со штрафстоянки"
+    variants:
+      - statement:
+          ru: "Premium даёт три доставки в день, а возвращение со штрафстоянки тратит все оставшиеся."
+          en: "Premium gives three deliveries a day, and an impound retrieval uses up all that remain."
+        sources:
+          - source: meowdb-garages
+            note: "Три кредита"
+
+  - id: registered-car-recover
+    statement:
+      ru: "Разбитую или потерянную зарегистрированную машину можно вернуть за плату, незарегистрированная пропадает насовсем."
+      en: "A wrecked or lost registered car can be recovered for a fee; an unregistered one is gone for good."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-personal-vehicles
+        note: "Возврат через Scooter Bros"
+      - source: gtabase-personal-vehicles
+        note: "Звонок Джои"
+      - source: meowdb-owning-cars
+        note: "Видно в игре"
+
+  - id: impound-how
+    statement:
+      ru: "Машину эвакуируют, если погибнуть или попасться в ней либо бросить её в погоне; на карте её видно, а вернуть можно взломом штрафстоянки с розыском или через Scooter Bros."
+      en: "A car is impounded if you die or get busted in it or ditch it in a chase; it shows on the map and comes back by breaking into the lot, with a wanted level, or through Scooter Bros."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-impound
+        note: "Причины и два способа"
+      - source: gamesradar-personal-vehicles
+        note: "Штрафстоянка"
+      - source: altchar-impound
+        note: "То же"
+
+  - id: impound-lots-count
+    statement:
+      ru: "Штрафстоянок 11, они в пяти округах."
+      en: "There are 11 impound lots across five counties."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-impound
+        note: "Первый источник"
+      - source: libertycity-impound
+        note: "11 стоянок в пяти округах"
+    variants:
+      - statement:
+          ru: "Штрафстоянок четыре: Key Lento, Hamlet, Port Gellhorn и Vice City Parking Department."
+          en: "There are four impound lots: Key Lento, Hamlet, Port Gellhorn and the Vice City Parking Department."
+        sources:
+          - source: beebom-impound
+            note: "Перечислены четыре стоянки"
+          - source: ofzen-impound
+            note: "Та же четвёрка"
+
+  - id: unregistered-parked-stays
+    statement:
+      ru: "Угнанная машина, оставленная в гараже, не пропадает, но своей от этого не становится."
+      en: "A stolen car left in a garage stays there but does not become yours."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-personal-vehicles
+        note: "Нужна регистрация"
+      - source: vgc-property
+        note: "То же"
+      - source: slashgear-register
+        note: "То же"
+
+  - id: gtaplus-sale-bonus
+    statement:
+      ru: "С GTA+ продажа своих машин приносит на 10% больше."
+      en: "With GTA+ selling owned cars pays 10% more."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: playerone-gtaplus
+        note: "Плюс 10%"
+      - source: meowdb-garages
+        note: "То же"

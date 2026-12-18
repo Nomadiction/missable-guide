@@ -1,0 +1,411 @@
+id: stats-training
+title:
+  ru: "Прокачка: залы, тренировки и статы"
+  en: "Training: gyms, workouts and stats"
+spoiler: 1
+chapter_min: 1
+group: systems
+order: 50
+
+claims:
+  - id: gyms-nine-total
+    statement:
+      ru: "В Вайс-Сити девять спортзалов: Muscle Sands в Ocean Beach бесплатный, остальные берут разовый взнос от $250 до $1 800, общий для Джейсона и Люсии."
+      en: "Vice City has nine gyms: Muscle Sands in Ocean Beach is free and the rest charge a one-time fee from $250 to $1,800 shared by Jason and Lucia."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-gyms
+        note: "Девять залов, Muscle Sands за $0"
+      - source: redbull-daily-routine
+        note: "Таблица девяти залов с ценами"
+      - source: spawningpoint-stats
+        note: "Те же цены, взнос общий"
+
+  - id: gyms-outdoor
+    statement:
+      ru: "Два зала под открытым небом: Muscle Sands на пляже и Aichi Condominiums Outdoor Gym на Washington Island."
+      en: "Two gyms are outdoors: Muscle Sands on the beach and the Aichi Condominiums Outdoor Gym on Washington Island."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-daily-routine
+        note: "Оба помечены уличными"
+      - source: powerpyx-gyms
+        note: "Aichi уличный"
+      - source: gamesgg-fitness
+        note: "Muscle Sands на песке"
+
+  - id: gyms-map-filter
+    statement:
+      ru: "Залы видны на карте синей гантелью, когда снят туман, и включаются фильтром Map > Activities > Fitness."
+      en: "Gyms show on the map as a blue dumbbell once the fog is cleared, and the Map > Activities > Fitness filter shows them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-gyms
+        note: "Синяя гантель, фильтр Fitness"
+      - source: beebom-stats
+        note: "Map > Activities > Fitness"
+
+  - id: starlet-motel-gym
+    statement:
+      ru: "У бассейна Starlet Motel, убежища главы 2, стоит бесплатный уличный тренажёрный уголок."
+      en: "The Starlet Motel, the Chapter 2 safehouse, has free outdoor workout gear by the pool."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesgg-fitness
+        note: "Бесплатный уголок у бассейна"
+
+  - id: jason-home-heavy-bag
+    statement:
+      ru: "Дома у Джейсона боксёрскую грушу для кардио берут в сарае под домом и вешают там же."
+      en: "At Jason's house the heavy bag for Cardio is taken from the shed below the house and hung there."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-stamina
+        note: "Груша из сарая под домом"
+      - source: beebom-stats
+        note: "Грушу ставят из кладовки"
+      - source: gamesgg-fitness
+        note: "Груша в сарае"
+
+  - id: cardio-gym-and-kayak
+    statement:
+      ru: "Кроме бега, велосипеда и плавания, кардио качают каяк, беговая дорожка, велотренажёр и боксёрская груша."
+      en: "Besides running, cycling and swimming, Cardio is trained by kayaking, the treadmill, the exercise bike and the heavy bag."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-daily-routine
+        note: "Дорожка, велотренажёр, груша, каяк"
+      - source: beebom-stats
+        note: "То же, тренажёры с молнией"
+      - source: keengamer-stamina
+        note: "Зал быстрее бега"
+
+  - id: strength-workout-three-exercises
+    statement:
+      ru: "Полная силовая тренировка это три упражнения: после них игра пишет Workout Complete, а если уйти раньше, пишет, что прогресс потерян."
+      en: "A full strength workout is three exercises: the game then shows Workout Complete, and quitting early tells you the gains are lost."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-daily-routine
+        note: "Три упражнения"
+      - source: gamesgg-fitness
+        note: "Три упражнения, Workout Complete"
+      - source: spawningpoint-stats
+        note: "Оба текста игры"
+
+  - id: workout-effort-scales
+    statement:
+      ru: "Чем выше уровень стата, тем больше подходов нужно, чтобы дойти до белой черты на шкале."
+      en: "The higher the stat level, the more sets it takes to reach the white line on the bar."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-stats
+        note: "Объём зависит от уровня"
+      - source: tech4gamers-fitness
+        note: "Нужные очки растут с уровнем"
+      - source: comicbook-stats
+        note: "Со временем веса тяжелее"
+
+  - id: workout-one-per-day
+    statement:
+      ru: "Силу и кардио можно тренировать примерно раз в игровые сутки: следующее окно открывается примерно через день."
+      en: "Strength and Cardio can be trained about once per in-game day: the next window opens about a day later."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: comicbook-stats
+        note: "Около суток, протеин полдня"
+      - source: tech4gamers-fitness
+        note: "Одна тренировка в сутки"
+      - source: spawningpoint-stats
+        note: "Сессия за игровой день"
+
+  - id: decay-not-single-miss
+    statement:
+      ru: "Один пропущенный период тренировок уровень не снимает: он падает после нескольких игровых суток без тренировок."
+      en: "One missed workout window does not cost a level: it drops after several in-game days without training."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-challenges
+        note: "На максимуме можно пропустить два"
+      - source: tech4gamers-fitness
+        note: "Потеря после нескольких суток"
+      - source: spawningpoint-stats
+        note: "Несколько дней подряд"
+
+  - id: decay-two-windows-safe
+    statement:
+      ru: "На четвёртом уровне можно пропустить два периода тренировок без потери уровня."
+      en: "At level 4 you can miss two workout windows without losing the level."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-challenges
+        note: "Два периода без потери"
+
+  - id: focus-no-daily-cap
+    statement:
+      ru: "У Focus нет дневного потолка и окон: его можно качать подряд, пока ждёшь окна для силы и кардио."
+      en: "Focus has no daily cap or windows: it can be trained back to back while you wait for the Strength and Cardio windows."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-stats
+        note: "Нет окон и лимита"
+      - source: gamesgg-focus
+        note: "Дневного лимита нет"
+
+  - id: focus-range-repeat
+    statement:
+      ru: "Быстрее всего Focus растёт в Rodgers Ranch & Shooting Range с главы 2: пропуск стоит $5, а за каждую попытку Market Range Beginner Focus прибавляет при любом счёте."
+      en: "Focus grows fastest at Rodgers Ranch & Shooting Range from Chapter 2: the pass is $5, and every Market Range Beginner attempt adds Focus whatever the score."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-stats
+        note: "Focus даже при провале"
+      - source: gamesgg-focus
+        note: "При любом счёте, самый быстрый"
+      - source: powerpyx-stats
+        note: "Около 5 секунд, повтор через Quit"
+
+  - id: focus-gain-per-activity
+    statement:
+      ru: "Примерные прибавки Focus: медитация около 12%, мини-гольф 10%, бильярд 8%, тир от 4%, баскетбол около 3%, засчитанный выстрел в голову около 1%."
+      en: "Approximate Focus gains: meditation about 12%, mini golf 10%, pool 8%, the range from 4%, basketball about 3%, a counted headshot about 1%."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-stats
+        note: "Таблица процентов"
+      - source: ofzen-increase-stats
+        note: "Те же шесть приблизительных чисел, что у Beebom: похоже на пересказ, поэтому независимым не считается"
+
+  - id: focus-fishing-gain
+    statement:
+      ru: "Каждая пойманная рыба даёт около 10% Focus."
+      en: "Each fish caught gives about 10% Focus."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-focus
+        note: "Около 10% за рыбу"
+    variants:
+      - statement:
+          ru: "Пойманная рыба даёт около 5% Focus."
+          en: "A fish caught gives about 5% Focus."
+        sources:
+          - source: beebom-stats
+            note: "Рыбалка около 5%"
+
+  - id: fitness-challenges-daily
+    statement:
+      ru: "Испытания Fitness на расстояние: 5 миль пешком, 15 миль на велосипеде и 3 мили вплавь, каждое за одни игровые сутки; Gym Member засчитывается за абонемент в любой зал."
+      en: "Distance Fitness challenges: 5 miles on foot, 15 miles by bicycle and 3 miles swimming, each within one in-game day; Gym Member counts any gym membership."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-challenges
+        note: "Все четыре условия"
+      - source: powerpyx-challenges
+        note: "То же, мили и километры"
+      - source: gtawiki-challenges
+        note: "То же"
+
+  - id: fitness-regimes
+    statement:
+      ru: "Strength Regime и Cardio Regime требуют держать четвёртый уровень у Джейсона и Люсии одновременно пять игровых суток подряд."
+      en: "Strength Regime and Cardio Regime require level 4 on both Jason and Lucia at once for five in-game days in a row."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-challenges
+        note: "Пять дней подряд, оба"
+      - source: powerpyx-challenges
+        note: "То же, тренироваться вместе"
+      - source: gtawiki-challenges
+        note: "То же"
+
+  - id: fitness-route-challenges
+    statement:
+      ru: "Маршрутные испытания: Waning Sands Run от ворот пирса The Tip быстрее 13 минут без урона, Tequesta Swim от Tequesta Retreat до Starfish Island быстрее 15 минут, Southwind Cycle от Williams Guest House до Chicky's Tiki Bar быстрее 22 минут без падения."
+      en: "Route challenges: Waning Sands Run from The Tip pier gate in under 13 minutes without damage, Tequesta Swim from Tequesta Retreat to Starfish Island in under 15, Southwind Cycle from Williams Guest House to Chicky's Tiki Bar in under 22 without falling off."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-challenges
+        note: "Три маршрута и лимиты"
+      - source: powerpyx-challenges
+        note: "То же, советы по темпу"
+      - source: gtawiki-challenges
+        note: "То же"
+
+  - id: balanced-workout-late
+    statement:
+      ru: "Для Balanced Workout за одни сутки нужны все виды тренажёров, а вместе они есть только в зале пентхауса Pegassi Residences и в Ajax Gym, поэтому испытание делается с главы 5 или после финала."
+      en: "Balanced Workout needs every equipment type in one in-game day, found together only across the Pegassi Residences penthouse gym and Ajax Gym, so it is done from Chapter 5 or after the finale."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-challenges
+        note: "Пентхаус и Ajax, глава 5"
+      - source: theclick-fitness-challenges
+        note: "19 упражнений в двух залах"
+
+  - id: final-flush-stamina
+    statement:
+      ru: "Побочная цепочка The Final Flush доступна с главы 1 и навсегда поднимает максимум выносливости тому, кто её прошёл."
+      en: "The Final Flush side chain is available from Chapter 1 and permanently raises max stamina for the character who completes it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-stat-boosts
+        note: "Выносливость, глава 1"
+      - source: niadb-stat-boosts
+        note: "Stamina, глава 1"
+      - source: spawningpoint-stats
+        note: "Выносливость навсегда"
+
+  - id: final-flush-start
+    statement:
+      ru: "The Final Flush начинается со сканирования в WAiNK плаката No Flushers с QR-кодом в туалете на Corsair Key: дальше ответить TRUTH и ехать в Frank's Waffles."
+      en: "The Final Flush starts by scanning a No Flushers QR poster with WAiNK in the Corsair Key restroom, then replying TRUTH and heading to Frank's Waffles."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-final-flush
+        note: "Плакат, WAiNK, ответ TRUTH"
+      - source: niadb-stat-boosts
+        note: "Corsair Key, Frank's Waffles"
+
+  - id: fastest-max-route
+    statement:
+      ru: "Быстрее всего статы растут так: с Coffee Break в главе 2 тренировать силу и кардио вдвоём в одно окно и пить протеин после, а Focus добирать медитациями и тиром между окнами."
+      en: "Stats grow fastest this way: from Coffee Break in Chapter 2, train Strength and Cardio as a pair in one window with protein afterwards, and fill Focus with meditations and the range between windows."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-stats
+        note: "Вдвоём, протеин, тир"
+      - source: gamesgg-fitness
+        note: "Вдвоём сразу обоим"
+      - source: spawningpoint-stats
+        note: "После Coffee Break вдвое меньше"
+
+  - id: no-hidden-skills
+    statement:
+      ru: "Статов три: Strength (здоровье), Cardio (выносливость) и Focus."
+      en: "There are three stats: Strength (health), Cardio (stamina) and Focus."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: kamilabs-stats
+        note: "Три шкалы против семи"
+      - source: screenrant-stats
+        note: "Три главных стата"
+      - source: powerpyx-stats
+        note: "Три стата"
+      - source: insidergaming-fitness
+        note: "Strength, cardio, focus"

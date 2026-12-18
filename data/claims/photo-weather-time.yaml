@@ -1,0 +1,597 @@
+id: photo-weather-time
+title:
+  ru: "Фоторежим, погода и время суток"
+  en: "Photo mode, weather and time of day"
+spoiler: 1
+chapter_min: 1
+group: activities
+order: 50
+
+claims:
+  - id: sleep-four-presets
+    statement:
+      ru: "Во сне в кровати своего убежища выбирают одно из четырёх времени пробуждения: Morning, Noon, Evening или Night."
+      en: "Sleeping in your safehouse bed offers four wake-up times: Morning, Noon, Evening or Night."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-skip-time
+        note: "Четыре варианта"
+      - source: thegamer-day-length
+        note: "То же"
+      - source: gtabase-time-guide
+        note: "Sleep Until, четыре"
+
+  - id: sleep-preset-times
+    statement:
+      ru: "Варианты будят около 7:00, 12:30, 18:00 и в полночь; точный час выбрать нельзя."
+      en: "The presets wake you at about 7:00, 12:30, 18:00 and midnight; an exact hour cannot be picked."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-time-guide
+        note: "Часы"
+      - source: finalboss-skip-time
+        note: "То же"
+      - source: gamesgg-skip-time
+        note: "Примерный период"
+      - source: keengamer-skip-time
+        note: "Выбор части суток, не часа"
+      - source: tech4gamers-time-sleep
+        note: "7:00, 12:30, 18:00, 00:01"
+      - source: gtavibes-skip-time
+        note: "Те же четыре времени"
+
+  - id: sleep-how
+    statement:
+      ru: "Лечь на кровать (Rest), нажать квадрат (Sleep) и выбрать время крестовиной вверх и вниз."
+      en: "Lie on the bed (Rest), press Square to Sleep and pick the time with D-pad up and down."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-time-of-day
+        note: "Квадрат на кровати"
+      - source: gtabase-time-guide
+        note: "Rest, Sleep, вверх и вниз"
+
+  - id: sleep-next-day
+    statement:
+      ru: "Если выбранное время раньше текущего, герой проснётся в это время уже на следующий игровой день."
+      en: "If the chosen time is earlier than now, you wake at that time on the next in-game day."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-day-length
+        note: "Первый источник"
+
+  - id: sleep-own-safehouse-only
+    statement:
+      ru: "Спать можно только в текущем убежище, а оно меняется с главой."
+      en: "You can sleep only in your current safehouse, which changes with the chapter."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-time-guide
+        note: "Первый источник"
+      - source: keengamer-skip-time
+        note: "Укрытие меняется с главой"
+      - source: tech4gamers-time-sleep
+        note: "Только кровать текущего укрытия"
+
+  - id: sleep-hourglass-risk
+    statement:
+      ru: "Сон может пропустить задания с ограничением по времени, на карте они с песочными часами; перед сном проверьте карту."
+      en: "Sleeping can miss time-limited jobs, marked on the map with an hourglass; check the map before sleeping."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-skip-time
+        note: "Песочные часы"
+      - source: gamesgg-skip-time
+        note: "Можно пропустить"
+      - source: finalboss-skip-time
+        note: "Закончить до сна"
+
+  - id: repairs-skip-time
+    statement:
+      ru: "Время суток сдвигают ещё некоторые сюжетные миссии."
+      en: "Some story missions also change the time of day."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-skip-time
+        note: "Первый источник"
+      - source: keengamer-skip-time
+        note: "Миссии меняют время"
+
+  - id: day-length
+    statement:
+      ru: "Полные игровые сутки длятся 144 реальные минуты: 6 минут на игровой час."
+      en: "A full in-game day lasts 144 real minutes: 6 minutes per in-game hour."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-time-guide
+        note: "144 минуты"
+      - source: gamesgg-skip-time
+        note: "То же"
+      - source: finalboss-skip-time
+        note: "То же"
+      - source: keengamer-skip-time
+        note: "144 минуты, 6 минут на час"
+      - source: tech4gamers-time-sleep
+        note: "6 минут на игровой час"
+    variants:
+      - statement:
+          ru: "Сутки длятся 120 реальных минут: 5 минут на игровой час."
+          en: "A day lasts 120 real minutes: 5 minutes per in-game hour."
+        sources:
+          - source: thegamer-day-length
+            note: "120 минут"
+
+  - id: clock-on-phone
+    statement:
+      ru: "Игровое время видно на телефоне: крестовина вверх."
+      en: "The game time is shown on the phone: D-pad up."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-beginners
+        note: "Время на телефоне"
+      - source: gamesgg-skip-time
+        note: "То же"
+
+  - id: sleep-stamina-effect
+    statement:
+      ru: "Сон влияет на выносливость: без сна она получает штраф, а выспавшийся герой получает бонус."
+      en: "Sleep affects stamina: without it there is a penalty, and a rested character gets a bonus."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-daily-routine
+        note: "Штраф без сна"
+      - source: gamesgg-skip-time
+        note: "Well Rested"
+
+  - id: night-police
+    statement:
+      ru: "Ночью полиция приезжает медленнее, особенно вдали от больших городов."
+      en: "At night police respond more slowly, especially away from big cities."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-time-of-day
+        note: "Дольше ночью"
+      - source: redbull-beginners
+        note: "Время суток меняет реакцию"
+
+  - id: night-buildings-occupied
+    statement:
+      ru: "Ночью в доступных зданиях чаще кто-то есть, чем днём."
+      en: "At night enterable buildings are more likely to have people inside than by day."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-time-of-day
+        note: "Первый источник"
+      - source: keengamer-skip-time
+        note: "Ночью жильцы дома"
+
+  - id: night-dark-remote
+    statement:
+      ru: "Ночью глухие места карты очень темные, исследовать их труднее."
+      en: "At night remote parts of the map get very dark and are harder to explore."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-daily-routine
+        note: "Первый источник"
+
+  - id: kirk-night-meet
+    statement:
+      ru: "Цепочка Кирка про Skunk Ape идёт ночью: встреча у Pelican River ночью, а чучела после заката светятся ярче и находятся легче."
+      en: "Kirk's Skunk Ape chain runs at night: the meeting at Pelican River is at night, and the effigies glow brighter after dark and are easier to find."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-skunk-ape
+        note: "Ночью, чучела"
+      - source: finalboss-skip-time
+        note: "Нужна ночь"
+      - source: gamesradar-skip-time
+        note: "Цепочка ночью"
+
+  - id: ch2-clock-bug-fixed
+    statement:
+      ru: "Ошибку, из-за которой в главе 2 не шло время суток, исправило обновление от 2026-11-30."
+      en: "A bug that stopped the time of day in Chapter 2 was fixed by the 2026-11-30 update."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись 2026-11-30"
+
+  - id: weather-bug-fixed
+    statement:
+      ru: "На старте погода могла подолгу не меняться. Rockstar исправила это 2026-11-23, а 2026-11-30 исправила застрявшую или слишком быструю смену погоды."
+      en: "At launch the weather could stay the same for long stretches. Rockstar fixed it on 2026-11-23, then fixed stuck or very fast weather changes on 2026-11-30."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-launch-updates
+        note: "Погода не менялась"
+      - source: rockstar-tu-930-087-001
+        note: "Застревала или менялась быстро"
+      - source: insidergaming-weather
+        note: "Баг с запуска"
+      - source: gamingbible-weather-bug
+        note: "Вечное солнце на PS5"
+
+  - id: rain-storms-random
+    statement:
+      ru: "Дождь и грозы приходят случайно и не требуют открытия, в отличие от ураганов."
+      en: "Rain and thunderstorms come at random and need no unlock, unlike hurricanes."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insidergaming-weather
+        note: "Случайные"
+      - source: gamingbible-weather-bug
+        note: "Только ураганы требуют миссии"
+
+  - id: hurricane-rare
+    statement:
+      ru: "Даже после задания Фредди ураган редкое случайное событие."
+      en: "Even after Freddie's job a hurricane is a rare random event."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-hurricane
+        note: "Редко"
+      - source: insidergaming-weather
+        note: "Малая вероятность"
+      - source: screenrant-freddie
+        note: "Встретите позже"
+
+  - id: hurricane-effects
+    statement:
+      ru: "В ураган сильный ливень и ветер, летит мусор, видимость падает, деревья гнутся, а машины сносит ветром."
+      en: "A hurricane brings heavy rain and wind, flying debris and low visibility; trees bend and vehicles fight the wind."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-freddie
+        note: "Ливень, ветер, мусор"
+      - source: gamesradar-hurricane
+        note: "Видимость"
+      - source: dexerto-storm-chaser
+        note: "Деревья, машины"
+
+  - id: hurricane-slippery
+    statement:
+      ru: "В ураган на дорогах стоит вода и падает видимость, так что ехать стоит медленнее."
+      en: "In a hurricane water lies on the roads and visibility drops, so drive slower."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-hurricane
+        note: "Первый источник"
+      - source: keengamer-hurricane
+        note: "Вода на дорогах, сбавить скорость"
+
+  - id: photo-studio-from-prologue
+    statement:
+      ru: "Photo Studio работает с первого управления Люсией в прологе, а камера телефона появляется, когда управление переходит к Джейсону."
+      en: "Photo Studio works from the first moment you control Lucia in the prologue; the phone camera arrives once you control Jason."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-photo-mode
+        note: "Оба пункта"
+      - source: sportskeeda-photo-mode
+        note: "Studio с пролога"
+      - source: gtabase-phone-photos
+        note: "Камера с Джейсоном"
+
+  - id: photo-studio-lights
+    statement:
+      ru: "В Photo Studio можно поставить до пяти источников света и менять их цвет, яркость, размер и угол луча."
+      en: "Photo Studio takes up to five lights with adjustable colour, intensity, size and beam angle."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-photo-mode
+        note: "Пять, цвет и яркость"
+      - source: sportskeeda-photo-mode
+        note: "Пять"
+      - source: techradar-photo-studio
+        note: "Размер и угол луча"
+      - source: gfinity-photo-mode
+        note: "Типы света"
+
+  - id: photo-studio-filters
+    statement:
+      ru: "В Photo Studio 17 фильтров, а ещё виньетка, зерно, контраст и насыщенность."
+      en: "Photo Studio has 17 filters plus vignette, grain, contrast and saturation."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: techradar-photo-studio
+        note: "17, виньетка, зерно"
+      - source: sportskeeda-photo-mode
+        note: "17"
+      - source: gfinity-photo-mode
+        note: "Контраст, насыщенность"
+
+  - id: photo-studio-fov-ratios
+    statement:
+      ru: "Угол обзора в Photo Studio до 48,5 градуса, соотношений сторон восемь."
+      en: "Photo Studio field of view goes up to 48.5 degrees, with eight aspect ratios."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: sportskeeda-photo-mode
+        note: "Первый источник"
+
+  - id: photo-studio-hide
+    statement:
+      ru: "В Photo Studio можно убрать героя из кадра и выключить эффекты интерфейса, например индикатор низкого здоровья."
+      en: "Photo Studio can hide the character and turn off HUD effects such as the low-health indicator."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-photo-mode
+        note: "Скрыть героя"
+      - source: sportskeeda-photo-mode
+        note: "Character и Gameplay Effects"
+
+  - id: photo-studio-no-weather-time
+    statement:
+      ru: "Погоду и время суток Photo Studio не меняет."
+      en: "Photo Studio cannot change the weather or time of day."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-photo-mode
+        note: "Первый источник"
+      - source: insidergaming-photomode
+        note: "Погоды и времени нет"
+      - source: stealthygaming-photo-mode
+        note: "То же, прямо"
+
+  - id: photo-studio-cutscenes
+    statement:
+      ru: "Photo Studio открывается и в роликах, но часть настроек там недоступна."
+      en: "Photo Studio also opens in cutscenes, but some settings are unavailable there."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-photo-mode
+        note: "Первый источник"
+      - source: insidergaming-photomode
+        note: "В роликах, эффектов меньше"
+      - source: stealthygaming-photo-mode
+        note: "Часть настроек недоступна"
+
+  - id: photo-studio-vehicle-lights
+    statement:
+      ru: "В Photo Studio можно включать фары и поворотники машины."
+      en: "Photo Studio can switch a vehicle's headlights and turn signals."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: techradar-photo-studio
+        note: "Первый источник"
+      - source: allthings-photo-studio-controls
+        note: "Вкладка Vehicle, фары, поворотники"
+
+  - id: photo-studio-poses
+    statement:
+      ru: "В Photo Studio можно менять позы и выражения лиц героев."
+      en: "Photo Studio can change the characters' poses and facial expressions."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-photo-mode
+        note: "Первый источник, статья общая"
+    variants:
+      - statement:
+          ru: "Позы и выражения лица выбирают в селфи-камере телефона, а в Photo Studio героя можно только скрыть или показать."
+          en: "Poses and facial expressions are chosen in the phone's selfie camera; Photo Studio only lets you hide or show the character."
+        sources:
+          - source: gamerant-photo-mode-selfie
+            note: "В Photo Studio поз нет"
+          - source: beebom-photo-mode
+            note: "Позы только в селфи"
+
+  - id: phone-camera-rear
+    statement:
+      ru: "Основная камера телефона: зум до 5x крестовиной вверх и вниз, 17 фильтров влево и вправо, сетка 3x3 на L3 и вспышка на L1."
+      en: "The phone's rear camera: up to 5x zoom on D-pad up and down, 17 filters on left and right, a 3x3 grid on L3 and a light on L1."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-phone-photos
+        note: "Все четыре"
+      - source: beebom-photo-mode
+        note: "Зум, сетка, фильтры"
+      - source: gfinity-photo-mode
+        note: "Вспышка"
+
+  - id: phone-selfie-poses
+    statement:
+      ru: "В режиме селфи у Джейсона 6 поз и 7 выражений лица, а Partner Pose меняет позу партнёра."
+      en: "In selfie mode Jason has 6 poses and 7 facial expressions, and Partner Pose changes the partner's pose."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-phone-photos
+        note: "6 и 7"
+      - source: beebom-photo-mode
+        note: "То же"
+
+  - id: phone-gallery-32
+    statement:
+      ru: "Галерея телефона вмещает 32 снимка, из камеры её открывает треугольник."
+      en: "The phone gallery holds 32 photos; Triangle opens it from the camera."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-phone-photos
+        note: "Первый источник"
+
+  - id: phone-gallery-full-bug-fixed
+    statement:
+      ru: "Ошибку, из-за которой галерея телефона показывалась заполненной, исправило обновление от 2026-11-30."
+      en: "A bug that showed the phone gallery as full was fixed by the 2026-11-30 update."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись 2026-11-30"
+
+  - id: phone-selfie-to-partner
+    statement:
+      ru: "Селфи можно отправить партнёру и получить ответ."
+      en: "Selfies can be sent to your partner for a reaction."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-phone-photos
+        note: "Первый источник"

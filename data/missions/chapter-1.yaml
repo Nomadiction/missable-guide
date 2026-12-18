@@ -1,0 +1,323 @@
+# Сгенерировано из утверждений тем story-chapter-1..4, глав 5, финала и Strangers & Freaks.
+
+- id: prologue
+  title:
+    ru: Prologue
+    en: Prologue
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-heroes
+  chapter: chapter-1
+  type: main
+  playable: lucia
+  missable: false
+- id: gone-fishing
+  title:
+    ru: Gone Fishing
+    en: Gone Fishing
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: gear-up
+  title:
+    ru: Gear Up
+    en: Gear Up
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-order
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: just-a-scratch
+  title:
+    ru: Just a Scratch
+    en: Just a Scratch
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-order
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: lab-fees
+  title:
+    ru: Lab Fees
+    en: Lab Fees
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-order
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: unwanted-attention
+  title:
+    ru: Unwanted Attention
+    en: Unwanted Attention
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-order
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: pipework
+  title:
+    ru: Pipework
+    en: Pipework
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-order
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: hey-arnold
+  title:
+    ru: Hey Arnold!
+    en: Hey Arnold!
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-heroes
+  chapter: chapter-1
+  type: main
+  playable: jason
+  missable: false
+- id: island-dreams
+  title:
+    ru: Island Dreams
+    en: Island Dreams
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-heroes
+  chapter: chapter-1
+  type: main
+  playable: jason
+  missable: false
+- id: feng-shui
+  title:
+    ru: Feng Shui
+    en: Feng Shui
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-heroes
+  chapter: chapter-1
+  type: main
+  playable: jason
+  missable: false
+- id: coming-home
+  title:
+    ru: Coming Home
+    en: Coming Home
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-coming-home-hero
+  chapter: chapter-1
+  type: main
+  playable: lucia
+  missable: false
+- id: buck-me
+  title:
+    ru: Buck Me
+    en: Buck Me
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-order
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: clean-up-after-donnie
+  title:
+    ru: Clean Up After Donnie
+    en: Clean Up After Donnie
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-order
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: down-to-earth
+  title:
+    ru: Down to Earth
+    en: Down to Earth
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-down-to-earth-hero
+  chapter: chapter-1
+  type: main
+  playable: lucia
+  missable: false
+- id: clear-skies
+  title:
+    ru: Clear Skies
+    en: Clear Skies
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-order
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: day-release
+  title:
+    ru: Day Release
+    en: Day Release
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-heroes
+  - sc1-order
+  chapter: chapter-1
+  type: main
+  playable: both
+  missable: false
+- id: swamped
+  title:
+    ru: Swamped
+    en: Swamped
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-heroes
+  chapter: chapter-1
+  type: main
+  playable: jason
+  missable: false
+- id: don-gone
+  title:
+    ru: Don Gone
+    en: Don Gone
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: recalibration
+  title:
+    ru: Recalibration
+    en: Recalibration
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: tourist-trap
+  title:
+    ru: Tourist Trap
+    en: Tourist Trap
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: home-sweet-home
+  title:
+    ru: Home Sweet Home
+    en: Home Sweet Home
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  - sc1-heroes
+  chapter: chapter-1
+  type: main
+  playable: lucia
+  missable: false
+- id: discharge-time
+  title:
+    ru: Discharge Time
+    en: Discharge Time
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sc1-mission-list
+  chapter: chapter-1
+  type: main
+  missable: false
+- id: get-shirleys-rum
+  title:
+    ru: Get Shirley's Rum
+    en: Get Shirley's Rum
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sf-shirley
+  chapter: chapter-1
+  type: stranger
+  giver: Shirley
+  playable: jason
+  missable: true
+  closes_when: tourist-trap
+- id: steal-the-scooter
+  title:
+    ru: Steal the Scooter
+    en: Steal the Scooter
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sf-shirley
+  chapter: chapter-1
+  type: stranger
+  giver: Shirley
+  playable: jason
+  missable: true
+  closes_when: tourist-trap
+- id: kenton-chain
+  title:
+    ru: Цепочка Кентона
+    en: Kenton's chain
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sf-kenton-not-missable
+  chapter: chapter-1
+  type: stranger
+  giver: Kenton
+  missable: false
+- id: kirk-chain
+  title:
+    ru: Цепочка Кирка (Skunk Ape)
+    en: Kirk's chain (Skunk Ape)
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sf-kirk-start
+  - sf-kirk-rewards
+  chapter: chapter-1
+  type: stranger
+  giver: Kirk

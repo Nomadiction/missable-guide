@@ -1,0 +1,338 @@
+id: map-navigation
+title:
+  ru: "Карта и навигация"
+  en: "Map and navigation"
+spoiler: 0
+chapter_min: 1
+group: world
+order: 30
+
+claims:
+  - id: map-index-dpad-right
+    statement:
+      ru: "На карте паузы крестовина вправо открывает Index: сначала сюжетные миссии, крест на записи ставит к ней маршрут."
+      en: "On the pause map, D-pad right opens the Index: story missions come first, and Cross on an entry sets a route to it."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-tips
+        note: "Вправо, миссии первыми, крест"
+      - source: allthings-map-index
+        note: "Вправо, крест"
+
+  - id: map-index-sections
+    statement:
+      ru: "В Index семь разделов: Personal, Robberies, Activities, Vehicles, Ammu-Nations, Style, Food & Drink."
+      en: "The Index has seven sections: Personal, Robberies, Activities, Vehicles, Ammu-Nations, Style, Food & Drink."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-map-index
+        note: "Семь значков"
+    variants:
+      - statement:
+          ru: "Категорий девять."
+          en: "There are nine categories."
+        sources:
+          - source: beebom-map
+            note: "Девять"
+
+  - id: map-index-discovered-only
+    statement:
+      ru: "В Index попадают только места, которые уже найдены; неоткрытых магазинов и спортзалов там нет."
+      en: "The Index lists only places you have already found; undiscovered shops and gyms are not there."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-map-index
+        note: "Прямо"
+      - source: beebom-map
+        note: "Открытые места"
+
+  - id: map-set-destination
+    statement:
+      ru: "Крест на любой точке карты ставит пункт назначения, в том числе в неоткрытых местах; на мини-карте появляется розовая линия маршрута с расстоянием."
+      en: "Cross on any map point sets the destination, unexplored areas included; the minimap shows a pink route line with the distance."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-waypoints
+        note: "Крест, розовая линия, расстояние"
+      - source: allthings-open-map
+        note: "Крест, розовый маршрут"
+
+  - id: map-custom-markers
+    statement:
+      ru: "Кроме пункта назначения на карту можно ставить свои метки."
+      en: "Besides the destination, you can place your own markers on the map."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-map
+        note: "Свои метки"
+      - source: allthings-open-map
+        note: "Квадрат ставит метку"
+
+  - id: quick-nav-hold-down
+    statement:
+      ru: "Удержание крестовины вниз открывает список ближайших магазинов, меток и миссий, R3 на записи ставит маршрут."
+      en: "Holding D-pad down opens a list of nearby shops, markers and missions; R3 on an entry sets a route."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-tips
+        note: "Вниз, R3"
+      - source: allthings-map-index
+        note: "Подсказка игры"
+
+  - id: map-screen-controls
+    statement:
+      ru: "На карте L3 возвращает к герою, R3 переключает 3D и 2D, L1 и R1 листают вкладки MAP, BRIEF и PROGRESS."
+      en: "On the map, L3 recentres on the character, R3 toggles 3D and 2D, L1 and R1 switch the MAP, BRIEF and PROGRESS tabs."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-open-map
+        note: "Первый источник"
+
+  - id: map-faint-area-labels
+    statement:
+      ru: "На карте паузы видны бледные подписи местностей, например Pelican Valley; на каком масштабе, не сказано."
+      en: "The pause map shows faint area labels such as Pelican Valley; the zoom level is not stated."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-open-map
+        note: "Первый источник"
+
+  - id: map-blackout-start
+    statement:
+      ru: "Карта целиком открывается после первой миссии главы 1, но вся затемнена, кроме смутных границ, и проясняется по мере поездок."
+      en: "The full map becomes viewable after the first Chapter 1 mission but is blacked out apart from vague borders, and clears as you travel."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-ingame-map
+        note: "Затемнена"
+      - source: svg-map-guide
+        note: "Чёрный туман"
+      - source: allthings-open-map
+        note: "Тёмный слой"
+
+  - id: hud-area-discovery
+    statement:
+      ru: "Настройка Area Discovery (включена по умолчанию) показывает название местности, когда попадаешь туда впервые."
+      en: "The Area Discovery setting (on by default) shows an area's name the first time you enter it."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-hud
+        note: "Описание из игры"
+      - source: meowdb-best-settings
+        note: "Переключатель есть"
+
+  - id: hud-street-names-off
+    statement:
+      ru: "Названия улиц на экране по умолчанию выключены, включаются в HUD Notifications."
+      en: "Street names on screen are off by default and are switched on in HUD Notifications."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: thegamer-settings
+        note: "Street Names выключено, UI > Hud Notifications"
+      - source: allthings-hud
+        note: "Выключено"
+      - source: meowdb-best-settings
+        note: "То же"
+
+  - id: minimap-modes
+    statement:
+      ru: "При первом запуске игра предлагает три готовых режима мини-карты: Minimap (Dynamic), Minimap & Compass (Dynamic) и Always On."
+      en: "At first start the game offers three minimap presets: Minimap (Dynamic), Minimap & Compass (Dynamic) and Always On."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-waypoints
+        note: "Три режима"
+      - source: allthings-hud
+        note: "Первый запуск"
+      - source: redbull-best-settings
+        note: "Советует постоянный"
+
+  - id: gps-route-settings
+    statement:
+      ru: "GPS Route и GPS Turn Indicators находятся в настройках Navigation."
+      en: "GPS Route and GPS Turn Indicators are Navigation settings."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-best-settings
+        note: "Оставить включёнными"
+      - source: meowdb-best-settings
+        note: "Оба есть"
+      - source: allthings-open-map
+        note: "Включены"
+
+  - id: map-enterable-buildings-shade
+    statement:
+      ru: "На карте здания, у которых есть вход, закрашены темнее, а те, куда не попасть, бледнее; дверь при этом может быть заперта."
+      en: "On the map, buildings with an entrance are shaded darker and ones you cannot get into are paler; the door may still be locked."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: gamerant-enterable-buildings
+        note: "Тёмно-синие с входом, бледно-голубые закрыты"
+      - source: pushsquare-enterable-buildings
+        note: "Тёмно-серые открыты, светло-серые нет"
+
+  - id: autodrive-how
+    statement:
+      ru: "Автовождение: в Settings > Gameplay поставьте Auto Drive на Unrestricted, отметьте точку на карте, в машине нажмите крестовину вниз и Options (кинокамера) и удерживайте круг. R2 прибавляет скорость, повторное удержание круга возвращает управление."
+      en: "Autodrive: set Settings > Gameplay > Auto Drive to Unrestricted, mark a map point, then in a vehicle press D-pad down and Options (cinematic camera) and hold Circle. R2 speeds up; holding Circle again takes back control."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: powerpyx-autodrive
+        note: "Unrestricted, кинокамера, круг, R2"
+      - source: playerone-autodrive
+        note: "Те же шаги, круг отдаёт управление"
+
+  - id: autodrive-vehicles
+    statement:
+      ru: "Автовождение работает в наземном транспорте и на лодках, но не в самолётах и вертолётах; топливо в пути расходуется."
+      en: "Autodrive works in ground vehicles and boats, not in planes or helicopters; fuel is used on the way."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: powerpyx-autodrive
+        note: "Лодки да, самолёты и вертолёты нет"
+      - source: playerone-autodrive
+        note: "Топливо тратится"
+
+  - id: autodrive-traffic-rules
+    statement:
+      ru: "При автовождении водитель соблюдает правила движения, поэтому поездка идёт медленнее."
+      en: "On autodrive the driver follows traffic rules, so trips are slower."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-autodrive
+        note: "Правила, красный свет, медленный маршрут"
+      - source: playerone-autodrive
+        note: "Правила движения, поездка дольше"
+
+  - id: map-rydeme-car-on-minimap
+    statement:
+      ru: "Заказанная машина RydeMe видна на мини-карте, по ней её и находят."
+      en: "A booked RydeMe car shows on the minimap, so you can find it."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-fast-travel
+        note: "Белая иконка машины на мини-карте"
+      - source: pushsquare-tips
+        note: "Водитель виден на мини-карте"
+
+  - id: map-minimap-compass-rows
+    statement:
+      ru: "В настройках UI, раздел Navigation, у компаса своя строка, отдельная от мини-карты: Off, Dynamic или On."
+      en: "In the UI settings under Navigation, the compass has its own row, apart from the minimap: Off, Dynamic or On."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-minimap-compass
+        note: "Две строки, у каждой Off, Dynamic, On"
+      - source: allthings-hud
+        note: "Compass: On, Dynamic, Off"
+
+  - id: map-compass-strip
+    statement:
+      ru: "Компас это полоса вверху экрана с метками, целями и местами рядом."
+      en: "The compass is a strip at the top of the screen with markers, objectives and nearby places."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-minimap-compass
+        note: "Метки и места рядом вверху экрана"
+      - source: allthings-hud
+        note: "Полоса вверху по центру"

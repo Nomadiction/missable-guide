@@ -1,0 +1,1287 @@
+id: strangers-freaks
+title:
+  ru: "Strangers & Freaks: побочные цепочки"
+  en: "Strangers & Freaks: side chains"
+spoiler: 1
+chapter_min: 1
+group: activities
+order: 20
+
+claims:
+  - id: sf-kirk-start
+    statement:
+      ru: "Цепочка Кирка (Skunk Ape) из трёх заданий начинается в главе 1 с листовки в баре Skeeter's в Hamlet или Rusty Anchor на севере Key Lento, а финал открывается только с главы 2."
+      en: "Kirk's Skunk Ape chain of three jobs starts in Chapter 1 with a flyer at Skeeter's bar in Hamlet or the Rusty Anchor in north Key Lento, and the finale opens only in Chapter 2."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-skunk-ape
+        note: "Листовка и главы"
+      - source: keengamer-skunk-ape
+        note: "То же"
+      - source: dexerto-skunk-ape
+        note: "То же"
+      - source: gamespot-missable-missions
+        note: "Начало"
+
+  - id: sf-kirk-finale-hero
+    statement:
+      ru: "Финал Кирка берёт Люсия ночью."
+      en: "Lucia takes Kirk's finale at night."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dexerto-skunk-ape
+        note: "Люсия, ночью"
+      - source: keengamer-skunk-ape
+        note: "Переключиться на Люсию, если нет маркера"
+      - source: powerpyx-kirk-char
+        note: "Только Люсия, только ночью"
+
+  - id: sf-kirk-rewards
+    statement:
+      ru: "Кирк платит $1 000 за первое задание, а в финале даёт винтовку Mister Mangrove Laird 350 при любом выборе. Договориться с Кирком и потом усыпить Mr. Mangrove даёт $10 000, сразу усыпить $5 000, выстрелить в Кирка или не стрелять ни в кого ничего."
+      en: "Kirk pays $1,000 for the first job and gives the Mister Mangrove Laird 350 rifle in the finale whatever you choose. Dealing with Kirk then sedating Mr. Mangrove pays $10,000, sedating straight away $5,000, shooting Kirk or nobody pays nothing."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-skunk-ape
+        note: "Выборы"
+      - source: keengamer-skunk-ape
+        note: "То же"
+      - source: dexerto-skunk-ape
+        note: "То же"
+      - source: conquestcapped-sf
+        note: "То же"
+
+  - id: sf-kyle
+    statement:
+      ru: "Цепочка Кайла Маккиттрика из трёх заданий открывается в главе 2 листовкой Pilot Wanted у ресепшена Starlet Motel в Port Gellhorn, играть можно обоими."
+      en: "Kyle McKittrick's three-job chain opens in Chapter 2 with the Pilot Wanted flyer at the Starlet Motel reception in Port Gellhorn, playable by both."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kyle
+        note: "Листовка"
+      - source: screenrant-kyle
+        note: "То же"
+      - source: gamerant-strangers-freaks
+        note: "То же"
+      - source: conquestcapped-sf
+        note: "То же"
+
+  - id: sf-kyle-choice
+    statement:
+      ru: "В задании Buddy? помощь полиции приносит $5 000, а если пощадить Кайла, денег нет, зато открывается скрытая встреча у метлаборатории Farm Fix к северу от Belville с добычей."
+      en: "In Buddy?, siding with the police pays $5,000, while sparing Kyle pays nothing but opens a hidden meeting at the Farm Fix lab north of Belville with loot."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-kyle
+        note: "Выбор"
+      - source: keengamer-kyle
+        note: "То же"
+
+  - id: sf-alvan
+    statement:
+      ru: "Цепочка Алвана из двух заданий открывается в главе 2 плакатом Missing Persons в Port Gellhorn, денег не даёт, а если прийти в финал одному, растут отношения."
+      en: "Alvan's two-job chain opens in Chapter 2 with a Missing Persons poster in Port Gellhorn, pays no money, and going to the finale alone raises the relationship."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-alvan
+        note: "Плакат и финал"
+      - source: keengamer-missing-persons-alvan
+        note: "То же"
+      - source: conquestcapped-sf
+        note: "Отношения"
+
+  - id: sf-moses
+    statement:
+      ru: "Цепочка Мозеса из двух заданий открывается в главе 2 после Daily Driver, первое задание за Люсию."
+      en: "Moses' two-job chain opens in Chapter 2 after Daily Driver, the first job as Lucia."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-moses-dropoffs
+        note: "Открытие"
+      - source: gamerant-strangers-freaks
+        note: "То же"
+
+  - id: sf-moses-sultan
+    statement:
+      ru: "Мозес в награду даёт уникальный Sultan в малом гараже у мастерской, его можно зарегистрировать или продать."
+      en: "Moses rewards a unique Sultan in a small garage by the shop, which you can register or sell."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-moses-dropoffs
+        note: "Sultan"
+      - source: gtabase-strangers
+        note: "То же"
+
+  - id: sf-bret
+    statement:
+      ru: "Цепочка Брета Фогеля из двух заданий начинается в главе 2 сообщением Джейсону, база Killtelligence в Lummox County."
+      en: "Bret Vogel's two-job chain starts in Chapter 2 with a message to Jason, at the Killtelligence base in Lummox County."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Открытие"
+      - source: gamespot-missable-missions
+        note: "Сообщение Джейсону"
+
+  - id: sf-billy
+    statement:
+      ru: "Цепочка Билли из пяти заданий начинается в главе 2 через Уаймана у Starlet Motel, ведёт в Thrillbilly Mud Club на севере Kelly County и заканчивается в главе 3."
+      en: "Billy's five-job chain starts in Chapter 2 through Wyman at the Starlet Motel, leads to the Thrillbilly Mud Club in north Kelly County and ends in Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-missable-missions
+        note: "Открытие"
+      - source: gamerant-strangers-freaks
+        note: "То же"
+      - source: gtabase-strangers
+        note: "То же"
+
+  - id: sf-yago
+    statement:
+      ru: "Цепочка Яго только за Джейсона открывается в главе 3 после Dealer's Choice, гонки Hit 'n' Run в Salton, а в конце машина Яго, Elegy, переходит игроку."
+      en: "Yago's chain, Jason only, opens in Chapter 3 after Dealer's Choice with Hit 'n' Run races in Salton, and Yago's Elegy becomes yours at the end."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Открытие"
+      - source: gamespot-missable-missions
+        note: "Глава 3 и машина"
+      - source: conquestcapped-sf
+        note: "То же"
+
+  - id: sf-yago-job-count
+    statement:
+      ru: "В цепочке Яго четыре задания, считая первую уличную гонку и Race Against Yago; где пишут про три, первую гонку не считают."
+      en: "Yago's chain has four jobs, counting the first street race and Race Against Yago; sources that say three leave the first race out."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: conquestcapped-sf
+        note: "4"
+      - source: gtabase-strangers
+        note: "С Race Against Yago"
+      - source: powerpyx-yago-char
+        note: "Четыре задания"
+
+  - id: sf-yago-race-timed
+    statement:
+      ru: "Race Against Yago ограничена по времени и пропадает, когда время выходит."
+      en: "Race Against Yago is timed and disappears when time runs out."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Песочные часы, до The Cartel Heist"
+      - source: conquestcapped-sf
+        note: "Таймер"
+      - source: gtabase-strangers
+        note: "То же"
+
+  - id: sf-andy
+    statement:
+      ru: "Цепочка Энди (Cellerica) из пяти заданий только за Люсию открывается в главе 3 после Mami Knows Best и Car Service, дом в Belville."
+      en: "Andy's Cellerica chain of five jobs, Lucia only, opens in Chapter 3 after Mami Knows Best and Car Service, at a house in Belville."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-andy
+        note: "Открытие"
+      - source: gamerant-strangers-freaks
+        note: "То же"
+      - source: gamespot-missable-missions
+        note: "То же"
+
+  - id: sf-andy-reward
+    statement:
+      ru: "Финал Энди даёт $10 000, возврат взноса $5 000 и трофей Road to Rehabilitation."
+      en: "Andy's finale pays $10,000, refunds the $5,000 fee and gives the Road to Rehabilitation trophy."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-andy
+        note: "Награды"
+      - source: gtabase-strangers
+        note: "То же"
+
+  - id: sf-papa-audacity
+    statement:
+      ru: "Цепочка Papa Audacity из шести заданий открывается в главе 3 плакатом в лобби дома в Bayside, сквер на юге Ocean Beach."
+      en: "Papa Audacity's six-job chain opens in Chapter 3 with a poster in a Bayside lobby, the square in south Ocean Beach."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-papa-audacity
+        note: "Плакат"
+      - source: gamespot-missable-missions
+        note: "То же"
+      - source: conquestcapped-sf
+        note: "То же"
+
+  - id: sf-dacitycoin
+    statement:
+      ru: "5000 DacityCoin выгоднее всего продать на вершине трамплина, около $25 250, в лифте около $22 350, после прыжка монета обнуляется."
+      en: "Sell the 5,000 DacityCoin at the top of the ramp for about $25,250, in the lift for about $22,350, after the jump it drops to zero."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-papa-audacity
+        note: "Цены"
+      - source: conquestcapped-sf
+        note: "$22000 до $25000"
+
+  - id: sf-randy
+    statement:
+      ru: "Цепочка Рэнди открывается в главе 3 после Clonin' Keys, Makin' Gs."
+      en: "Randy's chain opens in Chapter 3 after Clonin' Keys, Makin' Gs."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-randy-wish-list
+        note: "Открытие"
+      - source: playerone-randy-list
+        note: "То же"
+      - source: gamerant-strangers-freaks
+        note: "То же"
+
+  - id: sf-tyrone
+    statement:
+      ru: "Цепочка Тайрона из двух заданий проходит в главе 3, её финал даёт трофей Spin On This!."
+      en: "Tyrone's two-job chain runs in Chapter 3, and its finale gives the Spin On This! trophy."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Глава 3"
+      - source: keengamer-trophy-guide
+        note: "Трофей"
+      - source: gtabase-strangers
+        note: "Глава и трофей"
+
+  - id: sf-pilot-pete
+    statement:
+      ru: "Цепочка пилота Пита только за Джейсона начинается в главе 4 звонком вскоре после Pool Day, аэродром Sundown Private Airfield в Leonard County."
+      en: "Pilot Pete's chain, Jason only, starts in Chapter 4 with a call soon after Pool Day, at Sundown Private Airfield in Leonard County."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Звонок"
+      - source: gamespot-missable-missions
+        note: "То же"
+      - source: conquestcapped-sf
+        note: "То же"
+
+  - id: sf-eddie-acosta
+    statement:
+      ru: "С Эдди Акостой знакомятся в баре отеля во время Pool Day в главе 4, задание одно, и его можно пропустить навсегда."
+      en: "You meet Eddie Acosta at the hotel bar during Pool Day in Chapter 4, there is one job, and it can be missed for good."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-missable-missions
+        note: "Знакомство"
+      - source: gamerant-strangers-freaks
+        note: "Пропускается"
+
+  - id: sf-shayna
+    statement:
+      ru: "Звонок Шейны только для Люсии приходит после сюжетной Lawyer Up, ограничен по времени и после истечения не возвращается."
+      en: "Shayna's call, Lucia only, comes after the story mission Lawyer Up, is timed and does not come back once it expires."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-shayna
+        note: "Окно"
+      - source: gamerant-strangers-freaks
+        note: "Пропускается"
+
+  - id: sf-shayna-chapter
+    statement:
+      ru: "Звонок Шейны приходит в главе 4, после миссии Lawyer Up."
+      en: "Shayna's call comes in Chapter 4, after the mission Lawyer Up."
+    status: disputed
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Глава 4"
+      - source: keengamer-walkthrough
+        note: "То же"
+      - source: powerpyx-shayna-char
+        note: "Глава 4, перед Power Play"
+      - source: vgc-shayna
+        note: "После Lawyer Up"
+      - source: vgc-lawyer-up
+        note: "Lawyer Up в главе 4"
+    variants:
+      - statement:
+          ru: "Звонок приходит в главе 3."
+          en: "The call comes in Chapter 3."
+        sources:
+          - source: conquestcapped-sf
+            note: "Глава 3"
+          - source: gtabase-strangers
+            note: "То же"
+          - source: ppe-shayna
+            note: "Под конец главы 3, по дороге в Hamlet"
+
+  - id: sf-shirley
+    statement:
+      ru: "Обе просьбы Ширли (ром и скутер) доступны Джейсону только в главе 1 и пропадают навсегда со стартом Tourist Trap."
+      en: "Both of Shirley's requests (rum and scooter) are open to Jason only in Chapter 1 and vanish for good when Tourist Trap starts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-shirley
+        note: "Tourist Trap"
+      - source: gamespot-missable-missions
+        note: "До конца главы 1"
+      - source: gamerant-strangers-freaks
+        note: "Пропускается"
+
+  - id: sf-kenton-not-missable
+    statement:
+      ru: "Цепочка Кентона после главы 1 по сюжету временно пропадает и возвращается в главе 2 или 3, навсегда она не пропускается."
+      en: "Kenton's chain disappears for a while after Chapter 1 and returns in Chapter 2 or 3, it is not permanently missable."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kenton
+        note: "Возвращается"
+      - source: gamespot-missable-missions
+        note: "То же"
+
+  - id: sf-dr-merle
+    statement:
+      ru: "Задание доктора Мерла начинается с плаката STOP! DON'T FLUSH в туалете на Corsair Key: QR через WAiNK, ответ TRUTH, встреча в Frank's Waffles в Tequesta. Награда: постоянный рост максимальной выносливости у того, кто играл."
+      en: "Dr. Merle's job starts with the STOP! DON'T FLUSH poster in a toilet on Corsair Key: scan the QR with WAiNK, answer TRUTH, meet at Frank's Waffles in Tequesta. The reward is a permanent max stamina boost for whoever played it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-final-flush
+        note: "Плакат и награда"
+      - source: beebom-final-flush
+        note: "То же"
+      - source: gamerant-strangers-freaks
+        note: "То же"
+
+  - id: sf-freddie
+    statement:
+      ru: "Фредди живёт на северном берегу Lake Leonida: сначала проникнуть на базу, через 2 или 3 игровых дня приходит сообщение. После задания в погоде навсегда появляются ураганы, а его Benefactor Dubsta можно забрать."
+      en: "Freddie lives on the north shore of Lake Leonida: break into the base first, a message comes 2 or 3 game days later. After the job hurricanes join the weather for good, and you can take his Benefactor Dubsta."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gfinity-freddie
+        note: "Порядок и награды"
+      - source: screenrant-freddie
+        note: "То же"
+      - source: gamerant-strangers-freaks
+        note: "Место"
+
+  - id: sf-freddie-money
+    statement:
+      ru: "Если уйти от Фредди, он платит около $6 250. Если остаться, достаётся его Benefactor Dubsta, а Люсии ещё и пижама; про деньги за то, чтобы остаться, источники расходятся."
+      en: "Leaving Freddie pays about $6,250. Staying gets you his Benefactor Dubsta, plus pyjamas for Lucia; sources disagree on cash for staying."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gfinity-freddie
+        note: "Около $6000"
+      - source: vgc-freddie
+        note: "$6250 за уход, Dubsta за то, чтобы остаться"
+      - source: thegamer-hurricane
+        note: "Чуть больше $6000"
+      - source: beebom-hurricane
+        note: "$6250, пижама Люсии"
+    variants:
+      - statement:
+          ru: "Если остаться, Фредди платит деньги: до $10 000 или $7 500 вместе с Dubsta."
+          en: "Staying pays cash too: up to $10,000, or $7,500 plus the Dubsta."
+        sources:
+          - source: screenrant-freddie
+            note: "До $10000"
+          - source: gamerant-hurricane
+            note: "$7500 и Dubsta"
+          - source: gtawiki-freddie
+            note: "За то, чтобы остаться, платят"
+      - statement:
+          ru: "Награда $10 000 не зависит от выбора: остаться у Фредди или уйти."
+          en: "The reward is $10,000 whichever you choose, stay with Freddie or leave."
+        sources:
+          - source: powerpyx-freddie
+            note: "$10000 при любом выборе"
+
+  - id: sf-dodos-rising
+    statement:
+      ru: "Цепочка Dodos Rising из четырёх заданий начинается с протеста на дороге к югу от аэропорта VCIA."
+      en: "The Dodos Rising chain of four jobs starts with a protest on the road south of VCIA airport."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-missable-missions
+        note: "Протест"
+      - source: gamerant-strangers-freaks
+        note: "То же"
+
+  - id: sf-trophy
+    statement:
+      ru: "Трофей Strangers & Freaks (серебро) дают за 8 цепочек, но какие идут в счёт, игра не показывает."
+      en: "The Strangers & Freaks trophy (silver) is for 8 chains, but the game does not show which ones count."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "Серебро, 8"
+      - source: gtawiki-sf-trophy
+        note: "Описание из игры"
+
+  - id: sf-trophy-counts
+    statement:
+      ru: "В трофей идут цепочки Кирка, Кайла (при любой концовке), Papa Audacity и Фредди (при любом выборе)."
+      en: "Kirk's, Kyle's (either ending), Papa Audacity's and Freddie's (either choice) chains count toward the trophy."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dexerto-skunk-ape
+        note: "Кирк"
+      - source: keengamer-kyle
+        note: "Кайл"
+      - source: keengamer-papa-audacity
+        note: "Papa Audacity"
+      - source: screenrant-freddie
+        note: "Фредди"
+      - source: conquestcapped-sf
+        note: "Все четыре"
+
+  - id: sf-trophy-excluded
+    statement:
+      ru: "Цепочки Ясмани и Эдди Акосты в трофей не идут."
+      en: "Yasmani's and Eddie Acosta's chains do not count toward the trophy."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Не идут"
+      - source: gtabase-strangers
+        note: "То же"
+      - source: sixlore-sf
+        note: "То же"
+
+  - id: sf-trophy-moses
+    statement:
+      ru: "Цепочка Мозеса в трофей не идёт."
+      en: "Moses' chain does not count toward the trophy."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Не идёт"
+      - source: gtawiki-sf-vi
+        note: "Не нужны для трофея"
+      - source: gameshorizon-sf-trophy
+        note: "Восемь цепочек без Мозеса"
+      - source: powerpyx-trophy
+        note: "Мозес в трофей не идёт"
+
+  - id: sf-trophy-others
+    statement:
+      ru: "В трофей идут ещё Яго, пилот Пит, Алван и доктор Мерл."
+      en: "Yago, Pilot Pete, Alvan and Dr. Merle also count toward the trophy."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: conquestcapped-sf
+        note: "Список"
+      - source: gtabase-strangers
+        note: "То же"
+      - source: finalboss-sf
+        note: "Яго и Пит в счёт"
+      - source: gamerant-trophy-list
+        note: "Список цепочек в трофее"
+
+  - id: sf-patch-optional-missions
+    statement:
+      ru: "По заметкам Rockstar, запись от 30 ноября чинит застревание прогресса необязательных миссий и переключение героя после Missing Tourists в главе 3, но ни одну цепочку Strangers & Freaks не называет."
+      en: "According to Rockstar's notes, the 30 November entry fixes stuck optional mission progress and character switching after Missing Tourists in Chapter 3, but names no Strangers & Freaks chain."
+    status: verified
+    confidence: high
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись от 30 ноября"
+
+  - id: sf-pete-five-jobs
+    statement:
+      ru: "В цепочке Пита пять заданий: The Last Mile: Passing the Torch, The Last Mile: Backseat Pilot, Pete's Deliveries: Southpoint Airfield, Pete's Deliveries: Avery Allen & Co. и Deliver Packages."
+      en: "Pete's chain has five jobs: The Last Mile: Passing the Torch, The Last Mile: Backseat Pilot, Pete's Deliveries: Southpoint Airfield, Pete's Deliveries: Avery Allen & Co. and Deliver Packages."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-sf-list
+        note: "Пять заданий по названиям"
+      - source: keengamer-side-missions
+        note: "Пять, те же названия"
+      - source: finalboss-pete
+        note: "Пять заданий подряд"
+
+  - id: sf-pete-safe-code
+    statement:
+      ru: "Сейф в ангаре Пита на Sundown Private Airfield открывается кодом 3718, он в задней комнате за красной дверью."
+      en: "The safe in Pete's hangar at Sundown Private Airfield opens with 3718; it is in the back room behind the red door."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-safe-codes
+        note: "3718, задняя комната ангара"
+      - source: powerpyx-pete-torch
+        note: "Код 3718"
+      - source: finalboss-pete
+        note: "Красная дверь, 3718"
+
+  - id: sf-pete-passing-torch
+    statement:
+      ru: "В Passing the Torch Джейсон сбрасывает три посылки и садится на полосу к югу от Port Gellhorn, после посадки Пит переводит $12 000 через BuckMe."
+      en: "In Passing the Torch Jason drops three packages and lands at the strip south of Port Gellhorn; after landing Pete sends $12,000 via BuckMe."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-pete-torch
+        note: "Три точки, $12000"
+      - source: gamesgg-pete
+        note: "Три сброса, $12000"
+      - source: finalboss-pete
+        note: "То же"
+
+  - id: sf-pete-backseat-pilot
+    statement:
+      ru: "Backseat Pilot выдают на Wild Hog Airfield в округе Kelly: семь сбросов за два игровых часа, потом самолёт возвращают в ангар."
+      en: "Backseat Pilot is given at Wild Hog Airfield in Kelly County: seven drops within two in-game hours, then return the plane to the hangar."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: finalboss-pete
+        note: "Wild Hog, семь, два часа"
+      - source: gamesgg-pete
+        note: "Семь сбросов"
+      - source: powerpyx-backseat-pilot
+        note: "Kelly County, 7 точек, 2 часа"
+      - source: gtaboom-backseat-pilot
+        note: "Wild Hog, вернуть в ангар"
+
+  - id: sf-pete-deliveries-unlock
+    statement:
+      ru: "После Backseat Pilot Пит звонит, и доставки Southpoint Airfield и Avery Allen & Co. открываются вместе, в любом порядке; Deliver Packages идёт последней и закрывает цепочку."
+      en: "After Backseat Pilot Pete calls, and the Southpoint Airfield and Avery Allen & Co. runs open together, in any order; Deliver Packages comes last and closes the chain."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-pete-deliveries
+        note: "Открываются вместе по звонку"
+      - source: finalboss-pete
+        note: "Финал в Leonard County"
+
+  - id: sf-pete-deadlines
+    statement:
+      ru: "В каждой из трёх поздних доставок семь посылок со сроком: Southpoint до 20:00, Avery Allen & Co. до 14:00, Deliver Packages до 08:00; $20 000 платят, только если успеть со всеми семью."
+      en: "Each of the three later runs has seven packages with a deadline: Southpoint by 20:00, Avery Allen & Co. by 14:00, Deliver Packages by 08:00; the $20,000 is paid only if all seven arrive in time."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-pete-deliveries
+        note: "Сроки и $20000"
+      - source: finalboss-pete
+        note: "Те же сроки"
+
+  - id: sf-eddie-party-trigger
+    statement:
+      ru: "Эдди сам подходит к бару во время Pool Day, а через несколько игровых дней приглашает на вечеринку в Heathcliff Heights; идти можно Джейсоном или Люсией, но только одному."
+      en: "Eddie approaches at the bar during Pool Day on his own, and a few game days later invites you to a party at Heathcliff Heights, which Jason or Lucia can attend, but only alone."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-eddie
+        note: "Подходит сам, без напарника"
+      - source: gamepro-eddie
+        note: "Heathcliff Heights, в одиночку"
+
+  - id: sf-eddie-demand
+    statement:
+      ru: "На крыше Эдди требует вложить $50 000 в его криптовалюту; оплата даёт только картинку NFT, а с крыши уходят на мотоцикле по солнечным панелям."
+      en: "On the roof Eddie demands a $50,000 investment in his crypto; paying only gets an NFT image, and you leave the roof on a bike over the solar panels."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-eddie
+        note: "$50000, NFT, панели"
+      - source: gamepro-eddie
+        note: "$50000, NFT"
+    variants:
+      - statement:
+          ru: "Эдди требует $20 000."
+          en: "Eddie demands $20,000."
+        sources:
+          - source: ppe-eddie
+            note: "$20000"
+
+  - id: sf-eddie-no-followup
+    statement:
+      ru: "Награды у вечеринки Эдди нет ни при каком выборе, и после неё он больше не выходит на связь."
+      en: "Eddie's party gives no reward whatever you choose, and he never gets in touch again."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-eddie
+        note: "Наград нет, больше не звонит"
+      - source: gamepro-eddie
+        note: "Продолжения нет"
+
+  - id: sf-shayna-route
+    statement:
+      ru: "Люсия забирает Шейну, подругу по тюрьме, у тюрьмы в Hamlet и везёт к её парню Рафу в Southside."
+      en: "Lucia picks up Shayna, her prison friend, at the prison in Hamlet and drives her to her boyfriend Raph's house in Southside."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-shayna
+        note: "Hamlet, дом Рафа в Southside"
+      - source: powerpyx-shayna-char
+        note: "Из тюрьмы к Рафу"
+
+  - id: sf-shayna-raph
+    statement:
+      ru: "Велит ли Люсия Шейне стрелять в Рафа или отговорит её, Рафа всё равно убивают пришедшие бандиты."
+      en: "Whether Lucia tells Shayna to shoot Raph or talks her down, the arriving gang kills Raph anyway."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-shayna
+        note: "Банда стреляет в любом случае"
+      - source: powerpyx-shayna-char
+        note: "Раф гибнет при любом выборе"
+
+  - id: sf-shayna-loot
+    statement:
+      ru: "В доме Рафа лежит около $1 500 ценностей; если уговорить бандитов уйти, остаются наркотики примерно на $1 200, а если перебить всех троих, доля Люсии около $5 000."
+      en: "Raph's house holds about $1,500 in valuables; talking the gang down leaves drugs worth about $1,200, while killing all three gives Lucia a share worth about $5,000."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-shayna-walk
+        note: "$1500, $1200, $5000"
+      - source: vgc-shayna
+        note: "Те же суммы"
+
+  - id: sf-shayna-no-trophy
+    statement:
+      ru: "Задание Шейны в трофей Strangers & Freaks не идёт."
+      en: "Shayna's job does not count toward the Strangers & Freaks trophy."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Не идёт"
+      - source: powerpyx-sf-list
+        note: "Не идёт"
+      - source: gtawiki-sf-vi
+        note: "Не требуется"
+
+  - id: sf-papa-either-hero
+    statement:
+      ru: "Задания Papa Audacity может начинать и Джейсон, и Люсия."
+      en: "Papa Audacity's jobs can be started by either Jason or Lucia."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-papa-qyj
+        note: "Lucia или Jason"
+      - source: keengamer-papa-audacity
+        note: "Оба героя"
+      - source: gtawiki-sf-vi
+        note: "Оба героя"
+      - source: powerpyx-papa-launch
+        note: "Lucia или Jason"
+
+  - id: sf-papa-sandking
+    statement:
+      ru: "Quit Your Job, Sell Your House денег не платит, но оставляет AudaCity Sandking, которую можно оставить себе или продать дороже $10 000."
+      en: "Quit Your Job, Sell Your House pays no cash but leaves you the AudaCity Sandking, which you can keep or sell for over $10,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-papa-qyj
+        note: "Sandking, продажа дороже $10000"
+      - source: keengamer-papa-audacity
+        note: "Оставить или продать"
+
+  - id: sf-papa-stunts
+    statement:
+      ru: "В AudaCity Stunts семь трюков: сначала пять прыжков, потом ещё два, сложнее."
+      en: "AudaCity Stunts has seven stunts: five jumps first, then two harder ones."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-papa-stunts
+        note: "7 целей, 5 и 2"
+      - source: keengamer-papa-audacity
+        note: "Семь, два последних позже"
+
+  - id: sf-papa-sanchez
+    statement:
+      ru: "AudaCity Stunts оставляет мотоцикл Maibatsu AudaCity Sanchez, его можно зарегистрировать."
+      en: "AudaCity Stunts leaves you the Maibatsu AudaCity Sanchez bike, which you can register."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-papa-audacity
+        note: "Sanchez, регистрация"
+    variants:
+      - statement:
+          ru: "Награды за AudaCity Stunts нет."
+          en: "AudaCity Stunts gives no reward."
+        sources:
+          - source: powerpyx-papa-stunts
+            note: "Reward: None"
+
+  - id: sf-andy-structure
+    statement:
+      ru: "Цепочка Энди только за Люсию: Climbing the Cellerichain (три доставки), Pay the Cellerica Fee, Peach!, Read the Label и Puff Puff Pass."
+      en: "Andy's chain is Lucia only: Climbing the Cellerichain (three deliveries), Pay the Cellerica Fee, Peach!, Read the Label and Puff Puff Pass."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-andy
+        note: "Пять, первая из трёх доставок"
+      - source: powerpyx-sf-list
+        note: "Те же, Lucia only"
+      - source: finalboss-andy
+        note: "Люсия, три доставки"
+
+  - id: sf-andy-fee-buckme
+    statement:
+      ru: "Взнос $5 000 Люсия платит через BuckMe из любого места, ехать к Энди не нужно."
+      en: "Lucia pays the $5,000 fee via BuckMe from anywhere, with no trip to Andy needed."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-andy
+        note: "Через BuckMe"
+      - source: finalboss-andy
+        note: "Из любого места"
+
+  - id: sf-andy-read-label
+    statement:
+      ru: "Read the Label открывается после Peach!, когда напишет Сесилия, и платит $1 800 через BuckMe."
+      en: "Read the Label opens after Peach! once Cecilia gets in touch and pays $1,800 via BuckMe."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-read-label
+        note: "$1800 от Сесилии"
+      - source: keengamer-andy
+        note: "$1800"
+
+  - id: sf-andy-cap
+    statement:
+      ru: "Набор из первого задания Энди даёт кепку Cellerica Cap и Pure Manifestick."
+      en: "The kit from Andy's first job gives the Cellerica Cap and the Pure Manifestick."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-andy
+        note: "Кепка и Manifestick"
+      - source: powerpyx-cellerichain
+        note: "Cellerica Cap и Manifestick"
+
+  - id: sf-yago-race-trophy
+    statement:
+      ru: "Для трофея Strangers & Freaks нужна и гонка Race Against Yago, которую можно упустить."
+      en: "The Strangers & Freaks trophy also needs Race Against Yago, which can be missed."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-side-missions
+        note: "Все четыре в счёт"
+    variants:
+      - statement:
+          ru: "Гонка Race Against Yago для трофея не нужна."
+          en: "Race Against Yago is not needed for the trophy."
+        sources:
+          - source: gtawiki-sf-vi
+            note: "Race Against Yago: No"
+
+  - id: sf-tyrone-no-trophy
+    statement:
+      ru: "Цепочка Тайрона в трофей Strangers & Freaks не идёт, у неё свой трофей Spin On This!."
+      en: "Tyrone's chain does not count toward Strangers & Freaks; it has its own trophy, Spin On This!."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-sf-list
+        note: "Не идёт"
+      - source: gtawiki-sf-vi
+        note: "Не идёт"
+      - source: fextralife-strangers
+        note: "Не идёт"
+
+  - id: sf-randy-no-trophy
+    statement:
+      ru: "Цепочка Рэнди в трофей Strangers & Freaks не идёт, у неё свой трофей Supply & Demand."
+      en: "Randy's chain does not count toward Strangers & Freaks; it has its own trophy, Supply & Demand."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-sf-vi
+        note: "Не идёт"
+      - source: fextralife-strangers
+        note: "Отдельная арка"
+      - source: keengamer-side-missions
+        note: "Отдельный трофей"
+
+  - id: sf-no-paws-start
+    statement:
+      ru: "С главы 3 ночью, с 21:00 до 04:00, на Miramar Drive в Crosstown может появиться Чейз в оранжевом костюме лиса, которого окружила полиция; встреча случайная, без метки, подходит любой герой."
+      en: "From Chapter 3, at night between 21:00 and 04:00, Chase in an orange fox costume can appear on Miramar Drive in Crosstown, cornered by police; the encounter is random, unmarked, and either hero can take it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-no-paws
+        note: "Глава 3, 21-04, Miramar Drive"
+      - source: powerup-no-paws
+        note: "То же"
+      - source: theclick-no-paws
+        note: "Случайная встреча"
+      - source: gamerant-strangers-freaks
+        note: "Ночью у квартиры Буби"
+
+  - id: sf-no-paws-route
+    statement:
+      ru: "Если подвезти Чейза, сразу будет три звезды; он ведёт на парковку, где розыск снимается, оттуда в белом фургоне едут в особняк на севере Starfish Island."
+      en: "Offering Chase a ride gives three stars at once; he leads to a parking garage where the wanted level clears, then a white van takes you to a mansion on north Starfish Island."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-no-paws
+        note: "Три звезды, особняк"
+      - source: theclick-no-paws
+        note: "Белый фургон"
+      - source: powerup-no-paws
+        note: "Парковка, Starfish Island"
+
+  - id: sf-no-paws-reward
+    statement:
+      ru: "В конце No Paws Clause выбирают уникальный пистолет-пулемёт Furry DW-9 или $12 500 наличными."
+      en: "At the end of No Paws Clause you pick the unique Furry DW-9 SMG or $12,500 in cash."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-no-paws
+        note: "DW-9 или $12500"
+      - source: powerup-no-paws
+        note: "DW-9 или $12500"
+    variants:
+      - statement:
+          ru: "Денежный вариант награды $15 000."
+          en: "The cash option is $15,000."
+        sources:
+          - source: theclick-no-paws
+            note: "Встречается и $15000"
+          - source: gtarocks-random-events
+            note: "$12500 или $15000"
+          - source: svg-no-paws
+            note: "$15000 или Furry DW-9"
+
+  - id: sf-no-paws-missable
+    statement:
+      ru: "Если медлить или уехать, полиция может убить Чейза, и встреча пропадает без награды."
+      en: "If you wait too long or drive off, the police can kill Chase and the encounter ends with no reward."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: theclick-no-paws
+        note: "Чейза могут убить"
+      - source: powerup-no-paws
+        note: "Можно упустить"
+      - source: beebom-no-paws
+        note: "Можно пропустить"
+
+  - id: sf-no-paws-trophy
+    statement:
+      ru: "No Paws Clause в трофей Strangers & Freaks не идёт."
+      en: "No Paws Clause does not count toward the Strangers & Freaks trophy."
+    status: unverified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Не идёт"
+
+  - id: sf-dodos-order
+    statement:
+      ru: "Dodos Rising начинается у протеста к югу от аэропорта VCIA или у Oceanarium на Catalan Key; Bring Out the Chimp и Sisters of the Sea идут в любом порядке, потом Twin Flames, потом Dodo, Rise!."
+      en: "Dodos Rising starts at the protest south of VCIA or at the Oceanarium on Catalan Key; Bring Out the Chimp and Sisters of the Sea go in any order, then Twin Flames, then Dodo, Rise!."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-dodos
+        note: "Два протеста, порядок"
+      - source: powerpyx-dodo-rise
+        note: "После Twin Flames"
+      - source: gtawiki-sf-vi
+        note: "Четыре задания"
+
+  - id: sf-dodos-reward
+    statement:
+      ru: "Деньги в Dodos Rising даёт только финал: через какое-то время после Dodo, Rise! Ивонн переводит Люсии $5 000."
+      en: "Only the Dodos Rising finale pays: some time after Dodo, Rise! Yvonne sends Lucia $5,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-dodos
+        note: "$5000 от Ивонн"
+      - source: powerpyx-dodo-rise
+        note: "$5000"
+
+  - id: sf-dodos-chapter
+    statement:
+      ru: "Dodos Rising не привязана к главе сюжета."
+      en: "Dodos Rising is not tied to a story chapter."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-sf-list
+        note: "Any Chapter"
+      - source: gtawiki-sf-vi
+        note: "Any"
+      - source: fextralife-strangers
+        note: "Любая глава"
+
+  - id: sf-dodos-trophy
+    statement:
+      ru: "Dodos Rising идёт в трофей Strangers & Freaks."
+      en: "Dodos Rising counts toward Strangers & Freaks."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: powerpyx-sf-list
+        note: "В счёт"
+      - source: gtawiki-sf-vi
+        note: "В правке 2026-12-13 все четыре миссии в счёт"
+
+  - id: sf-ch5-none
+    statement:
+      ru: "В главе 5 новые цепочки Strangers & Freaks не открываются."
+      en: "No new Strangers & Freaks chains open in Chapter 5."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-side-missions
+        note: "В главе 5 своих нет"
+      - source: powerpyx-sf-list
+        note: "Раздела главы 5 нет"
+      - source: gtawiki-sf-vi
+        note: "Записей главы 5 нет"

@@ -1,0 +1,15 @@
+- id: tip-classic-scheme-for-gta5-players
+  topic: ps5-controls-settings
+  priority: 1
+  advice:
+    ru: "Если руки привыкли к GTA V, переключите Control Scheme на Classic: бег вернётся на cross, а прыжок уйдёт на square."
+    en: "If your hands are used to GTA V, switch Control Scheme to Classic: run goes back to cross and jump moves to square."
+  based_on: [control-schemes-three, controls-classic-on-foot]
+
+- id: tip-nitrous-press
+  topic: ps5-controls-settings
+  priority: 2
+  advice:
+    ru: "Поставьте Nitrous на Press: держать L3 и одновременно рулить неудобно."
+    en: "Set Nitrous to Press: holding L3 while steering is awkward."
+  based_on: [setting-nitrous-default-hold]

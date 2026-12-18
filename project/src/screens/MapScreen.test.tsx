@@ -1,0 +1,175 @@
+import { fireEvent, screen, within } from '@testing-library/react';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+
+import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
+import { MAP_STATE_FILE, MAP_STATE_FILE_EN } from '../test/fixtures/bundleFixture';
+import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
+import { renderAppAt } from '../test/renderAppAt';
+
+const readRows = (name: string) =>
+  within(screen.getByRole('list', { name }))
+    .getAllByRole('listitem')
+    .filter((item) => item.parentElement?.getAttribute('aria-label') === name)
+    .map((item) => item.textContent);
+
+describe('map', () => {
+  let server: FakeBundleServer;
+
+  beforeEach(() => {
+    server = installFakeBundleServer();
+  });
+
+  it('shows the state as counties with the points in each, under our own scheme and its caption', async () => {
+    renderAppAt('/map');
+    expect(await screen.findByRole('heading', { level: 1, name: 'Карта' })).toBeInTheDocument();
+    expect(await screen.findByText(/Схема своя и условная/)).toHaveTextContent('gtadb.org and all contributors');
+    expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 1 точка']);
+  });
+
+  it('draws the scheme in the language of the guide', async () => {
+    renderAppAt('/map', { ...CHAPTER_TWO, language: 'en' });
+    expect(await screen.findByText(/Our own rough map/)).toBeInTheDocument();
+    expect(server.requests).toContain(MAP_STATE_FILE_EN);
+    expect(server.requests).not.toContain(MAP_STATE_FILE);
+  });
+
+  it('says the scheme scrolls sideways only while it is wider than the screen', async () => {
+    const width = (name: 'scrollWidth' | 'clientWidth', value: number) =>
+      vi.spyOn(HTMLElement.prototype, name, 'get').mockReturnValue(value);
+    width('scrollWidth', 600);
+    const client = width('clientWidth', 375);
+    renderAppAt('/map', CHAPTER_TWO);
+    expect(await screen.findByText(/Схема шире экрана, её можно листать вбок\.$/)).toBeInTheDocument();
+    client.mockReturnValue(600);
+    fireEvent(window, new Event('resize'));
+    expect(await screen.findByText(/Схема своя и условная/)).not.toHaveTextContent('шире экрана');
+  });
+
+  it('opens a place by a tap on its plate', async () => {
+    const { router } = renderAppAt('/map');
+    const caption = await screen.findByText(/Схема своя и условная/);
+    const plate = caption.closest('figure')?.querySelector('[data-place="east"] rect');
+    if (!plate) {
+      throw new Error('The scheme has no plate for East County.');
+    }
+    fireEvent.click(plate);
+    expect(await screen.findByRole('heading', { level: 1, name: 'East County' })).toBeInTheDocument();
+    expect(router.state.location.pathname).toBe('/map/east');
+  });
+
+  it('lists the points of a place with their marks and keeps a later point closed', async () => {
+    renderAppAt('/map/harbor');
+    expect(await screen.findByRole('heading', { level: 1, name: 'Harbor' })).toBeInTheDocument();
+    expect(readRows('Места')).toEqual(['Old Town 2 точки']);
+    const points = screen.getAllByRole('article').map((card) => card.textContent);
+    expect(points).toEqual(['Машина у докаОриентир: Машина у дока.Машины', 'Точка откроется с главы 3.']);
+    expect(screen.queryByText('Машина третьей главы')).not.toBeInTheDocument();
+  });
+
+  it('marks an approximate spot, a disputed one and a layer this build has no name for', async () => {
+    renderAppAt('/map/old-town');
+    const pier = (await screen.findByText('Карта у пирса')).closest('article') as HTMLElement;
+    expect(
+      within(pier)
+        .getAllByRole('listitem')
+        .map((badge) => badge.textContent),
+    ).toEqual(['Коллекции', 'Место приблизительное']);
+    const pad = screen.getByText('Площадка').closest('article') as HTMLElement;
+    expect(
+      within(pad)
+        .getAllByRole('listitem')
+        .map((badge) => badge.textContent),
+    ).toEqual(['helipad', 'Спорный']);
+  });
+
+  it('counts only the chosen layer and keeps the choice in the address', async () => {
+    const { router, user } = renderAppAt('/map/east');
+    await screen.findByRole('heading', { level: 1, name: 'East County' });
+    await user.click(screen.getByRole('radio', { name: 'Машины' }));
+    expect(readRows('Места')).toEqual(['Harbor 2 точки']);
+    expect(router.state.location.search).toBe('?layer=vehicle');
+    expect(router.state.historyAction).toBe('REPLACE');
+  });
+
+  it('shows every layer for a layer the bundle does not have', async () => {
+    renderAppAt('/map/east?layer=stash');
+    expect(await screen.findByRole('radio', { name: 'Все точки' })).toBeChecked();
+    expect(readRows('Места')).toEqual(['Harbor 4 точки']);
+  });
+
+  it('narrows the points to a collection and shows them all again on request', async () => {
+    const { router, user } = renderAppAt('/map/east?collection=cards');
+    expect(await screen.findByText('Показаны только точки коллекции "Карты".')).toBeInTheDocument();
+    expect(readRows('Места')).toEqual(['Harbor 1 точка']);
+    await user.click(screen.getByRole('button', { name: 'Показать все точки' }));
+    expect(readRows('Места')).toEqual(['Harbor 4 точки']);
+    // The button left with its notice, so focus sits on the places it widened.
+    expect(screen.getByRole('list', { name: 'Места' }).closest('[tabindex="-1"]')).toHaveFocus();
+    expect(router.state.location.search).toBe('');
+  });
+
+  it('keeps the filters on the way down to the place where the points are', async () => {
+    const { router, user } = renderAppAt('/map?collection=cards&layer=collectible');
+    await user.click(await screen.findByRole('link', { name: /East County/ }));
+    await user.click(await screen.findByRole('link', { name: /Harbor/ }));
+    expect(router.state.location.search).toBe('?collection=cards&layer=collectible');
+    expect(screen.getByText('Показаны только точки коллекции "Карты".')).toBeInTheDocument();
+    expect(readRows('Места')).toEqual(['Old Town 1 точка']);
+  });
+
+  it('ignores a collection of a later chapter in the address instead of naming it', async () => {
+    renderAppAt('/map/east?collection=murals');
+    expect(await screen.findByRole('heading', { level: 1, name: 'East County' })).toBeInTheDocument();
+    expect(readRows('Места')).toEqual(['Harbor 4 точки']);
+    expect(screen.queryByText(/Фрески/)).not.toBeInTheDocument();
+  });
+
+  it('hides vehicles the player cannot take in their chapter on request and keeps the choice in the address', async () => {
+    const { router, user } = renderAppAt('/map', { ...CHAPTER_TWO, chapter: 3 });
+    await screen.findByRole('heading', { level: 1, name: 'Карта' });
+    await user.click(screen.getByRole('checkbox', { name: 'Скрыть машины, недоступные в моей главе' }));
+    expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 0 точек']);
+    expect(router.state.location.search).toBe('?takeable=1');
+    await user.click(screen.getByRole('checkbox', { name: 'Скрыть машины, недоступные в моей главе' }));
+    expect(router.state.location.search).toBe('');
+  });
+
+  it('offers no vehicle filter in a place without a vehicle it could hide', async () => {
+    renderAppAt('/map/east', { ...CHAPTER_TWO, chapter: 3 });
+    await screen.findByRole('heading', { level: 1, name: 'East County' });
+    expect(screen.queryByRole('checkbox', { name: /Скрыть машины/ })).not.toBeInTheDocument();
+  });
+
+  it('offers no vehicle filter when every vehicle can be taken in the chapter', async () => {
+    renderAppAt('/map?takeable=1', CHAPTER_TWO);
+    await screen.findByRole('heading', { level: 1, name: 'Карта' });
+    expect(screen.queryByRole('checkbox', { name: /Скрыть машины/ })).not.toBeInTheDocument();
+    expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 1 точка']);
+  });
+
+  it('keeps the places when the scheme does not load', async () => {
+    server.failing.add(MAP_STATE_FILE);
+    renderAppAt('/map');
+    expect(await screen.findByText('Не удалось загрузить схему. Места ниже доступны и без неё.')).toBeInTheDocument();
+    expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 1 точка']);
+  });
+
+  it('keeps a place of a later chapter closed, in the list and at its own address', async () => {
+    renderAppAt('/map/west');
+    expect(await screen.findByRole('heading', { level: 1, name: 'West County' })).toBeInTheDocument();
+    expect(readRows('Места')).toEqual(['Место откроется с главы 3.']);
+  });
+
+  it('shows nothing inside a closed place opened by its address', async () => {
+    renderAppAt('/map/later-isle');
+    expect(await screen.findByText('Место откроется с главы 3.')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 1, name: 'Карта' })).toBeInTheDocument();
+    expect(screen.queryByText('Later Isle')).not.toBeInTheDocument();
+    expect(screen.queryByRole('radio')).not.toBeInTheDocument();
+  });
+
+  it('answers an unknown place as a missing page', async () => {
+    renderAppAt('/map/atlantis');
+    expect(await screen.findByRole('heading', { level: 1, name: 'Такой страницы нет' })).toBeInTheDocument();
+  });
+});

@@ -1,0 +1,611 @@
+id: weapons
+title:
+  ru: "Оружие: магазины, снаряжение, потери"
+  en: "Weapons: shops, loadout, losses"
+spoiler: 1
+chapter_min: 1
+group: combat
+order: 10
+
+claims:
+  - id: weapons-first-shop
+    statement:
+      ru: "Оружие продаётся в Ammu-Nation. Первый магазин, Chuck's Tackle & Shot в Key Lento, открывает миссия Gear Up в главе 1."
+      en: "Weapons are sold at Ammu-Nation. The first store, Chuck's Tackle & Shot in Key Lento, opens with the Gear Up mission in Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-ch1-walkthrough
+        note: "Gear Up"
+      - source: keengamer-weapons-list
+        note: "То же"
+      - source: keengamer-gun-stores
+        note: "То же"
+      - source: outputlag-gear-up
+        note: "То же"
+
+  - id: weapons-store-count
+    statement:
+      ru: "Оружейных магазинов 24 четырёх типов: Limited 1, Standard 15, Hunting 2 и Expanded 6."
+      en: "There are 24 gun stores of four types: 1 Limited, 15 Standard, 2 Hunting and 6 Expanded."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-gun-stores
+        note: "24 и типы"
+      - source: gamesteed-ammunation
+        note: "То же, вышла раньше, мог быть пересказан"
+
+  - id: weapons-expanded-stores
+    statement:
+      ru: "Магазины Expanded: Big Shots (East Hamlet), Woodhatch (Capri), Phil's Ammu-Nation (Southside), Black Eagle (Balsero), Iron & Oak (Stockyard) и Prestige Firearms (North Ocean Beach)."
+      en: "Expanded stores: Big Shots (East Hamlet), Woodhatch (Capri), Phil's Ammu-Nation (Southside), Black Eagle (Balsero), Iron & Oak (Stockyard) and Prestige Firearms (North Ocean Beach)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-gun-stores
+        note: "Список"
+      - source: gamerant-non-lethal
+        note: "То же"
+      - source: gamesteed-ammunation
+        note: "То же"
+
+  - id: weapons-launchers-expanded-only
+    statement:
+      ru: "Гранатомёты продаются только в магазинах Expanded."
+      en: "Launchers are sold only at Expanded stores."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-gun-stores
+        note: "Только Expanded"
+      - source: beebom-best-weapons
+        note: "То же"
+
+  - id: weapons-stock-grows
+    statement:
+      ru: "Ассортимент растёт по мере покупок, дорогие модели открываются позже."
+      en: "The stock grows as you buy, expensive models unlock later."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-loadout
+        note: "Рост ассортимента"
+      - source: keengamer-weapons-list
+        note: "То же"
+      - source: beebom-best-weapons
+        note: "То же"
+
+  - id: weapons-cash-limit
+    statement:
+      ru: "Наличными оплачиваются покупки до $1 000, всё дороже идёт через счёт BuckMe, который открывается по сюжету главы 1."
+      en: "Purchases up to $1,000 can be paid in cash, anything more goes through the BuckMe account that the Chapter 1 story opens."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-buckme
+        note: "Порог $1000"
+      - source: dexerto-duke-556
+        note: "Requires a bank account"
+      - source: keengamer-gun-stores
+        note: "Нужен банковский счёт"
+
+  - id: weapons-gear-up-discount
+    statement:
+      ru: "В Gear Up дробовик Moreland 850 стоит $350 вместо обычных $700."
+      en: "In Gear Up the Moreland 850 shotgun costs $350 instead of the usual $700."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-ch1-walkthrough
+        note: "$350"
+      - source: outputlag-gear-up
+        note: "То же"
+      - source: keengamer-weapons-list
+        note: "Обычная цена $700"
+      - source: dexerto-moreland-850
+        note: "Обычная цена $700"
+
+  - id: weapons-gear-up-clerk
+    statement:
+      ru: "За прилавком в Gear Up стоит Эндрю, а Chuck's это название магазина."
+      en: "Andrew is behind the counter in Gear Up; Chuck's is the name of the shop."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: outputlag-gear-up
+        note: "Эндрю"
+      - source: powerpyx-andrew-char
+        note: "Эндрю из Chuck's Gun Shop"
+
+  - id: weapons-attachments
+    statement:
+      ru: "Обвесы: рукоятки, магазины, прицелы, дульные насадки и глушители. Глушитель и фонарик снимаются прямо в меню снаряжения, остальное меняется только в Ammu-Nation."
+      en: "Attachments are grips, magazines, scopes, muzzles and suppressors. Suppressor and flashlight toggle in the loadout menu, the rest changes only at Ammu-Nation."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: comicbook-loadout
+        note: "Обвесы"
+      - source: gtabase-loadout
+        note: "То же"
+      - source: screenrant-weapon-upgrades
+        note: "То же"
+
+  - id: weapons-loadout-slots
+    statement:
+      ru: "В снаряжении два слота пистолетов и два слота длинноствольного оружия, плюс ближний бой, взрывчатка и снаряжение."
+      en: "The loadout has two sidearm slots and two long-gun slots, plus melee, explosives and equipment."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: comicbook-loadout
+        note: "2 и 2"
+      - source: gtabase-loadout
+        note: "То же"
+      - source: keengamer-trunk-storage
+        note: "То же"
+      - source: gamespot-best-guns
+        note: "То же"
+
+  - id: weapons-long-guns-visible
+    statement:
+      ru: "Пистолеты скрыты, а длинноствольное оружие видно на спине и пугает прохожих и полицию."
+      en: "Sidearms stay hidden, while long guns show on the back and alarm bystanders and police."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-loadout
+        note: "Видно на спине"
+      - source: gamespot-best-guns
+        note: "То же"
+      - source: keengamer-trunk-storage
+        note: "То же"
+      - source: comicbook-loadout
+        note: "То же"
+
+  - id: weapons-collection-access
+    statement:
+      ru: "Лишнее оружие лежит в общей коллекции: она доступна из багажника любой своей машины и из шкафчика в большинстве Ammu-Nation."
+      en: "Spare weapons sit in a shared collection, reachable from the trunk of any of your own cars and from the locker in most Ammu-Nation stores."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-loadout
+        note: "Коллекция"
+      - source: keengamer-trunk-storage
+        note: "То же"
+      - source: keengamer-gun-stores
+        note: "Шкафчик"
+      - source: gamesradar-ch1-walkthrough
+        note: "Багажник"
+
+  - id: weapons-foreign-car-trunk
+    statement:
+      ru: "В багажнике чужой машины вещи лежат, но снаряжение через него не поменять."
+      en: "A car that is not yours holds items in the trunk, but you cannot change your loadout from it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-loadout
+        note: "Чужая машина"
+      - source: keengamer-trunk-storage
+        note: "То же"
+
+  - id: weapons-shared-between-heroes
+    statement:
+      ru: "Купленное оружие общее для Джейсона и Люсии, а обвесы у каждого свои."
+      en: "Bought weapons are shared by Jason and Lucia, while each keeps their own attachments."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-loadout
+        note: "Общее оружие"
+      - source: keengamer-trunk-storage
+        note: "То же"
+
+  - id: weapons-picked-up-lost
+    statement:
+      ru: "Подобранное чужое оружие пропадает при смерти, аресте и загрузке сохранения."
+      en: "Picked-up weapons vanish on death, arrest and loading a save."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-unique-weapons
+        note: "Unowned"
+      - source: keengamer-trunk-storage
+        note: "То же"
+      - source: gtabase-loadout
+        note: "То же"
+
+  - id: weapons-owned-survive-arrest
+    statement:
+      ru: "Купленное оружие после ареста остаётся: его можно забрать из шкафчика или багажника."
+      en: "Bought weapons survive an arrest: take them back from the locker or the trunk."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-arrested
+        note: "После ареста"
+      - source: gtabase-loadout
+        note: "То же"
+      - source: keengamer-trunk-storage
+        note: "То же"
+
+  - id: weapons-trunk-survives
+    statement:
+      ru: "Вещи в багажнике своей машины переживают смерть и арест, из багажника чужой машины они удаляются."
+      en: "Items in your own car's trunk survive death and arrest, items in a car that is not yours are removed."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-loadout
+        note: "Багажник"
+      - source: keengamer-trunk-storage
+        note: "То же"
+
+  - id: weapons-pocket-cash-lost
+    statement:
+      ru: "Наличные в кармане, до $20 000 на героя, теряются при смерти и аресте."
+      en: "Pocket cash, up to $20,000 per protagonist, is lost on death and arrest."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-buckme
+        note: "Лимит и потеря"
+      - source: gamerant-arrested
+        note: "Потеря при аресте"
+
+  - id: weapons-duke-556
+    statement:
+      ru: "Автомат Duke 556 стоит $1 450 и требует счёт BuckMe. Его называют самым ровным автоматом за точность, цену и число обвесов."
+      en: "The Duke 556 rifle costs $1,450 and needs a BuckMe account. It is called the most balanced rifle for accuracy, price and attachments."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-weapons-list
+        note: "Цена"
+      - source: dexerto-duke-556
+        note: "Цена и счёт"
+      - source: gamespot-best-guns
+        note: "Лучший автомат"
+      - source: beebom-best-weapons
+        note: "То же"
+
+  - id: weapons-best-pistol
+    statement:
+      ru: "Лучший пистолет по характеристикам: Girardi ES9."
+      en: "The best pistol by stats is the Girardi ES9."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-best-guns
+        note: "Girardi ES9"
+    variants:
+      - statement:
+          ru: "Лучший пистолет: Duke 1922 с обвесами."
+          en: "The best pistol is the Duke 1922 with attachments."
+        sources:
+          - source: gamerant-best-loadout
+            note: "Duke 1922"
+
+  - id: weapons-drifter-shotgun
+    statement:
+      ru: "Дробовик Shrewsbury Drifter за $1 150 советуют ради урона."
+      en: "The Shrewsbury Drifter shotgun at $1,150 is recommended for its damage."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-best-guns
+        note: "Урон"
+      - source: beebom-best-weapons
+        note: "То же"
+
+  - id: weapons-snipers
+    statement:
+      ru: "Снайперские винтовки: Fairview FF-50 за $3 975 сильнее всех по урону, Fairview FF-SR стоит $2 950."
+      en: "Sniper rifles: the Fairview FF-50 at $3,975 hits hardest, the Fairview FF-SR costs $2,950."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-best-guns
+        note: "FF-50 лучший"
+      - source: beebom-best-weapons
+        note: "То же и цены"
+      - source: keengamer-weapons-list
+        note: "Цены"
+
+  - id: weapons-launchers-prices
+    statement:
+      ru: "Гранатомёт Hauners H-AT стоит $16 000, Deever Tech GLR40 стоит $15 500."
+      en: "The Hauners H-AT launcher costs $16,000, the Deever Tech GLR40 $15,500."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-weapons-list
+        note: "Цены"
+      - source: beebom-best-weapons
+        note: "То же"
+
+  - id: weapons-free-launcher-bunker
+    statement:
+      ru: "Бесплатный Hauners H-AT лежит в бункере у стрельбища Griffin в Balsero."
+      en: "A free Hauners H-AT lies in the bunker by the Griffin range in Balsero."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-best-weapons
+        note: "Бункер"
+      - source: keengamer-weapons-list
+        note: "То же, копия бесхозная"
+
+  - id: weapons-standard-count
+    statement:
+      ru: "Стандартного огнестрельного оружия 53 модели, часть продаётся только в Ammu-Nation с пометкой Expanded."
+      en: "There are 53 standard firearms, some sold only at Ammu-Nations marked Expanded."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-weapons-list
+        note: "53"
+      - source: powerpyx-all-weapons
+        note: "53 ствола"
+      - source: allthings-weapon-count
+        note: "53 ствола во вкладке GUNS"
+    variants:
+      - statement:
+          ru: "Стандартного оружия в продаже 34 модели."
+          en: "There are 34 standard weapons on sale."
+        sources:
+          - source: gamespot-best-guns
+            note: "34"
+
+  - id: weapons-body-armor
+    statement:
+      ru: "Бронежилет стоит от $250 в Ammu-Nation, надевается вручную через снаряжение."
+      en: "Body armor costs from $250 at Ammu-Nation and is put on manually from the loadout."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dexerto-body-armor
+        note: "Цена"
+      - source: beebom-body-armor
+        note: "Надеть вручную"
+      - source: gitm-ammo
+        note: "Цена"
+      - source: gamesteed-ammunation
+        note: "То же"
+
+  - id: weapons-armor-not-repaired
+    statement:
+      ru: "Израсходованный бронежилет не восстановить, нужен новый. Бесплатная броня лежит в багажниках полицейских машин."
+      en: "A spent vest cannot be restored, you need a new one. Free armor lies in police car trunks."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-body-armor
+        note: "Только этот источник"
+      - source: ofzen-armor
+        note: "Жилет не чинится, есть в багажниках"
+
+  - id: weapons-ammo-pack
+    statement:
+      ru: "Ammo Pack за $950 пополняет все обычные патроны."
+      en: "The $950 Ammo Pack refills all standard ammo."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dexerto-ammo-pack
+        note: "Цена и действие"
+      - source: gitm-ammo
+        note: "Цена со слов gta.guide"
+
+  - id: weapons-explosives-pack
+    statement:
+      ru: "Explosives Pack за $1 500 пополняет гранаты и липкие бомбы."
+      en: "The $1,500 Explosives Pack refills grenades and sticky bombs."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dexerto-explosives-pack
+        note: "Только этот источник"
+      - source: allthings-explosives
+        note: "Пополняет гранаты и бомбы, $1500"
+
+  - id: weapons-packs-to-trunk
+    statement:
+      ru: "Купленные пакеты патронов и взрывчатки отправляются в багажник своей машины."
+      en: "Bought ammo and explosives packs go to your own car's trunk."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-loadout
+        note: "В багажник"
+      - source: keengamer-trunk-storage
+        note: "То же"
+
+  - id: weapons-brass-knuckles
+    statement:
+      ru: "Кастет стоит $95."
+      en: "Brass knuckles cost $95."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-weapons-list
+        note: "$95"
+      - source: beebom-best-weapons
+        note: "То же"
+      - source: gamerant-non-lethal
+        note: "То же"
+
+  - id: weapons-nonlethal-profile
+    statement:
+      ru: "Нелетальные приёмы (выстрел в конечности, удар без убийства, угроза вместо насилия) двигают Criminal Profile к Professional, лишние убийства к Violent и Psycho."
+      en: "Non-lethal moves (limb shots, non-lethal blows, threats instead of violence) push the Criminal Profile toward Professional, extra kills toward Violent and Psycho."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-profile
+        note: "Профиль"
+      - source: gamingbible-profile
+        note: "То же"
+      - source: dexerto-profile
+        note: "Пересказ Eurogamer"
+
+  - id: weapons-suppressor-police
+    statement:
+      ru: "Глушитель делает выстрелы менее заметными для прохожих, но если о стрельбе сообщат, полиция всё равно приедет: он даёт время, а не защиту от вызова."
+      en: "A suppressor makes shots harder for bystanders to notice, but reported gunfire still brings the police: it buys time rather than preventing a response."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-weapon-upgrades
+        note: "Первый источник"
+      - source: redbull-beginners
+        note: "Даёт время, полиция едет на сообщение"
+
+  - id: weapons-patch-nov-30-fixes
+    statement:
+      ru: "По заметкам Rockstar, запись патча от 30 ноября исправляет оружие: своё оружие не бралось в миссию, оружие висело в воздухе или не экипировалось, не работала передача оружия партнёру, часть моделей нельзя было купить, дальние выстрелы не наносили урон."
+      en: "According to Rockstar's notes, the 30 November patch entry fixes weapons: custom weapons could not be taken into missions, weapons floated or failed to equip, handing a weapon to the partner failed, some models could not be bought, long-range shots did no damage."
+    status: verified
+    confidence: high
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись от 30 ноября; пересказы ComicBook, VGC и Game Informer идут от неё же"

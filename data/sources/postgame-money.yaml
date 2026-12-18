@@ -1,0 +1,217 @@
+# Источники темы "Деньги после сюжета: хранилища, Рэнди, BuckMe". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: rockstar-buckme-limit
+  name: "Rockstar Support, Cannot Put Any More Money in My BuckMe Account"
+  url: https://support.rockstargames.com/articles/5hSbxodEFeNbU1wARy1p4X/cannot-put-any-more-money-in-my-buckme-account-in-grand-theft-auto-vi
+  tier: A
+  kind: official
+  origin: rockstar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pcgamer-vaults
+  name: "PC Gamer, How to Open a Vault"
+  url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/
+  tier: B
+  kind: editorial
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-vaults
+  name: "GamesRadar+, GTA 6 Vaults"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-family-savings
+  name: "GamesRadar+, GTA 6 Family Savings"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-family-savings/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vice-bank-limit
+  name: "VICE, How to Increase Bank Limit"
+  url: https://vice.com/en/article/gta-6-how-to-increase-bank-limit
+  tier: B
+  kind: editorial
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-money-fast
+  name: "Red Bull, Make Money Fast in Single Player"
+  url: https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide
+  tier: B
+  kind: editorial
+  origin: pcgamer-money-guide
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-randy-list
+  name: "Push Square, Randy's Wish List Vehicle Locations"
+  url: https://pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations
+  tier: B
+  kind: editorial
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-randy-list
+  name: "Player.One, Randy's Wish List Guide"
+  url: https://www.player.one/gta-6-randys-wish-list-guide-reveals-how-earn-over-190000-unlock-supply-demand-trophy-164690
+  tier: B
+  kind: editorial
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dexerto-money-fast
+  name: "Dexerto, How to Make Money Fast"
+  url: https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dexerto-spend-money
+  name: "Dexerto, Best Things to Spend Money On"
+  url: https://www.dexerto.com/wikis/gta-6/best-things-to-spend-money-on/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-free-roam
+  name: "Beebom, Free Roam After the Ending"
+  url: https://beebom.com/gta-6-free-roam-after-ending/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-bank-jobs
+  name: "gta.wiki, Bank Jobs (правка 2331954)"
+  url: https://gta.wiki/?diff=2331954
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: powerpyx-randy-list
+  name: "PowerPyx, Randy's Wish List"
+  url: https://www.powerpyx.com/?p=380576
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-robberies
+  name: "Insider Gaming, Can You Repeat Robberies"
+  url: https://insider-gaming.com/can-you-repeat-robberies-in-gta-6-make-more-money-fast/
+  tier: D
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-robberies
+  name: "games.gg, Can You Repeat Robberies"
+  url: https://games.gg/grand-theft-auto-vi/guides/can-you-repeat-robberies-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-after-story
+  name: "games.gg, Can You Continue Playing After the Story"
+  url: https://games.gg/grand-theft-auto-vi/guides/can-you-continue-playing-gta-6-after-completing-the-main-story/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: finalboss-vaults
+  name: "FinalBoss, Bank Jobs and Vaults"
+  url: https://finalboss.io/gta-6-bank-jobs-vaults
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-randy
+  name: "AllThings.How, Randy's Wish List: Every Car Location and What Randy Pays"
+  url: https://allthings.how/?p=370147
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboss-randy
+  name: "GTA Boss, Randy's Wish List: Car Locations, Payouts, and Rewards"
+  url: https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list
+  tier: D
+  kind: guide
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dtgre-businesses
+  name: "DTG Reviews, Can You Buy Businesses or Houses in GTA 6"
+  url: https://www.dtgre.com/2026/11/gta-6-buy-businesses-houses-property-passive-income.html
+  tier: D
+  kind: guide
+  origin: dtgre
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-buckme-limits
+  name: "Insider Gaming, When Do Your BuckMe Limits Increase in GTA 6?"
+  url: https://insider-gaming.com/gta-6-buckme-limits-when-increase/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabase-buckme-limit
+  name: "GTABase, How to Increase Your BuckMe Limit in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-collect-tempesta
+  name: "PowerPyx, GTA 6 Collect the Tempesta Walkthrough"
+  url: https://www.powerpyx.com/?p=380708
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-rob-vaults
+  name: "Insider Gaming, How to rob bank vaults in GTA 6"
+  url: https://insider-gaming.com/how-to-rob-bank-vaults-gta-6-method-missions/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11

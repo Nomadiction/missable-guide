@@ -1,0 +1,154 @@
+import { screen, waitFor, within } from '@testing-library/react';
+import { beforeEach, describe, expect, it } from 'vitest';
+
+import { MISSIONS_KEY } from '../libs/progress/constants/progressKey';
+import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
+import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
+import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
+import { createMemoryStorage } from '../test/memoryStorage';
+import { renderAppAt } from '../test/renderAppAt';
+
+const readRows = (name: string) =>
+  within(screen.getByRole('list', { name }))
+    .getAllByRole('listitem')
+    .map((row) => row.textContent);
+
+const buildStorage = (doneMissions: string[]) =>
+  createMemoryStorage({
+    [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO),
+    [MISSIONS_KEY]: JSON.stringify(doneMissions),
+  });
+
+describe('chapter home', () => {
+  let server: FakeBundleServer;
+  beforeEach(() => {
+    server = installFakeBundleServer();
+  });
+
+  it('says on its row that a mission is done, in place of the warning, and counts the done ones', async () => {
+    renderAppAt('/', CHAPTER_TWO, buildStorage(['side-job']));
+    const missions = await screen.findByRole('list', { name: 'Миссии' });
+    expect(within(missions).getByRole('link', { name: 'Подработка у Кирка Пройдена' })).toBeInTheDocument();
+    expect(screen.getByText('Пройдено 1 из 6')).toBeInTheDocument();
+  });
+
+  it('offers a retry when the marks could not be read, instead of showing done missions as missable', async () => {
+    const stored = buildStorage(['side-job']);
+    const storage = {
+      ...stored,
+      getItem: (key: string) => (key === MISSIONS_KEY ? Promise.reject(new Error('offline')) : stored.getItem(key)),
+    };
+    renderAppAt('/', CHAPTER_TWO, storage);
+    expect(await screen.findByText(/Не удалось прочитать ваши отметки/)).toBeInTheDocument();
+  });
+
+  it('moves the mark of a renamed mission to its new id and stores it', async () => {
+    server.manifest = { ...server.manifest, replacements: [{ kind: 'missions', old: 'kirk-job', new: 'side-job' }] };
+    const storage = buildStorage(['kirk-job']);
+    renderAppAt('/', CHAPTER_TWO, storage);
+    expect(await screen.findByText('Пройдено 1 из 6')).toBeInTheDocument();
+    await waitFor(() => expect(storage.values.get(MISSIONS_KEY)).toBe('["side-job"]'));
+  });
+
+  it('opens on the player chapter with what is gone first, then tips, topics and missions', async () => {
+    renderAppAt('/');
+    expect(await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' })).toBeInTheDocument();
+    expect(readRows('Пропадёт с концом главы')).toEqual([
+      'Конец второй главы Точка невозврата',
+      'Подработка у Кирка Можно пропустить',
+      'Звонок Можно пропустить',
+    ]);
+    const gone = screen.getByRole('region', { name: 'Пропадёт с концом главы' });
+    expect(within(gone).getByText('Дробовик в номере надо забрать до конца главы.')).toBeInTheDocument();
+    // Only missable facts of this chapter's topics: neither a plain chapter fact nor a missable fact of another topic.
+    expect(within(gone).queryByText('Кирк звонит только во второй главе.')).not.toBeInTheDocument();
+    expect(within(gone).queryByText('Машина из миссии пропадает после главы.')).not.toBeInTheDocument();
+    // A missable fact that tells an ending stays closed behind its button here too.
+    expect(within(gone).queryByText('Кирка не спасти, если не успеть до конца главы.')).not.toBeInTheDocument();
+    expect(within(gone).getByRole('button', { name: /Показать спойлер/ })).toBeInTheDocument();
+    expect(readRows('Сделать в первую очередь')).toEqual([1, 2, 3, 4, 5].map((n) => `Совет номер ${n}.`));
+    expect(screen.getByRole('link', { name: 'Глава 2: что не пропустить 4 факта' })).toHaveAttribute(
+      'href',
+      '/topic/chapter-2-plan',
+    );
+    expect(readRows('Миссии')).toHaveLength(6);
+    // The ending mission keeps its place under a neutral name, and no tip of the ending topic shows.
+    expect(readRows('Миссии')).toContain('Сюжетная миссия');
+    expect(screen.queryByText(/Последний бой|Кирк погибнет/)).not.toBeInTheDocument();
+    const missions = screen.getByRole('list', { name: 'Миссии' });
+    expect(within(missions).getByRole('link', { name: 'Подработка у Кирка Можно пропустить' })).toHaveAttribute(
+      'href',
+      '/mission/side-job',
+    );
+  });
+
+  it('switches to a neighbouring chapter and keeps a later one closed', async () => {
+    const { user } = renderAppAt('/');
+    const switcher = await screen.findByRole('navigation', { name: 'Другие главы' });
+    expect(within(switcher).getByRole('link', { name: 'Глава 1' })).toHaveAttribute('href', '/chapter/1');
+    await user.click(within(switcher).getByRole('link', { name: 'Глава 3' }));
+    expect(await screen.findByRole('heading', { level: 1, name: 'Глава 3' })).toBeInTheDocument();
+    expect(screen.getByText('Сюжетное, откроется с главы 3.')).toBeInTheDocument();
+    expect(screen.queryByText(/Поздняя работа|название/)).not.toBeInTheDocument();
+  });
+
+  it('links the chapters right before and after a later one when every spoiler is allowed', async () => {
+    renderAppAt('/chapter/3', { language: 'ru', chapter: 2, spoilerMode: 'all' });
+    const switcher = await screen.findByRole('navigation', { name: 'Другие главы' });
+    expect(
+      within(switcher)
+        .getAllByRole('link')
+        .map((link) => link.textContent),
+    ).toEqual(['← Глава 2', 'Глава 4 →']);
+  });
+
+  it('offers a player who has not started the buttons, the settings and the chapters, not a closed chapter', async () => {
+    renderAppAt('/', { language: 'ru', chapter: 0, spoilerMode: 'my-chapter' });
+    expect(await screen.findByRole('heading', { level: 1, name: 'До начала игры' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Управление' })).toHaveAttribute('href', '/controls');
+    expect(screen.getByRole('link', { name: 'Настройки игры' })).toHaveAttribute('href', '/game-settings');
+    expect(within(screen.getByRole('list', { name: 'Темы про управление' })).getByRole('link')).toHaveTextContent(
+      'Кнопки и коды',
+    );
+    expect(screen.getByRole('link', { name: /Глава 1/ })).toHaveAttribute('href', '/chapter/1');
+    expect(screen.queryByText('Сюжетное, откроется с главы 1.')).not.toBeInTheDocument();
+  });
+
+  it('points to life after the story and every chapter once the story is done', async () => {
+    renderAppAt('/', { language: 'ru', chapter: 'done', spoilerMode: 'my-chapter' });
+    expect(await screen.findByRole('heading', { level: 1, name: 'После сюжета' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Деньги после сюжета 0 фактов' })).toBeInTheDocument();
+    // The ending chapter is listed by its number only, its title would spoil the end.
+    expect(readRows('Главы')).toEqual(['Глава 1: название', 'Глава 2: название', 'Глава 3: название', 'Глава 4']);
+  });
+
+  it('opens an ending chapter only by a tap, in every spoiler mode', async () => {
+    const { user } = renderAppAt('/chapter/4', { language: 'ru', chapter: 'done', spoilerMode: 'all' });
+    expect(await screen.findByRole('heading', { level: 1, name: 'Глава 4' })).toBeInTheDocument();
+    expect(screen.queryByText(/Кирк уходит/)).not.toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: /Показать спойлер/ }));
+    expect(await screen.findByText('Глава 4: Кирк уходит')).toBeInTheDocument();
+  });
+
+  it('lists every chapter at home when the player chapter is not in this bundle', async () => {
+    renderAppAt('/', { language: 'ru', chapter: 7, spoilerMode: 'my-chapter' });
+    // The story is not done for this player, so nothing says it is.
+    expect(await screen.findByRole('heading', { level: 1, name: 'Главы' })).toBeInTheDocument();
+    expect(screen.queryByText('После сюжета')).not.toBeInTheDocument();
+    expect(readRows('Главы')).toHaveLength(4);
+  });
+
+  it.each(['/chapter/0', '/chapter/9', '/chapter/two', '/chapter/02', '/chapter/1.0'])(
+    'offers a way on from %s',
+    async (path) => {
+      renderAppAt(path);
+      expect(await screen.findByRole('heading', { level: 1, name: 'Такой страницы нет' })).toBeInTheDocument();
+    },
+  );
+
+  it('keeps the guide one tap away in the header', async () => {
+    renderAppAt('/');
+    const sections = await screen.findByRole('navigation', { name: 'Разделы' });
+    expect(within(sections).getByRole('link', { name: 'Темы' })).toHaveAttribute('href', '/reference');
+  });
+});

@@ -1,0 +1,28 @@
+# Источники темы "Трофеи PS5". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gtawiki-trophies-list
+  name: "gta.wiki, Achievements and Trophies in GTA VI"
+  url: https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA
+  accessed_at: 2026-12-11
+
+- id: beebom-ufo-trophy
+  name: "Beebom, GTA 6 UFO Location: The Truth Is Out There Trophy"
+  url: https://beebom.com/gta-6-ufo-location-trophy-guide/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: playerone-capital-offense
+  name: "Player.One, Capital Offense Trophy Guide"
+  url: https://www.player.one/gta-6-capital-offense-trophy-guide-shows-where-find-blue-bravado-banshee-gta-3-throwback-164691
+  tier: B
+  kind: guide
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-11

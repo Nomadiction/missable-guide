@@ -1,0 +1,534 @@
+id: chapter-3-missables-money
+title:
+  ru: "Глава 3: что не пропустить и деньги"
+  en: "Chapter 3: missables and money"
+spoiler: 2
+chapter_min: 3
+group: story
+order: 70
+chapter: chapter-3
+
+claims:
+  - id: ch3-start-end
+    statement:
+      ru: "Глава 3 открывается миссией Welcome to Vice City и кончается ограблением The Cartel Heist."
+      en: "Chapter 3 opens with Welcome to Vice City and ends with The Cartel Heist."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-ch3-missions
+        note: "Первая и последняя миссии главы"
+      - source: keengamer-walkthrough
+        note: "Тот же порядок"
+      - source: playerone-mission-list
+        note: "Тот же порядок"
+
+  - id: ch3-mission-count
+    statement:
+      ru: "В главе 3 26 обязательных сюжетных миссий. Story Recap показывает ещё Kitty Litter Labs и Spin on This, всего 28, и эти две можно отложить."
+      en: "Chapter 3 has 26 required story missions. The Story Recap also lists Kitty Litter Labs and Spin on This, 28 in total, and those two can wait."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-ch3-missions
+        note: "28 миссий"
+      - source: insidergaming-ch3-missions
+        note: "26 без Kitty Litter Labs и Spin on This"
+      - source: meowdb-ch3-missions
+        note: "26, те же названия"
+      - source: keengamer-walkthrough
+        note: "26"
+
+  - id: ch3-heist-closes-missables
+    statement:
+      ru: "The Cartel Heist закрывает большую часть того, что в главе 3 можно пропустить."
+      en: "The Cartel Heist closes most of what can be missed in Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-ch3-missions
+        note: "Ограбление кончает главу"
+      - source: keengamer-ch3-missables
+        note: "Всё пропускаемое нужно сделать до ограбления"
+      - source: beebom-ch3-missables
+        note: "Точной точки невозврата нет, но ограбление закрывает большую часть"
+      - source: gamesgg-cartel-heist
+        note: "То же"
+
+  - id: ch3-bayside-items-lost
+    statement:
+      ru: "Вещи в квартире Бубы в Bayside пропадают вместе с квартирой: ноутбук Ванессы и два журнала, в ванной и в гостиной."
+      en: "The items in Boobie's Bayside apartment go with the apartment: Vanessa's laptop and two magazines, in the bathroom and the living room."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Ноутбук и журналы"
+      - source: beebom-ch3-missables
+        note: "Ноутбук и журналы"
+
+  - id: ch3-bayside-loss-moment
+    statement:
+      ru: "Квартира и вещи пропадают, когда начинается Ocean Beach: сразу после ограбления, если выбрать Go Now, или позже, если выбрать Hang Out."
+      en: "The apartment and its items are lost when Ocean Beach starts: right after the heist with Go Now, or later with Hang Out."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-ch3-missables
+        note: "После ограбления"
+      - source: keengamer-ch3-missables
+        note: "Вход в квартиру в Ocean Beach"
+      - source: vgc-ocean-beach
+        note: "Сразу после ограбления или позже"
+
+  - id: ch3-vanessa-laptop-growler
+    statement:
+      ru: "Ноутбук Ванессы открывает розовый Pfister Growler и бесплатный гараж на Del Rio Boulevard. Машина регистрируется бесплатно и остаётся после переезда."
+      en: "Vanessa's laptop unlocks a pink Pfister Growler and a free garage on Del Rio Boulevard. The car registers for free and stays after you move."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Машина и гараж"
+      - source: beebom-ch3-missables
+        note: "Машина и гараж"
+
+  - id: ch3-monty-pistol
+    statement:
+      ru: "Пистолет Монти забирается только во время The Missing Link: после первого врага вернуться в комнату с фотографиями."
+      en: "Monty's pistol can only be taken during The Missing Link: after the first enemy, go back to the room with the photos."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Комната с фотографиями"
+      - source: beebom-ch3-missables
+        note: "То же"
+
+  - id: ch3-safe-word-kalinga
+    statement:
+      ru: "В тренировке взлома сейфа в Safe Word лежат Kalinga .50 и $1 500, забрать их надо до конца тренировки."
+      en: "The safe-cracking practice in Safe Word holds a Kalinga .50 and $1,500, take them before the practice ends."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Оружие и деньги"
+      - source: beebom-ch3-missables
+        note: "То же"
+
+  - id: ch3-bricked-up-bag
+    statement:
+      ru: "В Bricked Up красная сумка Бубы в первой комнате даёт $3 500 и бонус Professional, взять её надо до выхода из комнаты."
+      en: "In Bricked Up, Boobie's red bag in the first room gives $3,500 and a Professional bonus, grab it before leaving the room."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Сумма и бонус"
+      - source: beebom-ch3-missables
+        note: "То же"
+
+  - id: ch3-race-against-yago
+    statement:
+      ru: "Гонка Race Against Yago за Джейсона пропадает, если долго тянуть. Победа даёт $3 800 и открывает Brother to Brother."
+      en: "Jason's Race Against Yago disappears if you wait too long. Winning pays $3,800 and unlocks Brother to Brother."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Ограничена по времени"
+      - source: beebom-ch3-missables
+        note: "Сумма и продолжение"
+      - source: vgc-ch3-missions
+        note: "Ограничена по времени"
+
+  - id: ch3-halifax-finish-in-chapter
+    statement:
+      ru: "Линию Галифакса (Dubious Provenance) надо закончить в главе 3. Если отказать ему со статуэткой и не ответить на звонок, задание исчезает в конце главы вместе с частями 2 и 3."
+      en: "Halifax's line (Dubious Provenance) has to be finished in Chapter 3. If you refuse him the statuette and skip his call, the job vanishes at the end of the chapter with parts 2 and 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-halifax
+        note: "Части 2 и 3"
+      - source: beebom-ch3-missables
+        note: "Пропадает в конце главы"
+      - source: keengamer-ch3-missables
+        note: "В списке пропускаемого"
+
+  - id: ch3-bb1-only-missables
+    statement:
+      ru: "С концом главы 3 пропадают и машины у входа в Y Hotel: после переезда в отель их уже не забрать."
+      en: "The cars outside the Y Hotel also vanish with the end of Chapter 3: once you move into the hotel, they can no longer be taken."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-ch3-missables
+        note: "Первый источник"
+      - source: gamesgg-ch3-missables
+        note: "Машины у Y Hotel до переезда"
+      - source: gtabase-ch3-before-heist
+        note: "Машины у Y Hotel по сообщениям; клуб это выбор в Top Billing"
+      - source: gameriv-ch3-missables
+        note: "Машины у отеля до переезда"
+
+  - id: ch3-dubious-provenance-rewards
+    statement:
+      ru: "Dubious Provenance даёт часы Crowex Octane, около $2 500 наличными и украшениями, Vapid '32 Hustler и бронзовую статуэтку. Часы получает только тот, кто отдаёт Галифаксу статуэтку."
+      en: "Dubious Provenance gives a Crowex Octane watch, about $2,500 in cash and jewellery, a Vapid '32 Hustler and a bronze statuette. Only those who hand Halifax the statuette get the watch."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-halifax-choice
+        note: "Награды"
+      - source: keengamer-halifax
+        note: "Награды и условие часов"
+      - source: beebom-ch3-missables
+        note: "Награды"
+
+  - id: ch3-halifax-kill-or-spare
+    statement:
+      ru: "Убить или отпустить Галифакса: на сюжет не влияет, выстрел сдвигает Criminal Profile к жестокости и вызывает полицию."
+      en: "Killing or sparing Halifax does not change the story, shooting him pushes the Criminal Profile towards violence and calls the police."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-halifax-choice
+        note: "Влияет только на профиль"
+      - source: keengamer-halifax
+        note: "То же"
+      - source: beebom-ch3-missables
+        note: "То же"
+
+  - id: ch3-trust-halifax
+    statement:
+      ru: "Если поверить Галифаксу в мотеле, откроется часть 3."
+      en: "Trusting Halifax at the motel unlocks part 3."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-ch3-missables
+        note: "Доверие открывает часть 3"
+      - source: vgc-halifax
+        note: "Без доверия часть 3 не откроется"
+      - source: insidergaming-halifax
+        note: "Недоверие заканчивает миссию"
+
+  - id: ch3-dealers-choice
+    statement:
+      ru: "Cut или Pure в Dealer's Choice на сюжет не влияет. При Cut покупатели замечают разбавленный товар: либо продать за полцены, либо драка."
+      en: "Cut or Pure in Dealer's Choice does not change the story. With Cut the buyers notice: sell at half price or fight."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-dealers-choice
+        note: "Последствия выбора, второго источника уровня B нет"
+      - source: gtaboss-dealers-choice
+        note: "Сюжет не меняется, полцены или бой"
+      - source: nerdschalk-dealers-choice
+        note: "Полцены снимает спор"
+      - source: gamesgg-choices
+        note: "То же"
+
+  - id: ch3-cartel-heist-payout
+    statement:
+      ru: "The Cartel Heist платит героям $150 000 за чистое ограбление. Хранилище на $10 000 000 это общая добыча банды, а не доля героев."
+      en: "The Cartel Heist pays the couple $150,000 for a clean job. The $10,000,000 vault is the crew's take, not the couple's share."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-cartel-heist
+        note: "Две суммы"
+      - source: vice-save-nicole
+        note: "$150000 за чистое ограбление"
+      - source: gamerant-cartel-stealth
+        note: "В хранилище $10000000 на всех"
+
+  - id: ch3-bayside-safehouse
+    statement:
+      ru: "Убежище главы 3: квартира Бубы в Bayside Apartments в North Vice City, её даёт Dre'Quan."
+      en: "The Chapter 3 safehouse is Boobie's flat in Bayside Apartments, North Vice City, handed over by Dre'Quan."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-safehouses
+        note: "Убежища по главам"
+      - source: keengamer-ch3-missables
+        note: "Квартира Бубы"
+
+  - id: ch3-jewelry-jobs
+    statement:
+      ru: "После Boobie Time появляется скупщик Yasmani и три ювелирных ограбления, после первой сдачи добычи выдаётся Snap Gun."
+      en: "After Boobie Time the fence Yasmani offers three jewellery jobs, and the first handover gives you the Snap Gun."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-snap-gun
+        note: "Snap Gun после первой сдачи"
+      - source: playerone-money-guide
+        note: "Три магазина"
+
+  - id: ch3-randys-wish-list
+    statement:
+      ru: "Randy's Wish List и клонер ключей открываются миссией Clonin' Keys, Makin' Gs после Crosstown Traffic."
+      en: "Randy's Wish List and the Key Cloner unlock with Clonin' Keys, Makin' Gs after Crosstown Traffic."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-randy-wish-list
+        note: "Порядок открытия"
+      - source: playerone-money-guide
+        note: "То же"
+
+  - id: ch3-randy-car-count
+    statement:
+      ru: "В списке Рэнди 20 машин, а с двумя дополнительными заказами (Mamba GT и Truffade Thrax) 22."
+      en: "Randy's list has 20 cars, and with the two extra orders (Mamba GT and Truffade Thrax) 22."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: pushsquare-randy-list
+        note: "20 машин"
+      - source: vgc-randy-wish-list
+        note: "20, потом ещё 2"
+      - source: gamerant-advanced-trackers
+        note: "20"
+      - source: insidergaming-randy-supercars
+        note: "22 вместе с заказами"
+      - source: keengamer-randy-wish-list
+        note: "В трекере сначала 16, потом приходят ещё 6: итого 22, без двух заказов 20"
+    variants:
+      - statement:
+          ru: "В списке 18 машин."
+          en: "The list has 18 cars."
+        sources:
+          - source: playerone-money-guide
+            note: "18"
+      - statement:
+          ru: "В списке 19 машин, сдать нужно 18."
+          en: "The list has 19 cars, 18 must be delivered."
+        sources:
+          - source: thegamer-randy-list
+            note: "19"
+
+  - id: ch3-nicole-survives
+    statement:
+      ru: "Николь в The Cartel Heist выживает только при чистом ограблении, при громком уходе её смерть заскриптована."
+      en: "Nicole survives The Cartel Heist only on a clean run, on a loud exit her death is scripted."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-cartel-heist
+        note: "Условие выживания"
+      - source: gtaboom-cartel-heist
+        note: "То же"
+      - source: gamesgg-cartel-heist
+        note: "То же"
+
+  - id: ch3-nicole-condition
+    statement:
+      ru: "Чтобы Николь выжила, надо собрать все 10 пачек до таймера и тревоги, а потом донести три сумки до машины."
+      en: "To keep Nicole alive, collect all 10 stacks before the timer runs out and the alarm sounds, then carry the three bags to the getaway vehicle."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-cartel-heist
+        note: "10 пачек до тревоги"
+      - source: insidergaming-cartel-heist
+        note: "Все пачки до таймера"
+      - source: beebom-save-nicole
+        note: "Все $10 млн"
+      - source: pcgamer-perfect-cartel-heist
+        note: "Не меньше $10 млн"
+      - source: gtaboom-cartel-heist
+        note: "Без тревоги, три сумки"
+      - source: gamerant-cartel-stealth
+        note: "10 пачек до тревоги, три сумки к машине"
+      - source: vice-save-nicole
+        note: "10 пачек до таймера, без тревоги"
+
+  - id: ch3-heist-prep
+    statement:
+      ru: "Подготовка влияет на ограбление: от сохранённого груза в Company Property зависит число зарядов, каждый заряд на вышке в Hidden Charges добавляет времени. Raul не позвонит, пока подготовка не закрыта."
+      en: "Preparation shapes the heist: cargo saved in Company Property sets the number of charges, each tower charge in Hidden Charges adds time. Raul will not call until the prep is done."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-cartel-heist
+        note: "Заряды и время"
+      - source: gtaboom-cartel-heist
+        note: "Заряды и звонок Рауля"
+
+  - id: ch3-go-now-hang-out
+    statement:
+      ru: "В конце ограбления есть выбор Go Now и Hang Out: Go Now сразу начинает главу 4 в Ocean Beach, Hang Out оставляет свободную игру."
+      en: "At the end of the heist you choose Go Now or Hang Out: Go Now starts Chapter 4 in Ocean Beach at once, Hang Out keeps free roam."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Выбор в конце"
+      - source: vgc-cartel-heist
+        note: "То же"
+      - source: gtaboom-cartel-heist
+        note: "То же"
+
+  - id: ch3-missing-persons-bug
+    statement:
+      ru: "Дело Missing Persons в Kelly County может оставить Джейсона недоступным: после встречи на складе игра переключает на Люсию, Джейсон серый в колесе, а у Люсии нет сюжетной миссии. Помогает ручное сохранение до встречи в Port Gellhorn."
+      en: "The Missing Persons case in Kelly County can lock Jason out: after the warehouse meeting the game switches to Lucia, Jason is greyed out and Lucia has no story mission. A manual save before the Port Gellhorn meeting helps."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamingbible-missing-persons
+        note: "Описание бага"
+      - source: gamerant-jason-grayed-out
+        note: "Обходы"
+      - source: ibtimes-ch3-softlock
+        note: "То же"
+
+  - id: ch3-patch-switch-fix
+    statement:
+      ru: "По заметкам Rockstar, патч 930.087.001 от 30 ноября чинит переключение героев после миссии Missing Tourists в главе 3. Дело Missing Persons в заметках не названо, и тот ли это баг, не подтверждено."
+      en: "According to Rockstar's notes, patch 930.087.001 of 30 November fixes character switching after the Missing Tourists mission in Chapter 3. The Missing Persons case is not named in the notes, and whether it is the same bug is unconfirmed."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись от 30 ноября, Missing Tourists"
+      - source: keengamer-tu-930
+        note: "Пересказ заметок патча"
+      - source: shacknews-tu-930
+        note: "Пересказ заметок патча"
+
+  - id: ch3-patch-heist-bags-fix
+    statement:
+      ru: "По заметкам Rockstar, запись патча от 8 декабря чинит The Cartel Heist: после смерти на миссии из фургона пропадали сумки со взрывчаткой."
+      en: "According to Rockstar's notes, the 8 December patch entry fixes The Cartel Heist: explosive bags went missing from the van after dying on the mission."
+    status: verified
+    confidence: high
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись от 8 декабря"

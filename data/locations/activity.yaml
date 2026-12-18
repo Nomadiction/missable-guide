@@ -1,0 +1,63 @@
+# Точки слоя activity без координат: район из проверенных утверждений, ориентир словами.
+
+- id: activity-griffin-shooting-range
+  title:
+    ru: "Тир Griffin Shooting Range"
+    en: "Griffin Shooting Range"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - range-venues
+  - range-medals
+  - range-waiver
+  layer: activity
+  region: vice-city
+  district: balsero
+  landmark_hint:
+    ru: "Balsero; шесть заданий, пропуск $5 у служащего."
+    en: "Balsero; six challenges, a $5 waiver from the attendant."
+- id: activity-rodgers-ranch-range
+  title:
+    ru: "Тир Rodgers Ranch & Shooting Range"
+    en: "Rodgers Ranch & Shooting Range"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - range-venues
+  - range-rodgers-ch2
+  - range-medals
+  layer: activity
+  region: port-gellhorn
+  landmark_hint:
+    ru: "У Port Gellhorn; шесть заданий, открывается по сюжету главы 2."
+    en: "Near Port Gellhorn; six challenges, opens with the Chapter 2 story."
+  available_from: chapter-2
+- id: activity-bargain-world-arcade
+  title:
+    ru: "Автомат Bang For Your Buck у Bargain World"
+    en: "Bang For Your Buck cabinet at Bargain World"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - stick-fiddler-bang
+  - videogames-four
+  layer: activity
+  region: port-gellhorn
+  landmark_hint:
+    ru: "У магазина Bargain World в Port Gellhorn; быстрее всего для трофея Stick Fiddler."
+    en: "Outside Bargain World in Port Gellhorn; the quickest route to the Stick Fiddler trophy."
+
+- id: activity-circles-of-hell
+  title:
+    ru: "Circles of Hell"
+    en: "Circles of Hell"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - boost-circles-of-hell
+  layer: activity
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Гараж с красным светом на севере Port Gellhorn, только ночью."
+    en: "A garage with a red light in the north of Port Gellhorn, at night only."
+  available_from: chapter-2

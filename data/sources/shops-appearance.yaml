@@ -1,0 +1,280 @@
+# Источники темы "Магазины и внешность". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: techradar-wardrobe-dev
+  name: "TechRadar, GTA 6 dev says every store inventory is specially curated"
+  url: https://www.techradar.com/gaming/we-hope-it-allows-players-to-truly-create-a-stamp-of-individuality-gta-6-dev-says-every-store-inventory-is-specially-curated-across-leonida-to-give-players-a-true-sense-of-uniqueness-when-curating-looks-for-jason-and-lucia
+  tier: B
+  kind: editorial
+  origin: techradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-clothes
+  name: "NiaDB, GTA 6 Clothes List by Store"
+  url: https://meowdb.com/gta6/clothes
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-outfits
+  name: "NiaDB, GTA 6 Lucia and Jason Outfits"
+  url: https://meowdb.com/gta6/outfits
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-missables
+  name: "NiaDB, GTA 6 Missables"
+  url: https://meowdb.com/gta6/missables
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thetab-clothes-stores
+  name: "The Tab, Every clothes store and beauty salon in GTA 6"
+  url: https://thetab.com/2026/11/25/every-single-clothes-store-and-beauty-salon-in-gta-6-and-what-they-actually-sell
+  tier: D
+  kind: editorial
+  origin: thetab
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-change-clothes
+  name: "GTABase, How to Change Clothes and Outfits in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/how-to-change-clothes-and-outfits-in-gta-6
+  tier: C
+  kind: guide
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-change-clothes
+  name: "games.gg, GTA 6 Outfits: How to Change Clothes and Save Outfits"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-change-clothes-save-outfits/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-trunk-heat
+  name: "GTA BOOM, How to Lose Heat by Swapping Outfits From Your Trunk"
+  url: https://www.gtaboom.com/how-to-lose-heat-in-gta-6-by-swapping-outfits-from-your-trunk-bfb7
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-outfit-change
+  name: "Insider Gaming, How to Change Your Outfit Without Vehicles in GTA 6"
+  url: https://insider-gaming.com/gta-6-outfit-change-without-vehicles/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: magicgameworld-well-dressed
+  name: "Magic Game World, GTA 6 Well Dressed Guide"
+  url: https://www.magicgameworld.com/gta-6-well-dressed-guide-spend-over-5000-on-clothing/
+  tier: D
+  kind: guide
+  origin: magicgameworld
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesfuze-ch1
+  name: "GamesFuze, Things You'll Lose After Chapter 1"
+  url: https://gamesfuze.com/guides/gta-6-things-youll-lose-after-chapter-1-and-what-to-do-before/
+  tier: D
+  kind: guide
+  origin: gamesfuze
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-masks
+  name: "GTABase, Where to Buy Masks in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/where-to-buy-masks-in-gta-6-and-how-to-equip-them-for-robberies
+  tier: C
+  kind: guide
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: shazoo-24h-shops
+  name: "Shazoo, Почему в GTA 6 можно подстричься в три часа ночи"
+  url: https://shazoo.ru/2026/11/22/194384/pocemu-v-gta-6-mozno-podstricsia-v-tri-casa-noci
+  tier: B
+  kind: editorial
+  origin: kotaku
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-barbers
+  name: "NiaDB, GTA 6 Hairstyles, Barbers and Salons"
+  url: https://meowdb.com/gta6/barbers
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-body
+  name: "NiaDB, GTA 6 Body: Weight, Muscle and Gyms"
+  url: https://meowdb.com/gta6/body
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-tattoos
+  name: "NiaDB, GTA 6 Tattoos and Piercings"
+  url: https://meowdb.com/gta6/tattoos
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-salons
+  name: "AllThings.How, GTA 6 Barber Shop and Hair Salon Locations"
+  url: https://allthings.how/gta-6-barber-shop-hair-salon-locations/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-tattoo-prices
+  name: "AllThings.How, GTA 6 Tattoo Prices for Jason"
+  url: https://allthings.how/gta-6-tattoo-list-prices/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-alpha-store
+  name: "AllThings.How, GTA 6 Alpha Store in Port Gellhorn: Zombix and Food Prices"
+  url: https://allthings.how/gta-6-alpha-store-port-gellhorn-prices/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: theclick-hair-growth
+  name: "The Click, GTA 6 Does Hair and Beard Grow"
+  url: https://www.theclick.gg/gta-6-does-hair-and-beard-grow/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-heal
+  name: "Beebom, How to Heal in GTA 6"
+  url: https://beebom.com/how-to-heal-in-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-best-tattoo-shops
+  name: "Beebom, 5 Best Tattoo Shops in GTA 6"
+  url: https://beebom.com/gta-6-best-tattoo-shops/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-max-weight
+  name: "GamesRadar+, GTA 6 players confirm True Fat Jason and max weight Lucia"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-confirm-true-fat-jason-and-max-weight-lucia-arent-very-fat-at-all-setting-the-stage-for-the-first-pc-mod-to-super-size-them/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-customization
+  name: "Gfinity, GTA 6 Character Customization Guide"
+  url: https://www.gfinityesports.com/article/gta-6-character-customization-guide-all-barber-shops-tattoo-parlors-piercings-grillz
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-diet
+  name: "Gfinity, How to Eat and Drink in GTA 6"
+  url: https://www.gfinityesports.com/article/how-to-eat-and-drink-in-gta-6-complete-diet-guide
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-beginners
+  name: "Red Bull, GTA 6 beginner's guide: Essential tips and hidden mechanics"
+  url: https://www.redbull.com/us-en/gta-6-beginners-guide
+  tier: B
+  kind: guide
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamingbible-tattoo-parlours
+  name: "Gaming Bible, GTA 6 has 10 tattoo parlours you don't need the Ultimate Edition to visit"
+  url: https://www.gamingbible.com/news/gta-6-tattoo-parlours-guide-430073-20261125
+  tier: B
+  kind: guide
+  origin: gamingbible
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vice-masks
+  name: "Vice, Where to Buy Masks in GTA 6"
+  url: https://www.vice.com/en/article/gta-6-where-to-buy-masks/
+  tier: B
+  kind: guide
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-masks
+  name: "Beebom, How to Get a Mask in GTA 6"
+  url: https://beebom.com/gta-6-mask-location-buy-equip/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: thegamer-clothing
+  name: "TheGamer, GTA 6 clothing store location guide"
+  url: https://www.thegamer.com/grand-theft-auto-6-clothing-store-location-guide/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-hungry
+  name: "allthings.how, How to Stop Being Hungry or Tired as Jason and Lucia in GTA 6"
+  url: https://allthings.how/?p=372941
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11

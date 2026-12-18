@@ -1,0 +1,451 @@
+# Источники темы "Strangers & Freaks: побочные цепочки". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gamespot-missable-missions
+  name: "GameSpot, All Missable Missions and How to Start Them"
+  url: https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/
+  tier: B
+  kind: editorial
+  origin: gamespot
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-skunk-ape
+  name: "VGC, Skunk Ape Questline Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-shayna
+  name: "VGC, This Is a Free Call From Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-final-flush
+  name: "VGC, The Final Flush Guide"
+  url: https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-skunk-ape
+  name: "KeenGamer, Skunk Ape Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-skunk-ape-walkthrough-all-effigy-locations-and-endings/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-kyle
+  name: "KeenGamer, Kyle McKittrick Questline"
+  url: https://www.keengamer.com/articles/guides/gta-6-kyle-mckittrick-red-hulk-questline-walkthrough/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-papa-audacity
+  name: "KeenGamer, Papa Audacity Missions"
+  url: https://www.keengamer.com/articles/guides/gta-6-papa-audacity-missions-and-best-time-to-sell-dacitycoin/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-moses-dropoffs
+  name: "KeenGamer, All 7 Moses Vehicle Drop-Off Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-7-moses-vehicle-drop-off-locations/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-andy
+  name: "KeenGamer, All Andy's Cellerica Missions"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-andys-cellerica-missions-walkthrough/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-missing-persons-alvan
+  name: "KeenGamer, Missing Persons Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dexerto-skunk-ape
+  name: "Dexerto, Skunk Ape Easter Egg"
+  url: https://www.dexerto.com/wikis/gta-6/easter-eggs/skunk-ape-easter-egg/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-kyle
+  name: "Screen Rant, Buddy: Kill or Spare Kyle"
+  url: https://screenrant.com/gta-6-buddy-kyle-kill-spare-choice/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-freddie
+  name: "Screen Rant, Stay or Leave Freddie"
+  url: https://screenrant.com/gta-6-stay-leave-freddie-hurricane-defenses-test/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-freddie
+  name: "Gfinity, Hurricanes: Retest Freddie's Defenses"
+  url: https://www.gfinityesports.com/article/gta-6-how-to-unlock-hurricanes-retest-freddies-defenses-guide
+  tier: B
+  kind: editorial
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-alvan
+  name: "Push Square, Missing Person Alvan"
+  url: https://www.pushsquare.com/guides/gta-6-missing-person-alvan-return-to-the-trophy-room-walkthrough
+  tier: B
+  kind: editorial
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-final-flush
+  name: "Beebom, The Final Flush Side Mission"
+  url: https://beebom.com/gta-6-the-final-flush-side-mission/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-strangers
+  name: "GTABase, Strangers Missions"
+  url: https://www.gtabase.com/gta-6/strangers-missions/
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-sf-trophy
+  name: "gta.wiki, Strangers & Freaks (achievement)"
+  url: https://gta.wiki/w/Strangers_%26_Freaks_(achievement)
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: conquestcapped-sf
+  name: "ConquestCapped, Strangers and Freaks"
+  url: https://conquestcapped.com/guides/gta-6/strangers-and-freaks/
+  tier: D
+  kind: guide
+  origin: conquestcapped
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: sixlore-sf
+  name: "Sixlore, Strangers and Freaks"
+  url: https://sixlore.com/guides/gta-6-strangers-and-freaks
+  tier: D
+  kind: guide
+  origin: sixlore
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: finalboss-sf
+  name: "FinalBoss, GTA 6 Strangers and Freaks Guide"
+  url: https://finalboss.io/gta-6-strangers-and-freaks
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-kirk-char
+  name: "PowerPyx, GTA 6 Kirk (Character)"
+  url: https://www.powerpyx.com/gta-6-kirk-character/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-yago-char
+  name: "PowerPyx, GTA 6 Yago (Character)"
+  url: https://www.powerpyx.com/gta-6-yago-character/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-shayna-char
+  name: "PowerPyx, GTA 6 Shayna (Character)"
+  url: https://www.powerpyx.com/gta-6-shayna-character/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-lawyer-up
+  name: "VGC, GTA 6 Lawyer Up mission walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-lawyer-up-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-sf-vi
+  name: "gta.wiki, Strangers & Freaks in GTA VI"
+  url: https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: vgc-freddie
+  name: "VGC, Find and break into Freddie Gibbs' doomsday compound"
+  url: https://www.videogameschronicle.com/guide/gta-6-find-break-in-freddie-doomsday-compound-grand-theft-auto/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: thegamer-hurricane
+  name: "TheGamer, How To Unlock Hurricanes In GTA 6"
+  url: https://www.thegamer.com/grand-theft-auto-6-hurricane-weather-storm-unlock-freddie-gta-guide/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-hurricane
+  name: "Beebom, How to Unlock Hurricanes in GTA 6"
+  url: https://beebom.com/gta-6-hurricane-weather/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-hurricane
+  name: "Game Rant, Find Freddie Gibbs in GTA 6 to Unlock Hurricane Weather"
+  url: https://gamerant.com/gta-6-hurricane-weather-unlock-freddie-gibbs-bunker-location/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gameshorizon-sf-trophy
+  name: "GamesHorizon, How to get the Strangers & Freaks trophy in GTA 6"
+  url: https://gameshorizon.com/guides/how-to-get-the-strangers-freaks-trophy-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gameshorizon
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-sf-list
+  name: "PowerPyx, GTA 6 All Strangers & Freaks Side Missions"
+  url: https://powerpyx.com/gta-6-all-strangers-freaks-side-missions
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-pete-torch
+  name: "PowerPyx, Pete: The Last Mile: Passing the Torch"
+  url: https://www.powerpyx.com/?p=372374
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-pete-deliveries
+  name: "PowerPyx, Pete's Deliveries"
+  url: https://www.powerpyx.com/?p=372376
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-eddie
+  name: "PowerPyx, GTA 6 Attend Eddie Acosta's Party"
+  url: https://www.powerpyx.com/gta-6-attend-eddie-acostas-party/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-shayna-walk
+  name: "PowerPyx, This is a Free Call From... Walkthrough"
+  url: https://powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-papa-qyj
+  name: "PowerPyx, Quit Your Job, Sell Your House"
+  url: https://www.powerpyx.com/?p=379526
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-papa-launch
+  name: "PowerPyx, The Audacity (Attend the Launch Party)"
+  url: https://powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-papa-stunts
+  name: "PowerPyx, AudaCity Stunts walkthrough"
+  url: https://powerpyx.com/gta-6-audacity-stunts-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-read-label
+  name: "PowerPyx, Read the Label"
+  url: https://powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-dodo-rise
+  name: "PowerPyx, Dodo, Rise!"
+  url: https://powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-safe-codes
+  name: "KeenGamer, GTA 6 All Safe Codes and Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-dodos
+  name: "KeenGamer, GTA 6 Dodos Rising Questline Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamepro-eddie
+  name: "GamePro.de, GTA 6 Eddie Acosta: bezahlen oder nicht"
+  url: https://www.gamepro.de/artikel/gta-6-eddie-acosta-bezahlen-oder-nicht,3464682.html
+  tier: B
+  kind: editorial
+  origin: gamepro
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: ppe-eddie
+  name: "PPE.pl, GTA 6 impreza Eddiego Acosty"
+  url: https://www.ppe.pl/poradniki/432031/gta-6-impreza-eddiego-acosty-20-tysiecy-dolarow-kryptowaluty-nft-kupic-czy-nie.html
+  tier: B
+  kind: guide
+  origin: ppe
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-pete
+  name: "FinalBoss, GTA 6 Pilot Pete Guide"
+  url: https://finalboss.io/gta-6-pilot-pete-the-last-mile
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-andy
+  name: "FinalBoss, GTA 6 Andy Questline Walkthrough"
+  url: https://finalboss.io/gta-6-andy-cellerica
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-pete
+  name: "games.gg, The Last Mile Missions (Pilot Pete)"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-last-mile-missions-pilot-pete-walkthrough/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerup-no-paws
+  name: "Power Up Gaming, How to rescue the man in the furry costume"
+  url: https://powerupgaming.co.uk/2026/12/07/gta-6-how-to-rescue-the-man-in-the-furry-costume-from-the-police/
+  tier: D
+  kind: guide
+  origin: powerupgaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: theclick-no-paws
+  name: "The Click, GTA 6 No Paws Clause"
+  url: https://www.theclick.gg/gta-6-no-paws-clause/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-11

@@ -1,0 +1,576 @@
+id: trophies
+title:
+  ru: "Трофеи PS5"
+  en: "PS5 trophies"
+spoiler: 2
+chapter_min: 1
+group: completion
+order: 20
+
+claims:
+  - id: trophies-grade-breakdown
+    statement:
+      ru: "Из 55 трофеев 1 платиновый, 2 золотых, 6 серебряных и 46 бронзовых."
+      en: "Of the 55 trophies, 1 is platinum, 2 gold, 6 silver and 46 bronze."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-trophy-list
+        note: "1, 2, 6, 46, Maximum Withdrawal серебро"
+      - source: meowdb-trophies
+        note: "То же"
+      - source: gtawiki-trophies-list
+        note: "То же"
+      - source: powerpyx-trophy
+        note: "1, 2, 6, 46"
+      - source: insidergaming-trophy-list
+        note: "1, 2, 6, 46"
+      - source: beebom-trophy-list
+        note: "Maximum Withdrawal серебро"
+    variants:
+      - statement:
+          ru: "Серебряных 5 и бронзовых 47: Maximum Withdrawal бронзовый."
+          en: "There are 5 silver and 47 bronze: Maximum Withdrawal is bronze."
+        sources:
+          - source: pushsquare-trophy
+            note: "1, 2, 5, 47"
+
+  - id: trophies-platinum
+    statement:
+      ru: "Платину Vice Got a Price! дают за остальные 54 трофея, все они из одиночной игры."
+      en: "The platinum, Vice Got a Price!, is for the other 54 trophies, all from single player."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-trophy-list
+        note: "Все 54 остальных"
+      - source: thegamer-trophy-guide
+        note: "То же"
+      - source: meowdb-trophies
+        note: "То же"
+
+  - id: trophies-hidden-count
+    statement:
+      ru: "Скрытых трофеев 27."
+      en: "There are 27 hidden trophies."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "27 скрытых, Personal Best открытый"
+    variants:
+      - statement:
+          ru: "Скрытых трофеев 28: Personal Best тоже скрыт."
+          en: "There are 28 hidden trophies: Personal Best is hidden too."
+        sources:
+          - source: meowdb-trophies
+            note: "28 скрытых"
+          - source: beebom-trophy-list
+            note: "28 скрытых"
+          - source: insidergaming-trophy-list
+            note: "Personal Best скрытый"
+
+  - id: trophies-story-chapters
+    statement:
+      ru: "Пять скрытых бронзовых трофеев идут с главами: Just Like Paradise за миссию Gone Fishing, Paradise Lost за конец главы 1, Tits Ass Drug Money за конец главы 2, Vice City, Baby! за конец главы 3 и Top Of The World, Ma за конец главы 4."
+      en: "Five hidden bronze trophies come with the chapters: Just Like Paradise for the mission Gone Fishing, Paradise Lost for finishing Chapter 1, Tits Ass Drug Money for Chapter 2, Vice City, Baby! for Chapter 3 and Top Of The World, Ma for Chapter 4."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-trophy-list
+        note: "Степени и условия"
+      - source: meowdb-trophies
+        note: "Скрытые, условия"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: gtawiki-trophies-list
+        note: "То же"
+
+  - id: trophies-chapter-timing
+    statement:
+      ru: "Трофей за конец главы приходит, когда начинается следующая глава, а не на последней миссии: Paradise Lost после первой миссии главы 2."
+      en: "A finish-chapter trophy pops once the next chapter starts, not on the last mission: Paradise Lost after the first Chapter 2 mission."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-trophy-guide
+        note: "Первый источник"
+      - source: powerpyx-trophy
+        note: "Трофей со стартом следующей главы"
+
+  - id: trophies-story-missions
+    statement:
+      ru: "Шесть скрытых бронзовых трофеев за сюжетные миссии: Trust (Breakfast Run, глава 2), Break the Bank (The Cartel Heist, глава 3), Family Matters (Child's Play, глава 4), DWNFALL (Headliners, глава 4), Hi-Jacked (VCIA Takedown, глава 4) и Snow Storm (Operation Savage Glory, глава 5)."
+      en: "Six hidden bronze trophies come with story missions: Trust (Breakfast Run, Chapter 2), Break the Bank (The Cartel Heist, Chapter 3), Family Matters (Child's Play, Chapter 4), DWNFALL (Headliners, Chapter 4), Hi-Jacked (VCIA Takedown, Chapter 4) and Snow Storm (Operation Savage Glory, Chapter 5)."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-trophy-list
+        note: "Миссии и степени"
+      - source: meowdb-trophies
+        note: "То же"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: thegamer-trophy-guide
+        note: "Главы"
+
+  - id: trophies-none-missable
+    statement:
+      ru: "Ни один трофей нельзя пропустить насовсем, включая Positive Mental Attitude."
+      en: "No trophy can be missed for good, Positive Mental Attitude included."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "Пропускаемых нет"
+      - source: gamerant-trophy-list
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "PMA можно взять позже"
+
+  - id: trophies-difficulty
+    statement:
+      ru: "Выбора сложности в игре нет, а помощь (Accessible Combat, Reduced Vehicle Damage) на трофеи не влияет."
+      en: "The game has no difficulty setting, and assists (Accessible Combat, Reduced Vehicle Damage) do not affect trophies."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "Первый источник"
+      - source: powerpyx-trophy
+        note: "Выбора сложности нет"
+      - source: kotaku-accessibility
+        note: "Доступность не отключает трофеи"
+
+  - id: trophies-platinum-hours
+    statement:
+      ru: "Платина занимает около 200 часов, один сюжет от 60 до 80."
+      en: "The platinum takes about 200 hours, the story alone 60 to 80."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "Около 200, сюжет 60 до 80"
+      - source: gamerant-trophy-list
+        note: "Не меньше 200"
+
+  - id: trophy-master-of-none-types
+    statement:
+      ru: "Для Master of None засчитываются девять занятий: рыбалка, охота, гольф, тир, бильярд, баскетбол, видеоигры, гонки и трюки, каждое хватит сделать один раз."
+      en: "Master of None counts nine activities: fishing, hunting, golf, shooting range, pool, basketball, video games, racing and stunts, each done once."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-trophy-list
+        note: "Список занятий"
+      - source: thegamer-trophy-guide
+        note: "Одно попадание"
+      - source: powerpyx-trophy
+        note: "Девять видов, по одному разу"
+
+  - id: trophy-lone-rider
+    statement:
+      ru: "The Lone Rider (бронза, скрытый) за последнюю миссию Билли, Hometown Heroes. Цепочка из пяти заданий начинается после Coffee Break в Thrillbilly Mudclub, округ Kelly."
+      en: "The Lone Rider (bronze, hidden) is for Billy's last mission, Hometown Heroes. The five-job chain starts after Coffee Break at the Thrillbilly Mudclub in Kelly County."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "Hometown Heroes"
+      - source: thegamer-trophy-guide
+        note: "Пять заданий, Mudclub"
+      - source: gamerant-trophy-list
+        note: "После Coffee Break"
+
+  - id: trophy-road-to-rehabilitation
+    statement:
+      ru: "Road to Rehabilitation (бронза, скрытый): пять миссий Энди по порядку за Люсию, цепочка открывается в главе 3."
+      en: "Road to Rehabilitation (bronze, hidden): Andy's five missions in order as Lucia; the chain opens in Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-trophy-guide
+        note: "Только Люсия, глава 3"
+      - source: gamerant-trophy-list
+        note: "То же"
+
+  - id: trophy-spin-on-this
+    statement:
+      ru: "Spin On This! (бронза, скрытый) только за Джейсона: последнее задание цепочки Тайрона уничтожает лаборатории наполнителя для кошачьих туалетов, оно открывается после миссии Here, Kitty Kitty в главе 3."
+      en: "Spin On This! (bronze, hidden) is Jason-only: the last job of Tyrone's chain destroys kitty-litter labs and opens after the Chapter 3 mission Here, Kitty Kitty."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-trophy-guide
+        note: "Только Джейсон, лаборатории"
+      - source: gamerant-trophy-list
+        note: "После Here, Kitty Kitty"
+
+  - id: trophy-one-last-thing
+    statement:
+      ru: "One Last Thing (бронза) за 50 из 80 испытаний, прогресс в Progress > Challenges."
+      en: "One Last Thing (bronze) is for 50 of the 80 challenges, tracked in Progress > Challenges."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "50 из 80"
+      - source: gamerant-trophy-list
+        note: "То же"
+      - source: thegamer-trophy-guide
+        note: "То же, меню"
+
+  - id: trophy-gunslinger
+    statement:
+      ru: "Gunslinger (бронза) за пять противников за одно включение боевого Focus; удобнее всего в Illegal Operations."
+      en: "Gunslinger (bronze) is for five enemies in one use of Combat Focus; Illegal Operations are the easiest place."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-trophy-list
+        note: "Условие"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: gamerant-trophy-list
+        note: "Illegal Operations"
+
+  - id: trophy-catch-me-if-you-can
+    statement:
+      ru: "Catch Me If You Can (бронза, скрытый): угнать пассажирский самолёт с гейта аэропорта VCIA и улететь на нём."
+      en: "Catch Me If You Can (bronze, hidden): steal a passenger plane at a VCIA gate and fly away in it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "Угнать и улететь"
+      - source: gamerant-trophy-list
+        note: "Пассажирский самолёт VCIA"
+      - source: thegamer-trophy-guide
+        note: "Гейты E3 и E4"
+
+  - id: trophy-challenging-tank
+    statement:
+      ru: "Challenging Tank (бронза, скрытый): угнать танк на авиабазе Mile Zero в округе Mariana и выстрелить из его оружия. Танк из чит-кода не подходит, коды отключают трофеи."
+      en: "Challenging Tank (bronze, hidden): steal a tank at Mile Zero Air Station in Mariana County and fire its weapons. A cheat-code tank does not work, as cheats disable trophies."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-trophy-guide
+        note: "Mile Zero, оружие"
+      - source: gamerant-trophy-list
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "Описание"
+
+  - id: trophy-sneakthief
+    statement:
+      ru: "Sneakthief (бронза): ограбить ювелирный незаметно. Нужен Snap Gun из заданий Ясмани по ювелирным в главе 3: вскрыть сейф и убрать запись камер и сигнализацию."
+      en: "Sneakthief (bronze): rob a jewelry store undetected. It needs the Snap Gun from Yasmani's Chapter 3 jewelry jobs: crack the safe and deal with the camera footage and the alarm."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-trophy-guide
+        note: "Snap Gun, Ясмани"
+      - source: gamerant-trophy-list
+        note: "Сейф, запись, сигнализация"
+      - source: pushsquare-trophy
+        note: "Описание"
+
+  - id: trophy-classic-blitz
+    statement:
+      ru: "A Classic Blitz Play (бронза): ограбить инкассаторскую машину и уйти. Они ездят только по Vice City, ограбление в миссии Билли и чужие налёты не засчитываются."
+      en: "A Classic Blitz Play (bronze): rob an armored truck and get away. They drive only in Vice City; Billy's mission robbery and other robbers' raids do not count."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-trophy-list
+        note: "Описание"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: insidergaming-armored-trucks
+        note: "Только Vice City, что не считается"
+
+  - id: trophy-goodtime-state
+    statement:
+      ru: "The Goodtime State (бронза): снять туман со всей карты Leonida; быстрее всего облететь тёмные места на самолёте."
+      en: "The Goodtime State (bronze): clear the fog over the whole Leonida map; flying over the dark areas is fastest."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "Описание"
+      - source: thegamer-trophy-guide
+        note: "Самолёт"
+      - source: gamerant-trophy-list
+        note: "То же"
+
+  - id: trophy-pest-control
+    statement:
+      ru: "Pest Control (бронза): ограбить по одной Illegal Operation у каждой из девяти банд, прогресс в Progress > Gangs."
+      en: "Pest Control (bronze): rob one Illegal Operation of each of the nine gangs, tracked in Progress > Gangs."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-trophy-list
+        note: "Девять банд"
+      - source: gamerant-trophy-list
+        note: "То же"
+      - source: thegamer-trophy-guide
+        note: "Меню"
+
+  - id: trophy-in-the-beginning
+    statement:
+      ru: "In The Beginning... (бронза, скрытый): купить и выпить коктейль в баре на крыше отеля Ocean View в Ocean Beach."
+      en: "In The Beginning... (bronze, hidden): buy and drink a cocktail at the Ocean View hotel rooftop bar in Ocean Beach."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "Коктейль на крыше Ocean View"
+      - source: gamerant-trophy-list
+        note: "Ocean View Rooftop Bar"
+
+  - id: trophy-capital-offense
+    statement:
+      ru: "Capital Offense (бронза, скрытый): выехать на синем Bravado Banshee сквозь витрину салона Sunrise Premium Autos на El Joven Boulevard в Southside. Машину открывает Key Cloner из миссии Рэнди в главе 3; Banshee с улицы не засчитывается."
+      en: "Capital Offense (bronze, hidden): drive the blue Bravado Banshee out through the window of the Sunrise Premium Autos showroom on El Joven Boulevard in Southside. The Key Cloner from Randy's Chapter 3 mission opens the car; a street Banshee does not count."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: playerone-capital-offense
+        note: "Салон, Key Cloner, уличная не считается"
+      - source: pushsquare-trophy
+        note: "Banshee из Sunrise Premium Autos"
+      - source: gamerant-trophy-list
+        note: "Сквозь витрину"
+
+  - id: trophy-lets-go-bowling
+    statement:
+      ru: "Let's Go Bowling (бронза, скрытый): украсть все три главные ценности в Kingpin Bowling в Port Gellhorn (операция Kolt & Associates) и уйти от полиции."
+      en: "Let's Go Bowling (bronze, hidden): steal all three key valuables at Kingpin Bowling in Port Gellhorn (the Kolt & Associates operation) and escape the police."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "Три ценности"
+      - source: gamerant-trophy-list
+        note: "То же, Port Gellhorn"
+      - source: thegamer-trophy-guide
+        note: "Уйти от полиции"
+      - source: gamesradar-trophy-list
+        note: "Kolt & Associates"
+
+  - id: trophy-personal-best
+    statement:
+      ru: "Personal Best (бронза): прокачать силу до 4 из 4 и Джейсону, и Люсии; быстрее тренироваться вдвоём в спортклубе."
+      en: "Personal Best (bronze): max Strength (4 of 4) for both Jason and Lucia; working out together at a gym is fastest."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-trophy-guide
+        note: "Оба, вдвоём"
+      - source: gamerant-trophy-list
+        note: "4 из 4 у обоих"
+
+  - id: trophy-actions-speak-louder
+    statement:
+      ru: "Actions Speak Louder (бронза, скрытый) за 500 действий, которые меняют Criminal Profile; приходит сам по ходу игры."
+      en: "Actions Speak Louder (bronze, hidden) is for 500 actions that change the Criminal Profile; it comes with normal play."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-trophy-list
+        note: "500"
+      - source: gamerant-trophy-list
+        note: "То же"
+      - source: thegamer-trophy-guide
+        note: "То же"
+
+  - id: trophy-truth-is-out-there
+    statement:
+      ru: "The Truth Is Out There (бронза, скрытый): с главы 2 около 2 часов ночи на дороге у мотеля Starlet в округе Kelly найти машину с мигающими фарами, помочь женщине, которую высадит НЛО, и вернуться к её машине. Событие бывает не каждую ночь."
+      en: "The Truth Is Out There (bronze, hidden): from Chapter 2, at about 2 AM on the road near the Starlet Motel in Kelly County, find a car with flashing lights, help the woman the UFO drops and return to her car. It does not happen every night."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-ufo-trophy
+        note: "Глава 2, 2 часа, шаги"
+      - source: pushsquare-trophy
+        note: "Вернуться к машине"
+      - source: gamerant-trophy-list
+        note: "Starlet, 2 часа"
+
+  - id: trophy-ten-pin
+    statement:
+      ru: "Ten Pin (бронза, скрытый): сбить с мотоцикла 10 прохожих за 60 секунд; проще всего в людном Ocean Beach."
+      en: "Ten Pin (bronze, hidden): knock 10 pedestrians off a moving bike within 60 seconds; busy Ocean Beach is easiest."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "10 за 60 секунд"
+      - source: gamerant-trophy-list
+        note: "То же, Ocean Beach"
+
+  - id: trophy-dime-on-the-dollar
+    statement:
+      ru: "Dime on the Dollar (бронза): отмыть $250 000 меченых купюр через скупщиков за все ограбления. Dye Pack Jammer открывается в главе 3, больше всех платит Ясмани."
+      en: "Dime on the Dollar (bronze): launder $250,000 in marked bills through fences across all robberies. The Dye Pack Jammer opens in Chapter 3, and Yasmani pays the most."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-trophy-list
+        note: "Описание"
+      - source: pushsquare-trophy
+        note: "$250000"
+      - source: thegamer-trophy-guide
+        note: "Глава 3, Ясмани"
+      - source: gamerant-trophy-list
+        note: "Ясмани"
+
+  - id: trophy-treat-yo-self
+    statement:
+      ru: "Treat Yo Self (бронза): потратить в сумме $100 000 в магазинах; считаются оружие, тюнинг, одежда, салоны и тату."
+      en: "Treat Yo Self (bronze): spend $100,000 in total at shops; guns, car mods, clothes, salons and tattoos all count."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-trophy-list
+        note: "Описание"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: thegamer-trophy-guide
+        note: "Накопительно"
+      - source: gamerant-trophy-list
+        note: "Виды магазинов"

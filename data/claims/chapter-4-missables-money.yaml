@@ -1,0 +1,532 @@
+id: chapter-4-missables-money
+title:
+  ru: "Глава 4: что не пропустить и деньги"
+  en: "Chapter 4: missables and money"
+spoiler: 2
+chapter_min: 4
+group: story
+order: 90
+chapter: chapter-4
+
+claims:
+  - id: ch4-start
+    statement:
+      ru: "Глава 4 (Vice City, Baby) открывается миссией Ocean Beach."
+      en: "Chapter 4 (Vice City, Baby) opens with Ocean Beach."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-ch4-missions
+        note: "Список главы"
+      - source: redbull-mission-list
+        note: "Список главы"
+
+  - id: ch4-mission-count
+    statement:
+      ru: "В главе 4 25 сюжетных миссий."
+      en: "Chapter 4 has 25 story missions."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-mission-list
+        note: "25"
+      - source: meowdb-ch4-missions
+        note: "25 названий"
+      - source: vgc-ch4-missions
+        note: "В заголовке 26, в списке 25 названий"
+    variants:
+      - statement:
+          ru: "Миссий 27."
+          en: "There are 27 missions."
+        sources:
+          - source: insidergaming-ch4-missions
+            note: "27, Watch It дважды"
+      - statement:
+          ru: "Pool Day тоже сюжетная миссия, она идёт после Another Life."
+          en: "Pool Day is a story mission too, after Another Life."
+        sources:
+          - source: gtaboom-pool-day
+            note: "Pool Day"
+
+  - id: ch4-point-of-no-return
+    statement:
+      ru: "Точка невозврата главы 4: миссия Sunset, её запускает записка на ресепшене Y Hotel."
+      en: "The Chapter 4 point of no return is Sunset, started by a note at the Y Hotel reception."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-ch4-missions
+        note: "Sunset"
+      - source: screenrant-ch4-missables
+        note: "Sunset"
+      - source: beebom-ch4-missables
+        note: "Записка в Y Hotel"
+      - source: comicbook-missable-rewards
+        note: "Sunset"
+      - source: gameriv-ponr
+        note: "Sunset"
+
+  - id: ch4-bad-driver
+    statement:
+      ru: "Побочная Bad Driver! (Андреа, поиск Фелипе в Millport) открывается после Party Hard и навсегда пропадает, как только начат Power Play."
+      en: "The side job Bad Driver! (Andrea, finding Felipe in Millport) unlocks after Party Hard and is gone for good once Power Play starts."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Срок до Power Play"
+      - source: comicbook-missable-rewards
+        note: "То же"
+      - source: beebom-ch4-missables
+        note: "То же"
+      - source: keengamer-story-choices
+        note: "То же"
+
+  - id: ch4-felipe-choice
+    statement:
+      ru: "Если убить Фелипе, Андреа платит $20 000. Если пощадить, открывается Collect Felipe's Gift с машиной Declasse '80 Impaler."
+      en: "Killing Felipe makes Andrea pay $20,000. Sparing him unlocks Collect Felipe's Gift with a Declasse '80 Impaler."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Обе награды"
+      - source: comicbook-missable-rewards
+        note: "То же"
+      - source: beebom-ch4-missables
+        note: "То же"
+      - source: keengamer-story-choices
+        note: "То же"
+
+  - id: ch4-free-call
+    statement:
+      ru: "Миссия с Шайной This Is a Free Call From… есть только у Люсии, помечена песочными часами и пропадает навсегда, если её игнорировать. Появиться может уже в главе 3."
+      en: "Shayna's mission This Is a Free Call From… is Lucia's only, marked with an hourglass and lost for good if ignored. It can appear as early as Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Ограничена по времени"
+      - source: comicbook-missable-rewards
+        note: "То же"
+      - source: beebom-ch4-missables
+        note: "То же"
+      - source: vgc-ch4-missions
+        note: "Появление в главе 3"
+
+  - id: ch4-lmg6
+    statement:
+      ru: "LMG-6 Франциско лежит в VCIA Takedown во время финальной перестрелки, его надо подобрать до посадки в фургон, позже не получить."
+      en: "Francisco's LMG-6 lies in VCIA Takedown during the final shootout, pick it up before boarding the van, it cannot be had later."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-vcia-takedown
+        note: "Подобрать до фургона"
+      - source: screenrant-ch4-missables
+        note: "У разбитого грузовика"
+      - source: comicbook-missable-rewards
+        note: "То же"
+      - source: beebom-ch4-missables
+        note: "То же"
+
+  - id: ch4-kz59
+    statement:
+      ru: "Винтовка KZ-59 Пита лежит на столе за красной дверью в ангаре Sundown Private Airfield во время Passing the Torch."
+      en: "Pete's KZ-59 rifle is on a table behind the red door in the Sundown Private Airfield hangar during Passing the Torch."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Место"
+      - source: comicbook-missable-rewards
+        note: "То же"
+      - source: beebom-ch4-missables
+        note: "То же"
+
+  - id: ch4-kz59-deadline
+    statement:
+      ru: "Цепочку Пита можно пройти и позже, жёсткого срока у неё нет."
+      en: "Pete's chain can be done later; it has no hard deadline."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Срока нет"
+      - source: gameriv-ponr
+        note: "То же"
+      - source: pushsquare-trophy
+        note: "S&F можно после сюжета"
+      - source: alcasthq-strangers
+        note: "Пит не в списке пропадающего"
+    variants:
+      - statement:
+          ru: "Цепочку Пита и винтовку надо успеть до конца главы 4."
+          en: "Pete's chain and the rifle must be done before the end of Chapter 4."
+        sources:
+          - source: beebom-ch4-missables
+            note: "До конца главы 4"
+
+  - id: ch4-sfb1000
+    statement:
+      ru: "После Photo/Shoot Dre'Quan дарит мотоцикл Nagasaki SFB 1000, он стоит у Pay 'n' Spray в La Perle."
+      en: "After Photo/Shoot Dre'Quan gifts a Nagasaki SFB 1000, parked by the Pay 'n' Spray in La Perle."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Подарок и место"
+      - source: beebom-ch4-missables
+        note: "То же"
+
+  - id: ch4-sr1-only-missables
+    statement:
+      ru: "Ещё пропадают DWNPLY K17 из Headliners и наряды Нолы из Watch It, из которых можно взять только один."
+      en: "Also missable: the DWNPLY K17 from Headliners and Nola's outfits from Watch It, of which you can take only one."
+    status: verified
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Первый источник"
+      - source: gamesgg-ch4-missables
+        note: "K17 и наряды из Watch It"
+
+  - id: ch4-company-cars
+    statement:
+      ru: "В Company Cars Джейсон и Люсия бесплатно берут по машине в Status Auto Imports (Bayside), машины остаются у них."
+      en: "In Company Cars Jason and Lucia each take a free car at Status Auto Imports (Bayside) and keep it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Бесплатные машины"
+      - source: beebom-ch4-missables
+        note: "То же"
+      - source: keengamer-story-choices
+        note: "То же"
+
+  - id: ch4-vcia-payout
+    statement:
+      ru: "VCIA Takedown платит $250 000, число собранных сумок и судьба Омара выплату не меняют."
+      en: "VCIA Takedown pays $250,000, the bags collected and Omar's fate do not change it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-vcia-takedown
+        note: "Сумма"
+      - source: screenrant-omar
+        note: "Сумма не зависит от Омара"
+
+  - id: ch4-omar-choice
+    statement:
+      ru: "В VCIA Takedown убийство Омара опускает Criminal Profile Джейсона, пощада даёт бонус Restrained или Professional."
+      en: "In VCIA Takedown killing Omar lowers Jason's Criminal Profile, sparing him gives a Restrained or Professional bonus."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-omar
+        note: "Влияние на профиль"
+      - source: keengamer-story-choices
+        note: "То же"
+
+  - id: ch4-lawyer-fee
+    statement:
+      ru: "После Party Hard юрфирма присылает счёт адвоката Эйба Гонсалеса на $75 000, оплата идёт через BuckMe, и сюжет ждёт этой оплаты."
+      en: "After Party Hard a law firm bills $75,000 for lawyer Abe Gonzalez, paid through BuckMe, and the story waits for it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-ch4-missables
+        note: "Сумма и способ"
+      - source: keengamer-phone-contacts
+        note: "Контакт юрфирмы"
+      - source: playerone-softlock
+        note: "Оплата юриста $75000"
+
+  - id: ch4-vault-heists
+    statement:
+      ru: "После VCIA Takedown Yasmani даёт миссию That's Where the Money Is…: она открывает хранилища в 8 банках, от $65 000 до $205 000 за каждое. Нужен глушитель краски из главы 3, грабить можно и после сюжета."
+      en: "After VCIA Takedown Yasmani offers That's Where the Money Is…, opening vaults in 8 banks at $65,000 to $205,000 each. You need the dye pack jammer from Chapter 3, and vaults stay open after the story."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Миссия Yasmani"
+      - source: beebom-ch4-missables
+        note: "Суммы и глушитель"
+      - source: keengamer-bank-robbery
+        note: "Суммы, глушитель, после сюжета"
+
+  - id: ch4-buckme-premium
+    statement:
+      ru: "В начале главы 4 BuckMe сам повышает счёт до Premium: лимит текущего счёта $2 000 000."
+      en: "At the start of Chapter 4 BuckMe upgrades you to Premium: the checking limit becomes $2,000,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Уровни BuckMe"
+      - source: gtaboom-buckme
+        note: "То же"
+
+  - id: ch4-buckme-perks
+    statement:
+      ru: "Скидки BuckMe открываются по ступеням целей Family Savings, а не все сразу: 20% на RydeMe при цели $10 000, 20% на гаражи при $100 000, потом 10% на ливреи."
+      en: "BuckMe perks unlock step by step with Family Savings goals, not all at once: 20% off RydeMe at the $10,000 goal, 20% off garages at $100,000, then 10% off liveries."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insidergaming-family-savings
+        note: "Таблица ступеней"
+      - source: playerone-family-savings
+        note: "Ступени"
+      - source: meowdb-buckme
+        note: "Скидка на RydeMe уже в главе 2 при $5000"
+      - source: redbull-money-fast
+        note: "RydeMe 20% при $10000, гаражи 20% при $100000"
+
+  - id: ch4-checking-freeze
+    statement:
+      ru: "Текущий счёт замораживается в начале Starting From Zero, после Sunset. Sunset начинается с записки на ресепшене Y Hotel, поэтому тратить надо до неё."
+      en: "The checking account freezes at the start of Starting From Zero, after Sunset. Sunset starts with the note at the Y Hotel front desk, so spend before you read it."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-starting-from-zero
+        note: "После Sunset, в начале Starting From Zero"
+      - source: meowdb-missables
+        note: "После Sunset"
+      - source: beebom-ch4-missables
+        note: "После записки тратить уже поздно"
+
+  - id: ch4-pete-payouts
+    statement:
+      ru: "Passing the Torch платит $12 000, каждый рейс доставок Пита $20 000, если все семь посылок доставлены в срок."
+      en: "Passing the Torch pays $12,000, and each of Pete's delivery runs pays $20,000 if all seven packages land in time."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-ch4-missables
+        note: "Первый источник"
+      - source: gamesgg-ch4-missables
+        note: "$12000 и $20000 за семь посылок"
+      - source: powerpyx-pete-torch
+        note: "$12000 после посадки"
+      - source: powerpyx-pete-deliveries
+        note: "$20000 за рейс"
+
+  - id: ch4-steroids-accept
+    statement:
+      ru: "Making Gainz: если согласиться на стероиды, сила Люсии сразу 5 из 5 (Max Enhanced), сценки в зале проще, здоровья не прибавляется. На сюжет, отношения и Criminal Profile выбор не влияет."
+      en: "Making Gainz: accepting steroids puts Lucia's strength at 5 of 5 (Max Enhanced) at once and eases the gym prompts, with no extra health. It does not change the story, relationships or Criminal Profile."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-steroids
+        note: "Эффект и последствия"
+      - source: gamerant-steroids
+        note: "Max Enhanced"
+      - source: keengamer-story-choices
+        note: "Без последствий для сюжета"
+
+  - id: ch4-steroids-refuse
+    statement:
+      ru: "Если отказаться от стероидов, сила Люсии всё равно станет 5 из 5; GamesRadar уточняет, что так бывает, если к началу миссии у неё уже телосложение Shredded (сила 4)."
+      en: "If you refuse the steroids, Lucia's Strength still reaches 5 of 5; GamesRadar adds that this happens if she already has the Shredded body type (Strength 4) when the mission starts."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-steroids
+        note: "5 из 5 в любом случае"
+      - source: gameriv-steroids
+        note: "То же, со ссылкой на Reddit"
+      - source: gamesradar-steroids
+        note: "5 из 5, если к началу миссии уже Shredded"
+      - source: gtabase-steroids
+        note: "При 4 из 4 можно отказаться и получить 5"
+    variants:
+      - statement:
+          ru: "При отказе сила остаётся 4, пятый уровень сразу дают только стероиды."
+          en: "If you refuse, Strength stays at 4; only the steroids give level 5 right away."
+        sources:
+          - source: keengamer-story-choices
+            note: "Остаётся 4"
+          - source: insidergaming-steroids
+            note: "4 из 5 при отказе"
+          - source: meowdb-choices
+            note: "То же"
+
+  - id: ch4-steroids-duration
+    statement:
+      ru: "Эффект стероидов спадает после VCIA Takedown."
+      en: "The steroid effect wears off after VCIA Takedown."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-steroids
+        note: "После VCIA Takedown"
+    variants:
+      - statement:
+          ru: "Эффект держится до конца главы."
+          en: "The effect lasts until the chapter ends."
+        sources:
+          - source: beebom-ch4-missables
+            note: "До конца главы"
+      - statement:
+          ru: "Эффект виден только в Making Gainz, долгих последствий нет."
+          en: "The effect shows only in Making Gainz, with no lasting consequences."
+        sources:
+          - source: gamesradar-steroids
+            note: "Без долгих последствий"
+          - source: insidergaming-steroids
+            note: "За пределами миссии не влияет"
+      - statement:
+          ru: "Выбор со стероидами меняет телосложение Люсии до конца игры."
+          en: "The steroids choice changes Lucia's physique for the rest of the game."
+        sources:
+          - source: powerpyx-making-gainz
+            note: "Влияет до конца игры"
+
+  - id: ch4-raul-softlock
+    statement:
+      ru: "Сюжет может встать на Raul's Plan около 72%: Рауль не звонит Люсии. Обход: дождаться звонка Валентины, пройти её задание и оплатить адвоката, после этого Рауль звонит."
+      en: "The story can stall at Raul's Plan around 72%: Raul never calls Lucia. Workaround: wait for Valentina's call, do her mission and pay the lawyer, then Raul calls."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: playerone-softlock
+        note: "Описание и обход, со ссылкой на пост игрока"
+      - source: beebom-softlock
+        note: "72%, звонок Валентины, адвокат"
+
+  - id: ch4-raul-softlock-fixed
+    statement:
+      ru: "В заметках к патчу 930.087.001 есть общая правка блокеров прогресса во всех главах, но Рауль в них не назван, так что исправлен ли софтлок, не подтверждено."
+      en: "The 930.087.001 patch notes list a general fix for progress blockers in all chapters but do not name Raul, so whether the softlock is fixed is not confirmed."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Общая правка блокеров прогресса, Рауль не назван"
+      - source: keengamer-tu-930
+        note: "То же"
+
+  - id: ch4-its-a-date-fix
+    statement:
+      ru: "По заметкам Rockstar, патч 930.087.001 от 30 ноября чинит метку побочной миссии It's a Date, которая пропадала с карты."
+      en: "According to Rockstar's notes, patch 930.087.001 of 30 November fixes the It's a Date side mission blip disappearing from the map."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись от 30 ноября"
+      - source: keengamer-tu-930
+        note: "Пересказ заметок"

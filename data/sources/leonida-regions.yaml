@@ -1,0 +1,118 @@
+# Источники темы "Округа и регионы штата". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: beebom-map
+  name: "Beebom, GTA 6 Map: Full Interactive Map, All Locations, and Icon Meanings"
+  url: https://beebom.com/gta-6-map/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-locations
+  name: "Beebom, All GTA 6 Locations in Leonida"
+  url: https://beebom.com/gta-6-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx-full-map
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-unfog
+  name: "Beebom, How to Unfog GTA 6 Map and Reveal It"
+  url: https://beebom.com/how-to-remove-map-fog-in-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: svg-map-guide
+  name: "SVG, GTA 6 Map Guide: Key Locations And Secrets Across Leonida"
+  url: https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/
+  tier: B
+  kind: guide
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: bgr-unlock-map
+  name: "BGR, Here's How To Unlock The Full Map In GTA 6"
+  url: https://www.bgr.com/2322660/how-to-unlock-full-gta-6-map-guide/
+  tier: B
+  kind: guide
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-impound
+  name: "KeenGamer, How to Get Your Impounded Car Back From Every Lot"
+  url: https://www.keengamer.com/articles/guides/gta-6-how-to-get-your-impounded-car-back-from-every-lot/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-keylento
+  name: "Push Square, Key Lento Collectibles & Secrets Walkthrough"
+  url: https://www.pushsquare.com/guides/gta-6-key-lento-collectibles-and-secrets-walkthrough
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-map-download
+  name: "Game Rant, New GTA 6 Free Map Download Available Now"
+  url: https://gamerant.com/gta-6-map-download-free/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-map-news
+  name: "KeenGamer, GTA 6 Official Map Is Now Available to Download for Free"
+  url: https://www.keengamer.com/articles/news/gta-6-official-map-is-now-available-to-download-for-free/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-official-map
+  name: "AllThings.How, Official GTA 6 Map: Leonida's Five Counties and Every Vice City District"
+  url: https://allthings.how/gta-6-map-leonida-official/
+  tier: D
+  kind: guide
+  origin: rockstar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-hud
+  name: "AllThings.How, How to Show or Hide the Minimap, Compass and Street Names"
+  url: https://allthings.how/gta-6-hud-settings-minimap-street-names/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-vicedale
+  name: "gta.wiki, Vice-Dale County"
+  url: https://gta.wiki/w/Vice-Dale_County
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: beebom-garages
+  name: "Beebom, All GTA 6 Garage Locations and Their Prices"
+  url: https://beebom.com/gta-6-garage-locations/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10

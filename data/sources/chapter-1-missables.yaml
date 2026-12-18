@@ -1,0 +1,332 @@
+# Источники темы "Глава 1: что не пропустить". Уровни A..E описаны в docs/research/01-source-inventory.md.
+# Поле origin ставится, когда несколько страниц принадлежат одному сайту или пересказывают один материал.
+
+- id: vgc-replay
+  name: VGC, Can You Replay Missions
+  url: https://www.videogameschronicle.com/guide/can-you-replay-missions-in-gta-6/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: beebom-replay
+  name: Beebom, Mission Replay
+  url: https://beebom.com/gta-6-replay-missions/amp/
+  tier: B
+  kind: editorial
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gfinity-replay
+  name: Gfinity, Can You Replay Story Missions
+  url: https://www.gfinityesports.com/article/gta-6-can-you-replay-story-missions
+  tier: B
+  kind: editorial
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: dexerto-replay
+  name: Dexerto, How to Replay Missions
+  url: https://www.dexerto.com/wikis/gta-6/how-to-replay-missions/
+  tier: B
+  kind: editorial
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gameriv-ponr
+  name: GameRiv, All Points of No Return
+  url: https://gameriv.com/gta-6-all-points-of-no-return/
+  tier: D
+  kind: guide
+  origin: gameriv
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gameriv-meditation
+  name: GameRiv, Secret Lucia Activity
+  url: https://gameriv.com/gta-6-dont-miss-this-secret-lucia-activity-in-chapter-1/
+  tier: D
+  kind: guide
+  origin: gameriv
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: playnews-replay
+  name: playnews.gg, Replaying a Mission
+  url: https://www.playnews.gg/en/guides/replaying-a-mission-in-gta-6-is-it-possible-and-how-do-you-do-it
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: keengamer-shirley
+  name: KeenGamer, Shirley Missions
+  url: https://www.keengamer.com/articles/guides/gta-6-shirley-missions-how-to-complete-get-shirleys-rum-and-steal-the-scooter/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: keengamer-ch1-guide
+  name: KeenGamer, Chapter 1 Missables
+  url: https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: keengamer-meditation
+  name: KeenGamer, Meditation Spots
+  url: https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: metaforge-ch1-missables
+  name: MetaForge, Chapter 1 Missables
+  url: https://metaforge.app/gta-6/gta-6-chapter-1-missables-point-of-no-return
+  tier: D
+  kind: guide
+  origin: metaforge
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: metaforge-permanent-upgrades
+  name: MetaForge, Permanent Upgrades
+  url: https://metaforge.app/gta-6/gta-6-permanent-upgrades
+  tier: D
+  kind: guide
+  origin: metaforge
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gmtreks-shirley
+  name: GameTrek, Shirley Missions
+  url: https://gmtreks.com/gta6/page/01M871B5SEPF2NAMC595VT1FAP
+  tier: D
+  kind: guide
+  origin: gmtreks
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gmtreks-missables
+  name: GameTrek, All Missable Missions
+  url: https://gmtreks.com/gta6/page/01M860AYMS5HQNQ9WTS1A0M4Q5
+  tier: D
+  kind: guide
+  origin: gmtreks
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gmtreks-meditation
+  name: GameTrek, Meditation Spots
+  url: https://gmtreks.com/gta6/page/01M7QVDV9V6SV9W03RH60W1P4B
+  tier: D
+  kind: guide
+  origin: gmtreks
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: bloxodes-scooter
+  name: Bloxodes, Steal the Scooter
+  url: https://bloxodes.com/articles/gta-6-steal-the-scooter-mission-walkthrough
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: skycoach-ch1-missables
+  name: Skycoach, Chapter 1 Missables
+  url: https://skycoach.gg/blog/gta-6/articles/all-missables
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gtabase-meditate
+  name: GTABase, Meditate with Lucia
+  url: https://www.gtabase.com/gta-6/missions/meditate-with-lucia
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gtabase-ring-the-bell
+  name: GTABase, Ring the Bell!
+  url: https://gtabase.com/gta-6/missions/ring-the-bell
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gamesgg-ring-the-bell
+  name: games.gg, Ring the Bell!
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-ring-the-bell-mission-cal-rusty-anchor-rewards/
+  tier: D
+  kind: guide
+  origin: gtabase   # формулировка условия старта совпадает со страницей GTABase
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: u7buy-missables
+  name: U7BUY, All Missable Content
+  url: https://www.u7buy.com/blog/gta-6-all-missable-content/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: ofzen-ch1-missables
+  name: Of Zen and Computing, Chapter 1 Missables
+  url: https://www.ofzenandcomputing.com/all-missable-things-to-do-before-gta-6-chapter-1-ends/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: itemlevel-meditation
+  name: itemlevel.net, Meditation
+  url: https://itemlevel.net/?p=275103
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: theclick-meditation
+  name: theclick.gg, Jason's House Meditation
+  url: https://www.theclick.gg/?p=128796
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: thegameswiki-missables
+  name: The Games Wiki, Missable Content
+  url: https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gurugamer-ponr
+  name: GuruGamer, Before Each Point of No Return
+  url: https://gurugamer.com/pc-console/gta-6-guide-missions-and-tasks-to-finish-before-each-point-of-no-return-27643
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gamesradar-arnold
+  name: GamesRadar+, Should You Spare Arnold
+  url: https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gamerant-arnold
+  name: Game Rant, Hey Arnold!
+  url: https://gamerant.com/gta-6-shoot-or-spare-arnold-grand-theft-auto-6-hey-arnold/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gta6pocket-missions
+  name: gta6pocket, Missions
+  url: https://gta6pocket.com/en/missions/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: finalboss-autosave
+  name: "FinalBoss, GTA 6 progression guide: cheats, autosave and mission replay"
+  url: https://finalboss.io/gta-6-progression-guide-cheats-autosave-and-mission-replay
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-ch1-missables
+  name: "Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends"
+  url: https://beebom.com/gta-6-chapter-1-missable-items-activities/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-jasons-house
+  name: "VGC, GTA 6 Jason's House: How to fix all projects"
+  url: https://www.videogameschronicle.com/guide/gta-6-jasons-house-how-to-fix-all-projects-around-jasons-house/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: svg-jason-house
+  name: "SVG, How To Fix All 4 Projects At Jason's House In GTA 6"
+  url: https://www.svg.com/2323431/gta-6-how-fix-projects-jason-house/
+  tier: B
+  kind: guide
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-autosave
+  name: "VGC, GTA 6 PSA: Here's how GTA 6 autosave works"
+  url: https://www.videogameschronicle.com/news/gta-6-psa-heres-how-gta-6-autosave-works/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: pushsquare-shirley-rum
+  name: "Push Square, GTA 6 Get Shirley's Rum walkthrough"
+  url: https://www.pushsquare.com/guides/gta-6-get-shirleys-rum-walkthrough
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-save-weapons
+  name: "Beebom, How to Save Weapons in GTA 6"
+  url: https://beebom.com/gta-6-how-to-save-weapons/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: movieweb-ch1
+  name: "MovieWeb, GTA 6: Don't Make This Mistake That Ruined My First 15 Hours"
+  url: https://movieweb.com/gta-6-chapter-1-mistake/
+  tier: D
+  kind: editorial
+  origin: movieweb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: tech4gamers-ch1
+  name: "Tech4Gamers, GTA 6: Do You Lose Your Money After Chapter 1?"
+  url: https://gta.tech4gamers.com/gta-6/guides/money-end-of-chapter-1/
+  tier: D
+  kind: guide
+  origin: tech4gamers
+  licence: all rights reserved
+  accessed_at: 2026-12-11

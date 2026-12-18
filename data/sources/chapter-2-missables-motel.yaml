@@ -1,0 +1,189 @@
+# Источники темы "Глава 2: пропускаемое и мотель". Уровни A..E описаны в docs/research/01-source-inventory.md.
+# Поле origin ставится, когда несколько страниц принадлежат одному сайту или пересказывают один материал.
+
+- id: screenrant-ch2
+  name: Screen Rant, Chapter 2 Missable Collectibles, Quests and Items
+  url: https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-vicki
+  name: Screen Rant, Vicki's Secret Strip Club Performance
+  url: https://screenrant.com/gta-6-vicki-secret-strip-club-performance/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-ch2-missions
+  name: VGC, Chapter 2 Mission List
+  url: https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-walkthrough
+  name: KeenGamer, All Chapters and Story Missions in Order
+  url: https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-save
+  name: KeenGamer, How to Save
+  url: https://www.keengamer.com/articles/guides/how-to-save-in-gta-6-manual-saves-autosave-and-safehouses/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-trophy
+  name: Push Square, Trophy Guide and Roadmap
+  url: https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap
+  tier: B
+  kind: editorial
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-checking-out
+  name: gta.wiki, Checking Out
+  url: https://gta.wiki/w/Checking_Out
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-starlet
+  name: gta.wiki, Starlet Motel
+  url: https://gta.wiki/w/Starlet_Motel
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-ambulance
+  name: gta.wiki, Ambulance Chaser
+  url: https://gta.wiki/w/Ambulance_Chaser
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtaboom-behind-payments
+  name: GTA BOOM, Behind on Payments Walkthrough
+  url: https://www.gtaboom.com/gta-6-behind-on-payments-walkthrough-a39c
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-overnight
+  name: GTA BOOM, Overnight Charges Walkthrough
+  url: https://www.gtaboom.com/gta-6-overnight-charges-walkthrough-c32e
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-trophy
+  name: PowerPyx, Trophy Guide and Roadmap
+  url: https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: outputlag-save
+  name: Output Lag, How to Save
+  url: https://outputlag.com/guides/gta-6-how-to-save/
+  tier: D
+  kind: guide
+  origin: outputlag
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamingbible-ch2
+  name: Gaming Bible, What to Do Before Chapter 3
+  url: https://www.gamingbible.com/news/gta-6-chapter-2-what-to-do-before-chapter-3-316622-20261201
+  tier: B   # уровень по решению владельца, docs/decisions/2026-12-10_gamingbible-comicbook-tier-b.md
+  kind: editorial
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: leonidahub-ch2
+  name: Leonida Hub, Chapter 2 Missables
+  url: https://leonidahub.org/en/news/gta-6-chapter-2-missables-point-of-no-return-and-everything-to-do-before-leaving-the-starlet-motel
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: conquestcapped-missables
+  name: Conquest Capped, Missables
+  url: https://conquestcapped.com/guides/gta-6/missables/
+  tier: D
+  kind: guide
+  origin: conquestcapped
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: theclick-ch2
+  name: The Click GG, Chapter 2 Missables
+  url: https://www.theclick.gg/gta-6-chapter-2-missables/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: rarethief-wyman-cars
+  name: Rare Thief, Find Cars for Wyman
+  url: https://rarethief.com/gta-vi-find-cars-for-wyman-guide/
+  tier: D
+  kind: guide
+  origin: rarethief
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-ch2-missables
+  name: "Beebom, GTA 6 Chapter 2 Missables"
+  url: https://beebom.com/gta-6-chapter-2-missables-items/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboss-ambulance
+  name: "GTABoss, GTA 6 Ambulance Chaser Mission Walkthrough"
+  url: https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ambulance-chaser
+  tier: D
+  kind: guide
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-billy
+  name: "FinalBoss, GTA 6 Billy Questline Guide"
+  url: https://finalboss.io/gta-6-billy-questline
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11

@@ -1,0 +1,280 @@
+# Источники темы "Глава 3: сюжетные миссии". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: dexerto-fr-monty
+  name: "Dexerto.fr, GTA 6 Monty"
+  url: https://www.dexerto.fr/gta/faut-il-tuer-ou-epargner-monty-gta-6-1665854/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-cooties
+  name: "GAMES.GG, GTA 6 Cooties"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cooties-mission-walkthrough-music-video-guide/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-credit-check
+  name: "GAMES.GG, GTA 6 Credit Check"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-credit-check-walkthrough-three-fleeca-banks/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-meet-the-heders
+  name: "GAMES.GG, GTA 6 Meet The Heders"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-meet-the-heders-walkthrough-scoop-container-guide/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-car-service
+  name: "GTA BOOM, GTA 6 Car Service"
+  url: https://www.gtaboom.com/gta-6-car-service-walkthrough-9f8c
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-company-property
+  name: "GTA BOOM, GTA 6 Company Property"
+  url: https://www.gtaboom.com/gta-6-company-property-walkthrough-9294
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-credit-check
+  name: "GTA BOOM, GTA 6 Credit Check"
+  url: https://www.gtaboom.com/gta-6-credit-check-walkthrough-e232
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-first-impressions
+  name: "GTA BOOM, GTA 6 First Impressions"
+  url: https://www.gtaboom.com/gta-6-first-impressions-walkthrough-2f8b
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-caught-slipping
+  name: "gta.wiki, GTA 6 Caught Slipping"
+  url: https://gta.wiki/w/Caught_Slipping
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-crosstown-traffic
+  name: "gta.wiki, GTA 6 Crosstown Traffic"
+  url: https://gta.wiki/w/Crosstown_Traffic
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-here-kitty-kitty
+  name: "gta.wiki, GTA 6 Here Kitty Kitty"
+  url: https://gta.wiki/w/Here,_Kitty_Kitty
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-meet-the-heders
+  name: "gta.wiki, GTA 6 Meet The Heders"
+  url: https://gta.wiki/w/Meet_the_Heders
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-ride-or-die
+  name: "gta.wiki, GTA 6 Ride Or Die"
+  url: https://gta.wiki/w/Ride_or_Die
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-top-billing
+  name: "gta.wiki, GTA 6 Top Billing"
+  url: https://gta.wiki/w/Top_Billing
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-hidden-charges
+  name: "KeenGamer, GTA 6 Hidden Charges"
+  url: https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-cooties
+  name: "PowerPyx, GTA 6 Cooties"
+  url: https://www.powerpyx.com/?p=369815
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-car-service
+  name: "VGC, GTA 6 Car Service"
+  url: https://www.videogameschronicle.com/guide/gta-6-car-service-walkthrough-how-to-steal-the-schafter-v12/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-caught-slipping
+  name: "VGC, GTA 6 Caught Slipping"
+  url: https://www.videogameschronicle.com/guide/gta-6-caught-slipping-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-company-property
+  name: "VGC, GTA 6 Company Property"
+  url: https://www.videogameschronicle.com/guide/gta-6-company-property-walkthrough-how-to-save-the-weapons-cargo/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-cooties
+  name: "VGC, GTA 6 Cooties"
+  url: https://www.videogameschronicle.com/guide/gta-6-cooties-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-credit-check
+  name: "VGC, GTA 6 Credit Check"
+  url: https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-crosstown-traffic
+  name: "VGC, GTA 6 Crosstown Traffic"
+  url: https://www.videogameschronicle.com/guide/gta-6-crosstown-traffic-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-first-impressions
+  name: "VGC, GTA 6 First Impressions"
+  url: https://www.videogameschronicle.com/guide/gta-6-first-impressions-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-here-kitty-kitty
+  name: "VGC, GTA 6 Here Kitty Kitty"
+  url: https://www.videogameschronicle.com/guide/gta-6-here-kitty-kitty-mission-walkthrough-how-to-find-charles/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-hidden-charges
+  name: "VGC, GTA 6 Hidden Charges"
+  url: https://www.videogameschronicle.com/guide/gta-6-hidden-charges-walkthrough-how-to-plant-all-three-explosives/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-meet-the-heders
+  name: "VGC, GTA 6 Meet The Heders"
+  url: https://www.videogameschronicle.com/guide/gta-6-meet-the-heders-walkthrough-find-and-open-the-scoop-container/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-missing-link
+  name: "VGC, GTA 6 Missing Link"
+  url: https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-ride-or-die
+  name: "VGC, GTA 6 Ride Or Die"
+  url: https://www.videogameschronicle.com/guide/gta-6-ride-or-die-walkthrough-where-to-find-the-dwnply-sneakers-and-get-them-for-free/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-security-expert
+  name: "VGC, GTA 6 Security Expert"
+  url: https://www.videogameschronicle.com/guide/gta-6-security-expert-mission-walkthrough-how-to-find-and-rescue-nicole/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-sinfrontera
+  name: "VGC, GTA 6 Sinfrontera"
+  url: https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough-how-to-scope-out-the-bank/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-top-billing
+  name: "VGC, GTA 6 Top Billing"
+  url: https://www.videogameschronicle.com/guide/gta-6-top-billing-walkthrough-how-to-complete-the-mission-and-rewards/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11

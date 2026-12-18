@@ -1,0 +1,117 @@
+import AxeBuilder from '@axe-core/playwright';
+import { expect, type Page, test } from '@playwright/test';
+
+import { buildStoredSettings, SETTINGS_KEY } from './storedSettings';
+
+// A player who finished the story with every spoiler shown sees the most of each screen, so the check covers the most.
+const SEES_EVERYTHING = buildStoredSettings('ru', 'done', 'all');
+
+// 320 px is the CSS width of the smallest iPhone SE, the narrowest phone the app is laid out for.
+const NARROWEST_PHONE = { width: 320, height: 640 };
+
+const SCREENS = [
+  { path: '#/welcome', heading: 'Настроим справочник', fresh: true },
+  { path: '#/chapter/2', heading: /^Глава 2/ },
+  { path: '#/mission/gone-fishing', heading: 'Gone Fishing' },
+  { path: '#/reference', heading: 'Темы' },
+  { path: '#/topic/chapter-1-money', heading: /^Глава 1: деньги/ },
+  { path: '#/group/vehicles', heading: 'Транспорт' },
+  { path: '#/vehicles', heading: 'Машины' },
+  { path: '#/vehicle/dinka-enduro', heading: 'Dinka Enduro' },
+  { path: '#/endings', heading: 'Концовки' },
+  { path: '#/trophies', heading: 'Трофеи' },
+  { path: '#/controls', heading: 'Управление' },
+  { path: '#/game-settings', heading: 'Настройки игры' },
+  { path: '#/cheats', heading: 'Чит-коды' },
+  { path: '#/map', heading: 'Карта' },
+  { path: '#/map/mariana', heading: 'Округ Mariana' },
+  { path: '#/progress', heading: 'Прогресс' },
+  { path: '#/bookmarks', heading: 'Закладки' },
+  { path: '#/search?q=деньги', heading: 'Поиск' },
+  { path: '#/settings', heading: 'Настройки' },
+  { path: '#/settings/sources', heading: 'Источники' },
+  { path: '#/settings/patches', heading: 'Обновления игры' },
+  { path: '#/settings/about', heading: 'О проекте' },
+  { path: '#/no-such-screen', heading: 'Такой страницы нет' },
+];
+
+type Screen = (typeof SCREENS)[number];
+
+// Opens the screen as a player who sees everything (first launch aside) and waits for data to replace the skeletons.
+async function openScreen(page: Page, screen: Screen) {
+  if (!screen.fresh) {
+    await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+      key: SETTINGS_KEY,
+      value: SEES_EVERYTHING,
+    });
+  }
+  await page.goto(`./${screen.path}`);
+  await expect(page.getByRole('heading', { level: 1, name: screen.heading, exact: true })).toBeVisible();
+  // Skeletons give way to content before the check, or it would judge the placeholder.
+  await expect(page.getByRole('status', { name: /^Загружаем/ })).toHaveCount(0);
+}
+
+for (const colorScheme of ['light', 'dark'] as const) {
+  for (const screen of SCREENS) {
+    test(`axe finds no WCAG A or AA violations on ${screen.path} in the ${colorScheme} theme`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme });
+      await openScreen(page, screen);
+      const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+      expect(
+        results.violations.map((violation) => ({
+          id: violation.id,
+          nodes: violation.nodes.map((node) => node.target.join(' ')),
+        })),
+      ).toEqual([]);
+    });
+  }
+}
+
+// The dark theme swaps colour tokens only, so the width check runs in one theme.
+for (const screen of SCREENS) {
+  test(`nothing on ${screen.path} sticks out sideways at the narrowest phone width`, async ({ page }) => {
+    await page.setViewportSize(NARROWEST_PHONE);
+    await openScreen(page, screen);
+    // A phone browser stretches innerWidth to fit wide content, so the content is measured against the width set above.
+    const contentWidth = await page.evaluate(() => document.documentElement.scrollWidth);
+    expect(contentWidth).toBeLessThanOrEqual(NARROWEST_PHONE.width);
+  });
+}
+
+// Far more stops than the chapter screen has before the tab bar, so a missing tab ends the walk instead of hanging it.
+const MAX_TAB_PRESSES = 200;
+
+test('the keyboard alone reaches a bottom tab with a visible focus ring and opens it', async ({
+  page,
+  browserName,
+}) => {
+  // WebKit, like Safari by default, moves Tab only between form controls and never to a link.
+  test.skip(browserName === 'webkit', 'WebKit does not move Tab focus to links');
+  await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+    key: SETTINGS_KEY,
+    value: SEES_EVERYTHING,
+  });
+  await page.goto('./#/chapter/2');
+  await expect(page.getByRole('heading', { level: 1, name: /^Глава 2/ })).toBeVisible();
+  const mapTab = page.getByRole('navigation', { name: 'Разделы' }).getByRole('link', { name: 'Карта' });
+  for (
+    let presses = 0;
+    presses < MAX_TAB_PRESSES && !(await mapTab.evaluate((link) => link === document.activeElement));
+    presses++
+  ) {
+    await page.keyboard.press('Tab');
+  }
+  await expect(mapTab).toBeFocused();
+  const ringOf = () =>
+    mapTab.evaluate((link) => {
+      const style = getComputedStyle(link);
+      return `${style.outlineStyle} ${style.outlineWidth} ${style.outlineColor} ${style.boxShadow}`;
+    });
+  const focusedRing = await ringOf();
+  // The focused look is compared with the same link unfocused, so a zero-width or transparent outline does not pass.
+  await mapTab.blur();
+  expect(await ringOf()).not.toBe(focusedRing);
+  await mapTab.focus();
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('heading', { level: 1, name: 'Карта' })).toBeVisible();
+});

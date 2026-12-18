@@ -1,0 +1,17 @@
+- id: tip-completion-partial-rows
+  topic: completion-100
+  priority: 1
+  advice:
+    ru: "Для 100% не нужно собирать всё: хватит 15 наборов карт из 18, 100 фламинго из 125, 15 медитаций из 18 и 70 стилей из 79."
+    en: "100% does not need everything: 15 of 18 card sets, 100 of 125 flamingos, 15 of 18 meditations and 70 of 79 styles are enough."
+  based_on: [collect-cards, collect-flamingos, collect-meditations, collect-styles]
+
+- id: tip-completion-missables
+  topic: completion-100
+  spoiler: 2
+  chapter_min: 4
+  priority: 1
+  advice:
+    ru: "Поручения Ширли в главе 1, гонку с Яго и звонок Шейны в главе 4 потом не вернуть: проходите их сразу."
+    en: "Shirley's errands in Chapter 1, the Yago race and Shayna's call in Chapter 4 do not come back: do them right away."
+  based_on: [missable-shirley, missable-yago-race, missable-shayna-call]

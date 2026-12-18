@@ -1,0 +1,440 @@
+id: chapter-1-stats-focus-profile
+title:
+  ru: "Глава 1: статы, Focus и Criminal Profile"
+  en: "Chapter 1: stats, Focus and Criminal Profile"
+spoiler: 1
+chapter_min: 1
+group: systems
+order: 40
+chapter: chapter-1
+
+claims:
+  - id: stats-three-per-character
+    statement:
+      ru: "У Джейсона и Люсии по три стата: Strength поднимает запас здоровья, Cardio запас выносливости, Focus длительность замедления Combat Focus. Статы у героев раздельные."
+      en: "Jason and Lucia each have three stats: Strength raises max health, Cardio max stamina, Focus the length of the Combat Focus slow-down. Each character's stats are separate."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H6
+    sources:
+      - source: screenrant-stats
+        note: "Назначение трёх статов, у каждого героя свои"
+      - source: redbull-daily-routine
+        note: "Те же три стата, герои качаются отдельно и стартуют с разных значений"
+      - source: powerpyx-stats
+        note: "Те же три стата и что даёт Focus"
+
+  - id: stat-training-methods
+    statement:
+      ru: "Strength растёт от силовых тренировок, Cardio от бега, велосипеда и плавания, Focus от тиров, гольфа, бильярда, баскетбола, рыбалки и медитации."
+      en: "Strength grows from weight training, Cardio from running, cycling and swimming, Focus from shooting ranges, golf, pool, basketball, fishing and meditation."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H6
+    sources:
+      - source: redbull-daily-routine
+        note: "Силовые для Strength, кардио для Cardio, Focus качается без зала: тир, бильярд, гольф, баскетбол, рыбалка, медитация"
+      - source: powerpyx-stats
+        note: "Те же способы для каждого стата"
+      - source: screenrant-stats
+        note: "Медитация и занятия, которые навсегда поднимают Focus"
+
+  - id: stat-training-in-ch1
+    statement:
+      ru: "В главе 1 Strength можно качать бесплатно на тренажёрах на террасе дома Джейсона."
+      en: "In Chapter 1, Strength can be trained for free on the weights on Jason's terrace."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-daily-routine
+        note: "Терраса дома Джейсона как место тренировок в главе 1"
+      - source: powerpyx-stats
+        note: "Бесплатный инвентарь на террасе в главе 1"
+
+  - id: first-meditation-ch1
+    statement:
+      ru: "Первая медитация, которая поднимает Focus, доступна уже в главе 1, вместе с Люсией у дома Джейсона."
+      en: "The first Focus-raising meditation is already available in Chapter 1, with Lucia at Jason's house."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-stats
+        note: "Первая медитация в главе 1, с Люсией у дома Джейсона"
+      - source: gtaboom-focus
+        note: "Медитация на причале после Down to Earth даёт прибавку Focus"
+
+  - id: stat-max-level-four
+    statement:
+      ru: "Каждый стат прокачивается до четвёртого уровня."
+      en: "Each stat can be raised to level 4."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-daily-routine
+        note: "У каждого стата четыре уровня"
+      - source: allthings-focus
+        note: "Приложение Fitness показывает уровень Focus в виде X из 4"
+      - source: spawningpoint-stats
+        note: "Обычный предел стата 4"
+
+  - id: strength-cardio-decay
+    statement:
+      ru: "Strength и Cardio держатся на регулярных тренировках: если долго пропускать окна в приложении Fitness, стат может потерять уровень. Focus не падает."
+      en: "Strength and Cardio rely on regular workouts: skip the Fitness app windows for too long and a stat can lose a level. Focus does not drop."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    recheck_after_patch: true
+    sources:
+      - source: redbull-daily-routine
+        note: "Пропуск окон тренировки грозит потерей уровня, у Focus окна нет"
+      - source: screenrant-stats
+        note: "Прибавки Focus не требуют поддержки, в отличие от Strength и Cardio"
+      - source: powerpyx-stats
+        note: "Брошенная на середине тренировка не засчитывается"
+
+  - id: focus-unlocks-down-to-earth
+    statement:
+      ru: "Combat Focus открывается в миссии главы 1 Down to Earth, обучение идёт прямо в перестрелке. Подсветка предметов через Focus доступна раньше."
+      en: "Combat Focus unlocks in the Chapter 1 mission Down to Earth, with a tutorial during the shootout. Focus item highlighting is available earlier."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-focus
+        note: "Focus открывается в сюжетной миссии главы 1 Down to Earth, с обучением"
+      - source: gtaboom-focus
+        note: "Обучение в перестрелке на лодке, поиск через Focus доступен раньше"
+
+  - id: focus-l3-r3
+    statement:
+      ru: "Focus включается одновременным нажатием L3 и R3."
+      en: "Focus is triggered by pressing L3 and R3 together."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H6
+    sources:
+      - source: gamerant-focus
+        note: "Обучение в игре велит нажать L3 и R3 вместе"
+      - source: redbull-focus
+        note: "Нажатие обоих стиков"
+      - source: powerpyx-stats
+        note: "Combat Focus на L3 и R3"
+
+  - id: focus-free-outside-combat
+    statement:
+      ru: "Шкала Focus тратится только в бою: подсветка предметов и целей вне боя её не расходует."
+      en: "The Focus bar is spent only in combat: highlighting items and targets outside combat costs nothing."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    owner_hypothesis: H6
+    sources:
+      - source: allthings-focus
+        note: "Пересказ карточки Help о восстановлении Focus: шкала уходит только на Combat Focus"
+      - source: gfinity-activate-focus
+        note: "Вне боя шкала не тратится"
+      - source: redbull-beginners
+        note: "Вне боя сколько угодно"
+
+  - id: focus-refill
+    statement:
+      ru: "Шкала Focus восстанавливается сама со временем. Быстрее её возвращают или временно продлевают кофе и чай, душ или раковина, сон и Adrenaline."
+      en: "The Focus bar refills on its own over time. Coffee and tea, a shower or sink, sleep and Adrenaline refill it faster or extend it for a while."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H6
+    sources:
+      - source: redbull-focus
+        note: "Медленное самовосстановление, чай и кофе, душ или раковина, сон, Adrenaline"
+      - source: allthings-focus
+        note: "Пересказ карточки Help: шкала восполняется, кофе и чай ускоряют, сон возвращает здоровье и Focus"
+
+  - id: focus-combat-bonus-by-profile
+    statement:
+      ru: "Какие действия в бою дают бонус к Focus, решает профиль: при Professional и Hardened нелетальные приёмы, при Violent и Psycho выстрелы в голову, при Irredeemable бонуса нет."
+      en: "The profile decides which combat actions give a Focus bonus: non-lethal takedowns at Professional and Hardened, headshots at Violent and Psycho, none at Irredeemable."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H6
+    sources:
+      - source: vgc-profile
+        note: "Таблица бонусов Focus по пяти уровням, у Irredeemable бонусов нет"
+      - source: redbull-profile
+        note: "Тот же расклад, на Irredeemable пассивная зарядка пропадает"
+      - source: svg-profile
+        note: "Тот же расклад по уровням"
+      - source: keengamer-profile
+        note: "Тот же расклад по уровням"
+
+  - id: focus-combat-bonus-target
+    statement:
+      ru: "Бонус к Focus за действия в бою пополняет шкалу в текущем бою."
+      en: "The Focus bonus for combat actions refills the bar in the current fight."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-profile
+        note: "Профиль решает, что заряжает шкалу"
+      - source: screenrant-profile
+        note: "Бонус описан как подзарядка шкалы"
+      - source: dexerto-profile
+        note: "Пересказ интервью Нельсона: речь о восстановлении шкалы"
+      - source: gtabase-profile
+        note: "Профиль решает, что пополняет шкалу"
+    variants:
+      - statement:
+          ru: "Такие действия навсегда поднимают сам стат Focus."
+          en: "Such actions permanently raise the Focus stat itself."
+        sources:
+          - source: powerpyx-stats
+            note: "Выстрелы в голову на Psycho названы способом поднять стат"
+          - source: allthings-focus
+            note: "Бой по профилю описан как способ прокачки Focus"
+      - statement:
+          ru: "Каждое засчитанное действие добавляет 1% к следующему уровню Focus."
+          en: "Each counted action adds 1% toward the next Focus level."
+        sources:
+          - source: gamesgg-focus
+            note: "1% к уровню"
+
+  - id: profile-five-levels
+    statement:
+      ru: "У Criminal Profile пять уровней: Professional, Hardened, Violent, Psycho, Irredeemable. У Джейсона и Люсии профили раздельные."
+      en: "The Criminal Profile has five levels: Professional, Hardened, Violent, Psycho, Irredeemable. Jason and Lucia have separate profiles."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H7
+    sources:
+      - source: vgc-profile
+        note: "Пять уровней по порядку"
+      - source: keengamer-profile
+        note: "Пять уровней, профили героев раздельные"
+      - source: redbull-profile
+        note: "Пять уровней с цветами, Irredeemable запирает только того героя, кто до него дошёл"
+      - source: meowdb-profile
+        note: "Карточка Help в игре перечисляет те же пять уровней"
+
+  - id: profile-what-worsens
+    statement:
+      ru: "Профиль портят убийства мирных, полиции и неагрессивных животных, добивание уже обезвреженных врагов и бессмысленное насилие."
+      en: "Killing civilians, police and non-hostile animals, finishing off downed enemies and pointless violence worsen the profile."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H7
+    sources:
+      - source: vgc-profile
+        note: "Добивание лежачих, убийства мирных и полиции ведут к Violent, частые убийства животных к Psycho"
+      - source: redbull-profile
+        note: "Охота не в счёт, бессмысленное насилие толкает профиль вниз"
+
+  - id: profile-what-improves
+    statement:
+      ru: "Профиль улучшают нелетальные приёмы, скрытность, ограбления без жертв с чистым уходом, помощь прохожим и забота о бродячих животных."
+      en: "Non-lethal takedowns, stealth, casualty-free robberies with a clean getaway, helping strangers and caring for strays improve the profile."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H7
+    sources:
+      - source: screenrant-profile
+        note: "Признаки чистого прохождения: без жертв, нелетально, чистый уход, без обнаружения"
+      - source: vice-profile
+        note: "Погладить или накормить бродячее животное, помочь прохожему, пощадить, когда миссия даёт выбор"
+
+  - id: focus-yellow-red-zones
+    statement:
+      ru: "В Combat Focus жёлтые точки на враге (руки, ноги, колени) выводят его из боя без убийства, а красные (голова, сердце) убивают."
+      en: "In Combat Focus, yellow points on an enemy (arms, legs, knees) take him down without killing, while red points (head, heart) kill."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H7
+    sources:
+      - source: gamerant-focus
+        note: "Красное смертельно, жёлтое обездвиживает"
+      - source: keengamer-profile
+        note: "Жёлтые и красные зоны с частями тела"
+      - source: pushsquare-tips
+        note: "Жёлтый крест значит обезврежен, красный значит убит"
+
+  - id: irredeemable-permanent
+    statement:
+      ru: "Irredeemable в этом сохранении не исправить, помогает только загрузка более раннего сохранения. Остальные четыре уровня можно поправить."
+      en: "Irredeemable cannot be fixed on that save; only loading an earlier save helps. The other four levels can be recovered."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H7
+    sources:
+      - source: vgc-profile
+        note: "С Irredeemable не вернуться на Psycho и выше"
+      - source: screenrant-profile
+        note: "Выход только загрузкой старого сохранения, остальные уровни исправимы"
+      - source: vice-profile
+        note: "Уровень постоянен для сохранения"
+      - source: keengamer-profile
+        note: "Уровень необратим"
+
+  - id: psycho-no-surrender
+    statement:
+      ru: "С уровня Psycho сдаться полиции уже нельзя."
+      en: "From Psycho onward you can no longer surrender to the police."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-profile
+        note: "На Psycho пропадает возможность сдаться"
+      - source: redbull-profile
+        note: "То же, полиция чаще стреляет сразу"
+      - source: screenrant-profile
+        note: "То же"
+
+  - id: mission-kills-and-profile
+    statement:
+      ru: "Убийства вооружённых врагов, в том числе в миссиях, засчитываются, но сами по себе не опускают профиль ниже Hardened. Вниз ведут добивание лежачих, убийства мирных и полиции."
+      en: "Killing armed enemies, missions included, does count, but on its own does not push the profile below Hardened. Finishing off downed enemies and killing civilians and police does."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    owner_hypothesis: H7
+    sources:
+      - source: vgc-profile
+        note: "Убийства в миссиях и в открытом мире считаются, обычные враги не выводят из Hardened, кроме добивания лежачих"
+      - source: gtabase-profile
+        note: "Hardened убивает врагов, вниз ведут мирные и полиция"
+    variants:
+      - statement:
+          ru: "Убийства, которых требует миссия, профиль не портят вовсе."
+          en: "Kills a mission requires do not affect the profile at all."
+        sources:
+          - source: forbes-profile
+            note: "Автор прошёл игру и пишет, что убийства врагов в миссиях профиль не портят"
+
+  - id: profile-affects-endings
+    statement:
+      ru: "От Criminal Profile зависит, какие концовки будут доступны."
+      en: "The Criminal Profile affects which endings are available."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H7
+    sources:
+      - source: vice-profile
+        note: "Профиль обоих героев влияет на концовку"
+      - source: screenrant-profile
+        note: "От профилей зависит набор доступных концовок"
+      - source: redbull-profile
+        note: "Irredeemable сказывается на финале"
+
+  - id: profile-and-stats-in-menu
+    statement:
+      ru: "Профиль и статы видны в меню паузы на вкладке Jason & Lucia, значок профиля можно быстро посмотреть удержанием D-pad вправо."
+      en: "The profile and stats are shown in the pause menu on the Jason & Lucia tab; hold D-pad right for a quick look at the profile icon."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-profile
+        note: "Вкладка Jason & Lucia, D-pad вправо"
+      - source: powerpyx-stats
+        note: "Статы на странице героя во вкладке Jason & Lucia"
+      - source: allthings-profile
+        note: "Профиль первой строкой на странице героя, удержание D-pad вправо"
+
+  - id: profile-popups-setting
+    statement:
+      ru: "Всплывающие уведомления профиля отключаются в настройках интерфейса (HUD Notifications), поступки при этом всё равно засчитываются."
+      en: "Profile pop-ups can be turned off in the UI settings (HUD Notifications), and actions still count."
+    status: unverified   # один источник уровня D
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-profile
+        note: "Путь в настройках и оговорка, что учёт поступков не выключается"
+      - source: theclick-profile-hud
+        note: "HUD Notifications, Criminal Profile Off"
+      - source: consolepulse-settings
+        note: "UI > HUD Notifications, учёт идёт"
+      - source: nerdschalk-ui
+        note: "Переключатель есть"
+      - source: allthings-hud
+        note: "То же"

@@ -1,0 +1,8 @@
+dist
+dist-e2e
+public/bundle
+node_modules
+e2e/screenshots
+e2e/test-results
+e2e/report
+package-lock.json

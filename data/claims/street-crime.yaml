@@ -1,0 +1,584 @@
+id: street-crime
+title:
+  ru: "Уличный криминал: угон, кражи, взлом"
+  en: "Street crime: car theft, mugging, breaking in"
+spoiler: 0
+chapter_min: 1
+group: systems
+order: 30
+
+claims:
+  - id: crime-ch1-smash-only
+    statement:
+      ru: "В главе 1 запертую припаркованную машину можно открыть только разбив стекло: Slim Jim появляется в главе 2, а Key Cloner в главе 3."
+      en: "In Chapter 1 the only way into a locked parked car is to smash the window: the Slim Jim comes in Chapter 2 and the Key Cloner in Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Инструменты по главам"
+      - source: shacknews-stealing-cars
+        note: "Сначала только разбить стекло"
+
+  - id: crime-door-triangle
+    statement:
+      ru: "Угон начинается у водительской двери с треугольника: игра предлагает те действия, которые подходят этой машине, например Slim Jim или Clone Key."
+      en: "Stealing a car starts at the driver's door with Triangle: the game offers the actions that suit that car, such as Slim Jim or Clone Key."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Треугольник у двери"
+      - source: beebom-slim-jim
+        note: "Треугольник, выбор действия"
+      - source: beebom-key-cloner
+        note: "Треугольник для Clone Key"
+
+  - id: crime-smash-button
+    statement:
+      ru: "Разбить стекло можно из того же меню у двери: треугольник открывает выбор между Smash Window и Slim Jim."
+      en: "Smashing the window is in the same door menu: Triangle brings up the choice between Smash Window and Slim Jim."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-slim-jim
+        note: "Smash Window в меню"
+      - source: beebom-steal-cars
+        note: "Два варианта у двери"
+    variants:
+      - statement:
+          ru: "Стекло разбивается отдельной кнопкой, квадратом."
+          en: "The window is smashed with a separate button, Square."
+        sources:
+          - source: keengamer-steal-any-car
+            note: "Квадрат разбивает стекло"
+
+  - id: crime-smash-alarm
+    statement:
+      ru: "Разбить стекло быстрее всего, но шумно: если в машине есть сигнализация, она срабатывает, и на звук обращают внимание прохожие, а за ними и полиция."
+      en: "Smashing the window is fastest but loud: if the car has an alarm it goes off, and the noise draws passers-by and then the police."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Стекло включает сигнализацию"
+      - source: shacknews-stealing-cars
+        note: "Сигнализация привлекает людей"
+      - source: beebom-slim-jim
+        note: "Сигнализация будит прохожих"
+
+  - id: crime-slim-jim-quiet
+    statement:
+      ru: "Slim Jim открывает замок без битого стекла и без сигнализации, поэтому угон обычной машины проходит тихо."
+      en: "The Slim Jim opens the lock with no broken glass and no alarm, so an ordinary car can be stolen quietly."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Тихо, без сигнализации"
+      - source: beebom-slim-jim
+        note: "Без сигнализации"
+      - source: jalopnik-car-theft
+        note: "Стекло цело, сигнализация молчит"
+      - source: shacknews-stealing-cars
+        note: "Сигнализация не срабатывает"
+
+  - id: crime-slim-jim-minigame
+    statement:
+      ru: "В мини-игре Slim Jim правый стик ведут к шкале на экране и держат там, пока шкала не заполнится розовым; после этого дверь открыта."
+      en: "In the Slim Jim minigame you steer the right stick to the on-screen gauge and hold it there until the gauge fills pink; then the door opens."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Правый стик до розового"
+      - source: beebom-slim-jim
+        note: "Правый стик, шкала"
+
+  - id: crime-hotwire
+    statement:
+      ru: "Старую машину после взлома ещё надо завести без ключа: оба стика ведут так, чтобы метки совпали и обе полуокружности заполнились."
+      en: "An older car still needs hotwiring after you break in: move both sticks so the markers line up and both half-circles fill."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Оба стика, круги"
+      - source: beebom-steal-cars
+        note: "После входа завести или клонировать"
+
+  - id: crime-keyless
+    statement:
+      ru: "Машины с бесключевым доступом не открываются через Slim Jim и не заводятся без ключа: в скане WAiNK у них стоит доступ Key cloner, и завести их можно только им."
+      en: "Keyless cars cannot be opened with the Slim Jim or hotwired: their WAiNK scan shows access Key cloner, and only that tool starts them."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Только Key Cloner"
+      - source: meowdb-key-cloner
+        note: "Access: Key cloner в скане"
+      - source: jalopnik-car-theft
+        note: "Не заводятся без ключа"
+      - source: shacknews-stealing-cars
+        note: "Только Key Cloner заводит"
+
+  - id: crime-key-cloner-use
+    statement:
+      ru: "Key Cloner работает так: у водительской двери нажать треугольник, выбрать Clone Key и вести правый стик, пока полоска не заполнится; машина откроется и заведётся."
+      en: "Using the Key Cloner: press Triangle at the driver's door, pick Clone Key and work the right stick until the bar fills; the car unlocks and starts."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Clone Key, правый стик"
+      - source: beebom-key-cloner
+        note: "Треугольник, стик до розового"
+      - source: meowdb-key-cloner
+        note: "Заполнить круг стиком"
+
+  - id: crime-key-cloner-trackers
+    statement:
+      ru: "Key Cloner трекер не снимает: у дорогих машин с бесключевым доступом часто стоит стандартный или продвинутый трекер, и его надо проверить сканом WAiNK до угона."
+      en: "The Key Cloner does not remove trackers: expensive keyless cars often carry a standard or advanced tracker, so check with a WAiNK scan before stealing."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-key-cloner
+        note: "Трекеры после клонирования"
+      - source: shacknews-stealing-cars
+        note: "Трекер снять нельзя"
+      - source: meowdb-key-cloner
+        note: "Трекеры у бесключевых"
+
+  - id: crime-keyless-list
+    statement:
+      ru: "По сканам NiaDB бесключевых машин около 30, среди них Pegassi Toros, Granforma Zorrusso и Invetero Coquette D10 с продвинутым трекером, а Pegassi Vitello и Übermacht Cypher без трекера."
+      en: "NiaDB's scans list about 30 keyless cars, among them the Pegassi Toros, Granforma Zorrusso and Invetero Coquette D10 with advanced trackers, and the Pegassi Vitello and Übermacht Cypher with none."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-key-cloner
+        note: "30 машин с трекерами"
+
+  - id: crime-keyless-bike
+    statement:
+      ru: "Мотоцикл Western Dirt Rocket Zombie Bobber тоже бесключевой и с продвинутым трекером, поэтому без Key Cloner его не угнать."
+      en: "The Western Dirt Rocket Zombie Bobber motorbike is keyless too and has an advanced tracker, so it cannot be stolen without the Key Cloner."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-key-cloner
+        note: "Мотоцикл в списке"
+
+  - id: crime-carjack
+    statement:
+      ru: "Если в машине кто-то есть, треугольник у двери выбрасывает водителя: герой разбивает стекло и вытаскивает водителя и пассажиров."
+      en: "If someone is inside, Triangle at the door turns it into a carjacking: the hero smashes the window and drags out the driver and passengers."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-steal-cars
+        note: "Вытаскивает водителя и пассажиров"
+      - source: gtawiki-carjacking
+        note: "Угон с водителем"
+      - source: keengamer-steal-any-car
+        note: "Водителя можно вытащить"
+
+  - id: crime-carjack-resist
+    statement:
+      ru: "Водитель и пассажиры могут сопротивляться, а некоторые вооружены, поэтому пустую припаркованную машину угнать обычно проще."
+      en: "Drivers and passengers can fight back and some are armed, so a parked empty car is usually easier to take."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Отбиваются, бывают с оружием"
+      - source: gtawiki-carjacking
+        note: "Водитель и пассажиры дерутся"
+
+  - id: crime-carjack-qte
+    statement:
+      ru: "Сопротивление при угоне решается короткой кнопочной сценой: если полоска опустеет или кончится выносливость, водитель затащит героя и собьёт с ног, а пассажир может оттолкнуть его."
+      en: "Resistance during a carjacking is a quick button prompt: if the bar empties or stamina runs out, the driver pulls the hero in and knocks him down, and a passenger can push him off."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-carjacking
+        note: "Полоска, выносливость, пассажиры"
+
+  - id: crime-carjack-gunpoint
+    statement:
+      ru: "Машину можно забрать и под прицелом: если навести оружие на водителя, в меню появляется угон."
+      en: "You can also take a car at gunpoint: aim a weapon at the driver and the menu offers to take the car."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamewith-mugging
+        note: "Прицел на водителя"
+
+  - id: crime-tracker-levels
+    statement:
+      ru: "Трекер бывает трёх уровней: нет, стандартный, продвинутый; чем дороже машина, тем вероятнее трекер, а продвинутый встречается у самых редких."
+      en: "Trackers come in three levels: none, standard and advanced; the pricier the car, the likelier a tracker, and advanced ones sit on the rarest cars."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: shacknews-stealing-cars
+        note: "Три уровня, дорогие чаще"
+      - source: playerone-car-theft
+        note: "Нет, стандартный, продвинутый"
+      - source: keengamer-steal-any-car
+        note: "Стандартный и продвинутый"
+
+  - id: crime-standard-tracker-quiet
+    statement:
+      ru: "Стандартный трекер не сообщает полиции, где машина: он только запрещает тюнинг до регистрации, так что ездить на такой машине можно спокойно."
+      en: "A standard tracker does not tell the police where the car is: it only blocks tuning until registration, so you can drive it without worry."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Не передаёт место"
+      - source: shacknews-stealing-cars
+        note: "Не отслеживает"
+      - source: beebom-key-cloner
+        note: "Только запрет тюнинга"
+      - source: jalopnik-car-theft
+        note: "Мелкая помеха"
+
+  - id: crime-advanced-tracker-bar
+    statement:
+      ru: "С продвинутым трекером над миникартой горит красный значок; пока машина едет медленно или стоит, заполняется полоска, и когда она полная, полиция получает место, а разгон обрывает её."
+      en: "With an advanced tracker a red icon shows above the minimap; while you drive slowly or stop a bar fills, and when it is full the police get your location, while speeding up cuts it off."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Красный значок, полоска"
+      - source: jalopnik-car-theft
+        note: "Пищит, разогнаться за секунды"
+      - source: playerone-car-theft
+        note: "Держать скорость"
+
+  - id: crime-advanced-tracker-randy
+    statement:
+      ru: "Возле автосалона Рэнди продвинутый трекер не работает, значок становится серым, поэтому разбитую машину можно спокойно починить на заправке напротив."
+      en: "Near Randy's showroom the advanced tracker stops working and its icon turns grey, so a damaged car can be repaired at the gas station across the road."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-steal-any-car
+        note: "Значок серый у Рэнди"
+      - source: meowdb-key-cloner
+        note: "Заправка напротив салона"
+
+  - id: crime-moses-distance
+    statement:
+      ru: "В миссии Moses (глава 2) Мозес не берёт машину, угнанную слишком близко от его мастерской, поэтому угонять надо подальше."
+      en: "In the Chapter 2 mission Moses, Moses refuses a car stolen too close to his workshop, so steal one farther away."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: playerone-car-theft
+        note: "Не рядом с мастерской"
+      - source: gamesfuze-moses
+        note: "Машину рядом с гаражом не примет"
+
+  - id: crime-mug-mask-tip
+    statement:
+      ru: "В справке (Help > MONEY > Earning Money > Muggings) советуют грабить прохожих в маске и снимать её, когда никто не видит: так полиции труднее узнать героя."
+      en: "The Help page (Help > MONEY > Earning Money > Muggings) suggests mugging in a mask and taking it off out of sight, so the police find it harder to recognise you."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-mugging
+        note: "Совет из справки"
+
+  - id: crime-mug-take
+    statement:
+      ru: "Ограбление прохожего приносит мало, примерно $10-20 за раз, зато доступно с главы 1."
+      en: "Mugging a pedestrian pays little, roughly $10-20 a time, but it is available from Chapter 1."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamewith-mugging
+        note: "$10-20, с главы 1"
+
+  - id: crime-being-mugged
+    statement:
+      ru: "Героя тоже могут ограбить: незнакомец требует деньги, треугольник отдаёт сумму (GIVE MONEY), квадрат отказывает (DECLINE)."
+      en: "The hero can be mugged too: a stranger demands money, Triangle hands it over (GIVE MONEY), Square refuses (DECLINE)."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-mugging
+        note: "GIVE MONEY и DECLINE"
+
+  - id: crime-burglary-dark-blue
+    statement:
+      ru: "Влезть можно только в дома, которые на карте закрашены темнее (у них есть вход), в бледные не попасть; Focus у дома подсвечивает дверь, через которую можно войти."
+      en: "Only houses shaded darker on the map (the ones with a way in) can be broken into, pale ones have no way in; Focus outside highlights the door you can use."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: pcgames-enterable-buildings
+        note: "Тёмные здания, среди них дома, можно ограбить; дверь в Focus. Оттенок источники зовут то синим, то серым, поэтому в факте темнее и бледнее, как в map-enterable-buildings-shade"
+      - source: bloxodes-burglary
+        note: "Тёмно-синие, Focus"
+      - source: criticalhits-burglary
+        note: "Тёмно-синие, дверь в Focus"
+      - source: gamerant-enterable-buildings
+        note: "Бледные здания закрыты"
+      - source: timesaver-house-robbery
+        note: "Светлые заперты, Focus с улицы"
+
+  - id: crime-burglary-anytime
+    statement:
+      ru: "Грабить дома можно с главы 1, как только открывается свободная игра."
+      en: "House burglaries are open from Chapter 1, as soon as free roam opens."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-14
+    sources:
+      - source: bloxodes-burglary
+        note: "С главы 1"
+      - source: criticalhits-burglary
+        note: "Без условий, любое время"
+      - source: keengamer-gun-nut
+        note: "Дом в главе 1, сразу со свободной игрой"
+      - source: timesaver-house-robbery
+        note: "С главы 1"
+
+  - id: crime-burglary-entry
+    statement:
+      ru: "Запертую дверь дома либо выбивают (Break Open), это шумно и включает сигнализацию, либо вскрывают Snap Gun, тихо."
+      en: "A locked house door is either forced (Break Open), which is loud and trips any alarm, or picked with the Snap Gun, quietly."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: insidergaming-snap-gun
+        note: "Snap Gun тихо, силовое вскрытие двери с сигнализацией её включает"
+      - source: bloxodes-burglary
+        note: "Break Open шумно"
+      - source: criticalhits-burglary
+        note: "Два способа"
+      - source: altchar-snap-gun
+        note: "Break Open включает тревогу"
+
+  - id: crime-burglary-loot
+    statement:
+      ru: "В домах лежат наличные, оружие и патроны, бывают сейфы, а в некоторых домах спрятаны коллекционные карточки."
+      en: "Homes hold cash, guns and ammo, sometimes a safe, and some hide collectible cards."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-14
+    sources:
+      - source: bloxodes-burglary
+        note: "Список добычи"
+      - source: criticalhits-burglary
+        note: "Список добычи, карточки"
+      - source: keengamer-gun-nut
+        note: "Оружие, патроны, сейф с наличными в доме"
+      - source: keengamer-cards
+        note: "Часть карточек в жилых домах и сейфах"
+      - source: timesaver-house-robbery
+        note: "Полный список добычи"
+
+  - id: crime-burglary-wanted
+    statement:
+      ru: "Взлом дома может дать розыск: жилец или сигнализация вызывают полицию, и она подъезжает, пока герой собирает добычу, так что задерживаться внутри не стоит."
+      en: "A burglary can bring a wanted level: a resident or an alarm calls the police, who close in while you loot, so do not linger inside."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-gun-nut
+        note: "Розыск, если задержаться"
+      - source: bloxodes-burglary
+        note: "Свидетель или сигнализация"
+      - source: criticalhits-burglary
+        note: "Заметили, значит розыск"
+
+  - id: crime-burglary-residents
+    statement:
+      ru: "В доме может оказаться хозяин."
+      en: "A resident may be at home."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: bloxodes-burglary
+        note: "Жильцы с оружием"
+      - source: criticalhits-burglary
+        note: "Бывают вооружены"
+      - source: keengamer-skip-time
+        note: "Ночью хозяева дома, взлом их поднимает"
+
+  - id: crime-gun-nut-house
+    statement:
+      ru: "В доме на юго-востоке Key Lento уже в главе 1 лежит бесплатная снайперская винтовка Gun Nut SMS-01, но хозяин дома вооружён и нападает."
+      en: "A house in southeast Key Lento holds a free Gun Nut SMS-01 sniper rifle from Chapter 1, but its owner is armed and attacks."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-gun-nut
+        note: "Юго-восток Key Lento, хозяин"
+      - source: bloxodes-burglary
+        note: "Gun Nut House в Keys"
+      - source: criticalhits-burglary
+        note: "SMS-01 в главе 1"
+
+  - id: crime-snap-gun-minigame
+    statement:
+      ru: "Snap Gun у двери: треугольник, Use Snap Gun, левым стиком найти нужную точку и часто жать R2, пока замок не откроется."
+      en: "Snap Gun at a door: Triangle, Use Snap Gun, find the sweet spot with the left stick and tap R2 quickly until the lock opens."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: altchar-snap-gun
+        note: "Левый стик и R2"
+      - source: insidergaming-snap-gun
+        note: "Треугольник, левый стик, частые нажатия R2 до щелчка замка"
+
+  - id: crime-snap-gun-limits
+    statement:
+      ru: "Snap Gun глушит только сигнализацию двери, которую вскрывает: свидетели всё равно могут вызвать полицию, а камеры он не отключает."
+      en: "The Snap Gun silences only the alarm on the door it opens: witnesses can still call the police, and it does not switch off cameras."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-14
+    sources:
+      - source: altchar-snap-gun
+        note: "Ограничения Snap Gun"
+      - source: screenrant-snap-gun
+        note: "Только сигнализация двери, свидетели и камеры"
+

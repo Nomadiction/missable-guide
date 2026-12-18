@@ -1,0 +1,218 @@
+# Источники темы "Розыск и полиция". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: keengamer-port-gellhorn-robberies
+  name: "KeenGamer, Port Gellhorn Robberies"
+  url: https://www.keengamer.com/articles/guides/gta-6-port-gellhorn-robberies-all-locations-and-safe-codes/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-wanted-system
+  name: "Red Bull, Wanted System Explained"
+  url: https://www.redbull.com/gb-en/fahndungssystem-erklaert-gta-6
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-wanted-heat
+  name: "Red Bull, Wanted and Heat Levels"
+  url: https://www.redbull.com/us-en/gta-6-wanted-heat-levels
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-six-stars
+  name: "GamesRadar+, How to Get a Six-Star Wanted Level"
+  url: https://www.gamesradar.com/games/grand-theft-auto/how-to-get-a-six-star-wanted-level-gta-6/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pcgamer-bank-cash
+  name: "PC Gamer, Bank and Cash"
+  url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/
+  tier: B
+  kind: editorial
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamespot-arrested
+  name: "GameSpot, What Happens If You Get Arrested"
+  url: https://www.gamespot.com/articles/what-happens-if-you-get-arrested-in-gta-6/
+  tier: B
+  kind: editorial
+  origin: gamespot
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-die-or-surrender
+  name: "Game Rant, Die or Surrender: Wasted and Busted"
+  url: https://gamerant.com/gta-6-should-you-die-surrender-wasted-busted-difference/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-wanted-colors
+  name: "Game Rant, Wanted Level Colors"
+  url: https://gamerant.com/gta-6-wanted-levels-colors/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-escape-cops
+  name: "Screen Rant, Escape Cops and Clear Heat"
+  url: https://screenrant.com/gta-6-escape-cops-clear-heat-wanted-system/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-impound-fix
+  name: "Screen Rant, Impound Glitch Fix"
+  url: https://screenrant.com/gta-6-update-impound-glitch-fix/
+  tier: B
+  kind: editorial
+  origin: rockstar-patch-notes
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-lose-cops
+  name: "GTA BOOM, How to Lose the Cops"
+  url: https://gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-die-arrested
+  name: "games.gg, What Happens When You Die or Get Arrested"
+  url: https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-die-or-get-arrested-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-arrested
+  name: "AllThings.How, What Happens When You Get Arrested in GTA 6"
+  url: https://allthings.how/?p=363244
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-surrender
+  name: "AllThings.How, How to Surrender to the Police in GTA 6"
+  url: https://allthings.how/?p=367555
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-wanted-heat
+  name: "GTABase, GTA 6 Wanted Level & Heat Guide"
+  url: https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-wanted-level
+  name: "NiaDB, GTA 6 Wanted Level and Criminal Profile"
+  url: https://meowdb.com/gta6/wanted-level
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-wanted-vi
+  name: "gta.wiki, Wanted Level in GTA VI"
+  url: https://gta.wiki/w/Wanted_Level_in_GTA_VI
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-SA
+  accessed_at: 2026-12-10
+
+- id: gtawiki-criminal-profile
+  name: "gta.wiki, Criminal Profile"
+  url: https://gta.wiki/w/Criminal_Profile
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-SA
+  accessed_at: 2026-12-10
+
+- id: gfinity-heat-icons
+  name: "Gfinity, GTA 6 Heat Icons Explained"
+  url: https://www.gfinityesports.com/article/gta-6-heat-icons-explained-what-they-mean-how-to-lose-them
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesradar-wanted-heat
+  name: "GamesRadar+, GTA 6 Wanted Levels and Heat system explained"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-die
+  name: "GTA BOOM, What Happens to Your Money, Guns and Cars When You Die in GTA 6"
+  url: https://www.gtaboom.com/gta-6-what-happens-when-you-die-fa4f
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamingpromax-arrested
+  name: "GamingProMax, What Happens When You're Arrested in GTA 6"
+  url: https://gamingpromax.com/what-happens-when-arrested-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamingpromax
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+
+- id: allthings-mask
+  name: "allthings.how, GTA 6 mask guide"
+  url: https://allthings.how/?p=363308
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-busted
+  name: "gta.wiki, Busted"
+  url: https://gta.wiki/w/Busted
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11

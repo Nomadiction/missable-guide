@@ -1,0 +1,61 @@
+# Точки слоя landmark без координат: район из проверенных утверждений, ориентир словами.
+
+- id: landmark-fleeca-field
+  title:
+    ru: "Стадион Fleeca Field"
+    en: "Fleeca Field stadium"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - rockridge-hospital
+  layer: landmark
+  region: vice-city
+  district: rockridge
+  landmark_hint:
+    ru: "Rockridge, рядом с больницей Vice City."
+    en: "Rockridge, near Vice City hospital."
+
+- id: landmark-vice-city-hospital
+  title:
+    ru: "Больница Vice City"
+    en: "Vice City hospital"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - rockridge-hospital
+  layer: landmark
+  region: vice-city
+  district: rockridge
+  landmark_hint:
+    ru: "Rockridge, рядом со стадионом Fleeca Field."
+    en: "Rockridge, near Fleeca Field stadium."
+
+- id: landmark-jack-of-hearts
+  title:
+    ru: "Клуб Jack of Hearts"
+    en: "Jack of Hearts club"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - story-jack-of-hearts
+  layer: landmark
+  region: vice-city
+  district: crosstown
+  landmark_hint:
+    ru: "Северная часть Crosstown."
+    en: "The north side of Crosstown."
+
+- id: landmark-sinfrontera-bank
+  title:
+    ru: "Sinfrontera National Bank"
+    en: "Sinfrontera National Bank"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - story-ch3-bank-tequesta
+  layer: landmark
+  region: vice-city
+  district: tequesta
+  landmark_hint:
+    ru: "Tequesta, банк из The Cartel Heist."
+    en: "Tequesta, the bank of The Cartel Heist."

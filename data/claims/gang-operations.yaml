@@ -1,0 +1,584 @@
+id: gang-operations
+title:
+  ru: "Банды, налёты и необязательные задания"
+  en: "Gangs, raids and optional tasks"
+spoiler: 1
+chapter_min: 2
+group: money
+order: 40
+
+claims:
+  - id: gang-ops-per-gang
+    statement:
+      ru: "Точки банд поделены между девятью группами: Kingfishers 3, Kolt & Associates 5, M7 2, La Polilla Negra 2, Final Chapter 4, San4San 5, PTT Youngin$ 2 (плюс одна из Ultimate Edition), Guardia Brothers 3 и 13 точек без отдельной банды."
+      en: "Gang operations are split among nine groups: Kingfishers 3, Kolt & Associates 5, M7 2, La Polilla Negra 2, Final Chapter 4, San4San 5, PTT Youngin$ 2 (plus one Ultimate Edition site), Guardia Brothers 3 and 13 sites with no named gang."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-illegal-ops
+        note: "Девять групп, счёт по каждой"
+      - source: keengamer-illegal-ops
+        note: "Тот же счёт"
+      - source: insidergaming-illegal-ops
+        note: "Тот же счёт, PTT 3"
+      - source: gamerant-illegal-ops
+        note: "Тот же счёт, 13 общих"
+
+  - id: gang-ops-what
+    statement:
+      ru: "Точка банды это охраняемая база в открытом мире: внутри один или два сейфа с деньгами, наркотики и ключевые ценности (особое оружие, часы, машины), а наркотики потом продаются скупщику."
+      en: "A gang operation is a guarded open-world site with one or two cash safes, narcotics and key valuables (variant weapons, watches, vehicles), and the narcotics are sold to a fence afterwards."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insidergaming-illegal-ops
+        note: "База, деньги, оружие, машины"
+      - source: gamerant-illegal-ops
+        note: "Один-два сейфа, часы"
+      - source: powerpyx-illegal-ops
+        note: "Сейф, оружие, наркотики"
+      - source: keengamer-illegal-ops
+        note: "Сейф, наркотики, ценности"
+
+  - id: gang-ops-discovery
+    statement:
+      ru: "Точка банды не видна на карте, пока не заедешь в её район; потом она отмечается жёлтым значком Robbery Opportunity, а название появляется вблизи."
+      en: "An operation is hidden until you enter its area; then it gets a yellow Robbery Opportunity icon, and its name appears up close."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-illegal-ops
+        note: "Жёлтый значок, Robbery Opportunity"
+      - source: keengamer-illegal-ops
+        note: "Появляется при входе в район"
+      - source: finalboss-gang-ops
+        note: "Имя вблизи"
+
+  - id: gang-ops-19-story-marked
+    statement:
+      ru: "Сюжет сам отмечает на карте 19 точек банд, остальные 20 нужно найти самому."
+      en: "The story marks 19 gang operations on the map by itself, and the other 20 have to be found by exploring."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-100-checklist
+        note: "19 отмечает сюжет"
+      - source: redbull-100-checklist
+        note: "19 отмечено, 20 искать"
+
+  - id: gang-ops-map-filter
+    statement:
+      ru: "Список точек банд открывается на карте через Robberies и Illegal Operations, а при наведении на значок видно, какие ключевые ценности там лежат."
+      en: "Operations are listed on the map under Robberies then Illegal Operations, and hovering over an icon shows which key valuables the site holds."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-illegal-ops
+        note: "Путь в меню, ценности при наведении"
+      - source: keengamer-illegal-ops
+        note: "Тот же путь"
+      - source: finalboss-gang-ops
+        note: "Путь, число ценностей"
+
+  - id: gang-ops-progress-gangs
+    statement:
+      ru: "Вкладка Progress > Gangs показывает по каждой банде, сколько её точек найдено и сколько пройдено."
+      en: "Progress > Gangs shows, for each gang, how many of its operations are found and how many are done."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-illegal-ops
+        note: "Найдено и пройдено"
+      - source: keengamer-illegal-ops
+        note: "Найдено и пройдено"
+      - source: finalboss-gang-ops
+        note: "Progress > Gangs"
+
+  - id: gang-ops-take-range
+    statement:
+      ru: "Карточка точки банды показывает оценку добычи: от $1 600 до $1 700 у бедных точек и до $27 600-46100 у самой богатой, La Cascara Hotel; оценки меняются от сохранения к сохранению."
+      en: "An operation's card shows an estimated take: about $1,600 to $1,700 at the poorest sites and up to $27,600-46,100 at the richest, La Cascara Hotel; estimates vary between saves."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insidergaming-illegal-ops
+        note: "Суммы, La Cascara, могут меняться"
+    variants:
+      - statement:
+          ru: "Самая богатая точка, La Cascara Motel, оценена до $32 100."
+          en: "The richest site, La Cascara Motel, is estimated at up to $32,100."
+        sources:
+          - source: meowdb-gangs
+            note: "До $32100, разные сохранения"
+      - statement:
+          ru: "Самая богатая точка, мотель La Cascara, оценена в $21 600-47200, а самые бедные в $2 500-3500."
+          en: "The richest site, La Cascara Motel, is estimated at $21,600-47,200, and the poorest at $2,500-3,500."
+        sources:
+          - source: xboxplay-illegal-ops
+            note: "Оценки по карточкам точек"
+
+  - id: gang-ops-police-heat
+    statement:
+      ru: "Налёт на точку банды привлекает полицию меньше, чем ограбление магазина или банка."
+      en: "Raiding a gang operation draws less police attention than a store or bank robbery."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-illegal-ops
+        note: "Меньше внимания полиции"
+
+  - id: payday-take-ranges
+    statement:
+      ru: "Карточки Payday Loans обещают от $2 000 до $25 000: у большинства от $5 000 до $15 000, у Cash Flow от $2 000 до $10 000, у Little Cuba от $15 000 до $25 000."
+      en: "Payday Loans cards range from $2,000 to $25,000: most stores $5,000 to $15,000, Cash Flow $2,000 to $10,000, Little Cuba $15,000 to $25,000."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-payday
+        note: "Диапазоны, крайние точки"
+      - source: keengamer-payday
+        note: "От 2 до 25 тысяч"
+      - source: gtawiki-payday
+        note: "Те же диапазоны"
+
+  - id: payday-marked-bills
+    statement:
+      ru: "Добыча Payday Loans выдаётся мечеными купюрами, и скупщик берёт их только при глушилке из Credit Check."
+      en: "Payday Loans loot comes as marked bills, which a fence takes only once you have the jammer from Credit Check."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-payday
+        note: "Меченые, нужна глушилка"
+      - source: keengamer-payday
+        note: "Меченые, через скупщика"
+      - source: gtawiki-payday
+        note: "Только с глушилкой"
+
+  - id: robbery-map-tabs
+    statement:
+      ru: "Цели ограблений собраны на карте в разделе Robberies по вкладкам Illegal Operations, Payday Loans, Smash 'n' Grabs и Stick Ups; пройденные Payday Loans и витрины ярко-зелёные, непройденные тёмно-зелёные."
+      en: "Robbery targets sit on the map under Robberies, in Illegal Operations, Payday Loans, Smash 'n' Grabs and Stick Ups tabs; done Payday Loans and smash 'n' grab targets are bright green, the rest dark green."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-payday
+        note: "Вкладка, цвета"
+      - source: powerpyx-smash
+        note: "Вкладка, тот же цвет"
+      - source: gtawiki-payday
+        note: "Ярко-зелёный пройден"
+      - source: meowdb-stickups
+        note: "Вкладка Stick Ups"
+
+  - id: yasmani-payday-job
+    statement:
+      ru: "Payday Loans Jobs у Ясмани это необязательная миссия главы 3 в Little Cuba после Jewelry Jobs и Credit Check: наводка стоит $1 000, нужно ограбить две отмеченные Payday Loans, потом открываются наводки на инкассаторов."
+      en: "Yasmani's Payday Loans Jobs is a Chapter 3 optional mission in Little Cuba after the Jewelry Jobs and Credit Check: the tip costs $1,000, you rob two marked Payday Loans stores, and it leads to the security van tips."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-yasmani-payday
+        note: "$1000, две точки"
+      - source: keengamer-payday
+        note: "$1000, потом инкассаторы"
+      - source: gtawiki-payday
+        note: "Две точки, инкассаторы"
+
+  - id: smash-split
+    statement:
+      ru: "Витрин для smash 'n' grab 35: 15 ломбардов и 20 ювелирных, для 100% нужно 34."
+      en: "There are 35 smash 'n' grab targets, 15 pawn shops and 20 jewelry stores, and 100% needs 34."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-smash
+        note: "35, 15 и 20"
+      - source: keengamer-jewelry-stores
+        note: "20 ювелирных"
+      - source: redbull-100-checklist
+        note: "34 из 35"
+
+  - id: smash-safe-required
+    statement:
+      ru: "Витрина засчитывается, когда обчищен и сейф в подсобке: одних разбитых витрин может не хватить."
+      en: "A smash 'n' grab counts once the back-room safe is looted too: smashing only the cases may not count."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-smash
+        note: "Сейф, иначе может не засчитать"
+      - source: redbull-100-checklist
+        note: "Как в банке, сейф"
+
+  - id: smash-take-jewelry
+    statement:
+      ru: "Ювелирные магазины по карточке дают от $1 000 до $25 000."
+      en: "Jewelry store cards range from $1,000 to $25,000."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-smash
+        note: "От 1 до 25 тысяч"
+      - source: keengamer-jewelry-stores
+        note: "От 1 до 25 тысяч"
+
+  - id: smash-take-pawn
+    statement:
+      ru: "Ломбарды по карточке дают от $1 000 до $12 000."
+      en: "Pawn shop cards range from $1,000 to $12,000."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-smash
+        note: "До 12 тысяч"
+      - source: allthings-smash
+        note: "Ломбарды от $1000 до $12000"
+
+  - id: stickup-take
+    statement:
+      ru: "Карточки магазинов для stick-up обещают от $50 до $500 у самых бедных и от $1 000 до $3 000 у самых богатых."
+      en: "Stick-up store cards range from $50 to $500 at the low end to $1,000 to $3,000 at the top."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-stickups
+        note: "От 50 до 3000"
+    variants:
+      - statement:
+          ru: "Нижняя полоса добычи на карточках stick-up $100-1000, верхняя $1 000-3000."
+          en: "Stick-up cards range from $100-1,000 at the low end to $1,000-3,000 at the top."
+        sources:
+          - source: allthings-stickups
+            note: "От $100-1000 до $1000-3000"
+          - source: rankedboost-robberies
+            note: "Винные магазины $100-3000"
+
+  - id: yasmani-atm-one-day
+    statement:
+      ru: "ATM Jobs у Ясмани (глава 3, после Jewelry Jobs и Credit Check) отмечают три банкомата, и они полные только один игровой день."
+      en: "Yasmani's ATM Jobs (Chapter 3, after the Jewelry Jobs and Credit Check) mark three ATMs that stay full for one in-game day only."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-yasmani-atm
+        note: "Три банкомата, один день"
+      - source: keengamer-atm
+        note: "Три на игровой день"
+
+  - id: yasmani-atm-payout
+    statement:
+      ru: "Три банкомата Ясмани дают вместе около $30 000 до $40 000, примерно от $10 000 до $13 000 за каждый."
+      en: "Yasmani's three ATMs pay about $30,000 to $40,000 together, roughly $10,000 to $13,000 each."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-yasmani-atm
+        note: "30-40 тысяч за три"
+      - source: keengamer-atm
+        note: "10-13 тысяч за банкомат"
+
+  - id: atm-street-payout
+    statement:
+      ru: "Обычный уличный банкомат даёт около $6 000 до $10 000 и сразу повторно не грабится."
+      en: "A regular street ATM gives about $6,000 to $10,000 and cannot be robbed again right away."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-atm
+        note: "Суммы, не сразу"
+
+  - id: kitty-labs-activity
+    statement:
+      ru: "Подработка Take Out Kitty Litter открывается миссией главы 3 Here, Kitty Kitty за Джейсона: лаборатории подсказывают Тайрон и Дук или их находишь по фиолетовым зонам поиска, и за каждую уничтоженную Тайрон платит $2 000 или $2 500 через BuckMe."
+      en: "The Take Out Kitty Litter job opens with the Chapter 3 mission Here, Kitty Kitty as Jason: Tyrone and Dook point out labs or you find them through purple search areas, and Tyrone pays $2,000 or $2,500 via BuckMe per destroyed lab."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-kitty-labs
+        note: "Зоны, 2000 или 2500, BuckMe"
+      - source: finalboss-kitty-labs
+        note: "Джейсон, 2000-2500"
+      - source: vgc-kitty-labs
+        note: "Открывает Here, Kitty Kitty"
+
+  - id: kitty-labs-count
+    statement:
+      ru: "Лабораторий Kitty Litter на карте 20."
+      en: "There are 20 Kitty Litter labs on the map."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-kitty-labs
+        note: "20 на карте"
+      - source: finalboss-kitty-labs
+        note: "20, или 19 плюс финал"
+      - source: shacknews-kitty-labs
+        note: "20"
+      - source: keengamer-litter-labs
+        note: "Перечислены 20 лабораторий"
+    variants:
+      - statement:
+          ru: "Лабораторий Kitty Litter 14."
+          en: "There are 14 Kitty Litter labs."
+        sources:
+          - source: powerpyx-kitty-labs
+            note: "14 точек"
+
+  - id: kitty-labs-finale-15
+    statement:
+      ru: "После 15 уничтоженных лабораторий звонит Тайрон, и открывается Spin On This."
+      en: "After 15 destroyed labs Tyrone calls and Spin On This opens."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-kitty-labs
+        note: "15 открывают этап"
+      - source: finalboss-kitty-labs
+        note: "15 плюс улики, звонок"
+
+  - id: optional-tasks-icons
+    statement:
+      ru: "Необязательные задания на карте это чёрные значки с розовыми буквами (необязательные миссии, у сюжетных цвета наоборот) и фиолетовые значки (мелкие подработки и задания персонажей)."
+      en: "Optional tasks are the black map icons with pink letters (optional missions, the reverse of story missions) and the purple icons (smaller jobs and character tasks)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-100-checklist
+        note: "Чёрные с розовым, фиолетовые"
+      - source: keengamer-side-missions
+        note: "Та же схема цветов"
+      - source: redbull-100-checklist
+        note: "Фиолетовые считаются"
+
+  - id: optional-tasks-pool
+    statement:
+      ru: "Необязательных заданий в игре заметно больше 100, так что часть можно пропустить; PowerPyx оценивает их число в 200-300."
+      en: "The game has well over 100 optional tasks, so some can be skipped; PowerPyx estimates 200 to 300."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-100-checklist
+        note: "Заметно больше 100"
+      - source: powerpyx-100-checklist
+        note: "Примерно 200-300"
+
+  - id: optional-tasks-meditations
+    statement:
+      ru: "Медитации засчитываются как необязательные задания."
+      en: "Meditations count as optional tasks."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-100-checklist
+        note: "Каждая медитация считается"
+      - source: redbull-100-checklist
+        note: "Медитации входят"
+
+  - id: optional-tasks-meditation-double
+    statement:
+      ru: "Медитация на одном месте за Джейсона и за Люсию засчитывается как две медитации."
+      en: "Meditating at one spot as both Jason and Lucia counts as two meditations."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-100-checklist
+        note: "+2 за двоих"
+      - source: keengamer-meditation
+        note: "Место за каждого героя"
+
+  - id: optional-tasks-deliveries
+    statement:
+      ru: "Каждая доставленная Мозесу или Рэнди машина считается отдельным необязательным заданием."
+      en: "Each vehicle delivered to Moses or Randy counts as a separate optional task."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-100-checklist
+        note: "+1 за доставку"
+
+  - id: optional-tasks-labs
+    statement:
+      ru: "Каждая уничтоженная лаборатория Тайрона засчитывается как необязательное задание."
+      en: "Each destroyed Tyrone lab counts as an optional task."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-100-checklist
+        note: "Каждая лаборатория считается"
+    variants:
+      - statement:
+          ru: "Лаборатории Тайрона в 100% не входят."
+          en: "Tyrone's labs do not count toward 100%."
+        sources:
+          - source: finalboss-kitty-labs
+            note: "В чеклист 100% не входят"
+
+  - id: optional-tasks-expire
+    statement:
+      ru: "Часть необязательных заданий ограничена по времени и может пропасть, но на 100% это не влияет: других заданий хватает с запасом."
+      en: "Some optional tasks are time-limited and can be lost, but this does not affect 100%: there are plenty of others."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-100-checklist
+        note: "Задания могут истечь"
+      - source: powerpyx-100-checklist
+        note: "Пропадают, их заменяют другие"
+      - source: keengamer-side-missions
+        note: "Песочные часы, делать сразу"
+
+  - id: optional-tasks-start
+    statement:
+      ru: "Необязательные миссии запускаются звонками знакомых, отметками на карте, знакомством по сюжету и находками в мире."
+      en: "Optional missions start through calls from people you have met, map markers, introductions in the story and finds in the world."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-side-missions
+        note: "Звонки, флаеры, отметки, находки"
+      - source: powerpyx-sf-list
+        note: "Звонки, иконки, скрытые старты"
+
+  - id: progress-cards-list
+    statement:
+      ru: "В меню Progress 12 карточек: Stats, Vehicles, Weapons, Animals, Equipment, Collections, Activities, Contacts, Gangs, Robberies, Challenges, Story Recap."
+      en: "The Progress menu has 12 cards: Stats, Vehicles, Weapons, Animals, Equipment, Collections, Activities, Contacts, Gangs, Robberies, Challenges, Story Recap."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-progress-cards
+        note: "12 карточек по порядку"

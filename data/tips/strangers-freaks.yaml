@@ -1,0 +1,33 @@
+- id: tip-sf-shirley-before-tourist-trap
+  topic: strangers-freaks
+  priority: 1
+  advice:
+    ru: "Выполните обе просьбы Ширли до Tourist Trap: ром навсегда поднимает Focus, а потом их не вернуть."
+    en: "Do both of Shirley's requests before Tourist Trap: they never come back."
+  based_on: [sf-shirley]
+
+- id: tip-sf-answer-timed-calls
+  topic: strangers-freaks
+  spoiler: 2
+  chapter_min: 4
+  priority: 1
+  advice:
+    ru: "Отвечайте на звонок Шейны после Lawyer Up и знакомьтесь с Эдди Акостой на Pool Day сразу: оба задания пропадают навсегда."
+    en: "Take Shayna's call after Lawyer Up and meet Eddie Acosta during Pool Day right away: both jobs disappear for good."
+  based_on: [sf-shayna, sf-eddie-acosta]
+
+- id: tip-sf-dacitycoin
+  topic: strangers-freaks
+  priority: 2
+  advice:
+    ru: "В задании Papa Audacity продайте DacityCoin на вершине трамплина: после прыжка монета ничего не стоит."
+    en: "In Papa Audacity's job, sell your DacityCoin at the top of the ramp: after the jump it is worthless."
+  based_on: [sf-dacitycoin]
+
+- id: tip-sf-kirk-best-deal
+  topic: strangers-freaks
+  priority: 2
+  advice:
+    ru: "В финале Кирка сначала договоритесь с ним, потом усыпите Mr. Mangrove: так выходит $10 000, а винтовка достаётся при любом выборе."
+    en: "In Kirk's finale, deal with him first, then sedate Mr. Mangrove: that pays $10,000, and the rifle comes with any choice."
+  based_on: [sf-kirk-rewards]

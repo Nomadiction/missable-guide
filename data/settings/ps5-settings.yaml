@@ -1,0 +1,117 @@
+# Настройки игры. Факты за записями лежат в data/claims/ps5-controls-settings.yaml.
+
+- id: set-control-scheme
+  spoiler: 0
+  chapter_min: 0
+  claims: [control-schemes-three, controls-classic-on-foot]
+  path: ["Settings", "Control Scheme"]
+  default: "Default"
+  recommended: "Classic"
+  reason: {ru: "Бег возвращается на cross, как в прошлых GTA.", en: "Run moves back to cross, as in earlier GTA games."}
+  audience: classic_gta_player
+
+- id: set-movement-speed
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-movement-speed-default-walk]
+  path: ["Settings", "Gameplay", "Movement", "Movement Speed"]
+  default: "Walk"
+  recommended: "Jog"
+  reason: {ru: "Полный наклон стика двигает героя бодро без кнопки бега, лёгкий наклон по-прежнему даёт шаг.", en: "A full stick push moves briskly without the run button, a light tilt still walks."}
+  audience: all
+
+- id: set-nitrous
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-nitrous-default-hold]
+  path: ["Settings", "Gameplay", "Accessibility", "Nitrous"]
+  default: "Hold"
+  recommended: "Press"
+  reason: {ru: "Не нужно держать L3, пока рулишь.", en: "No need to hold L3 while steering."}
+  audience: all
+
+- id: set-aim-response-curve
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-aim-curve-default-standard]
+  path: ["Settings", "Controller", "Aim & Look Sensitivity", "Aim Response Curve"]
+  default: "Standard"
+  recommended: "Linear"
+  reason: {ru: "Прицел откликается ровно и предсказуемо, как в привычных шутерах.", en: "Aim responds evenly and predictably, as in familiar shooters."}
+  audience: all
+
+- id: set-aircraft-inverted
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-aircraft-inverted-default-on]
+  path: ["Settings", "Controller", "Inverted Controls", "Aircraft Movement"]
+  default: true
+  recommended: false
+  reason: {ru: "Без инверсии стик вверх поднимает нос, как в большинстве игр.", en: "Without inversion, stick up raises the nose, as in most games."}
+  audience: newcomer
+
+- id: set-motion-blur
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-motion-blur-path, setting-motion-blur-default-10]
+  path: ["Settings", "Display", "Visual Effects", "Motion Blur Strength"]
+  default: 10
+  recommended: 0
+  reason: {ru: "Картинка становится чётче, хотя размытие сглаживает 30 кадров в секунду.", en: "The picture gets sharper, though blur smooths the 30 FPS."}
+  audience: all
+
+- id: set-look-sensitivity
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-sensitivity-default-7]
+  path: ["Settings", "Controller", "Aim & Look Sensitivity", "Look Sensitivity"]
+  default: 7
+  audience: all
+
+- id: set-aim-sensitivity
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-sensitivity-default-7]
+  path: ["Settings", "Controller", "Aim & Look Sensitivity", "Aim Sensitivity"]
+  default: 7
+  audience: all
+
+- id: set-deadzone
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-deadzone-default]
+  path: ["Settings", "Controller", "DualSense Wireless Controller Features", "Deadzone"]
+  default: 4
+  audience: all
+
+- id: set-targeting
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-targeting-default-partial]
+  path: ["Settings", "Gameplay", "Combat", "Targeting"]
+  default: "Partial"
+  audience: all
+
+- id: set-touchpad
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-touchpad-default-map]
+  path: ["Settings", "Controller", "DualSense Wireless Controller Features", "Touch Pad Button"]
+  default: "Map"
+  audience: all
+
+- id: set-vibration
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-vibration-default-10]
+  path: ["Settings", "Controller", "DualSense Wireless Controller Features", "Vibration & Haptics Strength"]
+  default: 10
+  audience: all
+
+- id: set-adaptive-speed-limiter
+  spoiler: 0
+  chapter_min: 0
+  claims: [setting-adaptive-speed-limiter-default-on]
+  path: ["Settings", "Controller", "DualSense Wireless Controller Features", "Adaptive Speed Limiter"]
+  default: true
+  audience: all

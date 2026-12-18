@@ -1,0 +1,246 @@
+# Машины, о которых в данных есть конкретный факт: место, цена регистрации, глава, издание.
+
+- id: pegassi-toros
+  title:
+    ru: Pegassi Toros
+    en: Pegassi Toros
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - story-toros-place
+  - vehicles-toros-bonus
+  - story-toros-after-move
+  manufacturer: Pegassi
+  model: Toros
+  type: car
+  unique: false
+  registrable: true
+- id: thrax-andrew-node
+  title:
+    ru: Truffade Thrax (Andrew Node's)
+    en: Truffade Thrax (Andrew Node's)
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - vehicles-thrax-fastest
+  manufacturer: Truffade
+  model: Thrax
+  type: car
+  unique: false
+  registrable: true
+  registration_price: 70000
+- id: penumbra-ff
+  title:
+    ru: Maibatsu '97 Penumbra FF
+    en: Maibatsu '97 Penumbra FF
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - vehicles-penumbra-ff
+  manufacturer: Maibatsu
+  model: Penumbra FF
+  type: car
+  unique: false
+  registrable: true
+  registration_price: 6750
+- id: firebug-dominator
+  title:
+    ru: Vapid Firebug Dominator
+    en: Vapid Firebug Dominator
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - vehicles-firebug-dominator
+  manufacturer: Vapid
+  model: Firebug Dominator
+  type: car
+  unique: false
+  registrable: true
+- id: caracara-4x4
+  title:
+    ru: Vapid Caracara 4x4
+    en: Vapid Caracara 4x4
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - vehicles-caracara
+  manufacturer: Vapid
+  model: Caracara 4x4
+  type: car
+  unique: true
+  registrable: true
+- id: kamacho-gunrunner
+  title:
+    ru: Canis Kamacho Gunrunner
+    en: Canis Kamacho Gunrunner
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - vehicles-kamacho-gunrunner
+  manufacturer: Canis
+  model: Kamacho Gunrunner
+  type: car
+  unique: false
+  registrable: true
+- id: jason-ganado
+  title:
+    ru: Vapid '70 Ganado Джейсона
+    en: Jason's Vapid '70 Ganado
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - story-ganado-return
+  - story-ganado-tuning
+  manufacturer: Vapid
+  model: Ganado
+  type: car
+  unique: true
+  registrable: true
+- id: jason-tulip
+  title:
+    ru: Declasse '72 Tulip Джейсона
+    en: Jason's Declasse '72 Tulip
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - story-tulip
+  manufacturer: Declasse
+  model: Tulip
+  type: car
+  unique: true
+  registrable: true
+  registration_price: 0
+  available_from: chapter-2
+- id: vanessa-growler
+  title:
+    ru: Розовый Pfister Growler Ванессы
+    en: Vanessa's pink Pfister Growler
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - story-growler-garage
+  - story-ch3-cheetah
+  - story-growler-registration
+  manufacturer: Pfister
+  model: Growler
+  type: car
+  unique: true
+  registrable: true
+  available_from: chapter-3
+- id: cheetah-1010
+  title:
+    ru: Cheetah '95 от 1010
+    en: 1010 custom '95 Cheetah
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - story-cheetah-murals
+  - story-cheetah-register
+  model: Cheetah
+  type: car
+  unique: true
+  registrable: true
+  available_from: chapter-3
+- id: raul-tempesta
+  title:
+    ru: Pegassi Tempesta Рауля
+    en: Raul's Pegassi Tempesta
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - story-tempesta
+  - story-tempesta-registration
+  manufacturer: Pegassi
+  model: Tempesta
+  type: car
+  unique: true
+  registrable: true
+  registration_price: 11600
+  available_from: chapter-4
+- id: moses-sultan
+  title:
+    ru: Emperor Sultan от Мозеса
+    en: Moses' Emperor Sultan
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - story-moses-sultan
+  manufacturer: Emperor
+  model: Sultan
+  type: car
+  unique: true
+  registrable: true
+- id: wyman-dominator-buggy
+  title:
+    ru: Dominator Buggy '67 Уаймана
+    en: Wyman's '67 Dominator Buggy
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - story-dominator-buggy
+  - story-dominator-ultimate
+  model: Dominator Buggy
+  type: car
+  unique: true
+  registrable: true
+  edition: ultimate
+  available_from: chapter-2
+- id: dinka-enduro
+  title:
+    ru: Dinka Enduro
+    en: Dinka Enduro
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - story-enduro-lost
+  - vehicles-motorbikes-register
+  manufacturer: Dinka
+  model: Enduro
+  type: motorcycle
+  unique: false
+  registrable: true
+  edition: ultimate
+  available_from: chapter-1
+  available_until: chapter-1
+- id: giorgio-maverick
+  title:
+    ru: Buckingham Maverick Джорджо
+    en: Giorgio's Buckingham Maverick
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - story-maverick-pegassi
+  - vehicles-aircraft-not-owned
+  manufacturer: Buckingham
+  model: Maverick
+  type: helicopter
+  unique: true
+  registrable: false
+  available_from: chapter-5
+- id: southwind-dodo
+  title:
+    ru: Mammoth Dodo у Sherwin Boatworks
+    en: Mammoth Dodo at Sherwin Boatworks
+  spoiler: 1
+  chapter_min: 1
+  claims: &id001
+  - vehicles-flying-from-ch1
+  - vehicles-aircraft-not-owned
+  manufacturer: Mammoth
+  model: Dodo
+  type: plane
+  unique: false
+  registrable: false
+  available_from: chapter-1
+- id: southwind-maverick
+  title:
+    ru: Maverick у Sherwin Boatworks
+    en: Maverick at Sherwin Boatworks
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  model: Maverick
+  type: helicopter
+  unique: false
+  registrable: false
+  available_from: chapter-1

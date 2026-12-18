@@ -1,0 +1,322 @@
+# Источники перепроверки неподтверждённых фактов и замены страницы PowerPyx о Buck Me от 2026-12-13.
+# Страницы PowerPyx и VGC о Buck Me датированы 2026-11-18, днём до выхода игры, поэтому их заменили страницы
+# после выхода.
+
+- id: beebom-buck-me-mission
+  name: "Beebom, GTA 6 Buck Me Mission Guide"
+  url: https://beebom.com/gta-6-buck-me-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: beebom-atm-locations
+  name: "Beebom, How to Find ATM Locations in GTA 6"
+  url: https://beebom.com/gta-6-atm-locations/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gtawiki-buckme
+  name: "gta.wiki, BuckMe"
+  url: https://gta.wiki/wiki/BuckMe
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gtawiki-buck-me-mission
+  name: "gta.wiki, Buck Me (mission)"
+  url: https://gta.wiki/wiki/Buck_Me
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: theclick-atm
+  name: "The Click, GTA 6 ATM locations"
+  url: https://www.theclick.gg/?p=134814
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: pcgames-enterable-buildings
+  name: "PC Games, GTA 6: Many players overlook this simple map trick"
+  url: https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Map-trick-enterable-buildings-1561575/
+  tier: B
+  kind: editorial
+  origin: pcgames
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: timesaver-house-robbery
+  name: "timesaver, GTA 6 house robbery"
+  url: https://timesaver.gg/blog/gta-6-house-robbery
+  tier: D
+  kind: guide
+  origin: timesaver
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: ofzen-increase-stats
+  name: "Of Zen and Computing, How to increase stats in GTA 6"
+  url: https://www.ofzenandcomputing.com/how-to-increase-stats-in-gta-6-health-stamina-and-focus/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+# Перепроверка спорных фактов той же ночью: страницы gta.wiki и редакций, вышедшие или правленые после выхода игры.
+
+- id: gtawiki-ambrosia
+  name: "gta.wiki, Ambrosia"
+  url: https://gta.wiki/w/Ambrosia
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gtawiki-hamlet
+  name: "gta.wiki, Hamlet"
+  url: https://gta.wiki/w/Hamlet
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: keengamer-jason-car
+  name: "KeenGamer, How to Get Jason's Car Back in GTA 6"
+  url: https://www.keengamer.com/articles/guides/how-to-get-jasons-car-back-in-gta-6-after-chapter-1-vapid-70-ganado/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: ppe-shayna
+  name: "PPE.pl, GTA 6 darmowe połączenie od Shayny"
+  url: https://www.ppe.pl/poradniki/432031/gta-6-darmowe-polaczenie-dzwoni-odbierz-shayne-powrot-do-wiezienia-raph-zastrzelic-czy-nie.html
+  tier: B
+  kind: guide
+  origin: ppe
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: svg-no-paws
+  name: "SVG, GTA 6 Furry DW-9 Location Explained"
+  url: https://www.svg.com/2333099/gta-6-furries-furry-dw-9-location-explained/
+  tier: B
+  kind: guide
+  origin: static-media
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+# Новые факты тем "Где идёт сюжет", "Чит-коды" и "Карта и навигация" от 2026-12-13.
+
+- id: gtawiki-sinfrontera-bank
+  name: "gta.wiki, Sinfrontera National Bank"
+  url: https://gta.wiki/w/Sinfrontera_National_Bank
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gtawiki-ocean-beach-mission
+  name: "gta.wiki, Ocean Beach (mission)"
+  url: https://gta.wiki/w/Ocean_Beach_(mission)
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: keengamer-fast-travel
+  name: "KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe"
+  url: https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: beebom-minimap-compass
+  name: "Beebom, GTA 6 Minimap and Compass Navigation Guide"
+  url: https://beebom.com/gta-6-minimap-and-compass-navigation-experience-guide/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: insidergaming-cheats-list
+  name: "Insider Gaming, All GTA 6 Cheats"
+  url: https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: insidergaming-early-money
+  name: "Insider Gaming, GTA 6 Early Game Locations to Make Money"
+  url: https://insider-gaming.com/gta-6-early-game-locations-make-money/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gamerant-helicopter-location
+  name: "Game Rant, GTA 6 Helicopter Location"
+  url: https://gamerant.com/gta-6-helicopter-location/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: pushsquare-gtaplus
+  name: "Push Square, GTA 6 GTA+ Benefits and How to Get Them"
+  url: https://www.pushsquare.com/guides/gta-6-gtaplus-benefits-and-how-to-get-them
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gamerant-gtaplus-story
+  name: "Game Rant, GTA 6 GTA+ Story Mode Benefits"
+  url: https://gamerant.com/gta-6-gta-plus-story-mode-benefits/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: keengamer-company-cars
+  name: "KeenGamer, GTA 6 Company Cars Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-company-cars-walkthrough-best-cars-to-pick-for-jason-and-lucia/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: keengamer-money-fast
+  name: "KeenGamer, GTA VI Best Ways to Make Money Fast"
+  url: https://www.keengamer.com/articles/guides/gta-vi-best-ways-to-make-money-fast/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: vgc-moses-mission
+  name: "VGC, GTA 6 Moses Mission Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-moses-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gtawiki-moses-mission
+  name: "gta.wiki, Moses (mission)"
+  url: https://gta.wiki/wiki/Moses_(mission)
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gamesgg-impounded-vehicle
+  name: "games.gg, Grand Theft Auto 6 Impounded Vehicle Mission"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-impounded-vehicle-mission/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: pushsquare-thrillbillies
+  name: "Push Square, GTA 6 Thrillbillies Walkthrough"
+  url: https://www.pushsquare.com/guides/gta-6-check-out-the-mud-club-billy-thrillbillies-walkthrough
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gtaboom-thrillbillies
+  name: "GTABoom, GTA 6 Thrillbillies Walkthrough"
+  url: https://www.gtaboom.com/gta-6-thrillbillies-walkthrough-billy-1acc
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gamesgg-thrillbillies
+  name: "games.gg, Thrillbillies Mud Club Race Guide"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: vgc-twist-wrist
+  name: "VGC, GTA 6 Twist Wrist, Smash, Grab Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gtaboom-twist-wrist
+  name: "GTABoom, GTA 6 Twist Wrist, Smash, Grab Walkthrough"
+  url: https://www.gtaboom.com/gta-6-twist-wrist-smash-grab-walkthrough-billy-716d
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gamesfuze-slam-dunk
+  name: "GamesFuze, Slam Dunk"
+  url: https://gamesfuze.com/gta-6-wiki/missions/slam-dunk/
+  tier: D
+  kind: guide
+  origin: gamesfuze
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: allthings-atm-buckme
+  name: "AllThings.How, GTA 6 ATM Withdrawals and BuckMe Transactions"
+  url: https://allthings.how/?p=367557
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: rankedboost-comshot
+  name: "RankedBoost, Unpacked Comshot 12"
+  url: https://rankedboost.com/gta/weapon/unpacked-comshot-12/
+  tier: D
+  kind: guide
+  origin: rankedboost
+  licence: all rights reserved
+  accessed_at: 2026-12-13

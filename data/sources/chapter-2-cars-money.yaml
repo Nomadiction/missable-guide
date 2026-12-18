@@ -1,0 +1,187 @@
+# Источники темы "Глава 2: машины и деньги". Уровни A..E описаны в docs/research/01-source-inventory.md.
+# Поле origin ставится, когда несколько страниц принадлежат одному сайту или пересказывают один материал.
+
+- id: keengamer-register
+  name: KeenGamer, How to Register Cars
+  url: https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: keengamer-ch2-guide
+  name: KeenGamer, Chapter 2 Missables
+  url: https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: vice-garages
+  name: VICE, How Many Cars Can You Own
+  url: https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/
+  tier: B
+  kind: editorial
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: redbull-garages
+  name: Red Bull, Garages
+  url: https://www.redbull.com/us-en/gta-6-garages
+  tier: B
+  kind: editorial
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: outputlag-register
+  name: Output Lag, Keep and Register Cars
+  url: https://outputlag.com/guides/gta-6-keep-register-cars/
+  tier: D
+  kind: guide
+  origin: outputlag
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: space4games-garages
+  name: space4games, Garages and Prices
+  url: https://space4games.com/en/games-en/gta-6-buy-garage-all-garages-prices-guide/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: powerpyx-prepare
+  name: PowerPyx, Prepare for Vice City
+  url: https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gtabase-prepare
+  name: GTABase, Prepare for Vice City
+  url: https://www.gtabase.com/gta-6/missions/prepare-for-vice-city
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gtaboom-prepare
+  name: GTA BOOM, Prepare for Vice City
+  url: https://www.gtaboom.com/gta-6-prepare-for-vice-city-walkthrough-1e7b
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: vgc-checking-out
+  name: VGC, Checking Out Walkthrough
+  url: https://www.videogameschronicle.com/guide/gta-6-checking-out-walkthrough/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: metaforge-checking-out
+  name: MetaForge, Checking Out
+  url: https://metaforge.app/gta-6/gta-6-checking-out-walkthrough
+  tier: D
+  kind: guide
+  origin: metaforge
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: rarethief-ch2-money
+  name: Rare Thief, Money After Chapter 2
+  url: https://rarethief.com/do-you-lose-your-money-after-chapter-2-in-gta-vi/
+  tier: D
+  kind: guide
+  origin: rarethief
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: beatcopgame-ch2
+  name: beatcopgame, Chapter 2 Missables
+  url: https://beatcopgame.com/?p=77493
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: rosenberry-ch2
+  name: Rosenberry Rooms, Chapter 2 Missables
+  url: https://www.rosenberryrooms.com/?p=377931
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing   # тот же текст, что на ofzenandcomputing.com
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: ofzen-ch2-missables
+  name: Of Zen and Computing, Chapter 2 Missables
+  url: https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: keengamer-prepare-vc
+  name: "KeenGamer, Prepare for Vice City walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-prepare-for-vice-city-walkthrough-how-to-get-15000-and-start-checking-out/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-buckme-goal
+  name: "AllThings.How, How the $15,000 BuckMe Balance Goal Works"
+  url: https://allthings.how/?p=370206
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: stealthy-garages
+  name: "StealthyGaming, GTA 6 safehouses and garages"
+  url: https://stealthygaming.com/gta-6-safehouses-garages/
+  tier: D
+  kind: guide
+  origin: stealthygaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: ofzen-garages
+  name: "Of Zen and Computing, All GTA 6 Garage Locations and Their Prices"
+  url: https://www.ofzenandcomputing.com/all-gta-6-garage-locations-and-their-prices/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: bloxodes-garages
+  name: "Bloxodes, GTA 6 garage prices"
+  url: https://bloxodes.com/articles/gta-6-garage-prices
+  tier: D
+  kind: guide
+  origin: bloxodes
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vicelegend-wheels
+  name: "ViceLegend, Get Your Wheels"
+  url: https://vicelegend.com/en/entry/get-your-wheels
+  tier: D
+  kind: guide
+  origin: vicelegend
+  licence: all rights reserved
+  accessed_at: 2026-12-11

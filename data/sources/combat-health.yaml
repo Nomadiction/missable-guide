@@ -1,0 +1,163 @@
+# Источники темы "Бой и здоровье". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gtabase-heal
+  name: "GTABase, How to Heal in GTA 6: Health, Zombix, Adrenaline & Body Armor"
+  url: https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabase-combat-stealth
+  name: "GTABase, GTA 6 Combat & Stealth Guide"
+  url: https://www.gtabase.com/gta-6/articles/gta-6-combat-stealth-guide
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabase-melee
+  name: "GTABase, How to Master Melee Combat in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabase-adrenaline
+  name: "GTABase, How to Get Adrenaline in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/how-to-get-adrenaline-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gfinity-heal
+  name: "Gfinity, GTA 6: How to Heal"
+  url: https://www.gfinityesports.com/article/gta-6-how-to-heal
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gfinity-melee
+  name: "Gfinity, GTA 6: Melee Combat Guide"
+  url: https://www.gfinityesports.com/article/gta-6-melee-combat-guide-how-to-attack-block
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gfinity-difficulty
+  name: "Gfinity, GTA 6: How to Change Difficulty Settings"
+  url: https://www.gfinityesports.com/article/gta-6-how-to-change-difficulty-settings
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-wasted-busted
+  name: "Beebom, GTA 6 Wasted and Busted"
+  url: https://beebom.com/gta-6-wasted-busted-what-happens-after-death/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insider-armor
+  name: "Insider Gaming, How to equip armor in GTA 6"
+  url: https://insider-gaming.com/armor-equip-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insider-stat-boosts
+  name: "Insider Gaming, All GTA 6 Permanent Stat Boosts"
+  url: https://insider-gaming.com/gta-6-permanent-stat-boost/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: rockstar-accessibility
+  name: "Rockstar Support, Grand Theft Auto VI Accessibility Features"
+  url: https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features
+  tier: A
+  kind: official
+  origin: rockstar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-easy-mode
+  name: "VGC, GTA 6 Easy Mode: Does GTA 6 have difficulty options?"
+  url: https://www.videogameschronicle.com/guide/gta-6-easy-mode-does-gta-6-have-difficulty-options/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-stat-boosts
+  name: "VGC, GTA 6 permanent stat boosts"
+  url: https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-hell-mission
+  name: "VGC, GTA 6 Hell Mission Guide"
+  url: https://www.videogameschronicle.com/guide/gta-6-hell-mission-guide-how-to-get-a-permanent-health-boost/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vice-stat-boosts
+  name: "Vice, GTA 6 permanent stat boosts"
+  url: https://www.vice.com/en/article/gta-6-permanent-stat-boosts/
+  tier: B
+  kind: guide
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: niadb-stat-boosts
+  name: "NiaDB, GTA 6 Permanent Stat Boosts"
+  url: https://meowdb.com/gta6/stat-boosts
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: playday-zombix
+  name: "DayOne, GTA 6 Zombix and Adrenaline locations"
+  url: https://playday.one/2026/11/19/gta-6-zombix-adrenaline-locations/
+  tier: D
+  kind: guide
+  origin: playday
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-armor
+  name: "FinalBoss, How to Equip Body Armor and a Parachute"
+  url: https://finalboss.io/gta-6-body-armor-weapon-wheel
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11

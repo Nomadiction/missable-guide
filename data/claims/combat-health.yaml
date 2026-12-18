@@ -1,0 +1,724 @@
+id: combat-health
+title:
+  ru: "Бой и здоровье"
+  en: "Combat and health"
+spoiler: 1
+chapter_min: 1
+group: combat
+order: 30
+
+claims:
+  - id: health-regen-partial
+    statement:
+      ru: "Здоровье само восстанавливается только частично, пока не получаешь урон; остальное добирают Zombix, еда и сон."
+      en: "Health refills on its own only partly while you avoid damage; Zombix, food and sleep cover the rest."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-heal
+        note: "Только частично"
+      - source: gfinity-heal
+        note: "Частично без урона"
+      - source: beebom-heal
+        note: "Вне боя"
+
+  - id: sleep-restores-health
+    statement:
+      ru: "Сон в кровати своего убежища восстанавливает здоровье."
+      en: "Sleeping in your safehouse bed restores health."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-heal
+        note: "Полностью"
+      - source: gfinity-heal
+        note: "Восполняет"
+      - source: redbull-daily-routine
+        note: "Сон лечит"
+
+  - id: food-heart-icon
+    statement:
+      ru: "Здоровье лечат только еда и напитки со значком сердца, и они могут на время поднять шкалу выше обычного максимума."
+      en: "Only food and drink with a heart icon restore health, and they can stretch the bar past its normal maximum for a while."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gfinity-heal
+        note: "Без значка не лечит, временно шире"
+      - source: gtabase-heal
+        note: "Временно шире"
+      - source: redbull-beginners
+        note: "Розовое сердце"
+
+  - id: buff-icons
+    statement:
+      ru: "Временные усиления помечены значками: розовое сердце для здоровья, молния для выносливости, фиолетовый глаз для Focus."
+      en: "Temporary boosts are marked with icons: a pink heart for health, a lightning bolt for stamina, a purple eye for Focus."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-beginners
+        note: "Первый источник"
+      - source: gtaguide-hud-icons
+        note: "Розовое сердце, фиолетовый глаз"
+
+  - id: buffs-end-on-death
+    statement:
+      ru: "Усиления от еды и напитков держатся до смерти или до новой сессии."
+      en: "Food and drink buffs last until you die or start a new session."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-heal
+        note: "До смерти или новой сессии"
+      - source: redbull-beginners
+        note: "То же"
+
+  - id: safehouse-free-food
+    statement:
+      ru: "В своём убежище еда и напитки из холодильника и шкафов бесплатны."
+      en: "In your own safehouse, food and drinks from the fridge and cupboards are free."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gfinity-diet
+        note: "Первый источник"
+      - source: keengamer-heal
+        note: "Еда в укрытии бесплатна"
+      - source: allthings-food
+        note: "Холодильник в укрытии бесплатно"
+
+  - id: zombix-full-heal-found
+    statement:
+      ru: "Zombix восстанавливает здоровье полностью. Кроме магазинов его находят по Leonida: в аптечках, больницах и машинах скорой помощи."
+      en: "Zombix restores health fully. Besides shops it is found around Leonida: in first aid kits, hospitals and ambulances."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-heal
+        note: "Полностью, по Leonida"
+      - source: gfinity-heal
+        note: "Купить или найти"
+      - source: playday-zombix
+        note: "Аптечки, больницы, скорая"
+
+  - id: zombix-carry-five
+    statement:
+      ru: "У каждого героя с собой до пяти бутылок Zombix."
+      en: "Each character carries up to five Zombix bottles."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: playday-zombix
+        note: "Первый источник"
+      - source: gamerant-zombix-adrenaline
+        note: "Пять бутылок на героя"
+
+  - id: zombix-takes-a-second
+    statement:
+      ru: "Zombix принимают, сначала уйдя с линии огня: на открытом месте урон продолжает идти."
+      en: "Take Zombix after breaking line of sight: out in the open you keep taking damage."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-melee
+        note: "Первый источник"
+      - source: keengamer-heal
+        note: "Пить, разорвав видимость"
+
+  - id: adrenaline-effect
+    statement:
+      ru: "Adrenaline на короткое время восполняет здоровье и снижает получаемый урон; его берут из колеса снаряжения, удерживая L1."
+      en: "Adrenaline briefly tops up health and reduces damage taken; it is used from the loadout wheel with L1 held."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-heal
+        note: "Здоровье и меньше урона"
+      - source: gfinity-heal
+        note: "То же"
+      - source: beebom-heal
+        note: "Временный запас, L1"
+
+  - id: adrenaline-limit-not-sold
+    statement:
+      ru: "Adrenaline не больше трёх на героя, и в магазинах его не продают."
+      en: "Adrenaline is capped at three per character and is not sold in shops."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-adrenaline
+        note: "Три, не продаётся"
+      - source: playday-zombix
+        note: "То же"
+      - source: gamerant-zombix-adrenaline
+        note: "Три дозы, в магазинах нет"
+
+  - id: adrenaline-hospitals
+    statement:
+      ru: "Adrenaline находят в Vice City Hospital в Rockridge и в стоящих машинах скорой, которые можно вскрыть."
+      en: "Adrenaline is found in Vice City Hospital in Rockridge and in parked ambulances you can break into."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-adrenaline
+        note: "Rockridge, скорая"
+      - source: playday-zombix
+        note: "То же"
+      - source: gamerant-zombix-adrenaline
+        note: "Больница Rockridge, вскрытие скорых"
+
+  - id: first-aid-kits
+    statement:
+      ru: "Аптечки лечат сразу, и с собой их не взять."
+      en: "First aid kits heal at once and cannot be carried."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-heal
+        note: "Первый источник"
+      - source: keengamer-heal
+        note: "Лечат сразу, с собой нельзя"
+
+  - id: armor-single-type
+    statement:
+      ru: "Бронежилет один тип, без лёгкой и тяжёлой версии; фасоны и цвета отличаются только видом."
+      en: "There is one type of body armor, no light or heavy tiers; styles and colours differ only in looks."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-body-armor
+        note: "Один тип"
+      - source: insider-armor
+        note: "Защита одинакова"
+
+  - id: armor-price-by-style
+    statement:
+      ru: "Цена жилета зависит от фасона и цвета, начиная с $250."
+      en: "The vest price depends on design and colour, from $250."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-body-armor
+        note: "От $250, зависит от дизайна"
+    variants:
+      - statement:
+          ru: "Все фасоны стоят одинаково."
+          en: "Every style costs the same."
+        sources:
+          - source: insider-armor
+            note: "Защита и цена одинаковы"
+
+  - id: armor-equip-steps
+    statement:
+      ru: "Надеть жилет: удерживать L1, R1 на вкладку Items, нижний левый слот, крест включает и снимает. Надетый жилет показан синей полосой над здоровьем."
+      en: "To put armor on: hold L1, R1 to the Items tab, the bottom-left slot, Cross toggles it. Worn armor shows as a blue bar above health."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-body-armor
+        note: "Шаги, синяя полоса"
+      - source: insider-armor
+        note: "Те же шаги"
+      - source: gtabase-heal
+        note: "L1, R1, крест"
+      - source: finalboss-armor
+        note: "Синяя полоса"
+
+  - id: armor-parachute-slot
+    statement:
+      ru: "Жилет и парашют делят один слот; если есть оба, R2 переключает их."
+      en: "The vest and the parachute share one slot; with both owned, R2 cycles them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-body-armor
+        note: "Общий слот, R2"
+      - source: finalboss-armor
+        note: "Общий слот"
+      - source: insider-armor
+        note: "Те же шаги для парашюта"
+
+  - id: armor-spare-swap
+    statement:
+      ru: "Разбитый жилет меняют на запасной из колеса, если жилетов два и больше."
+      en: "A broken vest is swapped for a spare from the wheel when you own two or more."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-body-armor
+        note: "Первый источник"
+
+  - id: melee-stamina
+    statement:
+      ru: "Каждое действие в рукопашной тратит выносливость; когда она кончается, удары слабеют."
+      en: "Every melee action uses stamina; when it runs out, attacks get weaker."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gfinity-melee
+        note: "Требует выносливости"
+      - source: gtabase-combat-stealth
+        note: "Слабее без выносливости"
+
+  - id: grapple-follow-up
+    statement:
+      ru: "В захвате (удерживать R2) квадрат даёт добивающий удар, удержание квадрата ставит противника в уязвимое положение; крест вовремя даёт контратаку."
+      en: "In a grapple (hold R2), Square lands a follow-up, holding Square forces the opponent open; a timed Cross counters."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gfinity-melee
+        note: "Кнопки"
+      - source: gtabase-combat-stealth
+        note: "Те же кнопки"
+
+  - id: wrestling-moves
+    statement:
+      ru: "Приём в захвате зависит от положения относительно противника и направления левого стика."
+      en: "The grapple move depends on your position relative to the opponent and on the left stick direction."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-melee
+        note: "Первый источник"
+      - source: beebom-wrestling
+        note: "Приём зависит от позиции и стика"
+
+  - id: throw-lethal
+    statement:
+      ru: "Утонувший противник засчитывается как убийство, поэтому в прохождении без убийств противников в воду не бросают."
+      en: "An enemy who drowns counts as a kill, so a no-kill run keeps enemies out of the water."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-melee
+        note: "Первый источник"
+      - source: insidergaming-nonlethal-run
+        note: "Без убийств не давать тонуть"
+
+  - id: stealth-takedown
+    statement:
+      ru: "Тихий приём: присесть (круг), подойти сзади, удерживать R2 и жать квадрат; L2 при взгляде на врага подзывает его свистом."
+      en: "Stealth takedown: crouch (Circle), come up behind, hold R2 and tap Square; L2 while looking at an enemy whistles him over."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-combat-stealth
+        note: "Первый источник"
+      - source: pushsquare-tips
+        note: "Захват R2 оглушает врага"
+      - source: allthings-stealth
+        note: "Круг, R2, квадрат, свист L2"
+
+  - id: hit-markers
+    statement:
+      ru: "Красный маркер попадания значит, что цель убита, жёлтый, что ранена и выбыла из боя."
+      en: "A red hit marker means the target is dead, a yellow one injured and out of the fight."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-beginners
+        note: "Первый источник"
+      - source: pushsquare-tips
+        note: "Жёлтый обездвижен, красный убит"
+      - source: tech4gamers-non-lethal
+        note: "Жёлтый жив, красный убит"
+
+  - id: cover-fire
+    statement:
+      ru: "Из укрытия R2 стреляет и снова прячет героя, у угла крест переводит за угол, не выходя из укрытия."
+      en: "From cover, R2 fires and ducks back; at a corner, Cross moves around it without leaving cover."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-combat-stealth
+        note: "Первый источник"
+
+  - id: accessible-combat
+    statement:
+      ru: "Уровней сложности нет. В Settings > Gameplay есть переключатель Accessible Combat: у врагов меньше здоровья, а урон по герою ниже."
+      en: "There are no difficulty levels. Settings > Gameplay has an Accessible Combat toggle: enemies have less health and you take less damage."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-accessibility
+        note: "Здоровье врагов и урон"
+      - source: vgc-easy-mode
+        note: "Вкладка Gameplay"
+      - source: gfinity-difficulty
+        note: "Уровней нет"
+
+  - id: accessible-combat-anytime
+    statement:
+      ru: "Accessible Combat включается и выключается в любой момент, игра предупреждает, что баланс заметно меняется."
+      en: "Accessible Combat can be toggled at any time; the game warns that balance changes noticeably."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-easy-mode
+        note: "В любой момент, предупреждение"
+      - source: gfinity-difficulty
+        note: "Меняет баланс"
+
+  - id: aim-assist-options
+    statement:
+      ru: "Кроме типа захвата цели в настройках есть сила Aim Assist, Shooting Assist для близких целей и Drive-By Assist для стрельбы из машины."
+      en: "Besides the lock-on type, settings have Aim Assist strength, Shooting Assist for close targets and Drive-By Assist for shooting from a car."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-accessibility
+        note: "Первый источник"
+      - source: keengamer-aim-settings
+        note: "Сила помощи, Shooting, Drive-By"
+      - source: gamerant-aim-settings
+        note: "Те же три настройки"
+
+  - id: death-respawn-nearby
+    statement:
+      ru: "После смерти герой появляется рядом с местом гибели, а не у больницы."
+      en: "After death you respawn near where you died, not at a hospital."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-wasted-busted
+        note: "Первый источник"
+      - source: ozc-wasted-busted
+        note: "Рядом, не у больницы"
+
+  - id: death-in-car-impound
+    statement:
+      ru: "Смерть в своей зарегистрированной машине отправляет её на штрафстоянку, а сумки с добычей из багажника могут пропасть или оказаться в полицейской машине у стоянки."
+      en: "Dying in your own registered vehicle sends it to the impound, and loot bags in its trunk may be lost or locked in a police car near the lot."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-die-or-surrender
+        note: "Первый источник"
+      - source: keengamer-impound
+        note: "Wasted в своей машине, штрафстоянка"
+
+  - id: partner-ai-profile
+    statement:
+      ru: "Герой под управлением ИИ ведёт себя по своему Criminal Profile: Люсия с профилем Violent действует жёстче."
+      en: "The AI-controlled character acts by their own Criminal Profile: a Violent Lucia behaves more violently."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-beginners
+        note: "Первый источник"
+      - source: respec-criminal-profiles
+        note: "Партнёр следует своему профилю"
+
+  - id: boost-circles-of-hell
+    statement:
+      ru: "С главы 2 ночью гараж с красным светом на севере Port Gellhorn запускает Circles of Hell. Победа над Сатаной навсегда поднимает максимум здоровья и даёт дробовик Hellspawn Comshot 12, кофту и тату."
+      en: "From Chapter 2, at night, a red-lit garage in north Port Gellhorn starts Circles of Hell. Beating Satan permanently raises max health and gives the Hellspawn Comshot 12 shotgun, a top and tattoos."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-hell-mission
+        note: "Глава 2, награды"
+      - source: vice-stat-boosts
+        note: "Здоровье, дробовик"
+      - source: insider-stat-boosts
+        note: "Ночь, кофта, тату"
+      - source: niadb-stat-boosts
+        note: "Здоровье, глава 2"
+
+  - id: boost-circles-of-hell-hours
+    statement:
+      ru: "Circles of Hell доступна с полуночи до 4 утра по игровому времени."
+      en: "Circles of Hell is available from midnight to 4 AM game time."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-hell-mission
+        note: "С полуночи до 4"
+      - source: gamerant-stat-boosts
+        note: "С полуночи до 4 утра"
+    variants:
+      - statement:
+          ru: "С 22:00 до 4 утра."
+          en: "From 10 PM to 4 AM."
+        sources:
+          - source: vice-stat-boosts
+            note: "С 22 до 4"
+      - statement:
+          ru: "Гараж открыт с полуночи до 5 утра, если прийти одному."
+          en: "The garage is open from midnight to 5 AM if you come alone."
+        sources:
+          - source: pcgames-satan
+            note: "С полуночи до 5 утра"
+
+  - id: boost-goes-to-finisher
+    statement:
+      ru: "Постоянное усиление получает тот герой, который закончил задание."
+      en: "A permanent boost goes to the character who finished the task."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-stat-boosts
+        note: "По герою"
+      - source: niadb-stat-boosts
+        note: "То же"
+
+  - id: boost-alien-rescue
+    statement:
+      ru: "Спасение пришельца с главы 2 поздно ночью у мотеля Starlet навсегда поднимает здоровье, выносливость и Focus."
+      en: "The alien rescue, from Chapter 2 late at night near the Starlet Motel, permanently raises health, stamina and Focus."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-stat-boosts
+        note: "Все три"
+      - source: insider-stat-boosts
+        note: "То же"
+      - source: niadb-stat-boosts
+        note: "То же"
+      - source: vgc-stat-boosts
+        note: "То же"
+
+  - id: boost-mushroom-course
+    statement:
+      ru: "Полоса препятствий из ящика ??? в контейнере на стройке у озера Tallaloko севернее Millport навсегда поднимает выносливость."
+      en: "The obstacle course from a ??? box in a container at the Lake Tallaloko work site north of Millport permanently raises stamina."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-stat-boosts
+        note: "Выносливость"
+      - source: insider-stat-boosts
+        note: "То же"
+      - source: niadb-stat-boosts
+        note: "То же"
+      - source: vgc-stat-boosts
+        note: "То же"
+
+  - id: boost-strawberry
+    statement:
+      ru: "Мутировавшая клубника Кайла Маккитрика (плакат у мотеля Starlet, глава 2; выбрать Eat после второго задания) навсегда поднимает выносливость."
+      en: "Kyle McKittrick's mutated strawberry (poster at the Starlet Motel, Chapter 2; choose Eat after his second job) permanently raises stamina."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-stat-boosts
+        note: "Выносливость"
+      - source: insider-stat-boosts
+        note: "То же"
+      - source: niadb-stat-boosts
+        note: "То же"
+
+  - id: boost-brainwashing
+    statement:
+      ru: "Комната промывки мозгов на тайной базе IAA после цепочки с бункером президента Руссо навсегда поднимает Focus и даёт пистолет Brainwasher 1922."
+      en: "The brainwashing room at the IAA black site after the President Russo bunker chain permanently raises Focus and gives the Brainwasher 1922 pistol."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-stat-boosts
+        note: "Focus, пистолет"
+      - source: insider-stat-boosts
+        note: "То же"
+      - source: niadb-stat-boosts
+        note: "То же"
+      - source: vgc-stat-boosts
+        note: "То же"
+
+  - id: boost-experimental-drug
+    statement:
+      ru: "Экспериментальный препарат в лаборатории Mill Station Radar Base в Grassrivers навсегда поднимает максимум здоровья."
+      en: "The Experimental Drug in the Mill Station Radar Base lab in the Grassrivers permanently raises max health."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insider-stat-boosts
+        note: "Здоровье"
+      - source: niadb-stat-boosts
+        note: "Здоровье, с главы 1"
+
+  - id: boost-iguana-wager
+    statement:
+      ru: "Пари на стрельбу по игуанам восточнее Port Gellhorn навсегда поднимает Focus, ставка $250."
+      en: "The iguana shooting wager east of Port Gellhorn permanently raises Focus; the stake is $250."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-stat-boosts
+        note: "$250"
+    variants:
+      - statement:
+          ru: "Ставка $500."
+          en: "The stake is $500."
+        sources:
+          - source: insider-stat-boosts
+            note: "$500"
+      - statement:
+          ru: "Ставка $100, при победе возвращается $200."
+          en: "The wager is $100, and a win pays back $200."
+        sources:
+          - source: gamesgg-iguana
+            note: "Ставка $100, выигрыш $200"
+          - source: igeeksblog-iguana
+            note: "Ставка $100, выигрыш $200"

@@ -1,0 +1,208 @@
+# Источники темы "Случайные события и встречи". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: shazoo-encounters-1000
+  name: "Shazoo, Более 1000 случайных встреч в GTA 6"
+  url: https://shazoo.ru/2026/11/27/194767/bolee-1000-slucainyx-vstrec-v-gta-6-podstraivaiutsia-pod-deistviia-igroka
+  tier: B
+  kind: editorial
+  origin: rockstar-messinger-interview
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: timesaver-random-events
+  name: "Timesaver.gg, GTA 6 Random Events"
+  url: https://timesaver.gg/blog/gta-6-random-events
+  tier: D
+  kind: guide
+  origin: rockstar-messinger-interview
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: freeroam-random-events
+  name: "Free Roam FYI, GTA VI Random Events and Encounters"
+  url: https://freeroam.fyi/guides/gta-vi-random-events-encounters-guide
+  tier: D
+  kind: guide
+  origin: rockstar-messinger-interview
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtarocks-random-events
+  name: "GTA Rocks, GTA 6 Random Events: 41 Locations"
+  url: https://gtarocks.com/en/random-events
+  tier: D
+  kind: guide
+  origin: gtarocks
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-random-events-vi
+  name: "gta.wiki, Random Events in GTA VI"
+  url: https://gta.wiki/w/Random_Events_in_GTA_VI
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: dexerto-npc-encounters
+  name: "Dexerto, All 82 GTA 6 NPC Encounters"
+  url: https://www.dexerto.com/wikis/gta-6/npc-encounters/
+  tier: B
+  kind: fan_db
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: screenrant-unmarked
+  name: "Screen Rant, GTA 6's Best Missions Aren't Even On The Map"
+  url: https://screenrant.com/gta-6-best-missions-exploration-map-unmarked/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-criminal-passenger
+  name: "Game Rant, criminal in Jason's car in GTA 6"
+  url: https://gamerant.com/gta-6-criminal-random-encounter-should-you-provoke-kill-take-easy-drive/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: zero1-criminal-passenger
+  name: "Zero1, GTA 6 Criminal Random Encounter"
+  url: https://zero1.gg/guides/gta-6-criminal-in-car-random-encounter
+  tier: D
+  kind: guide
+  origin: zero1
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: thegamer-burned-man
+  name: "TheGamer, How To Complete The Burned Man Encounter"
+  url: https://www.thegamer.com/grand-theft-auto-6-burned-man-bribe-blackmail-guide/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-burned-man
+  name: "Game Rant, Burned Man bribe in GTA 6"
+  url: https://gamerant.com/gta-6-burned-man-should-you-accept-decline-bribe-blackmail-sue-sahara/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-sahara-driver
+  name: "Game Rant, Sahara Driver Guide In GTA 6"
+  url: https://gamerant.com/gta-6-sahara-delivery-driver-random-encounter-package-location/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-bridge-streamer
+  name: "Game Rant, Should You Save the Streamer on the Bridge"
+  url: https://gamerant.com/gta-6-streamer-on-the-bridge-save-fall/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-dumpster-lawyer
+  name: "PowerPyx, GTA 6 Dumpster Man (Dumpster Lawyer)"
+  url: https://www.powerpyx.com/?p=376389
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gameshorizon-dumpster-lawyer
+  name: "GamesHorizon, GTA 6 Dumpster Lawyer Encounter"
+  url: https://gameshorizon.com/guides/gta-6-dumpster-lawyer-encounter/
+  tier: D
+  kind: guide
+  origin: gameshorizon
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-hunters-laird
+  name: "GTA BOOM, Free Hunter's Laird 350 Sniper Rifle"
+  url: https://www.gtaboom.com/gta-6-hunters-laird-350-random-event-c87a
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gameriv-hunters-laird
+  name: "GameRiv, Hunter's Secret Sniper Rifle"
+  url: https://gameriv.com/gta-6-how-to-get-the-hunters-secret-sniper-rifle-by-saving-an-injured-npc/
+  tier: D
+  kind: guide
+  origin: gameriv
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-manhunt
+  name: "KeenGamer, GTA 6: Manhunt Mission Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-manhunt-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-paranormal
+  name: "VGC, All Paranormal, Hidden and Secret missions in GTA 6"
+  url: https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insider-lucky-dog
+  name: "Insider Gaming, How to find Lucky Dog in GTA 6"
+  url: https://insider-gaming.com/how-to-find-lucky-dog-in-gta-6-secret-jet-ski-dog-location/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-lucky-dog
+  name: "games.gg, How to find Lucky Dog"
+  url: https://games.gg/grand-theft-auto-vi/guides/how-to-find-lucky-dog-grand-theft-auto-6/
+  tier: D
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-no-paws
+  name: "Beebom, GTA 6 Furry Mission"
+  url: https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-gene-choice
+  name: "Game Rant, Should You Cover For Gene"
+  url: https://gamerant.com/gta-6-cover-snitch-gene-choice/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-13

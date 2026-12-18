@@ -1,0 +1,55 @@
+# Источники темы "Деньги: наличные, счёт и потери". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: beebom-weapon-wheel
+  name: "Beebom, GTA 6 Weapon Wheel and Inventory System Explained"
+  url: https://beebom.com/gta-6-weapon-wheel-inventory-explained/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-deposit-buckme
+  name: "Beebom, GTA 6 Deposit Cash Into BuckMe Mission Guide"
+  url: https://beebom.com/gta-6-deposit-cash-into-buckme-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-deposit-buckme
+  name: "PowerPyx, GTA 6 Deposit Cash Into BuckMe Walkthrough"
+  url: https://www.powerpyx.com/?p=369739
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-spend-money
+  name: "Insider Gaming, what to spend money on in GTA 6"
+  url: https://insider-gaming.com/spend-money-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-bank-account
+  name: "Insider Gaming, how to get a bank account in GTA 6"
+  url: https://insider-gaming.com/bank-account-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: playday-stats
+  name: "Playday, All stats tracked in GTA 6"
+  url: https://playday.one/2026/11/18/all-stats-tracked-in-gta-6/
+  tier: D
+  kind: guide
+  origin: playday
+  licence: all rights reserved
+  accessed_at: 2026-12-11

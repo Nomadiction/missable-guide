@@ -1,0 +1,381 @@
+# Сгенерировано из утверждений тем story-chapter-1..4, глав 5, финала и Strangers & Freaks. Необязательные
+# задания Галифакса и Ясмани и миссия хранилищ дописаны вручную по темам о пропускаемом, деньгах и ограблениях.
+
+- id: ocean-beach
+  title:
+    ru: Ocean Beach
+    en: Ocean Beach
+  spoiler: 2
+  chapter_min: 4
+  # The title is also the name of a Vice City district, so it counts as a name only next to its kind's word.
+  title_is_common: true
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: both
+  missable: false
+- id: another-life
+  title:
+    ru: Another Life
+    en: Another Life
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: lucia
+  missable: false
+- id: company-cars
+  title:
+    ru: Company Cars
+    en: Company Cars
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: lawyer-up
+  title:
+    ru: Lawyer Up
+    en: Lawyer Up
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: both
+  missable: false
+- id: party-hard
+  title:
+    ru: Party Hard
+    en: Party Hard
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: heavy-lifting
+  title:
+    ru: Heavy Lifting
+    en: Heavy Lifting
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: both
+  missable: false
+- id: photo-shoot
+  title:
+    ru: Photo/Shoot
+    en: Photo/Shoot
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: both
+  missable: false
+- id: making-gainz
+  title:
+    ru: Making Gainz
+    en: Making Gainz
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: lucia
+  missable: false
+- id: watch-it
+  title:
+    ru: Watch It
+    en: Watch It
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: cash-injections
+  title:
+    ru: Cash Injections
+    en: Cash Injections
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: lucia
+  missable: false
+- id: amateur-hour
+  title:
+    ru: Amateur Hour
+    en: Amateur Hour
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: lucia
+  missable: false
+- id: dirty-work
+  title:
+    ru: Dirty Work
+    en: Dirty Work
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: too-much-baggage
+  title:
+    ru: Too Much Baggage
+    en: Too Much Baggage
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: jason
+  missable: false
+- id: adventures-in-babysitting
+  title:
+    ru: Adventures in Babysitting
+    en: Adventures in Babysitting
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: fresh-evidence
+  title:
+    ru: Fresh Evidence
+    en: Fresh Evidence
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: power-play
+  title:
+    ru: Power Play
+    en: Power Play
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-order
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: childs-play
+  title:
+    ru: Child's Play
+    en: Child's Play
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-order
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: headliners
+  title:
+    ru: Headliners
+    en: Headliners
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-order
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: close-surveillance
+  title:
+    ru: Close Surveillance
+    en: Close Surveillance
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: jason
+  missable: false
+- id: delivery-method
+  title:
+    ru: Delivery Method
+    en: Delivery Method
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: jason
+  missable: false
+- id: team-building
+  title:
+    ru: Team Building
+    en: Team Building
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: lucia
+  missable: false
+- id: fully-catered
+  title:
+    ru: Fully Catered
+    en: Fully Catered
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: vcia-takedown
+  title:
+    ru: VCIA Takedown
+    en: VCIA Takedown
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-vcia-heist
+  chapter: chapter-4
+  type: heist
+  missable: false
+- id: sunset
+  title:
+    ru: Sunset
+    en: Sunset
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  - sc4-heroes
+  chapter: chapter-4
+  type: main
+  playable: both
+  missable: false
+- id: starting-from-zero
+  title:
+    ru: Starting From Zero
+    en: Starting From Zero
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-mission-list
+  chapter: chapter-4
+  type: main
+  missable: false
+- id: shayna-call
+  title:
+    ru: This Is a Free Call From...
+    en: This Is a Free Call From...
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sf-shayna
+  - sf-shayna-chapter
+  chapter: chapter-4
+  type: stranger
+  giver: Shayna
+  playable: lucia
+  missable: true
+  closes_when: timed
+  prerequisites:
+  - lawyer-up
+- id: eddie-acosta-party
+  title:
+    ru: Вечеринка Эдди Акосты
+    en: Eddie Acosta's party
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sf-eddie-acosta
+  - sf-trophy-excluded
+  chapter: chapter-4
+  type: optional
+  giver: Eddie Acosta
+  missable: true
+- id: bad-driver
+  title:
+    ru: Bad Driver!
+    en: Bad Driver!
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sc4-bad-driver
+  chapter: chapter-4
+  type: optional
+  missable: true
+  closes_when: sunset
+- id: pilot-pete-chain
+  title:
+    ru: Цепочка пилота Пита
+    en: Pilot Pete's chain
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - sf-pilot-pete
+  chapter: chapter-4
+  type: stranger
+  giver: Pilot Pete
+  playable: jason
+- id: thats-where-the-money-is
+  title:
+    ru: That's Where the Money Is…
+    en: That's Where the Money Is…
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - ch4-vault-heists
+  - vaults-unlock
+  - postgame-vault-unlock
+  - postgame-vault-unlock-alternative
+  - van-tip-price
+  chapter: chapter-4
+  type: optional
+  giver: Yasmani
+  prerequisites:
+  - vcia-takedown

@@ -1,0 +1,806 @@
+id: ps5-controls-settings
+title:
+  ru: "Управление PS5 и настройки"
+  en: "PS5 controls and settings"
+spoiler: 0
+chapter_min: 0
+group: controls
+order: 10
+
+claims:
+  - id: control-schemes-three
+    statement:
+      ru: "В Settings на вкладке Control Scheme три схемы: Default, Classic и Left-Handed. По умолчанию стоит Default."
+      en: "Settings has a Control Scheme tab with three schemes: Default, Classic and Left-Handed. Default is selected out of the box."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "Путь и три схемы"
+      - source: svg-features
+        note: "Схемы существуют, Left-Handed среди них"
+      - source: keengamer-hidden-controls
+        note: "Путь к схеме"
+      - source: redbull-settings
+        note: "Путь Settings > Control Scheme"
+      - source: outputlag-controls
+        note: "Три схемы"
+
+  - id: controls-screens-count
+    statement:
+      ru: "Раскладка в игре разбита на восемь экранов: пешком, прицел, ближний бой, наземный и водный транспорт, велосипед, авиация, плавание, парашют. Лодки и мотоциклы управляются по экрану транспорта."
+      en: "The in-game layout is split into eight screens: on foot, aiming, melee, land and water vehicles, bicycle, aircraft, swimming, parachute. Boats and motorbikes use the vehicles screen."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-controls
+        note: "Восемь экранов по снимку схемы"
+      - source: gtabase-controls
+        note: "Те же восемь групп и общий раздел"
+      - source: spawningpoint-controller
+        note: "Восемь экранов по названиям"
+      - source: nerdschalk-controls
+        note: "Восемь групп"
+      - source: outsidergaming-controls
+        note: "Восемь групп, лодки и мотоциклы в транспорте"
+      - source: shacknews-controls
+        note: "Восемь разделов, те же названия"
+    variants:
+      - statement:
+          ru: "Экранов девять."
+          en: "There are nine screens."
+        sources:
+          - source: gtatop-controls
+            note: "Пишет про девять экранов, сам видел шесть"
+
+  - id: controls-default-general
+    statement:
+      ru: "Схема Default, общее: карта на touchpad, пауза на options, телефон вверх на крестовине, WAiNK удержанием вверх, Focus на L3+R3, колесо оружия удержанием L1, оглянуться удержанием R3, радио влево, меню партнёра удержанием вправо, быстрая навигация удержанием вниз."
+      en: "Default scheme, general: map on touchpad, pause on options, phone on D-pad up, WAiNK on hold up, Focus on L3+R3, weapon wheel on hold L1, look behind on hold R3, radio on left, partner menu on hold right, quick navigation on hold down."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Все пункты"
+      - source: keengamer-hidden-controls
+        note: "WAiNK, Focus, меню партнёра"
+      - source: gtabase-controls
+        note: "Все пункты"
+      - source: outputlag-controls
+        note: "Все пункты"
+
+  - id: controls-default-on-foot
+    statement:
+      ru: "Схема Default пешком: бег нажатием левого стика (L3), прыжок cross, присесть circle, сесть удержанием circle, ближний бой square, взаимодействие triangle, заговорить удержанием L2, укрытие R1, выстрел R2."
+      en: "Default scheme on foot: run by clicking the left stick (L3), jump on cross, crouch on circle, rest on hold circle, melee on square, interact on triangle, talk on hold L2, cover on R1, shoot on R2."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Экран On Foot"
+      - source: gtabase-controls
+        note: "Те же кнопки"
+      - source: outputlag-controls
+        note: "Те же кнопки"
+      - source: consolepulse-controls
+        note: "Те же кнопки"
+
+  - id: controls-default-aiming
+    statement:
+      ru: "Схема Default с прицелом: прицел удержанием L2, выстрел R2, приближение R3, оптика вверх и вниз, плечо влево, подрыв вправо, быстрая смена оружия triangle, быстрый бросок удержанием R1, убрать оружие L1."
+      en: "Default scheme aiming: aim on hold L2, shoot on R2, zoom on R3, scope in and out on up and down, switch shoulder on left, detonate on right, quick swap on triangle, quick throw on hold R1, holster on L1."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Экран Aiming"
+      - source: keengamer-hidden-controls
+        note: "Быстрый бросок и подрыв"
+      - source: gamingbible-hidden-inputs
+        note: "Смена плеча влево"
+      - source: gtabase-controls
+        note: "Те же кнопки"
+
+  - id: controls-default-melee
+    statement:
+      ru: "Схема Default в ближнем бою: захват цели удержанием L2, удар square, сильный удар удержанием square, блок удержанием cross, контрудар или уклон нажатием cross перед ударом."
+      en: "Default scheme melee: lock on with hold L2, punch on square, heavy attack on hold square, block on hold cross, counter or dodge with cross before a hit."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Экран Melee"
+      - source: keengamer-hidden-controls
+        note: "Блок и контрудар"
+      - source: gamingbible-hidden-inputs
+        note: "Контрудар"
+      - source: gtabase-controls
+        note: "Те же кнопки"
+
+  - id: control-default-grapple
+    statement:
+      ru: "Захват противника в ближнем бою: удержание R2."
+      en: "Grapple in melee: hold R2."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-hidden-controls
+        note: "Удержание R2"
+      - source: gamingbible-hidden-inputs
+        note: "Удержание R2"
+      - source: gtabase-controls
+        note: "Удержание R2"
+      - source: xboxplay-combat
+        note: "Удержать R2"
+    variants:
+      - statement:
+          ru: "Захват нажатием R2."
+          en: "Grapple with a press of R2."
+        sources:
+          - source: beebom-controls
+            note: "В таблице PS5 простое нажатие R2"
+          - source: shacknews-controls
+            note: "R2 без пометки Hold"
+
+  - id: controls-default-vehicle
+    statement:
+      ru: "Схема Default в транспорте (машины, мотоциклы, лодки): газ R2, тормоз и задний ход L2, ручник cross, стрельба R1, выход triangle, удар дверью square, пригнуться удержанием circle, поворотники влево и вправо, меню машины удержанием влево, сигнал и нитро L3."
+      en: "Default scheme in vehicles (cars, motorbikes, boats): accelerate on R2, brake and reverse on L2, handbrake on cross, shoot on R1, exit on triangle, door hit on square, duck on hold circle, turn signals on left and right, vehicle menu on hold left, horn and nitrous on L3."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Экран Land & Water Vehicles"
+      - source: keengamer-hidden-controls
+        note: "Те же кнопки"
+      - source: gamingbible-hidden-inputs
+        note: "Те же кнопки"
+      - source: gtabase-controls
+        note: "Те же кнопки, лодки и мотоциклы сюда же"
+      - source: redbull-settings
+        note: "Ручник cross"
+      - source: outputlag-controls
+        note: "Те же кнопки"
+
+  - id: control-default-headlights
+    statement:
+      ru: "Фары переключаются нажатием круга, а удержание круга прячет героя в машине."
+      en: "Headlights toggle with a press of circle; holding circle hides you in the car."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-controls
+        note: "Нажатие circle"
+      - source: keengamer-hidden-controls
+        note: "Нажатие circle"
+      - source: gtabase-controls
+        note: "Нажатие circle"
+      - source: outputlag-controls
+        note: "Нажатие circle"
+      - source: pcgamer-hidden-controls
+        note: "Нажатие круга, удержание прячет"
+      - source: pushsquare-secret-controls
+        note: "То же"
+
+  - id: controls-default-bike
+    statement:
+      ru: "Схема Default на велосипеде: тормоз L2, ускориться cross, банни-хоп circle, звонок L3, ближний бой square, слезть triangle."
+      en: "Default scheme on a bicycle: brake on L2, sprint on cross, bunnyhop on circle, bell on L3, melee on square, dismount on triangle."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Экран Bicycle"
+      - source: keengamer-hidden-controls
+        note: "Банни-хоп и звонок"
+      - source: gtabase-controls
+        note: "Те же кнопки"
+
+  - id: control-default-bike-pedal
+    statement:
+      ru: "Педали велосипеда в схеме Default на R2, в схеме Classic гайды ставят их на cross."
+      en: "Bicycle pedals are on R2 in the Default scheme; in Classic, guides put them on cross."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-controls
+        note: "R2"
+      - source: gtabase-controls
+        note: "R2"
+      - source: gtatop-controls
+        note: "R2"
+      - source: gamesgg-controls
+        note: "R2"
+      - source: outsidergaming-controls
+        note: "Default R2, Classic cross"
+      - source: redbull-settings
+        note: "Cross, описывает Classic"
+
+  - id: controls-default-aircraft
+    statement:
+      ru: "Схема Default в авиации: тяга R2, сброс L2, поворот square и circle, шасси L3, стрельба R1, выход triangle. Тангаж по умолчанию инвертирован."
+      en: "Default scheme in aircraft: throttle up on R2, down on L2, yaw on square and circle, landing gear on L3, shoot on R1, exit on triangle. Pitch is inverted by default."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Экран Aircraft"
+      - source: keengamer-hidden-controls
+        note: "Шасси L3"
+      - source: gtabase-controls
+        note: "Те же кнопки"
+      - source: outputlag-controls
+        note: "Те же кнопки и инверсия"
+
+  - id: controls-default-swim-parachute
+    statement:
+      ru: "Схема Default в воде: быстрее плыть L3, нырнуть R1, всплыть cross. С парашютом: раскрыть cross, тормозить L2 и R2, отцепить triangle."
+      en: "Default scheme swimming: swim faster on L3, dive on R1, surface on cross. Parachute: open on cross, brake on L2 and R2, detach on triangle."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Экраны Swimming и Parachute"
+      - source: keengamer-hidden-controls
+        note: "Парашют"
+      - source: gtabase-controls
+        note: "Те же кнопки"
+
+  - id: control-default-switch-character
+    statement:
+      ru: "Смена героя в схеме Default: удержать вправо на крестовине и нажать R1."
+      en: "Switching characters in the Default scheme: hold right on the D-pad and press R1."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-hidden-controls
+        note: "Вправо и R1"
+      - source: gtabase-controls
+        note: "Вправо и R1"
+      - source: outputlag-controls
+        note: "Вправо и R1"
+      - source: thegamer-unlock-switching
+        note: "Вправо и R1"
+      - source: gamesradar-switch-characters
+        note: "То же"
+      - source: redbull-abilities
+        note: "То же"
+      - source: gtabase-play-as-lucia
+        note: "То же"
+      - source: gfinity-switch-characters
+        note: "Вправо и R1"
+      - source: gamesgg-controls
+        note: "То же"
+
+  - id: controls-default-sticks
+    statement:
+      ru: "Схема Default, стики: левый двигает героя, рулит машиной и задаёт тангаж и крен в авиации, правый поворачивает камеру."
+      en: "Default scheme, sticks: the left one moves the character, steers vehicles and sets pitch and roll in aircraft, the right one turns the camera."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Стики на всех экранах"
+      - source: outputlag-controls
+        note: "Те же стики"
+      - source: consolepulse-controls
+        note: "Ходьба и обзор"
+
+  - id: control-default-yell
+    statement:
+      ru: "Крикнуть на водителя из машины: нажать R3."
+      en: "Yell at a driver from your vehicle: press R3."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-hidden-controls
+        note: "R3"
+      - source: outputlag-controls
+        note: "R3"
+      - source: gtabase-controls
+        note: "R3 в машине"
+      - source: pcgamer-hidden-controls
+        note: "Нажать R3"
+      - source: playerone-hidden-controls
+        note: "Нажатие R3 в машине"
+    variants:
+      - statement:
+          ru: "Крикнуть: дважды нажать R3."
+          en: "Yell: double-tap R3."
+        sources:
+          - source: gamingbible-hidden-inputs
+            note: "Двойное нажатие R3"
+
+  - id: control-default-exit-engine-running
+    statement:
+      ru: "Двойное нажатие triangle выводит из машины, не глуша мотор."
+      en: "Double-tapping triangle leaves the vehicle with the engine running."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: outputlag-controls
+        note: "Двойное нажатие triangle, другие издания этого не пишут"
+      - source: keengamer-hidden-controls
+        note: "Двойной треугольник, мотор работает"
+      - source: playerone-hidden-controls
+        note: "То же"
+      - source: beebom-secret-controls
+        note: "То же в таблице"
+
+  - id: controls-classic-on-foot
+    statement:
+      ru: "Схема Classic меняет кнопки пешком: бег на cross, прыжок square, ближний бой circle, присесть L3, сесть удержанием L3."
+      en: "The Classic scheme changes on-foot buttons: run on cross, jump on square, melee on circle, crouch on L3, rest on hold L3."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "Бег возвращается на cross"
+      - source: beebom-controls
+        note: "Таблица Classic"
+      - source: redbull-settings
+        note: "Бег и присесть меняются местами"
+      - source: outputlag-controls
+        note: "Те же отличия"
+      - source: gamesgg-controls
+        note: "Те же отличия"
+      - source: gtabase-controls
+        note: "Те же отличия"
+
+  - id: controls-classic-vehicle-duck
+    statement:
+      ru: "В схеме Classic пригнуться в машине: удержание square."
+      en: "In the Classic scheme, duck in a vehicle with hold square."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Таблица Classic"
+      - source: outputlag-controls
+        note: "То же"
+
+  - id: controls-classic-other-screens
+    statement:
+      ru: "Classic меняет четыре действия пешком: бег, прыжок, ближний бой и приседание. Что меняется на других экранах, после релиза никто не подтвердил."
+      en: "Classic changes four on-foot actions: run, jump, melee and crouch. Changes on other screens are not confirmed after release."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesgg-controls
+        note: "Только четыре действия"
+      - source: gfinity-classic-controls
+        note: "Бег, прыжок, ближний бой, приседание"
+      - source: engadget-old-gta-settings
+        note: "Только пешком"
+    variants:
+      - statement:
+          ru: "Classic меняет и другие экраны: ближний бой, велосипед, плавание и фары."
+          en: "Classic also changes other screens: melee, bicycle, swimming and car headlights."
+        sources:
+          - source: beebom-controls
+            note: "Другие экраны тоже"
+
+  - id: controls-left-handed
+    statement:
+      ru: "Left-Handed зеркалит стики, L1 с R1 и L2 с R2, кнопки справа и крестовина остаются на месте."
+      en: "Left-Handed mirrors the sticks, L1 with R1 and L2 with R2, the face buttons and D-pad stay put."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controls
+        note: "Полная таблица"
+      - source: allthings-left-handed
+        note: "Стики и шифты меняются местами"
+      - source: gamesgg-controls
+        note: "Стики, курки и бамперы меняются"
+
+  - id: setting-sensitivity-default-7
+    statement:
+      ru: "Чувствительность обзора и прицела по умолчанию 7, по горизонтали и вертикали."
+      en: "Look and aim sensitivity default to 7, horizontal and vertical."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "Обе по 7"
+      - source: redbull-settings
+        note: "Обе по 7"
+      - source: gamerant-driving-settings
+        note: "Обзор 7"
+
+  - id: setting-aim-curve-default-standard
+    statement:
+      ru: "Aim Response Curve в Controller > Aim & Look Sensitivity по умолчанию Standard. Linear даёт ровный отклик на наклон стика."
+      en: "Aim Response Curve in Controller > Aim & Look Sensitivity defaults to Standard. Linear gives an even response to stick tilt."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "Standard, советует Linear или Precision"
+      - source: gtabase-settings
+        note: "Standard, советует Linear"
+
+  - id: setting-aim-curve-options
+    statement:
+      ru: "Вариантов Aim Response Curve четыре: Standard, Linear, Precision и Aggressive. Часть гайдов называет только три из них."
+      en: "Aim Response Curve has four options: Standard, Linear, Precision and Aggressive. Some guides name only three of them."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-controller-settings
+        note: "Три варианта"
+      - source: keengamer-aim-settings
+        note: "Три варианта"
+      - source: svg-features
+        note: "Четыре"
+      - source: spawningpoint-controller
+        note: "Четыре"
+      - source: gtaboom-aiming
+        note: "Standard, Linear, Precision, Aggressive"
+      - source: redbull-settings
+        note: "Три из четырёх"
+
+  - id: setting-deadzone-default
+    statement:
+      ru: "Мёртвая зона в Controller > DualSense Wireless Controller Features по умолчанию 4 для обоих стиков."
+      en: "Deadzone in Controller > DualSense Wireless Controller Features defaults to 4 for both sticks."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-controller-settings
+        note: "4 и 4"
+      - source: gamerant-driving-settings
+        note: "Левый стик 4"
+      - source: spawningpoint-controller
+        note: "4 на PS5, на Xbox бывает 5"
+
+  - id: setting-touchpad-default-map
+    statement:
+      ru: "Touch Pad Button по умолчанию открывает карту, его можно переключить на камеру."
+      en: "Touch Pad Button opens the map by default and can be switched to Camera."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "Map"
+      - source: outputlag-controls
+        note: "Map или Camera"
+      - source: egamers-vibration
+        note: "Map"
+      - source: gtabase-settings
+        note: "Map, можно Camera"
+
+  - id: setting-vibration-default-10
+    statement:
+      ru: "Vibration & Haptics Strength от 0 до 10, по умолчанию 10."
+      en: "Vibration & Haptics Strength runs from 0 to 10 and defaults to 10."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "10"
+      - source: egamers-vibration
+        note: "Шкала 0..10, по умолчанию 10"
+
+  - id: setting-adaptive-speed-limiter-default-on
+    statement:
+      ru: "Adaptive Speed Limiter по умолчанию включён."
+      en: "Adaptive Speed Limiter is on by default."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "On"
+      - source: outputlag-controls
+        note: "On"
+
+  - id: setting-aircraft-inverted-default-on
+    statement:
+      ru: "Controller > Inverted Controls > Aircraft Movement по умолчанию включён: стик вверх опускает нос."
+      en: "Controller > Inverted Controls > Aircraft Movement is on by default: stick up lowers the nose."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "On"
+      - source: outputlag-controls
+        note: "On, инверсия тангажа"
+
+  - id: setting-targeting-default-partial
+    statement:
+      ru: "Gameplay > Combat > Targeting: Lock-On, Partial или Free Aim, по умолчанию Partial."
+      en: "Gameplay > Combat > Targeting: Lock-On, Partial or Free Aim, Partial by default."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "Partial"
+      - source: keengamer-aim-settings
+        note: "Три режима, Partial"
+      - source: bgr-aim-assist
+        note: "Partial"
+      - source: thegamer-settings
+        note: "Partial"
+
+  - id: setting-movement-speed-default-walk
+    statement:
+      ru: "Gameplay > Movement > Movement Speed: Walk, Fast Walk, Jog или Run, по умолчанию Walk. Со скоростью выше полный наклон стика двигает героя бодро без кнопки бега."
+      en: "Gameplay > Movement > Movement Speed: Walk, Fast Walk, Jog or Run, Walk by default. With a faster option a full stick push moves briskly without the run button."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "Walk, советует Jog или Run"
+      - source: insidergaming-aim-settings
+        note: "Walk"
+      - source: gtabase-settings
+        note: "Четыре варианта, советует Fast Walk"
+
+  - id: setting-combat-movement-speed-default
+    statement:
+      ru: "Combat Movement Speed по умолчанию Fast Walk, варианты Fast Walk, Jog и Run. Walk стоит по умолчанию у обычной Movement Speed."
+      en: "Combat Movement Speed defaults to Fast Walk, with Fast Walk, Jog and Run as options. Walk is the default of the regular Movement Speed."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-controller-settings
+        note: "Fast Walk"
+      - source: pcgamer-movement-speed
+        note: "Fast Walk, Jog, Run, без Walk"
+      - source: theclick-sprint
+        note: "Fast Walk по умолчанию"
+
+  - id: setting-nitrous-default-hold
+    statement:
+      ru: "Gameplay > Accessibility > Nitrous по умолчанию Hold: нитро работает, пока держишь L3. Вариант Press включает его одним нажатием."
+      en: "Gameplay > Accessibility > Nitrous defaults to Hold: nitrous runs while you hold L3. Press fires it with one click."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "Hold, советует Press"
+      - source: gamerant-driving-settings
+        note: "Hold, советует Press"
+
+  - id: setting-motion-blur-path
+    statement:
+      ru: "Размытие в движении настраивается в Display > Visual Effects > Motion Blur Strength."
+      en: "Motion blur is set in Display > Visual Effects > Motion Blur Strength."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-settings
+        note: "Путь, советует 0"
+      - source: keengamer-hidden-controls
+        note: "Путь"
+      - source: thegamer-settings
+        note: "Путь"
+
+  - id: setting-motion-blur-default-10
+    statement:
+      ru: "Motion Blur Strength по умолчанию стоит на 3 по шкале от 0 до 10."
+      en: "Motion Blur Strength defaults to 3 on a 0 to 10 scale."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: engadget-motion-blur
+        note: "3 из 10"
+      - source: meowdb-best-settings
+        note: "3 из 10"
+      - source: allthings-camera-settings
+        note: "3 на вкладке Display"
+      - source: spawningpoint-controller
+        note: "3 из 10"
+    variants:
+      - statement:
+          ru: "Motion Blur Strength по умолчанию 10."
+          en: "Motion Blur Strength defaults to 10."
+        sources:
+          - source: gtabase-settings
+            note: "10"
+
+  - id: setting-focus-rebind
+    statement:
+      ru: "Focus можно перенести с L3+R3 на touchpad."
+      en: "Focus can be moved from L3+R3 to the touchpad."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-controller-settings
+        note: "Перенос на touchpad"
+      - source: svg-features
+        note: "Перенос Focus"
+
+  - id: setting-vehicle-camera-height-default
+    statement:
+      ru: "Camera > Land & Water Vehicles > Height (All Vehicles) по умолчанию Medium."
+      en: "Camera > Land & Water Vehicles > Height (All Vehicles) defaults to Medium."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-driving-settings
+        note: "Medium, советует High"
+      - source: meowdb-best-settings
+        note: "Medium из трёх"
+      - source: allthings-camera-settings
+        note: "Medium в таблице"
+
+  - id: setting-metric-24h
+    statement:
+      ru: "В настройках можно перейти на метрические единицы и 24-часовой формат часов."
+      en: "Settings let you switch to metric units and a 24-hour clock."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: thegamer-settings
+        note: "UI > Units of Measurement"
+      - source: redbull-best-settings
+        note: "Советует метрику и 24 часа"
+
+  - id: setting-world-interaction-markers
+    statement:
+      ru: "Метки в мире и метки взаимодействия включаются отдельно: переключатели In-World Markers и Interaction Markers."
+      en: "Markers in the world and interaction markers have separate switches: In-World Markers and Interaction Markers."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: redbull-best-settings
+        note: "Оба, советует оставить"
+      - source: meowdb-best-settings
+        note: "Оба в UI > Navigation"

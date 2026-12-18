@@ -1,0 +1,325 @@
+# Источники темы "Убежища и гаражи". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: vgc-property
+  name: "VGC, Can you buy houses in GTA 6? Property, garages and safehouses explained"
+  url: https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-apartments
+  name: "Game Rant, All Apartments You Can Own in GTA 6"
+  url: https://gamerant.com/gta-6-all-apartments-properties-penthouses/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-penthouse
+  name: "Game Rant, How to Get the Free Penthouse & Supercar Garage in GTA 6"
+  url: https://gamerant.com/gta-6-penthouse-unlock-supercar-garage-free/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-safehouses
+  name: "Screen Rant, GTA 6: Every Free Story Safehouse & Apartment"
+  url: https://screenrant.com/gta-6-every-free-story-house/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-new-safehouse
+  name: "Insider Gaming, When Can You Get a New Safehouse in GTA 6"
+  url: https://insider-gaming.com/when-do-you-get-new-safehouse-gta-6-explained/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-ch1-house
+  name: "GamesRadar+, GTA 6 Chapter 1 walkthrough: Repair Jason's House"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/4/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-jasons-stash
+  name: "gta.wiki, Jason's Stash"
+  url: https://gta.wiki/w/Stash
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: vgc-ocean-beach
+  name: "VGC, GTA 6 Ocean Beach walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-ocean-beach-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-y-hotel
+  name: "AllThings.How, GTA 6 Y Hotel Guide: Suite 701"
+  url: https://allthings.how/gta-6-y-hotel-guide/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: timesaver-safehouses
+  name: "Timesaver, GTA 6 Safehouses: 5 Confirmed Homes"
+  url: https://timesaver.gg/blog/gta-6-safehouses
+  tier: D
+  kind: guide
+  origin: outputlag
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-giorgio
+  name: "PowerPyx, GTA 6 Giorgio Gallo (Character)"
+  url: https://www.powerpyx.com/gta-6-giorgio-gallo-character/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-customisation
+  name: "Red Bull, GTA 6 character customisation guide"
+  url: https://www.redbull.com/int-en/gta-6-character-customisation-guide
+  tier: B
+  kind: guide
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-tv-games
+  name: "games.gg, GTA 6 TV Games: How to Find and Play All Three"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-tv-games-how-to-find-and-play-all-three/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: digit-fast-travel
+  name: "Digit, GTA 6 fast travel guide"
+  url: https://www.digit.in/features/gaming/gta-6-fast-travel-guide-how-to-travel-across-leonida-quickly.html
+  tier: D
+  kind: guide
+  origin: digit
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-fast-travel
+  name: "Player.One, GTA 6 Fast Travel Guide"
+  url: https://www.player.one/gta-6-fast-travel-guide-how-skip-paradise-taxi-rydeme-rides-100-plus-cheaper-bus-train-option-164632
+  tier: B
+  kind: editorial
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-garages
+  name: "GTABase, How to Unlock Garages in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-garages
+  name: "NiaDB, GTA 6 Garages: Prices, Locations and Safehouses"
+  url: https://meowdb.com/gta6/garages
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: giga-garages
+  name: "GIGA, GTA 6: Alle 20 Garagen finden, freischalten, kaufen"
+  url: https://www.giga.de/games/gta-6-alle-20-garagen-finden-freischalten-kaufen--01M9B7KY07BGN4HZBQXA9Y1KRJ
+  tier: D
+  kind: guide
+  origin: giga
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-vintage-pack
+  name: "KeenGamer, Vintage Vice City Pack is now sold separately for $4.99"
+  url: https://www.keengamer.com/articles/news/grand-theft-auto-vis-vintage-vice-city-pack-is-now-sold-separately-for-4-99/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-vintage-pack
+  name: "Insider Gaming, GTA 6's free pre-order bonus now being offered as paid store purchase"
+  url: https://insider-gaming.com/gta-6s-free-pre-order-bonus-now-being-offered-as-paid-store-purchase/
+  tier: B
+  kind: editorial
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-gtaplus
+  name: "Player.One, GTA 6 Adds Optional GTA+ Story Mode Perks"
+  url: https://www.player.one/gta-6-adds-optional-gta-story-mode-perks-including-chapter-3-sports-car-garage-transit-164586
+  tier: B
+  kind: editorial
+  origin: rockstarintel
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-personal-vehicles
+  name: "GTABase, GTA 6 Personal Vehicles: How to Recover Destroyed & Impounded Cars"
+  url: https://www.gtabase.com/gta-6/articles/gta-6-personal-vehicles-guide
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: altchar-impound
+  name: "AltChar, How to Get Your Impounded Car Back"
+  url: https://www.altchar.com/guides/grand-theft-auto-6-how-to-get-your-impounded-car-back-a8ONq8g5VnT9
+  tier: D
+  kind: guide
+  origin: altchar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: slashgear-register
+  name: "SlashGear, How To Register A Car In GTA 6"
+  url: https://www.slashgear.com/2323394/how-to-register-car-gta-6/
+  tier: D
+  kind: guide
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-fitness-wellbeing
+  name: "Gfinity, GTA 6: Fitness & Wellbeing Explained"
+  url: https://www.gfinityesports.com/article/gta-6-fitness-wellbeing-explained
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-gyms
+  name: "PowerPyx, GTA 6 All Gym Locations (Fitness Centers)"
+  url: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: everyeye-gyms
+  name: "Everyeye.it, Quanto costerà allenarsi a Vice City in GTA 6?"
+  url: https://www.everyeye.it/notizie/trovano-palestre-leonida-913365.html
+  tier: D
+  kind: editorial
+  origin: everyeye
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabase-house-repairs
+  name: "GTABase, How to Repair Jason's House in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/how-to-repair-jasons-house-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesradar-ch1-feng-shui
+  name: "GamesRadar, GTA 6 Chapter 1 walkthrough: Feng Shui"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/12/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamertagmythras-bank
+  name: "GamertagMythras, GTA 6 bank limit guide"
+  url: https://gamertagmythras.com/blog/gta-6/gta-6-bank-limit-guide
+  tier: D
+  kind: guide
+  origin: gamertagmythras
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-cash-limit
+  name: "allthings.how, GTA 6 Cash Limit: The $20,000 Pocket Cap"
+  url: https://allthings.how/?p=363408
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-gyms
+  name: "games.gg, GTA 6 gym locations and membership prices"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-gym-locations-membership-prices/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: xboxplay-gyms
+  name: "Xbox Play, GTA 6 all gym locations and membership prices"
+  url: https://xboxplay.games/gta-6/gta-6-all-gym-locations-membership-prices-guide-77668
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: ofzen-stats
+  name: "Of Zen and Computing, GTA 6 stats guide"
+  url: https://www.ofzenandcomputing.com/gta-6-stats-guide-how-to-increase-health-stamina-and-focus/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: playerone-vintage-pack
+  name: "Player.One, GTA 6's Formerly Free Preorder Bonus Now Costs $4.99"
+  url: https://www.player.one/gta-6s-formerly-free-preorder-bonus-now-costs-499-free-gta-month-isnt-included-164567
+  tier: B
+  kind: editorial
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-vintage-pack
+  name: "GTA BOOM, Vintage Vice City Pack claim guide"
+  url: https://www.gtaboom.com/gta-6-vintage-vice-city-pack-claim-guide-3ca6
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11

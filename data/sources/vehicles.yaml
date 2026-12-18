@@ -1,0 +1,496 @@
+# Источники темы "Транспорт: угон, продажа, тюнинг, ремонт". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gtabase-mod-shops
+  name: "GTABase, All GTA 6 Mod Shop Locations"
+  url: https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-sell-cars
+  name: "GamesRadar+, How to Sell Cars and Bikes"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-respray
+  name: "GamesRadar+, How to Respray Cars"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-repair
+  name: "GamesRadar+, How to Repair a Car or Bike"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-repair-car-bike-how-to/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-refuel
+  name: "GamesRadar+, How to Refuel a Car or Bike"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-refuel-car-bike-how-to/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-cars
+  name: "GamesRadar+, GTA 6 Cars"
+  url: https://www.gamesradar.com/gta-6-cars/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-personal-vehicles
+  name: "GamesRadar+, Personal Vehicles: Register, Switch, Recover"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-keep-stolen-cars
+  name: "Screen Rant, How to Keep Stolen Cars"
+  url: https://screenrant.com/gta-6-how-to-keep-stolen-cars-register-where/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-swap-plates
+  name: "Game Rant, How to Swap Plates"
+  url: https://gamerant.com/gta-6-how-swap-plates/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-advanced-trackers
+  name: "Game Rant, Advanced Trackers Guide"
+  url: https://gamerant.com/gta-6-advanced-trackers-guide/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-helicopters
+  name: "Game Rant, How to Keep Helicopters"
+  url: https://gamerant.com/gta-6-keep-helicopters-helipad-location/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-nitrous
+  name: "Game Rant, How to Get and Use Nitrous"
+  url: https://gamerant.com/gta-6-how-get-use-nitrous-nos-vehicles/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-spend-money
+  name: "Game Rant, What to Spend Money On"
+  url: https://gamerant.com/gta-6-what-to-spend-money-on/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-fastest-car
+  name: "Game Rant, Fastest Car: Truffade Thrax"
+  url: https://gamerant.com/gta-6-fastest-car-truffade-thrax-locations-bugatti-veyron-grand-theft-auto-6/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-garages
+  name: "Game Rant, Store Cars: Garages and Little Boxes"
+  url: https://gamerant.com/gta-6-store-cars-garage-little-boxes/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-scooter-premium
+  name: "Game Rant, Is Scooter Bros Premium Worth It"
+  url: https://gamerant.com/gta-6-scooter-bros-premium-worth-it/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-refuel-boats
+  name: "Game Rant, How to Refuel Boats and Jet Skis"
+  url: https://gamerant.com/gta-6-refuel-boats-jet-skis-grand-theft-auto-6/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thegamer-randy-list
+  name: "TheGamer, Advanced Trackers and Randy's Car List"
+  url: https://www.thegamer.com/gta-6-advanced-trackers-how-to-remove-randys-car-list-guide/
+  tier: B
+  kind: editorial
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thegamer-planes
+  name: "TheGamer, Planes and Helicopters Early Game"
+  url: https://www.thegamer.com/gta-6-planes-helicopters-easy-locations-early-game/
+  tier: B
+  kind: editorial
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thegamer-scooter-bros
+  name: "TheGamer, Scooter Bros Complete Guide"
+  url: https://www.thegamer.com/gta-6-scooter-bros-delivery-vehicle-complete-guide-how-to-unlock/
+  tier: B
+  kind: editorial
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pcgamer-refuel-repair
+  name: "PC Gamer, How to Refuel and Repair Cars"
+  url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/
+  tier: B
+  kind: editorial
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pcgamer-toros
+  name: "PC Gamer, Pegassi Toros Location"
+  url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/
+  tier: B
+  kind: editorial
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pcgamer-first-plane
+  name: "PC Gamer, First Plane and Helicopter"
+  url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/
+  tier: B
+  kind: editorial
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vice-toros
+  name: "VICE, Pegassi Toros Location"
+  url: https://www.vice.com/en/article/gta-6-pegassi-toros-location/
+  tier: B
+  kind: editorial
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vice-money-fast
+  name: "VICE, How to Make Money Fast"
+  url: https://www.vice.com/en/article/gta-6-how-to-make-money-fast/
+  tier: B
+  kind: editorial
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-mod-shops
+  name: "KeenGamer, All 14 Mod Shop Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-14-mod-shop-locations-and-vehicle-customization/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-lose-cops
+  name: "KeenGamer, How to Lose the Cops"
+  url: https://www.keengamer.com/articles/guides/gta-6-how-to-lose-the-cops-and-clear-your-wanted-level/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-register-moses
+  name: "Beebom, Best Cars to Register with Moses"
+  url: https://beebom.com/gta-6-best-cars-to-register-with-moses/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-impound
+  name: "Beebom, Get Your Car Back from Impound"
+  url: https://beebom.com/gta-6-get-car-back-from-impound/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-nitrous
+  name: "Beebom, Nitrous Guide"
+  url: https://beebom.com/gta-6-nitrous-nos-guide/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-fastest-cars
+  name: "Red Bull, Fastest Cars and Vehicles"
+  url: https://www.redbull.com/ca-en/gta-6-fastest-cars-and-vehicles
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-early-cars
+  name: "Red Bull, Best Early Game Cars"
+  url: https://www.redbull.com/us-en/gta-6-best-early-game-cars-locations
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamingbible-car-mods
+  name: "Gaming Bible, 6 Essential Car Mods"
+  url: https://www.gamingbible.com/news/6-essential-gta-6-car-mods-815005-20261127
+  tier: B
+  kind: editorial
+  origin: gamingbible
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-register-first
+  name: "Gfinity, Best Vehicles to Register First"
+  url: https://www.gfinityesports.com/article/gta-6-best-vehicles-to-register-first
+  tier: B
+  kind: editorial
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-wanted
+  name: "Push Square, Wanted Level and Heat Explained"
+  url: https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained
+  tier: B
+  kind: editorial
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-acquire-vehicles
+  name: "GTABase, Can You Buy Cars in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-sell-cars
+  name: "GTABase, How to Sell Cars and Other Vehicles"
+  url: https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-toros
+  name: "Insider Gaming, Where to Find the Pegassi Toros"
+  url: https://insider-gaming.com/where-to-find-the-pegassi-toros-in-gta-6/
+  tier: D
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: theclick-buckme-gold
+  name: "TheClick, BuckMe Gold"
+  url: https://www.theclick.gg/?p=118439
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-owning-cars
+  name: "NiaDB, GTA 6 owning cars"
+  url: https://meowdb.com/gta6/owning-cars
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: xboxplay-keep-planes
+  name: "Xbox Play, GTA 6 How to Keep Planes: Hangars and Storage"
+  url: https://xboxplay.games/gta-6/gta-6-how-to-keep-planes-hangars-pegasus-storage-guide-77756
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: xboxplay-refuel-boats
+  name: "Xbox Play, GTA 6 How to Refuel Boats and Jet Skis"
+  url: https://xboxplay.games/gta-6/gta-6-how-to-refuel-boats-jet-skis-docks-guide-77495
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: spawningpoint-aircraft
+  name: "Spawning Point, GTA 6 planes, helicopters, boats guide"
+  url: https://spawningpoint.com/article/gta-6-planes-helicopters-boats-military-base-guide-2026
+  tier: D
+  kind: guide
+  origin: spawningpoint
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-fastest-cars
+  name: "Beebom, 7 Fastest Cars in GTA 6, Ranked by Speed"
+  url: https://beebom.com/gta-6-fastest-cars/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-fastest-cars
+  name: "games.gg, Fastest cars in GTA 6"
+  url: https://games.gg/grand-theft-auto-vi/guides/fastest-cars-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-repair-free
+  name: "GTABase, How to Repair Your Car for Free in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/how-to-repair-your-car-for-free-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-modshops-repairs
+  name: "GTABase, GTA 6 Mod Shops & Repairs"
+  url: https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-dale-mamba
+  name: "PowerPyx, Dale Mamba (Steal the Declasse Mamba GT) Walkthrough"
+  url: https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-register-cars
+  name: "Gfinity, GTA 6: How to Register Stolen Cars and Keep Them Permanently"
+  url: https://www.gfinityesports.com/article/gta-6-how-to-register-stolen-cars-and-keep-them-permanently
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vice-advanced-tracker
+  name: "Vice, GTA 6 advanced tracker removal"
+  url: https://www.vice.com/en/article/gta-6-advanced-tracker-removal/
+  tier: B
+  kind: guide
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-sell-cars
+  name: "Beebom, How to Sell Cars and Bikes in GTA 6"
+  url: https://beebom.com/gta-6-sell-cars-bikes/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-keep-planes
+  name: "Game Rant, How to Keep Planes in GTA 6"
+  url: https://gamerant.com/gta-6-keep-planes-hangar-location/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboom-over-and-out
+  name: "GTA BOOM, GTA 6 Over and Out walkthrough"
+  url: https://www.gtaboom.com/gta-6-over-and-out-walkthrough-b9e5
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gfinity-repair
+  name: "Gfinity, GTA 6: How to Repair Vehicles"
+  url: https://www.gfinityesports.com/article/gta-6-how-to-repair-vehicles
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: clutchpoints-repair
+  name: "ClutchPoints, How to repair your vehicle in GTA 6"
+  url: https://clutchpoints.com/gaming/how-to-repair-your-vehicle-in-gta-6
+  tier: D
+  kind: guide
+  origin: clutchpoints
+  licence: all rights reserved
+  accessed_at: 2026-12-11

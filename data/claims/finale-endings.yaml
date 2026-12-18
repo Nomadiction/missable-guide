@@ -1,0 +1,567 @@
+id: finale-endings
+title:
+  ru: "Финал и концовки"
+  en: "Finale and endings"
+spoiler: 3
+chapter_min: 5
+group: story
+order: 120
+
+claims:
+  - id: endings-count
+    statement:
+      ru: "Концовки делятся выбором с Мендесом на ветки моста, башни и болота. Гайды насчитывают от 6 до 14 вариантов, смотря как считать мелкие различия."
+      en: "Endings split at the Mendez choice into bridge, tower and swamp branches. Guides count 6 to 14 variants depending on how they count small differences."
+    status: verified
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-endings
+        note: "14"
+      - source: gtawiki-endings
+        note: "14"
+      - source: powerpyx-endings
+        note: "12 и больше"
+      - source: gamerant-endings
+        note: "9"
+      - source: insidergaming-endings
+        note: "9"
+      - source: pcgamer-endings
+        note: "9 замеченных: 5 мост, 3 башня, 1 болото"
+      - source: gfinity-endings
+        note: "4 моста и 3 тайных"
+      - source: screenrant-endings
+        note: "8 основных"
+      - source: meowdb-endings
+        note: "8"
+      - source: svg-endings
+        note: "6"
+      - source: digit-endings
+        note: "6"
+
+  - id: endings-factors
+    statement:
+      ru: "Концовку решают четыре вещи: выбор с Мендесом в Protective Custody, уровень отношений, Criminal Profile каждого героя и сумма в Family Savings."
+      en: "Four things decide the ending: the Mendez choice in Protective Custody, the relationship level, each protagonist's Criminal Profile and the Family Savings total."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-endings
+        note: "Четыре фактора"
+      - source: screenrant-endings
+        note: "То же"
+      - source: gamerant-endings
+        note: "То же"
+      - source: beebom-endings
+        note: "То же"
+      - source: gtawiki-endings
+        note: "То же"
+
+  - id: endings-branches
+    statement:
+      ru: "Ветка моста идёт, если Мендеса застрелили и пара вместе. Ветка болота идёт, если принять сделку Мендеса."
+      en: "The bridge branch follows if Mendez is shot and the couple is together. The swamp branch follows if you take Mendez's deal."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtawiki-endings
+        note: "Условия веток"
+      - source: powerpyx-endings
+        note: "То же"
+      - source: screenrant-endings
+        note: "То же"
+      - source: gamerant-endings
+        note: "То же"
+
+  - id: endings-tower-conditions
+    statement:
+      ru: "Ветка башни (Stay Down, Defend Jason) идёт при плохих отношениях или разрыве, если Мендеса застрелили."
+      en: "The tower branch (Stay Down, Defend Jason) follows a poor relationship or a breakup when Mendez is shot."
+    status: disputed
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-endings
+        note: "Плохие отношения и выстрел"
+      - source: screenrant-endings
+        note: "То же"
+      - source: pcgamer-endings
+        note: "Плохие отношения или разрыв"
+    variants:
+      - statement:
+          ru: "Ветка башни идёт, если пара не рассталась и приняла сделку."
+          en: "The tower branch follows if the couple stayed together and took the deal."
+        sources:
+          - source: gamerant-endings
+            note: "Вместе и сделка"
+      - statement:
+          ru: "Ветка башни идёт, если при плохих отношениях принять сделку Мендеса; пара вместе со сделкой попадает в финал на болоте."
+          en: "The tower branch follows a low relationship when you take Mendez's deal; together plus the deal leads to the swamp."
+        sources:
+          - source: vgc-endings
+            note: "Stay Down после сделки при низких отношениях"
+          - source: gfinity-endings
+            note: "Ветка с крыши после Take Deal"
+          - source: powerpyx-endings
+            note: "То же"
+          - source: svg-endings-explained
+            note: "Разрыв и сделка ведут к башне"
+      - statement:
+          ru: "Ветка башни идёт после сделки с Мендесом при любых отношениях и профиле: остаться с ним в башне значит болото, отбиться от засады значит Defend Jason или Stay Down."
+          en: "The tower branch follows taking Mendez's deal whatever the relationship or profile: staying with him at the tower leads to the swamp, fighting off the ambush leads to Defend Jason or Stay Down."
+        sources:
+          - source: comicbook-endings
+            note: "Башня после сделки, без условий"
+
+  - id: ending-swamp
+    statement:
+      ru: "Если принять сделку Мендеса, он убивает обоих героев в болоте."
+      en: "Taking Mendez's deal gets both protagonists killed by him in the swamp."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: svg-endings
+        note: "Концовка болота"
+      - source: screenrant-endings
+        note: "То же"
+      - source: gamerant-endings
+        note: "То же"
+      - source: gtawiki-endings
+        note: "То же"
+      - source: powerpyx-endings
+        note: "То же"
+
+  - id: ending-no-surrender
+    statement:
+      ru: "No Surrender на мосту: оба гибнут в перестрелке у заграждения при любом Criminal Profile."
+      en: "No Surrender on the bridge: both die in the shootout at the roadblock whatever their Criminal Profile."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-swim-for-it
+        note: "Исход"
+      - source: svg-endings
+        note: "То же"
+      - source: gamerant-endings
+        note: "То же"
+      - source: gtawiki-endings
+        note: "То же"
+
+  - id: ending-swim-for-it-violent
+    statement:
+      ru: "Swim For It при профиле Violent и хуже кончается тем, что полиция открывает огонь по паре."
+      en: "Swim For It with a Violent or worse profile ends with the police opening fire on the couple."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-swim-for-it
+        note: "Violent и хуже"
+      - source: gamerant-endings
+        note: "То же"
+      - source: gtawiki-endings
+        note: "То же"
+      - source: gamingbible-endings
+        note: "То же"
+
+  - id: ending-best
+    statement:
+      ru: "Лучшая концовка: Джейсон берёт вину на себя и садится в тюрьму, через два года Люсия выкупает его, и семья живёт вместе с Томасом."
+      en: "The best ending: Jason takes the blame and goes to prison, two years later Lucia buys his freedom and the family lives together with Thomas."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: svg-endings
+        note: "Исход"
+      - source: screenrant-endings
+        note: "То же"
+      - source: gtawiki-endings
+        note: "То же"
+      - source: powerpyx-endings
+        note: "То же"
+      - source: gamerant-endings
+        note: "То же"
+
+  - id: ending-best-relationship
+    statement:
+      ru: "Для лучшей концовки нужен уровень отношений Hot Together, 4 из 4."
+      en: "The best ending needs the Hot Together relationship level, 4 of 4."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-endings
+        note: "Hot Together"
+      - source: screenrant-swim-for-it
+        note: "То же"
+      - source: svg-endings
+        note: "То же"
+      - source: gamingbible-endings
+        note: "То же"
+      - source: powerpyx-endings
+        note: "То же"
+      - source: pcgamer-endings
+        note: "Hot Together 4/4"
+
+  - id: ending-best-savings
+    statement:
+      ru: "Для лучшей концовки нужно $2 000 000 в Family Savings."
+      en: "The best ending needs $2,000,000 in Family Savings."
+    status: verified
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-endings
+        note: "$2000000"
+      - source: screenrant-endings
+        note: "То же"
+      - source: gtawiki-endings
+        note: "То же"
+      - source: powerpyx-endings
+        note: "То же"
+      - source: gamingbible-endings
+        note: "То же"
+      - source: insidergaming-endings
+        note: "То же"
+      - source: vgc-endings
+        note: "$2000000"
+      - source: gfinity-endings
+        note: "То же"
+      - source: vice-profile
+        note: "То же"
+
+  - id: ending-best-profile
+    statement:
+      ru: "Для лучшей концовки у обоих героев должен быть профиль Professional."
+      en: "The best ending needs a Professional profile for both protagonists."
+    status: disputed
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-endings
+        note: "Professional у обоих"
+      - source: screenrant-swim-for-it
+        note: "То же"
+      - source: insidergaming-endings
+        note: "То же"
+      - source: vgc-endings
+        note: "Professional у обоих"
+      - source: vice-profile
+        note: "То же"
+      - source: svg-endings-explained
+        note: "Professional нужен обоим"
+    variants:
+      - statement:
+          ru: "Хватает Hardened или Professional."
+          en: "Hardened or Professional is enough."
+        sources:
+          - source: gamerant-endings
+            note: "Hardened или Professional"
+          - source: gamingbible-endings
+            note: "То же"
+      - statement:
+          ru: "Хватает любого профиля ниже Psycho."
+          en: "Any profile below Psycho is enough."
+        sources:
+          - source: comicbook-endings
+            note: "Профиль ниже Psycho"
+
+  - id: ending-savings-reach-family
+    statement:
+      ru: "При $2 000 000 в Family Savings деньги доходят до семьи и в плохой концовке: Эйб привозит их родным Люсии, Томас растёт в большом доме."
+      en: "With $2,000,000 in Family Savings the money reaches the family even in a bad ending: Abe brings it to Lucia's family and Thomas grows up in a big house."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-endings
+        note: "Эпилог с деньгами"
+      - source: gamerant-endings
+        note: "То же"
+      - source: gtawiki-endings
+        note: "То же"
+      - source: powerpyx-endings
+        note: "То же"
+      - source: gamingbible-endings
+        note: "То же"
+
+  - id: ending-breakup-500k
+    statement:
+      ru: "В ветке разрыва при $500 000 и больше Джейсон сбегает и оставляет сумку денег."
+      en: "In the breakup branch, with $500,000 or more, Jason runs and leaves a bag of money."
+    status: disputed
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-endings
+        note: "$500000 и больше"
+      - source: gamingbible-endings
+        note: "То же"
+      - source: insidergaming-endings
+        note: "То же"
+      - source: vgc-endings
+        note: "Порог $500000, про сумку не пишет"
+      - source: svg-endings-explained
+        note: "От $500000 Джейсон оставляет деньги"
+    variants:
+      - statement:
+          ru: "В этой ветке есть только деление по $2 000 000."
+          en: "This branch splits only at $2,000,000."
+        sources:
+          - source: gamerant-endings
+            note: "Только $2000000"
+          - source: gtawiki-endings
+            note: "То же"
+
+  - id: finale-protective-custody-choice
+    statement:
+      ru: "В Protective Custody Мендеса можно застрелить или дождаться подсказки Take Deal. От этого зависит, кто ведёт финал: Кэл с Брайаном или Мендес."
+      en: "In Protective Custody you can shoot Mendez or wait for the Take Deal prompt. That decides who leads the finale: Cal and Brian or Mendez."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtawiki-protective-custody
+        note: "Выбор в миссии"
+      - source: screenrant-endings
+        note: "То же"
+      - source: gamerant-endings
+        note: "То же"
+      - source: gtaboom-protective-custody
+        note: "То же"
+
+  - id: finale-end-of-the-road
+    statement:
+      ru: "Если в Protective Custody выбрать Shoot Mendez, последняя миссия The End of the Road начинается сама сразу после неё. Что идёт после Take Deal, спорно (ch5-take-deal-path)."
+      en: "If you pick Shoot Mendez in Protective Custody, the final mission, The End of the Road, starts right after it. What follows Take Deal is disputed (ch5-take-deal-path)."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtawiki-end-of-the-road
+        note: "Порядок миссий"
+      - source: powerpyx-endings
+        note: "То же"
+      - source: svg-endings
+        note: "То же"
+      - source: screenrant-endings
+        note: "То же"
+      - source: gamerant-endings
+        note: "То же"
+      - source: beebom-endings
+        note: "То же"
+
+  - id: finale-point-of-no-return
+    statement:
+      ru: "Финал начинается со встречи с Эйбом в его офисе, перед ней игра предупреждает, что пути назад не будет."
+      en: "The finale starts with the meeting at Abe's office, and the game warns there is no way back before it."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamingbible-endings
+        note: "Офис Эйба"
+      - source: gtaboom-protective-custody
+        note: "Предупреждение на карте"
+      - source: insidergaming-point-of-no-return
+        note: "Точка невозврата"
+
+  - id: finale-after-credits-return
+    statement:
+      ru: "После титров игра возвращает к точке перед Protective Custody, и выбор с Мендесом можно переиграть."
+      en: "After the credits the game returns you to before Protective Custody, so the Mendez choice can be replayed."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gamerant-post-game
+        note: "До Protective Custody"
+      - source: screenrant-endings
+        note: "То же"
+      - source: powerpyx-endings
+        note: "То же"
+      - source: gamingbible-endings
+        note: "У офиса Эйба"
+      - source: meowdb-missables
+        note: "Перед вопросом Proceed"
+      - source: meowdb-choices
+        note: "Выбор с Мендесом в Protective Custody"
+
+  - id: finale-relationship-lock
+    statement:
+      ru: "После точки невозврата отношения и профиль поменять трудно, а Irredeemable не снять совсем: надёжный путь это раннее сохранение."
+      en: "After the point of no return, relationship and profile are hard to change and Irredeemable cannot be undone: an earlier save is the reliable route."
+    status: disputed
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-post-game
+        note: "Отношения заблокированы"
+      - source: beebom-endings
+        note: "Нужен ранний сейв"
+      - source: digit-endings
+        note: "То же"
+      - source: gtawiki-relationship
+        note: "Фиксируется после финала"
+      - source: meowdb-relationship
+        note: "Держать сохранение до финала"
+      - source: vgc-endings
+        note: "Поменять трудно"
+      - source: vice-profile
+        note: "Irredeemable не снять"
+    variants:
+      - statement:
+          ru: "Профиль и отношения можно менять и после, чтобы получить другую концовку."
+          en: "Profile and relationship can still be changed afterwards to reach another ending."
+        sources:
+          - source: gamingbible-endings
+            note: "Можно менять"
+
+  - id: finale-no-mission-replay
+    statement:
+      ru: "Повтора миссий в игре нет."
+      en: "The game has no mission replay."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: bgr-no-mission-replay
+        note: "Повтора нет"
+      - source: gtabase-endings
+        note: "То же, советует ручные сохранения"
+
+  - id: postgame-free-roam
+    statement:
+      ru: "После титров свободная игра продолжается, доступны оба героя."
+      en: "Free roam continues after the credits, with both protagonists available."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-endings
+        note: "Оба героя"
+      - source: gamerant-post-game
+        note: "То же"
+      - source: digit-endings
+        note: "То же"
+
+  - id: postgame-100-checklist
+    statement:
+      ru: "После финала открывается полный чеклист прохождения на 100% (Progress > Stats)."
+      en: "The full 100% checklist opens after the finale (Progress > Stats)."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-endings
+        note: "Чеклист"
+      - source: gtawiki-end-of-the-road
+        note: "В наградах миссии"
+      - source: digit-endings
+        note: "То же"
+
+  - id: postgame-credits-scene
+    statement:
+      ru: "Сцена после титров: Кэл Хэмптон ждёт, пока расшифруются файлы с жёсткого диска, засыпает и просыпается, когда расшифровка готова."
+      en: "The post-credits scene: Cal Hampton waits for the hard drive files to decrypt, falls asleep and wakes when they are done."
+    status: verified
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insidergaming-hard-drive
+        note: "Ждёт расшифровки, засыпает"
+      - source: beebom-hard-drive
+        note: "Файлы с жёсткого диска"
+      - source: playerone-post-credits
+        note: "Расшифровка файлов"
+      - source: gamesgg-cal-ending
+        note: "То же"
+
+  - id: finale-trophy
+    statement:
+      ru: "За финальную миссию дают трофей You Gotta Know When to Get Off."
+      en: "Finishing the final mission gives the trophy You Gotta Know When to Get Off."
+    status: verified
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "Список трофеев, остальные списки вышли до релиза"
+      - source: allthings-trophies
+        note: "За финальную миссию"
+      - source: finalboss-trophies
+        note: "То же"

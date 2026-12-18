@@ -1,0 +1,720 @@
+id: robberies
+title:
+  ru: "Ограбления и скупщики"
+  en: "Robberies and fences"
+spoiler: 2
+chapter_min: 4
+group: money
+order: 50
+
+claims:
+  - id: stickup-threaten
+    statement:
+      ru: "Ограбление магазина: прицелиться в продавца (L2), нажать квадрат и держать его на прицеле, пока он выгребает кассу."
+      en: "A store hold-up: aim at the clerk (L2), press Square and keep the gun on them while they empty the register."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gfinity-robbery
+        note: "Квадрат, держать прицел"
+      - source: meowdb-stickups
+        note: "Текст справки"
+      - source: pcgamer-safe-codes
+        note: "Угроза открывает кассу"
+
+  - id: stickups-for-100
+    statement:
+      ru: "Для 100% нужно 50 разных ограблений магазинов (Stick Ups), они собраны на карте во вкладке Robberies."
+      en: "100% needs 50 different Stick Ups, listed on the map under Robberies."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-100-checklist
+        note: "50"
+      - source: redbull-100-checklist
+        note: "То же"
+      - source: finalboss-smash
+        note: "Вкладка карты"
+
+  - id: stickups-total
+    statement:
+      ru: "Всего на карте 91 ограбление магазинов."
+      en: "There are 91 Stick Ups on the map in total."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: finalboss-smash
+        note: "91"
+      - source: powerup-stickups
+        note: "91"
+      - source: spawningpoint-hideouts
+        note: "91"
+    variants:
+      - statement:
+          ru: "Ограблений магазинов до 63."
+          en: "There are up to 63 Stick Ups."
+        sources:
+          - source: meowdb-robberies
+            note: "До 63"
+
+  - id: any-store-robbable
+    statement:
+      ru: "С самого начала игры можно ограбить почти любой магазин, кафе или винный магазин с кассой."
+      en: "From the start you can rob almost any convenience store, restaurant or liquor store with a till."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-money
+        note: "Почти любой"
+      - source: gamesgg-store
+        note: "То же"
+      - source: redbull-beginners
+        note: "Почти любое место с самого начала"
+      - source: gfinity-robbery
+        note: "Магазины, кафе, винные с кассой"
+
+  - id: store-closes-after
+    statement:
+      ru: "Ограбленный магазин закрывается и показывает на карте \"Currently closed\", а потом открывается снова; срок не указан."
+      en: "A robbed store closes and shows \"Currently closed\" on the map, then reopens later; no timer is given."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Исправлено закрытие после ограбления"
+      - source: insidergaming-robberies
+        note: "Закрывается и восстанавливается"
+      - source: meowdb-stickups
+        note: "Текст карточки"
+
+  - id: restock-smaller-take
+    statement:
+      ru: "Если ограбить магазин снова до пополнения кассы, добыча будет меньше."
+      en: "Robbing a store again before it restocks gives a smaller take."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gfinity-robbery
+        note: "Меньше добыча"
+      - source: meowdb-robberies
+        note: "То же"
+
+  - id: map-card-take
+    statement:
+      ru: "Карточка цели на карте показывает охрану (Low, Medium, High) и примерную добычу; это оценка, а не выплата."
+      en: "A target's map card shows Security (Low, Medium, High) and an estimated take; it is an estimate, not a payout."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: meowdb-robberies
+        note: "Снимки карточек"
+      - source: pcgamer-safe-codes
+        note: "Охрана и сумма"
+      - source: gamesradar-illegal-ops
+        note: "Оценка"
+
+  - id: safe-code-focus
+    statement:
+      ru: "У запертого сейфа два варианта: ввести код или заложить взрывчатку; Focus подсвечивает сотрудника, который знает код."
+      en: "A locked safe offers Enter Code or Plant Explosive; Focus highlights the staff member who knows the code."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: meowdb-robberies
+        note: "Справка"
+      - source: pcgamer-safe-codes
+        note: "Код у персонала"
+      - source: gamerant-payday-hamlet
+        note: "Код у сотрудника или в компьютере"
+
+  - id: safe-codes-random
+    statement:
+      ru: "Коды сейфов в магазинах и ломбардах случайны для каждого сохранения, а в заданиях Ясмани коды постоянные."
+      en: "Safe codes in stores and pawn shops are random per save, while safes in Yasmani's jobs have fixed codes."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-robberies
+        note: "Случайные"
+      - source: pcgamer-avery-safe
+        note: "Код ломбарда случайный"
+      - source: vgc-avery-safe
+        note: "Код случайный"
+      - source: gamesgg-safe-codes
+        note: "Магазины и ломбарды меняются, задания Ясмани нет"
+
+  - id: smash-n-grab
+    statement:
+      ru: "В ювелирных и ломбардах витрины поднимают тревогу; если сначала отключить пульт охраны в подсобке, до полиции будет больше времени."
+      en: "In jewellery and pawn shops the cases set off the alarm; disarming the security panel in the back office first buys time before the police arrive."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gfinity-robbery
+        note: "Пульт"
+      - source: beebom-fences
+        note: "Подсобка, охрана"
+      - source: redbull-profile
+        note: "Отключить тревогу"
+      - source: meowdb-robberies
+        note: "То же"
+
+  - id: smash-unlock
+    statement:
+      ru: "Ломбарды открываются для налётов после Coffee Break (глава 2), ювелирные после заданий Ясмани (глава 3)."
+      en: "Pawn shop smash-and-grabs open after Coffee Break (Chapter 2), jewellery stores after Yasmani's jobs (Chapter 3)."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: finalboss-smash
+        note: "Порядок открытия"
+      - source: beebom-fences
+        note: "Ювелирные с Ясмани"
+
+  - id: completion-robbery-rows
+    statement:
+      ru: "Для 100% кроме банков нужны 8 хранилищ, 34 налёта на витрины, 50 ограблений магазинов и продажа скупщикам: $100 000 наркотиков, $100 000 украшений, $250 000 меченых денег."
+      en: "Besides banks, 100% needs 8 vaults, 34 smash-and-grabs, 50 Stick Ups and fencing $100,000 of narcotics, $100,000 of jewellery and $250,000 of marked bills."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-100-checklist
+        note: "Строки списка"
+      - source: redbull-100-checklist
+        note: "То же"
+      - source: meowdb-robberies
+        note: "То же"
+
+  - id: snap-gun
+    statement:
+      ru: "Задания Ясмани с ювелирными (глава 3) дают Snap Gun: он открывает задние двери без тревоги."
+      en: "Yasmani's jewellery jobs (Chapter 3) give the Snap Gun, which opens back doors without the alarm."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-fences
+        note: "Snap Gun"
+      - source: beebom-fences
+        note: "То же"
+      - source: screenrant-rob-banks
+        note: "Двери без тревоги"
+
+  - id: fence-goods-types
+    statement:
+      ru: "Скупщики берут три вида товара: наркотики, украшения и меченые деньги, и цену по каждому видно при наведении на значок."
+      en: "Fences buy three kinds of goods: narcotics, jewellery and marked bills, and hovering over their icon shows the rate for each."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-fences
+        note: "Шкала и наведение"
+      - source: beebom-fences
+        note: "Ставки"
+      - source: meowdb-robberies
+        note: "То же"
+
+  - id: fences-seven
+    statement:
+      ru: "Скупщиков семь: пять для товара и двое для машин (Мозес и Рэнди)."
+      en: "There are seven fences: five for goods and two for cars (Moses and Randy)."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-fences
+        note: "Пять и два"
+      - source: meowdb-robberies
+        note: "То же"
+      - source: beebom-fences
+        note: "То же"
+
+  - id: fence-rates
+    statement:
+      ru: "Ставки (наркотики, украшения, меченые деньги): Брайан в главе 1 всё очень низко, Данк с главы 2 низко, низко, очень низко, Тайрон в главе 3 высоко, средне, средне, Ясмани в главе 3 средне, высоко, высоко."
+      en: "Rates (narcotics, jewellery, marked bills): Brian in Chapter 1 very low on all, Dunk from Chapter 2 low, low, very low, Tyrone in Chapter 3 high, medium, medium, Yasmani in Chapter 3 medium, high, high."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-fences
+        note: "Таблица"
+      - source: redbull-fences
+        note: "То же"
+      - source: gamesgg-stash
+        note: "То же"
+
+  - id: fence-payment
+    statement:
+      ru: "В начале игры деньги за товар приходят в почтовый ящик у дома Джейсона, позже на банковский счёт."
+      en: "Early on, fence money arrives in the mailbox outside Jason's house, later in the bank account."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-fences
+        note: "Почтовый ящик"
+      - source: meowdb-robberies
+        note: "Платёж через BuckMe"
+      - source: gamesgg-fences
+        note: "Сначала почтовый ящик, потом счёт"
+      - source: gtawiki-fences
+        note: "Сначала ящик, потом перевод"
+    variants:
+      - statement:
+          ru: "Тайрон и Ясмани платят наличными на месте."
+          en: "Tyrone and Yasmani pay cash on the spot."
+        sources:
+          - source: redbull-fences
+            note: "Наличными"
+
+  - id: partner-fence
+    statement:
+      ru: "Если вы вдвоём и сумка в багажнике, напарник может сам уехать и продать товар скупщику."
+      en: "When the pair is together and the bag is in the trunk, the partner can drive off and sell it to a fence."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-fences
+        note: "Fence Goods"
+      - source: gamesgg-stash
+        note: "То же"
+      - source: rockstar-launch-updates
+        note: "Исправлена передача сумок"
+
+  - id: marked-bills-jammer
+    statement:
+      ru: "Меченые деньги бесполезны до глушилки красящих пакетов из миссии Credit Check (глава 3): без неё пакет взрывается и деньги пропадают."
+      en: "Marked bills are worthless before the Dye Pack Jammer from Credit Check (Chapter 3): without it the dye pack bursts and the money is lost."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-fences
+        note: "Credit Check"
+      - source: pcgamer-atm
+        note: "Глушилка"
+      - source: vgc-bad-luck
+        note: "Нужен Credit Check"
+      - source: gamerant-little-cuba
+        note: "Без неё провал"
+
+  - id: mugging
+    statement:
+      ru: "Прохожего можно ограбить: прицелиться и нажать треугольник; он может сопротивляться, а попытка может дать одну звезду."
+      en: "A pedestrian can be robbed: aim and press Triangle; they may resist, and the attempt can bring one star."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gfinity-robbery
+        note: "Треугольник"
+      - source: allthings-mugging
+        note: "Справка, одна звезда"
+      - source: meowdb-robberies
+        note: "Ценности прохожего"
+
+  - id: atm-winch
+    statement:
+      ru: "Уличный банкомат вырывают машиной с лебёдкой, и нужна глушилка; после трёх ювелирных заданий Ясмани даёт наводки на банкоматы."
+      en: "A street ATM is pulled out with a winched vehicle and needs the jammer; after the three jewellery jobs Yasmani gives ATM tips."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pcgamer-atm
+        note: "Лебёдка и наводки"
+      - source: beebom-fences
+        note: "То же"
+      - source: gamesgg-stash
+        note: "Глушилка"
+
+  - id: threats-free-profile
+    statement:
+      ru: "Угрозы при ограблении Criminal Profile не портят, портит лишнее насилие."
+      en: "Threats during a robbery do not hurt the Criminal Profile; needless violence does."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-profile
+        note: "Угрозы бесплатны"
+      - source: redbull-profile
+        note: "Чистое ограбление"
+      - source: gamesgg-store
+        note: "То же"
+
+  - id: illegal-ops-40
+    statement:
+      ru: "Нелегальных точек банд 40, одна только в Ultimate Edition, поэтому для 100% нужно 39."
+      en: "There are 40 gang illegal operations, one is Ultimate Edition only, so 100% needs 39."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: insidergaming-illegal-ops
+        note: "40, одна в Ultimate"
+      - source: gamesradar-illegal-ops
+        note: "40"
+      - source: meowdb-gangs
+        note: "Точка Ultimate Edition"
+
+  - id: gang-op-key-valuables
+    statement:
+      ru: "Точка банды засчитывается, только когда забраны все ценности из списка: сейфы, особое оружие, машины, часы."
+      en: "A gang operation counts only once all its Key Valuables are taken: safes, variant weapons, vehicles, watches."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "Иначе не засчитают"
+      - source: gamerant-illegal-ops
+        note: "Все ценности"
+      - source: gamesradar-illegal-ops
+        note: "Список на карточке"
+
+  - id: gang-op-disbanded
+    statement:
+      ru: "После налёта точка помечается \"Gang temporarily disbanded\", а позже банда возвращается с обычной добычей."
+      en: "After a hit the operation shows \"Gang temporarily disbanded\", and later the gang returns with ordinary loot."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: insidergaming-robberies
+        note: "Возвращается"
+      - source: gamesradar-illegal-ops
+        note: "Через несколько дней"
+      - source: meowdb-gangs
+        note: "Текст карточки"
+
+  - id: gang-ops-gradual
+    statement:
+      ru: "Точки банд открываются постепенно по сюжету: первые, Kolt & Associates и Kingfishers, в главе 2."
+      en: "Gang operations open gradually with the story: the first, Kolt & Associates and Kingfishers, in Chapter 2."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: insidergaming-illegal-ops
+        note: "Постепенно"
+      - source: pushsquare-trophy
+        note: "Kingpin Bowling в главе 2"
+      - source: meowdb-gangs
+        note: "По главам"
+
+  - id: bank-small-drawer-safe
+    statement:
+      ru: "Малый банк засчитывается, только когда обчищены и касса, и сейф."
+      en: "A small bank counts only once both the cash drawer and the safe are looted."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-rob-banks
+        note: "Касса и сейф"
+      - source: redbull-100-checklist
+        note: "То же"
+
+  - id: banks-open-credit-check
+    statement:
+      ru: "Малые банки и Payday Loans открываются с миссией Credit Check в главе 3, где Карим даёт глушилку."
+      en: "Small banks and Payday Loans open with Credit Check in Chapter 3, where Karim gives the jammer."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-rob-banks
+        note: "Credit Check"
+      - source: redbull-100-checklist
+        note: "То же"
+      - source: gamesradar-credit-check
+        note: "То же"
+      - source: gamerant-payday-southside
+        note: "То же"
+
+  - id: vaults-unlock
+    statement:
+      ru: "Хранилища открываются после задания Ясмани That's Where the Money Is…, оно доступно после VCIA Takedown в главе 4."
+      en: "Vaults open after Yasmani's That's Where the Money Is…, available after VCIA Takedown in Chapter 4."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-bank-vaults
+        note: "После задания"
+      - source: gamesradar-vaults
+        note: "Ждать в кафе"
+      - source: powerpyx-tail-van
+        note: "То же"
+
+  - id: vault-tail-van
+    statement:
+      ru: "Хранилище своим оборудованием не открыть: нужно издалека проследить за инкассатором, охранник сам открывает дверь, и пока она открыта, заходишь."
+      en: "You cannot open a vault yourself: tail the security van from a distance, the guard opens the door, and you get in while it is open."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-vaults
+        note: "Без своих инструментов"
+      - source: gamerant-bank-vaults
+        note: "Инкассатор"
+      - source: powerpyx-tail-van
+        note: "Дистанция"
+
+  - id: vault-deposit-boxes
+    statement:
+      ru: "В стенах хранилища ячейки: их простреливают или взрывают, внутри случайные деньги или украшения."
+      en: "Vault walls have deposit boxes: shoot or blow them open for random cash or jewellery."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-vaults
+        note: "Ячейки"
+      - source: gamerant-bank-vaults
+        note: "То же"
+      - source: gamerant-bank-stealth
+        note: "То же"
+
+  - id: van-tip-price
+    statement:
+      ru: "Ясмани продаёт наводку на инкассатора за $10 000."
+      en: "Yasmani sells a security van tip for $10,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-tail-van
+        note: "$10000"
+      - source: gamesradar-vaults
+        note: "То же"
+      - source: meowdb-robberies
+        note: "Buy Tip ($10,000)"
+
+  - id: vault-payout
+    statement:
+      ru: "Добыча хранилища зависит от банка: по карточке на карте от $65 000 в Fleeca Tequesta до $205 000 в Lombank Downtown, обычно около $100 000."
+      en: "A vault's take depends on the bank: its map card ranges from $65,000 at Fleeca Tequesta to $205,000 at Lombank Downtown, usually around $100,000."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-bank-vaults
+        note: "От $65000 до $205000"
+      - source: powerpyx-tail-van
+        note: "Обычно около $100000"
+      - source: gamesradar-vaults
+        note: "От $60000"
+      - source: keengamer-bank-robbery
+        note: "От $65000 до $205000 по банкам"
+      - source: rankedboost-robberies
+        note: "Lombank Downtown $135-205 тысяч"
+    variants:
+      - statement:
+          ru: "Хранилище приносит не меньше $100 000."
+          en: "A vault brings at least $100,000."
+        sources:
+          - source: gamerant-bank-vaults
+            note: "Не меньше $100000"
+
+  - id: payday-loans-seven
+    statement:
+      ru: "Payday Loans семь, каждое засчитывается, когда обчищены касса и сейф в подсобке."
+      en: "There are seven Payday Loans jobs; each counts once the counter and the back-room safe are looted."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-100-checklist
+        note: "7"
+      - source: redbull-100-checklist
+        note: "Касса и сейф"
+      - source: meowdb-robberies
+        note: "7"
+
+  - id: yasmani-payday-tip
+    statement:
+      ru: "Наводка Ясмани на Payday Loans в Rockridge и Southside примерно удваивает добычу: деньги лежат в маленьком сейфе на высокой полке."
+      en: "Yasmani's Payday Loans tip for Rockridge and Southside roughly doubles the take: the cash is in a small safe on a tall shelf."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-yasmani-payday
+        note: "Первый источник"
+      - source: gamerant-payday-rockridge
+        note: "Добыча примерно вдвое больше, маленький сейф на полке"
+
+  - id: bad-luck-trophy
+    statement:
+      ru: "Трофей Bad Luck, I Guess: ограбить Payday Loans в Little Cuba Люсией без Джейсона и уйти от полиции пешком, после Credit Check."
+      en: "The Bad Luck, I Guess trophy: rob the Little Cuba Payday Loans as Lucia without Jason and lose the police on foot, after Credit Check."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-bad-luck
+        note: "Условия"
+      - source: insidergaming-bad-luck
+        note: "То же"
+      - source: gamerant-little-cuba
+        note: "То же"
+
+  - id: armored-truck-street
+    statement:
+      ru: "Инкассаторы ездят между банками с хранилищами в Downtown и Ocean Beach, и машину можно ограбить прямо на улице, взорвав задние двери."
+      en: "Armoured trucks drive between the vault banks in Downtown and Ocean Beach, and one can be robbed on the street by blowing the rear doors."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: insidergaming-armored-trucks
+        note: "Маршруты, двери"
+      - source: gamesradar-vaults
+        note: "Ограбить на улице"
+
+  - id: yasmani-marked-bills
+    statement:
+      ru: "Лучшую цену за меченые деньги даёт Ясмани."
+      en: "Yasmani pays the best rate for marked bills."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-rob-banks
+        note: "Лучший курс"
+      - source: meowdb-robberies
+        note: "Высоко"
+      - source: beebom-fences
+        note: "То же"

@@ -1,0 +1,466 @@
+id: random-events
+title:
+  ru: "Случайные события и встречи"
+  en: "Random events and encounters"
+spoiler: 1
+chapter_min: 1
+group: activities
+order: 30
+
+claims:
+  - id: re-no-map-icon
+    statement:
+      ru: "У случайных событий нет значка на карте и экрана задания: их находят по звуку (крики, сирены, выстрелы) или видят на дороге, а Focus показывает, откуда звук."
+      en: "Random events have no map icon or mission prompt: you find them by sound (shouting, sirens, gunfire) or by sight, and Focus points to the source."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-unmarked
+        note: "Без меток и подсказок задания"
+      - source: gtarocks-random-events
+        note: "Значка нет, слушать, Focus"
+      - source: freeroam-random-events
+        note: "Нет метки и подсказки"
+
+  - id: re-count-developer
+    statement:
+      ru: "По словам Стивена Мессинджера из Rockstar, встреч в игре больше 1000."
+      en: "Rockstar's Steven Messinger says the game has over 1,000 encounters."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: shazoo-encounters-1000
+        note: "Больше 1000, со слов Rockstar"
+      - source: timesaver-random-events
+        note: "Пересказ того же интервью"
+
+  - id: re-repeat-rules
+    statement:
+      ru: "По словам Rockstar, событие, пройденное до конца, больше не появляется."
+      en: "Per Rockstar, an event you complete never spawns again."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: shazoo-encounters-1000
+        note: "Режимы повтора со слов Rockstar"
+      - source: freeroam-random-events
+        note: "Пересказ того же интервью"
+      - source: gtarocks-random-events
+        note: "Выполненное не возвращается"
+
+  - id: re-plane-crash-once
+    statement:
+      ru: "Крушение самолёта с наркотиками в главе 1 по словам Rockstar показывается один раз, даже если его пропустить."
+      en: "Per Rockstar, the Chapter 1 drug plane crash is shown only once, even if you ignore it."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: shazoo-encounters-1000
+        note: "Пример уникальной сцены, глава 1"
+
+  - id: re-plane-crash-yacht
+    statement:
+      ru: "В болотах лежит разбившийся самолёт с кокаином и запиской пилота; записка ведёт к яхте Undaunted, где тоже есть кокаин, и метки на карте нет ни у того, ни у другого."
+      en: "A crashed plane in the swamps holds cocaine and a pilot's note that leads to the yacht Undaunted with more cocaine, with no map marker for either."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-unmarked
+        note: "Самолёт, записка, яхта Undaunted"
+      - source: gtawiki-random-events-vi
+        note: "Plane Crash и Cocaine Yacht"
+      - source: freeroam-random-events
+        note: "Кокаин в самолёте"
+
+  - id: re-not-in-100
+    statement:
+      ru: "Отдельной строки для случайных событий в чеклисте 100% нет."
+      en: "The 100% checklist has no row for random events."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-100-checklist
+        note: "35 строк, событий нет"
+      - source: gamerant-100-checklist
+        note: "Событий в списке нет"
+      - source: gtarocks-random-events
+        note: "Не отдельная категория"
+
+  - id: re-kinds
+    statement:
+      ru: "Встречи бывают разными: просьбы о помощи, преступления на улице, ловушки, животные, мистика, и во многих можно выбрать, помочь человеку или помешать."
+      en: "Encounters range from people asking for help and street crimes to traps, animals and the paranormal, and many let you choose to help or hinder."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-random-events-vi
+        note: "Помочь или помешать"
+      - source: dexerto-npc-encounters
+        note: "Восемь категорий встреч"
+      - source: gtarocks-random-events
+        note: "Три типа запуска"
+
+  - id: re-time-of-day
+    statement:
+      ru: "Многие события привязаны ко времени суток: часть идёт только ночью или в узкое окно, например с 2 до 4 часов."
+      en: "Many events depend on the time of day: some run only at night or in a narrow window such as 2 to 4 AM."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-random-events-vi
+        note: "Ночью, в 20, 22, 3 часа"
+      - source: gtarocks-random-events
+        note: "С 2 до 4 ночи"
+      - source: beebom-no-paws
+        note: "С 21 до 4"
+
+  - id: re-chapter-gated
+    statement:
+      ru: "Часть событий появляется только с определённой главы или после сюжетной миссии, чаще всего с главы 2 или 3."
+      en: "Some events appear only from a given chapter or after a story mission, most often Chapter 2 or 3."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-random-events-vi
+        note: "Пометки Unlocked: Chapter N"
+      - source: gtarocks-random-events
+        note: "Чаще главы 2 и 3"
+      - source: beebom-no-paws
+        note: "С главы 3"
+      - source: gamerant-sahara-driver
+        note: "Глава 3"
+
+  - id: re-protagonist
+    statement:
+      ru: "Большинство событий доступно обоим героям, но несколько привязаны к одному."
+      en: "Most events work for both protagonists, but a few are tied to one of them."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-random-events-vi
+        note: "Jason only у пары событий"
+      - source: timesaver-random-events
+        note: "Часть видели у одного героя"
+
+  - id: re-criminal-passenger
+    statement:
+      ru: "В Vice City к Джейсону в машину может сесть вооружённый незнакомец: он велит проехать на красный и везёт к банде, а если разобраться с бандой на месте, откроется склад с деньгами."
+      en: "In Vice City an armed stranger may get into Jason's car, make him run a red light and lead him to a gang; clear the gang on arrival to open a warehouse with cash."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-criminal-passenger
+        note: "Красный свет, склад с деньгами"
+      - source: zero1-criminal-passenger
+        note: "Склад с деньгами"
+
+  - id: re-burned-man
+    statement:
+      ru: "В Vice City грузовик Sahara таранит машину на перекрёстке; если вытащить водителя, он просит стать лжесвидетелем, а деньги приходят через BuckMe спустя несколько игровых дней."
+      en: "In Vice City a Sahara truck rams a car at an intersection; pull the driver out and he asks you to be a false witness, with the money arriving via BuckMe days later."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-burned-man
+        note: "Только Vice City, выплата позже"
+      - source: gamerant-burned-man
+        note: "Ждать долго, сон не ускоряет"
+      - source: gtawiki-random-events-vi
+        note: "Sahara Van Crash"
+
+  - id: re-burned-man-payout
+    statement:
+      ru: "Взятка даёт около $10 000-12000, а с шантажом выходит $18 750."
+      en: "The bribe pays about $10,000-12,000, and blackmail brings it to $18,750."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-burned-man
+        note: "$10-12 тысяч, шантаж $18750"
+      - source: gamerant-burned-man
+        note: "$12000 и $18750"
+    variants:
+      - statement:
+          ru: "С повторной выплатой выходит до $37 500."
+          en: "With a second payment it reaches up to $37,500."
+        sources:
+          - source: gtarocks-random-events
+            note: "До $37500"
+
+  - id: re-sahara-courier
+    statement:
+      ru: "С главы 3 курьер Sahara у разбитого грузовика может попросить развезти три посылки: за это $438 через BuckMe, прибавка Focus и плюс к профилю."
+      en: "From Chapter 3 a Sahara courier by a wrecked truck may ask you to deliver three packages, for $438 via BuckMe, a Focus boost and a positive profile mark."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-sahara-driver
+        note: "$438, Focus, плюс к профилю"
+    variants:
+      - statement:
+          ru: "Курьер Sahara платит $700 через BuckMe, а позже приходит кепка Sahara Mirage Cap."
+          en: "The Sahara courier pays $700 via BuckMe, and a Sahara Mirage Cap arrives later."
+        sources:
+          - source: vgc-sahara-driver
+            note: "$700 и кепка"
+          - source: theclick-sahara-driver
+            note: "Встречаются $438 и $700"
+
+  - id: re-dumpster-lawyer
+    statement:
+      ru: "В переулках Vice City из мусорных баков вылезает адвокат, часто во время погони, просит таблетки Zombix и в обмен даёт совет; встречается не один раз."
+      en: "In Vice City alleys a lawyer pops out of dumpsters, often during a police chase, asks for Zombix pills and gives advice in return; you meet him more than once."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-dumpster-lawyer
+        note: "Zombix, часто в погоне"
+      - source: gtawiki-random-events-vi
+        note: "Повторяющаяся встреча"
+      - source: gameshorizon-dumpster-lawyer
+        note: "Три встречи"
+
+  - id: re-dumpster-k17
+    statement:
+      ru: "На последней из трёх встреч адвокат за часть наркотиков отдаёт пистолет Dumpster K17 MCD, а сами встречи идут в любом порядке."
+      en: "At the last of three meetings, the lawyer gives you the Dumpster K17 MCD pistol for a share of your narcotics; the meetings can happen in any order."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gameshorizon-dumpster-lawyer
+        note: "После третьей встречи"
+      - source: gtawiki-random-events-vi
+        note: "Даёт Dumpster K17 MCD"
+      - source: screenrant-dumpster-lawyer
+        note: "Три встречи, пистолет в конце"
+
+  - id: re-bridge-streamer
+    statement:
+      ru: "На эстакаде в центре Vice City стример срывается с края, и его можно вытащить."
+      en: "On a downtown Vice City overpass a streamer slips off the edge, and you can pull him up."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-bridge-streamer
+        note: "+1% Focus, плюс к профилю"
+      - source: gtawiki-random-events-vi
+        note: "Стримеры срываются с моста"
+
+  - id: re-profile-help-crime
+    statement:
+      ru: "Помощь прохожему идёт в плюс к профилю, даже когда сама помощь преступна, например помочь угнать машину."
+      en: "Helping a stranger counts as positive even when the help is a crime, such as helping steal a car."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-profile
+        note: "Плюс за помощь с угоном"
+
+  - id: re-hunter-laird
+    statement:
+      ru: "На грунтовке в болотах можно найти раненного по ошибке охотника в костюме оленя; если отвезти его в больницу, в награду будет снайперская винтовка Hunter's Laird 350 и прибавка Focus."
+      en: "On a swamp dirt road you may find a hunter in a deer costume shot by mistake; drive him to hospital for the Hunter's Laird 350 sniper rifle and a Focus boost."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtaboom-hunters-laird
+        note: "Винтовка и прибавка Focus"
+      - source: gtawiki-random-events-vi
+        note: "Винтовка за поездку"
+      - source: gameriv-hunters-laird
+        note: "+3% Focus"
+
+  - id: re-manhunt-couch
+    statement:
+      ru: "В Vice City женщина просит помочь погрузить диван в пикап, после чего героя усыпляют, и он просыпается на острове Hyde Island, где на него охотятся; так можно попасть обоими героями, а можно сразу приплыть на остров."
+      en: "In Vice City a woman asks for help loading a couch into a pickup, then the hero is knocked out and wakes on Hyde Island for a manhunt; both heroes can trigger it, or simply sail to the island."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-manhunt
+        note: "Диван или сразу на остров"
+      - source: gtawiki-random-events-vi
+        note: "Couch Trap"
+      - source: vgc-paranormal
+        note: "Похищение на остров"
+
+  - id: re-manhunt-reward
+    statement:
+      ru: "За Manhunt дают всего $30 000 и снайперскую винтовку Island Poacher FF-50, которую надо снять с тела Охотника самому."
+      en: "Manhunt pays $30,000 in total plus the Island Poacher FF-50 sniper rifle, which you must take from the Hunter's body yourself."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-manhunt
+        note: "Две выплаты по $15000"
+      - source: gtarocks-random-events
+        note: "$30000 и FF-50"
+      - source: vgc-paranormal
+        note: "Island Poacher Sniper Rifle"
+
+  - id: re-lucky-dog
+    statement:
+      ru: "Если минут пять плавать в открытом море вдали от лодок и островов, героя спасает пёс на гидроцикле, везёт на свой остров и выкапывает тайник примерно на $1 200; от сюжета это не зависит, трофея нет."
+      en: "Swim in open sea for about five minutes away from boats and islands and a dog on a jet ski rescues you, takes you to his island and digs up a stash of about $1,200; story progress does not matter and there is no trophy."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insider-lucky-dog
+        note: "5 минут, $1200, без трофея"
+      - source: gtarocks-random-events
+        note: "Около $1200"
+      - source: gamesgg-lucky-dog
+        note: "Пересказ Insider Gaming"
+
+  - id: re-kingfisher-deer-ambush
+    statement:
+      ru: "Убитый олень на дороге бывает приманкой: если его сдвинуть, нападают двое из Kingfishers, а в их пикапе кокаин, деньги и дробовик."
+      en: "A dead deer on the road can be bait: move it and two Kingfishers attack, and their truck holds cocaine, cash and a shotgun."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-random-events-vi
+        note: "Kingfisher Ambush"
+
+  - id: re-naked-gene-watch
+    statement:
+      ru: "В районе Ocean Beach в Vice City голый мужчина по имени Gene просит отвезти его домой; по дороге за машиной гонятся, а у дома нужно выгородить его перед женой: тогда он отдаёт часы Haute Grandeur, а если сказать правду, часов не будет."
+      en: "Around Ocean Beach in Vice City a naked man named Gene asks for a ride home; you are chased on the way, and at the house you must cover for him to his wife: then he gives you a Haute Grandeur watch, while telling the truth gets nothing."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gamerant-gene-choice
+        note: "Выгородить даёт часы, правда нет"
+      - source: keengamer-watches
+        note: "Погоня, Cover for Gene"
+
+  - id: re-marbelle-hotel-safe
+    statement:
+      ru: "В заброшенном отеле Marbelle на NW 8th Street в южном Crosstown заходят сзади с фонарём и на втором этаже за открытой дверью справа переживают мистическую встречу; наверху записка с кодом 955214, а сейф внизу даёт часы Crowex Ambassador 'Breakfast' и наличные."
+      en: "In the abandoned Marbelle Hotel on NW 8th Street, southern Crosstown, enter from the back with a flashlight and survive a supernatural encounter behind the open door on the right upstairs; a note above gives code 955214, and the safe downstairs holds a Crowex Ambassador 'Breakfast' watch and cash."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-watches
+        note: "Код 955214, часы и наличные"
+      - source: beebom-watches
+        note: "Тот же путь и код"
+
+  - id: re-vr-gamer-house-safe
+    statement:
+      ru: "В доме у пристани Key Lento Marina жильцы меняются; если внутри игрок в VR-шлеме, в доме есть сейф с часами B&G Ark Royal Quantum, а при других жильцах нужно уйти и вернуться или загрузить сохранение."
+      en: "In a house by Key Lento Marina the occupants vary; if a VR gamer is inside, the house has a safe with a B&G Ark Royal Quantum watch; otherwise leave and return or reload a save."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-watches
+        note: "Сначала VR-игрок, потом сейф"
+      - source: beebom-watches
+        note: "Перезагрузка до VR-игрока"

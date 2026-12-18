@@ -1,0 +1,7 @@
+- id: tip-golf-challenges-where
+  topic: activities
+  priority: 1
+  advice:
+    ru: "Испытания по гольфу делайте в King Gator или Frontier: большой гольф и Dino Golf в них не засчитываются."
+    en: "Do the golf challenges at King Gator or Frontier: full golf and Dino Golf do not count for them."
+  based_on: [golf-challenges-paid, golf-courses]

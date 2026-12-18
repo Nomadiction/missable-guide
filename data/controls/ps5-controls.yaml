@@ -1,0 +1,721 @@
+# Раскладка PS5. Факты за записями лежат в data/claims/ps5-controls-settings.yaml.
+
+- id: ctrl-default-map
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Карта", en: "Map"}
+  input: "touchpad"
+
+- id: ctrl-default-pause
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Меню паузы", en: "Pause menu"}
+  input: "options"
+
+- id: ctrl-default-phone
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Достать телефон", en: "Take out the phone"}
+  input: "up"
+
+- id: ctrl-default-waink
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Приложение WAiNK", en: "WAiNK app"}
+  input: "hold:up"
+
+- id: ctrl-default-focus
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Режим Focus", en: "Focus"}
+  input: "L3+R3"
+
+- id: ctrl-default-weapon-wheel
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Колесо оружия и снаряжения", en: "Weapon wheel"}
+  input: "hold:L1"
+
+- id: ctrl-default-look-behind
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Оглянуться", en: "Look behind"}
+  input: "hold:R3"
+
+- id: ctrl-default-radio
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Переключить радио", en: "Change radio station"}
+  input: "left"
+
+- id: ctrl-default-partner-menu
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Меню партнёра", en: "Partner menu"}
+  input: "hold:right"
+
+- id: ctrl-default-quick-navigation
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-general]
+  scheme: default
+  context: general
+  action: {ru: "Быстрая навигация", en: "Quick navigation"}
+  input: "hold:down"
+
+- id: ctrl-default-walk
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-sticks]
+  scheme: default
+  context: on_foot
+  action: {ru: "Ходьба", en: "Move"}
+  input: "left_stick"
+
+- id: ctrl-default-look
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-sticks]
+  scheme: default
+  context: on_foot
+  action: {ru: "Обзор", en: "Look around"}
+  input: "right_stick"
+
+- id: ctrl-default-steer
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-sticks]
+  scheme: default
+  context: vehicle
+  action: {ru: "Руль", en: "Steer"}
+  input: "left_stick"
+
+- id: ctrl-default-yell
+  spoiler: 0
+  chapter_min: 0
+  claims: [control-default-yell]
+  scheme: default
+  context: vehicle
+  action: {ru: "Крикнуть на водителя", en: "Yell at a driver"}
+  input: "R3"
+
+- id: ctrl-default-exit-engine-running
+  spoiler: 0
+  chapter_min: 0
+  claims: [control-default-exit-engine-running]
+  scheme: default
+  context: vehicle
+  action: {ru: "Выйти, не глуша мотор", en: "Exit with the engine running"}
+  input: "double:triangle"
+
+- id: ctrl-default-pitch-roll
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-sticks]
+  scheme: default
+  context: aircraft
+  action: {ru: "Тангаж и крен", en: "Pitch and roll"}
+  input: "left_stick"
+
+- id: ctrl-default-run
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-on-foot]
+  scheme: default
+  context: on_foot
+  action: {ru: "Бег (нажать левый стик)", en: "Run (click the left stick)"}
+  input: "L3"
+
+- id: ctrl-default-jump
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-on-foot]
+  scheme: default
+  context: on_foot
+  action: {ru: "Прыжок и лазание", en: "Jump and climb"}
+  input: "cross"
+
+- id: ctrl-default-crouch
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-on-foot]
+  scheme: default
+  context: on_foot
+  action: {ru: "Присесть", en: "Crouch"}
+  input: "circle"
+
+- id: ctrl-default-rest
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-on-foot]
+  scheme: default
+  context: on_foot
+  action: {ru: "Сесть или отдохнуть", en: "Rest or sit"}
+  input: "hold:circle"
+
+- id: ctrl-default-melee
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-on-foot]
+  scheme: default
+  context: on_foot
+  action: {ru: "Ближний бой", en: "Melee"}
+  input: "square"
+
+- id: ctrl-default-interact
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-on-foot]
+  scheme: default
+  context: on_foot
+  action: {ru: "Взаимодействие", en: "Interact"}
+  input: "triangle"
+
+- id: ctrl-default-talk
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-on-foot]
+  scheme: default
+  context: on_foot
+  action: {ru: "Заговорить с человеком", en: "Interact with people"}
+  input: "hold:L2"
+
+- id: ctrl-default-cover
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-on-foot]
+  scheme: default
+  context: on_foot
+  action: {ru: "Укрытие", en: "Take cover"}
+  input: "R1"
+
+- id: ctrl-default-shoot
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-on-foot]
+  scheme: default
+  context: on_foot
+  action: {ru: "Выстрел", en: "Shoot"}
+  input: "R2"
+
+- id: ctrl-default-aim
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Прицелиться", en: "Aim"}
+  input: "hold:L2"
+
+- id: ctrl-default-aim-shoot
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Выстрел", en: "Shoot"}
+  input: "R2"
+
+- id: ctrl-default-zoom
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Приближение или траектория броска", en: "Zoom or throw path"}
+  input: "R3"
+
+- id: ctrl-default-scope-in
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Приблизить оптику", en: "Scope zoom in"}
+  input: "up"
+
+- id: ctrl-default-scope-out
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Отдалить оптику", en: "Scope zoom out"}
+  input: "down"
+
+- id: ctrl-default-switch-shoulder
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Сменить плечо", en: "Switch shoulder"}
+  input: "left"
+
+- id: ctrl-default-detonate
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Взорвать заряды", en: "Detonate explosives"}
+  input: "right"
+
+- id: ctrl-default-quick-swap
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Быстрая смена оружия", en: "Quick swap weapon"}
+  input: "triangle"
+
+- id: ctrl-default-quick-throw
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Быстрый бросок взрывчатки", en: "Quick throw"}
+  input: "hold:R1"
+
+- id: ctrl-default-holster
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aiming]
+  scheme: default
+  context: aiming
+  action: {ru: "Убрать оружие", en: "Holster weapon"}
+  input: "L1"
+
+- id: ctrl-default-lock-on
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-melee]
+  scheme: default
+  context: melee
+  action: {ru: "Захват цели и стрейф", en: "Lock on and strafe"}
+  input: "hold:L2"
+
+- id: ctrl-default-punch
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-melee]
+  scheme: default
+  context: melee
+  action: {ru: "Удар", en: "Punch or kick"}
+  input: "square"
+
+- id: ctrl-default-heavy-attack
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-melee]
+  scheme: default
+  context: melee
+  action: {ru: "Сильный удар", en: "Heavy attack"}
+  input: "hold:square"
+
+- id: ctrl-default-block
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-melee]
+  scheme: default
+  context: melee
+  action: {ru: "Блок", en: "Block"}
+  input: "hold:cross"
+
+- id: ctrl-default-counter
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-melee]
+  scheme: default
+  context: melee
+  action: {ru: "Контрудар или уклон перед ударом", en: "Counter or dodge before a hit"}
+  input: "cross"
+
+- id: ctrl-default-grapple
+  spoiler: 0
+  chapter_min: 0
+  claims: [control-default-grapple]
+  scheme: default
+  context: melee
+  action: {ru: "Захват противника", en: "Grapple"}
+  input: "hold:R2"
+
+- id: ctrl-default-accelerate
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Газ", en: "Accelerate"}
+  input: "R2"
+
+- id: ctrl-default-brake
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Тормоз и задний ход", en: "Brake and reverse"}
+  input: "L2"
+
+- id: ctrl-default-handbrake
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Ручник", en: "Handbrake"}
+  input: "cross"
+
+- id: ctrl-default-vehicle-shoot
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Стрельба из машины", en: "Shoot from a vehicle"}
+  input: "R1"
+
+- id: ctrl-default-exit-vehicle
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Выйти", en: "Exit vehicle"}
+  input: "triangle"
+
+- id: ctrl-default-door-hit
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Удар дверью или ногой", en: "Hit with door or kick"}
+  input: "square"
+
+- id: ctrl-default-duck
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Пригнуться", en: "Duck"}
+  input: "hold:circle"
+
+- id: ctrl-default-signal-left
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Левый поворотник", en: "Left turn signal"}
+  input: "left"
+
+- id: ctrl-default-signal-right
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Правый поворотник", en: "Right turn signal"}
+  input: "right"
+
+- id: ctrl-default-vehicle-menu
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Меню машины", en: "Vehicle menu"}
+  input: "hold:left"
+
+- id: ctrl-default-horn
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-vehicle]
+  scheme: default
+  context: vehicle
+  action: {ru: "Сигнал или нитро", en: "Horn or nitrous"}
+  input: "L3"
+
+- id: ctrl-default-headlights
+  spoiler: 0
+  chapter_min: 0
+  claims: [control-default-headlights]
+  scheme: default
+  context: vehicle
+  action: {ru: "Фары", en: "Headlights"}
+  input: "circle"
+
+- id: ctrl-default-bike-brake
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-bike]
+  scheme: default
+  context: bicycle
+  action: {ru: "Тормоз", en: "Brake"}
+  input: "L2"
+
+- id: ctrl-default-bike-sprint
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-bike]
+  scheme: default
+  context: bicycle
+  action: {ru: "Ускориться", en: "Sprint"}
+  input: "cross"
+
+- id: ctrl-default-bunnyhop
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-bike]
+  scheme: default
+  context: bicycle
+  action: {ru: "Банни-хоп", en: "Bunnyhop"}
+  input: "circle"
+
+- id: ctrl-default-bell
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-bike]
+  scheme: default
+  context: bicycle
+  action: {ru: "Звонок", en: "Bell"}
+  input: "L3"
+
+- id: ctrl-default-bike-melee
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-bike]
+  scheme: default
+  context: bicycle
+  action: {ru: "Ближний бой", en: "Melee"}
+  input: "square"
+
+- id: ctrl-default-dismount
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-bike]
+  scheme: default
+  context: bicycle
+  action: {ru: "Слезть", en: "Dismount"}
+  input: "triangle"
+
+- id: ctrl-default-pedal
+  spoiler: 0
+  chapter_min: 0
+  claims: [control-default-bike-pedal]
+  scheme: default
+  context: bicycle
+  action: {ru: "Крутить педали", en: "Pedal"}
+  input: "R2"
+
+- id: ctrl-default-throttle-up
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aircraft]
+  scheme: default
+  context: aircraft
+  action: {ru: "Тяга или набор высоты", en: "Throttle up or climb"}
+  input: "R2"
+
+- id: ctrl-default-throttle-down
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aircraft]
+  scheme: default
+  context: aircraft
+  action: {ru: "Сброс тяги или снижение", en: "Throttle down or descend"}
+  input: "L2"
+
+- id: ctrl-default-yaw-left
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aircraft]
+  scheme: default
+  context: aircraft
+  action: {ru: "Поворот влево", en: "Yaw or turn left"}
+  input: "square"
+
+- id: ctrl-default-yaw-right
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aircraft]
+  scheme: default
+  context: aircraft
+  action: {ru: "Поворот вправо", en: "Yaw or turn right"}
+  input: "circle"
+
+- id: ctrl-default-landing-gear
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aircraft]
+  scheme: default
+  context: aircraft
+  action: {ru: "Шасси", en: "Landing gear"}
+  input: "L3"
+
+- id: ctrl-default-aircraft-shoot
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aircraft]
+  scheme: default
+  context: aircraft
+  action: {ru: "Стрельба", en: "Shoot"}
+  input: "R1"
+
+- id: ctrl-default-aircraft-exit
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-aircraft]
+  scheme: default
+  context: aircraft
+  action: {ru: "Выйти", en: "Exit"}
+  input: "triangle"
+
+- id: ctrl-default-swim-faster
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-swim-parachute]
+  scheme: default
+  context: swimming
+  action: {ru: "Плыть быстрее", en: "Swim faster"}
+  input: "L3"
+
+- id: ctrl-default-dive
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-swim-parachute]
+  scheme: default
+  context: swimming
+  action: {ru: "Нырнуть", en: "Dive"}
+  input: "R1"
+
+- id: ctrl-default-surface
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-swim-parachute]
+  scheme: default
+  context: swimming
+  action: {ru: "Всплыть", en: "Surface"}
+  input: "cross"
+
+- id: ctrl-default-parachute-open
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-swim-parachute]
+  scheme: default
+  context: parachute
+  action: {ru: "Раскрыть парашют", en: "Open parachute"}
+  input: "cross"
+
+- id: ctrl-default-parachute-brake-left
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-swim-parachute]
+  scheme: default
+  context: parachute
+  action: {ru: "Тормоз левой стропой", en: "Left brake"}
+  input: "L2"
+
+- id: ctrl-default-parachute-brake-right
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-swim-parachute]
+  scheme: default
+  context: parachute
+  action: {ru: "Тормоз правой стропой", en: "Right brake"}
+  input: "R2"
+
+- id: ctrl-default-parachute-detach
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-default-swim-parachute]
+  scheme: default
+  context: parachute
+  action: {ru: "Отцепить парашют", en: "Detach parachute"}
+  input: "triangle"
+
+- id: ctrl-classic-run
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-classic-on-foot]
+  scheme: classic
+  context: on_foot
+  action: {ru: "Бег", en: "Run"}
+  input: "cross"
+
+- id: ctrl-classic-jump
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-classic-on-foot]
+  scheme: classic
+  context: on_foot
+  action: {ru: "Прыжок и лазание", en: "Jump and climb"}
+  input: "square"
+
+- id: ctrl-classic-melee
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-classic-on-foot]
+  scheme: classic
+  context: on_foot
+  action: {ru: "Ближний бой", en: "Melee"}
+  input: "circle"
+
+- id: ctrl-classic-crouch
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-classic-on-foot]
+  scheme: classic
+  context: on_foot
+  action: {ru: "Присесть", en: "Crouch"}
+  input: "L3"
+
+- id: ctrl-classic-rest
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-classic-on-foot]
+  scheme: classic
+  context: on_foot
+  action: {ru: "Сесть или отдохнуть", en: "Rest or sit"}
+  input: "hold:L3"
+
+- id: ctrl-classic-duck
+  spoiler: 0
+  chapter_min: 0
+  claims: [controls-classic-vehicle-duck]
+  scheme: classic
+  context: vehicle
+  action: {ru: "Пригнуться", en: "Duck"}
+  input: "hold:square"

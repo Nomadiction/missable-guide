@@ -1,0 +1,202 @@
+# Источники темы "Районы Vice City и Vice Beach". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gamerant-tattoo-shops
+  name: "Game Rant, All Tattoo Shop Locations in GTA 6"
+  url: https://gamerant.com/gta-6-all-tattoo-shop-locations/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-vc-robberies
+  name: "KeenGamer, GTA 6 Vice City Robberies: All Locations and Safe Codes"
+  url: https://www.keengamer.com/articles/guides/gta-6-vice-city-robberies-all-locations-and-safe-codes/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-jewelry-stores
+  name: "KeenGamer, All 20 Jewelry Store Locations in GTA 6"
+  url: https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-litter-labs
+  name: "KeenGamer, All 20 Kitty Litter Lab Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-20-kitty-litter-lab-locations-and-how-to-destroy-them/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: comicbook-litter-labs
+  name: "ComicBook, How Many Kitty Litter Labs Are There in GTA 6"
+  url: https://comicbook.com/gaming/feature/how-many-kitty-litter-labs-are-there-in-gta-6-every-location-reward/
+  tier: B
+  kind: guide
+  origin: comicbook
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-fences
+  name: "Red Bull, GTA 6 Fence Locations"
+  url: https://www.redbull.com/us-en/gta-6-fence-locations-guide
+  tier: B
+  kind: guide
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: outputlag-map
+  name: "Outputlag, GTA 6 Map: All 5 Counties, Cities and Towns in Leonida"
+  url: https://outputlag.com/guides/gta-6-map/
+  tier: D
+  kind: guide
+  origin: rockstar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+
+- id: gtawiki-vicecity
+  name: "gta.wiki, Vice City"
+  url: https://gta.wiki/w/Vice_City
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-vicebeach
+  name: "gta.wiki, Vice Beach"
+  url: https://gta.wiki/w/Vice_Beach
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-la-perle
+  name: "gta.wiki, La Perle"
+  url: https://gta.wiki/w/La_Perle
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-balsero
+  name: "gta.wiki, Balsero"
+  url: https://gta.wiki/w/Balsero
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-southside
+  name: "gta.wiki, Southside"
+  url: https://gta.wiki/w/Southside
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-rockridge
+  name: "gta.wiki, Rockridge"
+  url: https://gta.wiki/w/Rockridge
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-tequesta
+  name: "gta.wiki, Tequesta"
+  url: https://gta.wiki/w/Tequesta
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-waxman-island
+  name: "gta.wiki, Waxman Island"
+  url: https://gta.wiki/w/Waxman_Island
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-bayside
+  name: "gta.wiki, Bayside"
+  url: https://gta.wiki/w/Bayside
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+
+- id: gta6sec-vice-dale
+  name: "gta6sec, GTA 6 Vice-Dale County Map"
+  url: https://gta6sec.com/map/vice-dale-county.html
+  tier: D
+  kind: fan_db
+  origin: gta6sec
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-la-perle
+  name: "NiaDB, La Perle"
+  url: https://meowdb.com/gta6/map/la-perle
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+
+- id: rockstar-leonida-poster
+  name: "Rockstar Games, Leonida Map Poster (Artwork & Wallpapers)"
+  url: https://www.rockstargames.com/VI/media/artwork-wallpapers
+  tier: A
+  kind: official
+  origin: rockstar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pcgamer-map
+  name: "PC Gamer, The GTA 6 map: Vice City, Ambrosia, and everything in between"
+  url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-map/
+  tier: B
+  kind: guide
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesradar-ingame-map
+  name: "GamesRadar+, Here's the full GTA 6 map of Leonida we've unlocked so far"
+  url: https://www.gamesradar.com/gta-6-map/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtadb-landmarks
+  name: "gtadb.org, landmarks of the GTA VI map (gtadb.org and all contributors)"
+  url: https://github.com/rolux/gtadb.org/blob/main/map/data/6/landmarks.json
+  tier: C
+  kind: fan_db
+  origin: gtadb
+  licence: CC BY 4.0
+  accessed_at: 2026-12-11

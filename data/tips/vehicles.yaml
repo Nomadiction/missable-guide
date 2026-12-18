@@ -1,0 +1,25 @@
+- id: tip-vehicles-respray-heat
+  topic: vehicles
+  priority: 1
+  advice:
+    ru: "Если под звёздами появился значок машины, уйдите от погони и перекрасьтесь в Pay 'n' Spray или смените машину."
+    en: "If a car icon shows under the stars, lose the chase and respray at Pay 'n' Spray, or switch cars."
+  based_on: [vehicles-car-heat-respray, vehicles-pns-not-while-seen]
+
+- id: tip-vehicles-sell-intact
+  topic: vehicles
+  spoiler: 2
+  chapter_min: 3
+  priority: 2
+  advice:
+    ru: "Продавайте угнанные машины целыми: за состояние платят больше, а цену заранее покажет WAiNK."
+    en: "Sell stolen cars intact: condition pays more, and WAiNK shows the price first."
+  based_on: [vehicles-condition-price, vehicles-toros-bonus]
+
+- id: tip-vehicles-early-cars
+  topic: vehicles
+  priority: 2
+  advice:
+    ru: "Для первой бесплатной регистрации присмотритесь к Vapid Firebug Dominator у мотеля La Cascara: нитро и нагнетатель у него уже стоят."
+    en: "For the first free registration consider the Vapid Firebug Dominator at the La Cascara motel: it already has nitrous and a supercharger."
+  based_on: [vehicles-firebug-dominator]

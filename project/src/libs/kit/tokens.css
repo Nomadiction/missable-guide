@@ -1,0 +1,67 @@
+/*
+  Design tokens. Colours come from the Telegram theme (--tg-theme-*, bound by libs/telegram) with fallbacks
+  for the browser. Fallback contrast, worst case of page and surface background (WCAG ratio, floor 4.5:1):
+  light text 15.2, hint 4.75, link 4.98, danger 5.85, warning 7.08, button text 5.56;
+  dark text 14.0, hint 6.25, link 7.25, danger 6.86, warning 9.42, button text 4.88.
+  Inside Telegram the theme wins even where its hint colour is below 4.5:1 (some built-in themes are), since the
+  hint then matches the rest of the client the player chose. Main text and links never use the hint colour.
+*/
+:root {
+  --color-bg: var(--tg-theme-bg-color, #ffffff);
+  --color-surface: var(--tg-theme-secondary-bg-color, #f2f2f6);
+  --color-text: var(--tg-theme-text-color, #1c1c1e);
+  --color-hint: var(--tg-theme-hint-color, #6b6b70);
+  --color-link: var(--tg-theme-link-color, #1f66c6);
+  --color-accent: var(--tg-theme-button-color, #1f66c6);
+  --color-accent-text: var(--tg-theme-button-text-color, #ffffff);
+  --color-danger: var(--tg-theme-destructive-text-color, #b3261e);
+  --color-warning-fill: #fff1cc;
+  --color-warning-text: #6e4a00;
+  --color-border: color-mix(in srgb, var(--color-text) 14%, transparent);
+  --color-focus: var(--color-link);
+
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-size-small: 0.8125rem;
+  --font-size-body: 1rem;
+  --font-size-title: 1.375rem;
+  --font-size-section: 1.0625rem;
+  --line-height: 1.45;
+
+  /* Vertical rhythm by name: inside a block, between items of a list, between sections of a screen. */
+  --space-tight: 0.25rem;
+  --space-item: 0.75rem;
+  --space-section: 1.5rem;
+  --space-screen: 1rem;
+
+  /* Tap targets: a control a finger aims at, a full-width row, and the WCAG 2.5.8 floor for a link in a list. */
+  --target-control: 2.75rem;
+  --target-row: 3rem;
+  --target-list-link: 1.5rem;
+
+  /* Width of the reading column on a tablet or desktop. A phone uses its whole width. */
+  --layout-max-width: 40rem;
+
+  --border-accent: 0.25rem;
+  --radius-control: 0.625rem;
+  --radius-card: 0.875rem;
+  --radius-badge: 0.375rem;
+
+  /* Layers: the only stacking levels in the app. */
+  --layer-header: 10;
+
+  --focus-ring: 2px solid var(--color-focus);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: var(--tg-theme-bg-color, #17181c);
+    --color-surface: var(--tg-theme-secondary-bg-color, #222329);
+    --color-text: var(--tg-theme-text-color, #f2f2f5);
+    --color-hint: var(--tg-theme-hint-color, #a3a3ab);
+    --color-link: var(--tg-theme-link-color, #7fb2ff);
+    --color-accent: var(--tg-theme-button-color, #2f6fd0);
+    --color-danger: var(--tg-theme-destructive-text-color, #ff8a80);
+    --color-warning-fill: #3d3000;
+    --color-warning-text: #ffd866;
+  }
+}

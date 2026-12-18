@@ -1,0 +1,244 @@
+# Источники темы "Финал и концовки". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gtabase-endings
+  name: "GTABase, All GTA 6 Endings Explained"
+  url: https://www.gtabase.com/gta-6/articles/gta-6-endings-explained
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-endings
+  name: "Beebom, GTA 6 Endings"
+  url: https://beebom.com/gta-6-endings/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: svg-endings
+  name: "SVG, How Many Endings GTA 6 Has"
+  url: https://www.svg.com/2325206/gta-6-how-many-endings/
+  tier: B
+  kind: editorial
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-endings
+  name: "Game Rant, All Endings and Requirements"
+  url: https://gamerant.com/gta-6-all-endings-requirements/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-post-game
+  name: "Game Rant, Post-Game Content Explained"
+  url: https://gamerant.com/gta-6-post-game-content-explained/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-endings
+  name: "Screen Rant, Complete Ending Guide"
+  url: https://screenrant.com/gta-6-complete-ending-guide/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-swim-for-it
+  name: "Screen Rant, Swim For It or No Surrender"
+  url: https://screenrant.com/gta-6-swim-for-it-no-surrender-ending-choice/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamingbible-endings
+  name: "Gaming Bible, Chapter 5 All Endings Explained"
+  url: https://www.gamingbible.com/news/gta-6-chapter-5-all-endings-explained-668193-20261204
+  tier: B
+  kind: editorial
+  origin: gamingbible
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-trophy-guide
+  name: "KeenGamer, Trophy Guide: All 55 Trophies"
+  url: https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: bgr-no-mission-replay
+  name: "BGR, GTA 6 Removed Mission Replay"
+  url: https://www.bgr.com/2321451/gta-6-removed-popular-feature-replay-missions/
+  tier: B
+  kind: editorial
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-post-credits
+  name: "Player.One, Post-Credits Scene Teases a Mystery"
+  url: https://www.player.one/gta-6-post-credits-scene-teases-mystery-that-could-lead-dlc-164719
+  tier: B
+  kind: editorial
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-endings
+  name: "PowerPyx, GTA 6 All Endings Guide"
+  url: https://www.powerpyx.com/?p=379716
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-endings
+  name: "gta.wiki, Endings in GTA VI"
+  url: https://gta.wiki/wiki/Endings_in_GTA_VI
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-end-of-the-road
+  name: "gta.wiki, The End of the Road"
+  url: https://gta.wiki/wiki/The_End_of_the_Road
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-protective-custody
+  name: "gta.wiki, Protective Custody (правка 2328377)"
+  url: https://gta.wiki/?diff=2328377
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtaboom-protective-custody
+  name: "GTA BOOM, Protective Custody Walkthrough"
+  url: https://gtaboom.com/gta-6-protective-custody-walkthrough-88a7
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-endings
+  name: "Insider Gaming, All GTA 6 Endings Explained"
+  url: https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/
+  tier: D
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-point-of-no-return
+  name: "Insider Gaming, Is There a Point of No Return"
+  url: https://insider-gaming.com/is-there-point-no-return-in-gta-6/
+  tier: D
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: digit-endings
+  name: "Digit, GTA 6 Endings Explained"
+  url: https://www.digit.in/features/gaming/gta-6-endings-explained-all-six-outcomes-and-how-to-get-them.html/amp/
+  tier: D
+  kind: guide
+  origin: digit
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-cal-ending
+  name: "games.gg, Does Cal betray Jason or die in GTA 6"
+  url: https://games.gg/grand-theft-auto-vi/guides/does-cal-betray-jason-or-die-in-gta-6-his-ending-explained/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-hard-drive
+  name: "Beebom, What Is on the Encrypted Hard Drive in GTA 6"
+  url: https://beebom.com/gta-6-encrypted-hard-drive-contents/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-trophies
+  name: "AllThings.How, GTA 6 Trophy and Achievement List"
+  url: https://allthings.how/?p=366027
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: finalboss-trophies
+  name: "FinalBoss, GTA 6 trophy and achievement guide"
+  url: https://finalboss.io/gta-6-trophy-achievement-guide
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-hard-drive
+  name: "Insider Gaming, What's on the Hard Drive in GTA 6? GTA 6 Ending Explained"
+  url: https://insider-gaming.com/gta-6-hard-drive-ending/
+  tier: B
+  kind: editorial
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-endings
+  name: "NiaDB, GTA 6 Endings"
+  url: https://meowdb.com/gta6/endings
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gfinity-endings
+  name: "Gfinity, All GTA 6 Story Endings and How to Unlock Them"
+  url: https://www.gfinityesports.com/article/all-gta-6-story-endings-and-how-to-unlock-them
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-endings
+  name: "VGC, GTA 6 All Endings Explained"
+  url: https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11

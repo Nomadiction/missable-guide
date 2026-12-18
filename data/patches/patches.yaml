@@ -1,0 +1,19 @@
+# Rockstar дописывает новые записи в ту же статью под тем же номером Title Update,
+# поэтому дата записи входит в id.
+# Обновление при выходе игры: в статье Rockstar "Launch Updates" номера Title Update нет, поэтому патч назван сборкой.
+- id: launch-update-2026-11-23
+  console_build: "PS5 01.002.002"   # по VGC, в статье Rockstar номера нет
+  released_at: 2026-11-23
+  notes_url: https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s
+
+- id: tu-930.087.001-2026-11-30
+  title_update: "930.087.001"
+  console_build: "PS5 01.003.000"   # номер сборки известен от изданий, в статье Rockstar его нет
+  released_at: 2026-11-30
+  notes_url: https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s
+
+- id: tu-930.087.001-2026-12-08
+  title_update: "930.087.001"
+  console_build: "PS5 01.003.001"   # по Push Square, Beebom и VICE
+  released_at: 2026-12-08
+  notes_url: https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s

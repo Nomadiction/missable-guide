@@ -1,0 +1,672 @@
+# Встроенные коды PS5. Факты за записями лежат в data/claims/cheat-codes.yaml.
+
+- id: cheat-money
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-four-story-only, cheats-session-trophies-saves]
+  input: [up, right, down, left, up, left, down, right]
+  name: "$250,000"
+  effect: {ru: "Сразу даёт $250 000.", en: "Gives $250,000 at once."}
+  unlock_condition: {ru: "После финала сюжета.", en: "After the story ends."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-drunk
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [up, left, right, up, up, left, right, up, left, right]
+  name: "Drunk"
+  effect: {ru: "Герой и партнёр сразу пьянеют.", en: "You and your partner get drunk at once."}
+  unlock_condition: {ru: "Потратить $2 500 на алкоголь.", en: "Spend $2,500 on alcohol."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-raise-heat
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, down, right, down, up, down, up]
+  name: "Raise Heat Level"
+  effect: {ru: "Повышает уровень heat по всей карте.", en: "Raises heat across the map."}
+  unlock_condition: {ru: "25 раз уйти от розыска в три звезды.", en: "Escape a 3-star wanted level 25 times."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-raise-wanted
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, down, right, down, up, right, up]
+  name: "Raise Wanted Level"
+  effect: {ru: "Повышает уровень розыска.", en: "Raises your wanted level."}
+  unlock_condition: {ru: "50 раз уйти от розыска в три звезды.", en: "Escape a 3-star wanted level 50 times."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-unlimited-focus
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-four-story-only, cheats-session-trophies-saves]
+  input: [down, up, up, down, up, down, up, down, up, right]
+  name: "Unlimited Focus"
+  effect: {ru: "Шкала Focus не кончается.", en: "The Focus bar never runs out."}
+  unlock_condition: {ru: "После финала сюжета.", en: "After the story ends."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-no-fall-damage
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, up, up, up, up, up, up, down]
+  name: "No Fall Damage"
+  effect: {ru: "Падения не отнимают здоровье.", en: "Falls do no damage."}
+  unlock_condition: {ru: "20 раз пережить падение с высоты 40 футов.", en: "Survive a 40-foot fall 20 times."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-parachute
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [right, up, left, up, right, up, left, up, right]
+  name: "Parachute"
+  effect: {ru: "Добавляет парашют в снаряжение.", en: "Adds a parachute to your loadout."}
+  unlock_condition: {ru: "50 прыжков с парашютом с высоты от 300 футов.", en: "Make 50 skydives or BASE jumps from 300 feet or higher."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-body-armor
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, left, up, up, up, up, up, down, down]
+  name: "Body Armor"
+  effect: {ru: "Добавляет бронежилет в снаряжение.", en: "Adds body armor to your loadout."}
+  unlock_condition: {ru: "100 тренировок любым из героев.", en: "Complete 100 workouts with either character."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-repair-vehicle
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [right, down, down, right, down, right, right, down]
+  name: "Repair Vehicle"
+  effect: {ru: "Полностью чинит текущую машину.", en: "Fully repairs your current vehicle."}
+  unlock_condition: {ru: "10 первых мест в гонках на Gellhorn Raceway, Thrillbilly Mud Club и Boone Speedway.", en: "Win 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-unlimited-nitrous
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [right, down, down, right, down, right, right, left]
+  name: "Unlimited Nitrous"
+  effect: {ru: "Нитро и топливо не кончаются.", en: "Nitrous and fuel never run out."}
+  unlock_condition: {ru: "50 трюковых прыжков.", en: "Complete 50 Stunt Jumps."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-max-ammo
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, right, down, left, left, up, up, down, left]
+  name: "Max Ammo"
+  effect: {ru: "Заполняет патроны всего оружия.", en: "Fills the ammo of every weapon."}
+  unlock_condition: {ru: "25 бронзовых медалей или выше в тирах.", en: "Win 25 bronze medals or better at shooting ranges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-infinite-ammo
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, right, down, left, left, up, down, down, down]
+  name: "Infinite Ammo"
+  effect: {ru: "Патроны не кончаются.", en: "Ammo never runs out."}
+  unlock_condition: {ru: "25 серебряных медалей или выше в тирах.", en: "Win 25 silver medals or better at shooting ranges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-no-reload
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, right, down, left, left, up, down, down, up]
+  name: "No Reload"
+  effect: {ru: "Патроны не кончаются и перезарядка не нужна.", en: "Ammo never runs out and you never reload."}
+  unlock_condition: {ru: "25 золотых медалей в тирах.", en: "Win 25 gold medals at shooting ranges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-all-explosive-weapons
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-all-explosive-weapons-code, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [right, up, left, up, right, up, left, up, left]
+  name: "All Explosive Weapons"
+  effect: {ru: "Всё взрывное оружие с полным запасом.", en: "Every explosive weapon with full ammo."}
+  unlock_condition: {ru: "Бросить 100 гранат.", en: "Throw 100 grenades."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-incendiary-ammo
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, right, down, left, down, up, right, down, down]
+  name: "Incendiary Ammo"
+  effect: {ru: "Все патроны поджигают цель.", en: "All ammo sets targets on fire."}
+  unlock_condition: {ru: "Сжечь 100 врагов.", en: "Burn 100 enemies."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-exploding-bottles
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, left, left, right, down, down, up, left]
+  name: "Exploding Bottles"
+  effect: {ru: "Бутылки взрываются от удара.", en: "Bottles explode when hit."}
+  unlock_condition: {ru: "Бросить 100 коктейлей Молотова.", en: "Throw 100 Molotovs."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-explosive-shotgun
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, right, down, left, down, up, right, down, left]
+  name: "Explosive Shotgun"
+  effect: {ru: "Дробовик Mason & Keen Shortstraw со взрывными патронами.", en: "A Mason & Keen Shortstraw with explosive shells."}
+  unlock_condition: {ru: "Задеть взрывом 100 врагов.", en: "Hit 100 enemies with explosive damage."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-hauners-h-at
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [right, up, left, up, right, up, left, up, up]
+  name: "Hauners H-AT"
+  effect: {ru: "Добавляет Hauners H-AT в снаряжение.", en: "Adds a Hauners H-AT to your loadout."}
+  unlock_condition: {ru: "Взорвать 100 машин.", en: "Blow up 100 vehicles."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-attack-force
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-four-story-only, cheats-session-trophies-saves]
+  input: [down, up, left, left, right, down, down, up, down]
+  name: "Attack Force"
+  effect: {ru: "Пули и удары отбрасывают цель.", en: "Bullets and blows send targets flying."}
+  unlock_condition: {ru: "После финала сюжета.", en: "After the story ends."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-exploding-balls
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, left, left, right, down, down, up, right]
+  name: "Exploding Balls"
+  effect: {ru: "Спортивные мячи взрываются от удара.", en: "Sports balls explode on impact."}
+  unlock_condition: {ru: "Задеть взрывом 20 врагов.", en: "Hit 20 enemies with explosive damage."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-vehicle-force
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, up, left, left, right, down, left, up, down]
+  name: "Vehicle Force"
+  effect: {ru: "Сбитые машиной люди отлетают в воздух.", en: "People hit by a vehicle fly into the air."}
+  unlock_condition: {ru: "Убить машиной 25 человек.", en: "Kill 25 people with a vehicle."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-interstate-ambulance
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, right, right]
+  name: "Spawn Interstate Ambulance"
+  effect: {ru: "Появляется скорая.", en: "Spawns an ambulance."}
+  unlock_condition: {ru: "Открыть Interstate Ambulance в меню прогресса.", en: "Discover the Interstate Ambulance in the Progress menu."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-airboat-09
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, down, up, right]
+  name: "Spawn Airboat 09"
+  effect: {ru: "Появляется аэролодка.", en: "Spawns an airboat."}
+  unlock_condition: {ru: "5 испытаний Survival.", en: "Complete 5 Survival challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-bravado-banshee
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, up, left]
+  name: "Spawn Bravado Banshee"
+  effect: {ru: "Появляется Banshee.", en: "Spawns a Banshee."}
+  unlock_condition: {ru: "Все испытания Combat.", en: "Complete all Combat challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-tuff-bmx
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, left, up, right]
+  name: "Spawn Tuff BMX"
+  effect: {ru: "Появляется BMX.", en: "Spawns a BMX."}
+  unlock_condition: {ru: "5 испытаний Fitness.", en: "Complete 5 Fitness challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-maibatsu-boomazoom
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, left, up, left]
+  name: "Spawn Maibatsu Boomazoom"
+  effect: {ru: "Появляется Boomazoom.", en: "Spawns a Boomazoom."}
+  unlock_condition: {ru: "5 испытаний Shopping.", en: "Complete 5 Shopping challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-nagasaki-carbon-rs
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, left, up, up]
+  name: "Spawn Nagasaki Carbon RS"
+  effect: {ru: "Появляется Carbon RS.", en: "Spawns a Carbon RS."}
+  unlock_condition: {ru: "Все испытания Exploration.", en: "Complete all Exploration challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-65-vapid-dominator
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, left, right]
+  name: "Spawn '65 Vapid Dominator"
+  effect: {ru: "Появляется Dominator 1965 года.", en: "Spawns a '65 Dominator."}
+  unlock_condition: {ru: "Все испытания Fitness.", en: "Complete all Fitness challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-progen-emerus
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, up, right]
+  name: "Spawn Progen Emerus"
+  effect: {ru: "Появляется Emerus.", en: "Spawns an Emerus."}
+  unlock_condition: {ru: "Все испытания Vehicle.", en: "Complete all Vehicle challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-inflatable-flamingo
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, down, up, down]
+  name: "Spawn Inflatable Flamingo"
+  effect: {ru: "Появляется надувной фламинго.", en: "Spawns an inflatable flamingo."}
+  unlock_condition: {ru: "Уничтожить 50 фламинго с кокаином.", en: "Destroy 50 cocaine flamingos."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-mtl-pumper
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, right, up]
+  name: "Spawn MTL Pumper"
+  effect: {ru: "Появляется пожарная машина.", en: "Spawns a fire truck."}
+  unlock_condition: {ru: "Открыть MTL Pumper в меню прогресса.", en: "Discover the MTL Pumper in the Progress menu."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-vapid-stanier-taxi
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, right, left]
+  name: "Spawn Vapid Stanier G2 Taxi"
+  effect: {ru: "Появляется такси.", en: "Spawns a taxi."}
+  unlock_condition: {ru: "5 испытаний Sports.", en: "Complete 5 Sports challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-hauners-lazer
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, up, up, down]
+  name: "Spawn Hauners P-996 Lazer"
+  effect: {ru: "Появляется истребитель.", en: "Spawns a fighter jet."}
+  unlock_condition: {ru: "Все испытания.", en: "Complete all challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-hvy-bulldozer
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, right, down]
+  name: "Spawn HVY Bulldozer"
+  effect: {ru: "Появляется бульдозер.", en: "Spawns a bulldozer."}
+  unlock_condition: {ru: "Открыть HVY Bulldozer в меню прогресса.", en: "Discover the HVY Bulldozer in the Progress menu."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-lapwing-mallard
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, up, up, up]
+  name: "Spawn Lapwing Mallard"
+  effect: {ru: "Появляется самолёт Mallard.", en: "Spawns a Mallard plane."}
+  unlock_condition: {ru: "5 испытаний Vehicle.", en: "Complete 5 Vehicle challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-brimstone-golfer
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, up, down]
+  name: "Spawn Brimstone Golfer"
+  effect: {ru: "Появляется гольф-кар.", en: "Spawns a golf cart."}
+  unlock_condition: {ru: "Все испытания Sports.", en: "Complete all Sports challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-hauners-rhino
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-rhino-tank-code, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, left, up]
+  name: "Spawn Hauners Rhino Tank"
+  effect: {ru: "Появляется танк Rhino.", en: "Spawns a Rhino tank."}
+  unlock_condition: {ru: "Все испытания Survival.", en: "Complete all Survival challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-maibatsu-sanchez
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, left, right, up]
+  name: "Spawn Maibatsu Sanchez"
+  effect: {ru: "Появляется мотоцикл Sanchez.", en: "Spawns a Sanchez dirt bike."}
+  unlock_condition: {ru: "5 испытаний Criminal.", en: "Complete 5 Criminal challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-nagasaki-sea-sparrow
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, up, up, right]
+  name: "Spawn Nagasaki Sea Sparrow"
+  effect: {ru: "Появляется вертолёт Sea Sparrow.", en: "Spawns a Sea Sparrow helicopter."}
+  unlock_condition: {ru: "5 испытаний Exploration.", en: "Complete 5 Exploration challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-speeder-700-gt
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, down, up, up]
+  name: "Spawn Speeder 700 GT"
+  effect: {ru: "Появляется катер Speeder.", en: "Spawns a Speeder boat."}
+  unlock_condition: {ru: "5 испытаний Combat.", en: "Complete 5 Combat challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-truffade-thrax
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, right, up, up]
+  name: "Spawn Truffade Thrax"
+  effect: {ru: "Появляется Thrax.", en: "Spawns a Thrax."}
+  unlock_condition: {ru: "Все испытания Shopping.", en: "Complete all Shopping challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-spawn-western-zombie-bobber
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [left, up, right, down, left, left, up, down]
+  name: "Spawn Western Zombie Bobber"
+  effect: {ru: "Появляется мотоцикл Zombie Bobber.", en: "Spawns a Zombie Bobber motorbike."}
+  unlock_condition: {ru: "Все испытания Criminal.", en: "Complete all Criminal challenges."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-move-time-forward
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, right, up, down, right, up, up]
+  name: "Move Time Forward"
+  effect: {ru: "Переводит время суток вперёд.", en: "Moves the time of day forward."}
+  unlock_condition: {ru: "Найти 10 коллекционных часов.", en: "Find 10 collectible watches."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-pause-time
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, right, up, down, right, up, left]
+  name: "Pause Time of Day"
+  effect: {ru: "Останавливает время суток.", en: "Freezes the time of day."}
+  unlock_condition: {ru: "Найти 20 коллекционных часов.", en: "Find 20 collectible watches."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-cycle-weather
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-four-story-only, cheats-session-trophies-saves]
+  input: [down, right, up, down, right, up, right]
+  name: "Cycle Weather"
+  effect: {ru: "Переключает погоду по кругу.", en: "Cycles through the weather types."}
+  unlock_condition: {ru: "После финала сюжета.", en: "After the story ends."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-golden-hour
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, up, up]
+  name: "Golden Hour"
+  effect: {ru: "Золотистый фильтр и широкий кадр.", en: "A golden tint and a widescreen frame."}
+  unlock_condition: {ru: "Провести 4 часа, держась за руки с партнёром.", en: "Spend 4 hours holding hands with your partner."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-powdered-sugar
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, up, right]
+  name: "Powdered Sugar"
+  effect: {ru: "Белый мир с блёстками.", en: "A white world with sparkles."}
+  unlock_condition: {ru: "Отсканировать в WAiNK весь космический мусор.", en: "Scan all space debris with WAiNK."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-pinhole
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, up, down]
+  name: "Pinhole"
+  effect: {ru: "Фильтр камеры-обскуры.", en: "A pinhole camera filter."}
+  unlock_condition: {ru: "Зачистить с партнёром 25 точек банд.", en: "Clear 25 gang operations with your partner."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-neon-jungle
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, up, left]
+  name: "Neon Jungle"
+  effect: {ru: "Неоновая подсветка мира.", en: "Neon highlights across the world."}
+  unlock_condition: {ru: "Найти все 16 машин Girlypop.", en: "Discover all 16 Girlypop vehicles."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-yesteryear
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, right, up]
+  name: "Yesteryear"
+  effect: {ru: "Чёрно-белый кинескопный телевизор.", en: "An old black and white CRT look."}
+  unlock_condition: {ru: "Открыть Ridgeway.", en: "Discover the Ridgeway."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-cataclysm
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, right, right]
+  name: "Cataclysm"
+  effect: {ru: "Мутный дым по всему миру.", en: "Murky smoke across the world."}
+  unlock_condition: {ru: "Открыть Martha's Vamos в меню прогресса.", en: "Discover Martha's Vamos in the Progress menu."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-videotape
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, right, down]
+  name: "Videotape"
+  effect: {ru: "Картинка старой видеокассеты.", en: "An old videotape look."}
+  unlock_condition: {ru: "50 занятий с партнёром.", en: "Complete 50 activities with your partner."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-dark-mirror
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, right, left]
+  name: "Dark Mirror"
+  effect: {ru: "Чёрный мир вверх ногами.", en: "A black world turned upside down."}
+  unlock_condition: {ru: "Заработать $500 000 на продаже машин.", en: "Make $500,000 selling vehicles."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-migraine
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, down, up]
+  name: "Migraine"
+  effect: {ru: "Размытая и искажённая картинка.", en: "A blurred and distorted screen."}
+  unlock_condition: {ru: "Продержаться 6 минут с розыском в шесть звёзд.", en: "Survive 6 minutes at a 6-star wanted level."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-dollhouse
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, down, right]
+  name: "Dollhouse"
+  effect: {ru: "Яркие цвета и узкий кадр.", en: "Vivid colours and a narrow frame."}
+  unlock_condition: {ru: "Провести 8 часов с партнёром.", en: "Spend 8 hours with your partner."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-bubblegum
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, down, down]
+  name: "Bubblegum"
+  effect: {ru: "Фиолетово-жёлтый мир с блёстками.", en: "A purple and yellow world with sparkles."}
+  unlock_condition: {ru: "Найти все 24 карточки Vice City Flamingos.", en: "Find all 24 Vice City Flamingos cards."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-fast-forward
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, down, left]
+  name: "Fast Forward"
+  effect: {ru: "Размытие движения и быстрые облака.", en: "Motion blur and fast clouds."}
+  unlock_condition: {ru: "50 медитаций.", en: "Complete 50 meditations."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-fisheye
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, left, up]
+  name: "Fisheye"
+  effect: {ru: "Эффект объектива рыбий глаз.", en: "A fisheye lens effect."}
+  unlock_condition: {ru: "Поймать 100 рыб.", en: "Catch 100 fish."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-faded-glory
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, left, right]
+  name: "Faded Glory"
+  effect: {ru: "Цветной кинескопный телевизор.", en: "An old colour CRT look."}
+  unlock_condition: {ru: "Ограбить с партнёром 50 магазинов.", en: "Rob 50 stores with your partner."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-pixel-art
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, left, down]
+  name: "Pixel Art"
+  effect: {ru: "Пиксельная картинка.", en: "A pixelated screen."}
+  unlock_condition: {ru: "Заработать $250 000 на продаже коллекционных предметов.", en: "Make $250,000 selling collectibles."}
+  disables_trophies: true
+  disables_saves: true
+
+- id: cheat-filter-hellscape
+  spoiler: 1
+  chapter_min: 1
+  claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
+  input: [down, down, up, right, right, up, left, left, left, left]
+  name: "Hellscape"
+  effect: {ru: "Красно-оранжевый мир в мареве.", en: "A red and orange world in heat haze."}
+  unlock_condition: {ru: "Угнать 100 полицейских машин.", en: "Steal 100 police vehicles."}
+  disables_trophies: true
+  disables_saves: true

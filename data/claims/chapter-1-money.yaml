@@ -1,0 +1,480 @@
+id: chapter-1-money
+title:
+  ru: "Глава 1: деньги и что переносится в главу 2"
+  en: "Chapter 1: money and what carries over to Chapter 2"
+spoiler: 2
+chapter_min: 1
+group: money
+order: 20
+chapter: chapter-1
+
+claims:
+  - id: ch1-money-lost
+    statement:
+      ru: "При переходе в главу 2 пропадают наличные, тайник под полом в доме Джейсона и основной счёт BuckMe."
+      en: "On the move to Chapter 2 you lose your pocket cash, the floorboard stash in Jason's house and your BuckMe checking balance."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H1
+    sources:
+      - source: keengamer-ch2-lost-money
+        note: "Старт Tourist Trap стирает наличные, checking и деньги под полом"
+      - source: gtabase-money-safe
+        note: "Перечисляет те же три потери плюс дом и личные машины"
+      - source: rarethief-ch1-money
+        note: "Те же три потери"
+      - source: allthings-ch1-money
+        note: "Таблица потерь с теми же строками"
+
+  - id: ch1-family-savings-survives
+    statement:
+      ru: "Счёт Family Savings переносится в главу 2. Деньги с него нельзя снять, но и потерять нельзя."
+      en: "Family Savings carries over to Chapter 2. Money in it can never be withdrawn and can never be lost."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H1
+    sources:
+      - source: keengamer-ch2-lost-money
+        note: "Family Savings переходит в Port Gellhorn"
+      - source: gamerant-buckme-5000
+        note: "Вклад невозвратный, снять деньги нельзя до конца игры"
+      - source: gtabase-money-safe
+        note: "Баланс переживает Tourist Trap, снять и потерять нельзя"
+
+  - id: ch1-point-of-no-return
+    statement:
+      ru: "Точка невозврата главы 1: старт миссии Tourist Trap. После неё свободной игры до главы 2 нет."
+      en: "The Chapter 1 point of no return is starting the mission Tourist Trap. There is no free roam after it until Chapter 2."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H5
+    sources:
+      - source: keengamer-ch2-lost-money
+        note: "Потери наступают со стартом Tourist Trap"
+      - source: gtabase-money-safe
+        note: "Называет Tourist Trap точкой невозврата, она запирает в трёх последних миссиях главы"
+      - source: outputlag-missables
+        note: "Tourist Trap сразу переходит в Home Sweet Home и Discharge Time"
+
+  - id: family-savings-ch1-cap
+    statement:
+      ru: "В главе 1 на счёт Family Savings можно внести не больше $5 000."
+      en: "In Chapter 1, Family Savings accepts no more than $5,000."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H2
+    sources:
+      - source: gamerant-buckme-5000
+        note: "Сотрудник банка в игре называет лимит, внести больше в главе 1 нельзя"
+      - source: keengamer-buckme-guide
+        note: "Счёт отклоняет перевод сверх текущей цели"
+      - source: gtabase-money-safe
+        note: "Сохраняется Family Savings, до $5000"
+
+  - id: ch1-vehicle-lost
+    statement:
+      ru: "Машина Джейсона пропадает в конце главы 1 вместе с оплаченным тюнингом."
+      en: "Jason's car is lost at the end of Chapter 1, along with any upgrades you paid for."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H1
+    sources:
+      - source: svg-ch1-ending
+        note: "Игрок теряет дом, машины и деньги"
+      - source: rarethief-ch1-money
+        note: "Машина и оплаченные улучшения не переносятся"
+      - source: gtabase-money-safe
+        note: "Личные машины теряются"
+
+  - id: ch1-purchased-weapons-kept
+    statement:
+      ru: "Купленное оружие остаётся: в главе 2 его забирают из оружейного шкафчика."
+      en: "Weapons you bought are kept: in Chapter 2 you pick them up from a weapon locker."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H1
+    sources:
+      - source: keengamer-ch2-lost-money
+        note: "Купленное оружие переходит в главу 2"
+      - source: rarethief-ch1-money
+        note: "Купленное оружие забирается из шкафчика"
+
+  - id: ch1-tattoos-kept
+    statement:
+      ru: "Татуировки, сделанные в главе 1, остаются."
+      en: "Tattoos you got in Chapter 1 are kept."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    sources:
+      - source: keengamer-ch2-lost-money
+        note: "Тату переходят в главу 2"
+      - source: rarethief-ch1-money
+        note: "Тату в списке того, что остаётся"
+
+  - id: rainy-day-fund-amount
+    statement:
+      ru: "В сгоревшем доме Джейсона остаётся отдельный Rainy Day Fund: ровно $5 000 в ящике под полом, сколько бы ни лежало в тайнике."
+      en: "Jason's burned house still holds a separate Rainy Day Fund: exactly $5,000 in the lockbox under the floor, whatever you had stashed."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H1
+    sources:
+      - source: keengamer-ch2-lost-money
+        note: "Конверт на $5000 в ящике под полом спальни переживает пожар"
+      - source: playerone-rainy-day
+        note: "Отдельный фонд на $5000 доступен после разрушения дома"
+      - source: rarethief-ch1-money
+        note: "Фонд на $5000 в ящике, тайник при этом сгорает"
+
+  - id: buckme-interest-exists
+    statement:
+      ru: "BuckMe начисляет проценты на балансы."
+      en: "BuckMe pays interest on account balances."
+    status: verified
+    confidence: high
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись от 30 ноября: исправлена блокировка процентных выплат на балансы BuckMe"
+      - source: keengamer-buckme-guide
+        note: "Проценты платятся при достижении цели накоплений"
+
+  - id: ch1-clothes
+    statement:
+      ru: "Одежда, купленная в главе 1, пропадает вместе с домом."
+      en: "Clothes bought in Chapter 1 are lost with the house."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    owner_hypothesis: H1
+    sources:
+      - source: keengamer-ch2-lost-money
+        note: "Гардероб Джейсона сгорает с домом"
+      - source: rarethief-ch1-money
+        note: "Одежда не переносится, автор подтвердил после поправки читателя"
+      - source: outputlag-missables
+        note: "Глава 2 начинается с пустым шкафом"
+      - source: meowdb-missables
+        note: "Одежда Джейсона пропадает"
+      - source: gta6bugs-clothes
+        note: "Игроки считают потерю задуманной"
+      - source: redbull-garages
+        note: "Одежда сгорает с домом"
+    variants:
+      - statement:
+          ru: "Одежда остаётся в гардеробе и доступна в главе 2."
+          en: "Clothes stay in the wardrobe and are available in Chapter 2."
+        sources:
+          - source: grindcoast-end-ch1
+            note: "Со ссылкой на Game Rant и TheGamer: одежда остаётся"
+          - source: gametruth-ch1-ponr
+            note: "Купленное в Key Lento Джейсон может носить в главе 2"
+          - source: game-checklists-missables
+            note: "Советует тратить остаток на одежду, которая остаётся"
+          - source: screenrant-ch1-missables
+            note: "Одежда переходит в главу 2"
+          - source: thegamer-ch1-ponr
+            note: "Одежда не теряется"
+      - statement:
+          ru: "Одежда не пропадает."
+          en: "Clothing is not lost."
+        sources:
+          - source: movieweb-ch1
+            note: "Не пропадает"
+
+  - id: rainy-day-fund-timing
+    statement:
+      ru: "Rainy Day Fund можно забрать уже в главе 2, если не попасться полиции у дома. Полиция уходит в главе 3 после миссии Meet the Heders."
+      en: "The Rainy Day Fund can be taken in Chapter 2 if you avoid the police at the house. The police leave in Chapter 3 after Meet the Heders."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: playerone-rainy-day
+        note: "Способ быстро получить $5000 в главе 2, полицию у дома нужно обойти"
+      - source: playgta6-stash
+        note: "За фондом можно вернуться в главе 2"
+      - source: vgc-jasons-stash
+        note: "Тайник доступен с главы 2, мимо оцепления"
+      - source: gtawiki-the-stash
+        note: "Забрать можно в любой момент после пожара"
+      - source: insidergaming-jasons-house
+        note: "Полиция уходит к середине главы 3"
+      - source: screenrant-money-ch2
+        note: "Глава 2, не попасться полиции"
+      - source: pushsquare-jasons-house
+        note: "Полиция уходит после Meet the Heders"
+      - source: rarethief-ch1-money
+        note: "Полиция у дома"
+      - source: cutpro-jason-house
+        note: "То же"
+
+  - id: family-savings-ladder
+    statement:
+      ru: "Цели Family Savings идут так: $5 000, $10 000, $100 000, $500 000, $1 000 000, $2 000 000."
+      en: "Family Savings goals run $5,000, $10,000, $100,000, $500,000, $1,000,000, $2,000,000."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    owner_hypothesis: H2
+    sources:
+      - source: gtabase-money-safe
+        note: "Таблица целей с лимитами checking"
+      - source: gtaboom-buckme
+        note: "Та же таблица, лимит checking проверен в игре"
+      - source: gta6guides-save-future
+        note: "Шесть целей с названиями"
+      - source: insidergaming-family-savings
+        note: "Все ступени"
+      - source: playerone-family-savings
+        note: "То же"
+      - source: beebom-save-future
+        note: "Шесть целей с $10000"
+      - source: vice-bank-limit
+        note: "Те же шесть"
+      - source: powerpyx-save-future
+        note: "Шесть целей, есть $10000"
+    variants:
+      - statement:
+          ru: "После $5 000 следующая цель сразу $100 000, потом $500 000, $1 000 000 и $2 000 000."
+          en: "After $5,000 the next goal is $100,000 straight away, then $500,000, $1,000,000 and $2,000,000."
+        sources:
+          - source: meowdb-buckme
+            note: "Одна цель за раз: $5000, затем $100000"
+          - source: keengamer-buckme-guide
+            note: "Лестница из пяти целей без $10000"
+      - statement:
+          ru: "После цели $5 000 игра пишет, что новая цель $100 000."
+          en: "After the $5,000 goal the game says the new goal is $100,000."
+        sources:
+          - source: howtovideogame-savings
+            note: "Цитата сообщения игры"
+          - source: gamesgg-coffee-break
+            note: "Следующая $100000"
+          - source: rarethief-buckme
+            note: "То же"
+
+  - id: family-savings-first-interest
+    statement:
+      ru: "За первую цель в $5 000 BuckMe начисляет $2 000 процентов на Family Savings. До патча 2026-11-30 начисление процентов могло блокироваться."
+      en: "Reaching the first $5,000 goal makes BuckMe pay $2,000 interest into Family Savings. Before the 2026-11-30 patch, interest payments could be blocked."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Первая цель платит $2000"
+      - source: gta6guides-save-future
+        note: "$2000 процентов приходят в Coffee Break"
+      - source: howtovideogame-savings
+        note: "$2000 за первую цель"
+      - source: rarethief-buckme
+        note: "$2000 за $5000"
+      - source: theclick-buckme-interest
+        note: "Выплата $2000 в Family Savings"
+      - source: rockstar-tu-930-087-001
+        note: "Исправлена блокировка процентов BuckMe"
+
+  - id: checking-limit-ch1
+    statement:
+      ru: "Лимит основного счёта BuckMe в главе 1: $15 000."
+      en: "The BuckMe checking limit in Chapter 1 is $15,000."
+    status: verified   # сильного источника нет: проходит по правилу трёх независимых, два из них уровня C
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H2
+    sources:
+      - source: gtabase-money-safe
+        note: "Таблица: при цели $5000 лимит checking $15000"
+      - source: gtaboom-buckme
+        note: "Лимит $15000 был уже при $100 на накоплениях"
+      - source: meowdb-buckme
+        note: "Экран банкомата: Account Limit $15,000"
+      - source: tech4gamers-family-savings
+        note: "Лимит checking растёт от $15000 до $2000000"
+
+  - id: recalibration-cash-lost
+    statement:
+      ru: "Наличные пропадают с началом Tourist Trap, следующей после Recalibration: положите их в банк до неё."
+      en: "Pocket cash is lost once Tourist Trap starts, the mission after Recalibration: bank it before then."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-tourist-trap
+        note: "С началом Tourist Trap"
+      - source: gamesgg-tourist-trap
+        note: "То же"
+      - source: gamingpromax-recal
+        note: "То же"
+      - source: movieweb-ch1
+        note: "То же"
+      - source: tech4gamers-ch1
+        note: "Банк до начала главы 2"
+      - source: thegamer-ch1-ponr
+        note: "Потеря при согласии на Маттию"
+    variants:
+      - statement:
+          ru: "Наличные пропадают уже в миссии Recalibration."
+          en: "Pocket cash is already lost in Recalibration."
+        sources:
+          - source: gtabase-money-safe
+            note: "Recalibration"
+          - source: gurugamer-ch1-money
+            note: "То же"
+
+  - id: ch1-lost-drugs-donnie-vs-brian
+    statement:
+      ru: "За наркотики из Find the Lost Drugs Донни платит $3 400, а Брайан за ту же партию $2 720."
+      en: "For the Find the Lost Drugs haul Donnie pays $3,400, Brian $2,720 for the same load."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: screenrant-ch1-missables
+        note: "$3400 у Донни, $2720 у Брайана"
+      - source: comicbook-missable-rewards
+        note: "Те же суммы"
+
+  - id: ch1-necklace-price
+    statement:
+      ru: "Ожерелье для Люсии стоит $475 в The Siren's Chest и поднимает отношения."
+      en: "Lucia's necklace costs $475 at The Siren's Chest and raises the relationship."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: screenrant-ch1-missables
+        note: "Ожерелье $475, отношения"
+      - source: comicbook-missable-rewards
+        note: "$475, плюс к отношениям"
+
+  - id: ch1-hamlet-warehouse-loot
+    statement:
+      ru: "На складе у Hamlet банда уже мертва, а внутри наличные, наркотики и бейсбольная карточка, за которую ломбард даёт около $6 000."
+      en: "At a warehouse near Hamlet the gang is already dead, and inside are cash, drugs and a baseball card a pawn shop buys for about $6,000."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    chapter_min: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: redbull-money-fast
+        note: "Склад у Hamlet, наркотики, карточка около $6000"
+      - source: insidergaming-early-money
+        note: "Оружие, наличные, кокаин, карточка $6000 в боковом офисе"
+
+  - id: ch1-stilt-house-stash
+    statement:
+      ru: "В самом северном доме на сваях к северо-востоку от Corsair Key лежат наличные и наркотики, а ещё деньги под незакреплённой доской пола."
+      en: "The northernmost stilt house northeast of Corsair Key has cash and drugs, plus more money under a loose floorboard."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    chapter_min: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: redbull-money-fast
+        note: "Наличные, наркотики и тайник под доской"
+      - source: insidergaming-early-money
+        note: "Наличные, кокаин, тайник под доской виден в Focus"
+
+  - id: ch1-manatee-motel-tiger
+    statement:
+      ru: "В обшарпанном мотеле к юго-западу от Hamlet сначала надо справиться с тигром, а уже потом забирать наличные."
+      en: "At the run-down motel southwest of Hamlet you deal with a tiger first, then take the cash."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    chapter_min: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: redbull-money-fast
+        note: "Сейф после тигра"
+      - source: insidergaming-early-money
+        note: "Мотель у Hamlet, тигр, потом деньги"
+
+  - id: ch1-three-sheets-safe
+    statement:
+      ru: "За магазином Three Sheets Liquor стоит точка банды с охраной, в задней комнате сейф с наличными."
+      en: "Behind Three Sheets Liquor is a guarded gang site with a cash safe in the back room."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    chapter_min: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: redbull-money-fast
+        note: "Охрана, сейф в задней комнате"
+      - source: insidergaming-early-money
+        note: "Четыре-пять охранников за магазином"
+      - source: keengamer-money-fast
+        note: "Сейф с наличными за Three Sheets Liquor"

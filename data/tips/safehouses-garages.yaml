@@ -1,0 +1,15 @@
+- id: tip-garages-gold-first
+  topic: safehouses-garages
+  priority: 2
+  advice:
+    ru: "Если собираетесь купить все восемь гаражей ради Little Boxes, сначала откройте BuckMe Gold: каждый гараж станет на 20% дешевле."
+    en: "If you plan to buy all eight garages for Little Boxes, unlock BuckMe Gold first: every garage gets 20% cheaper."
+  based_on: [garage-gold-price, garage-little-boxes]
+
+- id: tip-outfits-trunk
+  topic: safehouses-garages
+  priority: 3
+  advice:
+    ru: "Положите пару нарядов в багажник личной машины: переодеться можно на месте, без поездки в убежище."
+    en: "Keep a couple of outfits in your personal vehicle's trunk so you can change on the spot without driving home."
+  based_on: [wardrobe-outfits-trunk]

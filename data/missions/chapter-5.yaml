@@ -1,0 +1,87 @@
+# Сгенерировано из утверждений тем story-chapter-1..4, глав 5, финала и Strangers & Freaks.
+
+- id: bird-in-the-hand
+  title:
+    ru: Bird in the Hand
+    en: Bird in the Hand
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - ch5-mission-list
+  - ch5-heroes
+  chapter: chapter-5
+  type: main
+  playable: both
+  missable: false
+- id: taking-liberties
+  title:
+    ru: Taking Liberties
+    en: Taking Liberties
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - ch5-mission-list
+  - ch5-heroes
+  chapter: chapter-5
+  type: main
+  playable: both
+  missable: false
+- id: vc-baby
+  title:
+    ru: VC Baby
+    en: VC Baby
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - ch5-mission-list
+  - ch5-vc-baby-order
+  chapter: chapter-5
+  type: main
+  missable: false
+- id: doggie-bag
+  title:
+    ru: Doggie Bag
+    en: Doggie Bag
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - ch5-mission-list
+  - ch5-vc-baby-order
+  chapter: chapter-5
+  type: main
+  missable: false
+- id: operation-savage-glory
+  title:
+    ru: Operation Savage Glory
+    en: Operation Savage Glory
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - ch5-mission-list
+  chapter: chapter-5
+  type: main
+  missable: false
+- id: protective-custody
+  title:
+    ru: Protective Custody
+    en: Protective Custody
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - ch5-mission-list
+  - ch5-heroes
+  chapter: chapter-5
+  type: main
+  playable: both
+  missable: false
+- id: the-end-of-the-road
+  title:
+    ru: The End of the Road
+    en: The End of the Road
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - ch5-mission-list
+  chapter: chapter-5
+  type: main
+  missable: false

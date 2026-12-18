@@ -1,0 +1,39 @@
+- id: tip-ch1-yellow-zones
+  topic: chapter-1-stats-focus-profile
+  priority: 1
+  advice:
+    ru: "В перестрелке включайте Focus и стреляйте по жёлтым точкам: враг выбывает без убийства, и профиль остаётся чистым."
+    en: "In a firefight, turn on Focus and shoot the yellow points: the enemy goes down without dying, and your profile stays clean."
+  based_on: [focus-yellow-red-zones, profile-what-improves]
+
+- id: tip-ch1-save-before-rampage
+  topic: chapter-1-stats-focus-profile
+  priority: 2
+  advice:
+    ru: "Не добивайте лежачих и не трогайте мирных и полицию. Если всё же хочется буйства, сначала сделайте ручное сохранение: Irredeemable потом не исправить."
+    en: "Do not finish off downed enemies or attack civilians and police. If you want a rampage anyway, make a manual save first: Irredeemable cannot be undone later."
+  based_on: [profile-what-worsens, irredeemable-permanent]
+
+- id: tip-ch1-train-both
+  topic: chapter-1-stats-focus-profile
+  priority: 3
+  advice:
+    ru: "Качайте обоих героев: статы у них раздельные. Strength в главе 1 бесплатно растёт на террасе Джейсона, но без регулярных тренировок уровень может упасть."
+    en: "Train both characters: their stats are separate. In Chapter 1 Strength grows for free on Jason's terrace, but without regular workouts a level can drop."
+  based_on: [stats-three-per-character, stat-training-in-ch1, strength-cardio-decay]
+
+- id: tip-ch1-focus-before-fight
+  topic: chapter-1-stats-focus-profile
+  priority: 4
+  advice:
+    ru: "Перед сложной перестрелкой выпейте кофе или примите душ: шкала Focus восстановится быстрее."
+    en: "Before a hard firefight, have a coffee or a shower: the Focus bar will refill faster."
+  based_on: [focus-refill]
+
+- id: tip-ch1-meditate-early
+  topic: chapter-1-stats-focus-profile
+  priority: 5
+  advice:
+    ru: "Не пропускайте первую медитацию с Люсией в главе 1: она навсегда поднимает Focus."
+    en: "Do not skip the first meditation with Lucia in Chapter 1: it raises Focus for good."
+  based_on: [first-meditation-ch1]

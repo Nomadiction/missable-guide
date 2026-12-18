@@ -1,0 +1,17 @@
+- id: tip-weapons-unique-missables
+  topic: weapons-unique
+  spoiler: 2
+  chapter_min: 3
+  priority: 1
+  advice:
+    ru: "Не уходите из миссий без уникального оружия: Donnie's H&L .38 заберите из багажника в Don Gone, а Monty's 1922 в The Missing Link до выхода со склада."
+    en: "Do not leave missions without the unique guns: take Donnie's H&L .38 from the trunk in Don Gone and Monty's 1922 in The Missing Link before leaving the warehouse."
+  based_on: [unique-donnie-revolver, unique-monty-missable]
+
+- id: tip-weapons-free-nipper
+  topic: weapons-unique
+  priority: 2
+  advice:
+    ru: "С главы 1 заберите бесплатный Assassin Nipper .38 с глушителем из разбитой лодки в Permit Keys."
+    en: "From Chapter 1 pick up the free suppressed Assassin Nipper .38 from the wrecked boat in Permit Keys."
+  based_on: [unique-nipper-free]

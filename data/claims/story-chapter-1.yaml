@@ -1,0 +1,673 @@
+id: story-chapter-1
+title:
+  ru: "Глава 1: сюжетные миссии"
+  en: "Chapter 1: story missions"
+spoiler: 2
+chapter_min: 1
+group: story
+order: 20
+chapter: chapter-1
+
+claims:
+  - id: sc1-name
+    statement:
+      ru: "Глава 1 называется Just Like Paradise, а всего глав пять."
+      en: "Chapter 1 is called Just Like Paradise, and there are five chapters."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Названия глав"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: gtabase-missions
+        note: "То же"
+      - source: fextralife-ch1
+        note: "То же"
+
+  - id: sc1-prologue
+    statement:
+      ru: "Игра начинается с миссии Prologue за Люсию."
+      en: "The game opens with the mission Prologue as Lucia."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Prologue"
+      - source: gtabase-missions
+        note: "То же"
+
+  - id: sc1-mission-list
+    statement:
+      ru: "В списке сюжета главы 1 22 миссии: Prologue, Gone Fishing, Gear Up, Just a Scratch, Lab Fees, Unwanted Attention, Pipework, Hey Arnold!, Island Dreams, Feng Shui, Coming Home, Buck Me, Clean Up After Donnie, Down to Earth, Clear Skies, Day Release, Swamped, Don Gone, Recalibration, Tourist Trap, Home Sweet Home, Discharge Time."
+      en: "The Chapter 1 story list has 22 missions: Prologue, Gone Fishing, Gear Up, Just a Scratch, Lab Fees, Unwanted Attention, Pipework, Hey Arnold!, Island Dreams, Feng Shui, Coming Home, Buck Me, Clean Up After Donnie, Down to Earth, Clear Skies, Day Release, Swamped, Don Gone, Recalibration, Tourist Trap, Home Sweet Home, Discharge Time."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Список"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: vgc-mission-list
+        note: "То же"
+      - source: gamesradar-mission-list
+        note: "То же, одна миссия скрыта как спойлер"
+
+  - id: sc1-order
+    statement:
+      ru: "В Story Recap главы 1 Gear Up, Just a Scratch, Lab Fees, Unwanted Attention и Pipework идут в этом порядке, Buck Me раньше Clean Up After Donnie, Clear Skies раньше Day Release. В середине главы открыто сразу несколько миссий, поэтому играть их можно в другом порядке."
+      en: "In the Chapter 1 Story Recap, Gear Up, Just a Scratch, Lab Fees, Unwanted Attention and Pipework come in this order, Buck Me before Clean Up After Donnie, Clear Skies before Day Release. Several missions are open at once mid-chapter, so you can play them in a different order."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-walkthrough
+        note: "Порядок списка"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: allthings-ch1-list
+        note: "Плитки Story Recap; несколько миссий открыто сразу"
+
+  - id: sc1-heroes
+    statement:
+      ru: "За Джейсона играются Hey Arnold!, Island Dreams, Feng Shui и Swamped, за Люсию Prologue и Home Sweet Home, вдвоём Day Release."
+      en: "Hey Arnold!, Island Dreams, Feng Shui and Swamped are played as Jason, Prologue and Home Sweet Home as Lucia, Day Release as both."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Герои"
+      - source: gtabase-missions
+        note: "То же"
+
+  - id: sc1-coming-home-hero
+    statement:
+      ru: "Coming Home проходится за Джейсона, он едет за Люсией."
+      en: "Coming Home is played as Jason, who goes to pick up Lucia."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gtabase-missions
+        note: "Джейсон за рулём"
+      - source: beebom-coming-home
+        note: "Протагонист Джейсон"
+      - source: gtawiki-coming-home
+        note: "Джейсон едет за Люсией"
+      - source: gamingpromax-coming-home
+        note: "Играем за Джейсона"
+
+  - id: sc1-down-to-earth-hero
+    statement:
+      ru: "Down to Earth играется за Джейсона, Люсия едет с ним."
+      en: "Down to Earth is played as Jason, with Lucia along."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gtabase-missions
+        note: "Работа для Брайана"
+      - source: beebom-down-to-earth
+        note: "Протагонист Джейсон"
+      - source: gtaboom-down-to-earth
+        note: "Играем за Джейсона, Люсия рядом"
+      - source: gtaboss-down-to-earth
+        note: "То же"
+
+  - id: sc1-journal-steps
+    statement:
+      ru: "Deposit Cash Into BuckMe, Save for the Future и Building a Life не входят в Story Recap главы 1, хотя часть журналов нумерует их как шаги сюжета."
+      en: "Deposit Cash Into BuckMe, Save for the Future and Building a Life are not in the Chapter 1 Story Recap, though some journals number them as story steps."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-walkthrough
+        note: "Нет в списке"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: allthings-ch1-list
+        note: "Нет среди 22 плиток Story Recap"
+
+  - id: ch1-prologue-arrest-anyway
+    statement:
+      ru: "В Prologue Люсию арестовывают при любом исходе погони: уйти или нет, сюжет идёт одинаково."
+      en: "In Prologue Lucia is arrested whatever happens in the chase: escaping or not, the story plays out the same."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-prologue
+        note: "Ушла, арест у кофейни"
+      - source: powerpyx-prologue
+        note: "Оба исхода ведут к аресту"
+
+  - id: ch1-gone-fishing-start
+    statement:
+      ru: "Gone Fishing даёт Кэл, миссия начинается сразу после Prologue и это первая миссия за Джейсона."
+      en: "Gone Fishing is given by Cal, starts right after Prologue and is Jason's first mission."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-gone-fishing
+        note: "Кэл, сразу после пролога"
+      - source: vgc-gone-fishing
+        note: "Первая миссия Джейсона"
+
+  - id: ch1-gone-fishing-trailer-cash
+    statement:
+      ru: "Уходя из лагеря Kingfishers в Gone Fishing, можно забрать необязательные деньги из трейлера; позже взять их нельзя."
+      en: "When leaving the Kingfisher camp in Gone Fishing you can grab optional cash from a trailer; there is no later chance."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-gone-fishing
+        note: "Необязательные деньги в трейлере"
+      - source: powerpyx-gone-fishing
+        note: "Бело-красный трейлер, пропускается"
+
+  - id: ch1-gone-fishing-ends-at-house
+    statement:
+      ru: "Gone Fishing кончается у дома Джейсона в Key Lento, и с этой миссии дом становится его жильём."
+      en: "Gone Fishing ends at Jason's house in Key Lento, and from this mission the house is his home."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-gone-fishing
+        note: "Финал у дома, звонок Люсии"
+      - source: powerpyx-gone-fishing
+        note: "Награда: дом в Key Lento"
+
+  - id: ch1-mission-pay-mailbox
+    statement:
+      ru: "Пока нет счёта BuckMe, плата за миссии главы 1 приходит в почтовый ящик у дома Джейсона."
+      en: "Until there is a BuckMe account, Chapter 1 mission pay arrives in the mailbox at Jason's house."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-gear-up
+        note: "Награда в ящик"
+      - source: powerpyx-lab-fees
+        note: "$600 почтой, счёта нет"
+      - source: powerpyx-clean-up-donnie
+        note: "$600 в ящик"
+
+  - id: ch1-lab-fees-giver
+    statement:
+      ru: "Lab Fees даёт Брайан после Gone Fishing: Джейсон забирает его аренду в лавке, за которой прячется кислотная лаборатория."
+      en: "Lab Fees is given by Brian after Gone Fishing: Jason collects his rent from a shop that fronts an acid lab."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-lab-fees
+        note: "Брайан, после Gone Fishing"
+      - source: powerpyx-lab-fees
+        note: "Нужен Gone Fishing"
+      - source: vgc-lab-fees
+        note: "Брайан звонит с заданием"
+
+  - id: ch1-lab-fees-codes
+    statement:
+      ru: "В Lab Fees код задней комнаты 0420 (его говорит продавец, он же записан в блокноте), код склада Брайана 7700."
+      en: "In Lab Fees the back room code is 0420 (the clerk gives it and it is in a notepad), and Brian's lock-up code is 7700."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-lab-fees
+        note: "0420 и 7700"
+      - source: powerpyx-lab-fees
+        note: "0420, блокнот, 7700"
+      - source: gtawiki-lab-fees
+        note: "0420 в блокноте"
+
+  - id: ch1-lab-fees-clerk
+    statement:
+      ru: "С продавцом в Lab Fees можно говорить спокойно или угрожать: в обоих случаях он отдаёт кислоту вместо денег."
+      en: "In Lab Fees you can talk calmly to the clerk or threaten him: either way he hands over acid instead of cash."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-lab-fees
+        note: "Спокойно или угроза, итог один"
+      - source: vgc-lab-fees
+        note: "Пистолет или ждать"
+      - source: powerpyx-lab-fees
+        note: "Предлагает кислоту"
+
+  - id: ch1-lab-fees-lockup-fence
+    statement:
+      ru: "После Lab Fees склад Брайана работает скупщиком: туда сдают наркотики и краденое."
+      en: "After Lab Fees Brian's lock-up works as a fence for drugs and stolen goods."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-lab-fees
+        note: "На складе продают наркотики"
+      - source: powerpyx-lab-fees
+        note: "Склад служит скупщиком"
+
+  - id: ch1-unwanted-attention-scanner
+    statement:
+      ru: "Unwanted Attention даёт Кэл, и в этой миссии он ставит Джейсону на телефон полицейский сканер."
+      en: "Unwanted Attention is given by Cal, who installs a police scanner on Jason's phone in it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-unwanted-attention
+        note: "Кэл, приложение сканера"
+      - source: vgc-unwanted-attention
+        note: "Кэл, сканер"
+
+  - id: ch1-unwanted-attention-route
+    statement:
+      ru: "В Unwanted Attention машину снимают с эвакуатора на штрафстоянке Hamlet, перекрашивают в Pay 'n' Spray и отдают Брайану, потом меняют одежду, чтобы сбросить розыск; машину разбивать нельзя."
+      en: "In Unwanted Attention you take a car off a tow truck at the Hamlet impound, respray it at Pay 'n' Spray and deliver it to Brian, then change clothes to lose the heat; do not wreck the car."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-unwanted-attention
+        note: "Маршрут, провал при поломке"
+      - source: powerpyx-unwanted-attention
+        note: "Маршрут, $150, не разбивать"
+
+  - id: ch1-pipework-mandy
+    statement:
+      ru: "В Pipework Мэнди флиртует с Джейсоном, пока он чинит раковину, но он отказывает, и исход от игрока не зависит."
+      en: "In Pipework Mandy flirts with Jason while he fixes her sink, but he turns her down and the outcome does not depend on the player."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-pipework
+        note: "Роман невозможен"
+      - source: powerpyx-pipework
+        note: "Итог один"
+
+  - id: ch1-island-dreams-kenton
+    statement:
+      ru: "Island Dreams даёт Кентон в своей лавке в Key Lento: Джейсон ведёт мальчишник к затонувшему кораблю, ищет дублоны металлоискателем, а на обратном пути отбивается от акулы гарпуном."
+      en: "Island Dreams is given by Kenton at his Key Lento shop: Jason leads a bachelor party to a wreck, finds doubloons with a metal detector and fends off a shark with a harpoon on the way back."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-island-dreams
+        note: "Кентон, акула, гарпун"
+      - source: powerpyx-island-dreams
+        note: "$400, акула"
+      - source: gtawiki-island-dreams
+        note: "Мальчишник, дублоны"
+
+  - id: ch1-coming-home-dance
+    statement:
+      ru: "В Coming Home танец с Люсией в Rusty Anchor поднимает отношения, а принять или отклонить кокаин Донни ни на что не влияет."
+      en: "In Coming Home dancing with Lucia at the Rusty Anchor raises the relationship, while accepting or refusing Donnie's cocaine changes nothing."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-coming-home
+        note: "Танец даёт прибавку, кокаин нет"
+      - source: powerpyx-coming-home
+        note: "Танец двигает отношения"
+
+  - id: ch1-clean-up-donnie
+    statement:
+      ru: "Clean Up After Donnie Донни даёт звонком наутро после Coming Home: на лодке найти пропавший груз у Kingfishers, бой с ними не обойти, кокаин отвезти к трейлеру Донни."
+      en: "Donnie gives Clean Up After Donnie by phone the morning after Coming Home: track the lost package to the Kingfishers by boat, the fight cannot be avoided, and the cocaine goes to Donnie's trailer."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-clean-up-donnie
+        note: "Донни, бой неизбежен"
+      - source: powerpyx-clean-up-donnie
+        note: "Звонок наутро, трейлер"
+
+  - id: ch1-buck-me-bank
+    statement:
+      ru: "В Buck Me Джейсон и Люсия идут в банк в Key Lento, управляющий отказывает им в обычном счёте и отправляет в приложение BuckMe."
+      en: "In Buck Me Jason and Lucia go to a bank in Key Lento; the manager refuses a normal account and points them to the BuckMe app."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-buck-me-mission
+        note: "Fleeca в Key Lento, отказ из-за кредитной истории, совет BuckMe"
+      - source: gtawiki-buck-me-mission
+        note: "Key Lento, отказ, ссылка на приложение"
+
+  - id: ch1-down-to-earth-washer
+    statement:
+      ru: "В конце Down to Earth к дому едет надзиратель Люсии, и груз надо спрятать в стиральную машину под домом до разговора с ним."
+      en: "At the end of Down to Earth Lucia's parole officer arrives, and the drugs must go into the washing machine under the house before you talk to him."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-down-to-earth
+        note: "Стиральная машина, надзиратель"
+      - source: powerpyx-down-to-earth
+        note: "Успеть до надзирателя"
+
+  - id: ch1-clear-skies-donnie
+    statement:
+      ru: "Clear Skies открывается после Down to Earth: Джейсон сопровождает низко летящий самолёт пилота Пита, потом спасает Донни от байкеров Final Chapter; если Донни погибнет в ангаре, миссия проваливается."
+      en: "Clear Skies opens after Down to Earth: Jason escorts Pilot Pete's low-flying plane, then rescues Donnie from the Final Chapter bikers; if Donnie dies in the hangar, the mission fails."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-clear-skies
+        note: "Провал при смерти Донни"
+      - source: powerpyx-clear-skies
+        note: "После Down to Earth"
+      - source: gtawiki-clear-skies
+        note: "После Down to Earth, Донни"
+
+  - id: ch1-clear-skies-afternoon
+    statement:
+      ru: "Clear Skies стартует, только если подойти к гидроплану днём."
+      en: "Clear Skies starts only if you reach the seaplane in the afternoon."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-clear-skies
+        note: "Только днём"
+      - source: beebom-clear-skies
+        note: "Только во второй половине дня"
+
+  - id: ch1-day-release-start
+    statement:
+      ru: "Day Release даёт Маттиа после Down to Earth: в Rusty Anchor с Люсии снимают браслет надзора, и большую часть миссии играешь за неё."
+      en: "Day Release is given by Mattia after Down to Earth: Lucia's ankle monitor comes off at the Rusty Anchor, and most of the mission is played as her."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-day-release
+        note: "Маттиа звонит, Rusty Anchor"
+      - source: gtawiki-day-release
+        note: "После Down to Earth, браслет"
+      - source: vgc-day-release
+        note: "В основном за Люсию"
+
+  - id: ch1-day-release-jetski
+    statement:
+      ru: "В Day Release поездка на гидроцикле вдвоём с Джейсоном поднимает отношения, а число сбитых бутылок шампанского меняет только реплику."
+      en: "In Day Release riding the jetski together with Jason raises the relationship, while the champagne-bottle score changes only a line."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-day-release
+        note: "Гидроцикл вдвоём, шампанское ни на что"
+      - source: powerpyx-day-release
+        note: "То же"
+
+  - id: ch1-day-release-dress
+    statement:
+      ru: "Платье, выбранное Люсии в Day Release, остаётся у неё навсегда."
+      en: "The dress chosen for Lucia in Day Release stays unlocked for her for good."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-day-release
+        note: "Открыто навсегда"
+    variants:
+      - statement:
+          ru: "Платье из Day Release Люсия носит только до конца миссии."
+          en: "Lucia wears the Day Release dress only until the mission ends."
+        sources:
+          - source: powerpyx-day-release
+            note: "Только до конца миссии"
+
+  - id: ch1-swamped-donnie
+    statement:
+      ru: "Swamped даёт Брайан в задней комнате своей пристани: в лагере Kingfishers Джейсон находит тело Донни, Лори берут в заложники, и он отбивает её с вертолёта и аэроглиссера."
+      en: "Brian gives Swamped from the back room of his marina: at the Kingfisher camp Jason finds Donnie's body, Lori is taken hostage, and he gets her back from a helicopter and an airboat."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-swamped
+        note: "Тело Донни, вертолёт, Лори"
+      - source: gtawiki-swamped
+        note: "Донни мёртв, Лори спасена"
+      - source: vgc-swamped
+        note: "Лори похищена, аэроглиссер"
+
+  - id: ch1-swamped-lori-fail
+    statement:
+      ru: "Swamped проваливается, если похитители увезут Лори."
+      en: "Swamped fails if the kidnappers get away with Lori."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-swamped
+        note: "Два условия провала"
+      - source: nerdschalk-swamped
+        note: "Провал YOU LOST LORI"
+
+  - id: ch1-don-gone
+    statement:
+      ru: "Don Gone начинается сам после Swamped: собрать вещи Донни в трейлере, выехать из Key Lento и уничтожить его машину канистрой из багажника или утопить её."
+      en: "Don Gone starts on its own after Swamped: pack Donnie's things in his trailer, drive out of Key Lento and destroy his car with the fuel can from the trunk or sink it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-don-gone
+        note: "Сам после Swamped, канистра или утопить"
+      - source: vgc-don-gone
+        note: "Список вещей, канистра"
+
+  - id: ch1-recalibration
+    statement:
+      ru: "Recalibration открывается звонком Люсии после Don Gone: купить пиво, порыбачить с Кэлом с его лодки, пожарить улов на причале и пойти за Люсией."
+      en: "Recalibration opens with a call from Lucia after Don Gone: buy a six-pack, fish with Cal from his boat, grill the catch on the dock and follow Lucia."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-recalibration
+        note: "Звонок Люсии, пиво, рыба"
+      - source: vgc-recalibration
+        note: "Рыбалка, гриль, Люсия"
+
+  - id: ch1-tourist-trap-jason-down
+    statement:
+      ru: "В Tourist Trap Джейсона ранят в засаде у Visitor Center, и дальше играешь за Люсию: отбиться и дотащить его до лодки."
+      en: "In Tourist Trap Jason is shot in an ambush at the Visitor Center and you switch to Lucia, who fights her way out and gets him to the boat."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-tourist-trap
+        note: "За Люсию, провал при смерти Джейсона"
+      - source: powerpyx-tourist-trap
+        note: "Ранение, нести к причалу"
+
+  - id: ch1-tourist-trap-cops-profile
+    statement:
+      ru: "Убитые полицейские в Tourist Trap на Criminal Profile не влияют."
+      en: "Killing police in Tourist Trap does not affect the Criminal Profile."
+    status: unverified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-tourist-trap
+        note: "Профиль не меняется"
+
+  - id: ch1-home-sweet-home-escape
+    statement:
+      ru: "В Home Sweet Home Люсия уходит из горящего дома одним из двух путей: незамеченной её забирает Энди, а если заметит полиция, надо оторваться на угнанной машине; оба пути ведут к Discharge Time."
+      en: "In Home Sweet Home Lucia leaves the burning house one of two ways: unseen, Andy picks her up; if police spot her, she loses them in a stolen car; both lead to Discharge Time."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-home-sweet-home
+        note: "Энди или иначе, итог один"
+      - source: gtawiki-home-sweet-home
+        note: "Незаметно Энди, иначе машина"
+
+  - id: ch1-discharge-time
+    statement:
+      ru: "Discharge Time идёт сразу после Home Sweet Home: Люсия в больнице Vice City поднимается к Джейсону на второй этаж и вывозит его в кресле под огнём; миссия закрывает главу 1."
+      en: "Discharge Time follows Home Sweet Home: in the Vice City hospital Lucia goes up to Jason on the second floor and wheels him out under fire; the mission closes Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-discharge-time
+        note: "Второй этаж, скорая, конец главы"
+      - source: powerpyx-discharge-time
+        note: "Палата 203, утром мотель"
+
+  - id: ch1-lucia-clothes-bag-fix
+    statement:
+      ru: "Обновление от 2026-11-30 исправило ошибку, из-за которой Джейсон иногда терял пакет с одеждой Люсии."
+      en: "The 2026-11-30 update fixed a bug where Jason sometimes lost the bag with Lucia's clothes."
+    status: verified
+    confidence: high
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gameinformer-tu-1130
+        note: "Пересказ патчноута"
+      - source: rockstar-tu-930-087-001
+        note: "Исправлена пропажа сумки с одеждой Люсии"

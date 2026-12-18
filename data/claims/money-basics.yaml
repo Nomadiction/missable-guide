@@ -1,0 +1,521 @@
+id: money-basics
+title:
+  ru: "Деньги: наличные, счёт и потери"
+  en: "Money: cash, account and losses"
+spoiler: 0
+chapter_min: 1
+group: money
+order: 10
+
+claims:
+  - id: money-three-places
+    statement:
+      ru: "С открытием BuckMe деньги лежат в трёх местах: наличные у героя, текущий счёт (Checking) и накопительный счёт Family Savings."
+      en: "Once BuckMe is open, money sits in three places: the character's pocket cash, the Checking account and the Family Savings account."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Checking и Family Savings"
+      - source: meowdb-buckme
+        note: "Два счёта и наличные"
+      - source: gamesgg-money
+        note: "Три места для денег"
+
+  - id: money-app-open
+    statement:
+      ru: "BuckMe открывается из телефона: вверх на крестовине."
+      en: "BuckMe opens from the phone: D-pad up."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Вверх на крестовине, затем приложение BuckMe"
+      - source: beebom-buck-me-mission
+        note: "Телефон вверх на крестовине"
+
+  - id: money-app-icon-balances
+    statement:
+      ru: "У BuckMe фиолетовый значок B, и на главном экране приложения видны оба баланса: текущий счёт и Family Savings."
+      en: "BuckMe has a purple B icon, and the app's home screen shows both balances: Checking and Family Savings."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Фиолетовая B, о балансах ничего"
+      - source: meowdb-buckme
+        note: "Оба баланса на главном экране, значок не назван"
+
+  - id: money-hud-wheel
+    statement:
+      ru: "Наличные и баланс BuckMe выводятся справа вверху не постоянно, а по запросу: например, пока открыто колесо оружия."
+      en: "Pocket cash and the BuckMe balance appear at the top right only on demand, for example while the weapon wheel is open."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-weapon-wheel
+        note: "Балансы в колесе оружия"
+      - source: meowdb-buckme
+        note: "Справа вверху по крестовине"
+
+  - id: money-hud-icons
+    statement:
+      ru: "Баланс BuckMe помечен фиолетовой буквой b, наличные зелёным кошельком, а у тайника под полом появляется третья строка с его суммой."
+      en: "The BuckMe balance is marked with a purple b and pocket cash with a green wallet; at the floor stash a third line shows its amount."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-buckme
+        note: "Значки и строка тайника"
+
+  - id: money-cash-only-atm
+    statement:
+      ru: "Наличные попадают на счёт только через банкомат: кнопки пополнения в приложении BuckMe нет."
+      en: "Cash gets into the account only at an ATM: the BuckMe app has no deposit button."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Только банкомат"
+      - source: meowdb-buckme
+        note: "Пополнение в банкомате"
+      - source: gamesgg-money
+        note: "С телефона не положить"
+
+  - id: money-atm-deposit
+    statement:
+      ru: "У банкомата треугольник открывает меню счёта: Deposit, выбор суммы и Confirm сразу кладут наличные на текущий счёт."
+      en: "At an ATM, triangle opens the account menu: Deposit, pick an amount and Confirm put the cash into Checking at once."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-deposit-buckme
+        note: "Треугольник, Deposit, Confirm"
+      - source: meowdb-buckme
+        note: "Deposit с выбором суммы"
+
+  - id: money-atm-withdraw
+    statement:
+      ru: "В любом банкомате можно и снять наличные с текущего счёта через пункт Withdraw."
+      en: "Any ATM also lets you take cash out of Checking via Withdraw."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-deposit-buckme
+        note: "Пополнение и снятие"
+      - source: meowdb-buckme
+        note: "Withdraw и Confirm"
+
+  - id: money-atm-menu
+    statement:
+      ru: "В меню банкомата три действия: внести наличные, снять их и посмотреть историю операций."
+      en: "The ATM menu has three actions: deposit cash, withdraw it and view the transaction history."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: meowdb-buckme
+        note: "Deposit, Withdraw, Transactions. Пункт Maximum есть только здесь, поэтому из факта убран"
+      - source: beebom-atm-locations
+        note: "Внести, снять, посмотреть операции"
+      - source: theclick-atm
+        note: "Deposit, Withdraw Cash, Recent Transactions"
+
+  - id: money-atm-withdraw-cap
+    statement:
+      ru: "За одно снятие можно взять не больше $20 000, столько же помещается в карман героя."
+      en: "A single withdrawal is capped at $20,000, the same as the pocket cash limit."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-buckme-guide
+        note: "До $20000 за раз"
+
+  - id: money-atm-finder
+    statement:
+      ru: "Ближайший банкомат находит пункт ATM Finder в приложении BuckMe: он ставит маршрут к нему."
+      en: "The ATM Finder entry in the BuckMe app finds the nearest ATM and sets a route to it."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-deposit-buckme
+        note: "Метка ближайшего банкомата"
+      - source: beebom-atm-locations
+        note: "Пункт ATM Finder, Set Destination"
+      - source: keengamer-buckme-guide
+        note: "ATM Finder ставит маршрут к ближайшему банкомату"
+
+  - id: money-map-cash-deposits
+    statement:
+      ru: "На карте банкоматы собраны в категории Personal."
+      en: "On the map, ATMs are listed under the Personal category."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-atm-locations
+        note: "Банкоматы в категории Personal"
+      - source: meowdb-buckme
+        note: "Personal, Cash Deposits"
+
+  - id: money-map-cash-deposits-row
+    statement:
+      ru: "В категории Personal банкоматы стоят строкой Cash Deposits."
+      en: "Within Personal, ATMs are the Cash Deposits row."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: meowdb-buckme
+        note: "Personal, Cash Deposits"
+      - source: theclick-atm
+        note: "Personal, Cash Deposits. Источник уровня C и D, а для пути трёх источников нужны два уровня C"
+
+  - id: money-zero-cash-pays-buckme
+    statement:
+      ru: "Если наличных при себе $0, покупку оплачивает счёт BuckMe."
+      en: "With $0 in your pocket, purchases are charged to BuckMe."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-deposit-buckme
+        note: "При $0 платит BuckMe. Второй источник, PowerPyx, датирован днём до выхода игры; страницы после выхода говорят только о покупках дороже $1000"
+
+  - id: money-welcome-100
+    statement:
+      ru: "Счёт открывается с подарком: после миссии Buck Me на текущем счёте лежит $100."
+      en: "The account opens with a gift: after the Buck Me mission Checking holds $100."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-buck-me-mission
+        note: "$100 на новый текущий счёт"
+      - source: keengamer-buckme-guide
+        note: "Приветственные $100"
+      - source: gamesgg-money
+        note: "Бонус $100"
+
+  - id: money-deposit-mission
+    statement:
+      ru: "У задания Deposit Cash Into BuckMe нет метки на карте: его выбирают в списке заданий на карте и выполняют в любом банкомате, награды нет."
+      en: "Deposit Cash Into BuckMe has no map marker: pick it from the quest list on the map and do it at any ATM; there is no reward."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-deposit-buckme
+        note: "Без метки, любой банкомат"
+      - source: beebom-deposit-buckme
+        note: "Список заданий, наград нет"
+
+  - id: money-tier-names
+    statement:
+      ru: "Уровни текущего счёта называются Standard, Silver, Gold и Premium, причём Premium в сообщениях BuckMe зовётся Black."
+      en: "The Checking tiers are Standard, Silver, Gold and Premium, and BuckMe messages call Premium Black."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Четыре уровня, Black"
+      - source: meowdb-buckme
+        note: "Названия и Black Checking"
+
+  - id: money-tier-fee-lower
+    statement:
+      ru: "Каждый следующий уровень счёта снижает сбор BuckMe."
+      en: "Each Checking upgrade lowers the BuckMe fee."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Сбор ниже с уровнем"
+      - source: gtawiki-buckme
+        note: "Уровни снижают сбор за обслуживание"
+
+  - id: money-family-savings-shared
+    statement:
+      ru: "Family Savings один на двоих: туда откладывают и Джейсон, и Люсия."
+      en: "Family Savings is a joint account: both Jason and Lucia pay into it."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Общий счёт пары"
+      - source: meowdb-buckme
+        note: "Взносы обоих героев"
+      - source: gamesgg-money
+        note: "Общий для двоих"
+
+  - id: money-fee-name
+    statement:
+      ru: "Деньги, которые BuckMe списывает при смерти и аресте, называются сбором за обслуживание (maintenance fee)."
+      en: "The money BuckMe takes on death and arrest is called a maintenance fee."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Maintenance fee"
+      - source: gtaboom-die
+        note: "Maintenance fee с Checking"
+      - source: meowdb-buckme
+        note: "Maintenance fee"
+    variants:
+      - statement:
+          ru: "При смерти списывается больничный сбор (hospital fee), при аресте сбор за освобождение (release или bailout fee)."
+          en: "Death charges a hospital fee, arrest a release or bailout fee."
+        sources:
+          - source: gamerant-die-or-surrender
+            note: "Hospital и release fee"
+          - source: gamerant-arrested
+            note: "Bailout fee"
+
+  - id: money-owned-weapons-death
+    statement:
+      ru: "Купленное оружие после смерти не пропадает: его снова берут в багажнике своей машины или в шкафчике Ammu-Nation (Manage Weapons)."
+      en: "Owned weapons survive death: take them again from your car's trunk or an Ammu-Nation locker (Manage Weapons)."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-die-or-surrender
+        note: "Своё оружие возвращается"
+      - source: gtaboom-die
+        note: "Шкафчик или багажник"
+      - source: meowdb-buckme
+        note: "Багажник или шкафчик"
+
+  - id: money-bags-respawn-message
+    statement:
+      ru: "После смерти игра пишет, пропали сумки с добычей или их можно вернуть, а возвратные отмечены на карте как Impounded."
+      en: "After death the game says whether your stash bags were lost or can be recovered, and recoverable ones show on the map as Impounded."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-14
+    sources:
+      - source: gtaboom-die
+        note: "Сообщение: пропали или вернуть"
+      - source: meowdb-buckme
+        note: "Метка Impounded"
+    variants:
+      - statement:
+          ru: "Сумки при себе после смерти теряются, а сумки в эвакуированной машине можно вернуть вместе с машиной."
+          en: "Bags you carry are lost on death, while bags in an impounded car can be recovered with the car."
+        sources:
+          - source: gamesgg-die-arrested
+            note: "Сумки при себе теряются"
+          - source: gamingpromax-arrested
+            note: "Сумки в машине можно забрать со штрафстоянки"
+      - statement:
+          ru: "Все сумки с добычей при себе теряются, и сумки в багажнике эвакуированной машины тоже пропадают."
+          en: "All stash bags you carry are lost, and bags in the trunk of an impounded vehicle are lost too."
+        sources:
+          - source: gamerant-die-or-surrender
+            note: "Сумки при себе и в багажнике эвакуированной машины теряются"
+
+  - id: money-mission-arrest
+    statement:
+      ru: "Арест на сюжетной миссии обычно её проваливает, и миссию переигрывают с чекпоинта или заново."
+      en: "An arrest during a story mission usually fails it, and the mission is replayed from a checkpoint or from the start."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-14
+    sources:
+      - source: gamerant-arrested
+        note: "Провал без обычных потерь"
+      - source: allthings-arrested
+        note: "Экран провала с RETRY CHECKPOINT"
+
+  - id: money-atm-needs-account
+    statement:
+      ru: "До миссии Buck Me банкомат не работает: игра сообщает, что нужен счёт."
+      en: "Before the Buck Me mission ATMs do not work: the game says you need an account."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insidergaming-bank-account
+        note: "Уведомление у банкомата"
+
+  - id: money-spending
+    statement:
+      ru: "Деньги в сюжете уходят в основном на регистрацию, ремонт и тюнинг машин, гаражи, одежду, причёски и татуировки, оружие с обвесами и патронами и на абонементы в спортзалы."
+      en: "In the story money goes mostly on registering, repairing and modding cars, garages, clothes, haircuts and tattoos, weapons with attachments and ammo, and gym memberships."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insidergaming-spend-money
+        note: "Список трат без цен"
+      - source: gamerant-spend-money
+        note: "Машины, гаражи, внешность, оружие"
+      - source: gamesgg-money
+        note: "Траты по категориям"
+
+  - id: money-stats
+    statement:
+      ru: "В Progress > Stats есть денежная статистика: сколько заработано, сколько потрачено по категориям и сколько потеряно при смерти и аресте."
+      en: "Progress > Stats tracks money: total earned, spending by category, and amounts lost on death and arrest."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: playday-stats
+        note: "Earned, Spent, Lost on Death"
+
+  - id: money-cash-purchase-cap
+    statement:
+      ru: "Наличными платят только за покупки примерно до $1 000, дорогие покупки списываются со счёта BuckMe."
+      en: "Pocket cash only covers purchases up to about $1,000; pricier ones are charged to BuckMe."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-buckme-guide
+        note: "До $1000"
+      - source: beebom-deposit-buckme
+        note: "Наличные до $999"
+
+  - id: money-account-full
+    statement:
+      ru: "Если до лимита текущего счёта осталось меньше суммы вклада, банкомат возьмёт только остаток, а на полном счёте игра пишет, что вносить и получать деньги нельзя, пока не появится место."
+      en: "If less room is left in Checking than the deposit, the ATM takes only the remainder; when it is full, the game says you cannot deposit or receive payments until there is space."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Только остаток, текст уведомления"
+      - source: meowdb-buckme
+        note: "Пример на $59, тот же текст"
+
+  - id: money-bucked-you-notice
+    statement:
+      ru: "Деньги за часть заданий приходят сразу на счёт BuckMe, и игра показывает уведомление Bucked You."
+      en: "Some jobs pay straight into BuckMe, and the game shows a Bucked You notice."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Уведомление Bucked You"
+      - source: meowdb-buckme
+        note: "То же"
+
+  - id: money-atm-account-limit
+    statement:
+      ru: "Текущий лимит счёта виден на экране Deposit у банкомата, в строке Account Limit."
+      en: "The current account limit shows on the ATM Deposit screen as Account Limit."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Account Limit на экране вклада"
+      - source: meowdb-buckme
+        note: "Подпись Account Limit $15,000"

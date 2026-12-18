@@ -1,0 +1,485 @@
+id: collectibles-discovery
+title:
+  ru: "Коллекции: WAiNK, машины, животные, оружие, медитации"
+  en: "Collections: WAiNK, vehicles, animals, weapons, meditation"
+spoiler: 1
+chapter_min: 1
+group: completion
+order: 40
+
+claims:
+  - id: waink-how-to-scan
+    statement:
+      ru: "Сканирование в WAiNK: зажать вверх на крестовине, навести камеру, нажать R1."
+      en: "To scan with WAiNK, hold D-pad up, frame the object and press R1."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-waink-sculptures
+        note: "Вверх и R1"
+      - source: thegamer-trophy-guide
+        note: "То же"
+      - source: finalboss-waink
+        note: "То же"
+
+  - id: waink-nearby-alert
+    statement:
+      ru: "Рядом с точкой для скана игра предупреждает: вибрация, звук и подсказка в правом нижнем углу."
+      en: "Near a scannable spot the game alerts you with a vibration, a sound and a notice in the bottom right."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-waink-sculptures
+        note: "Игра сообщает рядом со скульптурой"
+      - source: gtawiki-waink-scans
+        note: "Вибрация и подсказка"
+      - source: finalboss-waink
+        note: "То же"
+
+  - id: waink-progress
+    statement:
+      ru: "Прогресс по точкам виден в Progress > Collections > WAiNK Locations, отдельно по видам."
+      en: "Spot progress is shown under Progress > Collections > WAiNK Locations, split by kind."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-waink-sculptures
+        note: "Путь до Landmarks"
+      - source: gtawiki-waink-scans
+        note: "Тот же путь"
+      - source: finalboss-waink
+        note: "То же"
+
+  - id: waink-other-scans-separate
+    statement:
+      ru: "Уличное искусство AHOL сканируется в WAiNK, но у него свой счётчик, а муралы 1010 снимают камерой: в 100 точек WAiNK не входит ни то, ни другое."
+      en: "AHOL street art is scanned with WAiNK but has its own counter, and 1010 murals are photographed with the camera: neither counts toward the 100 WAiNK spots."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtawiki-waink-scans
+        note: "Отдельные списки"
+      - source: keengamer-1010-murals
+        note: "Муралы снимают камерой, свой счёт"
+      - source: meowdb-street-art
+        note: "Свой счётчик AHOL"
+
+  - id: waink-unlock
+    statement:
+      ru: "WAiNK уже открыт в миссии Unwanted Attention, следующей после Gone Fishing в главе 1."
+      en: "WAiNK is already open in Unwanted Attention, the mission after Gone Fishing in Chapter 1."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtawiki-waink-scans
+        note: "Первый источник"
+      - source: keengamer-unwanted-attention
+        note: "WAiNK уже в телефоне"
+
+  - id: peewees-billboards
+    statement:
+      ru: "Если отсканировать все четыре билборда Peewees, путь приводит в Peewees в Belville: там дают наряд, в котором еда в Peewees бесплатная."
+      en: "Scanning all four Peewees billboards leads to the Peewees in Belville, which hands over an outfit that makes Peewees food free."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-peewees
+        note: "Наряд и бесплатная еда"
+      - source: gamerant-peewees
+        note: "То же"
+
+  - id: peewees-outfit
+    statement:
+      ru: "Наградной наряд это кепка и футболка Peewees (названия в гайдах разные), их выдаёт управляющий Peewees в Belville обоим героям."
+      en: "The reward outfit is a Peewees cap and T-shirt (guides name the items differently), given by the Peewees manager in Belville to both characters."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-peewees
+        note: "Mr Enigma x Peewees"
+      - source: powerpyx-peewees
+        note: "Кепка и футболка, обоим героям"
+      - source: insidergaming-peewees
+        note: "Кепка и футболка"
+      - source: vgc-peewees
+        note: "Форма Peewees"
+      - source: pushsquare-peewees
+        note: "Футболка и кепка Peewee's"
+
+  - id: vehicles-scan-shows
+    statement:
+      ru: "Скан машины в WAiNK показывает замок, сигнализацию, трекер, цену продажи и цену регистрации."
+      en: "A WAiNK car scan shows the lock, the alarm, the tracker, the resale value and the registration cost."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: playerone-car-theft
+        note: "Трекер, цена, регистрация"
+      - source: keengamer-standouts
+        note: "Данные скана"
+
+  - id: vehicles-scan-enough
+    statement:
+      ru: "Машина засчитывается, если в неё сесть или отсканировать её в WAiNK: угонять не нужно."
+      en: "A vehicle counts once you get in it or scan it with WAiNK: there is no need to steal it."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-trophy-guide
+        note: "Первый источник"
+      - source: pushsquare-trophy
+        note: "Сесть или отсканировать"
+
+  - id: vehicles-standouts-separate
+    statement:
+      ru: "Особые машины (Standout) считаются отдельно, в 200 моделей для 100% они не входят."
+      en: "Standout vehicles are counted separately and do not go toward the 200 models for 100%."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-standouts
+        note: "Первый источник"
+      - source: meowdb-collectibles
+        note: "На 100% сохранении 41 из 281"
+
+  - id: vehicles-trophy-grade
+    statement:
+      ru: "Whip It Good за 100 машин это бронзовый трофей."
+      en: "Whip It Good, for 100 vehicles, is a bronze trophy."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "Бронза"
+      - source: gtawiki-whip-it-good
+        note: "Бронза"
+
+  - id: animals-total
+    statement:
+      ru: "Животных в справочнике 255, для 100% нужно изучить любых 100."
+      en: "The animal compendium has 255 entries, and any 100 studied are enough for 100%."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-study-animals
+        note: "255, нужно 100"
+      - source: keengamer-hunting
+        note: "255"
+      - source: playerone-animals
+        note: "255, нужно 100"
+
+  - id: animals-categories
+    statement:
+      ru: "Категорий животных восемь: охота 61, птицы 60, рыбалка 35, кошки и собаки 34, прочие 23, млекопитающие 18, водные 18, рептилии и амфибии 6."
+      en: "There are eight animal categories: hunting 61, birds 60, fishing 35, cats and dogs 34, other 23, mammals 18, aquatic 18, reptiles and amphibians 6."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: playerone-animals
+        note: "Восемь категорий"
+      - source: keengamer-hunting
+        note: "Охота 61"
+      - source: meowdb-wildlife
+        note: "Восемь вкладок журнала в игре, всего 255"
+      - source: redbull-wildlife
+        note: "Восемь групп, те же числа"
+
+  - id: animals-how-to-study
+    statement:
+      ru: "Животное изучают в бинокль: выбрать его в колесе, навести, приблизить до значка Study и зажать R1."
+      en: "An animal is studied with the binoculars: pick them from the wheel, aim, zoom until the Study icon lights up and hold R1."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-study-animals
+        note: "Бинокль и R1"
+      - source: keengamer-hunting
+        note: "То же"
+      - source: playerone-animals
+        note: "То же"
+
+  - id: animals-other-ways
+    statement:
+      ru: "Рыба попадает в справочник и при поимке."
+      en: "A fish is also logged in the compendium when caught."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-study-animals
+        note: "Первый источник"
+      - source: redbull-wildlife
+        note: "Рыба записывается при поимке"
+
+  - id: animals-binoculars-default
+    statement:
+      ru: "Бинокль появляется сам в первой миссии Джейсона Gone Fishing (глава 1), покупать его не нужно."
+      en: "The binoculars come with Jason's first mission, Gone Fishing (Chapter 1); there is nothing to buy."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-equipment
+        note: "Gone Fishing"
+      - source: meowdb-howto
+        note: "Gone Fishing, глава 1"
+      - source: gamerant-study-animals
+        note: "Есть у обоих героев"
+
+  - id: animals-hunting-not-needed
+    statement:
+      ru: "Для строки 100 животных охотиться не нужно, но для 100% отдельно нужны все 15 колод мишеней Брета."
+      en: "Hunting is not needed for the 100-animal row, but 100% separately needs all 15 of Bret's target decks."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-hunting
+        note: "Охота не обязательна"
+      - source: gamerant-100-checklist
+        note: "15 колод"
+      - source: playerone-animals
+        note: "Охота не нужна"
+
+  - id: hunting-opens-ch2
+    statement:
+      ru: "Охота для Брета открывается в главе 2 и проходится за Джейсона."
+      en: "Hunting for Bret opens in Chapter 2 and is played as Jason."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-hunting
+        note: "Глава 2, Джейсон"
+      - source: thegamer-trophy-guide
+        note: "После Coffee Break, Джейсон"
+
+  - id: animals-progress
+    statement:
+      ru: "Изученные животные видны в Progress > Animals, и животные из сюжета тоже засчитываются."
+      en: "Studied animals are listed under Progress > Animals, and animals studied in the story count too."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-study-animals
+        note: "Progress > Animals"
+      - source: keengamer-hunting
+        note: "То же"
+      - source: playerone-animals
+        note: "Сюжет засчитывается"
+
+  - id: animals-no-trophy
+    statement:
+      ru: "Трофея за изучение животных нет."
+      en: "No trophy is tied to studying animals."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "Нет в списке 55"
+      - source: thegamer-trophy-guide
+        note: "Нет в списке"
+      - source: gamerant-trophy-list
+        note: "Нет в списке"
+
+  - id: weapons-count-on-pickup
+    statement:
+      ru: "Обычное оружие засчитывается, когда его один раз купили или подобрали, холодное тоже считается."
+      en: "A standard weapon counts once bought or picked up, and melee weapons count too."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-100-checklist
+        note: "Купить или подобрать"
+      - source: keengamer-weapons-list
+        note: "Холодное в счёт"
+      - source: finalboss-weapons
+        note: "Подобрать или купить"
+
+  - id: weapons-progress
+    statement:
+      ru: "Счёт оружия виден в Progress > Weapons по категориям, уникальные варианты считаются отдельно."
+      en: "The weapon count is under Progress > Weapons by category, and unique variants are counted separately."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-weapons-list
+        note: "По категориям"
+      - source: finalboss-weapons
+        note: "Варианты отдельно"
+
+  - id: weapons-no-trophy
+    statement:
+      ru: "Трофея за найденное оружие нет."
+      en: "No trophy is tied to discovering weapons."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "Нет в списке 55"
+      - source: thegamer-trophy-guide
+        note: "Нет в списке"
+
+  - id: meditation-spots-count
+    statement:
+      ru: "18 медитаций дают десять мест: в большинстве медитирует сначала один герой, потом другой."
+      en: "The 18 meditations come from ten places, most of them used once by each protagonist."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-meditation
+        note: "Десять мест"
+      - source: gamerant-meditation
+        note: "Десять мест"
+      - source: meowdb-meditation
+        note: "Первая медитация у дома Джейсона уже даёт 1 из 18"
+      - source: beebom-meditation
+        note: "18 медитаций в десяти местах, дом Джейсона первая"
+      - source: powerpyx-meditation
+        note: "18 медитаций, 10 мест"
+    variants:
+      - statement:
+          ru: "Отдельных мест девять, а первая медитация у дома Джейсона только открывает механику и местом не считается."
+          en: "There are nine dedicated spots, and the first session at Jason's house only unlocks meditation and is not a spot."
+        sources:
+          - source: vgc-meditation
+            note: "Девять мест"
+      - statement:
+          ru: "Мест одиннадцать: обе обучающие сессии считаются отдельными местами."
+          en: "There are eleven places: both tutorial sessions count as separate places."
+        sources:
+          - source: gamesradar-meditation
+            note: "11 мест"
+          - source: vice-focus-meditation
+            note: "То же"
+          - source: dexerto-meditation-map
+            note: "То же"
+
+  - id: meditation-ascent-last
+    statement:
+      ru: "Последняя медитация, Ascent на Mount Kalaga, открывается только после всех остальных."
+      en: "The last meditation, Ascent on Mount Kalaga, opens only after all the others."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-meditation
+        note: "Последняя"
+      - source: beebom-meditation
+        note: "Последняя"
+      - source: gamerant-meditation
+        note: "После всех"
+      - source: vgc-meditation
+        note: "После всех за обоих"
+
+  - id: meditation-map-icons
+    statement:
+      ru: "Места медитации отмечены на карте, значок показывает, кто из героев там уже медитировал."
+      en: "Meditation spots are marked on the map, and the icon shows which protagonist has used each."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-meditation
+        note: "Фиолетовые значки"
+      - source: vgc-meditation
+        note: "Значок по героям"

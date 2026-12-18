@@ -1,0 +1,646 @@
+id: weapons-unique
+title:
+  ru: "Уникальное и пропускаемое оружие"
+  en: "Unique and missable weapons"
+spoiler: 2
+chapter_min: 1
+group: combat
+order: 20
+
+claims:
+  - id: unique-weapons-per-store
+    statement:
+      ru: "Почти в каждом оружейном магазине продаётся свой уникальный вариант, например Honky Tonk Mustang .357 за $3 780 в Phil's."
+      en: "Almost every gun store sells its own unique variant, for example the Honky Tonk Mustang .357 for $3,780 at Phil's."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-weapons-list
+        note: "Пример и цена"
+      - source: screenrant-unique-weapons
+        note: "То же"
+      - source: pcgamer-unique-weapons
+        note: "Almost every"
+
+  - id: unique-weapons-no-mods
+    statement:
+      ru: "Уникальные варианты модифицировать нельзя."
+      en: "Unique variants cannot be modified."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-unique-weapons
+        note: "Без обвесов"
+      - source: pcgamer-unique-weapons
+        note: "То же"
+      - source: gtabase-loadout
+        note: "То же"
+
+  - id: unique-weapons-permanent
+    statement:
+      ru: "Уникальное оружие остаётся навсегда, даже после смерти, ареста или если его выбросить, и открывается обоим героям."
+      en: "Unique weapons stay for good, even after death, arrest or dropping them, and unlock for both protagonists."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-unique-weapons
+        note: "Навсегда"
+      - source: gtabase-loadout
+        note: "То же"
+      - source: keengamer-trunk-storage
+        note: "То же"
+      - source: pcgamer-unique-weapons
+        note: "То же"
+
+  - id: unique-weapons-count
+    statement:
+      ru: "Уникальных вариантов оружия 130."
+      en: "There are 130 unique weapon variants."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-weapons-list
+        note: "130"
+      - source: meowdb-unique-weapons
+        note: "Счётчик x / 130"
+      - source: powerpyx-all-weapons
+        note: "130"
+      - source: allthings-weapon-count
+        note: "Счётчик 0 из 130"
+    variants:
+      - statement:
+          ru: "Уникальных вариантов 127."
+          en: "There are 127 unique variants."
+        sources:
+          - source: pcgamer-unique-weapons
+            note: "127"
+          - source: outputlag-unique-weapons
+            note: "То же"
+
+  - id: unique-nipper-free
+    statement:
+      ru: "Бесплатный Assassin Nipper .38 с глушителем лежит в разбитой лодке в Permit Keys и доступен с главы 1."
+      en: "A free suppressed Assassin Nipper .38 lies in a wrecked boat in Permit Keys, available from Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pcgamer-unique-weapons
+        note: "Место"
+      - source: keengamer-legendary-weapons
+        note: "То же"
+
+  - id: unique-donnie-revolver
+    statement:
+      ru: "Donnie's H&L .38 из миссии Don Gone (глава 1) нужно забрать из багажника машины Донни, пока её не уничтожили."
+      en: "Donnie's H&L .38 from Don Gone (Chapter 1) must be taken from the trunk of Donnie's car before it is destroyed."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-unique-weapons
+        note: "Багажник"
+      - source: screenrant-unique-weapons
+        note: "То же"
+      - source: outputlag-unique-weapons
+        note: "То же"
+
+  - id: unique-monty-missable
+    statement:
+      ru: "Monty's 1922 из The Missing Link (глава 3, за Люсию) пропускается навсегда: после выхода со склада катсцена запирает комнату."
+      en: "Monty's 1922 from The Missing Link (Chapter 3, as Lucia) is missable for good: a cutscene locks the room once you leave the warehouse."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-unique-weapons
+        note: "Пропускается"
+      - source: outputlag-unique-weapons
+        note: "То же"
+
+  - id: unique-gil-kalinga
+    statement:
+      ru: "Gil's Kalinga .50 из Safe Word (глава 3) выдают за вскрытие тренировочного сейфа, и если бросить мини-игру, его не получить."
+      en: "Gil's Kalinga .50 from Safe Word (Chapter 3) is the reward for cracking the practice safe, and quitting the minigame loses it."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamespot-unique-weapons
+        note: "Награда за сейф"
+      - source: beebom-best-weapons
+        note: "То же"
+      - source: screenrant-unique-weapons
+        note: "То же"
+      - source: powerpyx-gil-char
+        note: "Из сейфа Гила в Safe Word"
+      - source: vgc-safe-word
+        note: "Kalinga .50 и $1500 за тренировочный сейф"
+
+  - id: unique-francisco-lmg
+    statement:
+      ru: "Francisco's LMG 6 из VCIA Takedown (глава 4) надо подобрать до отъезда в фургоне, иначе его, возможно, не получить."
+      en: "Francisco's LMG 6 from VCIA Takedown (Chapter 4) should be picked up before leaving in the van, or it may be lost."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-unique-weapons
+        note: "Возможно пропускаемый"
+      - source: outputlag-unique-weapons
+        note: "То же"
+
+  - id: unique-raul-1922-place
+    statement:
+      ru: "Raul's 1922 лежит на столе в кабинете Рауля наверху его гаража в Stockyard."
+      en: "Raul's 1922 lies on the desk in Raul's office above his garage in Stockyard."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-unique-weapons
+        note: "Место"
+      - source: gtabase-rauls-1922
+        note: "То же"
+
+  - id: unique-raul-1922-chapter
+    statement:
+      ru: "Raul's 1922 появляется там с начала главы 5."
+      en: "Raul's 1922 appears there from the start of Chapter 5."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamespot-unique-weapons
+        note: "Глава 5"
+      - source: gtabase-rauls-1922
+        note: "То же"
+    variants:
+      - statement:
+          ru: "Он там уже после VCIA Takedown, в главе 4."
+          en: "It is there already after VCIA Takedown, in Chapter 4."
+        sources:
+          - source: outputlag-unique-weapons
+            note: "После VCIA Takedown"
+
+  - id: unique-mahi-nipper
+    statement:
+      ru: "Mahi Nipper .38 продаётся за $1 160 в Chuck's Tackle & Shot в Key Lento после миссии Gear Up."
+      en: "The Mahi Nipper .38 sells for $1,160 at Chuck's Tackle & Shot in Key Lento after the mission Gear Up."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-weapons-list
+        note: "Цена и магазин, после Gear Up"
+      - source: screenrant-unique-weapons
+        note: "Та же цена, после Gear Up"
+
+  - id: unique-hunter-cabin-pair
+    statement:
+      ru: "В болотах Pelican Valley бесплатно лежат два варианта: Swamp Bait Akulus в разрушенной хижине у воды и Cruel Huntsman's SM-69 на мостках у охотничьей хижины."
+      en: "Two free variants lie in the Pelican Valley swamps: the Swamp Bait Akulus in a ruined cabin by the water and the Cruel Huntsman's SM-69 on the walkway of a hunting cabin."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-weapons-list
+        note: "Хижина у воды и мостки охотничьей хижины"
+      - source: screenrant-unique-weapons
+        note: "То же"
+
+  - id: unique-crabshack-vf5
+    statement:
+      ru: "Crabshack VF5 лежит на заброшенной исследовательской станции в Pelican Valley."
+      en: "The Crabshack VF5 is at an abandoned research outpost in Pelican Valley."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-weapons-list
+        note: "Станция в Pelican Valley"
+      - source: screenrant-unique-weapons
+        note: "Станция в Pelican Valley, головоломка"
+
+  - id: unique-marabunta-hobo
+    statement:
+      ru: "Marabunta Grande Hobo бесплатно лежит на складе за ломбардом в Hamlet."
+      en: "The Marabunta Grande Hobo lies free in the warehouse behind the Hamlet pawn shop."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-weapons-list
+        note: "Склад за ломбардом"
+      - source: screenrant-unique-weapons
+        note: "Здание у ломбарда, открытый ящик"
+
+  - id: unique-gang-operation-variants
+    statement:
+      ru: "В нескольких операциях банд лежит уникальное оружие: Kingfishers W-22 (Fishing Shacks, Wetman Bay), Kingfishers Akulus (Sunrise RV Park), Ride Free H&L .38 (Biker Hideout), Gutterball Moreland 850 (Kingpin Bowling в Port Gellhorn)."
+      en: "Several gang operations hide a unique weapon: the Kingfishers W-22 (Fishing Shacks, Wetman Bay), the Kingfishers Akulus (Sunrise RV Park), the Ride Free H&L .38 (Biker Hideout) and the Gutterball Moreland 850 (Kingpin Bowling, Port Gellhorn)."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-weapons-list
+        note: "Все четыре"
+      - source: screenrant-unique-weapons
+        note: "Все четыре"
+    variants:
+      - statement:
+          ru: "Дробовик на кровати в номере мотеля назван Gutterball Moreland 850."
+          en: "The shotgun on the bed in the motel room is named the Gutterball Moreland 850."
+        sources:
+          - source: beebom-ch2-missables
+            note: "Дробовик на кровати назван Gutterball Moreland 850"
+
+  - id: unique-couch-potato-mustang
+    statement:
+      ru: "Couch Potato Mustang .357 бесплатный: у трейлера на Tanglewood Lane в Port Gellhorn нужно спустить диван с дерева и сесть на него."
+      en: "The Couch Potato Mustang .357 is free: by a trailer on Tanglewood Lane in Port Gellhorn, get the couch down from a tree and sit on it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-weapons-list
+        note: "Диван на дереве"
+      - source: screenrant-unique-weapons
+        note: "То же"
+
+  - id: unique-shop-variants-prices
+    statement:
+      ru: "Backdoor Hobo стоит $2 502 в Zenon's Pawn Shop в La Perle, а Iron & Oak WCR-1 стоит $1 260 в Iron & Oak в Vice City."
+      en: "The Backdoor Hobo costs $2,502 at Zenon's Pawn Shop in La Perle, and the Iron & Oak WCR-1 costs $1,260 at Iron & Oak in Vice City."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-weapons-list
+        note: "Обе цены"
+      - source: screenrant-unique-weapons
+        note: "Те же цены"
+
+  - id: unique-lyle-revolver
+    statement:
+      ru: "Lyle's H&L .38 лежит в багажнике машины в заброшенном амбаре в районе Bonanza."
+      en: "Lyle's H&L .38 is in the trunk of a car inside an abandoned barn in Bonanza."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-weapons-list
+        note: "Амбар в Bonanza"
+      - source: screenrant-unique-weapons
+        note: "То же, вход сбоку"
+
+  - id: unique-guardian-es18
+    statement:
+      ru: "The Guardian ES18 лежит в порту Saber Shipping Yard в Little Cuba."
+      en: "The Guardian ES18 is at the Saber Shipping Yard in Little Cuba."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-weapons-list
+        note: "Порт, операция банды"
+      - source: screenrant-unique-weapons
+        note: "Сейф в кабинете порта"
+
+  - id: unique-scrapper-vf5c
+    statement:
+      ru: "Scrapper VF5C лежит на верхнем этаже мотеля La Cascara в Port Gellhorn."
+      en: "The Scrapper VF5C lies on the upper floor of the La Cascara Motel in Port Gellhorn."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Верхний этаж La Cascara Motel"
+      - source: screenrant-unique-weapons
+        note: "Верхний этаж"
+      - source: meowdb-unique-weapons
+        note: "Открытый кейс наверху в заброшенном отеле, La Cascara Motel"
+
+  - id: unique-buntosaurus-bat
+    statement:
+      ru: "Бита Buntosaurus Bat лежит в клетке для отбивания мячей на Dino Golf во Frogswater."
+      en: "The Buntosaurus Bat is in the batting cage at Dino Golf in Frogswater."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Клетка, Dino Golf, Frogswater"
+      - source: screenrant-unique-weapons
+        note: "То же место"
+
+  - id: unique-cargo-hl38
+    statement:
+      ru: "Cargo H&L .38 спрятан в жёлтом контейнере в порту Port Vice City."
+      en: "The Cargo H&L .38 is hidden in a yellow container at the Port Vice City docks."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Жёлтый контейнер SCOOP, Port Vice City"
+      - source: screenrant-unique-weapons
+        note: "Контейнер в порту"
+      - source: meowdb-unique-weapons
+        note: "На ящике в тёмной комнате с рифлёными стенами"
+
+  - id: unique-grx-556
+    statement:
+      ru: "GRX 556 добывают на точке банды Leonida Carrier Warehouse в Balsero."
+      en: "The GRX 556 is looted at the Leonida Carrier Warehouse gang site in Balsero."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: screenrant-unique-weapons
+        note: "Операция в Leonida Carrier Warehouse, Balsero"
+      - source: keengamer-weapons-list
+        note: "Leonida Carrier Warehouse, Balsero"
+
+  - id: unique-duval-signature-es9
+    statement:
+      ru: "Duval Signature ES9 входит в Ultimate Edition: пистолет забирают из шкафчика с оружием."
+      en: "The Duval Signature ES9 comes with the Ultimate Edition and is taken from a weapon locker."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Ultimate Edition, шкафчик"
+      - source: screenrant-unique-weapons
+        note: "Любой шкафчик, только Ultimate Edition"
+      - source: meowdb-unique-weapons
+        note: "В комплекте Ultimate Edition"
+
+  - id: unique-jack-sheepe-hl38
+    statement:
+      ru: "Jack Sheepe H&L .38 продаётся за $2 260 в Biff's Gun Supply в Ambrosia."
+      en: "The Jack Sheepe H&L .38 sells for $2,260 at Biff's Gun Supply in Ambrosia."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: screenrant-unique-weapons
+        note: "$2260, Biff's Gun Supply, Ambrosia"
+      - source: meowdb-unique-weapons
+        note: "$2260, Biff's Gun Supply"
+      - source: keengamer-weapons-list
+        note: "$2260, Ambrosia, с пометкой Requires Ultimate Edition"
+
+  - id: unique-clunker-556
+    statement:
+      ru: "Clunker 556 лежит в кейсе в лодочной мастерской Brooks Boatworks в Port Gellhorn."
+      en: "The Clunker 556 is in a case at Brooks Boatworks in Port Gellhorn."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Brooks Boatworks, Port Gellhorn"
+      - source: meowdb-unique-weapons
+        note: "Кейс в конторе лодочной мастерской Brooks Boatworks"
+
+  - id: unique-darknite-drifter
+    statement:
+      ru: "Darknite Drifter продаётся за $2 420 в Gellhorn Outfitters в Port Gellhorn."
+      en: "The Darknite Drifter sells for $2,420 at Gellhorn Outfitters in Port Gellhorn."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Gellhorn Outfitters"
+      - source: meowdb-unique-weapons
+        note: "$2420, Gellhorn Outfitters"
+
+  - id: unique-big-shots-variants
+    statement:
+      ru: "В Big Shots в Hamlet продаются Sand Storm ES9 за $1 470 и The Silver 1922 за $2 210."
+      en: "Big Shots in Hamlet sells the Sand Storm ES9 for $1,470 and The Silver 1922 for $2,210."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Оба, Big Shots, Hamlet"
+      - source: meowdb-unique-weapons
+        note: "Обе цены, Big Shots"
+
+  - id: unique-nite-raptor-k17
+    statement:
+      ru: "Nite Raptor K17 продаётся за $2 050 в Black Eagle в Balsero."
+      en: "The Nite Raptor K17 sells for $2,050 at Black Eagle in Balsero."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Black Eagle, Balsero"
+      - source: meowdb-unique-weapons
+        note: "$2050, Black Eagle"
+
+  - id: unique-star-spangled-556
+    statement:
+      ru: "Star Spangled 556 продаётся за $3 050 в Phil's Ammu-Nation."
+      en: "The Star Spangled 556 sells for $3,050 at Phil's Ammu-Nation."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Phil's Ammu-Nation"
+      - source: meowdb-unique-weapons
+        note: "$3050"
+
+  - id: unique-vice-city-heathen
+    statement:
+      ru: "Vice City Heathen продаётся за $5 150 в Prestige Firearms в Ocean Beach."
+      en: "The Vice City Heathen sells for $5,150 at Prestige Firearms in Ocean Beach."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Prestige Firearms, Ocean Beach"
+      - source: meowdb-unique-weapons
+        note: "$5150, Prestige Firearms"
+
+  - id: unique-bruiser-super400
+    statement:
+      ru: "Bruiser Super400 продаётся за $5 930 в Vice City Gun & Pawn."
+      en: "The Bruiser Super400 sells for $5,930 at Vice City Gun & Pawn."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Vice City Gun & Pawn, Rockridge"
+      - source: meowdb-unique-weapons
+        note: "$5930"
+
+  - id: unique-watcher-pro-moreland
+    statement:
+      ru: "Watcher Pro Moreland 850 продаётся за $1 470 в Tactical Outlet Guns."
+      en: "The Watcher Pro Moreland 850 sells for $1,470 at Tactical Outlet Guns."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Tactical Outlet Guns, Belville"
+      - source: meowdb-unique-weapons
+        note: "$1470"
+
+  - id: unique-unpacked-comshot
+    statement:
+      ru: "Unpacked Comshot 12 стоит за дверью ванной на втором этаже дома на северо-западном берегу Key Lento."
+      en: "The Unpacked Comshot 12 stands behind the upstairs bathroom door of a house on the north-west shore of Key Lento."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Дом на северо-западе Key Lento, за дверью ванной наверху"
+      - source: rankedboost-comshot
+        note: "То же место"
+
+  - id: unique-killtelligence-sm69
+    statement:
+      ru: "Killtelligence SM-69 Брет отдаёт Джейсону в начале охотничьих заданий, в главе 2."
+      en: "Bret hands Jason the Killtelligence SM-69 when the hunting jobs start, in Chapter 2."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-weapons-list
+        note: "Даёт Брет в начале охоты, глава 2"
+    variants:
+      - statement:
+          ru: "Killtelligence SM-69 выдаётся наградой за охотничье задание Брета на оленя на Mount Kalaga, после главы 3."
+          en: "The Killtelligence SM-69 is the reward for Bret's deer-hunting job on Mount Kalaga, after Chapter 3."
+        sources:
+          - source: screenrant-unique-weapons
+            note: "Награда за охоту на оленя после главы 3"

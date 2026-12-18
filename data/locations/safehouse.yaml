@@ -1,0 +1,84 @@
+# Точки слоя safehouse без координат: округ и район взяты из проверенных утверждений, ориентир словами. На схеме карты
+# точка стоит в своём районе, координаты появятся с игрой владельца.
+
+- id: safehouse-jason-house
+  title:
+    ru: "Дом Джейсона"
+    en: "Jason's house"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - safehouse-jason-house
+  - safehouse-jason-house-features
+  layer: safehouse
+  region: leonida-keys
+  landmark_hint:
+    ru: "Дом в Leonida Keys с причалом для рыбалки, его отдаёт Брайан."
+    en: "The house in the Leonida Keys with a fishing dock, given by Brian."
+  available_from: chapter-1
+  available_until: chapter-1
+- id: safehouse-starlet-motel
+  title:
+    ru: "Номер в мотеле Starlet"
+    en: "Starlet Motel room"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - safehouse-starlet-motel
+  layer: safehouse
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Мотель Starlet в Port Gellhorn; номер покидают навсегда в миссии Checking Out."
+    en: "The Starlet Motel in Port Gellhorn; the room is left for good in the mission Checking Out."
+  available_from: chapter-2
+  available_until: chapter-2
+- id: safehouse-bayside-apartments
+  title:
+    ru: "Квартира 201 в Bayside Apartments"
+    en: "Apartment 201 at Bayside Apartments"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - story-bayside-apartment
+  - ch3-bayside-safehouse
+  - bayside-leave-ocean-beach
+  layer: safehouse
+  region: vice-city
+  district: bayside
+  landmark_hint:
+    ru: "Bayside Apartments на севере Vice City, квартира 201; её покидают в первой миссии главы 4."
+    en: "Bayside Apartments in the north of Vice City, apartment 201; it is left in the first Chapter 4 mission."
+  available_from: chapter-3
+  available_until: chapter-3
+- id: safehouse-y-hotel
+  title:
+    ru: "Номер 701 в Y Hotel"
+    en: "Room 701 at the Y Hotel"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - y-hotel-room-701
+  - story-y-hotel-district
+  layer: safehouse
+  region: vice-beach
+  landmark_hint:
+    ru: "Седьмой этаж Y Hotel; в каком районе стоит отель, источники расходятся."
+    en: "The seventh floor of the Y Hotel; sources disagree on which neighbourhood the hotel is in."
+  available_from: chapter-4
+  available_until: chapter-4
+- id: safehouse-pegassi-penthouse
+  title:
+    ru: "Пентхаус Джорджо"
+    en: "Giorgio's penthouse"
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - penthouse-place
+  - penthouse-after-story
+  - tequesta-retreat-island
+  layer: safehouse
+  region: vice-city
+  landmark_hint:
+    ru: "Pegassi Residences в Tequesta Retreat, на острове восточнее Tequesta; после титров остаётся убежищем."
+    en: "Pegassi Residences in Tequesta Retreat, the island east of Tequesta; it stays a safehouse after the credits."
+  available_from: chapter-5

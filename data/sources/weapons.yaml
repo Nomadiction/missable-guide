@@ -1,0 +1,253 @@
+# Источники темы "Оружие: магазины, снаряжение, потери". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: rockstar-launch-updates
+  name: "Rockstar Support, GTA VI Launch Updates"
+  url: https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s
+  tier: A
+  kind: patch_notes
+  origin: rockstar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamespot-best-guns
+  name: "GameSpot, Best Guns in GTA 6"
+  url: https://www.gamespot.com/articles/best-guns-in-gta-6-and-all-guns-to-buy/
+  tier: B
+  kind: editorial
+  origin: gamespot
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-gun-stores
+  name: "KeenGamer, All 24 Gun Store Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-24-gun-store-locations-and-where-to-buy-lmgs-snipers-and-launchers/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-weapons-list
+  name: "KeenGamer, All Weapons List"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-trunk-storage
+  name: "KeenGamer, Trunk Storage Guide"
+  url: https://www.keengamer.com/articles/guides/gta-6-trunk-storage-guide-move-weapons-bags-and-gear-between-cars/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-non-lethal
+  name: "Game Rant, Non-Lethal Weapons"
+  url: https://gamerant.com/gta-6-non-lethal-weapons-baton-stun-gun-brass-knuckles-bat/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-arrested
+  name: "Game Rant, What Happens When You Get Arrested"
+  url: https://gamerant.com/gta-6-arrested-busted-what-happens/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-best-loadout
+  name: "Game Rant, Best Loadout Weapons"
+  url: https://gamerant.com/gta-6-best-loadout-weapons/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-best-weapons
+  name: "Beebom, GTA 6 Best Weapons"
+  url: https://beebom.com/gta-6-best-weapons/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-body-armor
+  name: "Beebom, GTA 6 Body Armor"
+  url: https://beebom.com/gta-6-body-armor/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-weapon-upgrades
+  name: "Screen Rant, Best Weapon Upgrades to Avoid Police"
+  url: https://screenrant.com/gta-6-best-weapon-upgrades-avoid-police/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: comicbook-loadout
+  name: "ComicBook.com, GTA 6 Loadout System"
+  url: https://comicbook.com/gaming/feature/gta-6s-loadout-system-fixes-one-of-my-biggest-problems-with-gta-5-and-its-a-massive-upgrade/
+  tier: B
+  kind: editorial
+  origin: comicbook
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-buckme
+  name: "GamesRadar+, Money and BuckMe Bank Account"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-ch1-walkthrough
+  name: "GamesRadar+, Chapter 1 Walkthrough"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/5/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dexerto-body-armor
+  name: "Dexerto, Body Armor"
+  url: https://www.dexerto.com/wikis/gta-6/equipment/body-armor/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dexerto-ammo-pack
+  name: "Dexerto, Ammo Pack"
+  url: https://www.dexerto.com/wikis/gta-6/equipment/ammo-pack/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dexerto-explosives-pack
+  name: "Dexerto, Explosives Pack"
+  url: https://www.dexerto.com/wikis/gta-6/equipment/explosives-pack/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dexerto-duke-556
+  name: "Dexerto, Duke 556"
+  url: https://www.dexerto.com/wikis/gta-6/weapons/assault-rifles/duke-556/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dexerto-moreland-850
+  name: "Dexerto, Fortune Son Moreland 850"
+  url: https://www.dexerto.com/wikis/gta-6/weapons/shotguns/fortune-son-moreland-850/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamingbible-profile
+  name: "Gaming Bible, Criminal Profile Explained"
+  url: https://www.gamingbible.com/news/gta-6-criminal-profile-explained-guide-309635-20261124
+  tier: B
+  kind: editorial
+  origin: gamingbible
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-loadout
+  name: "GTABase, Weapons Loadout Guide"
+  url: https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: outputlag-gear-up
+  name: "Outputlag, Gear Up Mission"
+  url: https://outputlag.com/guides/gta-6-gear-up-mission/
+  tier: D
+  kind: guide
+  origin: outputlag
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesteed-ammunation
+  name: "GameSteed, Ammu-Nation Locations"
+  url: https://www.gamesteed.org/guide/gta-6-ammu-nation-locations
+  tier: D
+  kind: guide
+  origin: gamesteed
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gitm-ammo
+  name: "GITM, GTA 6 Ammo Types"
+  url: https://gitm.gg/guides/gta-6-ammo-types/
+  tier: D
+  kind: guide
+  origin: gtaguide
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: ofzen-armor
+  name: "Of Zen and Computing, How to Buy Armor in GTA 6"
+  url: https://www.ofzenandcomputing.com/how-to-buy-and-equip-armor-in-gta-6/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-explosives
+  name: "AllThings.How, Where to Buy Sticky Bombs and Grenades in GTA 6"
+  url: https://allthings.how/?p=362363
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-andrew-char
+  name: "PowerPyx, GTA 6 Andrew (Chuck's Gun Shop) Character"
+  url: https://www.powerpyx.com/gta-6-andrew-chucks-gun-shop-character/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-all-weapons
+  name: "PowerPyx, GTA 6 All Weapons"
+  url: https://www.powerpyx.com/gta-6-all-weapons/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10

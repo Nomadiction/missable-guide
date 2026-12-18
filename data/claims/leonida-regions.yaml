@@ -1,0 +1,407 @@
+id: leonida-regions
+title:
+  ru: "Округа и регионы штата"
+  en: "Counties and regions of the state"
+spoiler: 0
+chapter_min: 0
+group: world
+order: 10
+
+claims:
+  - id: counties-five
+    statement:
+      ru: "Штат Leonida делится на пять округов: Mariana, Vice-Dale, Kelly, Leonard и Lummox."
+      en: "Leonida is split into five counties: Mariana, Vice-Dale, Kelly, Leonard and Lummox."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-map
+        note: "Пять округов с местами"
+      - source: svg-map-guide
+        note: "Те же пять"
+      - source: keengamer-impound
+        note: "Штрафстоянки по пяти округам"
+      - source: allthings-official-map
+        note: "Пять округов на карте Rockstar"
+
+  - id: regions-inside-counties
+    statement:
+      ru: "Шесть названий из анонсов (Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga) это места внутри округов, а не округа; округа Ambrosia нет."
+      en: "The six names from the reveals (Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga) are places inside counties, not counties; there is no Ambrosia County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-map
+        note: "Ambrosia внутри Kelly"
+      - source: svg-map-guide
+        note: "Keys внутри Mariana"
+      - source: keengamer-impound
+        note: "Стоянка Ambrosia в округе Kelly"
+
+  - id: county-vice-city
+    statement:
+      ru: "Vice City лежит в округе Vice-Dale."
+      en: "Vice City is in Vice-Dale County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-map
+        note: "Под Vice-Dale"
+      - source: svg-map-guide
+        note: "То же"
+      - source: keengamer-impound
+        note: "Стоянки Vice City в Vice-Dale"
+      - source: gtawiki-vicedale
+        note: "То же"
+
+  - id: county-vice-beach
+    statement:
+      ru: "Vice Beach тоже лежит в округе Vice-Dale."
+      en: "Vice Beach is also in Vice-Dale County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-map
+        note: "Vice Beach под Vice-Dale"
+      - source: svg-map-guide
+        note: "Пляжи на побережье Vice-Dale"
+      - source: gtawiki-vicedale
+        note: "То же"
+
+  - id: county-keys
+    statement:
+      ru: "Leonida Keys вместе с Key Lento лежат в округе Mariana."
+      en: "The Leonida Keys, Key Lento included, are in Mariana County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-map
+        note: "Keys и Key Lento в Mariana"
+      - source: svg-map-guide
+        note: "Keys формально в Mariana"
+      - source: pushsquare-keylento
+        note: "Key Lento в округе Mariana"
+      - source: keengamer-impound
+        note: "Стоянка Key Lento в Mariana"
+
+  - id: county-grassrivers
+    statement:
+      ru: "Grassrivers лежит в округе Mariana."
+      en: "Grassrivers is in Mariana County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-map
+        note: "Под Mariana"
+      - source: svg-map-guide
+        note: "Mariana с Grassrivers"
+
+  - id: county-port-gellhorn
+    statement:
+      ru: "Port Gellhorn лежит в округе Kelly."
+      en: "Port Gellhorn is in Kelly County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-map
+        note: "Под Kelly"
+      - source: svg-map-guide
+        note: "То же"
+      - source: keengamer-impound
+        note: "Стоянка Port Gellhorn в Kelly"
+
+  - id: county-ambrosia
+    statement:
+      ru: "Ambrosia лежит в округе Kelly."
+      en: "Ambrosia is in Kelly County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-map
+        note: "Под Kelly"
+      - source: svg-map-guide
+        note: "То же"
+      - source: keengamer-impound
+        note: "Стоянка Ambrosia в Kelly"
+      - source: libertycity-impound
+        note: "Ambrosia в Kelly County"
+      - source: gtawiki-ambrosia
+        note: "Kelly County, правка 2026-12-13"
+
+  - id: county-kalaga
+    statement:
+      ru: "Национальный парк Mount Kalaga лежит в округе Lummox."
+      en: "Mount Kalaga National Park is in Lummox County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-map
+        note: "Под Lummox"
+      - source: svg-map-guide
+        note: "То же"
+      - source: allthings-official-map
+        note: "То же"
+
+  - id: leonard-places
+    statement:
+      ru: "В округе Leonard нет ни одного из шести названий из анонсов, главные места там Waning Sands и Lake Leonida."
+      en: "Leonard County holds none of the six names from the reveals; its main places are Waning Sands and Lake Leonida."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-map
+        note: "Leonard: Lake Leonida, Waning Sands"
+      - source: svg-map-guide
+        note: "Waning Sands у Lake Leonida"
+      - source: keengamer-impound
+        note: "Стоянка шерифа в Waning Sands"
+
+  - id: hamlet-county
+    statement:
+      ru: "Городок Hamlet лежит в округе Vice-Dale."
+      en: "The town of Hamlet is in Vice-Dale County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-locations
+        note: "Hamlet под Vice-Dale"
+      - source: keengamer-impound
+        note: "Стоянка Hamlet в Vice-Dale"
+      - source: gtawiki-vicedale
+        note: "Город округа Vice-Dale"
+      - source: vgc-shayna
+        note: "Hamlet в Vice-Dale County"
+      - source: libertycity-impound
+        note: "Hamlet в Vice-Dale County"
+      - source: gtawiki-hamlet
+        note: "Vice-Dale County, правка 2026-12-13"
+
+  - id: keys-southernmost
+    statement:
+      ru: "Keys это самая южная часть штата, цепь островов кончается на юго-западе у Southwind и авиабазы Mile Zero."
+      en: "The Keys are the southernmost part of the state, and the island chain ends in the south-west at Southwind and Mile Zero Air Station."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: svg-map-guide
+        note: "Самый южный регион"
+      - source: bgr-unlock-map
+        note: "Southwind на юго-западе за Key Lento"
+      - source: allthings-official-map
+        note: "Southwind и Mile Zero на краю"
+
+  - id: lummox-north
+    statement:
+      ru: "Lummox самый северный округ."
+      en: "Lummox is the northernmost county."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: svg-map-guide
+        note: "Верх карты"
+      - source: beebom-locations
+        note: "Самый северный"
+      - source: allthings-official-map
+        note: "На севере"
+
+  - id: vice-dale-southeast
+    statement:
+      ru: "Vice-Dale лежит на юго-востоке штата, на атлантическом берегу."
+      en: "Vice-Dale lies in the south-east of the state, on the Atlantic coast."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-locations
+        note: "Юго-восток"
+      - source: svg-map-guide
+        note: "Острова у восточного берега"
+      - source: allthings-official-map
+        note: "Юго-восток"
+
+  - id: kelly-west
+    statement:
+      ru: "Kelly лежит на западе штата, Port Gellhorn стоит на западном берегу."
+      en: "Kelly lies in the west of the state, with Port Gellhorn on the west coast."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-locations
+        note: "Западная сторона"
+      - source: allthings-official-map
+        note: "Запад и центр"
+
+  - id: mariana-southwest
+    statement:
+      ru: "Mariana занимает юго-запад материка (Grassrivers, Watson Bay, Capri у западного края) и острова Keys."
+      en: "Mariana covers the south-west of the mainland (Grassrivers, Watson Bay, Capri on the western edge) and the Keys."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: svg-map-guide
+        note: "Capri у западного края, Mariana севернее Keys"
+      - source: allthings-official-map
+        note: "Юго-запад и Keys"
+
+  - id: leonard-borders-vice-dale
+    statement:
+      ru: "Leonard граничит с Vice-Dale с севера, вокруг Lake Leonida."
+      en: "Leonard borders Vice-Dale to the north, around Lake Leonida."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: svg-map-guide
+        note: "Чуть севернее Vice-Dale"
+      - source: beebom-locations
+        note: "Северо-восточнее Vice City"
+
+  - id: watson-bay-outside-vc
+    statement:
+      ru: "Watson Bay не район Vice City, а отдельный городок на юго-западе, в округе Mariana."
+      en: "Watson Bay is not a Vice City district but a separate town in the south-west, in Mariana County."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: svg-map-guide
+        note: "Городок округа Mariana"
+      - source: beebom-garages
+        note: "У Grassrivers, северо-западнее Hamlet"
+      - source: allthings-official-map
+        note: "Юго-запад материка"
+
+  - id: keys-bridges
+    statement:
+      ru: "Острова Keys связаны автомобильными мостами: у Key Lento мосты East и West вдоль Sunbelt Hwy и мост на Corsair Key, до Southwind ведут два длинных моста."
+      en: "The Keys are linked by road bridges: Key Lento has the East and West bridges along Sunbelt Hwy and a bridge to Corsair Key, and two long bridges lead on to Southwind."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-keylento
+        note: "Мосты Key Lento и Corsair Key"
+      - source: bgr-unlock-map
+        note: "Два длинных моста до Southwind"
+
+  - id: map-fog-no-lock
+    statement:
+      ru: "Сюжет не закрывает ни одного региона: карта сначала под туманом и открывается по мере поездок, свободная игра начинается в главе 1."
+      en: "The story locks no region: the map starts under fog and clears as you travel, and free roam begins in Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: bgr-unlock-map
+        note: "Туман, без замков по сюжету"
+      - source: beebom-unfog
+        note: "Исследование не привязано к сюжету"
+      - source: svg-map-guide
+        note: "Карта в тумане с начала"
+
+  - id: official-poster-map
+    statement:
+      ru: "К релизу Rockstar выложила бесплатную печатную карту Leonida с подписями округов и районов; это постер, а не карта из игры."
+      en: "At launch Rockstar posted a free printable Leonida map that labels counties and districts; it is a poster, not the in-game map."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-map-download
+        note: "Бесплатная официальная карта"
+      - source: keengamer-map-news
+        note: "Карта выложена 19 ноября"
+      - source: allthings-official-map
+        note: "Подписи округов и районов"
+
+  - id: ingame-area-labels
+    statement:
+      ru: "Карта в игре подписывает округа и районы."
+      en: "The in-game map labels counties and districts."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: allthings-hud
+        note: "Только опция HUD Area Names, о карте не говорит"

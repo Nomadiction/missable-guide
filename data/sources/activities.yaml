@@ -1,0 +1,460 @@
+# Источники темы "Активности: тир, гольф, бильярд, баскетбол, видеоигры, рыбалка, гонки, дроны, трюки". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: keengamer-shooting-ranges
+  name: "KeenGamer, GTA 6 All Shooting Range Locations and Gold Medals"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-golf
+  name: "KeenGamer, GTA 6 How to Play Golf and Mini Golf"
+  url: https://www.keengamer.com/articles/guides/gta-6-how-to-play-golf-and-mini-golf-all-course-locations/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-secret-radio
+  name: "KeenGamer, GTA 6 All Secret Radio Stations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-secret-radio-stations-and-how-to-unlock-them/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-fishing
+  name: "KeenGamer, GTA 6 Fishing Guide"
+  url: https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-basketball
+  name: "Push Square, GTA 6 Basketball Hoop Locations"
+  url: https://www.pushsquare.com/guides/guides/gta-6-basketball-hoop-locations
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-street-race
+  name: "Push Square, GTA 6: Join a Street Race (Yago) Walkthrough"
+  url: https://www.pushsquare.com/guides/gta-6-join-a-street-race-yago-walkthrough
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-pool-opponents
+  name: "Game Rant, All Pool Opponents in GTA 6"
+  url: https://gamerant.com/gta-6-all-pool-opponent-locations/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-arcade-games
+  name: "Game Rant, How to Easily Get the Stick Fiddler Trophy in GTA 6"
+  url: https://gamerant.com/gta-6-all-arcade-games-stick-fiddler-guide/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-mini-golf
+  name: "Game Rant, All GTA 6 Mini Golf Locations & Rewards"
+  url: https://gamerant.com/gta-6-mini-golf-locations-rewards/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-challenges
+  name: "Game Rant, How to Complete All Challenges in GTA 6"
+  url: https://gamerant.com/gta-6-all-challenges/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-relationship-farm
+  name: "Game Rant, GTA 6's Worst Mechanic is Surprisingly Easy to Cheese"
+  url: https://gamerant.com/gta-6-jason-lucia-farm-relationship-level-max-grand-theft-auto-6/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-highway-races
+  name: "Game Rant, What Happens If You Win Random Highway Races"
+  url: https://gamerant.com/gta-6-what-happens-if-you-win-random-street-highway-races-rewards/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-drone-races
+  name: "Game Rant, All Top Fun Drones Races in GTA 6"
+  url: https://gamerant.com/gta-6-all-top-fun-drones-locations-races/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-master-of-none
+  name: "VGC, GTA 6 Activities: Master of None trophy guide"
+  url: https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-fishing
+  name: "Red Bull, GTA 6 fishing guide: Bait, spots and tips"
+  url: https://www.redbull.com/us-en/gta-6-fishing-guide
+  tier: B
+  kind: guide
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-arcade
+  name: "Insider Gaming, Every GTA 6 Arcade Game"
+  url: https://insider-gaming.com/gta-6-arcade-game/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: kotaku-playlists
+  name: "Kotaku, GTA 6 has two secret music playlists"
+  url: https://kotaku.com/gta-6-has-two-secret-music-playlists-heres-how-to-find-them-2000759608
+  tier: B
+  kind: editorial
+  origin: kotaku
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thegamer-racing
+  name: "TheGamer, Racing Guide For GTA 6"
+  url: https://www.thegamer.com/grand-theft-auto-6-complete-racing-guide/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thegamer-drones
+  name: "TheGamer, How To Fly Drones In Grand Theft Auto 6"
+  url: https://www.thegamer.com/grand-theft-auto-6-complete-guide-drone-races/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-master-of-none
+  name: "gta.wiki, Master of None"
+  url: https://gta.wiki/w/Master_of_None
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-stick-fiddler
+  name: "gta.wiki, Stick Fiddler"
+  url: https://gta.wiki/w/Stick_Fiddler
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-pool
+  name: "gta.wiki, Pool"
+  url: https://gta.wiki/w/Pool
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-unique-races
+  name: "gta.wiki, Unique Races"
+  url: https://gta.wiki/w/Unique_Races
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-top-fun-drone
+  name: "gta.wiki, Top Fun Drone"
+  url: https://gta.wiki/w/Top_Fun_Drone
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-top-fun-trophy
+  name: "gta.wiki, Top Fun (achievement)"
+  url: https://gta.wiki/w/Top_Fun_(achievement)
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: theclick-drone-races
+  name: "The Click, GTA 6 Drone Races: All 14 Top Fun Locations"
+  url: https://www.theclick.gg/gta-6-drone-races/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: theclick-stunt-jumps
+  name: "The Click, GTA 6 Stunt Jumps Not Registering"
+  url: https://www.theclick.gg/gta-6-stunt-jumps-not-registering/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-ranges
+  name: "Insider Gaming, Gold Medals in GTA 6 Shooting Challenges"
+  url: https://insider-gaming.com/gold-medals-gta-6-shooting-challenges/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-ranges
+  name: "NiaDB, GTA 6 Shooting Range Challenges and Locations"
+  url: https://meowdb.com/gta6/collectibles/shooting-ranges
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-minigolf
+  name: "Insider Gaming, All Mini-Golf Course Locations in GTA 6"
+  url: https://insider-gaming.com/mini-golf-locations-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-radio
+  name: "VGC, GTA 6: All Secret Radio Stations and how to unlock them"
+  url: https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thegamer-radio
+  name: "TheGamer, How To Unlock All Secret Radio Stations In GTA 6"
+  url: https://www.thegamer.com/grand-theft-auto-6-unlock-secret-radio-stations-sniper-of-leperle-vault-gta-posters-guide/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-radio
+  name: "Screen Rant, How To Unlock The Secret Radio Playlist In Chapter 3"
+  url: https://screenrant.com/gta-6-secret-radio-playlist-chapter-3/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamingbible-radio
+  name: "GamingBible, GTA 6 is hiding two secret radio stations"
+  url: https://www.gamingbible.com/news/gta-6-how-to-unlock-secret-radio-stations-790145-20261122
+  tier: B
+  kind: editorial
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-baited
+  name: "gta.wiki, Baited My Tackle"
+  url: https://gta.wiki/w/Baited_My_Tackle
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: powerpyx-bigger-fish
+  name: "PowerPyx, GTA 6 Catch a Bigger Fish Walkthrough"
+  url: https://powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-shoreline
+  name: "GTA BOOM, Shoreline Race Walkthrough"
+  url: https://www.gtaboom.com/gta-6-shoreline-race-walkthrough-4848
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-car-meets
+  name: "Game Rant, All Car Meet Locations in Vice City"
+  url: https://gamerant.com/gta-6-all-car-meet-locations-vice-city-hit-run-races/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-cunning-stunts
+  name: "gta.wiki, Cunning Stunts (achievement)"
+  url: https://gta.wiki/w/Cunning_Stunts_(achievement)
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: powerpyx-challenges
+  name: "PowerPyx, GTA 6 All Challenges Guide"
+  url: https://powerpyx.com/gta-6-all-challenges-guide
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-challenges
+  name: "gta.wiki, Challenges"
+  url: https://gta.wiki/w/Challenges
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: insidergaming-drone-races
+  name: "Insider Gaming, How to Win Drone Races in GTA 6"
+  url: https://insider-gaming.com/drone-races-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-basketball-hoops
+  name: "PowerPyx, GTA 6 All Basketball Hoop Locations"
+  url: https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-fishing
+  name: "Player.One, GTA 6 Fishing Guide"
+  url: https://www.player.one/gta-6-fishing-guide-shows-how-permanently-increase-focus-unlock-baited-my-tackle-trophy-164687
+  tier: B
+  kind: editorial
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-shooting-ranges
+  name: "Gfinity, GTA 6: How to Complete All Shooting Range Challenges"
+  url: https://www.gfinityesports.com/article/gta-6-how-to-complete-all-shooting-range-challenges
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-pool
+  name: "games.gg, How to Play Pool and Find Opponents"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-play-pool-and-find-opponents/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: stealthy-100
+  name: "StealthyGaming, GTA 6 100% Completion Checklist"
+  url: https://stealthygaming.com/gta-6-100-percent-checklist/
+  tier: D
+  kind: guide
+  origin: stealthygaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabites-100
+  name: "GTA Bites, GTA 6 100% Completion Guide"
+  url: https://www.gtabites.com/guides/gta-6-100-percent-completion
+  tier: D
+  kind: guide
+  origin: gtabites
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: progamer-videogames
+  name: "Pro-Gamer.gg, GTA 6 Playable Video Games Guide"
+  url: https://pro-gamer.gg/gta-6-playable-video-games-guide-all-4-joysystem-arcade-locations-stick-fiddler/
+  tier: D
+  kind: guide
+  origin: pro-gamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamedaily-minigames
+  name: "GameDaily, You Don't Need to Finish GTA 6 Mini-Games for 100% Completion"
+  url: https://tech.yahoo.com/gaming/articles/dont-finish-gta-6-mini-072435088.html
+  tier: D
+  kind: editorial
+  origin: gamedaily
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-yago
+  name: "FinalBoss, GTA 6 Yago Questline Guide"
+  url: https://finalboss.io/gta-6-yago-questline
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11

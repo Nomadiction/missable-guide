@@ -1,0 +1,596 @@
+id: shops-appearance
+title:
+  ru: "Магазины и внешность"
+  en: "Shops and appearance"
+spoiler: 1
+chapter_min: 1
+group: world
+order: 60
+
+claims:
+  - id: clothes-store-chains
+    statement:
+      ru: "Магазины одежды делятся по цене и стилю: дешёвые Bargain World и Dr Froogal, повседневные This / That и MID, спортивная Eris и вечерняя Nola."
+      en: "Clothing stores split by price and style: cheap Bargain World and Dr Froogal, casual This / That and MID, sporty Eris and nightlife Nola."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: techradar-wardrobe-dev
+        note: "Слова ведущего художника Rockstar"
+      - source: meowdb-clothes
+        note: "Список сетей"
+      - source: thetab-clothes-stores
+        note: "То же"
+
+  - id: clothes-store-count
+    statement:
+      ru: "На карте около 67 точек с одеждой, считая сувенирные и секонд-хенды. Отдельных названий магазинов около 40: сети повторяются по округам."
+      en: "The map has about 67 clothing-store locations, counting souvenir and thrift shops. There are about 40 distinct store names, since chains repeat across counties."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-clothes
+        note: "Первый источник"
+      - source: beebom-map
+        note: "67 в индексе карты"
+      - source: redbull-customisation
+        note: "37 найдено"
+      - source: thegamer-clothing
+        note: "Около 40 названий, сети повторяются"
+
+  - id: clothes-stock305-ultimate
+    statement:
+      ru: "Магазин Stock 305 в Stockyard есть только в Ultimate Edition."
+      en: "The Stock 305 store in Stockyard is Ultimate Edition only."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-clothes
+        note: "Первый источник"
+      - source: thetab-clothes-stores
+        note: "То же"
+      - source: redbull-ultimate-bonuses
+        note: "В списке Ultimate"
+      - source: pushsquare-ultimate-items
+        note: "То же"
+      - source: vice-masks
+        note: "Только Ultimate"
+
+  - id: clothes-price-range
+    statement:
+      ru: "Вещи стоят от $5 в Bargain World до $8 400 в De'Luge Swimwear."
+      en: "Items cost from $5 at Bargain World to $8,400 at De'Luge Swimwear."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-clothes
+        note: "Первый источник"
+      - source: redbull-customisation
+        note: "Те же $5 и $8400"
+
+  - id: wardrobe-tabs
+    statement:
+      ru: "У Джейсона и Люсии свои гардеробы, в каждом пять вкладок: наряды, верх, низ, обувь и аксессуары."
+      en: "Jason and Lucia have separate wardrobes, each with five tabs: outfits, tops, bottoms, footwear and accessories."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-customisation
+        note: "Пять вкладок"
+      - source: gamesgg-change-clothes
+        note: "Отдельные гардеробы"
+      - source: meowdb-outfits
+        note: "То же"
+
+  - id: store-changing-rooms
+    statement:
+      ru: "В большинстве магазинов одежды и в спортзалах есть примерочная: там можно переодеться в свои вещи и положить наряды в багажник."
+      en: "Most clothing stores and gyms have a changing room where you can change into owned clothes and load outfits into the trunk."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-customisation
+        note: "Примерочные в магазинах и залах"
+      - source: gtabase-change-clothes
+        note: "То же"
+      - source: gtaboom-trunk-heat
+        note: "Багажник из любого магазина"
+
+  - id: trunk-registered-only
+    statement:
+      ru: "Наряды хранятся только в багажнике зарегистрированной личной машины, лимит в пять нарядов не растёт, а если машину эвакуировали или разбили, до них не добраться."
+      en: "Outfits are kept only in a registered personal vehicle's trunk, the five-outfit cap does not grow, and an impounded or wrecked car cuts you off from them."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtaboom-trunk-heat
+        note: "Лимит и эвакуация"
+      - source: gamesgg-change-clothes
+        note: "Только зарегистрированная"
+      - source: meowdb-outfits
+        note: "5/5 в багажнике"
+
+  - id: throwaway-outfit
+    statement:
+      ru: "В любом магазине одежды можно пригрозить продавцу оружием и забрать одноразовый наряд, это сбрасывает примету одежды."
+      en: "In any clothing store you can threaten staff with a weapon and take a throwaway outfit, which clears the outfit heat."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: insidergaming-outfit-change
+        note: "Пригрозить и взять Throwaway Outfit"
+      - source: gtabase-change-clothes
+        note: "Украсть наряд в магазине"
+
+  - id: clothes-once-hair-again
+    statement:
+      ru: "Одежда покупается один раз и остаётся, а за причёску платят при каждой смене, даже если возвращаешь старую."
+      en: "Clothes are bought once and kept, while a hairstyle is paid for every time, even going back to an old one."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-challenges
+        note: "Одежда один раз, причёска каждый раз"
+      - source: gfinity-customization
+        note: "Причёски не хранятся"
+
+  - id: well-dressed
+    statement:
+      ru: "Испытание Well Dressed в разделе Shopping засчитывается, когда суммарно потрачено больше $5 000 на одежду."
+      en: "The Shopping challenge Well Dressed counts once you have spent over $5,000 on clothing in total."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-challenges
+        note: "Больше $5000"
+      - source: magicgameworld-well-dressed
+        note: "Сумма за все покупки"
+
+  - id: found-accessories-save
+    statement:
+      ru: "Найденные шляпы, очки и другие аксессуары пропадают, если не убрать их в гардероб."
+      en: "Found hats, glasses and other accessories are lost unless you store them in the wardrobe."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-change-clothes
+        note: "Сохранить в гардеробе"
+      - source: meowdb-outfits
+        note: "Иначе пропадут"
+      - source: gamesfuze-ch1
+        note: "Очки Донни в гардероб"
+
+  - id: edition-outfits-wardrobe
+    statement:
+      ru: "Наряды из Vintage Vice City Pack и Ultimate Edition в магазинах не продаются: они сами появляются в гардеробе, когда сюжет доходит до нужного места."
+      en: "Vintage Vice City Pack and Ultimate Edition outfits are not sold in stores: they appear in the wardrobe once the story reaches the right point."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: meowdb-outfits
+        note: "New outfits in your wardrobe"
+      - source: gamesgg-change-clothes
+        note: "По ходу сюжета"
+      - source: gtaboom-trunk-heat
+        note: "Не в магазинах"
+
+  - id: masks-where
+    statement:
+      ru: "Маски (гетры, банданы, балаклавы) продают Ammu-Nation и часть магазинов одежды, например Suburban и Stock 305 (Ultimate Edition); первая по пути в Chuck's Tackle & Shot в Key Lento."
+      en: "Masks (neck gaiters, bandanas, ski masks) are sold at Ammu-Nation and some clothing stores such as Suburban and Stock 305 (Ultimate Edition); the first on your way is at Chuck's Tackle & Shot in Key Lento."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-masks
+        note: "Магазины и Chuck's"
+      - source: beebom-masks
+        note: "Ammu-Nation и одежда"
+      - source: gtabase-masks
+        note: "Список 13 магазинов"
+
+  - id: stores-always-open
+    statement:
+      ru: "Магазины открыты круглосуточно: в Rockstar объяснили это удобством для игрока."
+      en: "Stores are open around the clock: Rockstar explained it as convenience for the player."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: shazoo-24h-shops
+        note: "Первый источник"
+      - source: kotaku-24h-shops
+        note: "Оригинал, цитата Katie Pica"
+    variants:
+      - statement:
+          ru: "Часть магазинов ночью закрыта."
+          en: "Some shops close at night."
+        sources:
+          - source: redbull-beginners
+            note: "Some shops close at night"
+
+  - id: salon-count
+    statement:
+      ru: "Парикмахерских и салонов красоты на карте 18, они в фильтре Style, раздел Hair & Beauty."
+      en: "The map has 18 barbers and beauty salons, under the Style filter, Hair & Beauty."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: allthings-salons
+        note: "18 карточек"
+      - source: meowdb-barbers
+        note: "18 салонов"
+      - source: gfinity-customization
+        note: "18"
+
+  - id: salon-saras-ultimate
+    statement:
+      ru: "Sara's Unisex Salon в Hamlet есть только в Ultimate Edition."
+      en: "Sara's Unisex Salon in Hamlet is Ultimate Edition only."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: allthings-salons
+        note: "Карточка салона"
+      - source: meowdb-barbers
+        note: "Стили с пометкой"
+      - source: gfinity-customization
+        note: "То же"
+
+  - id: salon-mirror
+    statement:
+      ru: "Зеркало в ванной убежища бесплатно, но только укорачивает причёску или сбривает бороду."
+      en: "The safehouse bathroom mirror is free but only shortens hair or shaves the beard."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: theclick-hair-growth
+        note: "Только короче"
+      - source: gfinity-customization
+        note: "То же"
+
+  - id: hair-no-growth
+    statement:
+      ru: "Волосы и борода сами не растут, длинную бороду покупают у парикмахера."
+      en: "Hair and beard do not grow on their own; a long beard is bought at a barber."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: theclick-hair-growth
+        note: "Первый источник"
+      - source: redbull-customisation
+        note: "Не растут, длинные покупают"
+      - source: gfinity-customization
+        note: "Зеркало только укорачивает"
+
+  - id: styles-gtaplus-discount
+    statement:
+      ru: "С GTA+ в части магазинов, у парикмахеров и в тату-салонах скидка около 10%: например, стиль из журнала стоит $157 вместо $175."
+      en: "GTA+ gives about 10% off at selected stores, hairdressers and tattoo parlours: a magazine style costs $157 instead of $175, for example."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-styles
+        note: "Первый источник"
+      - source: engadget-gtaplus
+        note: "10% в ряде магазинов"
+      - source: playerone-gtaplus
+        note: "Одежда, парикмахеры, тату"
+
+  - id: tattoo-shop-places
+    statement:
+      ru: "Twa Ponya стоит в La Perle, Inkomplete в Rockridge, Hyper Ink в Little Cuba, Dominion Ink в Downtown, Blood Sugar в Ambrosia."
+      en: "Twa Ponya is in La Perle, Inkomplete in Rockridge, Hyper Ink in Little Cuba, Dominion Ink in Downtown, Blood Sugar in Ambrosia."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-best-tattoo-shops
+        note: "Места пяти салонов"
+      - source: gfinity-customization
+        note: "Те же места"
+
+  - id: tattoo-shop-count
+    statement:
+      ru: "Тату-салонов 11, у каждого свой стиль, а Electric Fang в Stockyard есть только в Ultimate Edition."
+      en: "There are 11 tattoo parlours, each with its own style, and Electric Fang in Stockyard is Ultimate Edition only."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: meowdb-tattoos
+        note: "Полный список"
+      - source: gfinity-customization
+        note: "То же"
+      - source: allthings-tattoo-prices
+        note: "То же"
+
+  - id: tattoo-top-prices
+    statement:
+      ru: "Самые дорогие татуировки стоят тысячи долларов: Bubblegum Power $13 500, Three-Eyed Dog Witch $12 285, Fatalitas $9 700."
+      en: "The dearest tattoos cost thousands: Bubblegum Power $13,500, Three-Eyed Dog Witch $12,285, Fatalitas $9,700."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-best-tattoo-shops
+        note: "Те же цены"
+      - source: meowdb-tattoos
+        note: "То же"
+      - source: allthings-tattoo-prices
+        note: "Bubblegum Power $13500"
+
+  - id: tattoo-zones-levels
+    statement:
+      ru: "Многие рисунки бывают контурными, с тенью и цветными, и каждый следующий вид дороже."
+      en: "Many designs come as outline, shaded and coloured versions, each pricier than the last."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-tattoos
+        note: "Зоны и три вида"
+      - source: allthings-tattoo-prices
+        note: "То же"
+      - source: redbull-customisation
+        note: "Тень и цвет дороже контура"
+      - source: gamingbible-tattoo-parlours
+        note: "Три вида, цены разные"
+
+  - id: tattoo-bank-only
+    statement:
+      ru: "Татуировки дороже $1 000 оплачиваются только со счёта BuckMe, наличными нельзя."
+      en: "Tattoos over $1,000 can only be paid from a BuckMe account, not with cash."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-tattoos
+        note: "Needs a bank account"
+      - source: allthings-tattoo-prices
+        note: "Только значок BuckMe"
+      - source: redbull-customisation
+        note: "Больше $1000 только со счёта"
+      - source: gamingbible-tattoo-parlours
+        note: "То же"
+
+  - id: tattoo-removal
+    statement:
+      ru: "Татуировку можно свести в салоне за $250."
+      en: "A tattoo can be removed at a parlour for $250."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-tattoos
+        note: "Первый источник"
+      - source: redbull-customisation
+        note: "$250"
+      - source: gamingbible-tattoo-parlours
+        note: "$250 в The Inked Mermaid"
+
+  - id: grillz-prices
+    statement:
+      ru: "В части тату-салонов продают пирсинг от $50 и грилзы от $1 260 до $22 000."
+      en: "Some tattoo parlours sell piercings from $50 and grillz from $1,260 to $22,000."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: meowdb-tattoos
+        note: "Цены"
+      - source: gfinity-customization
+        note: "Те же цены"
+
+  - id: body-two-scales
+    statement:
+      ru: "Телосложение в приложении Fitness описано двумя шкалами, мышцы и жир, отсюда типы вроде Lean, Athletic или Overweight Strong."
+      en: "Body shape in the Fitness app is described by two scales, muscle and body fat, giving types such as Lean, Athletic or Overweight Strong."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: meowdb-body
+        note: "Две шкалы"
+      - source: gamesradar-max-weight
+        note: "Overweight Strong у игрока"
+
+  - id: body-gain-weight
+    statement:
+      ru: "Чтобы набрать вес, нужно переедать, например фастфудом, и спать без тренировок: изменение приходит после сна."
+      en: "To gain weight, overeat, fast food for example, and sleep without working out: the change lands after sleeping."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-max-weight
+        note: "Четыре порции, сон, без тренировок"
+      - source: meowdb-body
+        note: "Профицит и сон"
+      - source: gfinity-diet
+        note: "Вес растёт после сна"
+
+  - id: body-max-weight
+    statement:
+      ru: "Даже максимальный вес выглядит умеренно: около 215 фунтов у Джейсона и 142 у Люсии."
+      en: "Even maximum weight looks modest: about 215 lb for Jason and 142 lb for Lucia."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-max-weight
+        note: "Не очень толстые"
+      - source: meowdb-body
+        note: "Вес в фунтах"
+
+  - id: hunger-recovery
+    statement:
+      ru: "Голод мешает восстановлению здоровья, пока герой не поест."
+      en: "Hunger affects health recovery until the character eats."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-body
+        note: "Замедляет"
+      - source: gfinity-diet
+        note: "Голод мешает восстановлению"
+      - source: allthings-hungry
+        note: "Текст игры: Health recovery is affected until fed"
+
+  - id: gyms-membership
+    statement:
+      ru: "В восьми спортзалах нужен абонемент, от $250 в Grand Majestic Gym до $1 800 в Ajax Gym."
+      en: "Eight gyms need a membership, from $250 at Grand Majestic Gym to $1,800 at Ajax Gym."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-body
+        note: "Первый источник"
+      - source: redbull-customisation
+        note: "Восемь залов, $250 до $1800"
+
+  - id: zombix-heal
+    statement:
+      ru: "Здоровье восстанавливает Zombix: его покупают в магазинах, например за $15, и пьют через L1 и квадрат."
+      en: "Zombix restores health: it is bought in shops, for example at $15, and used with L1 and Square."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-heal
+        note: "Zombix, L1 и квадрат"
+      - source: allthings-alpha-store
+        note: "$15 в Alpha"
+      - source: meowdb-body
+        note: "$15"
+
+  - id: pawn-buys
+    statement:
+      ru: "Ломбард покупает коллекционные карты, метеориты и дублоны, а проданная карта остаётся в коллекции."
+      en: "Pawn shops buy collectible cards, meteorites and doubloons, and a sold card stays in the collection."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-card-sets
+        note: "Карты, коллекция сохраняется"
+      - source: meowdb-collectibles
+        note: "Меню ломбарда"

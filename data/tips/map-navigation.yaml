@@ -1,0 +1,15 @@
+- id: tip-map-index
+  topic: map-navigation
+  priority: 2
+  advice:
+    ru: "Ищете магазин: откройте карту, крестовина вправо, нужный раздел Index. Места, где вы ещё не были, там не появятся."
+    en: "Looking for a shop: open the map, D-pad right, pick the Index section. Places you have not visited will not be listed."
+  based_on: [map-index-dpad-right, map-index-discovered-only]
+
+- id: tip-map-quick-route
+  topic: map-navigation
+  priority: 3
+  advice:
+    ru: "Маршрут без карты: удерживайте крестовину вниз и нажмите R3 на ближайшей записи."
+    en: "A route without the map: hold D-pad down and press R3 on a nearby entry."
+  based_on: [quick-nav-hold-down]

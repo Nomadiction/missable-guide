@@ -1,0 +1,53 @@
+import { expect, test, type Page } from '@playwright/test';
+
+async function answerFirstLaunch(page: Page, chapter: string) {
+  await page.goto('./#/welcome');
+  await page.getByRole('group', { name: 'Где вы сейчас в сюжете' }).getByLabel(chapter).check();
+  await page.getByRole('button', { name: 'Начать' }).click();
+  // The home screen is the chapter, or life after the story once it is done.
+  await expect(page.getByRole('heading', { level: 1, name: /^(Глава|После сюжета)/ })).toBeVisible();
+  await page.getByRole('navigation', { name: 'Разделы' }).getByRole('link', { name: 'Темы' }).click();
+  await expect(page.getByRole('heading', { level: 1, name: 'Темы', exact: true })).toBeVisible();
+}
+
+test('later chapters stay closed and a topic keeps its filter on reload', async ({ page }) => {
+  await answerFirstLaunch(page, 'Глава 1');
+  await page.getByRole('link', { name: /Сюжет и главы/ }).click();
+  // A topic of a later chapter is a row without a link or a title, so its name spoils nothing.
+  await expect(page.getByText(/^Сюжетная тема, откроется с главы 3\.$/).first()).toBeVisible();
+  await expect(page.getByRole('link', { name: /Глава 3/ })).toHaveCount(0);
+  await page.screenshot({ path: 'e2e/screenshots/03-topic-stubs.png', fullPage: true });
+
+  await page
+    .getByRole('link', { name: /^Глава 1/ })
+    .first()
+    .click();
+  // The box follows the address, which changes a frame after the click, so check() would read it too early.
+  await page.getByLabel('Только то, что можно пропустить').click();
+  await expect(page).toHaveURL(/missable=1/);
+  await expect(page.getByLabel('Только то, что можно пропустить')).toBeChecked();
+  await page.reload();
+  await expect(page.getByLabel('Только то, что можно пропустить')).toBeChecked();
+});
+
+test('a disputed fact shows the other version and its sources on demand', async ({ page }) => {
+  await answerFirstLaunch(page, 'Сюжет пройден');
+  await page
+    .getByRole('link', { name: /Деньги/ })
+    .first()
+    .click();
+  await page.getByRole('link').filter({ hasText: /факт/ }).first().click();
+  const disputed = page
+    .getByRole('article')
+    .filter({ has: page.getByText('Спорный', { exact: true }) })
+    .first();
+  const otherVersion = disputed.getByText(/^Источники расходятся\. Друг(ой вариант|ие варианты):$/).locator('xpath=..');
+  // The intro line is the first paragraph of the note; the other version is the next one.
+  await expect(otherVersion.locator('p').nth(1)).toBeVisible();
+
+  await disputed.getByRole('button', { name: 'Откуда' }).click();
+  await expect(disputed.getByRole('link').first()).toBeVisible();
+  // Any patch number: the line must survive the next title update.
+  await expect(disputed.getByText(/Проверено \d{1,2} [а-я]+ \d{4} г\., обновление \d+(\.\d+)+/)).toBeVisible();
+  await disputed.screenshot({ path: 'e2e/screenshots/04-disputed-card.png' });
+});

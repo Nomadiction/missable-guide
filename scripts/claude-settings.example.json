@@ -1,0 +1,20 @@
+{
+  "env": {
+    "PYTHONUTF8": "1"
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": ["-X", "utf8", "${CLAUDE_PROJECT_DIR}/scripts/style_lint.py", "--hook"],
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

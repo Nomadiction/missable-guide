@@ -1,0 +1,67 @@
+import { vi } from 'vitest';
+
+import type { BundleManifest } from '../libs/bundle/bundleTypes';
+import {
+  MAIN_FILE,
+  MAIN_FILE_EN,
+  MAIN_FILE_RU,
+  MANIFEST,
+  MAP_STATE_FILE,
+  MAP_STATE_FILE_EN,
+  MAP_STATE_SVG,
+  SOURCES,
+  SOURCES_FILE,
+} from './fixtures/bundleFixture';
+
+const RESPONSES: Record<string, unknown> = {
+  [MAIN_FILE_RU]: MAIN_FILE,
+  [MAIN_FILE_EN]: { ...MAIN_FILE, lang: 'en' },
+  [SOURCES_FILE]: SOURCES,
+  [MAP_STATE_FILE]: MAP_STATE_SVG,
+  [MAP_STATE_FILE_EN]: MAP_STATE_SVG,
+};
+
+export interface FakeBundleServer {
+  requests: string[];
+  // Cache mode each file was last asked with.
+  cacheModes: Map<string, RequestCache | undefined>;
+  // Names answered 503, as on a dropped connection.
+  failing: Set<string>;
+  // Names answered 404, as after a deploy that replaced the hashed files.
+  missing: Set<string>;
+  // While set, every answer waits for it, so a test can look at a request in flight.
+  gate: Promise<void> | null;
+  // What manifest.json answers. A test deploys a new bundle by renaming files here and in `renamed`.
+  manifest: BundleManifest;
+  // New file name to the old one whose content it serves, as after a deploy with the same data.
+  renamed: Map<string, string>;
+}
+
+// The one network double of the suite: answers bundle requests by file name.
+export function installFakeBundleServer(): FakeBundleServer {
+  const server: FakeBundleServer = {
+    requests: [],
+    cacheModes: new Map(),
+    failing: new Set(),
+    missing: new Set(),
+    gate: null,
+    manifest: MANIFEST,
+    renamed: new Map(),
+  };
+  vi.spyOn(globalThis, 'fetch').mockImplementation(async (input, init) => {
+    const fileName = String(input).split('/').pop() ?? '';
+    server.requests.push(fileName);
+    server.cacheModes.set(fileName, init?.cache);
+    await server.gate;
+    const body = fileName === 'manifest.json' ? server.manifest : RESPONSES[server.renamed.get(fileName) ?? fileName];
+    if (body === undefined || server.missing.has(fileName)) {
+      return new Response('', { status: 404 });
+    }
+    if (server.failing.has(fileName)) {
+      return new Response('', { status: 503 });
+    }
+    // A map scheme is text, every other bundle file is JSON.
+    return typeof body === 'string' ? new Response(body) : Response.json(body);
+  });
+  return server;
+}

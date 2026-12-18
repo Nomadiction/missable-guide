@@ -1,0 +1,85 @@
+import { render, waitFor } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
+
+import { createMemoryStorage } from '../../test/memoryStorage';
+import { StaleCopyError } from '../storage/StaleCopyError';
+import { MISSIONS_KEY, PROGRESS_KEY } from './constants/progressKey';
+import type { ProgressContextValue } from './ProgressContext';
+import { ProgressProvider } from './ProgressProvider';
+import { useProgress } from './useProgress';
+
+function renderProvider(failingKey?: string) {
+  const stored = createMemoryStorage({ [PROGRESS_KEY]: '{"cards":3}', [MISSIONS_KEY]: '["opening"]' });
+  const storage = {
+    ...stored,
+    getItem: (key: string) => (key === failingKey ? Promise.reject(new Error('offline')) : stored.getItem(key)),
+    setItem: vi.fn(stored.setItem),
+  };
+  const seen: { current: ProgressContextValue | null } = { current: null };
+  function Probe() {
+    seen.current = useProgress();
+    return null;
+  }
+  render(
+    <ProgressProvider storage={storage}>
+      <Probe />
+    </ProgressProvider>,
+  );
+  return { storage, seen };
+}
+
+describe('ProgressProvider', () => {
+  it('writes no mission mark while the stored missions could not be read, so they are not erased', async () => {
+    const { storage, seen } = renderProvider(MISSIONS_KEY);
+    await waitFor(() => expect(seen.current?.status).toBe('failed'));
+    seen.current?.markMission('side-job', true);
+    seen.current?.applyReplacements([{ kind: 'missions', old: 'opening', new: 'side-job' }]);
+    // A macrotask lets every queued write run, however many awaits the queue takes.
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    expect(storage.setItem).not.toHaveBeenCalled();
+  });
+
+  it('writes no count while the stored counts could not be read, so they are not erased', async () => {
+    const { storage, seen } = renderProvider(PROGRESS_KEY);
+    await waitFor(() => expect(seen.current?.status).toBe('failed'));
+    seen.current?.saveCount('cards', 4);
+    // A macrotask lets every queued write run, however many awaits the queue takes.
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    expect(storage.setItem).not.toHaveBeenCalled();
+  });
+
+  it('keeps the two records apart: a count is written without touching the missions', async () => {
+    const { storage, seen } = renderProvider();
+    await waitFor(() => expect(seen.current?.status).toBe('ready'));
+    seen.current?.saveCount('cards', 4);
+    await waitFor(() => expect(storage.setItem).toHaveBeenCalledWith(PROGRESS_KEY, '{"cards":4}'));
+    expect(storage.setItem).toHaveBeenCalledTimes(1);
+  });
+
+  it('reads the counts again when a save finds them changed on another device, and shows the fresh ones', async () => {
+    const stored = createMemoryStorage({ [PROGRESS_KEY]: '{"cards":3}', [MISSIONS_KEY]: '[]' });
+    const storage = {
+      ...stored,
+      // As the device copy does: the other device wrote 7, so this save is refused.
+      setItem: vi.fn(async (key: string) => {
+        stored.values.set(key, '{"cards":7}');
+        throw new StaleCopyError(key);
+      }),
+    };
+    const seen: { current: ProgressContextValue | null } = { current: null };
+    function Probe() {
+      seen.current = useProgress();
+      return null;
+    }
+    render(
+      <ProgressProvider storage={storage}>
+        <Probe />
+      </ProgressProvider>,
+    );
+    await waitFor(() => expect(seen.current?.status).toBe('ready'));
+    seen.current?.saveCount('cards', 4);
+    await waitFor(() => expect(seen.current?.counts).toEqual({ cards: 7 }));
+    expect(seen.current?.status).toBe('ready');
+    expect(seen.current?.saveFailed).toBe(false);
+  });
+});

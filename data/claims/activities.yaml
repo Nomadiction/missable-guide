@@ -1,0 +1,937 @@
+id: activities
+title:
+  ru: "Активности: тир, гольф, бильярд, баскетбол, видеоигры, рыбалка, гонки, дроны, трюки"
+  en: "Activities: ranges, golf, pool, basketball, video games, fishing, races, drones, stunts"
+spoiler: 1
+chapter_min: 1
+group: activities
+order: 10
+
+claims:
+  - id: range-venues
+    statement:
+      ru: "Тиров два, Griffin Shooting Range в Balsero и Rodgers Ranch & Shooting Range у Port Gellhorn, в каждом по шесть заданий, всего двенадцать."
+      en: "There are two ranges, Griffin Shooting Range in Balsero and Rodgers Ranch & Shooting Range near Port Gellhorn, with six challenges each, twelve in all."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-shooting-ranges
+        note: "Два тира по шесть"
+      - source: pushsquare-trophy
+        note: "Шесть заданий на тир"
+      - source: insidergaming-ranges
+        note: "Два тира по шесть заданий"
+
+  - id: range-medals
+    statement:
+      ru: "В Griffin у заданий три уровня сложности (18 золотых медалей), в Rodgers Ranch четыре (24)."
+      en: "Griffin challenges have three difficulty levels (18 golds) and Rodgers Ranch challenges four (24)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-shooting-ranges
+        note: "Три и четыре уровня"
+      - source: pushsquare-trophy
+        note: "3 и 4 золота на задание"
+      - source: redbull-100-checklist
+        note: "18 и 24"
+
+  - id: range-waiver
+    statement:
+      ru: "Задания тира открывает пропуск за $5 у служащего, аренда оружия стоит $10."
+      en: "Range challenges open with a $5 waiver pass from the clerk, and renting a weapon costs $10."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-shooting-ranges
+        note: "Первый источник"
+      - source: insidergaming-ranges
+        note: "$5 и аренда $10"
+      - source: meowdb-ranges
+        note: "$5 в обоих тирах"
+
+  - id: range-rodgers-ch2
+    statement:
+      ru: "Тир Rodgers Ranch в Port Gellhorn открывается по сюжету главы 2."
+      en: "The Rodgers Ranch range in Port Gellhorn opens through the story in Chapter 2."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-master-of-none
+        note: "Первый источник"
+      - source: gfinity-shooting-ranges
+        note: "Port Gellhorn, открывается по сюжету главы 2"
+
+  - id: range-both-heroes
+    statement:
+      ru: "Задания тира проходят и Джейсон, и Люсия."
+      en: "Both Jason and Lucia can play range challenges."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-relationship-farm
+        note: "Пройти за каждого"
+      - source: keengamer-shooting-ranges
+        note: "Griffin советуют за Люсию"
+
+  - id: range-relationship
+    statement:
+      ru: "Пройденное задание тира немного поднимает отношения Джейсона и Люсии."
+      en: "A finished range challenge slightly raises Jason and Lucia's relationship."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-relationship-farm
+        note: "Только этот источник"
+
+  - id: range-rewards
+    statement:
+      ru: "Золото во всех 42 заданиях открывает отделки оружия Bronze Plating, Stainless Steel и Gold Plating, а магазины тиров продают особые варианты оружия."
+      en: "Gold in all 42 challenges unlocks the Bronze Plating, Stainless Steel and Gold Plating weapon finishes, and the range stores sell special weapon variants."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-shooting-ranges
+        note: "Первый источник"
+      - source: meowdb-ranges
+        note: "Три отделки, особое оружие"
+      - source: insidergaming-ranges
+        note: "Медали открывают варианты оружия"
+
+  - id: range-challenge-list
+    statement:
+      ru: "В список испытаний входят два задания тира: Marksman (медаль в обоих тирах за один игровой день) и Pro Marksman (золото на уровне Master в трёх заданиях подряд без провала)."
+      en: "Two range tasks are on the challenge list: Marksman (a medal at both ranges in one in-game day) and Pro Marksman (gold on Master in three events in a row without failing)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-challenges
+        note: "Оба в списке"
+      - source: keengamer-shooting-ranges
+        note: "Те же два"
+
+  - id: shootist-grade
+    statement:
+      ru: "The Shootist это серебряный трофей."
+      en: "The Shootist is a silver trophy."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-trophy
+        note: "Серебро"
+      - source: keengamer-trophy-guide
+        note: "Серебро"
+
+  - id: pool-opponents
+    statement:
+      ru: "Соперников в бильярде семь, для 100% нужно обыграть пятерых."
+      en: "There are seven pool opponents, and 100% needs five of them beaten."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-pool-opponents
+        note: "Семь соперников"
+      - source: redbull-100-checklist
+        note: "5 из 7"
+      - source: keengamer-trophy-guide
+        note: "5 из 7"
+
+  - id: pool-tables
+    statement:
+      ru: "Бильярдных столов 17, у семи из них есть соперник."
+      en: "There are 17 pool tables, 7 of them with an opponent."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-pool-opponents
+        note: "17 столов"
+      - source: gamesgg-pool
+        note: "17, у семи соперник"
+      - source: powerpyx-pool
+        note: "17 столов, 7 с соперником"
+    variants:
+      - statement:
+          ru: "Мест с бильярдом 16."
+          en: "There are 16 pool venues."
+        sources:
+          - source: gtawiki-pool
+            note: "16 мест"
+
+  - id: pool-story-game
+    statement:
+      ru: "Сюжетная партия в Rusty Anchor не засчитывается: соперника там надо вызвать потом самому."
+      en: "The story pool game at the Rusty Anchor does not count: you have to come back and challenge the opponent."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-master-of-none
+        note: "Только этот источник"
+
+  - id: golf-courses
+    statement:
+      ru: "Площадок мини-гольфа три (King Gator Adventure Golf, Frontier Adventure Golf, Dino Golf), полей для большого гольфа два (Leaf Links, Mount Hailes), и большой гольф в строку мини-гольфа не идёт."
+      en: "There are three mini golf courses (King Gator Adventure Golf, Frontier Adventure Golf, Dino Golf) and two full golf courses (Leaf Links, Mount Hailes), and full golf does not count for the mini golf row."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-golf
+        note: "Пять полей, 3 и 2"
+      - source: gamerant-mini-golf
+        note: "Большой гольф не в счёт"
+
+  - id: golf-prices
+    statement:
+      ru: "В King Gator 9 лунок стоят $10, 18 лунок $15, а Dino Golf в заброшенном парке бесплатный."
+      en: "King Gator charges $10 for 9 holes and $15 for 18, and Dino Golf in an abandoned park is free."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-golf
+        note: "Цены"
+      - source: gamerant-mini-golf
+        note: "Те же цены, Dino бесплатно"
+
+  - id: golf-solo-or-both
+    statement:
+      ru: "Мини-гольф играют одним героем или обоими вместе."
+      en: "Mini golf is played by one protagonist or both together."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-golf
+        note: "Один или оба"
+      - source: gamerant-mini-golf
+        note: "Один или оба"
+
+  - id: golf-challenges-paid
+    statement:
+      ru: "Испытания по гольфу (Golf Rookie, Golf Pro, Double Hole in One) засчитываются только в King Gator и Frontier."
+      en: "The golf challenges (Golf Rookie, Golf Pro, Double Hole in One) count only at King Gator and Frontier."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-golf
+        note: "Только платные площадки"
+      - source: gamerant-mini-golf
+        note: "Обе площадки в условиях"
+
+  - id: golf-clothes
+    statement:
+      ru: "Раунд в King Gator даёт кепку King Gator, раунд во Frontier футболку."
+      en: "A round at King Gator gives a King Gator cap, a round at Frontier a T-shirt."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-mini-golf
+        note: "Первый источник"
+      - source: insidergaming-minigolf
+        note: "Кепка и футболка"
+
+  - id: hoops-total
+    statement:
+      ru: "Колец для баскетбола 100, в строку 100% идут 90 из них."
+      en: "There are 100 basketball hoops, and 90 of them count for the 100% row."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-basketball
+        note: "100 колец"
+      - source: redbull-100-checklist
+        note: "90 из 100"
+      - source: keengamer-trophy-guide
+        note: "90 из 100"
+      - source: gamerant-challenges
+        note: "Basketball Pro за все 100"
+      - source: powerpyx-basketball-hoops
+        note: "100, для 100% любые 90"
+
+  - id: videogames-four
+    statement:
+      ru: "Видеоигр четыре: Tenebrae Lux, Street Trash III: Dezombifier и Time Jackers: Rewind на домашней приставке и Bang For Your Buck на игровом автомате."
+      en: "There are four video games: Tenebrae Lux, Street Trash III: Dezombifier and Time Jackers: Rewind on the home console, and Bang For Your Buck on an arcade cabinet."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-arcade-games
+        note: "Три дома, одна на автомате"
+      - source: insidergaming-arcade
+        note: "То же"
+
+  - id: videogames-launch-enough
+    statement:
+      ru: "Для строки 100% каждую видеоигру достаточно запустить, проходить не нужно."
+      en: "For the 100% row each video game only has to be launched, not finished."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-100-checklist
+        note: "Только запустить"
+      - source: gamerant-arcade-games
+        note: "Сыграть хотя бы раз"
+      - source: vgc-master-of-none
+        note: "Проходить не нужно"
+      - source: stealthy-100
+        note: "Запустить каждую"
+      - source: gtabites-100
+        note: "То же"
+      - source: gamedaily-minigames
+        note: "Запустить и выйти"
+
+  - id: videogames-ch2-console
+    statement:
+      ru: "В главе 2 домашняя приставка игры не запускает, доступ возвращается позже."
+      en: "In Chapter 2 the home console does not start games, and access returns later."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "Ловушка главы 2"
+      - source: pushsquare-trophy
+        note: "Приставка временно недоступна"
+
+  - id: stick-fiddler
+    statement:
+      ru: "Stick Fiddler это бронзовый трофей за все уровни любой одной видеоигры."
+      en: "Stick Fiddler is a bronze trophy for every level of any one video game."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-trophy
+        note: "Бронза"
+      - source: keengamer-trophy-guide
+        note: "Любая одна игра"
+      - source: gtawiki-stick-fiddler
+        note: "Бронза"
+
+  - id: stick-fiddler-bang
+    statement:
+      ru: "Быстрее всего для Stick Fiddler пройти Bang For Your Buck на автомате у Bargain World в Port Gellhorn, от 10 до 15 минут."
+      en: "The quickest route to Stick Fiddler is Bang For Your Buck on the cabinet outside Bargain World in Port Gellhorn, 10 to 15 minutes."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-arcade-games
+        note: "Первый источник"
+      - source: progamer-videogames
+        note: "Bang For Your Buck у Bargain World, меньше 10 минут"
+
+  - id: playlists-two
+    statement:
+      ru: "Плейлистов два, The Vault Radio (один постер) и The Sniper of La Perle (четыре постера): оба открываются сканом постеров в WAiNK."
+      en: "There are two playlists, The Vault Radio (one poster) and The Sniper of La Perle (four posters), both unlocked by scanning posters with WAiNK."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-secret-radio
+        note: "1 и 4 постера"
+      - source: kotaku-playlists
+        note: "Тот же счёт"
+
+  - id: playlist-ch3-poster
+    statement:
+      ru: "Один постер The Sniper of La Perle доступен только с главы 3."
+      en: "One Sniper of La Perle poster is reachable only from Chapter 3."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-secret-radio
+        note: "Первый источник"
+      - source: vgc-radio
+        note: "Постер в Jack of Hearts с главы 3"
+      - source: thegamer-radio
+        note: "Недоступен до главы 3"
+      - source: screenrant-radio
+        note: "Открывается в главе 3"
+      - source: gamingbible-radio
+        note: "Только после визита в главе 3"
+
+  - id: fishing-from-start
+    statement:
+      ru: "Рыбачить можно с начала игры без сюжетных миссий, удочка у причала за домом Джейсона, обучение позже в миссии Recalibration."
+      en: "Fishing is open from the start with no story missions, the rod is at the dock behind Jason's house, and the tutorial comes later in Recalibration."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-fishing
+        note: "Сразу, обучение в Recalibration"
+      - source: keengamer-fishing
+        note: "Удочка, Recalibration"
+
+  - id: fish-not-sellable
+    statement:
+      ru: "Рыбу нельзя оставить или продать, рыбалка даёт Focus, а не деньги."
+      en: "Fish cannot be kept or sold, and fishing gives Focus, not money."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-fishing
+        note: "Не продаётся"
+      - source: redbull-fishing
+        note: "Ловля и отпуск"
+
+  - id: cal-fishing-challenge
+    statement:
+      ru: "После миссии главы 1 Feng Shui Кэл просит поймать в Gambit Bay рыбу Stoplight Parrotfish тяжелее 2 фунтов, стартовой приманки хватает."
+      en: "After the Chapter 1 mission Feng Shui, Cal asks for a Stoplight Parrotfish over 2 lb at Gambit Bay, and the starting lure is enough."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-fishing
+        note: "После Feng Shui, 2 фунта"
+      - source: thegamer-trophy-guide
+        note: "Начало после Feng Shui"
+      - source: playerone-fishing
+        note: "Больше 2 фунтов"
+      - source: powerpyx-cal-fish
+        note: "После Feng Shui, больше 2 фунтов"
+      - source: screenrant-fishing
+        note: "То же"
+      - source: redbull-fishing
+        note: "Больше 2 фунтов, стартовой приманки хватает"
+
+  - id: baited-my-tackle
+    statement:
+      ru: "Трофей Baited My Tackle (бронза) дают за задание Кэла."
+      en: "Baited My Tackle (bronze) is for Cal's challenge."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-trophy
+        note: "Первый источник"
+      - source: gtawiki-baited
+        note: "Бронза, задание Кэла"
+      - source: powerpyx-bigger-fish
+        note: "Бронза за Catch a Bigger Fish"
+
+  - id: fishing-in-100
+    statement:
+      ru: "Отдельной строки рыбалки в чеклисте 100% нет, но задания Кэла по рыбалке идут в строку дополнительных заданий."
+      en: "The 100% checklist has no fishing row of its own, but Cal's fishing challenges count toward the optional-tasks row."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-fishing
+        note: "Входит в 100%"
+      - source: gamerant-100-checklist
+        note: "Строки рыбалки нет"
+      - source: keengamer-trophy-guide
+        note: "То же"
+      - source: stealthy-100
+        note: "Строки рыбалки нет"
+      - source: gtabites-100
+        note: "Задания Кэла в дополнительных"
+
+  - id: races-fees
+    statement:
+      ru: "Гонка стоит взнос и аренду машины, а победа окупает оба."
+      en: "A race costs an entry fee and a car rental, and a win covers both."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtawiki-unique-races
+        note: "Взнос и аренда, победа окупает"
+      - source: thegamer-racing
+        note: "Организатор сдаёт машины"
+
+  - id: races-both-heroes
+    statement:
+      ru: "В гонках участвует и Джейсон, и Люсия."
+      en: "Both Jason and Lucia can race."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-racing
+        note: "За Джейсона или Люсию"
+      - source: pushsquare-street-race
+        note: "Оба в списке"
+
+  - id: races-intro-payout
+    statement:
+      ru: "В первой гонке у Сантьяго в Salton выбирают одну из трёх машин, за первое место платят $3 000."
+      en: "In the first race with Santiago in Salton you pick one of three cars, and first place pays $3,000."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-street-race
+        note: "Первый источник"
+      - source: gtaboom-shoreline
+        note: "Три машины, $3000"
+      - source: finalboss-yago
+        note: "$3000 до вычета аренды"
+      - source: powerpyx-join-street-race
+        note: "Три машины, первое место $3000"
+    variants:
+      - statement:
+          ru: "За первое место в Shoreline платят $1 500."
+          en: "First place in Shoreline pays $1,500."
+        sources:
+          - source: gamerant-car-meets
+            note: "$1500"
+
+  - id: races-chain
+    statement:
+      ru: "На каждой площадке минимум две гонки, победа открывает следующую, а повторная победа в счёт не идёт."
+      en: "Each venue has at least two races, a win opens the next, and a repeat win does not count again."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtawiki-unique-races
+        note: "Победа открывает следующую"
+      - source: thegamer-trophy-guide
+        note: "Брать ещё не выигранные"
+
+  - id: races-unique-trophy
+    statement:
+      ru: "Уникальных гонок 40, бронзовый трофей Earn Cash, Not Kudos дают за победы в 20 разных."
+      en: "There are 40 unique races, and the bronze trophy Earn Cash, Not Kudos is for winning 20 different ones."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "Бронза, 20 гонок"
+      - source: gamerant-trophy-list
+        note: "40 гонок"
+      - source: thegamer-trophy-guide
+        note: "20 из 40"
+
+  - id: races-types
+    statement:
+      ru: "Среди гонок есть на выбывание, на уничтожение, грунтовые, овальные, уличные, внедорожные и кольцевые."
+      en: "Race types include elimination, demolition, dirt track, oval, street, off-road and circuit races."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-racing
+        note: "Первый источник"
+      - source: gtawiki-unique-races
+        note: "Те же типы плюс овал"
+
+  - id: highway-races
+    statement:
+      ru: "Случайные гонки на трассах Vice City предлагают машины с подсветкой днища, денег за победу нет."
+      en: "Random highway races in Vice City come from cars with underglow, and a win pays no cash."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-highway-races
+        note: "Только этот источник"
+
+  - id: race-challenges
+    statement:
+      ru: "Гоночных испытаний 13, у каждого бронза, серебро и золото, для 100% нужно 10 золотых."
+      en: "There are 13 race challenges with bronze, silver and gold, and 100% needs 10 golds."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "10 из 13"
+      - source: redbull-100-checklist
+        note: "10 из 13"
+      - source: gamerant-100-checklist
+        note: "10 золотых"
+
+  - id: drones-three-trials
+    statement:
+      ru: "У каждого фургона Top Fun Drones три заезда на время, и следующий открывается, когда побит норматив."
+      en: "Each Top Fun Drones van has three time trials, and beating the par time opens the next."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-drones
+        note: "Норматив открывает следующий"
+      - source: gtawiki-top-fun-drone
+        note: "Третий после двух"
+      - source: theclick-drone-races
+        note: "То же"
+
+  - id: drones-fee
+    statement:
+      ru: "Вход на гонку дронов стоит $250 за точку."
+      en: "A drone race entry costs $250 per location."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-drone-races
+        note: "$250"
+      - source: insidergaming-drone-races
+        note: "$250 за точку"
+      - source: vandal-drones
+        note: "Взнос $250 за гонку"
+    variants:
+      - statement:
+          ru: "Вход стоит $500, его платят сканом QR-кода у фургона."
+          en: "Entry costs $500, paid by scanning a QR code at the van."
+        sources:
+          - source: thegamer-drones
+            note: "$500 и QR"
+
+  - id: drones-payouts
+    statement:
+      ru: "Три заезда серии платят $750, $1 500 и $3 000."
+      en: "The three trials of a series pay $750, $1,500 and $3,000."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-drone-races
+        note: "Три выплаты"
+      - source: thegamer-drones
+        note: "Те же суммы"
+      - source: insidergaming-drone-races
+        note: "$750, $1500, $3000"
+
+  - id: drones-wanted
+    statement:
+      ru: "Если задевать прохожих дроном, розыск переходит на героя, полиция сбивает дроны."
+      en: "Harassing people with the drone puts a wanted level on the protagonist, and police shoot drones down."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-drones
+        note: "Только этот источник"
+
+  - id: drones-unlock
+    statement:
+      ru: "Гонки дронов открываются после миссии Gone Fishing."
+      en: "Drone races open after the mission Gone Fishing."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: gtawiki-top-fun-drone
+        note: "Только этот источник"
+    variants:
+      - statement:
+          ru: "Гонки дронов доступны после миссии главы 4 Close Surveillance."
+          en: "Drone races are available after the chapter 4 mission Close Surveillance."
+        sources:
+          - source: gamerant-drone-races
+            note: "Доступны после Close Surveillance, условием открытия прямо не названо"
+
+  - id: top-fun-grade
+    statement:
+      ru: "Top Fun это бронзовый трофей за победу на каждой из 14 площадок."
+      en: "Top Fun is a bronze trophy for a win at each of the 14 locations."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "Бронза"
+      - source: gtawiki-top-fun-trophy
+        note: "Бронза"
+
+  - id: stunts-four-types
+    statement:
+      ru: "Трюки бывают четырёх видов: 130 трюковых прыжков, 202 пролёта под мостом, 40 пролётов ножом между зданиями и 25 бейсджампов, всего 397, и в трофей и 100% идёт любая смесь."
+      en: "Stunts come in four types: 130 stunt jumps, 202 under-bridge flights, 40 knife flights and 25 base jumps, 397 in all, and any mix counts toward the trophy and 100%."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-trophy-list
+        note: "Четыре вида и числа"
+      - source: thegamer-trophy-guide
+        note: "Смесь видов"
+      - source: redbull-100-checklist
+        note: "397"
+      - source: theclick-stunt-jumps
+        note: "То же"
+
+  - id: stunts-progress
+    statement:
+      ru: "Счёт трюков виден в Progress > Activities > Stunts."
+      en: "The stunt count is under Progress > Activities > Stunts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-trophy-guide
+        note: "Тот путь"
+      - source: theclick-stunt-jumps
+        note: "Тот путь по регионам"
+
+  - id: cunning-stunts-grade
+    statement:
+      ru: "Cunning Stunts это серебряный трофей."
+      en: "Cunning Stunts is a silver trophy."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "Первый источник"
+      - source: gtawiki-cunning-stunts
+        note: "Серебро, 250 трюков"
+      - source: pushsquare-trophy
+        note: "Серебро"
+
+  - id: stunt-jumps-reward
+    statement:
+      ru: "За все трюковые прыжки дают награду: заметки Rockstar от 30 ноября чинят прыжки, из-за которых она не открывалась."
+      en: "Completing all stunt jumps gives a reward: Rockstar's 30 November notes fix jumps that kept it from unlocking."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: theclick-stunt-jumps
+        note: "Первый источник"
+      - source: rockstar-tu-930-087-001
+        note: "Прыжки мешали награде, исправлено"
+
+  - id: challenges-categories
+    statement:
+      ru: "80 испытаний делятся на восемь категорий по десять: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival и Vehicle."
+      en: "The 80 challenges fall into eight categories of ten: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival and Vehicle."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-challenges
+        note: "Восемь категорий"
+      - source: redbull-100-checklist
+        note: "Восемь по десять"
+
+  - id: challenges-menu
+    statement:
+      ru: "Испытания перечислены в Progress > Challenges."
+      en: "Challenges are listed under Progress > Challenges."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-trophy-guide
+        note: "Первый источник"
+      - source: powerpyx-challenges
+        note: "Progress > Challenges, галочка"
+      - source: gtawiki-challenges
+        note: "То же"
+
+  - id: challenges-fitness-both
+    statement:
+      ru: "Два испытания Fitness требуют держать уровень стата у Джейсона и Люсии одновременно."
+      en: "Two Fitness challenges need a stat level held on both Jason and Lucia at once."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-challenges
+        note: "Первый источник"
+      - source: powerpyx-challenges
+        note: "Strength и Cardio Regime у обоих"
+      - source: gtawiki-challenges
+        note: "То же"
+
+  - id: master-of-none
+    statement:
+      ru: "Master of None это бронзовый трофей за девять видов активностей, каждый хотя бы раз вне сюжетных миссий."
+      en: "Master of None is a bronze trophy for nine activity types, each done at least once outside story missions."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-trophy
+        note: "Бронза, девять видов"
+      - source: keengamer-trophy-guide
+        note: "Бронза, девять"
+      - source: gtawiki-master-of-none
+        note: "Бронза"
+      - source: vgc-master-of-none
+        note: "Вне сюжетных миссий"

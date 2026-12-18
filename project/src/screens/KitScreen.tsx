@@ -1,0 +1,277 @@
+import { AccentBlock } from '../libs/kit/AccentBlock';
+import { Badge } from '../libs/kit/Badge';
+import { BulletList } from '../libs/kit/BulletList';
+import { BadgeList } from '../libs/kit/BadgeList';
+import { Button } from '../libs/kit/Button';
+import { Card } from '../libs/kit/Card';
+import { CountField } from '../libs/kit/CountField';
+import { CardList } from '../libs/kit/CardList';
+import { CheckboxField } from '../libs/kit/CheckboxField';
+import { ChoiceGroup } from '../libs/kit/ChoiceGroup';
+import { Disclosure } from '../libs/kit/Disclosure';
+import { ErrorState } from '../libs/kit/ErrorState';
+import { ExternalLink } from '../libs/telegram/ExternalLink';
+import { FieldList } from '../libs/kit/FieldList';
+import { Fieldset } from '../libs/kit/Fieldset';
+import { HintText } from '../libs/kit/HintText';
+import { KeyCap } from '../libs/kit/KeyCap';
+import { KeyCombo } from '../libs/kit/KeyCombo';
+import { LinkRow } from '../libs/kit/LinkRow';
+import { LiveRegion } from '../libs/kit/LiveRegion';
+import { Notice } from '../libs/kit/Notice';
+import { PagerLinks } from '../libs/kit/PagerLinks';
+import { PairRow } from '../libs/kit/PairRow';
+import { RevealNotice } from '../libs/kit/RevealNotice';
+import { RowList } from '../libs/kit/RowList';
+import { SchemeFigure } from '../libs/kit/SchemeFigure';
+import { ScreenTitle } from '../libs/kit/ScreenTitle';
+import { SearchField } from '../libs/kit/SearchField';
+import { Section } from '../libs/kit/Section';
+import { Skeleton } from '../libs/kit/Skeleton';
+import { TextRow } from '../libs/kit/TextRow';
+import { TokenSwatch } from '../libs/kit/TokenSwatch';
+import { VisuallyHidden } from '../libs/kit/VisuallyHidden';
+import { buildPath } from '../libs/routing/buildPath';
+import { useStrings } from '../libs/i18n/useStrings';
+
+const COLOUR_TOKENS = [
+  '--color-bg',
+  '--color-surface',
+  '--color-text',
+  '--color-hint',
+  '--color-link',
+  '--color-accent',
+  '--color-accent-text',
+  '--color-danger',
+  '--color-warning-fill',
+  '--color-warning-text',
+  '--color-border',
+  '--color-focus',
+];
+// Every other token of tokens.css, so the reference names the whole scale a screen may use.
+const SCALE_TOKENS = [
+  '--font-body',
+  '--font-size-small',
+  '--font-size-body',
+  '--font-size-section',
+  '--font-size-title',
+  '--line-height',
+  '--space-tight',
+  '--space-item',
+  '--space-section',
+  '--space-screen',
+  '--target-control',
+  '--target-row',
+  '--target-list-link',
+  '--layout-max-width',
+  '--border-accent',
+  '--radius-control',
+  '--radius-card',
+  '--radius-badge',
+  '--layer-header',
+  '--focus-ring',
+];
+const NOOP = () => undefined;
+const EXAMPLE_SCHEME =
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 76" font-size="14" text-anchor="middle"><g class="place" data-place="example"><rect x="6" y="6" width="188" height="64" rx="8" fill="none" stroke="currentColor"/><text x="100" y="42" fill="currentColor">Example place</text></g></svg>';
+
+// The living reference: every kit piece and token, with the rule for when to use it. Not linked from the app.
+export function KitScreen() {
+  const strings = useStrings();
+  return (
+    <>
+      <ScreenTitle text={strings.kitTitle} />
+      <Section title="Colour tokens">
+        <HintText>Colours come from the Telegram theme. The values here are the browser fallbacks.</HintText>
+        <ul className="kit-token-list" aria-label="Colour tokens">
+          {COLOUR_TOKENS.map((token) => (
+            <TokenSwatch key={token} token={token} />
+          ))}
+        </ul>
+      </Section>
+      <Section title="Scale tokens">
+        <HintText>Sizes, spacing and layers have no raw values in components: every one is named here.</HintText>
+        <ul className="kit-token-list" aria-label="Scale tokens">
+          {SCALE_TOKENS.map((token) => (
+            <li key={token} className="kit-token">
+              <code>{token}</code>
+            </li>
+          ))}
+        </ul>
+      </Section>
+      <Section title="Buttons">
+        <HintText>Primary for the one action a screen exists for, secondary for retry and reveal.</HintText>
+        <Button onClick={NOOP}>{strings.save}</Button> <Button variant="secondary">{strings.retry}</Button>{' '}
+        <Button disabled>{strings.saving}</Button>{' '}
+        <Button variant="secondary" pressed onClick={NOOP}>
+          {strings.bookmarkToggle}
+        </Button>
+      </Section>
+      <Section title="Rows">
+        <HintText>
+          A link row opens another screen, the meta on the right is a count, never an action. A text row keeps the place
+          of something closed by spoilers and opens nothing.
+        </HintText>
+        <RowList label="Example rows">
+          <LinkRow to={buildPath('kit')} title="Topic" meta={strings.factCount(12)} />
+          <LinkRow to={buildPath('kit')} title={strings.endingTopicTitle} />
+          <LinkRow to={buildPath('kit')} title="Topic" meta="Topic" hiddenContext="(for the Trust trophy)" />
+          <TextRow>{strings.lockedTopic(3)}</TextRow>
+        </RowList>
+      </Section>
+      <Section title="External link">
+        <HintText>
+          Every link to another site opens through Telegram in the app, in a new tab elsewhere, says so to a screen
+          reader and sends no referrer.
+        </HintText>
+        <ExternalLink href="https://example.com">example.com</ExternalLink>
+      </Section>
+      <Section title="Card and badges">
+        <HintText>
+          Neutral for a chapter, warning for missable, danger for disputed: one badge per fact property.
+        </HintText>
+        <Card>
+          <BadgeList label="Example badges">
+            <Badge text={strings.fromChapter(2)} />
+            <Badge text={strings.missable} tone="warning" />
+            <Badge text={strings.disputed} tone="danger" />
+          </BadgeList>
+          <p>A fact card holds the fact text, its badges and the "Where this comes from" disclosure.</p>
+          <Disclosure label={strings.whereFrom}>
+            <p>Sources load when this opens for the first time.</p>
+          </Disclosure>
+        </Card>
+      </Section>
+      <Section title="Notices">
+        <HintText>
+          Info for a stub in place of hidden content, warning for spoilers and disputes, danger for failures.
+        </HintText>
+        <Notice>
+          <p>{strings.lockedUntilChapter(3)}</p>
+        </Notice>
+        <Notice tone="warning">
+          <p>{strings.lockedEnding}</p>
+        </Notice>
+        <ErrorState message={strings.guideFailed} retryLabel={strings.retry} onRetry={NOOP} />
+        <Button variant="secondary" onClick={NOOP}>
+          {strings.revealEnding} <VisuallyHidden>2</VisuallyHidden>
+        </Button>
+        <HintText>A closed notice opens on a tap, and focus moves to what it opened.</HintText>
+        <RevealNotice text={strings.hiddenTrophy} buttonLabel={strings.revealTrophy} number={1}>
+          <Card>
+            <p>{strings.lockedEnding}</p>
+          </Card>
+        </RevealNotice>
+      </Section>
+      <Section title="Announcements">
+        <HintText>
+          A live region is on the screen before its message, so a change in it is read out: results found, filters left
+          nothing, settings saved. Visually hidden text tells apart buttons with one visible label.
+        </HintText>
+        <LiveRegion>{strings.searchFound(4)}</LiveRegion>
+      </Section>
+      <Section title="Form controls">
+        <HintText>
+          Radio groups for one answer of a few, checkboxes for filters, every control with its own label.
+        </HintText>
+        <ChoiceGroup
+          legend={strings.spoilers}
+          choices={[{ value: 'a', label: strings.spoilersMyChapter }]}
+          value="a"
+          onChange={NOOP}
+        />
+        <Fieldset legend={strings.filters}>
+          <CheckboxField label={strings.onlyMissable} checked={false} onChange={NOOP} />
+        </Fieldset>
+        <SearchField label={strings.searchLabel} hint={strings.searchHint} value="" onChange={NOOP} />
+        <CountField
+          label="Example set"
+          value={3}
+          max={24}
+          addOneLabel="to the Example set counter"
+          rangeHint="A number from 0 to 24."
+          onChange={NOOP}
+        />
+      </Section>
+      <Section title="Scheme">
+        <HintText>
+          A picture built from our own data, hidden from a screen reader: the screen lists the same places as links.
+        </HintText>
+        <SchemeFigure
+          markup={EXAMPLE_SCHEME}
+          caption="Our own rough scheme, not to scale."
+          widerHint="Scroll it sideways."
+          onPick={NOOP}
+        />
+      </Section>
+      <Section title="Emphasis and neighbours">
+        <HintText>
+          An accent block marks a list the player must not overlook. Pager links lead to the screens before and after
+          this one in a sequence.
+        </HintText>
+        <AccentBlock>
+          <RowList label="Example accented list">
+            <TextRow>{strings.pointOfNoReturn}</TextRow>
+          </RowList>
+        </AccentBlock>
+        <PagerLinks
+          label={strings.chapterSwitch}
+          previous={{ to: buildPath('kit'), text: strings.chapter(1) }}
+          next={{ to: buildPath('kit'), text: strings.chapter(3) }}
+        />
+      </Section>
+      <Section title="Controller keys">
+        <HintText>
+          Key caps draw controller buttons in a combo that wraps; a pair row puts a name and its value on one line; a
+          card list holds cards a screen reader counts.
+        </HintText>
+        <RowList label="Example pairs">
+          <PairRow
+            start={strings.controlContexts.aiming}
+            end={
+              <KeyCombo mode={strings.pressModeLabels.hold}>
+                <KeyCap shape="square">L2</KeyCap>
+                <KeyCap shape="round">
+                  <svg viewBox="0 0 20 20">
+                    <circle cx="10" cy="10" r="5.5" />
+                  </svg>
+                </KeyCap>
+              </KeyCombo>
+            }
+          />
+        </RowList>
+        <CardList label="Example cards">
+          <Card>
+            <p>{strings.cheatUnlock('After the story ends.')}</p>
+          </Card>
+        </CardList>
+      </Section>
+      <Section title="Lists of text">
+        <HintText>
+          A field list names the properties of one record, term over value. A bullet list holds short advice read in
+          order, none of which opens anything.
+        </HintText>
+        <FieldList
+          items={[
+            { term: strings.missionTypeTerm, value: strings.missionTypes.stranger },
+            { term: strings.missionGoneTerm, value: strings.closingEvents.timed },
+          ]}
+        />
+        <BulletList
+          label={strings.chapterFirstTitle}
+          items={[
+            { id: 'first', text: 'Save in a separate slot before the last mission of the chapter.' },
+            { id: 'second', text: 'Start the timed jobs early.' },
+          ]}
+        />
+      </Section>
+      <Section title="Waiting">
+        <HintText>
+          A skeleton in the shape of a list of rows stands in for any list while the guide loads. A whole screen waits
+          under ScreenSkeleton instead: the footer stays hidden until the data comes, so nothing jumps.
+        </HintText>
+        <Skeleton label="Loading example" lines={3} />
+      </Section>
+    </>
+  );
+}

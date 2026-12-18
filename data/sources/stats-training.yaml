@@ -1,0 +1,55 @@
+# Источники темы "Прокачка: залы, тренировки и статы". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: keengamer-stamina
+  name: "KeenGamer, GTA 6 Stamina Guide: How to Work Out and Increase Cardio"
+  url: https://www.keengamer.com/articles/guides/gta-6-stamina-guide-how-to-work-out-and-increase-cardio/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-fitness
+  name: "GAMES.GG, GTA 6 fitness guide"
+  url: https://games.gg/grand-theft-auto-vi/guides/gta-6-fitness-guide/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: theclick-fitness-challenges
+  name: "The Click, GTA 6 Fitness Challenges"
+  url: https://theclick.gg/gta-6-fitness-challenges
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: comicbook-stats
+  name: "ComicBook.com, GTA 6: How To Improve Your Health and Stats Fast"
+  url: https://comicbook.com/gaming/feature/gta-6-how-to-improve-your-health-stats-fast-explained/
+  tier: B
+  kind: editorial
+  origin: comicbook
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: tech4gamers-fitness
+  name: "Tech4Gamers, GTA 6 Fitness Rings and Workout Windows Explained"
+  url: https://gta.tech4gamers.com/gta-6/guides/fitness-rings-explained/
+  tier: D
+  kind: guide
+  origin: tech4gamers
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: kamilabs-stats
+  name: "Kami Labs, GTA 6 Stats: Three Gauges and How to Raise Them"
+  url: https://kami-labs.fr/en/grand-theft-auto-6/statistiques-de-gta-6-force-cardio-focus/
+  tier: D
+  kind: guide
+  origin: kamilabs
+  licence: all rights reserved
+  accessed_at: 2026-12-11

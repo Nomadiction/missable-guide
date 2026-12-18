@@ -1,0 +1,401 @@
+id: chapter-2-cars-money
+title:
+  ru: "Глава 2: машины, гаражи и деньги на переезд"
+  en: "Chapter 2: cars, garages and money for the move"
+spoiler: 2
+chapter_min: 2
+group: money
+order: 30
+chapter: chapter-2
+
+claims:
+  - id: registration-unlocks-ch2
+    statement:
+      ru: "Регистрация угнанных машин открывается в главе 2 у механика Мозеса в Port Gellhorn."
+      en: "Registering stolen cars opens in Chapter 2 with the mechanic Moses in Port Gellhorn."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H4
+    sources:
+      - source: keengamer-register
+        note: "Регистрация идёт в гараже Мозеса в Port Gellhorn, его миссия открывается в главе 2"
+      - source: vice-garages
+        note: "В главе 2 Мозес регистрирует машины в своём гараже в Port Gellhorn"
+      - source: outputlag-register
+        note: "Мозес, мастерская Watkins Auto Parts, открывается в миссии Moses"
+
+  - id: ch1-cars-not-kept
+    statement:
+      ru: "Угнанные машины из главы 1 сохранить нельзя: до Мозеса регистрации нет."
+      en: "Stolen cars from Chapter 1 cannot be kept: there is no registration before Moses."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H4
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Угнанные машины теряются, владение начинается заново у Мозеса в главе 2"
+      - source: outputlag-register
+        note: "Без регистрации угнанная машина пропадает после смерти, ареста или если её бросить"
+
+  - id: first-registration-free
+    statement:
+      ru: "Первая регистрация у Мозеса бесплатная, за следующие он берёт плату, которая зависит от машины."
+      en: "The first registration with Moses is free; later ones cost a fee that depends on the car."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H4
+    sources:
+      - source: keengamer-register
+        note: "Первая регистрация в миссии Мозеса бесплатная, дальше плата по стоимости машины"
+      - source: outputlag-register
+        note: "Первая машина Люсии бесплатно, у остальных своя цена в строке Cost to Register"
+
+  - id: moses-no-tracker-only
+    statement:
+      ru: "Мозес берёт только машины без трекера. Есть ли трекер, показывает сканирование машины в приложении WAiNK."
+      en: "Moses only takes cars with no tracker. Scanning a car in the WAiNK app shows whether it has one."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H4
+    sources:
+      - source: keengamer-register
+        note: "У Мозеса регистрируются машины без трекера, трекер проверяется сканом в WAiNK"
+      - source: vice-garages
+        note: "Мозес берёт машины без трекера, дорогие машины сначала сканировать в WAiNK"
+      - source: outputlag-register
+        note: "Скан показывает: трекера нет, стандартный или продвинутый"
+
+  - id: standard-tracker-pay-n-spray
+    statement:
+      ru: "Машины со стандартным трекером регистрируют в Pay 'n' Spray с начала главы 3."
+      en: "Cars with a standard tracker are registered at Pay 'n' Spray from the start of Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H4
+    sources:
+      - source: keengamer-register
+        note: "Pay 'n' Spray открывается в начале главы 3 и берёт машины со стандартным трекером"
+      - source: vice-garages
+        note: "С главы 3 подходящие машины регистрируют в Pay 'n' Spray"
+      - source: outputlag-register
+        note: "Стандартный трекер: Pay 'n' Spray с главы 3"
+
+  - id: respray-before-registration
+    statement:
+      ru: "Перед регистрацией у Мозеса машину нужно перекрасить."
+      en: "A car has to be resprayed before Moses will register it."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    sources:
+      - source: keengamer-register
+        note: "Порядок у Мозеса: перекраска, смена цвета, затем пункт Register"
+      - source: outputlag-register
+        note: "Игра требует выбрать новый цвет до регистрации"
+
+  - id: daily-driver-free-garage
+    statement:
+      ru: "Миссия Daily Driver в главе 2 даёт бесплатный гараж Station в Port Gellhorn на одно место и открывает приложение Vice City Real Estate."
+      en: "The Chapter 2 mission Daily Driver gives a free one-slot garage, Station in Port Gellhorn, and unlocks the Vice City Real Estate app."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H4
+    sources:
+      - source: redbull-garages
+        note: "Daily Driver от Мозеса даёт гараж Station бесплатно, одно место"
+      - source: vice-garages
+        note: "Port Gellhorn Station Garage бесплатно после Daily Driver, приложение открывается тогда же"
+      - source: outputlag-register
+        note: "Гаражи появляются в Vice City Real Estate после Daily Driver"
+
+  - id: garages-for-sale-eight
+    statement:
+      ru: "В приложении Vice City Real Estate продаётся восемь гаражей, каждый на одно место."
+      en: "The Vice City Real Estate app sells eight garages, one slot each."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H4
+    sources:
+      - source: redbull-garages
+        note: "Восемь гаражей на продажу, у каждого одно место"
+      - source: vice-garages
+        note: "Восемь покупных гаражей, каждый добавляет одно место"
+      - source: outputlag-register
+        note: "Восемь гаражей, в каждом одна машина"
+
+  - id: garage-prices
+    statement:
+      ru: "Гаражи стоят от $5 000 до $50 000, все восемь $200 000. Со скидкой 20% за цель $100 000 в Family Savings цены от $4 000 до $40 000, все восемь $160 000."
+      en: "Garages cost $5,000 to $50,000, $200,000 for all eight. With the 20% discount at the $100,000 Family Savings goal they cost $4,000 to $40,000, $160,000 for all eight."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    owner_hypothesis: H4
+    sources:
+      - source: redbull-garages
+        note: "Список из восьми цен: от $5000 за Mitchel Auto Center до $50000 за Atlantic Court"
+      - source: space4games-garages
+        note: "Тот же диапазон, автор покупал гаражи сам"
+      - source: meowdb-garages
+        note: "Полные цены видно в игре"
+      - source: keengamer-garages
+        note: "От $5000 до $50000"
+      - source: vice-garages
+        note: "Цены со скидкой"
+      - source: outputlag-register
+        note: "То же"
+      - source: beebom-save-future
+        note: "Скидка 20% за $100000"
+      - source: stealthy-garages
+        note: "Всего $160000 со скидкой"
+      - source: ofzen-garages
+        note: "Persistence Road $9500 и $7600"
+
+  - id: story-garages-free
+    statement:
+      ru: "Ещё четыре гаража даются по сюжету бесплатно: Station, Thompson Court, NE 15th Street и Pegassi Residences."
+      en: "Four more garages come free through the story: Station, Thompson Court, NE 15th Street and Pegassi Residences."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    sources:
+      - source: redbull-garages
+        note: "Четыре бесплатных сюжетных гаража с теми же названиями"
+      - source: vice-garages
+        note: "Четыре сюжетных гаража на восемь мест суммарно"
+
+  - id: vehicle-capacity
+    statement:
+      ru: "В основной игре можно держать 18 машин: 16 мест в купленных и сюжетных гаражах и две личные машины. Наградные и бонусные гаражи добавляют места сверх этого."
+      en: "The base game holds 18 vehicles: 16 slots in bought and story garages plus 2 personal vehicles. Reward and bonus garages add slots on top."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-garages
+        note: "До 18 машин: 16 мест и две личные, которые стоят там, где их оставили"
+      - source: redbull-garages
+        note: "Тот же итог, 18"
+      - source: stealthy-garages
+        note: "18"
+      - source: ofzen-garages
+        note: "18"
+      - source: bloxodes-garages
+        note: "18"
+
+  - id: prepare-for-vice-city-15000
+    statement:
+      ru: "Финал главы 2 не откроется, пока не накоплено $15 000: это цель миссии Prepare for Vice City."
+      en: "The Chapter 2 finale will not open until you have $15,000: that is the goal of the mission Prepare for Vice City."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H4
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Для Checking Out нужна цель $15000 из Prepare for Vice City и пройденные сюжетные миссии"
+      - source: powerpyx-prepare
+        note: "Цель миссии в игре: заработать не меньше $15000, потом метка мотеля"
+      - source: gtabase-prepare
+        note: "Сюжет не двигается, пока нет $15000"
+      - source: gtaboom-prepare
+        note: "Та же сумма, проверено автором в игре"
+
+  - id: prepare-for-vice-city-banked
+    statement:
+      ru: "$15 000 должны лежать на счёте BuckMe, наличные в зачёт не идут."
+      en: "The $15,000 must be in the BuckMe account; pocket cash does not count."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtaboom-prepare
+        note: "Деньги должны быть именно в BuckMe"
+      - source: beatcopgame-ch2
+        note: "Советует положить $15000 в банк перед Checking Out"
+      - source: keengamer-prepare-vc
+        note: "Держать $15000 в BuckMe"
+      - source: allthings-buckme-goal
+        note: "Цель считает только баланс BuckMe"
+
+  - id: checking-out-point-of-no-return
+    statement:
+      ru: "Точка невозврата главы 2: миссия Checking Out. После неё номер в мотеле Starlet закрыт навсегда."
+      en: "The Chapter 2 point of no return is the mission Checking Out. After it the Starlet Motel room is closed for good."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H5
+    sources:
+      - source: vgc-checking-out
+        note: "Называет миссию точкой невозврата, мотель перестаёт быть домом, советует ручное сохранение"
+      - source: keengamer-ch2-guide
+        note: "Старт у двери ванной в номере, после переезда нет номера, кровати, шкафа и точки сохранения"
+      - source: metaforge-checking-out
+        note: "После старта в мотель Starlet не вернуться"
+      - source: gtabase-missions
+        note: "Checking Out закрывает главу 2"
+
+  - id: ch2-money-kept
+    statement:
+      ru: "При переходе в главу 3 деньги не теряются: остаются и наличные, и счёт."
+      en: "No money is lost on the move to Chapter 3: both pocket cash and the bank balance stay."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H4
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Наличные и баланс банка переходят в главу 3"
+      - source: rarethief-ch2-money
+        note: "После главы 2 деньги не пропадают"
+
+  - id: ch2-registered-cars-kept
+    statement:
+      ru: "Зарегистрированные машины переходят в главу 3, но в начале главы стоят на штрафстоянке, их возвращают через телефон."
+      en: "Registered vehicles carry over to Chapter 3 but start it impounded; you get them back from the phone."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Зарегистрированные машины остаются, Мозес принимает доставки и после переезда"
+      - source: vicelegend-wheels
+        note: "В начале главы 3 на штрафстоянке"
+
+  - id: port-gellhorn-return
+    statement:
+      ru: "В Port Gellhorn можно вернуться после главы 2, занятия там остаются."
+      en: "You can return to Port Gellhorn after Chapter 2, and its activities stay."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Город остаётся открыт, боулинг, клуб и доставки Мозеса можно отложить"
+      - source: beatcopgame-ch2
+        note: "На вопрос о возвращении в Port Gellhorn отвечает: да"
+
+  - id: moses-six-deliveries
+    statement:
+      ru: "После Crawler из Daily Driver Мозес просит ещё шесть машин: Declasse Yosemite 1500, Karin Futo, Annis Hellion, BF Bandito, Declasse Vamos и Western Nightblade."
+      en: "After the Crawler from Daily Driver, Moses asks for six more vehicles: Declasse Yosemite 1500, Karin Futo, Annis Hellion, BF Bandito, Declasse Vamos and Western Nightblade."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-moses-dropoffs
+        note: "Те же шесть, Robberies > Moses Drop-Offs"
+      - source: finalboss-moses
+        note: "Те же шесть"
+
+  - id: slam-dunk-dunk-1700
+    statement:
+      ru: "За Slam Dunk Данк переводит Люсии $1 700, сверх примерно $1 000 с тела доктора Билла."
+      en: "For Slam Dunk, Dunk sends Lucia $1,700, on top of about $1,000 on Dr. Bill's body."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: screenrant-ch2
+        note: "$1700 от Данка"
+      - source: gamesfuze-slam-dunk
+        note: "$1700 на следующий день"
+      - source: allthings-atm-buckme
+        note: "Перевод Данка $1700 в истории"
+
+  - id: thrillbillies-payout
+    statement:
+      ru: "Гонка Thrillbillies платит до $2 500 за первое место, за места ниже меньше."
+      en: "The Thrillbillies race pays up to $2,500 for first place, less for lower places."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: pushsquare-thrillbillies
+        note: "До $2500 за первое"
+      - source: gamesgg-thrillbillies
+        note: "$2500, $1250, $625"
+
+  - id: twist-wrist-cut
+    statement:
+      ru: "В Twist Wrist, Smash, Grab доля Джейсона $2 000."
+      en: "In Twist Wrist, Smash, Grab Jason's cut is $2,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: vgc-twist-wrist
+        note: "Доля Джейсона $2000"
+      - source: gtaboom-twist-wrist
+        note: "Выплата $2000"

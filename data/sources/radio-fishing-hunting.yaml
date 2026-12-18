@@ -1,0 +1,334 @@
+# Источники темы "Радио, рыбалка и охота". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: vgc-radio-stations
+  name: "VGC, GTA 6: All radio stations and genres"
+  url: https://www.videogameschronicle.com/guide/gta-6-all-radio-stations-genres-grand-theft-auto/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-podcasts
+  name: "VGC, GTA 6 Podcasts explained"
+  url: https://www.videogameschronicle.com/guide/gta-6-podcasts-explained-how-to-listen-to-podcasts-in-gta-6/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-snapmatic-animals
+  name: "VGC, All Unique Snapmatic Animal locations for Bret"
+  url: https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-karkinos
+  name: "VGC, Giant Crab mission walkthrough, secret Unique Animal"
+  url: https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vice-radio-songs
+  name: "Vice, GTA 6 Radio Songs List"
+  url: https://www.vice.com/en/article/gta-6-radio-songs-list/
+  tier: B
+  kind: guide
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: thegamer-radio-songs
+  name: "TheGamer, All Radio Station Songs In GTA 6"
+  url: https://www.thegamer.com/grand-theft-auto-6-radio-stations-all-songs-track-list/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-radio-stations
+  name: "Beebom, GTA 6 Radio Stations: Every Song, Artist, and Radio Host"
+  url: https://beebom.com/gta-6-radio-stations/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-radio-controls
+  name: "Beebom, How to Turn On the Radio in GTA 6 and Change Stations"
+  url: https://beebom.com/how-to-turn-on-radio-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-hunt
+  name: "Beebom, Best Animals to Hunt in GTA 6"
+  url: https://beebom.com/best-animals-to-hunt-in-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesradar-headphones
+  name: "GamesRadar+, How to change radio stations and listen to podcasts in GTA 6"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: pcgamer-hidden-controls
+  name: "PC Gamer, 15 hidden GTA 6 controls and features"
+  url: https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/
+  tier: B
+  kind: guide
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-podcasts
+  name: "Game Rant, How to Listen to Podcasts in GTA 6"
+  url: https://gamerant.com/gta-6-podcast-listen-radio/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-hunting-weapons
+  name: "Game Rant, Best Hunting Weapons in GTA 6"
+  url: https://gamerant.com/gta-6-best-hunting-weapons-animal-conditions/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-target-decks
+  name: "Game Rant, All Bret's Target Decks Locations"
+  url: https://gamerant.com/gta-6-bret-target-decks-animals-locations/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-spadefish
+  name: "Game Rant, Atlantic Spadefish larger than 6 pounds for Cal"
+  url: https://gamerant.com/gta-6-atlantic-spadefish-cal-6-pounds-get-medium-saltwater/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: screenrant-fishing
+  name: "Screen Rant, GTA 6 Complete Fishing Guide"
+  url: https://screenrant.com/gta-6-complete-fishing-guide-all-lures-fish-locations/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: screenrant-candy-cane
+  name: "Screen Rant, Where To Find The Candy Cane Lure"
+  url: https://screenrant.com/gta-6-candy-cane-lure-location-guide/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-target-decks
+  name: "PowerPyx, GTA 6 All Bret's Target Decks Locations"
+  url: https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-all-fish
+  name: "PowerPyx, GTA 6 All Fish (Fishing)"
+  url: https://www.powerpyx.com/gta-6-all-fish-fishing/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-cal-fish
+  name: "PowerPyx, Catch A Bigger Fish Walkthrough"
+  url: https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-snapmatic-animals
+  name: "PowerPyx, All Unique Snapmatic Animal Locations"
+  url: https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-snapmatic-animals
+  name: "Insider Gaming, Every Snapmatic Animal Location In GTA 6"
+  url: https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-bret-decks
+  name: "gta.wiki, Bret's Hunting Decks"
+  url: https://gta.wiki/wiki/Bret%27s_Hunting_Decks
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-SA
+  accessed_at: 2026-12-11
+
+- id: meowdb-fishing
+  name: "NiaDB, GTA 6 Fishing"
+  url: https://meowdb.com/gta6/wildlife/fishing
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-radio
+  name: "FinalBoss, GTA 6 Radio Stations: Full Dial"
+  url: https://finalboss.io/gta-6-radio-stations
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-fishing
+  name: "FinalBoss, How to Fish in GTA 6"
+  url: https://finalboss.io/gta-6-fishing-guide
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: theclick-legendary-hunter
+  name: "TheClick, GTA 6 Legendary Hunter challenge"
+  url: https://www.theclick.gg/gta-6-legendary-hunter-challenge/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: criticalhits-candy-cane
+  name: "Critical Hits, Onde encontrar a Candy Cane Lure"
+  url: https://criticalhits.com.br/dicas/grand-theft-auto-6-onde-encontrar-a-candy-cane-lure/
+  tier: D
+  kind: guide
+  origin: criticalhits
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-radio-djs
+  name: "VGC, GTA 6 radio DJs and podcast hosts"
+  url: https://www.videogameschronicle.com/guide/gta-6-radio-djs-and-podcast-hosts-every-famous-voice-on-gta-6s-radio/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-emotion
+  name: "NiaDB, Emotion 98.3"
+  url: https://meowdb.com/gta6/radio/emotion-98-3
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: playday-hidden-controls
+  name: "PlayDay, GTA 6 hidden controls and secret mechanics"
+  url: https://playday.one/2026/11/24/gta-6-hidden-controls-secret-mechanics/
+  tier: D
+  kind: guide
+  origin: playday
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-sound
+  name: "Insider Gaming, GTA 6 best sound settings"
+  url: https://insider-gaming.com/gta-6-best-sound-settings/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: nerdschalk-audio
+  name: "Nerdschalk, Grand Theft Auto VI audio settings"
+  url: https://nerdschalk.com/grand-theft-auto-vi-audio-settings/
+  tier: D
+  kind: guide
+  origin: nerdschalk
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: thedroidguy-radio
+  name: "TheDroidGuy, GTA 6 radio: change station and turn off"
+  url: https://thedroidguy.com/gta-6-radio-change-station-turn-off-1293327
+  tier: D
+  kind: guide
+  origin: thedroidguy
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: spawningpoint-wildlife
+  name: "Spawning Point, GTA 6 fishing, hunting and animal index guide"
+  url: https://spawningpoint.com/article/gta-6-fishing-hunting-wildlife-animal-index-guide-2026
+  tier: D
+  kind: guide
+  origin: spawningpoint
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-challenges
+  name: "NiaDB, GTA 6 challenges"
+  url: https://meowdb.com/gta6/collectibles/challenges
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-alligators
+  name: "allthings.how, GTA 6 alligators"
+  url: https://allthings.how/?p=366656
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11

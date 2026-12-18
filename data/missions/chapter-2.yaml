@@ -1,0 +1,202 @@
+# Сгенерировано из утверждений тем story-chapter-1..4, глав 5, финала и Strangers & Freaks.
+
+- id: whats-in-the-bag
+  title:
+    ru: What's in the Bag?
+    en: What's in the Bag?
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  chapter: chapter-2
+  type: main
+  missable: false
+- id: ambulance-chaser
+  title:
+    ru: Ambulance Chaser
+    en: Ambulance Chaser
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  - sc2-heroes
+  chapter: chapter-2
+  type: main
+  playable: lucia
+  missable: false
+- id: just-moved-in
+  title:
+    ru: Just Moved In
+    en: Just Moved In
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  chapter: chapter-2
+  type: main
+  missable: false
+- id: girls-trip
+  title:
+    ru: Girls' Trip
+    en: Girls' Trip
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  - sc2-heroes
+  chapter: chapter-2
+  type: main
+  playable: lucia
+  missable: false
+- id: moses
+  title:
+    ru: Moses
+    en: Moses
+  spoiler: 2
+  chapter_min: 2
+  # The title is also a character's name or a plain word, so it counts as a name only next to its kind's word.
+  title_is_common: true
+  claims:
+  - sc2-mission-list
+  - sc2-heroes
+  chapter: chapter-2
+  type: main
+  playable: lucia
+  missable: false
+- id: daily-driver
+  title:
+    ru: Daily Driver
+    en: Daily Driver
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  - sc2-heroes
+  chapter: chapter-2
+  type: main
+  playable: lucia
+  missable: false
+- id: slam-dunk
+  title:
+    ru: Slam Dunk
+    en: Slam Dunk
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  - sc2-heroes
+  chapter: chapter-2
+  type: main
+  playable: lucia
+  missable: false
+- id: breakfast-run
+  title:
+    ru: Breakfast Run
+    en: Breakfast Run
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  - sc2-heroes
+  chapter: chapter-2
+  type: main
+  playable: both
+  missable: false
+- id: coffee-break
+  title:
+    ru: Coffee Break
+    en: Coffee Break
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  - sc2-heroes
+  chapter: chapter-2
+  type: main
+  playable: both
+  missable: false
+- id: afternoon-delight
+  title:
+    ru: Afternoon Delight
+    en: Afternoon Delight
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  - sc2-heroes
+  chapter: chapter-2
+  type: main
+  playable: both
+  missable: false
+- id: checking-out
+  title:
+    ru: Checking Out
+    en: Checking Out
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sc2-mission-list
+  chapter: chapter-2
+  type: main
+  missable: false
+- id: kyle-chain
+  title:
+    ru: Цепочка Кайла Маккиттрика
+    en: Kyle McKittrick's chain
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sf-kyle
+  - sf-kyle-choice
+  chapter: chapter-2
+  type: stranger
+  giver: Kyle McKittrick
+  playable: both
+- id: alvan-chain
+  title:
+    ru: Цепочка Алвана
+    en: Alvan's chain
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sf-alvan
+  chapter: chapter-2
+  type: stranger
+  giver: Alvan West
+- id: moses-chain
+  title:
+    ru: Цепочка Мозеса
+    en: Moses' chain
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sf-moses
+  - sf-moses-sultan
+  chapter: chapter-2
+  type: stranger
+  giver: Moses
+  prerequisites:
+  - daily-driver
+- id: bret-vogel-chain
+  title:
+    ru: Цепочка Брета Фогеля
+    en: Bret Vogel's chain
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sf-bret
+  chapter: chapter-2
+  type: stranger
+  giver: Bret Vogel
+- id: billy-chain
+  title:
+    ru: Цепочка Билли
+    en: Billy's chain
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sf-billy
+  - sc2-billy-optional
+  chapter: chapter-2
+  type: stranger
+  giver: Billy

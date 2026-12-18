@@ -1,0 +1,662 @@
+id: completion-100
+title:
+  ru: "100%: чеклист, коллекции, трофеи"
+  en: "100%: checklist, collectibles, trophies"
+spoiler: 1
+chapter_min: 1
+group: completion
+order: 10
+
+claims:
+  - id: completion-after-finale
+    statement:
+      ru: "Чеклист 100% виден только после финала (Progress > Stats > 100% Completion), а прогресс до финала засчитывается задним числом."
+      en: "The 100% checklist shows only after the finale (Progress > Stats > 100% Completion), and earlier progress counts retroactively."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "После финала"
+      - source: thegamer-trophy-guide
+        note: "То же"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: gamerant-post-game
+        note: "Счётчик меняется после финала"
+
+  - id: completion-rows
+    statement:
+      ru: "В чеклисте 35 строк в трёх группах: Story & Tasks (12), Exploration & Activities (20) и Discovery (3)."
+      en: "The checklist has 35 rows in three groups: Story & Tasks (12), Exploration & Activities (20) and Discovery (3)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "35 строк"
+      - source: gamerant-100-checklist
+        note: "Таблица из 35 строк"
+
+  - id: completion-story-tasks
+    statement:
+      ru: "Story & Tasks: сюжет, 100 необязательных заданий, 39 операций банд, 22 ограбления банков, 7 Payday Loan, 34 smash 'n' grab, 50 stick-up, сбыт $100 000 наркотиков, $100 000 украшений, $250 000 меченых купюр, $200 000 машин и 8 хранилищ."
+      en: "Story & Tasks: the story, 100 optional tasks, 39 gang operations, 22 bank jobs, 7 Payday Loan jobs, 34 smash 'n' grabs, 50 stick-ups, fencing $100,000 of narcotics, $100,000 of jewelry, $250,000 of marked bills and $200,000 of vehicles, and 8 vaults."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "Цели"
+      - source: gamerant-100-checklist
+        note: "То же"
+      - source: gamingbible-first-100
+        note: "Скриншот игрока"
+      - source: pushsquare-100-checklist
+        note: "Строки списка"
+
+  - id: completion-exploration
+    statement:
+      ru: "Exploration & Activities: 5 наборов Кентона, 15 наборов карт, 100 точек WAiNK, 33 подводные находки, 30 журналов и книг, 15 медитаций, 100 фламинго, 2 плейлиста, 70 стилей, 30 гонок, 10 золотых гоночных испытаний, 42 золота в тире, 4 видеоигры, 5 соперников в бильярде, 2 мини-гольфа, 90 бросков в кольцо, 42 гонки дронов, 300 трюков, 70 испытаний и 15 колод мишеней Брета."
+      en: "Exploration & Activities: 5 Kenton sets, 15 card sets, 100 WAiNK spots, 33 underwater discoveries, 30 magazines and books, 15 meditations, 100 flamingos, 2 playlists, 70 styles, 30 races, 10 race challenge golds, 42 shooting range golds, 4 video games, 5 pool opponents, 2 mini golf, 90 hoops, 42 drone time trials, 300 stunts, 70 challenges and 15 of Bret's target decks."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "Цели"
+      - source: gamerant-100-checklist
+        note: "То же"
+
+  - id: completion-discovery
+    statement:
+      ru: "Discovery: 200 моделей машин, 50 видов обычного оружия и 100 видов животных."
+      en: "Discovery: 200 vehicle models, 50 standard weapons and 100 animals."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "Цели"
+      - source: gamerant-100-checklist
+        note: "То же"
+
+  - id: completion-discovery-totals
+    statement:
+      ru: "Всего в игре 277 базовых моделей машин и 66 видов обычного оружия."
+      en: "The game has 277 base vehicle models and 66 standard weapons."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "Оба числа"
+      - source: keengamer-standouts
+        note: "277 машин"
+      - source: keengamer-weapons-list
+        note: "66 видов"
+      - source: finalboss-weapons
+        note: "66 видов"
+      - source: allthings-vehicle-count
+        note: "Сумма вкладок меню 277"
+      - source: allthings-weapon-count
+        note: "53, 9 и 4, всего 66"
+
+  - id: completion-nothing-missable
+    statement:
+      ru: "Для 100% ничего не пропускается навсегда, так как большинство строк требует только часть."
+      en: "Nothing is permanently missable for 100%, as most rows need only part of the total."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-100-checklist
+        note: "Ничего не пропускается"
+      - source: gamerant-ch3-before
+        note: "В чеклисте ничего не пропускается"
+      - source: screenrant-ch3-missables
+        note: "Пропуск не мешает 100%"
+      - source: meowdb-checklist
+        note: "В списке 100% медитаций 15 из 18"
+      - source: meowdb-trophies
+        note: "Балконная медитация нужна только для трофея"
+
+  - id: completion-trophy
+    statement:
+      ru: "За 100% дают трофей A Long Road (золото)."
+      en: "100% earns the A Long Road trophy (gold)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "Трофей"
+      - source: keengamer-trophy-guide
+        note: "То же"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "То же"
+
+  - id: completion-no-ingame-reward
+    statement:
+      ru: "Внутриигровой награды за 100% источники не называют, описан только трофей."
+      en: "Sources name no in-game reward for 100%, only the trophy."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-100-hardest
+        note: "Только трофей"
+      - source: redbull-100-checklist
+        note: "Названа только A Long Road"
+
+  - id: completion-story-mission-count
+    statement:
+      ru: "Сюжетных миссий 93: по главам 22, 13, 26, 25 и 7. В главе 2 источники насчитывают от 11 до 13, отсюда встречается и 91."
+      en: "There are 93 story missions: 22, 13, 26, 25 and 7 by chapter. Sources count 11 to 13 for Chapter 2, which is where 91 comes from."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-how-long
+        note: "93"
+      - source: meowdb-missions
+        note: "93 по Story Recap: 22, 13, 26, 25, 7"
+      - source: playerone-mission-list
+        note: "93; в главе 2 от 11 до 13"
+      - source: redbull-100-checklist
+        note: "91"
+
+  - id: completion-hours
+    statement:
+      ru: "100% занимает 100 до 120 часов вместе с сюжетом."
+      en: "100% takes 100 to 120 hours including the story."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-100-checklist
+        note: "Без основания"
+    variants:
+      - statement:
+          ru: "Больше 150 часов."
+          en: "Over 150 hours."
+        sources:
+          - source: gamesradar-how-long
+            note: "Оценка автора"
+      - statement:
+          ru: "180 до 200 часов."
+          en: "180 to 200 hours."
+        sources:
+          - source: thegamer-how-long
+            note: "Экстраполяция: 80 часов и 62% к титрам"
+      - statement:
+          ru: "Около 200 часов до платины."
+          en: "About 200 hours to platinum."
+        sources:
+          - source: keengamer-trophy-guide
+            note: "60 до 80 часов сюжет и около 100 на 100%"
+          - source: pushsquare-trophy
+            note: "Оценка по объёму"
+          - source: powerpyx-trophy
+            note: "Около 200 часов до платины"
+
+  - id: collect-cards
+    statement:
+      ru: "Карт 480 в 18 наборах, для 100% нужно 15 наборов."
+      en: "There are 480 cards in 18 sets, and 100% needs 15 sets."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-card-sets
+        note: "480 и 18"
+      - source: pushsquare-trophy
+        note: "Размеры наборов"
+      - source: gfinity-cards
+        note: "То же"
+
+  - id: collect-cards-pawn
+    statement:
+      ru: "Карты продаются в ломбарде примерно от $20 до $1 000 и больше, а проданная карта остаётся в коллекции."
+      en: "Cards sell at the pawn shop for roughly $20 to $1,000 and more, and a sold card stays in the collection."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-card-sets
+        note: "Цены"
+      - source: gfinity-cards
+        note: "То же"
+
+  - id: collect-cards-missable
+    statement:
+      ru: "После главы 2 часть карт набора Delight Dancers становится недоступной, на 100% это не влияет."
+      en: "After Chapter 2 some Delight Dancers cards become unavailable, which does not affect 100%."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-card-sets
+        note: "Две карты"
+      - source: gfinity-cards
+        note: "Карта Vicki"
+
+  - id: collect-cards-trophy
+    statement:
+      ru: "Трофей Don't Touch My Deck (серебро) дают за 3 полных набора карт."
+      en: "Don't Touch My Deck (silver) is for 3 complete card sets."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-trophy-guide
+        note: "Условие"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "То же"
+      - source: thegamer-trophy-guide
+        note: "Три полных набора"
+      - source: screenrant-deck-trophy
+        note: "Три полных набора"
+      - source: meowdb-trophies
+        note: "Текст трофея"
+      - source: redbull-card-sets
+        note: "Три набора"
+      - source: gtawiki-deck-trophy
+        note: "То же"
+
+  - id: collect-kenton
+    statement:
+      ru: "Наборов сокровищ Кентона 7, для 100% нужно 5."
+      en: "There are 7 Kenton treasure sets, and 100% needs 5."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "7 и 5"
+      - source: gamerant-100-checklist
+        note: "То же"
+      - source: keengamer-kenton
+        note: "7 наборов"
+
+  - id: collect-underwater
+    statement:
+      ru: "Подводных находок 33, для 100% нужны все."
+      en: "There are 33 underwater discoveries, and 100% needs all of them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "33"
+      - source: gamerant-100-checklist
+        note: "То же"
+      - source: keengamer-kenton
+        note: "То же"
+
+  - id: collect-flamingos
+    statement:
+      ru: "Фламинго с кокаином 125, для 100% нужно 100."
+      en: "There are 125 cocaine flamingos, and 100% needs 100."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "125 и 100"
+      - source: gamerant-100-checklist
+        note: "Цель 100"
+      - source: pushsquare-flamingos
+        note: "125"
+
+  - id: collect-wainK
+    statement:
+      ru: "Для 100% и трофея You WAiNKer! (серебро) нужно отметить в WAiNK 100 точек."
+      en: "100% and the You WAiNKer! trophy (silver) need 100 WAiNK spots."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "100"
+      - source: gamerant-100-checklist
+        note: "То же"
+      - source: keengamer-trophy-guide
+        note: "Трофей"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "То же"
+
+  - id: collect-wainK-total
+    statement:
+      ru: "Всего точек WAiNK 108: 31 достопримечательность, 35 диковинок, 23 скульптуры, 4 билборда и 15 меток."
+      en: "There are 108 WAiNK spots: 31 landmarks, 35 curiosities, 23 sculptures, 4 billboards and 15 tags."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-trophy
+        note: "108"
+      - source: gamerant-trophy-list
+        note: "31, 35, 23, 4 и 15"
+      - source: finalboss-waink
+        note: "Те же числа"
+      - source: meowdb-collectibles
+        note: "Счётчик в игре: диковинок 35"
+      - source: gfinity-waink
+        note: "108 и те же разряды"
+
+  - id: collect-meditations
+    statement:
+      ru: "Медитаций 18, для 100% нужно 15, трофей Positive Mental Attitude (бронза) дают за все 18."
+      en: "There are 18 meditations, 100% needs 15, and Positive Mental Attitude (bronze) is for all 18."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-100-checklist
+        note: "18 и 15"
+      - source: gamerant-100-checklist
+        note: "Цель 15"
+      - source: keengamer-trophy-guide
+        note: "Трофей"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "То же"
+      - source: meowdb-checklist
+        note: "15 из 18 в списке 100%"
+      - source: meowdb-meditation
+        note: "18 медитаций"
+      - source: beebom-meditation
+        note: "15 из 18 для 100%, все 18 для трофея"
+      - source: powerpyx-trophy
+        note: "Для трофея нужны все 18"
+
+  - id: collect-styles
+    statement:
+      ru: "Стилей 79, для 100% нужно 70."
+      en: "There are 79 styles, and 100% needs 70."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-100-checklist
+        note: "79 и 70"
+      - source: gamerant-100-checklist
+        note: "Цель 70"
+      - source: keengamer-watches
+        note: "79"
+
+  - id: collect-magazine-styles
+    statement:
+      ru: "Журнальных стилей 45: 13 для Джейсона, 15 для Люсии и 17 татуировок."
+      en: "There are 45 magazine styles: 13 for Jason, 15 for Lucia and 17 tattoos."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-styles
+        note: "Разбивка"
+      - source: keengamer-watches
+        note: "То же"
+
+  - id: strangers-after-finale
+    statement:
+      ru: "Большинство цепочек Strangers & Freaks доступны и после финала."
+      en: "Most Strangers & Freaks chains stay available after the finale."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-side-missions
+        note: "После финала"
+      - source: fextralife-strangers
+        note: "То же"
+      - source: gamerant-strangers-freaks
+        note: "В главе X и позже"
+
+  - id: strangers-trophy
+    statement:
+      ru: "Трофей Strangers & Freaks (серебро) дают за 8 цепочек, цепочки Билли и Энди в счёт не идут."
+      en: "The Strangers & Freaks trophy (silver) is for 8 chains, and Billy's and Andy's chains do not count."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "8 цепочек"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "То же"
+      - source: gamerant-strangers-freaks
+        note: "Билли и Энди не идут"
+      - source: fextralife-strangers
+        note: "То же"
+
+  - id: strangers-trophy-moses
+    statement:
+      ru: "Цепочки Мозеса, Ясмани и Эдди Акосты в трофей Strangers & Freaks не идут."
+      en: "Moses', Yasmani's and Eddie Acosta's chains do not count toward Strangers & Freaks."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Не идут"
+      - source: alcasthq-strangers
+        note: "Мозес, Ясмани, Эдди не идут"
+      - source: powerpyx-trophy
+        note: "Мозес, Ясмани, Эдди не идут"
+      - source: gtawiki-sf-vi
+        note: "Мозес, Ясмани и Эдди не в счёт, правка 2026-12-13"
+    variants:
+      - statement:
+          ru: "Эти цепочки идут в трофей."
+          en: "These chains count toward the trophy."
+        sources:
+          - source: fextralife-strangers
+            note: "Идут"
+
+  - id: missable-shirley
+    statement:
+      ru: "Поручения Ширли в главе 1 (Get Shirley's Rum, Steal the Scooter) пропускаются навсегда."
+      en: "Shirley's errands in Chapter 1 (Get Shirley's Rum, Steal the Scooter) are permanently missable."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-side-missions
+        note: "Пропускаются"
+      - source: gamerant-strangers-freaks
+        note: "То же"
+      - source: fextralife-strangers
+        note: "То же"
+
+  - id: missable-yago-race
+    statement:
+      ru: "Гонка с Яго ограничена по времени и пропускается навсегда."
+      en: "The race with Yago is time-limited and permanently missable."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-side-missions
+        note: "Пропускается"
+      - source: fextralife-strangers
+        note: "То же"
+
+  - id: missable-shayna-call
+    statement:
+      ru: "Звонок Шейны в главе 4 после Lawyer Up пропускается навсегда."
+      en: "Shayna's call in Chapter 4 after Lawyer Up is permanently missable."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Shayna's call"
+      - source: keengamer-side-missions
+        note: "This Is a Free Call From…"
+
+  - id: trophies-total
+    statement:
+      ru: "Трофеев 55, все в одиночной игре."
+      en: "There are 55 trophies, all offline."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "55"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "То же"
+      - source: screenrant-100-hardest
+        note: "То же"
+
+  - id: trophies-activities
+    statement:
+      ru: "Трофеи за активности: Cunning Stunts за 250 трюков, The Shootist за золото во всех 42 заданиях тира, Top Fun за гонку дронов во всех 14 точках, Whip It Good за 100 машин, Little Boxes за все 8 гаражей, On the Spot за 10 машин через Scooter Bros."
+      en: "Activity trophies: Cunning Stunts for 250 stunts, The Shootist for gold in all 42 range challenges, Top Fun for drone races at all 14 spots, Whip It Good for 100 cars, Little Boxes for all 8 garages, On the Spot for 10 cars through Scooter Bros."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-trophy-list
+        note: "Условия"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: keengamer-trophy-guide
+        note: "То же"
+
+  - id: trophies-none-glitched
+    statement:
+      ru: "На 30 ноября сломанных трофеев нет."
+      en: "As of 30 November no trophy is glitched."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-trophy-guide
+        note: "На 19 ноября"
+      - source: pushsquare-trophy
+        note: "0 glitched на 30 ноября"
+
+  - id: completion-patch-fixes
+    statement:
+      ru: "По заметкам Rockstar, запись от 30 ноября чинит счётчики меню Progress, регистрацию трюковых прыжков, мишени тира, прицеливание в бильярде и мини-гольфе, игры JoySystem, застревание необязательных миссий и кислород в акваланге."
+      en: "According to Rockstar's notes, the 30 November entry fixes Progress menu counters, stunt jump registration, shooting range targets, aiming in pool and mini golf, JoySystem games, stuck optional missions and scuba oxygen."
+    status: verified
+    confidence: high
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись от 30 ноября"

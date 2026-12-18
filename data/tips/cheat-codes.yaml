@@ -1,0 +1,15 @@
+- id: tip-cheats-separate-session
+  topic: cheat-codes
+  priority: 1
+  advice:
+    ru: "Перед вводом кода сохранитесь в отдельный слот и держите игру с кодами отдельно от основного прохождения: всё, что сделано после кода, при выходе пропадёт."
+    en: "Save to a separate slot before entering a code and keep cheat sessions apart from your main playthrough: everything done after a code is lost when you quit."
+  based_on: [cheats-session-trophies-saves]
+
+- id: tip-cheats-work-on-conditions-early
+  topic: cheat-codes
+  priority: 2
+  advice:
+    ru: "Условия кодов засчитываются и до финала, поэтому тренировки, медали в тирах и находки по ходу сюжета откроют коды заранее."
+    en: "Code conditions count before the ending, so workouts, range medals and discoveries during the story will unlock codes in advance."
+  based_on: [cheats-unlock-after-story, cheat-unlock-conditions]

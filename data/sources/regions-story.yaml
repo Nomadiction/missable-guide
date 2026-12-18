@@ -1,0 +1,83 @@
+# Источники темы "Где идёт сюжет". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: comicbook-mission-count
+  name: "ComicBook, How Many Missions Are in GTA 6"
+  url: https://comicbook.com/gaming/feature/how-many-missions-are-in-gta-6-full-mission-list-for-every-chapter/
+  tier: B
+  kind: guide
+  origin: comicbook
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-welcome-to-vice-city
+  name: "VGC, Welcome to Vice City Mission Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-tourist-trap
+  name: "Beebom, GTA 6 Tourist Trap Mission Guide"
+  url: https://beebom.com/gta-6-tourist-trap-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-tourist-trap
+  name: "KeenGamer, GTA 6 Tourist Trap Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-tourist-trap-walkthrough/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-welcome-vc
+  name: "GTA BOOM, How to Complete Welcome to Vice City"
+  url: https://www.gtaboom.com/gta-6-welcome-to-vice-city-walkthrough-d7e5
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-ch4-walkthrough
+  name: "games.gg, Chapter 4 walkthrough, mission order"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-chapter-4-walkthrough-mission-order/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-company-cars
+  name: "VGC, GTA 6 Company Cars walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+
+- id: gtaboom-tourist-trap
+  name: "GTA BOOM, GTA 6 Tourist Trap walkthrough"
+  url: https://www.gtaboom.com/gta-6-tourist-trap-walkthrough-f032
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-lummox
+  name: "games.gg, Lummox County guide"
+  url: https://games.gg/grand-theft-auto-vi/guides/lummox-county-guide-grand-theft-auto-6-activities-rewards-secrets/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11

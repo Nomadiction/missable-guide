@@ -1,0 +1,418 @@
+id: characters-contacts
+title:
+  ru: "Персонажи и контакты"
+  en: "Characters and contacts"
+spoiler: 1
+chapter_min: 1
+group: story
+order: 10
+
+claims:
+  - id: char-protagonists
+    statement:
+      ru: "Героев двое: Джейсон Дюваль, бывший военный, который на Keys работает на местных наркоторговцев, и Люсия Каминос, которая после тюрьмы Hamlet Correctional хочет начать жизнь заново."
+      en: "There are two protagonists: Jason Duval, an ex-soldier working for local drug traffickers in the Keys, and Lucia Caminos, out of Hamlet Correctional and after a fresh start."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-characters-cast
+        note: "Бывший военный, новый старт"
+      - source: gtawiki-jason
+        note: "Бывший сержант армии США"
+      - source: gtawiki-lucia
+        note: "Сидела в Hamlet Correctional"
+
+  - id: char-voice-leads
+    statement:
+      ru: "В титрах на сайте Rockstar Джейсона озвучивает Dylan Rourke, Люсию Manni L. Perez, и в день выхода оба актёра сами написали о своём участии в игре."
+      en: "Rockstar's credits list Dylan Rourke as Jason and Manni L. Perez as Lucia, and on launch day both actors posted about their part in the game."
+    status: verified
+    confidence: high
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-vi-credits
+        note: "Main Cast, пары имён"
+      - source: vgc-actors-instagram
+        note: "Совместный пост актёров"
+      - source: redbull-characters-cast
+        note: "Таблица актёров"
+
+  - id: char-voice-main
+    statement:
+      ru: "По титрам Rockstar Брайана озвучивает Stephen Root, Кэла Bobby Moynihan, Лори Orlagh Cassidy, Буби Айка Mike Forbs, Дре'Куана Naiqui Macabroad, дуэт Real Dimez Hood Brat (Bae-Luxe) и Krissy Celess (Roxy)."
+      en: "Per Rockstar's credits, Brian is voiced by Stephen Root, Cal by Bobby Moynihan, Lori by Orlagh Cassidy, Boobie Ike by Mike Forbs, Dre'Quan by Naiqui Macabroad, and Real Dimez by Hood Brat (Bae-Luxe) and Krissy Celess (Roxy)."
+    status: verified
+    confidence: high
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-vi-credits
+        note: "Main Cast"
+      - source: redbull-characters-cast
+        note: "Те же актёры, по титрам игры"
+      - source: vgc-full-cast
+        note: "Пересказ титров Rockstar"
+
+  - id: char-voice-contacts
+    statement:
+      ru: "По титрам Rockstar Рауля озвучивает Manny Perez, Кентона Machel Montano, Мозеса Aaron Morton, Джои Michael S. King, Тайрона Taylor Novak, Ясмани Hiram Delgado, Рэнди Serge Didenko."
+      en: "Per Rockstar's credits, Raul is voiced by Manny Perez, Kenton by Machel Montano, Moses by Aaron Morton, Joey by Michael S. King, Tyrone by Taylor Novak, Yasmani by Hiram Delgado and Randy by Serge Didenko."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-14
+    sources:
+      - source: rockstar-vi-credits
+        note: "Пары имён в титрах"
+      - source: vgc-full-cast
+        note: "Пересказ тех же титров"
+
+  - id: char-brian
+    statement:
+      ru: "Брайан Хедер, пожилой контрабандист с пристанью в Key Lento, сдаёт Джейсону дом за помощь в делах; знакомство в первой миссии Джейсона Gone Fishing, на причале после посадки гидроплана."
+      en: "Brian Heder, an ageing smuggler with a marina in Key Lento, gives Jason a house in exchange for work; they meet in Jason's first mission, Gone Fishing, on the dock after the seaplane lands."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-brian-char
+        note: "Причал после гидроплана, Gone Fishing"
+      - source: redbull-characters-cast
+        note: "Контрабандист с пристанью, дом даром"
+      - source: gtawiki-brian
+        note: "Пристань в Key Lento"
+
+  - id: char-lori
+    statement:
+      ru: "Лори Хедер, третья жена Брайана, живёт в Key Lento, и Люсия знакомится с ней в баре Rusty Anchor в миссии Coming Home."
+      en: "Lori Heder, Brian's third wife, lives in Key Lento, and Lucia meets her at the Rusty Anchor in Coming Home."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-characters-cast
+        note: "Третья жена Брайана"
+      - source: gtawiki-lori
+        note: "Key Lento, Coming Home"
+
+  - id: char-cal
+    statement:
+      ru: "Кэл Хэмптон, лучший друг Джейсона, любит рыбалку и теории заговора и подслушивает переговоры береговой охраны; первый раз он на лодке с Джейсоном в Gone Fishing."
+      en: "Cal Hampton, Jason's best friend, loves fishing and conspiracy theories and eavesdrops on the Coast Guard; he is first on the boat with Jason in Gone Fishing."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-cal-char
+        note: "Лучший друг, Gone Fishing на лодке"
+      - source: redbull-characters-cast
+        note: "Конспиролог, друг Джейсона"
+      - source: gtawiki-cal
+        note: "Слушает береговую охрану"
+
+  - id: char-donnie
+    statement:
+      ru: "Донни Картер, пилот Брайана, возит наркотики на гидроплане и попадает в контакты Джейсона в Gone Fishing."
+      en: "Donnie Carter, Brian's pilot, flies drugs in a seaplane and joins Jason's contacts in Gone Fishing."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-all-contacts
+        note: "Гидроплан, контакт с Gone Fishing"
+      - source: keengamer-phone-contacts
+        note: "Пилот Брайана, глава 1"
+
+  - id: char-joey
+    statement:
+      ru: "Механик Джои из Coastal Auto Care в Key Lento появляется в главе 1 в миссии Just a Scratch и после неё остаётся в контактах."
+      en: "The mechanic Joey of Coastal Auto Care in Key Lento appears in the Chapter 1 mission Just a Scratch and stays in your contacts afterwards."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-joey-char
+        note: "Just a Scratch, потом контакт"
+      - source: keengamer-phone-contacts
+        note: "Глава 1, после Just a Scratch"
+
+  - id: char-kat-mattia
+    statement:
+      ru: "Кэт (Катерина Росселли) сидела вместе с Люсией в Hamlet Correctional, Маттиа её парень; оба попадают в контакты в главе 1, в миссии Day Release."
+      en: "Kat (Katerina Rosselli) served time with Lucia at Hamlet Correctional and Mattia is her boyfriend; both join your contacts in the Chapter 1 mission Day Release."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-phone-contacts
+        note: "Сокамерница, контакт с Day Release"
+      - source: gtawiki-kat
+        note: "Сидели вместе, девушка Маттиа"
+
+  - id: char-boobie
+    statement:
+      ru: "Буби Айк держит в Vice City стрип-клуб Jack of Hearts, недвижимость и вместе с Дре'Куаном лейбл Only Raw Records; в контактах он с миссии Boobie Time в главе 3."
+      en: "Boobie Ike runs the Jack of Hearts strip club, a property business and, with Dre'Quan, the Only Raw Records label in Vice City; he joins your contacts in the Chapter 3 mission Boobie Time."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-boobie
+        note: "Клуб, недвижимость, лейбл"
+      - source: redbull-characters-cast
+        note: "Делец, деньги с улицы"
+      - source: keengamer-phone-contacts
+        note: "Глава 3, Boobie Time"
+
+  - id: char-drequan
+    statement:
+      ru: "Дре'Куан Прист, школьный друг Джейсона, держит студию в клубе Jack of Hearts и продюсирует дуэт Real Dimez; звонит он ещё в главе 2, а лично появляется в Welcome to Vice City в главе 3."
+      en: "Dre'Quan Priest, Jason's high school friend, runs a studio in the Jack of Hearts club and produces the duo Real Dimez; he calls in Chapter 2 and first appears in person in Welcome to Vice City in Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-drequan-char
+        note: "Школьный друг, студия, Welcome to Vice City"
+      - source: redbull-characters-cast
+        note: "Работает с Буби в Jack of Hearts"
+      - source: keengamer-phone-contacts
+        note: "Продюсер, главы 2 и 3"
+
+  - id: char-dimez
+    statement:
+      ru: "Real Dimez это рэп-дуэт Bae-Luxe и Roxy под началом Дре'Куана; первый раз их застают за записью трека в Dealer's Choice в главе 3."
+      en: "Real Dimez is the rap duo of Bae-Luxe and Roxy, managed by Dre'Quan; you first find them recording in Dealer's Choice in Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-dimez-char
+        note: "Дуэт, Dealer's Choice"
+      - source: redbull-characters-cast
+        note: "Рэп-дуэт"
+      - source: keengamer-phone-contacts
+        note: "Половина Real Dimez, глава 3"
+
+  - id: char-raul
+    statement:
+      ru: "Рауль Баутиста, опытный грабитель банков, собирает команды под налёты и ведёт героев к большому ограблению главы 3; сначала Люсия слышит его по телефону, а работать с ним начинает в First Impressions."
+      en: "Raul Bautista, a veteran bank robber, puts crews together for jobs and leads the pair to the big Chapter 3 heist; Lucia first hears him on the phone, then starts working with him in First Impressions."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-raul-char
+        note: "Команда налётчиков, First Impressions"
+      - source: redbull-characters-cast
+        note: "Опытный грабитель банков"
+
+  - id: char-valentina
+    statement:
+      ru: "Валентина ведёт деньги команды Рауля и забирает меченые купюры после банков; впервые стучится в квартиру героев в главе 3."
+      en: "Valentina handles the money for Raul's crew and collects the marked bills from the bank jobs; she first knocks on the pair's apartment door in Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-valentina-char
+        note: "Банкир команды, глава 3"
+      - source: gtawiki-valentina
+        note: "Отмывает деньги Рауля, квартира"
+
+  - id: char-andres
+    statement:
+      ru: "Андрес де Леон, глава испаноязычной сети Megamundo, нанимает героев в охрану; знакомство в главе 4 в миссии Party Hard."
+      en: "Andrés de León, head of the Spanish-language network Megamundo, hires the pair as security; you meet him in the Chapter 4 mission Party Hard."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-andres-char
+        note: "Megamundo, Party Hard"
+      - source: keengamer-phone-contacts
+        note: "Клиент охраны, Party Hard"
+      - source: redbull-characters-cast
+        note: "VIP-клиент, Megamundo"
+
+  - id: char-giorgio
+    statement:
+      ru: "Джорджо Галло, итальянский босс с судоходной компанией Bilgeco и начальник Маттиа, появляется в миссии Starting From Zero."
+      en: "Giorgio Gallo, an Italian boss who owns the Bilgeco shipping firm and Mattia's employer, appears in the mission Starting From Zero."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-giorgio
+        note: "Bilgeco, начальник Маттиа"
+      - source: keengamer-phone-contacts
+        note: "Начальник Маттиа, Starting From Zero"
+
+  - id: char-nate
+    statement:
+      ru: "Культурист Нейт Бозер из команды Корделла знакомится с Люсией в главе 4 в спортзале и попадает в её контакты."
+      en: "Bodybuilder Nate Bozer of Kordell's crew meets Lucia at a gym in Chapter 4 and joins her contacts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-nate-char
+        note: "Ajax Gym, Heavy Lifting"
+      - source: keengamer-phone-contacts
+        note: "Контакт Люсии, глава 4"
+
+  - id: char-nico-pickup
+    statement:
+      ru: "После ювелирных заданий Ясмани в главе 3 пишет Нико с контакта Vape & Smoke Shop: он забирает краденое из гаражей, но берёт комиссию, так что выходит меньше, чем сдать скупщику самому."
+      en: "After Yasmani's jewellery jobs in Chapter 3, Nico texts from the Vape & Smoke Shop contact: he collects stolen goods from your garages for a fee, so you get less than selling to a fence yourself."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-nico-char
+        note: "Забирает из гаражей, меньше денег"
+      - source: keengamer-phone-contacts
+        note: "Забор из гаража, комиссия"
+
+  - id: char-lorena-money
+    statement:
+      ru: "Тётя Люсии Лорена растит её сына Томаса, и в главе 3 через BuckMe ей можно отправлять деньги в необязательных заданиях."
+      en: "Lucia's aunt Lorena is raising Lucia's son Tomás, and in Chapter 3 optional tasks let you send her money through BuckMe."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-lorena-char
+        note: "Тётя, сын, переводы"
+      - source: keengamer-phone-contacts
+        note: "Перевод через BuckMe, глава 3"
+
+  - id: char-lorena-transfers
+    statement:
+      ru: "Переводов Лорене два, Send Money to Lorena и Send More Money to Lorena, второй на $5 000: после первого она присылает фото Томми, после второго просит больше не слать, так как банк заинтересовался, откуда деньги."
+      en: "There are two transfers to Lorena, Send Money to Lorena and Send More Money to Lorena, the second for $5,000: after the first she sends photos of Tommy, after the second she asks you to stop, as her bank asked where the money came from."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: powerpyx-lorena-char
+        note: "Два перевода по $5000"
+      - source: gtaboom-lorena-money
+        note: "Второй перевод $5000, звонок про банк"
+
+  - id: char-progress-contacts
+    statement:
+      ru: "В карточке Progress > Contacts 10 человек: Bret Vogel, Brian Heder, Donnie Carter, Dunk Porter, Kenton Rees, Moses Watkins, Pete Wozniak, Randy Kozlov, Tyrone Russo, Yasmani Cabrera; запись открывается только после встречи с человеком, одного номера в телефоне мало."
+      en: "The Progress > Contacts card has 10 people: Bret Vogel, Brian Heder, Donnie Carter, Dunk Porter, Kenton Rees, Moses Watkins, Pete Wozniak, Randy Kozlov, Tyrone Russo, Yasmani Cabrera; an entry opens only after you meet the person, a phone number alone is not enough."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-all-contacts
+        note: "10 записей, скрыты до встречи"
+      - source: theclick-progress-contacts
+        note: "Те же 10, номера мало"
+
+  - id: char-progress-not-100
+    statement:
+      ru: "Встретить всех десятерых из Progress > Contacts отдельно для 100% не требуется: в зачёт идут их задания, например колоды Брета и наборы Кентона."
+      en: "Meeting all ten Progress > Contacts people is not a separate 100% goal: what counts is their jobs, such as Bret's decks and Kenton's sets."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: theclick-progress-contacts
+        note: "Не отдельная цель 100%"
+      - source: powerpyx-all-contacts
+        note: "Брайан для 100% не нужен"
+
+  - id: char-contact-card
+    statement:
+      ru: "В карточке контакта в телефоне есть кнопка Call, а у некоторых контактов ещё Open WhatUp."
+      en: "A contact card on the phone has a Call button, and some contacts also have Open WhatUp."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-14
+    sources:
+      - source: meowdb-phone
+        note: "Кнопки карточки контакта"
+      - source: keengamer-phone-contacts
+        note: "Call, Open WhatUp у контактов с адресом или просьбой"
+

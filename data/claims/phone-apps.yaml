@@ -1,0 +1,596 @@
+id: phone-apps
+title:
+  ru: "Телефон и приложения"
+  en: "Phone and apps"
+spoiler: 1
+chapter_min: 1
+group: systems
+order: 70
+
+claims:
+  - id: phone-apps-list
+    statement:
+      ru: "В телефоне около 14 приложений: WhatUp, контакты, камера, галерея, Snapmatic, WAiNK, Fitness, новости, погода, настройки, BuckMe, RydeMe, Scooter Bros и Vice City Real Estate."
+      en: "The phone has about 14 apps: WhatUp, Contacts, Camera, Gallery, Snapmatic, WAiNK, Fitness, News, Weather, Settings, BuckMe, RydeMe, Scooter Bros and Vice City Real Estate."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-phone-apps
+        note: "Таблица из 14"
+      - source: gamesgg-phone-apps
+        note: "15 с On Demand"
+      - source: meowdb-phone
+        note: "Часть списка"
+
+  - id: phone-no-browser
+    statement:
+      ru: "Браузера и набора номера в телефоне нет: звонят только по контактам."
+      en: "The phone has no web browser and no dial pad: calls go only through contacts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gfinity-phone
+        note: "Без браузера"
+      - source: meowdb-phone
+        note: "Без набора номера"
+
+  - id: phone-reminders
+    statement:
+      ru: "Пропущенные сообщения, звонки, новости и посты собираются в разделе Reminders."
+      en: "Missed messages, calls, news and posts gather under Reminders."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-phone
+        note: "Reminders"
+      - source: meowdb-phone
+        note: "То же"
+      - source: gamesgg-phone-apps
+        note: "То же"
+
+  - id: phone-news-crimes
+    statement:
+      ru: "Приложение News пишет о преступлениях, в которых участвовал игрок."
+      en: "The News app reports crimes the player took part in."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-phone-apps
+        note: "Новости по действиям игрока"
+      - source: gamesgg-phone-apps
+        note: "Издания и криминальная хроника"
+
+  - id: phone-plugins
+    statement:
+      ru: "В настройках телефона есть обои, рингтоны и плагины, например cop_scanner и key_cloner: они приходят по сюжету."
+      en: "Phone settings hold wallpapers, ringtones and plugins such as cop_scanner and key_cloner, which arrive through the story."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: meowdb-phone
+        note: "Версии плагинов"
+      - source: beebom-phone-apps
+        note: "Плагины"
+      - source: gamesgg-phone-apps
+        note: "То же"
+
+  - id: whatup-backstory
+    statement:
+      ru: "В старых переписках WhatUp спрятана предыстория: Люсия и её инспектор, Джейсон и Брайан до начала игры."
+      en: "Old WhatUp threads hide backstory: Lucia and her parole officer, Jason and Brian before the game starts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pcgamer-texts
+        note: "Примеры переписок"
+      - source: beebom-phone-apps
+        note: "История в сообщениях"
+
+  - id: snapmatic-no-posting
+    statement:
+      ru: "Snapmatic можно только читать: Джейсон и Люсия свои фото туда не выкладывают."
+      en: "Snapmatic is read-only: Jason and Lucia cannot post their own photos."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-phone-apps
+        note: "Загружать нельзя"
+      - source: gamesgg-phone-apps
+        note: "То же"
+      - source: gfinity-phone
+        note: "То же"
+
+  - id: snapmatic-interactions
+    statement:
+      ru: "В Snapmatic можно листать ленту, открывать профили, читать комментарии и ставить лайки, лайк сохраняет пост. Подписки и свои комментарии источники не подтверждают."
+      en: "In Snapmatic you can scroll the feed, open profiles, read comments and like posts; a like saves the post. Following accounts and writing comments are not confirmed."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gfinity-phone
+        note: "Лайки, лайк может начать цепочку"
+      - source: gtawiki-snapmatic
+        note: "Комментарии, профили, лайк сохраняет пост"
+      - source: gamesgg-snapmatic
+        note: "Комментарии только читать"
+      - source: beebom-phone-apps
+        note: "Лайки"
+
+  - id: snapmatic-stash-posts
+    statement:
+      ru: "Посты во вкладке Explore с оружием, деньгами или наркотиками показывают тайники: Set Destination ставит метку, место можно ограбить, добычу продают скупщику. Новые цели появляются раз в несколько миссий, обычно их охраняют."
+      en: "Explore posts showing guns, cash or drugs reveal stashes: Set Destination marks the place, you can rob it and sell the loot to a fence. New targets appear every few missions and are usually guarded."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insidergaming-snapmatic-robberies
+        note: "Первый источник"
+      - source: gamerant-snapmatic-robberies
+        note: "Explore, Set Destination, продажа скупщику"
+
+  - id: camera-controls
+    statement:
+      ru: "В камере телефона R2 делает снимок, R3 переключает на селфи, L1 включает свет, крестовина меняет фильтры и позы."
+      en: "In the phone camera R2 takes the photo, R3 switches to selfie, L1 toggles the light, and the D-pad changes filters and poses."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-phone-photos
+        note: "Раскладка"
+      - source: meowdb-phone
+        note: "Подписи на экране"
+      - source: roonby-selfie
+        note: "R2, R3, L1, крестовина"
+
+  - id: photo-studio-open
+    statement:
+      ru: "Режим Photo Studio открывается из паузы: Options, затем квадрат."
+      en: "Photo Studio opens from the pause menu: Options, then Square."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: techradar-photo-studio
+        note: "Из паузы"
+      - source: insidergaming-photo-studio
+        note: "Options и квадрат"
+      - source: gamesgg-photo-studio
+        note: "То же"
+
+  - id: photo-studio-tools
+    statement:
+      ru: "В Photo Studio есть соотношение сторон, глубина резкости, экспозиция, фильтры и переставляемые источники света."
+      en: "Photo Studio has aspect ratio, depth of field, exposure, filters and movable lights."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: techradar-photo-studio
+        note: "Свет и экспозиция"
+      - source: gtabase-phone-photos
+        note: "Фокус и свет"
+      - source: gamesgg-photo-studio
+        note: "То же"
+
+  - id: photo-studio-save
+    statement:
+      ru: "Снимок Photo Studio сохраняется удержанием крестика и попадает в медиагалерею PS5, а не в галерею телефона."
+      en: "A Photo Studio shot is saved by holding Cross and goes to the PS5 Media Gallery, not the phone gallery."
+    status: disputed
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: insidergaming-photo-studio
+        note: "Медиагалерея PS5"
+      - source: gamesgg-photo-studio
+        note: "Не в галерее телефона"
+    variants:
+      - statement:
+          ru: "Снимки Photo Studio видны в галерее телефона, а в медиагалерею PS5 идут только системные скриншоты."
+          en: "Photo Studio shots show in the phone gallery; only system screenshots go to the PS5 Media Gallery."
+        sources:
+          - source: sportskeeda-photo-mode
+            note: "Галерея телефона"
+
+  - id: no-map-teleport
+    statement:
+      ru: "Телепорта по клику на карте нет: быстрое перемещение это оплаченный пропуск поездки на такси, RydeMe или транспорте."
+      en: "There is no click-the-map teleport: fast travel means paying to skip a taxi, RydeMe or transit ride."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dotesports-fast-travel
+        note: "Пропуск поездки"
+      - source: engadget-fast-travel
+        note: "То же"
+      - source: gtabase-fast-travel
+        note: "То же"
+
+  - id: paradise-taxi
+    statement:
+      ru: "Такси Paradise доступно сразу после Gone Fishing: его вызывают из контактов или ловят на улице."
+      en: "Paradise Taxi is available right after Gone Fishing: call it from Contacts or hail one on the street."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dotesports-fast-travel
+        note: "Контакты"
+      - source: engadget-fast-travel
+        note: "То же"
+      - source: playerone-fast-travel
+        note: "После Gone Fishing"
+
+  - id: taxi-cash-rydeme-bank
+    statement:
+      ru: "Такси оплачивается наличными, а RydeMe списывает деньги со счёта BuckMe."
+      en: "A taxi is paid in cash, while RydeMe charges the BuckMe account."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dotesports-fast-travel
+        note: "Наличные и счёт"
+      - source: gtabase-fast-travel
+        note: "То же"
+      - source: playerone-fast-travel
+        note: "То же"
+
+  - id: skip-flat-100
+    statement:
+      ru: "Пропуск поездки на такси или RydeMe стоит $100 сверх тарифа и не зависит от расстояния."
+      en: "Skipping a taxi or RydeMe ride costs $100 on top of the fare, whatever the distance."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dotesports-fast-travel
+        note: "Одна цена на любое расстояние"
+      - source: engadget-fast-travel
+        note: "$100"
+      - source: allthings-taxi-skip
+        note: "SKIP JOURNEY ($100)"
+      - source: playerone-fast-travel
+        note: "Сверх тарифа"
+
+  - id: ride-driver-menu
+    statement:
+      ru: "В поездке L2 открывает меню водителя: пропуск за $100, разговор или просьба поторопиться за $5."
+      en: "During a ride L2 opens the driver menu: skip for $100, talk, or hurry up for $5."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: allthings-taxi-skip
+        note: "Меню водителя"
+      - source: dotesports-fast-travel
+        note: "$5 за скорость"
+      - source: engadget-fast-travel
+        note: "$5 или $100"
+
+  - id: rydeme-unlock
+    statement:
+      ru: "RydeMe открывается миссией Buck Me в главе 1."
+      en: "RydeMe unlocks with the Chapter 1 mission Buck Me."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: dotesports-fast-travel
+        note: "Buck Me"
+      - source: engadget-fast-travel
+        note: "Buck Me в главе 1"
+      - source: beebom-phone-apps
+        note: "Вскоре после Buck Me"
+      - source: meowdb-howto
+        note: "Открывается со счётом BuckMe"
+      - source: meowdb-buckme
+        note: "Счёт открывает Buck Me"
+      - source: playerone-fast-travel
+        note: "RydeMe с Buck Me, после Gone Fishing только Paradise Taxi"
+
+  - id: rydeme-classes
+    statement:
+      ru: "После выбора точки RydeMe предлагает обычную или премиальную поездку."
+      en: "After you pick a destination RydeMe offers a Standard or a Premium ride."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: engadget-fast-travel
+        note: "Standard и Premium"
+      - source: gfinity-transit
+        note: "То же"
+
+  - id: fare-by-distance
+    statement:
+      ru: "Тариф растёт с расстоянием: RydeMe показывает цену до заказа, такси только в машине."
+      en: "The fare grows with distance: RydeMe shows it before booking, the taxi only once you are in the cab."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dotesports-fast-travel
+        note: "Обе цены"
+      - source: allthings-taxi-skip
+        note: "Подтверждение в такси"
+      - source: gtabase-fast-travel
+        note: "Дальше дороже"
+
+  - id: ride-road-only
+    statement:
+      ru: "Заказать поездку можно только туда, куда ведёт дорога: в болота и на часть островов машина не поедет."
+      en: "Rides go only where a road leads: swamps and some islands are off limits."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dotesports-fast-travel
+        note: "Отмена заказа"
+      - source: gtabase-fast-travel
+        note: "Без болот и дальних островов"
+      - source: allthings-taxi-skip
+        note: "Если доедет машина"
+
+  - id: rydeme-ban
+    statement:
+      ru: "Если напасть на водителя RydeMe или повредить его машину, приложение на время перестаёт принимать заказы."
+      en: "Attacking a RydeMe driver or damaging the car locks you out of the app for a while."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dotesports-fast-travel
+        note: "Временная блокировка"
+      - source: netzwelt-rydeme-ban
+        note: "То же"
+
+  - id: skip-moves-clock
+    statement:
+      ru: "Пропуск поездки экономит реальное время, но игровые часы идут вперёд."
+      en: "Skipping a ride saves real time, but the in-game clock moves forward."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-fast-travel
+        note: "Часы идут"
+      - source: playerone-fast-travel
+        note: "То же"
+
+  - id: transit-stops
+    statement:
+      ru: "Автобусы, поезда, трамваи и паромы ходят по своим остановкам, так что после пропуска поездки остаток пути идёшь пешком."
+      en: "Buses, trains, trams and ferries run between fixed stops, so after a skip you walk the last stretch."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: engadget-fast-travel
+        note: "Автобус и поезд"
+      - source: dotesports-fast-travel
+        note: "Выбор остановки"
+      - source: gfinity-transit
+        note: "Трамваи и паромы"
+
+  - id: bus-skip-price
+    statement:
+      ru: "Пропуск поездки на автобусе и поезде платный, бесплатно его не дают."
+      en: "Skipping a bus or train ride costs money; there is no free skip."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gfinity-transit
+        note: "$15 автобус, $30 дальний поезд"
+      - source: insidergaming-fast-travel
+        note: "Пропуск за доплату"
+      - source: engadget-fast-travel
+        note: "Дешевле такси, но не бесплатно"
+
+  - id: gtaplus-transit
+    statement:
+      ru: "GTA+ даёт премиальный RydeMe и бесплатный общественный транспорт."
+      en: "GTA+ gives premium RydeMe and free public transport."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: engadget-gtaplus
+        note: "Транспорт и RydeMe"
+      - source: dotesports-fast-travel
+        note: "То же"
+
+  - id: fitness-app-sections
+    statement:
+      ru: "В приложении Fitness разделы силы, кардио, Focus и раздел тела и питания с телосложением и балансом калорий."
+      en: "The Fitness app has Strength, Cardio, Focus and a Body & Nutrition section with body shape and calorie balance."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-stats
+        note: "Уровни, калории, окна"
+      - source: allthings-body-shape
+        note: "Карточки раздела"
+      - source: gtabase-phone
+        note: "То же"
+
+  - id: stats-four-levels
+    statement:
+      ru: "У силы, кардио и Focus по четыре уровня: сила поднимает здоровье, кардио выносливость, Focus длину замедления в бою."
+      en: "Strength, Cardio and Focus have four levels each: Strength raises health, Cardio stamina, Focus the length of combat slow motion."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-stats
+        note: "Четыре уровня"
+      - source: redbull-daily-routine
+        note: "То же"
+
+  - id: focus-no-window
+    statement:
+      ru: "Окна тренировок есть только у силы и кардио; перед потерей уровня игра предупреждает."
+      en: "Only Strength and Cardio have workout windows; the game warns you before a level drops."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-stats
+        note: "У Focus окон нет"
+      - source: redbull-daily-routine
+        note: "Сначала предупреждение"
+      - source: gtabase-phone
+        note: "Пропуски грозят уровнем"
+
+  - id: workout-white-line
+    statement:
+      ru: "Тренировка засчитывается, только когда полоса прогресса доходит до белой черты."
+      en: "A workout counts only when the progress bar reaches the white line."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-workout
+        note: "Белая черта"
+      - source: beebom-stats
+        note: "То же"
+
+  - id: fitness-couple
+    statement:
+      ru: "Уровни у Джейсона и Люсии свои, но тренировка вдвоём в одном зале засчитывается обоим."
+      en: "Jason and Lucia level separately, but training together in one gym counts for both."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-stats
+        note: "Вместе"
+      - source: redbull-daily-routine
+        note: "То же"
+
+  - id: protein-recovery
+    statement:
+      ru: "Протеин после тренировки сокращает ожидание следующего окна."
+      en: "Protein after a workout shortens the wait for the next window."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-daily-routine
+        note: "Вдвое быстрее"
+      - source: beebom-stats
+        note: "Ускоряет окно"
+      - source: gfinity-diet
+        note: "Вдвое"

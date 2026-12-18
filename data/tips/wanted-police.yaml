@@ -1,0 +1,31 @@
+- id: tip-wanted-spare-outfit
+  topic: wanted-police
+  priority: 1
+  advice:
+    ru: "Держите запасной комплект одежды в багажнике своей машины: полная смена одежды снимает иконку одежды прямо в погоне."
+    en: "Keep a spare outfit in your own car's trunk: a full change clears the clothing icon mid-chase."
+  based_on: [wanted-change-clothes]
+
+- id: tip-wanted-break-sight
+  topic: wanted-police
+  priority: 1
+  advice:
+    ru: "Уходя от полиции, сначала разорвите зрительный контакт, потом покиньте красную зону и не грешите в ней снова."
+    en: "When fleeing, break line of sight first, then leave the red zone and commit no crime inside it."
+  based_on: [wanted-escape-order]
+
+- id: tip-wanted-bank-cash
+  topic: wanted-police
+  priority: 2
+  advice:
+    ru: "Заводите наличные на счёт BuckMe до рискованных дел: при аресте и смерти наличные в кармане теряются, а счёт и тайник нет."
+    en: "Bank your cash before risky jobs: pocket cash is lost on arrest and death, the account and the stash are not."
+  based_on: [arrest-bank-protects, arrest-cash-cap]
+
+- id: tip-wanted-surrender-early
+  topic: wanted-police
+  priority: 2
+  advice:
+    ru: "Если погоня безнадёжна, сдавайтесь при низком розыске, убрав оружие: сдача профиль не портит."
+    en: "If the chase is hopeless, surrender at a low level with your weapon away: surrendering does not hurt your profile."
+  based_on: [surrender-how, surrender-profile-unchanged]

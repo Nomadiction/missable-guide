@@ -1,0 +1,2 @@
+# Exact version so every machine parses data/ the same way; bump it on purpose and rerun the checks.
+PyYAML==6.0.4

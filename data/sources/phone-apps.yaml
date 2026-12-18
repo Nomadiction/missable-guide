@@ -1,0 +1,244 @@
+# Источники темы "Телефон и приложения". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: beebom-phone-apps
+  name: "Beebom, GTA 6 Phone Apps: Every App and What They Do"
+  url: https://beebom.com/all-gta-6-phone-apps/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-phone
+  name: "NiaDB, GTA 6 Phone: Apps, Contacts and Calls"
+  url: https://meowdb.com/gta6/phone
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-phone-apps
+  name: "games.gg, GTA 6 Phone Apps Guide"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-phone-apps-every-app-and-what-they/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-snapmatic
+  name: "games.gg, Investigate the Pilot and Use Snapmatic"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-investigate-the-pilot-and-use-snapmatic/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-photo-studio
+  name: "games.gg, Where to Find Saved Photo Studio Pictures"
+  url: https://games.gg/grand-theft-auto-vi/guides/where-photo-studio-pictures-are-saved-grand-theft-auto-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-phone
+  name: "Gfinity, GTA 6: How to Use the Mobile Phone & Social Media"
+  url: https://www.gfinityesports.com/article/gta-6-how-to-use-the-mobile-phone-social-media
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-phone
+  name: "GTABase, GTA 6 Phone Guide: Every App Explained"
+  url: https://www.gtabase.com/gta-6/articles/gta-6-phone-guide-every-app-explained
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-snapmatic-robberies
+  name: "Insider Gaming, How to Perform Robberies through Snapmatic"
+  url: https://insider-gaming.com/robberies-snapmatic-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-photo-studio
+  name: "Insider Gaming, Where Do Photo Studio Pictures Get Saved"
+  url: https://insider-gaming.com/photo-studio-pictures-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: techradar-photo-studio
+  name: "TechRadar, GTA 6 players hail the game's photo mode"
+  url: https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world
+  tier: B
+  kind: editorial
+  origin: techradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-phone-photos
+  name: "GTABase, How to Take Photos With Your Phone"
+  url: https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6
+  tier: C
+  kind: guide
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pcgamer-texts
+  name: "PC Gamer, Some of GTA 6's best story details are hidden inside old text messages"
+  url: https://www.pcgamer.com/games/grand-theft-auto/some-of-gta-6s-best-story-details-are-hidden-inside-old-text-messages/
+  tier: B
+  kind: editorial
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dotesports-fast-travel
+  name: "Dot Esports, How to fast travel in GTA 6"
+  url: https://dotesports.com/gta/guides/gta-6-fast-travel
+  tier: B
+  kind: guide
+  origin: dotesports
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-fast-travel
+  name: "GTABase, How to Fast Travel in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-taxi-skip
+  name: "AllThings.How, Can You Fast Travel in GTA 6"
+  url: https://allthings.how/gta-6-fast-travel-skip-taxi-ride/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: engadget-fast-travel
+  name: "Engadget, This GTA 6 fast travel trick comes at a price"
+  url: https://www.engadget.com/2323486/gta-6-fast-travel-trick-price/
+  tier: B
+  kind: guide
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: engadget-gtaplus
+  name: "Engadget, Here's everything GTA+ gets you in GTA 6"
+  url: https://www.engadget.com/2323323/gta-plus-benefits-gta-6-is-it-worth-it/
+  tier: B
+  kind: editorial
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-transit
+  name: "Gfinity, GTA 6: Can You Fast Travel? All Transit Options Explained"
+  url: https://www.gfinityesports.com/article/gta-6-can-you-fast-travel-all-transit-options-explained
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: netzwelt-rydeme-ban
+  name: "netzwelt, RydeMe sperrt Spieler temporär aus der App aus"
+  url: https://www.netzwelt.de/news/261234-gta-6-bestraft-ruepel-ingame-fahrdienst-rydeme-sperrt-spieler-temporaer-app.html
+  tier: D
+  kind: editorial
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-workout
+  name: "GTABase, GTA 6 Workout Guide"
+  url: https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-stats
+  name: "Beebom, How to Increase Stats in GTA 6"
+  url: https://beebom.com/how-to-increase-stats-in-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-body-shape
+  name: "AllThings.How, Body Shape Guide"
+  url: https://allthings.how/gta-6-body-shape-build-muscle-lose-gain-weight/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-family-savings
+  name: "Insider Gaming, What Do Family Savings Do in GTA 6"
+  url: https://insider-gaming.com/family-savings-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-fast-travel
+  name: "Insider Gaming, Can You Fast Travel in GTA 6?"
+  url: https://insider-gaming.com/gta-6-fast-travel/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-snapmatic-robberies
+  name: "Game Rant, How to Rob Houses With Snapmatic in GTA 6"
+  url: https://gamerant.com/gta-6-snapmatic-robberies-guide/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: roonby-selfie
+  name: "Roonby, GTA 6 Selfie Guide"
+  url: https://roonby.com/2026/11/19/gta-6-selfie-guide-how-to-take-photos-use-filters-and-access-photo-studio/
+  tier: D
+  kind: guide
+  origin: roonby
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-snapmatic
+  name: "gta.wiki, Snapmatic"
+  url: https://gta.wiki/w/Snapmatic
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11

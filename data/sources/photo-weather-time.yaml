@@ -1,0 +1,127 @@
+# Источники темы "Фоторежим, погода и время суток". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gfinity-photo-mode
+  name: "Gfinity, GTA 6: How to Access & Use Photo Mode"
+  url: https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-photo-mode
+  name: "Beebom, How to Use Photo Mode in GTA 6"
+  url: https://beebom.com/gta-6-photo-mode/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: sportskeeda-photo-mode
+  name: "Sportskeeda, GTA 6 photo mode guide"
+  url: https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location
+  tier: D
+  kind: guide
+  origin: sportskeeda
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: screenrant-photo-mode
+  name: "Screen Rant, One Of GTA 6's Most Overlooked Mechanics Is Its Best"
+  url: https://screenrant.com/gta-6-photo-mode-overlooked-feature/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: thegamer-day-length
+  name: "TheGamer, What Is The Day/Night Cycle Length In GTA 6?"
+  url: https://www.thegamer.com/grand-theft-auto-6-how-long-each-day-guide/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesradar-time-of-day
+  name: "GamesRadar+, How to change the time of day in GTA 6"
+  url: https://www.gamesradar.com/games/grand-theft-auto/how-to-change-the-time-of-day-in-gta-6/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesradar-skip-time
+  name: "GamesRadar+, How to skip and pass time in GTA 6"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-skip-time-pass/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesradar-hurricane
+  name: "GamesRadar+, How to unlock Hurricanes and Freddie's Bunker in GTA 6"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-hurricane/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabase-time-guide
+  name: "GTABase, GTA 6 Time Guide"
+  url: https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-skip-time
+  name: "games.gg, Grand Theft Auto 6 How to Skip Time"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-skip-time-sleep-day-length/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-skip-time
+  name: "FinalBoss, How to Skip Time in GTA 6"
+  url: https://finalboss.io/gta-6-skip-time
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-weather
+  name: "Insider Gaming, How to Get Hurricanes, Thunderstorms & Rain in GTA 6"
+  url: https://insider-gaming.com/hurricanes-thunderstorms-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamingbible-weather-bug
+  name: "Gaming Bible, How to unlock GTA 6 hurricanes and fix the weather bug on PS5"
+  url: https://www.gamingbible.com/news/how-to-unlock-gta-6-hurricanes-and-fix-the-weather-bug-on-ps5-856373-20261126
+  tier: B
+  kind: guide
+  origin: gamingbible
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: dexerto-storm-chaser
+  name: "Dexerto, Storm chaser praises GTA 6's realistic hurricanes"
+  url: https://www.dexerto.com/gta/storm-chaser-praises-gta-6s-realistic-hurricanes-after-finally-experiencing-advanced-weather-3431680/
+  tier: B
+  kind: editorial
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-11

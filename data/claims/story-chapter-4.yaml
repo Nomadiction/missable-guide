@@ -1,0 +1,445 @@
+id: story-chapter-4
+title:
+  ru: "Глава 4: сюжетные миссии"
+  en: "Chapter 4: story missions"
+spoiler: 2
+chapter_min: 4
+group: story
+order: 80
+chapter: chapter-4
+
+claims:
+  - id: sc4-name
+    statement:
+      ru: "Глава 4 называется Vice City, Baby."
+      en: "Chapter 4 is called Vice City, Baby."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Название"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: gtabase-missions
+        note: "То же"
+      - source: fextralife-ch4
+        note: "То же"
+
+  - id: sc4-mission-list
+    statement:
+      ru: "В списке сюжета главы 4 25 миссий: Ocean Beach, Another Life, Company Cars, Lawyer Up, Party Hard, Heavy Lifting, Photo/Shoot, Making Gainz, Watch It, Cash Injections, Amateur Hour, Dirty Work, Too Much Baggage, Adventures in Babysitting, Fresh Evidence, Power Play, Child's Play, Headliners, Close Surveillance, Delivery Method, Team Building, Fully Catered, VCIA Takedown, Sunset, Starting From Zero."
+      en: "The Chapter 4 story list has 25 missions: Ocean Beach, Another Life, Company Cars, Lawyer Up, Party Hard, Heavy Lifting, Photo/Shoot, Making Gainz, Watch It, Cash Injections, Amateur Hour, Dirty Work, Too Much Baggage, Adventures in Babysitting, Fresh Evidence, Power Play, Child's Play, Headliners, Close Surveillance, Delivery Method, Team Building, Fully Catered, VCIA Takedown, Sunset, Starting From Zero."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Список"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: vgc-mission-list
+        note: "То же, часть скрыта как спойлер"
+
+  - id: sc4-heroes
+    statement:
+      ru: "За Люсию играются Another Life, Making Gainz, Cash Injections, Amateur Hour и Team Building, за Джейсона Too Much Baggage, Close Surveillance и Delivery Method, вдвоём Ocean Beach, Lawyer Up, Heavy Lifting, Photo/Shoot и Sunset."
+      en: "Another Life, Making Gainz, Cash Injections, Amateur Hour and Team Building are played as Lucia, Too Much Baggage, Close Surveillance and Delivery Method as Jason, Ocean Beach, Lawyer Up, Heavy Lifting, Photo/Shoot and Sunset as both."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Герои"
+      - source: gtabase-missions
+        note: "То же"
+
+  - id: sc4-vcia-heist
+    statement:
+      ru: "Ограбление главы 4 это VCIA Takedown."
+      en: "The Chapter 4 heist is VCIA Takedown."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Ограбление"
+      - source: gtabase-missions
+        note: "То же"
+      - source: fextralife-ch4
+        note: "То же"
+
+  - id: sc4-order
+    statement:
+      ru: "Child's Play открывается после Fresh Evidence, Power Play после Child's Play, Headliners после остальных миссий Дре'Куана. В списках порядок разный, так как несколько миссий открываются одновременно."
+      en: "Child's Play opens after Fresh Evidence, Power Play after Child's Play, and Headliners after Dre'Quan's other missions. Lists differ because several missions open at once."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-childs-play
+        note: "После Fresh Evidence"
+      - source: gamesgg-power-play
+        note: "Сначала Child's Play"
+      - source: gtaboom-power-play
+        note: "То же"
+      - source: vgc-headliners
+        note: "После остальных миссий Дре'Куана"
+      - source: fextralife-ch4
+        note: "Child's Play раньше"
+    variants:
+      - statement:
+          ru: "Power Play идёт раньше Child's Play, а Headliners сразу после Child's Play."
+          en: "Power Play comes before Child's Play, and Headliners right after Child's Play."
+        sources:
+          - source: keengamer-walkthrough
+            note: "Список"
+          - source: gamerant-mission-list
+            note: "То же"
+          - source: allthings-ch4-list
+            note: "То же"
+          - source: vgc-ch4-missions
+            note: "Список VGC"
+
+  - id: sc4-bad-driver
+    statement:
+      ru: "Необязательная миссия Bad Driver! (найти Фелипе) пропадает с началом Sunset."
+      en: "The optional mission Bad Driver! (find Felipe) disappears once Sunset starts."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamingbible-ponr
+        note: "До Sunset"
+      - source: gameriv-ponr
+        note: "То же"
+      - source: fextralife-ch4
+        note: "То же"
+      - source: gtabase-missions
+        note: "То же"
+
+  - id: sc4-patch-missions
+    statement:
+      ru: "По заметкам Rockstar, записи от 30 ноября и 8 декабря чинят Fully Catered (миссия стояла в списке дважды, игра падала при её завершении) и Power Play (не удавалось сфотографировать предметы и перевернуть доску)."
+      en: "According to Rockstar's notes, the 30 November and 8 December entries fix Fully Catered (listed twice, the game crashed on completing it) and Power Play (photos and flipping the board failed)."
+    status: verified
+    confidence: high
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Записи от 30 ноября и 8 декабря"
+
+  - id: ch4-lawyer-up-unlock
+    statement:
+      ru: "Lawyer Up открывается после Pool Day звонком Валентины, встреча идёт в офисе Lucretia Law Group, и после неё открывается Party Hard."
+      en: "Lawyer Up opens after Pool Day with Valentina's call, the meeting is at the Lucretia Law Group office, and it unlocks Party Hard."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-lawyer-up
+        note: "После Pool Day, Валентина"
+      - source: gtawiki-lawyer-up
+        note: "Открывает Party Hard"
+
+  - id: ch4-party-hard
+    statement:
+      ru: "Party Hard открывается после Lawyer Up, Валентина ждёт в частном терминале аэропорта Vice City, и после миссии открываются Photo/Shoot и побочная Bad Driver!."
+      en: "Party Hard opens after Lawyer Up, Valentina waits at the airport's private terminal, and the mission unlocks Photo/Shoot and the side mission Bad Driver!."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-party-hard
+        note: "После Lawyer Up, терминал"
+      - source: gtawiki-party-hard
+        note: "Открывает Photo/Shoot и Bad Driver!"
+
+  - id: ch4-photo-shoot-reward
+    statement:
+      ru: "Photo/Shoot даёт Dre'Quan после оплаты адвоката, и за миссию он переводит $6 000 через BuckMe."
+      en: "Dre'Quan gives Photo/Shoot after the lawyer is paid, and sends $6,000 through BuckMe for it."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-photo-shoot
+        note: "$6000"
+      - source: allthings-photo-shoot
+        note: "$6000 через BuckMe"
+
+  - id: ch4-babysitting-unlock
+    statement:
+      ru: "Adventures in Babysitting открывается после Making Gainz, её даёт Андрес, и играется она за Джейсона."
+      en: "Adventures in Babysitting opens after Making Gainz; Andrés gives it and it is played as Jason."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-babysitting
+        note: "После Making Gainz, Джейсон"
+      - source: gtawiki-babysitting
+        note: "Открыта Making Gainz, Андрес"
+
+  - id: ch4-fresh-evidence-unlock
+    statement:
+      ru: "Fresh Evidence открывается после Watch It и Adventures in Babysitting: Dre'Quan ждёт Джейсона в Jack of Hearts, а взлом идёт в особняке Данте Фреша на Starfish Island."
+      en: "Fresh Evidence opens after Watch It and Adventures in Babysitting: Dre'Quan waits for Jason at the Jack of Hearts, and the break-in is at Dante Fresh's Starfish Island mansion."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-fresh-evidence
+        note: "После двух миссий"
+      - source: gtawiki-watch-it
+        note: "Нужны обе миссии"
+      - source: vgc-fresh-evidence
+        note: "Jack of Hearts, особняк"
+
+  - id: ch4-dirty-work-unlock
+    statement:
+      ru: "Dirty Work открывается после Too Much Baggage и Cash Injections, её даёт Андреа в комнате планирования в Stockyard."
+      en: "Dirty Work opens after Too Much Baggage and Cash Injections; Andrea gives it in the Stockyard planning room."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-dirty-work
+        note: "После двух миссий, Андреа"
+      - source: gtawiki-cash-injections
+        note: "Открывает Dirty Work"
+
+  - id: ch4-cash-injections-stats
+    statement:
+      ru: "Cash Injections навсегда поднимает Люсии здоровье, выносливость и Focus."
+      en: "Cash Injections permanently raises Lucia's health, stamina and Focus."
+    status: disputed
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-cash-injections
+        note: "Постоянная прибавка трёх статов"
+    variants:
+      - statement:
+          ru: "Cash Injections постоянных прибавок не даёт: PowerPyx наград не называет, а NiaDB не относит миссию к прибавкам здоровья, выносливости и Focus."
+          en: "Cash Injections gives no permanent boosts: PowerPyx lists no reward, and NiaDB does not count it among health, stamina and Focus boosts."
+        sources:
+          - source: powerpyx-cash-injections
+            note: "Награды нет, статов нет"
+          - source: niadb-stat-boosts
+            note: "Миссии нет в списке"
+
+  - id: ch4-childs-play-reward
+    statement:
+      ru: "Child's Play открывается после Fresh Evidence, её даёт Андрес у Megamundo HQ в Downtown, и за неё платят $30 000."
+      en: "Child's Play opens after Fresh Evidence; Andrés gives it at Megamundo HQ in Downtown, and it pays $30,000."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-childs-play
+        note: "После Fresh Evidence, $30000"
+      - source: powerpyx-childs-play
+        note: "То же, Megamundo HQ"
+
+  - id: ch4-gustavo-fate
+    statement:
+      ru: "В финале Child's Play можно выстрелить в Густаво или не стрелять, но он погибает в обоих случаях, и сюжет не меняется."
+      en: "At the end of Child's Play you can shoot Gustavo or hold fire, but he dies either way and the story does not change."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-childs-play
+        note: "Андрес добивает"
+      - source: powerpyx-childs-play
+        note: "Исход фиксирован"
+
+  - id: ch4-power-play-reward
+    statement:
+      ru: "Power Play открывается после Child's Play: пару зовут помочь команде Корделла в Salton, и за миссию платят $40 000."
+      en: "Power Play opens after Child's Play: the pair is asked to help Kordell's crew in Salton, and the mission pays $40,000."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-power-play
+        note: "После Child's Play, $40000"
+      - source: powerpyx-power-play
+        note: "То же, Salton"
+
+  - id: ch4-close-surveillance
+    statement:
+      ru: "Close Surveillance открывается после Power Play: Карим ждёт Джейсона у фургона на крыше парковки в Ocean Beach, и если вернуть дрон в фургон, профиль получает бонус Professional."
+      en: "Close Surveillance opens after Power Play: Karim waits for Jason by his van on an Ocean Beach parking garage roof, and returning the drone to the van earns a Professional bonus."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-close-surveillance
+        note: "После Power Play, Карим"
+      - source: powerpyx-close-surveillance
+        note: "Бонус за дрон"
+      - source: gtaboom-close-surveillance
+        note: "Бонус Professional"
+
+  - id: ch4-team-building
+    statement:
+      ru: "Team Building открывается после Close Surveillance и Delivery Method, и в разговоре с Раулем Люсия выбивает паре 30% доли в ограблении аэропорта."
+      en: "Team Building opens after Close Surveillance and Delivery Method, and in a talk with Raul Lucia secures a 30% share of the airport heist for the pair."
+    status: disputed
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-team-building
+        note: "После двух подготовок, 30%"
+    variants:
+      - statement:
+          ru: "Team Building открывается после Power Play, а в баре Корделл встречается с Раулем, разговор кончается угрозой, и о доле ничего не сказано."
+          en: "Team Building opens after Power Play, and in the bar Kordell meets Raul, the talk ends with a threat, and no share is mentioned."
+        sources:
+          - source: powerpyx-team-building
+            note: "После Power Play, без доли"
+          - source: gtawiki-team-building
+            note: "Сцена Корделла"
+
+  - id: ch4-headliners-vip
+    statement:
+      ru: "В Headliners Джейсон рассаживает гостей за три VIP-стола: предложение гостя платится сразу, подписчики дают доход за вечер, а если для Sexyy Red освободить стол разработчиков игр, их $50 000 остаются у героев."
+      en: "In Headliners Jason seats guests at three VIP tables: a guest's offer pays at once, followers add income during the night, and freeing the game developers' table for Sexyy Red keeps their $50,000."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-headliners
+        note: "Оффер сразу, $50000"
+      - source: gtaboom-headliners
+        note: "$50000 у разработчиков"
+
+  - id: ch4-headliners-brass-knuckles
+    statement:
+      ru: "После драки с телохранителем в Headliners Джейсон забирает кастет, и он остаётся доступен вне миссии."
+      en: "After the bodyguard fight in Headliners Jason takes brass knuckles, which stay available outside the mission."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-headliners
+        note: "Кастет навсегда"
+      - source: gtaboom-headliners
+        note: "Ушёл с кастетом"
+
+  - id: ch4-vcia-unlock-headliners
+    statement:
+      ru: "VCIA Takedown открывается только после всех подготовок и Headliners."
+      en: "VCIA Takedown opens only after all preps and Headliners."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtaboom-vcia-takedown
+        note: "Подготовки и Headliners"
+      - source: gtawiki-team-building
+        note: "VCIA после Headliners"
+      - source: powerpyx-vcia-takedown
+        note: "Все подготовки и Headliners"
+
+  - id: ch4-vcia-rooftop-timer
+    statement:
+      ru: "В VCIA Takedown у Джейсона на крыше аэропорта пять минут, чтобы добраться до сетевого терминала, и это единственный таймер в миссии."
+      en: "In VCIA Takedown Jason has five minutes on the airport roof to reach the network terminal, the mission's only timer."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-vcia-takedown
+        note: "Пять минут на терминал"
+      - source: gtaboom-vcia-takedown
+        note: "Таймер на крыше"
+
+  - id: ch4-sunset-raul
+    statement:
+      ru: "В Sunset замученный Рауль просит его добить: можно выстрелить или отказаться, тогда стреляет напарник, так что Рауль погибает при любом выборе."
+      en: "In Sunset the tortured Raul asks to be put out of his misery: you can shoot or refuse, and then the partner fires, so Raul dies whatever you choose."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-raul-fate
+        note: "Отказ, стреляет Люсия"
+      - source: gtawiki-sunset
+        note: "Стреляет другой герой"
+      - source: vgc-sunset
+        note: "Последствий нет"

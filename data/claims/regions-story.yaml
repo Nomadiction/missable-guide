@@ -1,0 +1,235 @@
+id: regions-story
+title:
+  ru: "Где идёт сюжет"
+  en: "Where the story takes place"
+spoiler: 1
+chapter_min: 0
+group: world
+order: 40
+
+claims:
+  - id: story-ch1-keys
+    statement:
+      ru: "Глава 1 идёт на островах Keys, в основном вокруг дома Джейсона в Key Lento."
+      en: "Chapter 1 is set in the Keys, mostly around Jason's home in Key Lento."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-mission-list
+        note: "Глава 1 в Keys"
+      - source: beebom-locations
+        note: "Начало у Key Lento"
+      - source: svg-map-guide
+        note: "Игра начинается в Keys"
+
+  - id: story-ch2-port-gellhorn
+    statement:
+      ru: "В главе 2 сюжет переезжает в Port Gellhorn."
+      en: "In Chapter 2 the story moves to Port Gellhorn."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-mission-list
+        note: "Глава 2 в Port Gellhorn"
+      - source: redbull-mission-list
+        note: "Люсия приезжает в Port Gellhorn"
+      - source: vgc-welcome-to-vice-city
+        note: "Пара уезжает из Port Gellhorn перед главой 3"
+
+  - id: story-ch3-vice-city
+    statement:
+      ru: "Глава 3 начинается миссией Welcome to Vice City: герои переезжают в Vice City."
+      en: "Chapter 3 opens with the mission Welcome to Vice City, when the pair move to Vice City."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-mission-list
+        note: "Глава 3 в Vice City"
+      - source: vgc-welcome-to-vice-city
+        note: "Первая миссия главы 3"
+      - source: comicbook-mission-count
+        note: "Название главы 3"
+      - source: redbull-mission-list
+        note: "Переезд в главе 3"
+
+  - id: story-grassrivers-tourist-trap
+    statement:
+      ru: "Tourist Trap (конец главы 1) начинается в Key Lento и ведёт к Grassrivers Visitor Center."
+      en: "Tourist Trap (end of Chapter 1) starts in Key Lento and leads to the Grassrivers Visitor Center."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-tourist-trap
+        note: "Tourist Trap у Visitor Center"
+      - source: beebom-tourist-trap
+        note: "Начало в Key Lento"
+      - source: gtaboom-tourist-trap
+        note: "Grassrivers Visitor Center"
+
+  - id: story-ch4-leonard
+    statement:
+      ru: "Часть главы 4 проходит в округе Leonard, у Waning Sands."
+      en: "Part of Chapter 4 takes place in Leonard County, around Waning Sands."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-locations
+        note: "Глава 4 частично в Leonard"
+      - source: beebom-ch4-missables
+        note: "Задание у аэродрома в Leonard"
+      - source: gamesgg-ch4-walkthrough
+        note: "Задания Пита в Waning Sands"
+
+  - id: story-lummox-not-visited
+    statement:
+      ru: "Основной сюжет не заходит в округ Lummox, туда ведут только побочные занятия."
+      en: "The main story never goes to Lummox County, only side activities take you there."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: svg-map-guide
+        note: "Только побочные занятия в Lummox"
+      - source: gamesgg-lummox
+        note: "Сюжет туда не ведёт"
+
+  - id: story-bayside-apartment
+    statement:
+      ru: "В Welcome to Vice City герои получают убежище, квартиру 201 в Bayside Apartments."
+      en: "Welcome to Vice City gives the pair Apartment 201 at Bayside Apartments as their safehouse."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-welcome-to-vice-city
+        note: "Квартира в первой миссии главы 3"
+      - source: redbull-garages
+        note: "Квартира 201 в Bayside"
+      - source: beebom-safehouses
+        note: "Глава 3, север Vice City"
+
+  - id: story-jack-of-hearts
+    statement:
+      ru: "Клуб Jack of Hearts стоит в Crosstown, в северной части."
+      en: "The Jack of Hearts club is in Crosstown, on its north side."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtaboom-welcome-vc
+        note: "Клуб в Crosstown"
+      - source: keengamer-litter-labs
+        note: "Лаборатория юго-восточнее клуба"
+      - source: outputlag-map
+        note: "Север Crosstown"
+
+  - id: story-y-hotel-district
+    statement:
+      ru: "Y Hotel, убежище главы 4 (номер 701), стоит в Washington Beach."
+      en: "The Y Hotel, the Chapter 4 safehouse (Room 701), is in Washington Beach."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-safehouses
+        note: "Washington Beach"
+      - source: vgc-company-cars
+        note: "Лобби Y Hotel в Washington Beach"
+      - source: gtawiki-ocean-beach-mission
+        note: "Миссия Ocean Beach идёт в Y Hotel в Washington Beach, номер 701"
+    variants:
+      - statement:
+          ru: "Y Hotel стоит в Ocean Beach."
+          en: "The Y Hotel is in Ocean Beach."
+        sources:
+          - source: redbull-garages
+            note: "Ocean Beach"
+          - source: allthings-y-hotel
+            note: "То же"
+
+  - id: story-ch1-house-burns
+    statement:
+      ru: "В конце главы 1 дом Джейсона в Key Lento сгорает."
+      en: "At the end of Chapter 1 Jason's house in Key Lento burns down."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: insidergaming-jasons-house
+        note: "Дом сгорает в конце главы 1"
+      - source: beebom-safehouses
+        note: "Убежище уничтожено в конце главы 1"
+
+  - id: story-ch3-bank-tequesta
+    statement:
+      ru: "Банк Sinfrontera National Bank, который грабят в The Cartel Heist в конце главы 3, стоит в Tequesta."
+      en: "Sinfrontera National Bank, robbed in The Cartel Heist at the end of Chapter 3, is in Tequesta."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: vgc-sinfrontera
+        note: "Банк в Tequesta"
+      - source: gtawiki-sinfrontera-bank
+        note: "Tequesta, ограбление в The Cartel Heist"
+
+  - id: story-ch4-airport-missions
+    statement:
+      ru: "Миссии главы 4 Too Much Baggage и VCIA Takedown проходят в аэропорту Vice City (VCIA)."
+      en: "The Chapter 4 missions Too Much Baggage and VCIA Takedown take place at the Vice City airport (VCIA)."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-missions-list
+        note: "Обе в аэропорту"
+      - source: keengamer-walkthrough
+        note: "Обе в VCIA"

@@ -1,0 +1,226 @@
+# Источники темы "Отношения и напарник". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: vgc-relationship
+  name: "VGC, GTA 6 Jason & Lucia Relationship Levels explained"
+  url: https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-relationship-max
+  name: "Insider Gaming, How to Get Jason & Lucia's Relationship to Max Level"
+  url: https://insider-gaming.com/jason-lucia-relationship-max-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pcgamer-endings
+  name: "PC Gamer, Every GTA 6 ending and how to get them"
+  url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/
+  tier: B
+  kind: guide
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-romance
+  name: "GamesRadar+, GTA 6 romance guide"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-relationship
+  name: "GTABase, GTA 6 Relationship Guide"
+  url: https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-relationship
+  name: "gta.wiki, Relationship Status"
+  url: https://gta.wiki/w/Relationship_Status
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-SA
+  accessed_at: 2026-12-10
+
+- id: meowdb-relationship
+  name: "NiaDB, Jason and Lucia's Relationship in GTA 6"
+  url: https://meowdb.com/gta6/relationship
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-switch-characters
+  name: "GamesRadar+, How to change between Jason and Lucia"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-weapon-ownership
+  name: "GamesRadar+, How weapon ownership works in GTA 6"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thegamer-unlock-switching
+  name: "TheGamer, How To Unlock Character Switching In GTA 6"
+  url: https://www.thegamer.com/gta-6-character-swapping-jason-lucia-switch-how-to-unlock-story-progression/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-unlock-lucia
+  name: "Game Rant, How to Unlock Lucia in GTA 6"
+  url: https://gamerant.com/gta-6-play-as-lucia-switch-characters/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-pawn-partner
+  name: "Game Rant, How to Rob a Pawn Shop With Your Partner"
+  url: https://gamerant.com/gta-6-how-to-rob-a-pawn-shop-with-your-partner/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-switching
+  name: "Beebom, How to Switch Between Jason and Lucia"
+  url: https://beebom.com/gta-6-dual-protagonists-switching-system-guide/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-abilities
+  name: "Red Bull, Jason and Lucia's unique abilities explained"
+  url: https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork
+  tier: B
+  kind: guide
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-money-inventory
+  name: "Gfinity, How Do Shared Money, Bank Accounts & Inventories Work"
+  url: https://www.gfinityesports.com/article/gta-6-how-do-shared-money-bank-accounts-inventories-work
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-play-as-lucia
+  name: "GTABase, How to Play as Lucia in GTA 6"
+  url: https://www.gtabase.com/gta-6/articles/how-to-play-as-lucia-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-money
+  name: "games.gg, GTA 6 Money System Explained"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-system-explained/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-partner-menu
+  name: "AllThings.How, GTA 6 Partner Menu"
+  url: https://allthings.how/gta-6-partner-menu/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-swamped-brian
+  name: "Game Rant, GTA 6: Should You Tell Lucia About Brian's Retirement? (Swamped)"
+  url: https://gamerant.com/gta-6-brian-retirement-tell-lucia-choice-swamped/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-day-release
+  name: "Game Rant, Should You Shake Hands with Mattia in GTA 6? (Day Release)"
+  url: https://gamerant.com/gta-6-shake-hands-mattia-day-release-choices-grand-theft-auto-6/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: playerone-romance
+  name: "Player.One, GTA 6 Romance Guide: How to Boost Your Love Game With Lucia"
+  url: https://www.player.one/gta-6-romance-guide-how-boost-your-love-game-lucia-164597
+  tier: B
+  kind: guide
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: spawningpoint-criminal-profile
+  name: "Spawning Point, GTA 6 criminal profile, focus and relationship guide"
+  url: https://spawningpoint.com/article/gta-6-criminal-profile-focus-relationship-system-guide-2026
+  tier: D
+  kind: guide
+  origin: spawningpoint
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamingdeputy-irredeemable
+  name: "GamingDeputy, GTA 6: devenir irrecuperable"
+  url: https://www.gamingdeputy.com/france/gta-6-devenir-irrecuperable-consequences/
+  tier: D
+  kind: guide
+  origin: gamingdeputy
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboss-criminal-profile
+  name: "GTABoss, GTA 6 Criminal Profile guide"
+  url: https://www.gtaboss.gg/gta-6/guides/gta-6-criminal-profile
+  tier: D
+  kind: guide
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-lucia
+  name: "games.gg, When can you play as Lucia in GTA 6"
+  url: https://games.gg/grand-theft-auto-vi/guides/when-can-you-play-as-lucia-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11

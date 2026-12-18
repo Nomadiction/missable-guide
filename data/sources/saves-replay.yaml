@@ -1,0 +1,145 @@
+# Источники темы "Сохранения, провал и повтор миссий". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: kotaku-autosave
+  name: "Kotaku, Be Careful With Auto-Saving In GTA 6"
+  url: https://kotaku.com/be-careful-with-auto-saving-in-gta-6-it-doesnt-happen-as-often-as-you-think-2000758487
+  tier: B
+  kind: editorial
+  origin: kotaku
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: engadget-autosave
+  name: "Engadget, Why you shouldn't depend on GTA 6 to auto-save"
+  url: https://engadget.com/2323929/why-you-shouldnt-rely-on-gta-6-auto-save
+  tier: B
+  kind: guide
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: giga-save
+  name: "GIGA, GTA 6 speichern: So sichert ihr euren Spielstand"
+  url: https://www.giga.de/games/gta-6-speichern-so-sichert-ihr-euren-spielstand-und-warum-der-autosave-riskant-ist--01M7T3PNN14EX5ASCBY3K02JQM
+  tier: D
+  kind: guide
+  origin: giga
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: ibtimes-save
+  name: "IBTimes AU, How to Save in GTA 6: 15 Manual Slots, Autosave Rules"
+  url: https://www.ibtimes.com.au/gta-6-how-save-game-manual-autosave-1878933
+  tier: D
+  kind: guide
+  origin: ibtimes
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-autosave-patch
+  name: "VGC, Grand Theft Auto 6 has received a new update which fixes autosaving"
+  url: https://www.videogameschronicle.com/news/grand-theft-auto-6-has-received-a-new-patch-which-fixes-autosaving
+  tier: B
+  kind: editorial
+  origin: rockstar-patch-notes
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-how-to-save
+  name: "PowerPyx, GTA 6 How to Save"
+  url: https://www.powerpyx.com/?p=370484
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-replay
+  name: "PowerPyx, GTA 6 Is There Mission Replay"
+  url: https://powerpyx.com/gta-6-is-there-mission-replay
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-restart-mission
+  name: "Beebom, How to Cancel or Restart a Mission in GTA 6"
+  url: https://beebom.com/gta-6-cancel-or-restart-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-checkpoint
+  name: "AllThings.How, GTA 6: How to Retry or Skip a Checkpoint After Failing a Mission"
+  url: https://allthings.how/gta-6-how-to-retry-or-skip-a-checkpoint-after-failing-a-mission/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamepro-spawn-points
+  name: "GamePro.de, GTA 6 geht mir bei jedem Spielstart auf die Nerven"
+  url: https://www.gamepro.de/artikel/gta-6-spawnpunkte-nervig-meinung,3464346.html
+  tier: B
+  kind: editorial
+  origin: gamepro
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: engadget-replay
+  name: "Engadget, You won't find this fan favorite feature in GTA 6"
+  url: https://www.engadget.com/2321965/you-wont-find-this-fan-favorite-feature-in-gta-6/
+  tier: B
+  kind: editorial
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-ngplus
+  name: "games.gg, Grand Theft Auto 6 New Game Plus and after the story"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-game-plus-after-story/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: timesaver-after-story
+  name: "Timesaver.gg, GTA 6 What to Do After Beating the Game"
+  url: https://timesaver.gg/blog/gta-6-what-to-do-after-beating
+  tier: D
+  kind: guide
+  origin: timesaver
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: kotaku-replay-reason
+  name: "Kotaku, GTA 6 Ditched Mission Replay Because It Felt At Odds With The Story (письмо Скотта Бутчарда из Rockstar)"
+  url: https://kotaku.com/gta-6-ditched-mission-replay-because-it-felt-at-odds-with-the-story-2001000335
+  tier: A
+  kind: statement
+  origin: kotaku
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: levelup-replay-reason
+  name: "LevelUp, Rockstar explains why it removed mission replay"
+  url: https://www.levelup.com/en/news/rockstar-games-justifies-one-of-gta-6s-most-controversial-decisions-and-explains-why-it-removed-a-feature-fans-loved/
+  tier: D
+  kind: editorial
+  origin: kotaku
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insider-simplified-minigames
+  name: "Insider Gaming, Secret GTA 6 setting makes the game much easier"
+  url: https://insider-gaming.com/secret-gta-6-setting-make-game-much-easier-simplified/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11

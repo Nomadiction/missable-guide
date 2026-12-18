@@ -1,0 +1,513 @@
+id: chapter-1-missables
+title:
+  ru: "Глава 1: что не пропустить до Tourist Trap"
+  en: "Chapter 1: what not to miss before Tourist Trap"
+spoiler: 2
+chapter_min: 1
+group: story
+order: 30
+chapter: chapter-1
+
+claims:
+  - id: no-mission-replay
+    statement:
+      ru: "Повтора пройденных сюжетных миссий в игре нет: вернуться к миссии можно только из более раннего сохранения."
+      en: "The game has no replay for finished story missions: the only way back is an earlier save."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H5
+    sources:
+      - source: vgc-replay
+        note: "Сейчас способа переиграть миссии нет, повторять можно только занятия и ограбления"
+      - source: beebom-replay
+        note: "Повтора миссий нет, хотя в прошлых играх Rockstar он был"
+      - source: gfinity-replay
+        note: "Переиграть нельзя, обходной путь один: ручное сохранение перед миссией"
+      - source: outputlag-missables
+        note: "Нет ни повтора миссий, ни New Game Plus"
+
+  - id: manual-save-slots
+    statement:
+      ru: "Ручных слотов сохранения 15."
+      en: "There are 15 manual save slots."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    sources:
+      - source: dexerto-replay
+        note: "Называет 15 ручных слотов, в любой можно загрузиться"
+      - source: gfinity-replay
+        note: "15 ручных слотов"
+      - source: gtabase-missions
+        note: "В разделе вопросов: ручных слотов 15"
+      - source: gameriv-ponr
+        note: "15 ручных слотов и нет повтора миссий"
+
+  - id: autosave-single
+    statement:
+      ru: "Автосохранение одно и перезаписывается по ходу игры."
+      en: "There is a single autosave and it is overwritten as you play."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-missions
+        note: "В разделе вопросов: автосохранение одно"
+      - source: playnews-replay
+        note: "Автосохранение заменяет старые точки, остаются только ручные сохранения"
+      - source: finalboss-autosave
+        note: "Один слот, перезаписывается"
+      - source: vgc-autosave
+        note: "15 слотов, один под автосохранение"
+      - source: pushsquare-trophy
+        note: "15 слотов и автосохранение"
+
+  - id: recalibration-last-warning
+    statement:
+      ru: "Миссия Recalibration сразу ведёт к звонку, с которого начинается Tourist Trap, поэтому последнее сохранение делают до неё."
+      en: "The mission Recalibration leads straight into the call that starts Tourist Trap, so the last save is made before it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H5
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Советует считать Recalibration последним предупреждением и сохраниться до неё"
+      - source: gurugamer-ponr
+        note: "Ручное сохранение в отдельный слот до Recalibration"
+
+  - id: shirley-missions-deadline
+    statement:
+      ru: "Задания соседки Ширли, Get Shirley's Rum и Steal the Scooter, есть только в главе 1 и пропадают со стартом Tourist Trap."
+      en: "The two jobs from Jason's neighbour Shirley, Get Shirley's Rum and Steal the Scooter, exist only in Chapter 1 and vanish when Tourist Trap starts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H3
+    sources:
+      - source: keengamer-shirley
+        note: "Оба задания навсегда пропадают со стартом Tourist Trap, играет только Джейсон"
+      - source: gtabase-missions
+        note: "У обоих заданий в списке стоит значок MISSABLE"
+      - source: outputlag-missables
+        note: "Оба доступны до старта Tourist Trap"
+      - source: metaforge-ch1-missables
+        note: "Задания Ширли названы пропускаемыми"
+
+  - id: shirley-missions-order
+    statement:
+      ru: "Steal the Scooter открывается примерно через игровой день после Get Shirley's Rum."
+      en: "Steal the Scooter opens about one in-game day after Get Shirley's Rum."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    sources:
+      - source: keengamer-shirley
+        note: "Второе задание появляется на следующий день после доставки рома"
+      - source: gmtreks-shirley
+        note: "Доступно на следующий день после рома"
+      - source: bloxodes-scooter
+        note: "Ширли зовёт снова примерно через день, другого условия нет"
+
+  - id: shirley-missions-not-required
+    statement:
+      ru: "Задания Ширли не нужны ни для трофеев, ни для 100%."
+      en: "Shirley's jobs are not needed for trophies or for 100% completion."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    sources:
+      - source: keengamer-shirley
+        note: "Ни одно из двух не обязательно и не идёт в зачёт трофея Strangers & Freaks"
+      - source: outputlag-missables
+        note: "Для трофеев и 100% поручения Ширли, по словам автора, не нужны"
+      - source: gtabase-missions
+        note: "Пропуск этих заданий не стоит ни трофеев, ни 100%"
+
+  - id: shirley-rum-reward
+    statement:
+      ru: "Get Shirley's Rum даёт Джейсону прибавку Focus, а Steal the Scooter наград не даёт."
+      en: "Get Shirley's Rum gives Jason a Focus increase, while Steal the Scooter gives no reward."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-shirley
+        note: "Ром: прибавка Focus и сдвиг профиля к Professional. Скутер: прибавок нет"
+      - source: metaforge-permanent-upgrades
+        note: "Задание с ромом даёт постоянную прибавку Focus"
+      - source: pushsquare-shirley-rum
+        note: "Прибавка Focus, у Scooter наград нет"
+      - source: screenrant-ch1-missables
+        note: "Ром даёт Focus, скутер ничего"
+    variants:
+      - statement:
+          ru: "После обоих заданий Джейсону достаётся машина Ширли, спорткар Penumbra."
+          en: "After both jobs Jason gets Shirley's car, a Penumbra sports car."
+        sources:
+          - source: keengamer-ch1-guide
+            note: "Выполнение обоих даёт Penumbra, которая не возвращается, если её разбить или бросить"
+          - source: skycoach-ch1-missables
+            note: "После скутера её машиной можно пользоваться"
+      - statement:
+          ru: "Задания выводят на тайник примерно с $1 300."
+          en: "The jobs lead to a hidden stash of about $1,300."
+        sources:
+          - source: outputlag-missables
+            note: "Ром ведёт к тайнику примерно на $1300"
+
+  - id: balcony-meditation-missable
+    statement:
+      ru: "Медитация с Люсией у дома Джейсона доступна только в главе 1, утром после миссии Down to Earth; точное место спорное (meditation-jasons-house-spot)."
+      en: "The meditation with Lucia at Jason's house is available only in Chapter 1, on the morning after the mission Down to Earth; the exact spot is disputed (meditation-jasons-house-spot)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    owner_hypothesis: H3
+    sources:
+      - source: keengamer-meditation
+        note: "Сессия в доме Джейсона пропускаемая, после главы 1 её нет"
+      - source: gtabase-meditate
+        note: "Открывается разговором с Люсией на кухне утром после Down to Earth, только глава 1"
+      - source: gmtreks-meditation
+        note: "Дом Джейсона: единственная пропускаемая точка из десяти"
+      - source: outputlag-missables
+        note: "Доступна до конца главы 1"
+
+  - id: balcony-meditation-trophy
+    statement:
+      ru: "Трофей Positive Mental Attitude можно получить и без медитации главы 1: после миссии Coffee Break Люсия снова зовёт медитировать."
+      en: "Positive Mental Attitude can be earned without the Chapter 1 meditation: after Coffee Break Lucia invites Jason again."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: itemlevel-meditation
+        note: "Люсия зовёт снова"
+      - source: theclick-meditation
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "Трофей без неё"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: vgc-meditation
+        note: "Сообщение после Coffee Break, учебная не в числе 18"
+      - source: gamesradar-meditation
+        note: "Вторая обучающая, если первую пропустили"
+      - source: vice-focus-meditation
+        note: "Запасная после Coffee Break"
+      - source: gtabase-meditation-guide
+        note: "Сообщение после Coffee Break"
+      - source: powerpyx-trophy
+        note: "Медитация главы 1 не нужна"
+      - source: powerpyx-meditation
+        note: "Медитация главы 1 вне 18"
+      - source: gamerant-points-of-no-return
+        note: "Урок позже в округе Kelly"
+      - source: completegta6-trophies
+        note: "PowerPyx сначала считал пропускаемой"
+    variants:
+      - statement:
+          ru: "Пропуск медитации главы 1 закрывает трофей Positive Mental Attitude в этом сохранении."
+          en: "Missing the Chapter 1 meditation locks Positive Mental Attitude in that save."
+        sources:
+          - source: keengamer-ch1-guide
+            note: "Закрывает"
+          - source: gmtreks-meditation
+            note: "То же"
+          - source: ofzen-ch1-missables
+            note: "То же"
+          - source: thegamer-trophy-guide
+            note: "То же"
+      - statement:
+          ru: "Нужна ли она для трофея, не подтверждено."
+          en: "Whether it is needed for the trophy is unconfirmed."
+        sources:
+          - source: gameriv-meditation
+            note: "Неясно"
+          - source: outputlag-missables
+            note: "То же"
+          - source: beebom-meditation
+            note: "Неясно"
+
+  - id: balcony-meditation-completion
+    statement:
+      ru: "Для 100% хватает любых 15 медитаций из 18, так что медитация главы 1 не обязательна."
+      en: "Any 15 of the 18 meditations are enough for 100%, so the Chapter 1 meditation is not required."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-meditation
+        note: "В зачёт 100% идут любые 15 из 18"
+      - source: gmtreks-meditation
+        note: "Для 100% нужно 15, для трофея все 18"
+      - source: beebom-meditation
+        note: "15 из 18"
+      - source: vgc-meditation
+        note: "Учебная не в числе 18"
+      - source: stealthy-100
+        note: "15 из 18"
+
+  - id: ring-the-bell-missable
+    statement:
+      ru: "Опциональная миссия Ring the Bell! доступна только до миссии Swamped: в бар Rusty Anchor нужно зайти до встречи с Брайаном."
+      en: "The optional mission Ring the Bell! is available only before the mission Swamped: visit the Rusty Anchor bar before meeting Brian."
+    status: verified
+    confidence: low
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    owner_hypothesis: H3
+    sources:
+      - source: gtabase-ring-the-bell
+        note: "Тип миссии: Optional (Missable), зайти в Rusty Anchor до встречи с Брайаном"
+      - source: gamesgg-ring-the-bell
+        note: "То же условие, без миссии нельзя купить футболку и кепку бара"
+      - source: u7buy-missables
+        note: "Встретить Кэла в Rusty Anchor до Swamped"
+      - source: ofzen-ch1-missables
+        note: "Кэл пишет после Day Release, награда: футболка и кепка бара"
+      - source: beebom-ch1-missables
+        note: "Бар до встречи с Брайаном"
+
+  - id: find-lost-drugs-ch1-only
+    statement:
+      ru: "Задание Find the Lost Drugs можно закрыть только в главе 1."
+      en: "The task Find the Lost Drugs can only be finished in Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H3
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Стоит в списке того, что нужно успеть в главе 1"
+      - source: thegameswiki-missables
+        note: "Задание только для главы 1"
+      - source: u7buy-missables
+        note: "Закрыть до Tourist Trap"
+
+  - id: find-lost-drugs-deadline
+    statement:
+      ru: "Найденные наркотики нужно продать Донни до миссии Swamped: после неё он перестаёт скупать."
+      en: "The drugs you find must be sold to Donnie before the mission Swamped: after it he stops buying."
+    status: verified
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Продать Донни до Swamped, потом он как скупщик не работает"
+      - source: beebom-ch1-missables
+        note: "После Swamped Донни не скупает"
+
+  - id: donnie-revolver-missable
+    statement:
+      ru: "Револьвер H&L .38 можно взять только в миссии Don Gone: он лежит в багажнике машины Донни, пока от машины не избавились."
+      en: "The H&L .38 revolver can only be taken during the mission Don Gone: it is in the trunk of Donnie's car until the car is disposed of."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H3
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Берётся из багажника в Don Gone до того, как машину уничтожат"
+      - source: gurugamer-ponr
+        note: "Забрать H&L .38 из багажника в Don Gone до уничтожения машины"
+
+  - id: ch1-unique-weapons-kept
+    statement:
+      ru: "Купленное и уникальное оружие переходит в главу 2 и лежит в шкафчике оружейного магазина, а подобранное с врагов не переносится."
+      en: "Bought and unique weapons carry over to Chapter 2 and wait in the gun shop locker; weapons picked up from enemies do not."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    owner_hypothesis: H1
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Уникальное оружие в списке того, что остаётся"
+      - source: gtabase-money-safe
+        note: "Подобранное уникальное оружие остаётся"
+      - source: rarethief-ch1-money
+        note: "Подобранное не переносится"
+      - source: beebom-save-weapons
+        note: "Купленное и уникальное навсегда"
+      - source: movieweb-ch1
+        note: "Шкафчик в оружейном"
+      - source: meowdb-missables
+        note: "Своё оружие переходит"
+
+  - id: ch1-house-collectibles
+    statement:
+      ru: "Журналы, книги и комиксы в доме Джейсона идут в зачёт 100%, и собрать их можно только в главе 1."
+      en: "The magazines, books and comics in Jason's house count toward 100% completion and can only be collected in Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H3
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Чтение в доме Джейсона стоит в списке пропускаемого и идёт в зачёт 100%"
+      - source: game-checklists-missables
+        note: "Коллекционные предметы в доме Джейсона доступны только в главе 1"
+
+  - id: ultimate-edition-vehicles-lost
+    statement:
+      ru: "Транспорт из Ultimate Edition, Dinka Enduro и Crest Kayak, пропадает в конце главы 1."
+      en: "The Ultimate Edition vehicles, the Dinka Enduro and the Crest Kayak, are lost at the end of Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Бонусы Ultimate Edition исчезают с концом главы 1"
+      - source: outputlag-missables
+        note: "Dinka Enduro и Crest Kayak теряются в конце главы 1"
+
+  - id: hey-arnold-choice
+    statement:
+      ru: "В миссии Hey Arnold! Джейсон решает, пощадить Арнольда или убить. Если пощадить, в главе 4 Арнольд присылает $10 000."
+      en: "In the mission Hey Arnold! Jason decides whether to spare or kill Arnold. If spared, Arnold sends $10,000 in Chapter 4."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H7
+    sources:
+      - source: gamesradar-arnold
+        note: "Пощада: камео в поздней миссии и $10000 в главе 4. Убийство: денег нет"
+      - source: gamerant-arnold
+        note: "Пощада приносит $10000 позже по сюжету"
+      - source: outputlag-missables
+        note: "Выбор окончательный, второй исход закрывается сразу"
+
+  - id: hey-arnold-profile
+    statement:
+      ru: "Выбор в Hey Arnold! сразу меняет Criminal Profile Джейсона: пощада идёт в сдержанную сторону, убийство в жестокую."
+      en: "The Hey Arnold! choice changes Jason's Criminal Profile at once: sparing counts as restraint, killing as violence."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-09
+    owner_hypothesis: H7
+    sources:
+      - source: gamesradar-arnold
+        note: "Пощада добавляет сдержанности, казнь на пирсе жестокости"
+      - source: gamerant-arnold
+        note: "Пощада даёт отметку Restrained, убийство сдвигает профиль в жёсткую сторону"
+
+  - id: lucia-homecoming-errands
+    statement:
+      ru: "Поручения к возвращению Люсии и ремонт дома Джейсона доступны только до её выхода из тюрьмы, а ремонт поднимает уровень отношений."
+      en: "The errands for Lucia's homecoming and the repairs to Jason's house are available only until she leaves prison, and the repairs raise the relationship level."
+    status: verified
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Одежда, колье, цветы, продукты и стрижка до Coming Home, каждый ремонт поднимает отношения"
+      - source: vgc-jasons-house
+        note: "После выхода Люсии ремонт недоступен"
+      - source: svg-jason-house
+        note: "Поручения и ремонт до её приезда"
+
+  - id: missable-missions-total
+    statement:
+      ru: "Пропускаемых опциональных миссий в игре восемь: четыре в главе 1, две в главе 3 и две в главе 4."
+      en: "The game has eight missable optional missions: four in Chapter 1, two in Chapter 3 and two in Chapter 4."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    owner_hypothesis: H5
+    sources:
+      - source: gtabase-missions
+        note: "Значок MISSABLE стоит у восьми миссий списка"
+      - source: gta6pocket-missions
+        note: "Восемь пропускаемых опциональных миссий"
+      - source: comicbook-missable-rewards
+        note: "4, 2 и 2 без занятий"
+    variants:
+      - statement:
+          ru: "Таких миссий шесть."
+          en: "There are six such missions."
+        sources:
+          - source: gtabase-missions
+            note: "В тексте той же страницы сказано шесть, то есть страница расходится сама с собой"
+      - statement:
+          ru: "Таких миссий пять: две в главе 1, одна в главе 3 и две в главе 4."
+          en: "There are five such missions: two in Chapter 1, one in Chapter 3 and two in Chapter 4."
+        sources:
+          - source: gmtreks-missables
+            note: "Пять миссий, которые можно пропустить навсегда"

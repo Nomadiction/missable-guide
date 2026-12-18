@@ -1,0 +1,45 @@
+import { expect, test } from '@playwright/test';
+
+test('search finds topics and facts and keeps the query in the address', async ({ page }) => {
+  await page.goto('./#/welcome');
+  await page.getByRole('button', { name: 'Начать' }).click();
+  await page.getByRole('link', { name: 'Поиск' }).click();
+  await page.getByLabel('Что найти').fill('медитац');
+  await expect(page).toHaveURL(/q=/);
+  await expect(page.getByRole('region', { name: 'Факты' }).getByRole('article').first()).toBeVisible();
+  await page.screenshot({ path: 'e2e/screenshots/05-search.png', fullPage: true });
+
+  await page.getByLabel('Что найти').fill('ыыыыы');
+  await expect(page.getByText('По запросу "ыыыыы" ничего нет.')).toBeVisible();
+});
+
+test('search keeps every letter typed at a normal pace and an edit in the middle of a word', async ({ page }) => {
+  await page.goto('./#/welcome');
+  await page.getByRole('button', { name: 'Начать' }).click();
+  await page.getByRole('link', { name: 'Поиск' }).click();
+  const field = page.getByLabel('Что найти');
+  // 80 ms a key is a quick thumb; WebKit dropped letters at this pace while the field read its value from the address.
+  await field.pressSequentially('машина гараж', { delay: 80 });
+  await expect(field).toHaveValue('машина гараж');
+  await expect(page).toHaveURL(/q=%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0(\+|%20)%D0%B3%D0%B0%D1%80%D0%B0%D0%B6$/);
+  await page.reload();
+  await expect(page.getByLabel('Что найти')).toHaveValue('машина гараж');
+
+  await field.fill('деньги');
+  await field.press('ArrowLeft', { delay: 30 });
+  for (let step = 0; step < 3; step += 1) await field.press('ArrowLeft');
+  await field.pressSequentially('XYZ', { delay: 80 });
+  await expect(field).toHaveValue('деXYZньги');
+});
+
+test('the header link to search from a filled search opens it empty', async ({ page }) => {
+  await page.goto('./#/welcome');
+  await page.getByRole('button', { name: 'Начать' }).click();
+  await page.getByRole('link', { name: 'Поиск' }).click();
+  const field = page.getByLabel('Что найти');
+  await field.fill('деньги');
+  await page.getByRole('banner').getByRole('link', { name: 'Поиск' }).click();
+  await expect(field).toHaveValue('');
+  await page.goBack();
+  await expect(field).toHaveValue('деньги');
+});

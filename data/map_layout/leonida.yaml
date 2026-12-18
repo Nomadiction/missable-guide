@@ -1,0 +1,63 @@
+# Раскладка схемы карты: ячейка каждой записи из data/regions/ в сетке её родителя (col слева направо, row сверху
+# вниз, от нуля). Составлена вручную по neighbors и direction, validate_data.py проверяет, что соседи стоят рядом,
+# а направление ставит плашку в свою половину сетки. Схема условная, не в масштабе.
+
+# Штат: округа и острова без округа. Vespucci Island по фактам лежит между Vice City и Vice Beach, но без
+# родителя стоит в сетке штата, поэтому на схеме он только между округами, а не между районами.
+- {id: lummox, col: 1, row: 0}
+- {id: kelly, col: 0, row: 1}
+- {id: vespucci-island, col: 1, row: 1}
+- {id: leonard, col: 2, row: 1}
+- {id: mariana, col: 0, row: 2}
+- {id: starfish-island, col: 1, row: 2}
+- {id: vice-dale, col: 2, row: 2}
+
+# Mariana. Belpoint к западу от Capri, а Capri на западном краю материка, поэтому остров левее Grassrivers.
+- {id: belpoint, col: 0, row: 0}
+- {id: grassrivers, col: 1, row: 0}
+- {id: leonida-keys, col: 0, row: 1}
+- {id: bobcat-key, col: 1, row: 1}
+
+# Vice-Dale.
+- {id: vice-city, col: 0, row: 0}
+- {id: vice-beach, col: 1, row: 0}
+- {id: hamlet, col: 0, row: 1}
+
+# Kelly. Manifest Canyon к северо-востоку от Port Gellhorn, Emerald Springs к северо-западу от Buckskin.
+- {id: emerald-springs, col: 0, row: 0}
+- {id: manifest-canyon, col: 1, row: 0}
+- {id: port-gellhorn, col: 0, row: 1}
+- {id: ambrosia, col: 1, row: 1}
+- {id: buckskin, col: 2, row: 1}
+
+# Lummox. Moreau к северу от парка Mount Kalaga.
+- {id: moreau, col: 0, row: 0}
+- {id: mount-kalaga, col: 0, row: 1}
+
+# Leonard.
+- {id: waning-sands, col: 0, row: 0}
+
+# Районы Vice City. Кроме соседей и направлений раскладка держит факты о взаимном положении: Decor District прямо
+# над Stockyard, Stockyard прямо к востоку от La Perle, Rockridge к юго-западу от La Perle, Little Cuba к югу от
+# Rockridge.
+- {id: decor-district, col: 3, row: 0}
+- {id: bayside, col: 1, row: 1}
+- {id: la-perle, col: 2, row: 1}
+- {id: stockyard, col: 3, row: 1}
+- {id: balsero, col: 0, row: 2}
+- {id: rockridge, col: 1, row: 2}
+- {id: crosstown, col: 2, row: 2}
+- {id: salton, col: 0, row: 3}
+- {id: little-cuba, col: 1, row: 3}
+- {id: downtown, col: 2, row: 3}
+- {id: tequesta, col: 3, row: 3}
+- {id: port-vice-city, col: 4, row: 3}
+- {id: peacock-bay, col: 3, row: 4}
+- {id: southside, col: 3, row: 5}
+
+# Районы Vice Beach.
+- {id: washington-beach, col: 0, row: 0}
+- {id: ocean-beach, col: 0, row: 1}
+
+# Районы Leonida Keys.
+- {id: southwind, col: 0, row: 0}

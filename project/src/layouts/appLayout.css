@@ -1,0 +1,125 @@
+/* Keyboard focus scrolls clear of the sticky header and tabs instead of stopping under them (WCAG 2.4.11). */
+html {
+  /* Each bar plus its 1px border and room for the focus ring and its offset (kit.css). */
+  scroll-padding-top: calc(
+    var(--target-control) + 2 * var(--space-item) + 1px + var(--space-tight) +
+      var(--tg-viewport-safe-area-inset-top, 0px) + var(--tg-viewport-content-safe-area-inset-top, 0px)
+  );
+  scroll-padding-bottom: calc(
+    var(--target-control) + 1px + var(--space-tight) +
+      var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
+      var(--tg-viewport-content-safe-area-inset-bottom, 0px)
+  );
+}
+
+/* A column as tall as the screen, so the tabs of a short screen still sit on the bottom edge. */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  /* Device inset (home indicator) plus Telegram's own controls. Both are 0 in a plain browser and a tall bot frame. */
+  padding-bottom: calc(
+    var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
+      var(--tg-viewport-content-safe-area-inset-bottom, 0px)
+  );
+}
+
+.app-layout-header {
+  position: sticky;
+  top: 0;
+  z-index: var(--layer-header);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-item);
+  padding: var(--space-item) var(--space-screen);
+  /* In full screen Telegram draws its buttons over the top edge of the page. */
+  padding-top: calc(
+    var(--space-item) + var(--tg-viewport-safe-area-inset-top, 0px) +
+      var(--tg-viewport-content-safe-area-inset-top, 0px)
+  );
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+
+.app-layout-header nav {
+  display: flex;
+  gap: var(--space-item);
+}
+
+.app-layout-header a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-control);
+}
+
+/* On the narrowest phone a long title is cut with an ellipsis instead of breaking or pushing the links off screen. */
+.app-layout-home {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  line-height: var(--target-control);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--color-text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.app-layout-main {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: var(--layout-max-width);
+  margin: 0 auto;
+  padding: var(--space-screen);
+}
+
+.app-layout-footer {
+  width: 100%;
+  max-width: var(--layout-max-width);
+  margin: 0 auto;
+  padding: var(--space-section) var(--space-screen);
+  color: var(--color-hint);
+  font-size: var(--font-size-small);
+}
+
+/* Hidden while a whole screen waits: the data would push it down the screen, a footer appearing later moves nothing. */
+.app-layout-main:has(.kit-screen-skeleton) + .app-layout-footer {
+  display: none;
+}
+
+/* The four sections stay under the thumb, as in the design: chapter, map, guide, progress. */
+.app-layout-tabs {
+  position: sticky;
+  bottom: 0;
+  z-index: var(--layer-header);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg);
+  /* The tabs sit on the bottom edge, so the device and Telegram insets go under them instead of under the page. */
+  padding-bottom: calc(
+    var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
+      var(--tg-viewport-content-safe-area-inset-bottom, 0px)
+  );
+}
+
+.app-layout[data-tabs='true'] {
+  padding-bottom: 0;
+}
+
+.app-layout-tabs a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--target-control);
+  color: var(--color-text);
+  font-size: var(--font-size-small);
+  text-decoration: none;
+}
+
+.app-layout-tabs a[aria-current='page'] {
+  color: var(--color-link);
+  font-weight: 600;
+}

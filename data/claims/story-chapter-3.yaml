@@ -1,0 +1,457 @@
+id: story-chapter-3
+title:
+  ru: "Глава 3: сюжетные миссии"
+  en: "Chapter 3: story missions"
+spoiler: 2
+chapter_min: 3
+group: story
+order: 60
+chapter: chapter-3
+
+claims:
+  - id: sc3-name
+    statement:
+      ru: "Глава 3 называется Tits Ass Drug Money."
+      en: "Chapter 3 is called Tits Ass Drug Money."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Название"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: gtabase-missions
+        note: "То же"
+      - source: fextralife-ch3
+        note: "То же"
+
+  - id: sc3-mission-list
+    statement:
+      ru: "В списке сюжета главы 3 26 миссий: Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, South Leonida Real Estate, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Clonin' Keys, Makin' Gs, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, The Missing Link, Safe Word, Cooties, Bricked Up, Hidden Charges, The Cartel Heist."
+      en: "The Chapter 3 story list has 26 missions: Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, South Leonida Real Estate, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Clonin' Keys, Makin' Gs, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, The Missing Link, Safe Word, Cooties, Bricked Up, Hidden Charges, The Cartel Heist."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Список"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: gamesradar-mission-list
+        note: "То же плюс Kitty Litter Labs с пометкой optional"
+
+  - id: sc3-zorrusso
+    statement:
+      ru: "Clonin' Keys, Makin' Gs и цель на карте Steal the Zorrusso for Randy это одна миссия."
+      en: "Clonin' Keys, Makin' Gs and the map objective Steal the Zorrusso for Randy are one mission."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Оба названия"
+      - source: gtabase-missions
+        note: "То же"
+      - source: fextralife-ch3
+        note: "То же"
+
+  - id: sc3-order
+    statement:
+      ru: "В Story Recap главы 3 South Leonida Real Estate идёт сразу после Mami Knows Best, а Bricked Up раньше Hidden Charges. В середине главы открыто сразу несколько миссий, поэтому играть их можно в другом порядке."
+      en: "In the Chapter 3 Story Recap, South Leonida Real Estate comes right after Mami Knows Best and Bricked Up comes before Hidden Charges. Several missions are open at once mid-chapter, so you can play them in a different order."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-walkthrough
+        note: "Порядок списка"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: allthings-ch3-list
+        note: "Плитки 5, 6, 25, 26; несколько миссий открыто сразу"
+
+  - id: sc3-heroes
+    statement:
+      ru: "За Джейсона играются Dealer's Choice, Tyrone, Here, Kitty Kitty, Boobie Time и Ride or Die, за Люсию Mami Knows Best, South Leonida Real Estate, Car Service, Crosstown Traffic и The Missing Link, вдвоём Welcome to Vice City, Meet the Heders, Top Billing, First Impressions, Caught Slipping, Credit Check, Clonin' Keys, Makin' Gs и Bricked Up."
+      en: "Dealer's Choice, Tyrone, Here, Kitty Kitty, Boobie Time and Ride or Die are played as Jason, Mami Knows Best, South Leonida Real Estate, Car Service, Crosstown Traffic and The Missing Link as Lucia, Welcome to Vice City, Meet the Heders, Top Billing, First Impressions, Caught Slipping, Credit Check, Clonin' Keys, Makin' Gs and Bricked Up as both."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Герои"
+      - source: gtabase-missions
+        note: "То же"
+
+  - id: sc3-cartel-heist
+    statement:
+      ru: "Глава 3 кончается ограблением The Cartel Heist, это и точка невозврата: после него закрываются квартира Буби, часть миссий Яго и пропускаемые предметы главы."
+      en: "Chapter 3 ends with The Cartel Heist, which is also the point of no return: after it Boobie's apartment, some of Yago's missions and the chapter's missable items close."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamingbible-ponr
+        note: "Точка невозврата"
+      - source: gameriv-ponr
+        note: "То же"
+      - source: keengamer-walkthrough
+        note: "Ограбление"
+      - source: gtabase-missions
+        note: "То же"
+
+  - id: ch3-meet-the-heders-cutoff-tool
+    statement:
+      ru: "Meet the Heders открывается после Dealer's Choice звонком Брайана и даёт обоим героям резак (Cut-off Tool), которым открываются контейнеры SCOOP по всей карте."
+      en: "Meet the Heders opens after Dealer's Choice with Brian's call and gives both heroes the Cut-off Tool, which opens SCOOP containers across the map."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-meet-the-heders
+        note: "Резак обоим"
+      - source: gtawiki-meet-the-heders
+        note: "После Dealer's Choice, резак"
+      - source: gamesgg-meet-the-heders
+        note: "Звонок Брайана, резак обоим"
+
+  - id: ch3-tyrone-fence
+    statement:
+      ru: "Here, Kitty Kitty играется за Джейсона, её даёт Тайрон в La Perle, и после неё Тайрон скупает у Джейсона краденое."
+      en: "Here, Kitty Kitty is played as Jason, Tyrone gives it in La Perle, and afterwards Tyrone buys stolen goods from Jason."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-here-kitty-kitty
+        note: "Тайрон становится скупщиком"
+      - source: gtawiki-here-kitty-kitty
+        note: "Награда: Тайрон скупщик"
+
+  - id: ch3-car-service-unlock-reward
+    statement:
+      ru: "Car Service открывается сообщением Рауля примерно через игровые сутки после Meet the Heders, играется за Люсию, платит $3 000 и делает Рэнди в Leonida Auto World точкой сдачи машин."
+      en: "Car Service opens with Raul's message about one in-game day after Meet the Heders, is played as Lucia, pays $3,000 and makes Randy at Leonida Auto World a vehicle drop-off."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-car-service
+        note: "После Heders, $3000, Рэнди"
+      - source: gtaboom-car-service
+        note: "Сутки ожидания, Люсия, $3000"
+
+  - id: ch3-car-service-dog
+    statement:
+      ru: "В Car Service нападение на сторожевую собаку у ворот портит Criminal Profile."
+      en: "In Car Service attacking the guard dog at the gate hurts the Criminal Profile."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-car-service
+        note: "Собака портит профиль"
+      - source: gtaboom-car-service
+        note: "Собака против профиля"
+
+  - id: ch3-top-billing-unlock
+    statement:
+      ru: "Top Billing открывается после Car Service, её даёт Dre'Quan в Jack of Hearts в Crosstown, играются оба героя."
+      en: "Top Billing opens after Car Service, Dre'Quan gives it at the Jack of Hearts in Crosstown, and both heroes are played."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-top-billing
+        note: "После Car Service, Jack of Hearts"
+      - source: gtawiki-top-billing
+        note: "Открыта Car Service, оба героя"
+
+  - id: ch3-first-impressions
+    statement:
+      ru: "First Impressions открывается после Car Service звонком Рауля, гараж на Waxman Island открывается кодом 2404, за миссию платят $3 000."
+      en: "First Impressions opens after Car Service with Raul's call, the Waxman Island garage opens with code 2404, and the mission pays $3,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-first-impressions
+        note: "Звонок Рауля, 2404, $3000"
+      - source: gtaboom-first-impressions
+        note: "То же, $3000"
+
+  - id: ch3-caught-slipping-unlock
+    statement:
+      ru: "Caught Slipping начинается после Boobie Time и First Impressions, когда герои возвращаются в квартиру в Bayside, и кончается у ячейки, купленной Джейсоном в Big House Storage."
+      en: "Caught Slipping starts after Boobie Time and First Impressions when the pair returns to the Bayside apartment, and ends at the unit Jason bought at Big House Storage."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-caught-slipping
+        note: "После двух миссий"
+      - source: gtawiki-caught-slipping
+        note: "То же, ячейка A726"
+
+  - id: ch3-caught-slipping-profile
+    statement:
+      ru: "В Caught Slipping вора можно остановить выстрелом по ногам."
+      en: "In Caught Slipping you can stop a thief by shooting his legs."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-caught-slipping
+        note: "Убийство вора портит профиль"
+      - source: powerpyx-caught-slipping
+        note: "Выстрел по ногам"
+
+  - id: ch3-crosstown-traffic
+    statement:
+      ru: "Crosstown Traffic даёт Рауль, начать её можно Люсией в баре в Stockyard или Джейсоном на лодочной станции в La Perle; миссия платит $3 000 и открывает Credit Check и Clonin' Keys, Makin' Gs."
+      en: "Raul gives Crosstown Traffic, which can be started as Lucia at the Stockyard bar or as Jason at the La Perle boatyard; it pays $3,000 and unlocks Credit Check and Clonin' Keys, Makin' Gs."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-crosstown-traffic
+        note: "Два старта, $3000"
+      - source: gtawiki-crosstown-traffic
+        note: "Оба героя, открывает две"
+
+  - id: ch3-credit-check-structure
+    statement:
+      ru: "Credit Check открывается после Crosstown Traffic: Рауль отправляет пару грабить три отделения Fleeca, первое в Washington Beach, и миссия платит $6 000."
+      en: "Credit Check opens after Crosstown Traffic: Raul sends the pair to rob three Fleeca branches, the first in Washington Beach, and the mission pays $6,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-credit-check
+        note: "Три Fleeca, $6000"
+      - source: gamesgg-credit-check
+        note: "То же, $6000"
+      - source: gtaboom-credit-check
+        note: "Три банка"
+
+  - id: ch3-credit-check-third-bank
+    statement:
+      ru: "В третьем банке Credit Check охрана выходит из подсобки, поэтому сейф лучше бросить и уходить с тем, что собрано."
+      en: "In Credit Check's third bank guards come out of the back room, so it is better to skip the safe and leave with what you have."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-credit-check
+        note: "Сейф не стоит риска"
+      - source: gtaboom-credit-check
+        note: "Уходить, не трогая сейф"
+
+  - id: ch3-sinfrontera-security-expert
+    statement:
+      ru: "Sinfrontera National Bank открывается после Credit Check звонком Рауля, Security Expert с вербовкой Николь начинается сразу после неё, и денег ни одна из двух миссий не даёт."
+      en: "Sinfrontera National Bank opens after Credit Check with Raul's call, Security Expert where Nicole is recruited starts right after it, and neither pays cash."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-sinfrontera
+        note: "После Credit Check"
+      - source: vgc-security-expert
+        note: "Сразу следом, Николь"
+      - source: powerpyx-sinfrontera
+        note: "После Credit Check, звонок Рауля"
+      - source: powerpyx-security-expert
+        note: "Сразу, награды нет"
+      - source: gtawiki-sinfrontera
+        note: "Порядок миссий"
+
+  - id: ch3-ride-or-die-unlock
+    statement:
+      ru: "Ride or Die играется только за Джейсона, её даёт Dre'Quan после Credit Check и Top Billing."
+      en: "Ride or Die is Jason only; Dre'Quan gives it after Credit Check and Top Billing."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-ride-or-die
+        note: "После Credit Check, Джейсон"
+      - source: gtawiki-ride-or-die
+        note: "Открыта Credit Check и Top Billing"
+
+  - id: ch3-cooties
+    statement:
+      ru: "Cooties открывается звонком Dre'Quan через пару игровых дней после Ride or Die, съёмку клипа играет Люсия, а наградой выдаётся бита Bae-Luxe's Bat без денег."
+      en: "Cooties opens with Dre'Quan's call a couple of in-game days after Ride or Die, Lucia plays the video shoot, and the reward is Bae-Luxe's Bat with no cash."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-cooties
+        note: "Бита, звонок через пару дней"
+      - source: powerpyx-cooties
+        note: "После Ride or Die, бита"
+      - source: gamesgg-cooties
+        note: "Бита, денег нет"
+
+  - id: ch3-company-property-unlock
+    statement:
+      ru: "Company Property, первая подготовка к The Cartel Heist, открывается после Security Expert: Брайан ждёт в баре Skeeter's в Hamlet."
+      en: "Company Property, the first Cartel Heist prep, opens after Security Expert: Brian waits at Skeeter's bar in Hamlet."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-company-property
+        note: "После Security Expert, Skeeter's"
+      - source: gtaboom-company-property
+        note: "Первая подготовка"
+
+  - id: ch3-company-property-professional
+    statement:
+      ru: "Если в Company Property довезти все ящики, профиль получает бонус Professional."
+      en: "Keeping every crate in Company Property earns a Professional bonus."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-company-property
+        note: "Все ящики, Professional"
+      - source: gtaboom-company-property
+        note: "Все ящики дают бонус"
+
+  - id: ch3-charges-by-crates
+    statement:
+      ru: "Число зарядов в Hidden Charges равно числу ящиков, сохранённых в Company Property: без потерь 3, минус ящик 2, минус два 1; вернуть заряды можно только загрузкой сохранения до Company Property."
+      en: "The charges in Hidden Charges follow the crates saved in Company Property: none lost gives 3, one lost gives 2, two lost give 1; lost charges come back only by loading a save from before Company Property."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-hidden-charges
+        note: "3, 2, 1 заряда"
+      - source: keengamer-hidden-charges
+        note: "То же, только загрузкой"
+
+  - id: ch3-hidden-charges-unlock
+    statement:
+      ru: "Hidden Charges открывается после Company Property и Cooties, её даёт Карим в комнате планирования в Stockyard; если позвать напарника на помощь, он несёт свою сумку с зарядами, и отношения растут."
+      en: "Hidden Charges opens after Company Property and Cooties; Karim gives it in the Stockyard planning room; asking the partner for help makes them carry their own charge bag and raises the relationship."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-hidden-charges
+        note: "После двух миссий, помощь"
+      - source: keengamer-hidden-charges
+        note: "То же, Ask for Help"
+
+  - id: ch3-hidden-charges-trespass
+    statement:
+      ru: "На стройке у западной вышки в Hidden Charges рабочие за секунды сообщают о проникновении, и появляется розыск."
+      en: "At the West tower construction site in Hidden Charges, workers report trespassing within seconds and you get a wanted level."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-hidden-charges
+        note: "Проникновение, полиция"
+      - source: keengamer-hidden-charges
+        note: "Одна звезда"
+
+  - id: ch3-monty-choice
+    statement:
+      ru: "В конце The Missing Link Монти можно опустить на землю или бросить аллигатору, миссия кончается в обоих случаях, а убийство Монти лишает бонуса Professional."
+      en: "At the end of The Missing Link Monty can be set down or dropped to the alligator; both complete the mission, and killing him forfeits the Professional bonus."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-missing-link
+        note: "Оба исхода, убийство без Professional"
+    variants:
+      - statement:
+          ru: "Убийство Монти до конца допроса лишает кодов хранилища, после допроса штрафа нет, при пощаде его застреливает Андреа, а Professional даётся за законченный допрос при любом исходе."
+          en: "Killing Monty before the questioning ends loses the vault codes, afterwards there is no penalty, sparing him makes Andrea shoot him, and Professional is given for finished questioning either way."
+        sources:
+          - source: dexerto-fr-monty
+            note: "Коды хранилища, Андреа стреляет"

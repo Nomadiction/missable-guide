@@ -1,0 +1,755 @@
+id: radio-fishing-hunting
+title:
+  ru: "Радио, рыбалка и охота"
+  en: "Radio, fishing and hunting"
+spoiler: 1
+chapter_min: 1
+group: activities
+order: 40
+
+claims:
+  - id: radio-station-count
+    statement:
+      ru: "На шкале 20 музыкальных станций и 2 разговорные (The Wipe и WKTT); The Vault Radio добавляется после того, как её откроешь."
+      en: "The dial has 20 music stations and 2 talk stations (The Wipe and WKTT); The Vault Radio joins once you unlock it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-radio-stations
+        note: "22 вместе с разговорными"
+      - source: vice-radio-songs
+        note: "21 музыкальная с Vault и 2 разговорные"
+      - source: thegamer-radio-songs
+        note: "20 и 2 открываемые"
+      - source: beebom-radio-stations
+        note: "22 с разговорными"
+
+  - id: radio-station-genres
+    statement:
+      ru: "Станции и жанры: AfroBank FM (африканская музыка, амапиано), Back Country Radio (кантри), CircoLoco Records Radio (хаус, техно), Cocoteo FM (современная латина), Dirty South Classics (южный рэп), Emotion 98.3 (софт-рок, баллады), Flash FM (поп), Gloriana Blues Radio (блюз), Honey FM (R&B, соул), Kaleidoscope FM (синти-поп, каверы), Leonida Jazz Radio (джаз), Radio La Ola (сальса, классическая латина), Radio On-U (регги, даб), Stockyard FM (инди, EDM), Symphony FM (классика), The Chamber 106.6 (метал), VCRR (современный рэп и трэп), Vice City FM (80-е), V-Rock (классический рок), Worldwide FM (хаус, джаз, музыка мира)."
+      en: "Stations and genres: AfroBank FM (African, amapiano), Back Country Radio (country), CircoLoco Records Radio (house, techno), Cocoteo FM (modern Latin), Dirty South Classics (Southern rap), Emotion 98.3 (soft rock, ballads), Flash FM (pop), Gloriana Blues Radio (blues), Honey FM (R&B, soul), Kaleidoscope FM (synth-pop, covers), Leonida Jazz Radio (jazz), Radio La Ola (salsa, classic Latin), Radio On-U (reggae, dub), Stockyard FM (indie, EDM), Symphony FM (classical), The Chamber 106.6 (metal), VCRR (modern rap and trap), Vice City FM (1980s), V-Rock (classic rock), Worldwide FM (house, jazz, global)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-radio-stations
+        note: "Жанр у каждой станции"
+      - source: thegamer-radio-songs
+        note: "То же"
+      - source: beebom-radio-stations
+        note: "То же"
+
+  - id: radio-talk-stations
+    statement:
+      ru: "The Wipe и WKTT разговорные, музыки на них нет: на The Wipe звонки слушателей и сатира, на WKTT политические комментарии."
+      en: "The Wipe and WKTT are talk stations with no music: The Wipe has listener calls and satire, WKTT political commentary."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-radio-stations
+        note: "Discussion и Commentary"
+      - source: beebom-radio-stations
+        note: "То же"
+
+  - id: radio-hosts
+    statement:
+      ru: "Ведущих многих станций озвучивают реальные музыканты: Cocoteo FM (Bad Bunny и RaiNao), Flash FM (Robyn и Alex Consani), Dirty South Classics (Trina и Trick Daddy), Honey FM (Chilli и T-Boz), Radio On-U (Adrian Sherwood), Worldwide FM (Gilles Peterson), Stockyard FM (The Dare и PinkPantheress), The Chamber 106.6 (Kerry King и Tom Araya), Vice City FM ('Weird Al' Yankovic)."
+      en: "Many stations are hosted by real musicians: Cocoteo FM (Bad Bunny and RaiNao), Flash FM (Robyn and Alex Consani), Dirty South Classics (Trina and Trick Daddy), Honey FM (Chilli and T-Boz), Radio On-U (Adrian Sherwood), Worldwide FM (Gilles Peterson), Stockyard FM (The Dare and PinkPantheress), The Chamber 106.6 (Kerry King and Tom Araya), Vice City FM ('Weird Al' Yankovic)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-radio-songs
+        note: "Имена ведущих в игре"
+      - source: beebom-radio-stations
+        note: "Кто озвучивает"
+      - source: finalboss-radio
+        note: "То же"
+
+  - id: radio-host-emotion
+    statement:
+      ru: "Ведущий Emotion 98.3 Doug Van Dyke, его озвучивает Doug Stanhope. Fernando Martinez вёл эту станцию в старой GTA Vice City."
+      en: "The Emotion 98.3 host is Doug Van Dyke, voiced by Doug Stanhope. Fernando Martinez hosted the station in the original GTA Vice City."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-radio-songs
+        note: "Doug Van Dyke"
+      - source: vgc-radio-djs
+        note: "Doug Van Dyke, голос Doug Stanhope"
+      - source: meowdb-emotion
+        note: "То же"
+
+  - id: radio-track-count
+    statement:
+      ru: "На радио около 800 треков, если считать повторы в разных передачах."
+      en: "The radio has about 800 tracks, counting repeats across shows."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-radio-songs
+        note: "742 на станциях и 91 в передачах"
+      - source: thegamer-radio-songs
+        note: "Около 800"
+
+  - id: radio-controls
+    statement:
+      ru: "Радио на PS5: удерживать влево на крестовине, станцию выбрать L1, R1 или правым стиком, отпустить. Так же работает на велосипеде, лодке, самолёте и у радио в мире."
+      en: "Radio on PS5: hold D-pad left, pick a station with L1, R1 or the right stick, release. It works the same on bikes, boats, planes and world radios."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-radio-stations
+        note: "Влево, L1 и R1"
+      - source: beebom-radio-controls
+        note: "Влево, L1, R1 или правый стик"
+      - source: gamesradar-headphones
+        note: "То же, транспорт и радио в мире"
+
+  - id: radio-turn-off
+    statement:
+      ru: "Выключить радио: крест в колесе радио."
+      en: "To turn the radio off, press Cross in the radio wheel."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-headphones
+        note: "Крест"
+      - source: beebom-radio-controls
+        note: "То же"
+
+  - id: radio-double-tap
+    statement:
+      ru: "Двойное нажатие влево на крестовине включает и выключает радио."
+      en: "Double-tapping D-pad left toggles the radio."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pcgamer-hidden-controls
+        note: "Первый источник"
+      - source: pushsquare-secret-controls
+        note: "Двойное влево включает и выключает"
+      - source: playday-hidden-controls
+        note: "То же"
+
+  - id: radio-vehicle-autostart
+    statement:
+      ru: "Settings > Audio > Vehicle Radio решает, включается ли радио само, когда садишься в машину."
+      en: "Settings > Audio > Vehicle Radio decides whether the radio turns on by itself when you get into a vehicle."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-radio-controls
+        note: "Первый источник"
+      - source: insidergaming-sound
+        note: "Настройка в Audio > Setup"
+      - source: nerdschalk-audio
+        note: "Default, On, Off"
+      - source: thedroidguy-radio
+        note: "On включает, Off нет"
+
+  - id: radio-world-radios
+    statement:
+      ru: "Радио стоят в убежищах и встречаются в мире, управление у них то же."
+      en: "Radios stand in safehouses and around the world, with the same controls."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-headphones
+        note: "Убежища и мир"
+      - source: vgc-radio-stations
+        note: "Радио в игре"
+
+  - id: radio-headphones
+    statement:
+      ru: "Пешком радио и подкасты слышно только в наушниках: их продают в магазинах электроники вроде Zeke's Gadgets примерно за $100 до $150, надевают через колесо предметов, и Джейсону с Люсией нужна своя пара каждому."
+      en: "On foot you hear radio and podcasts only with headphones: electronics shops such as Zeke's Gadgets sell them for about $100 to $150, you equip them from the item wheel, and Jason and Lucia each need their own pair."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-headphones
+        note: "От $100, каждому свои"
+      - source: pcgamer-hidden-controls
+        note: "Zeke's Gadgets, около $150"
+      - source: beebom-radio-controls
+        note: "Купить и надеть"
+
+  - id: radio-podcasts
+    statement:
+      ru: "В колесе радио есть раздел On Demand (удерживать влево и потянуть правый стик вниз) с пятью подкастами: Final Act; F*ck, Marry, Murder; The Safe Trap; Vice City True Stories; Drunk Kings. Квадрат переключает выпуск, крест включает."
+      en: "The radio wheel has an On Demand section (hold left, push the right stick down) with five podcasts: Final Act; F*ck, Marry, Murder; The Safe Trap; Vice City True Stories; Drunk Kings. Square switches episodes, Cross plays."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-podcasts
+        note: "Пять передач"
+      - source: gamerant-podcasts
+        note: "Те же пять, The Safe Trap"
+      - source: gamesradar-headphones
+        note: "Управление"
+
+  - id: radio-liquid-city
+    statement:
+      ru: "На Honey FM идёт передача Liquid City с ведущим Liquid Wilson (Craig Robinson) и восемью своими треками."
+      en: "Honey FM carries the Liquid City show, hosted by Liquid Wilson (Craig Robinson), with eight original tracks."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-radio-songs
+        note: "Liquid City"
+      - source: thegamer-radio-songs
+        note: "+8 Liquid City"
+
+  - id: radio-sniper-poster-ch3
+    statement:
+      ru: "Один из четырёх плакатов The Sniper of La Perle, наверху в Jack of Hearts, доступен только с главы 3."
+      en: "One of the four The Sniper of La Perle posters, upstairs at Jack of Hearts, is reachable only from Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-radio
+        note: "Нужна глава 3"
+      - source: vice-radio-songs
+        note: "Открывается по сюжету"
+
+  - id: fishing-controls
+    statement:
+      ru: "Рыбалка на PS5: удочку выбрать в колесе снаряжения (L1), удерживать L2, зажать и отпустить R2 для заброса (дольше держишь, дальше летит), вести приманку правым стиком, по подсказке Hook Fish нажать R2, левым стиком тянуть против рыбы, а когда она устанет, быстро крутить правым. Круг сбрасывает заброс, L3+R3 (Focus) показывает рыбу."
+      en: "Fishing on PS5: pick the rod from the equipment wheel (L1), hold L2, hold and release R2 to cast (longer means farther), work the lure with the right stick, press R2 at Hook Fish, pull against the fish with the left stick and reel fast with the right once it tires. Circle resets a cast, L3+R3 (Focus) shows fish."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-fishing
+        note: "Управление"
+      - source: redbull-fishing
+        note: "То же"
+      - source: playerone-fishing
+        note: "То же"
+      - source: finalboss-fishing
+        note: "То же"
+
+  - id: fishing-reel-setting
+    statement:
+      ru: "В Settings > Gameplay > Fishing можно сменить способ подмотки: Hold, Tap или Stick Pull."
+      en: "Settings > Gameplay > Fishing changes the reeling input: Hold, Tap or Stick Pull."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-fishing
+        note: "Три режима"
+      - source: screenrant-fishing
+        note: "Настройка есть"
+
+  - id: fishing-lure-switch
+    statement:
+      ru: "С удочкой в руках приманки переключаются влево и вправо на крестовине; пресноводные и морские приманки не взаимозаменяемы."
+      en: "With the rod out, D-pad left and right switch lures; freshwater and saltwater lures are not interchangeable."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-fishing
+        note: "Переключение"
+      - source: redbull-fishing
+        note: "То же"
+
+  - id: fishing-lures
+    statement:
+      ru: "Приманок шесть: малые пресноводная и морская бесплатны с начала, средняя пресноводная $45, средняя морская $56, большая морская $125, Candy Cane бесплатна, но её надо найти."
+      en: "There are six lures: Small Freshwater and Small Saltwater are free from the start, Medium Freshwater costs $45, Medium Saltwater $56, Large Saltwater $125, and the Candy Cane Lure is free but has to be found."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-fishing
+        note: "Все шесть"
+      - source: playerone-fishing
+        note: "Те же цены"
+      - source: gamerant-spadefish
+        note: "Средняя морская $56"
+
+  - id: fishing-lure-shops
+    statement:
+      ru: "Приманки продают в Ammu-Nation со значком рыбы; ближе всего в начале Chuck's Tackle & Shot в Key Lento, к востоку от дома Джейсона."
+      en: "Lures are sold at Ammu-Nation stores with a fish icon; the closest early one is Chuck's Tackle & Shot in Key Lento, east of Jason's house."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-fishing
+        note: "Значок рыбы, Chuck's"
+      - source: redbull-fishing
+        note: "То же"
+      - source: gamerant-spadefish
+        note: "То же"
+      - source: playerone-fishing
+        note: "То же"
+
+  - id: fishing-candy-cane
+    statement:
+      ru: "Candy Cane Lure не продаётся: она лежит на верстаке в гараже Anti Sugar Residence к юго-западу от Ambrosia, вход сзади через узкий проход. Только на неё ловится Candy Fish в озере Leonida."
+      en: "The Candy Cane Lure is not sold: it lies on a garage workbench at the Anti Sugar Residence southwest of Ambrosia, entered from the back through a narrow gap. Only it catches the Candy Fish in Lake Leonida."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-candy-cane
+        note: "Место и Candy Fish"
+      - source: criticalhits-candy-cane
+        note: "То же"
+
+  - id: fishing-species-count
+    statement:
+      ru: "Видов рыбы 35, их видно в Progress > Animals > Fishing."
+      en: "There are 35 fish species, tracked under Progress > Animals > Fishing."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-fishing
+        note: "35"
+      - source: powerpyx-all-fish
+        note: "35"
+      - source: playerone-fishing
+        note: "35"
+      - source: meowdb-fishing
+        note: "35"
+
+  - id: fishing-study-vs-catch
+    statement:
+      ru: "Рыбу можно записать в журнал животных, не поймав: подплыть и изучить её, удерживая R1. Для испытаний по рыбалке это не улов."
+      en: "A fish can be logged in the animal index without catching it: swim close and hold R1 to study it. This does not count as a catch for fishing challenges."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-all-fish
+        note: "Изучить под водой"
+      - source: spawningpoint-wildlife
+        note: "Изучить R1 или поймать"
+      - source: playerone-fishing
+        note: "Рыбу вносят, изучив вблизи"
+    variants:
+      - statement:
+          ru: "Рыба записывается только при поимке."
+          en: "Fish are logged only when caught."
+        sources:
+          - source: redbull-wildlife
+            note: "Только поимка"
+
+  - id: fishing-boat
+    statement:
+      ru: "Ловить можно с берега, причала и лодки: в лодке выбрать Anchor в меню транспорта или заглушить мотор. Некоторые виды живут только на глубине, а в лодке Джейсона удочка есть всегда."
+      en: "You can fish from shore, docks or a boat: on a boat choose Anchor in the vehicle menu or switch the engine off. Some species live only in deep water, and Jason's boat always has a rod."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-cal-fish
+        note: "Якорь"
+      - source: finalboss-fishing
+        note: "То же"
+      - source: redbull-fishing
+        note: "Мотор, удочка в лодке"
+      - source: screenrant-fishing
+        note: "Глубина"
+
+  - id: fishing-cal-chain
+    statement:
+      ru: "После первого задания Кэл просит Atlantic Spadefish тяжелее 6 фунтов (средняя морская приманка, Leonida Straits к югу от Key Lento), потом Channel Catfish, Permit и Cobia; для последних нужна большая морская приманка."
+      en: "After the first challenge Cal asks for an Atlantic Spadefish over 6 lb (Medium Saltwater lure, Leonida Straits south of Key Lento), then a Channel Catfish, a Permit and a Cobia; the last ones need the Large Saltwater lure."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-spadefish
+        note: "Spadefish, 6 фунтов, место"
+      - source: playerone-fishing
+        note: "Порядок"
+      - source: screenrant-fishing
+        note: "Cobia"
+
+  - id: fishing-survival-challenges
+    statement:
+      ru: "У рыбалки четыре испытания Survival: Big Fish (рыба от 20 фунтов), Catch of the Day (по 3 рыбы на каждую приманку за игровой день), Angler (4 разных вида меньше чем за 6 минут) и Pro Angler (все 35 видов)."
+      en: "Fishing has four Survival challenges: Big Fish (a fish of 20 lb or more), Catch of the Day (3 fish with each lure type in one in-game day), Angler (4 species in under 6 minutes) and Pro Angler (all 35 species)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-fishing
+        note: "Четыре испытания"
+      - source: powerpyx-challenges
+        note: "То же"
+
+  - id: fishing-fisheye-cheat
+    statement:
+      ru: "Сто пойманных рыб открывают чит-фильтр экрана Fisheye; читы отключают трофеи и сохранение."
+      en: "Catching 100 fish unlocks the Fisheye screen filter cheat; cheats turn off trophies and saving."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-fishing
+        note: "100 рыб"
+      - source: meowdb-cheats
+        note: "Fisheye"
+
+  - id: fishing-off-the-hook-timing
+    statement:
+      ru: "Журнал Off the Hook лежит в мастерской под домом Джейсона, и прочитать его надо до конца главы 1: потом мастерская может закрыться."
+      en: "The Off the Hook magazine is in the workshop under Jason's house; read it before Chapter 1 ends, because the workshop may close after that."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-fishing
+        note: "До главы 2"
+      - source: criticalhits-candy-cane
+        note: "То же"
+
+  - id: fishing-focus-gain
+    statement:
+      ru: "Каждый улов навсегда поднимает Focus Джейсона; насколько именно, не подтверждено."
+      en: "Every catch permanently raises Jason's Focus; the exact amount is unconfirmed."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-fishing
+        note: "Первый источник"
+      - source: spawningpoint-wildlife
+        note: "Улов навсегда поднимает Focus"
+
+  - id: hunting-veteran-hunted
+    statement:
+      ru: "Охота открывается побочной миссией Брета Фогеля Veteran Hunted в главе 2: только Джейсон и без Люсии, начало на севере Lummox County. Магазин Брета Killtelligence Provisions стоит в Mount Kalaga National Park."
+      en: "Hunting opens with Bret Vogel's side mission Veteran Hunted in Chapter 2: Jason only, without Lucia, starting in northern Lummox County. Bret's shop, Killtelligence Provisions, is in Mount Kalaga National Park."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-target-decks
+        note: "Veteran Hunted, Джейсон один"
+      - source: gtawiki-bret-decks
+        note: "То же"
+      - source: redbull-wildlife
+        note: "Lummox, магазин"
+      - source: gamerant-hunting-weapons
+        note: "Lummox County"
+
+  - id: hunting-carcass-condition
+    statement:
+      ru: "Туша бывает Pristine, Good или Ruined. Pristine: нужное оружие и один выстрел в голову или сердце (красные точки в Focus, L3+R3). Good: нужное оружие, но не в жизненно важное место. Ruined: не то оружие, лишние выстрелы или наезд машиной. Брет берёт только Good и Pristine и за Pristine платит больше."
+      en: "A carcass comes out Pristine, Good or Ruined. Pristine: the right weapon and one shot to the head or heart (the red spots in Focus, L3+R3). Good: the right weapon but a non-vital hit. Ruined: the wrong weapon, overkill or a car. Bret takes only Good and Pristine and pays more for Pristine."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-hunting-weapons
+        note: "Три состояния"
+      - source: powerpyx-target-decks
+        note: "То же"
+      - source: redbull-wildlife
+        note: "То же"
+
+  - id: hunting-weapons
+    statement:
+      ru: "Охотничьих винтовок три: SM-69 на крупного зверя (олень, кабан, медведь, аллигатор, пантера), Hawk & Little Mediator на среднего (койот, лиса, рысь) и Wortham W-22 на птиц и мелких. Свою SM-69 Брет даёт Джейсону в Veteran Hunted."
+      en: "There are three hunting rifles: the SM-69 for big game (deer, boar, bear, alligator, panther), the Hawk & Little Mediator for medium animals (coyote, fox, bobcat) and the Wortham W-22 for birds and small animals. Bret gives Jason his SM-69 in Veteran Hunted."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-hunting-weapons
+        note: "Три винтовки"
+      - source: redbull-wildlife
+        note: "То же"
+      - source: powerpyx-target-decks
+        note: "SM-69 от Брета"
+      - source: gtawiki-bret-decks
+        note: "То же"
+
+  - id: hunting-deck1-reward
+    statement:
+      ru: "Первая колода (олень и олениха) приносит $885 и винтовку Wortham W-22."
+      en: "The first deck (a whitetail buck and doe) pays $885 and the Wortham W-22."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-target-decks
+        note: "$885 и W-22"
+      - source: spawningpoint-wildlife
+        note: "W-22 за первую колоду"
+    variants:
+      - statement:
+          ru: "Оленя и олениху дают Hawk & Little Mediator, а W-22 просто покупается в Ammu-Nation."
+          en: "The buck and doe unlock the Hawk & Little Mediator, and the W-22 is simply bought at Ammu-Nation."
+        sources:
+          - source: gamerant-hunting-weapons
+            note: "Mediator"
+
+  - id: hunting-deck-structure
+    statement:
+      ru: "В 15 колодах Брета 38 животных. Колоды 1 до 12 просят по 2 или 3 вида по порядку, и Брет отмечает зоны поиска на карте. Колоды 13 до 15 просят по одному уникальному зверю: пантеру на Belpoint Island, койота к северу от Belville и белую лису у Howe Dairy в Emerald Springs, о них Брет звонит, а не пишет."
+      en: "Bret's 15 decks ask for 38 animals. Decks 1 to 12 ask for 2 or 3 species each in a fixed order, with search areas marked on the map. Decks 13 to 15 each ask for one unique animal: a panther on Belpoint Island, a coyote north of Belville and a white fox near Howe Dairy in Emerald Springs; Bret calls about these instead of texting."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-target-decks
+        note: "Структура"
+      - source: gtawiki-bret-decks
+        note: "То же"
+      - source: gamerant-target-decks
+        note: "38 животных"
+
+  - id: hunting-delivery
+    statement:
+      ru: "Мелкие и средние туши возят в багажнике машины с местами для груза, лучше пикапа, до магазина Брета. Крупных (кабан, медведь, аллигатор, крокодил, пантера) фотографируют и отправляют Брету, он забирает их сам."
+      en: "Small and medium carcasses ride in vehicle storage, a pickup works best, to Bret's shop. Big animals (boar, bear, alligator, crocodile, panther) are photographed and sent to Bret, who collects them himself."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-target-decks
+        note: "Багажник и фото"
+      - source: redbull-wildlife
+        note: "То же"
+      - source: gamerant-hunting-weapons
+        note: "То же"
+      - source: vgc-snapmatic-animals
+        note: "Фото крупных"
+
+  - id: hunting-deck-rewards
+    statement:
+      ru: "Награды за колоды в основном деньгами; колода 9 открывает снайперскую винтовку Shrewsbury SMS-01, а колода 15 даёт Bret's Rebel, зелёный Karin Rebel, который можно зарегистрировать на себя."
+      en: "Deck rewards are mostly cash; deck 9 unlocks the Shrewsbury SMS-01 sniper rifle, and deck 15 gives Bret's Rebel, a green Karin Rebel you can register as your own."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-target-decks
+        note: "SMS-01 и Rebel"
+      - source: gtawiki-bret-decks
+        note: "То же"
+      - source: gamerant-target-decks
+        note: "Rebel"
+      - source: vgc-snapmatic-animals
+        note: "Rebel"
+
+  - id: hunting-snapmatic-animals
+    statement:
+      ru: "Брет присылает наводки на девять уникальных зверей Snapmatic: оленя, чёрного медведя, крокодила, болотного аллигатора, аллигатора с гольф-поля, кабана, пантеру, койота и белую лису. Они появляются только после наводки, а платят за них примерно от $6 400 до $28 250 по состоянию туши."
+      en: "Bret sends tips about nine unique Snapmatic animals: a buck, a black bear, a crocodile, a swamp alligator, a golf course alligator, a wild boar, a panther, a coyote and a white fox. They appear only after his tip and pay about $6,400 to $28,250 depending on condition."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-snapmatic-animals
+        note: "Девять, цены"
+      - source: insidergaming-snapmatic-animals
+        note: "То же"
+      - source: vgc-snapmatic-animals
+        note: "То же"
+      - source: gamerant-trophy-list
+        note: "То же"
+
+  - id: hunting-secret-animals
+    statement:
+      ru: "Ещё два уникальных зверя без наводки Брета: гигантский краб Karkinos (миссия в Gullet Marsh, Pelican Valley) и пантера банды с бусами. За Karkinos в состоянии Pristine Брет платит около $20 000."
+      en: "Two more unique animals come without Bret's tip: the giant Karkinos crab (a mission in Gullet Marsh, Pelican Valley) and the beaded Gang Panther. Bret pays about $20,000 for a Pristine Karkinos."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-karkinos
+        note: "Karkinos"
+      - source: vgc-snapmatic-animals
+        note: "Пантера банды"
+      - source: redbull-wildlife
+        note: "То же"
+      - source: beebom-hunt
+        note: "$20250"
+
+  - id: hunting-legendary-hunter
+    statement:
+      ru: "Испытание Survival Legendary Hunter просит убить всех восьми уникальных зверей, изучение не считается."
+      en: "The Legendary Hunter Survival challenge asks you to kill all 8 unique animals; studying them does not count."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-challenges
+        note: "8 зверей"
+      - source: theclick-legendary-hunter
+        note: "То же"
+
+  - id: hunting-other-challenges
+    statement:
+      ru: "Ещё испытания Survival: Hunting Spree (кабан, гремучая змея и пантера за 15 минут без урона), Alligator Kills (3 диких аллигатора) и Zoologist (изучить 20 видов)."
+      en: "More Survival challenges: Hunting Spree (a boar, a rattlesnake and a panther within 15 minutes without taking damage), Alligator Kills (3 wild alligators) and Zoologist (study 20 species)."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-challenges
+        note: "Первый источник"
+      - source: meowdb-challenges
+        note: "Те же три испытания"
+      - source: allthings-alligators
+        note: "Alligator Kills и Zoologist"
+
+  - id: hunting-fair-game-trophy
+    statement:
+      ru: "Скрытый бронзовый трофей Fair Game дают за первого уникального зверя, добытого для Брета."
+      en: "Fair Game is a hidden bronze trophy for hunting one unique animal for Bret."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-trophy-list
+        note: "Условие"
+      - source: gtawiki-bret-decks
+        note: "То же"
+      - source: meowdb-trophies
+        note: "Бронза"

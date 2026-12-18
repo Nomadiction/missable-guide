@@ -1,0 +1,509 @@
+# Сгенерировано из утверждений тем leonida-regions, vice-city-districts и regions-story.
+
+- id: mariana
+  title:
+    ru: Округ Mariana
+    en: Mariana County
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - counties-five
+  - mariana-southwest
+  kind: county
+  direction: south_west
+- id: vice-dale
+  title:
+    ru: Округ Vice-Dale
+    en: Vice-Dale County
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - counties-five
+  - vice-dale-southeast
+  - leonard-borders-vice-dale
+  kind: county
+  neighbors:
+  - leonard
+  direction: south_east
+- id: kelly
+  title:
+    ru: Округ Kelly
+    en: Kelly County
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - counties-five
+  - kelly-west
+  kind: county
+  direction: west
+- id: leonard
+  title:
+    ru: Округ Leonard
+    en: Leonard County
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - counties-five
+  - leonard-places
+  - leonard-borders-vice-dale
+  kind: county
+  neighbors:
+  - vice-dale
+- id: lummox
+  title:
+    ru: Округ Lummox
+    en: Lummox County
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - counties-five
+  - lummox-north
+  kind: county
+  direction: north
+- id: leonida-keys
+  title:
+    ru: Leonida Keys
+    en: Leonida Keys
+  spoiler: 1
+  chapter_min: 0
+  claims:
+  - county-keys
+  - keys-southernmost
+  - story-ch1-keys
+  kind: region
+  parent: mariana
+  direction: south
+  first_chapter: chapter-1
+- id: grassrivers
+  title:
+    ru: Grassrivers
+    en: Grassrivers
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - county-grassrivers
+  kind: region
+  parent: mariana
+- id: vice-city
+  title:
+    ru: Vice City
+    en: Vice City
+  spoiler: 1
+  chapter_min: 0
+  claims:
+  - county-vice-city
+  - story-ch3-vice-city
+  kind: region
+  parent: vice-dale
+  first_chapter: chapter-3
+- id: vice-beach
+  title:
+    ru: Vice Beach
+    en: Vice Beach
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - county-vice-beach
+  - vice-beach-east
+  kind: region
+  parent: vice-dale
+  direction: east
+- id: port-gellhorn
+  title:
+    ru: Port Gellhorn
+    en: Port Gellhorn
+  spoiler: 1
+  chapter_min: 0
+  claims:
+  - county-port-gellhorn
+  - kelly-west
+  - story-ch2-port-gellhorn
+  kind: region
+  parent: kelly
+  direction: west
+  first_chapter: chapter-2
+- id: ambrosia
+  title:
+    ru: Ambrosia
+    en: Ambrosia
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - county-ambrosia
+  kind: region
+  parent: kelly
+- id: mount-kalaga
+  title:
+    ru: Mount Kalaga
+    en: Mount Kalaga
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - county-kalaga
+  kind: region
+  parent: lummox
+- id: downtown
+  title:
+    ru: Downtown
+    en: Downtown
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-downtown
+  - adjacent-downtown-tequesta
+  - adjacent-crosstown-downtown
+  - adjacent-downtown-little-cuba
+  kind: district
+  parent: vice-city
+  neighbors:
+  - tequesta
+  - crosstown
+  - little-cuba
+- id: little-cuba
+  title:
+    ru: Little Cuba
+    en: Little Cuba
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-little-cuba
+  - adjacent-little-cuba-salton
+  - adjacent-downtown-little-cuba
+  - adjacent-little-cuba-crosstown
+  - adjacent-little-cuba-rockridge
+  kind: district
+  parent: vice-city
+  neighbors:
+  - salton
+  - downtown
+  - crosstown
+  - rockridge
+- id: la-perle
+  title:
+    ru: La Perle
+    en: La Perle
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-la-perle
+  - rockridge-borders-la-perle
+  - stockyard-east-of-la-perle
+  - adjacent-crosstown-la-perle
+  kind: district
+  parent: vice-city
+  neighbors:
+  - rockridge
+  - stockyard
+  - crosstown
+- id: crosstown
+  title:
+    ru: Crosstown
+    en: Crosstown
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-crosstown
+  - adjacent-bayside-crosstown
+  - adjacent-crosstown-downtown
+  - adjacent-crosstown-la-perle
+  - adjacent-crosstown-rockridge
+  - adjacent-little-cuba-crosstown
+  kind: district
+  parent: vice-city
+  neighbors:
+  - bayside
+  - downtown
+  - la-perle
+  - rockridge
+  - little-cuba
+- id: rockridge
+  title:
+    ru: Rockridge
+    en: Rockridge
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-rockridge
+  - rockridge-borders-la-perle
+  - adjacent-balsero-rockridge
+  - adjacent-crosstown-rockridge
+  - adjacent-little-cuba-rockridge
+  kind: district
+  parent: vice-city
+  neighbors:
+  - la-perle
+  - balsero
+  - crosstown
+  - little-cuba
+- id: stockyard
+  title:
+    ru: Stockyard
+    en: Stockyard
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-stockyard
+  - stockyard-east-of-la-perle
+  - decor-north-of-stockyard
+  kind: district
+  parent: vice-city
+  neighbors:
+  - la-perle
+  - decor-district
+- id: decor-district
+  title:
+    ru: Decor District
+    en: Decor District
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-decor-district
+  - decor-north-of-stockyard
+  kind: district
+  parent: vice-city
+  neighbors:
+  - stockyard
+  direction: north
+- id: balsero
+  title:
+    ru: Balsero
+    en: Balsero
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-balsero
+  - balsero-west-of-river
+  - adjacent-balsero-salton
+  - adjacent-balsero-rockridge
+  kind: district
+  parent: vice-city
+  neighbors:
+  - salton
+  - rockridge
+  direction: west
+- id: salton
+  title:
+    ru: Salton
+    en: Salton
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-salton
+  - adjacent-balsero-salton
+  - adjacent-little-cuba-salton
+  kind: district
+  parent: vice-city
+  neighbors:
+  - balsero
+  - little-cuba
+- id: tequesta
+  title:
+    ru: Tequesta
+    en: Tequesta
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-tequesta
+  - adjacent-downtown-tequesta
+  - adjacent-peacock-bay-tequesta
+  kind: district
+  parent: vice-city
+  neighbors:
+  - downtown
+  - peacock-bay
+- id: bayside
+  title:
+    ru: Bayside
+    en: Bayside
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-bayside
+  - bayside-north
+  - adjacent-bayside-crosstown
+  kind: district
+  parent: vice-city
+  neighbors:
+  - crosstown
+  direction: north
+- id: southside
+  title:
+    ru: Southside
+    en: Southside
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-southside
+  - southside-south
+  - adjacent-peacock-bay-southside
+  kind: district
+  parent: vice-city
+  neighbors:
+  - peacock-bay
+  direction: south
+- id: peacock-bay
+  title:
+    ru: Peacock Bay
+    en: Peacock Bay
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-peacock-bay
+  - adjacent-peacock-bay-southside
+  - adjacent-peacock-bay-tequesta
+  kind: district
+  parent: vice-city
+  neighbors:
+  - southside
+  - tequesta
+- id: port-vice-city
+  title:
+    ru: Port Vice City
+    en: Port Vice City
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vc-port
+  kind: district
+  parent: vice-city
+- id: ocean-beach
+  title:
+    ru: Ocean Beach
+    en: Ocean Beach
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vice-beach-parts
+  - ocean-beach-south
+  - adjacent-ocean-beach-washington-beach
+  kind: district
+  parent: vice-beach
+  neighbors:
+  - washington-beach
+  direction: south
+- id: washington-beach
+  title:
+    ru: Washington Beach
+    en: Washington Beach
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - vice-beach-parts
+  - ocean-beach-south
+  - adjacent-ocean-beach-washington-beach
+  kind: district
+  parent: vice-beach
+  neighbors:
+  - ocean-beach
+  direction: north
+- id: belpoint
+  title:
+    ru: Belpoint
+    en: Belpoint
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - meditation-smooth-sand
+  kind: region
+  parent: mariana
+- id: buckskin
+  title:
+    ru: Buckskin
+    en: Buckskin
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - meditation-swamp
+  kind: region
+  parent: kelly
+- id: emerald-springs
+  title:
+    ru: Emerald Springs
+    en: Emerald Springs
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - meditation-worn-stone
+  kind: region
+  parent: kelly
+- id: manifest-canyon
+  title:
+    ru: Manifest Canyon
+    en: Manifest Canyon
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - manifest-canyon-county
+  - meditation-red-rocks
+  kind: region
+  parent: kelly
+- id: moreau
+  title:
+    ru: Moreau
+    en: Moreau
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - meditation-water-wheel
+  kind: region
+  parent: lummox
+- id: waning-sands
+  title:
+    ru: Waning Sands
+    en: Waning Sands
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - meditation-seaside
+  kind: region
+  parent: leonard
+- id: hamlet
+  title:
+    ru: Hamlet
+    en: Hamlet
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - hamlet-county
+  kind: region
+  parent: vice-dale
+- id: southwind
+  title:
+    ru: Southwind
+    en: Southwind
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - keys-southernmost
+  - keys-bridges
+  kind: district
+  parent: leonida-keys
+  direction: south_west
+- id: vespucci-island
+  title:
+    ru: Vespucci Island
+    en: Vespucci Island
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - rialto-route
+  kind: region
+- id: starfish-island
+  title:
+    ru: Starfish Island
+    en: Starfish Island
+  spoiler: 1
+  chapter_min: 0
+  claims:
+  - vehicles-thrax-fastest
+  kind: region
+- id: bobcat-key
+  title:
+    ru: Bobcat Key
+    en: Bobcat Key
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - kenton-site-bobcat
+  kind: region
+  parent: mariana

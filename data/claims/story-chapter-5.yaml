@@ -1,0 +1,675 @@
+id: story-chapter-5
+title:
+  ru: "Глава 5: сюжетные миссии"
+  en: "Chapter 5: story missions"
+spoiler: 2   # название темы ничего не раскрывает, финал закрыт уровнем 3 у самих утверждений
+chapter_min: 5
+group: story
+order: 100
+chapter: chapter-5
+
+claims:
+  - id: ch5-bird-start
+    statement:
+      ru: "Bird in the Hand начинается сразу после Starting From Zero: пара просыпается в пентхаусе Джорджо, переодевается в гардеробе и идёт к нему в спортзал."
+      en: "Bird in the Hand starts right after Starting From Zero: the couple wakes in Giorgio's penthouse, changes at the wardrobe and meets him in the gym."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-bird-in-the-hand
+        note: "Сразу после, гардероб, спортзал"
+      - source: powerpyx-bird-in-the-hand
+        note: "Даёт Джорджо"
+      - source: gtawiki-bird-in-the-hand
+        note: "Открывается после Starting From Zero"
+
+  - id: ch5-bird-hero-switch
+    statement:
+      ru: "В Bird in the Hand управление переходит от одного к другому: Люсия в бинокль осматривает базу береговой охраны, Джейсон летит к Кевину и пробирается на авиабазу, Люсия открывает ворота ангара, Джейсон сбивает истребители."
+      en: "In Bird in the Hand control switches: Lucia scouts the Coast Guard base through binoculars, Jason flies to Kevin and infiltrates the air base, Lucia opens the hangar doors, Jason shoots down the jets."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-bird-in-the-hand
+        note: "Порядок"
+      - source: powerpyx-bird-in-the-hand
+        note: "То же"
+      - source: gtaboom-bird-in-the-hand
+        note: "То же"
+
+  - id: ch5-bird-scout-all
+    statement:
+      ru: "Миссия не идёт дальше, пока в бинокль не осмотрены все отмеченные точки базы, гайды насчитывают шесть."
+      en: "The mission does not move on until every marked point of the base is examined, guides count six."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-bird-in-the-hand
+        note: "Все точки"
+      - source: gtaboom-bird-in-the-hand
+        note: "Шесть целей"
+      - source: powerpyx-bird-in-the-hand
+        note: "Те же цели"
+
+  - id: ch5-bird-professional
+    statement:
+      ru: "Бонус Professional в Bird in the Hand за то, что добрался до люка на крыше ангара незамеченным; бой его отменяет."
+      en: "Bird in the Hand's Professional bonus is for reaching the hangar roof hatch undetected; a fight loses it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-bird-in-the-hand
+        note: "Люк незамеченным"
+      - source: vgc-bird-in-the-hand
+        note: "Шум отменяет бонус"
+      - source: gtaboom-bird-in-the-hand
+        note: "Undetected у люка"
+
+  - id: ch5-bird-controls
+    statement:
+      ru: "Ночью прибор ночного видения включается удержанием влево на крестовине, решётку стока режут, удерживая R2 и ведя резак стиком."
+      en: "At night, holding D-pad left toggles night vision; the drain grate is cut by holding R2 and moving the torch with the stick."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-bird-in-the-hand
+        note: "Влево, курок и стик"
+      - source: gtaboom-bird-in-the-hand
+        note: "Влево, R2 и левый стик"
+
+  - id: ch5-bird-jets
+    statement:
+      ru: "В конце Джейсон из ракетницы сбивает два истребителя: держать прицел, пока метка не покраснеет, и стрелять."
+      en: "At the end Jason downs two fighter jets with a rocket launcher: hold aim until the marker turns red, then fire."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-bird-in-the-hand
+        note: "Метка краснеет"
+      - source: powerpyx-bird-in-the-hand
+        note: "То же"
+      - source: gtaboom-bird-in-the-hand
+        note: "Оба сбиты, конец"
+
+  - id: ch5-taking-liberties
+    statement:
+      ru: "Taking Liberties начинается сама в пентхаусе после Bird in the Hand: дойти до спа у спортзала и за Джорджо в его кабинет. Это по сути ролик, без боя, выбора и награды."
+      en: "Taking Liberties starts by itself in the penthouse after Bird in the Hand: walk to the spa by the gym and follow Giorgio to his office. It is essentially a cutscene with no fight, choice or reward."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-taking-liberties
+        note: "Сама, спа"
+      - source: powerpyx-taking-liberties
+        note: "Награды нет"
+      - source: gtawiki-taking-liberties
+        note: "Ролик без управления"
+
+  - id: ch5-taking-liberties-unlocks
+    statement:
+      ru: "Taking Liberties открывает и Doggie Bag, и VC Baby."
+      en: "Taking Liberties unlocks both Doggie Bag and VC Baby."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-taking-liberties
+        note: "Открывает обе"
+      - source: vgc-vc-baby
+        note: "VC Baby после Taking Liberties"
+      - source: vgc-doggie-bag
+        note: "Doggie Bag после неё"
+      - source: powerpyx-doggie-bag
+        note: "То же"
+
+  - id: ch5-niko-cameo
+    statement:
+      ru: "Нико Беллик из GTA IV появляется только в роликах: в Taking Liberties он приходит к Джорджо от албанской мафии из-за пропавших партий. По имени его не называют, в титрах он The Hitman."
+      en: "Niko Bellic from GTA IV appears only in cutscenes: in Taking Liberties he confronts Giorgio for the Albanian mob over lost shipments. He is not named; the credits list The Hitman."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-taking-liberties
+        note: "Нико от албанцев"
+      - source: playerone-niko
+        note: "То же"
+      - source: beebom-niko
+        note: "The Hitman в титрах"
+
+  - id: ch5-niko-delivery
+    statement:
+      ru: "Второй раз Нико появляется в конце Operation Savage Glory, когда пара отдаёт ему груз."
+      en: "Niko appears again at the end of Operation Savage Glory, when the couple hands him the shipment."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-savage-glory
+        note: "Передача груза Нико"
+      - source: beebom-niko
+        note: "Второй ролик"
+
+  - id: ch5-vc-baby-start
+    statement:
+      ru: "VC Baby даёт Маттиа: подойти к нему и Кэт на диване в гостиной пентхауса, в списке сюжета это Talk to Mattia."
+      en: "VC Baby is given by Mattia: walk up to him and Kat on the living-room sofa; the Story list calls it Talk to Mattia."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-vc-baby
+        note: "Диван, Маттиа и Кэт"
+      - source: powerpyx-vc-baby
+        note: "Talk to Mattia"
+      - source: gtawiki-vc-baby
+        note: "Даёт Маттиа"
+
+  - id: ch5-vc-baby-refuse
+    statement:
+      ru: "Если отказать Маттиа, миссия кончается почти сразу: он прыгает с балкона, ломает ногу и всё равно попадает в больницу."
+      en: "Refusing Mattia ends VC Baby almost at once: he jumps off the balcony, breaks his leg and ends up in hospital anyway."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-vc-baby
+        note: "Прыжок с балкона"
+      - source: powerpyx-vc-baby
+        note: "То же"
+      - source: gtawiki-mattia
+        note: "То же"
+
+  - id: ch5-vc-baby-credits
+    statement:
+      ru: "Помощь Маттиа меняет сцену в титрах: он и Кэт с ребёнком в безопасности далеко от Leonida. Сразу награды нет."
+      en: "Helping Mattia changes a scene in the credits: he and Kat are safe with their baby far from Leonida. There is no immediate reward."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-vc-baby
+        note: "Сцена в титрах"
+      - source: powerpyx-vc-baby
+        note: "Награды нет"
+      - source: gtawiki-mattia
+        note: "Что в сцене"
+
+  - id: ch5-vc-baby-keyfob
+    statement:
+      ru: "Чтобы помочь: Люсия отвлекает Дардана, бросив его телефон в бассейн, Джейсон берёт брелок гаража с дивана и на автомобильном лифте спускается в гараж Джорджо, где годится любая машина."
+      en: "To help: Lucia distracts Dardan by throwing his phone into the pool, Jason takes the garage key fob from the sofa and takes the car lift to Giorgio's garage, where any car will do."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-vc-baby
+        note: "Телефон, брелок, любая машина"
+      - source: powerpyx-vc-baby
+        note: "То же"
+      - source: gtawiki-vc-baby
+        note: "Брелок, машина из гаража"
+
+  - id: ch5-vc-baby-handshake
+    statement:
+      ru: "В больнице Маттиа протягивает Джейсону руку, пожать её или нет на выбор; последствий источники не называют."
+      en: "At the hospital Mattia offers Jason a handshake to take or refuse; sources name no consequence."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-vc-baby
+        note: "Пожать или нет"
+      - source: gtawiki-vc-baby
+        note: "То же"
+
+  - id: ch5-doggie-bag-start
+    statement:
+      ru: "Doggie Bag даёт Винни на балконе у бассейна (Meet Vinny в списке), часть на круизном лайнере играется за Люсию."
+      en: "Doggie Bag is given by Vinny on the pool balcony (Meet Vinny in the list), and the cruise ship part is played as Lucia."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-doggie-bag
+        note: "Винни, Люсия"
+      - source: powerpyx-doggie-bag
+        note: "То же"
+      - source: gtaboom-doggie-bag
+        note: "Meet Vinny"
+
+  - id: ch5-doggie-bag-nonlethal
+    statement:
+      ru: "В Doggie Bag пистолет Люсии с глушителем стреляет несмертельными патронами: выстрел в голову только оглушает охранника."
+      en: "In Doggie Bag Lucia's silenced pistol fires non-lethal rounds: a headshot only knocks a guard out."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-doggie-bag
+        note: "Несмертельные"
+      - source: powerpyx-doggie-bag
+        note: "Голова оглушает"
+
+  - id: ch5-doggie-bag-rocco
+    statement:
+      ru: "Рокко у бассейна на верхней палубе: дождаться, пока подойдёт, дать печенье со снотворным (подсказка Praise), поднять уснувшего и нести в зону посадки на юго-восточном краю лайнера."
+      en: "Rocco is by the pool on the top deck: wait for him to come close, give the drugged biscuit (the prompt reads Praise), pick him up asleep and carry him to the landing zone at the south-east end of the ship."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-doggie-bag
+        note: "Бассейн, юго-восток"
+      - source: powerpyx-doggie-bag
+        note: "Покормить, поднять"
+      - source: gtaboom-doggie-bag
+        note: "Praise, палуба 14"
+
+  - id: ch5-savage-glory-unlock
+    statement:
+      ru: "Operation Savage Glory открывается только после Doggie Bag и VC Baby, даёт её Винни в пентхаусе."
+      en: "Operation Savage Glory opens only after both Doggie Bag and VC Baby; Vinny gives it in the penthouse."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-savage-glory
+        note: "После обеих"
+      - source: powerpyx-savage-glory
+        note: "То же, Винни"
+      - source: gtaboom-savage-glory
+        note: "Винни на диване"
+
+  - id: ch5-savage-glory-split
+    statement:
+      ru: "В Savage Glory команды чередуются: Люсия с ORCA минирует мост, поднимает его и через тоннель проникает на базу береговой охраны, Джейсон с вертолёта зачищает грузовое судно и идёт за Рокко к контейнерам. В конце Люсия висит в грузовой сетке под вертолётом и отбивается от погони."
+      en: "Savage Glory alternates teams: Lucia with the ORCAs mines the bridge, raises it and enters the Coast Guard base through a tunnel, Jason clears the cargo ship from a helicopter and follows Rocco to the containers. At the end Lucia rides the cargo net under the helicopter fighting off pursuers."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-savage-glory
+        note: "Порядок"
+      - source: gtawiki-savage-glory
+        note: "Alpha и Bravo"
+      - source: gtaboom-savage-glory
+        note: "То же"
+
+  - id: ch5-savage-glory-fail
+    statement:
+      ru: "Миссия проваливается, если патруль береговой охраны заметит Люсию у опоры моста: надо переждать, пока он пройдёт."
+      en: "The mission fails if the Coast Guard patrol spots Lucia at the bridge pillar: wait for it to pass."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-savage-glory
+        note: "Провал"
+      - source: gtawiki-savage-glory
+        note: "Цель спрятаться"
+
+  - id: ch5-savage-glory-gear-back
+    statement:
+      ru: "После Savage Glory возвращаются гардероб, оружие и снаряжение, а лифт пентхауса ездит в гараж и на вертолётную площадку."
+      en: "After Savage Glory the wardrobe, weapons and gear come back, and the penthouse lift goes to the garage and helipad."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-savage-glory
+        note: "Всё вернули"
+      - source: gtaboom-savage-glory
+        note: "То же, лифт"
+      - source: allthings-savage-glory
+        note: "Гардероб и оружие, лифт"
+
+  - id: ch5-vinny-liz-die
+    statement:
+      ru: "Винни и Лиз погибают в Operation Savage Glory."
+      en: "Vinny and Liz die in Operation Savage Glory."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-savage-glory
+        note: "Первый источник"
+      - source: beebom-character-deaths
+        note: "Оба гибнут в Savage Glory"
+      - source: gtawiki-savage-glory
+        note: "Винни застрелен, Лиз раздавлена"
+
+  - id: ch5-honest-abe-trigger
+    statement:
+      ru: "Honest Abe начинается, когда после Savage Glory впервые спускаешься на лифте из пентхауса: ехать в офис Эйба в Lucretia Law Group в Downtown и смотреть один ролик, без боя и выбора."
+      en: "Honest Abe starts the first time you take the penthouse lift down after Savage Glory: drive to Abe's office at Lucretia Law Group in Downtown and watch one cutscene, no fight, no choice."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-savage-glory
+        note: "Лифт запускает следующую"
+      - source: gamesgg-honest-abe
+        note: "Одна цель, Downtown"
+      - source: allthings-honest-abe
+        note: "Лифт"
+      - source: gtawiki-honest-abe
+        note: "Встреча в офисе"
+
+  - id: ch5-honest-abe-savings
+    statement:
+      ru: "В Honest Abe Эйб велит перевести как можно больше денег в Family Savings: деньги на текущем счёте пропадут, а сбережения он вернёт через пару лет."
+      en: "In Honest Abe, Abe says to move as much money as possible into Family Savings: checking will be lost, and he will release the savings after a couple of years."
+    status: unverified
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-honest-abe
+        note: "Текущий пропадёт"
+      - source: allthings-honest-abe
+        note: "То же"
+
+  - id: ch5-unfinished-business
+    statement:
+      ru: "После Honest Abe в списке появляется Unfinished Business без метки на карте: это последнее свободное время перед финалом, под ним строка Pay Abe's Fee."
+      en: "After Honest Abe the list shows Unfinished Business with no map marker: the last free roam before the finale, with Pay Abe's Fee under it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-unfinished-business
+        note: "Без метки, последний шанс"
+      - source: allthings-honest-abe
+        note: "Fee под ним"
+      - source: gtaboom-pay-abes-fee
+        note: "То же"
+
+  - id: ch5-fee-no-travel
+    statement:
+      ru: "Pay Abe's Fee не требует поездки: деньги уходят с телефона через BuckMe, шаг закрывается сразу, Эйб звонит и зовёт подписать бумаги, и в его офисе начинается Protective Custody."
+      en: "Pay Abe's Fee needs no trip: send the money from the phone through BuckMe, the step closes at once, Abe calls to invite the couple to sign, and Protective Custody starts at his office."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-pay-abes-fee
+        note: "Сразу, вернуться в офис"
+      - source: gtaboom-pay-abes-fee
+        note: "Звонок после перевода"
+      - source: powerpyx-unfinished-business
+        note: "Офис Эйба"
+
+  - id: ch5-pc-8ball
+    statement:
+      ru: "В начале Protective Custody Люсии предлагают забить восьмой шар от трёх бортов; удар необязателен и меняет только реплики Джорджо."
+      en: "At the start of Protective Custody Lucia may sink the 8-ball off three cushions; it is optional and changes only Giorgio's lines."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-protective-custody
+        note: "Три борта, необязательно"
+      - source: powerpyx-protective-custody
+        note: "Три борта"
+      - source: gtaboom-protective-custody
+        note: "Прицел L2"
+
+  - id: ch5-pc-structure
+    statement:
+      ru: "Protective Custody: Джейсон оставляет передачу на скамейке в Panos Plaza, Джорджо их сдаёт и обоих арестовывают, Люсия уходит из засады на конвой и едет к участку, Джейсон с Фицроем пробивается из участка и отбивает штурм NOOSE, потом оба бьются с отрядом Мендеса."
+      en: "Protective Custody: Jason makes the drop at a bench in Panos Plaza, Giorgio betrays them and both are arrested, Lucia escapes an ambush on the transport and rides to the precinct, Jason with Fitzroy fights out of the precinct through a NOOSE assault, then both fight Mendez's task force."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-protective-custody
+        note: "Порядок"
+      - source: powerpyx-protective-custody
+        note: "То же"
+      - source: gtaboom-protective-custody
+        note: "То же"
+      - source: gtawiki-protective-custody
+        note: "То же"
+
+  - id: ch5-pc-spotted-ok
+    statement:
+      ru: "Если полиция заметит Люсию во дворах Hamlet, миссия не проваливается, просто начинается перестрелка."
+      en: "If police spot Lucia in the Hamlet yards, the mission does not fail, a fight just starts."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-protective-custody
+        note: "Не провал"
+      - source: gtaboom-protective-custody
+        note: "То же"
+
+  - id: ch5-pc-mendez-fight
+    statement:
+      ru: "Мендес бьёт из пулемёта на пикапе: прятаться, пока стреляет, отвечать, когда замолчит. В багажниках машин NOOSE оружие и припасы."
+      en: "Mendez fires a mounted gun from his truck: hide while he fires, shoot back when he stops. NOOSE car trunks hold weapons and supplies."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-protective-custody
+        note: "Укрытие, багажники"
+      - source: gtaboom-protective-custody
+        note: "То же"
+
+  - id: ch5-take-deal-timing
+    statement:
+      ru: "После боя сначала доступен только Shoot Mendez, а Take Deal появляется, если не стрелять и дать Мендесу договорить."
+      en: "After the fight only Shoot Mendez is offered at first; Take Deal appears if you hold fire and let Mendez keep talking."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-shoot-mendez
+        note: "Около минуты"
+      - source: vgc-protective-custody
+        note: "То же, одно издание"
+      - source: powerpyx-all-endings
+        note: "Shoot или ждать Take Deal"
+
+  - id: ch5-take-deal-path
+    statement:
+      ru: "После сделки The End of the Road всё равно играется, но ведёт её Мендес (снаряжение на складе), а концовка на болоте идёт после бегства из пентхауса, без моста."
+      en: "After the deal The End of the Road is still played, led by Mendez (loadout at a warehouse), and the swamp ending follows the penthouse escape, without the bridge."
+    status: disputed
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-protective-custody
+        note: "Мендес ведёт"
+      - source: gtawiki-end-of-the-road
+        note: "Склад"
+      - source: powerpyx-all-endings
+        note: "Болото без моста"
+    variants:
+      - statement:
+          ru: "После сделки The End of the Road пропускается, Мендес предаёт пару в отдельной концовке."
+          en: "After the deal The End of the Road is skipped and Mendez betrays the couple in a separate ending."
+        sources:
+          - source: vgc-shoot-mendez
+            note: "Миссия пропускается"
+          - source: vgc-protective-custody
+            note: "То же"
+
+  - id: ch5-eotr-start-loadout
+    statement:
+      ru: "The End of the Road начинается сама в ангаре Брайана в Key Lento; шаг выбора оружия последний шанс взять оружие, бронежилеты и взрывчатку перед долгим боем."
+      en: "The End of the Road starts by itself at Brian's hangar in Key Lento; the weapon step is the last chance to take guns, armor and explosives before a long fight."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-end-of-the-road
+        note: "Последний шанс"
+      - source: powerpyx-end-of-the-road
+        note: "Key Lento"
+      - source: gtaboom-end-of-the-road
+        note: "Верстаки в ангаре"
+      - source: gamesgg-end-of-the-road
+        note: "Броня, взрывчатка"
+
+  - id: ch5-eotr-structure
+    statement:
+      ru: "В The End of the Road Люсия прикрывает с вертолёта, Джейсон пробивается через пентхаус Джорджо к жёсткому диску, потом Люсия уходит с падающего крана, Джейсон вытаскивает её из-под завала в гараже, и оба уезжают от вертолёта; в прыжке надо стрелять по его экипажу."
+      en: "In The End of the Road Lucia covers from a helicopter while Jason fights through Giorgio's penthouse to the hard drive, then Lucia escapes a falling crane, Jason pulls her from the rubble in the garage, and both drive off chased by a helicopter; shoot its crew during the jump."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-end-of-the-road
+        note: "Порядок"
+      - source: powerpyx-end-of-the-road
+        note: "Стрелять по экипажу"
+      - source: gtaboom-end-of-the-road
+        note: "То же"
+
+  - id: ch5-eotr-bridge
+    statement:
+      ru: "После башни пара едет к Кэлу на Keys, там небезопасно, и дальше на Fleming Key, где полиция перекрывает мост и появляется последний выбор."
+      en: "After the tower the couple drives to Cal's in the Keys, finds it unsafe and goes on to Fleming Key, where police block the bridge and the final choice appears."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-end-of-the-road
+        note: "Кэл, Fleming Key"
+      - source: gtaboom-end-of-the-road
+        note: "Небезопасно, перекрыто"
+      - source: vgc-end-of-the-road
+        note: "Блокпост на мосту"
+
+  - id: ch5-bridge-buttons
+    statement:
+      ru: "На мосту выбор на PS5: треугольник Swim For It, R2 No Surrender; после Swim For It выйти из машины тоже треугольником."
+      en: "On the bridge on PS5: Triangle is Swim For It, R2 is No Surrender; after Swim For It, Triangle again gets you out of the car."
+    status: unverified
+    confidence: low
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtaboom-end-of-the-road
+        note: "Треугольник и R2"
+      - source: meowdb-endings
+        note: "То же"

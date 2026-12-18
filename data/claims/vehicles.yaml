@@ -1,0 +1,838 @@
+id: vehicles
+title:
+  ru: "Транспорт: угон, продажа, тюнинг, ремонт"
+  en: "Vehicles: stealing, selling, tuning, repairs"
+spoiler: 1
+chapter_min: 1
+group: vehicles
+order: 10
+
+claims:
+  - id: vehicles-no-buying
+    statement:
+      ru: "Машину нельзя купить, как в автосалоне: её угоняют и регистрируют как личную за плату."
+      en: "You cannot buy a car from a dealer: you steal it and pay to register it as personal."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-acquire-vehicles
+        note: "Купить нельзя"
+      - source: gamerant-spend-money
+        note: "Can't buy cars"
+      - source: gamesradar-personal-vehicles
+        note: "Регистрация"
+      - source: screenrant-keep-stolen-cars
+        note: "Регистрация за плату"
+
+  - id: vehicles-garage-space-needed
+    statement:
+      ru: "Для регистрации нужно свободное место в гараже."
+      en: "Registering needs a free garage slot."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-keep-stolen-cars
+        note: "Место"
+      - source: gamerant-swap-plates
+        note: "То же"
+      - source: gamesradar-personal-vehicles
+        note: "То же"
+
+  - id: vehicles-registration-price-range
+    statement:
+      ru: "Первая регистрация у Мозеса бесплатная, дальше цена зависит от машины: от нескольких тысяч долларов до больше $20 000 за дорогие."
+      en: "The first registration with Moses is free; after that the fee depends on the car, from a few thousand dollars to over $20,000 for expensive ones."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-acquire-vehicles
+        note: "Первый источник"
+      - source: meowdb-owning-cars
+        note: "Таблица цен"
+      - source: gfinity-register-cars
+        note: "Первая бесплатно, дальше до $20000 и выше"
+      - source: redbull-beginners
+        note: "Дешёвые машины дешевле"
+
+  - id: vehicles-advanced-tracker-unlock
+    statement:
+      ru: "Машины с продвинутым трекером Pay 'n' Spray регистрирует в главе 4: после доставки '64 Declasse Mamba GT по миссии ¡Dale Mamba! и звонка Рэнди."
+      en: "Pay 'n' Spray registers cars with advanced trackers in Chapter 4, after you deliver the '64 Declasse Mamba GT from ¡Dale Mamba! and Randy calls."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-advanced-trackers
+        note: "Mamba GT, глава 4"
+      - source: gtabase-sell-cars
+        note: "То же"
+      - source: powerpyx-dale-mamba
+        note: "После доставки Mamba GT"
+      - source: meowdb-owning-cars
+        note: "То же"
+      - source: vice-advanced-tracker
+        note: "После Mamba GT и звонка Рэнди"
+
+  - id: vehicles-advanced-tracker-slow
+    statement:
+      ru: "Продвинутый трекер вызывает полицию, если ехать слишком медленно."
+      en: "An advanced tracker calls the police if you drive too slowly."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-randy-list
+        note: "Медленная езда"
+      - source: vice-toros
+        note: "То же"
+      - source: pcgamer-toros
+        note: "То же"
+      - source: gamerant-fastest-car
+        note: "То же"
+
+  - id: vehicles-car-heat-respray
+    statement:
+      ru: "Значок машины под звёздами розыска значит, что полиция знает вашу машину. Перекраска в Pay 'n' Spray снимает метку, можно и просто сменить машину."
+      en: "A car icon under the wanted stars means the police know your car. A Pay 'n' Spray respray clears it, or just switch cars."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-wanted
+        note: "Значок машины"
+      - source: keengamer-lose-cops
+        note: "Перекраска"
+      - source: gamesradar-respray
+        note: "То же"
+
+  - id: vehicles-pns-not-while-seen
+    statement:
+      ru: "В Pay 'n' Spray не заехать, пока полиция видит игрока и звёзды залиты."
+      en: "You cannot use Pay 'n' Spray while the police can see you and the stars are solid."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-respray
+        note: "Звёзды залиты"
+      - source: keengamer-lose-cops
+        note: "То же"
+      - source: pushsquare-wanted
+        note: "То же"
+
+  - id: vehicles-impound
+    statement:
+      ru: "Если игрока арестовали или убили за рулём своей машины, её увозят на штрафстоянку. Угнанные машины не эвакуируют, они пропадают."
+      en: "If you are arrested or killed in your own car, it goes to the impound. Stolen cars are not towed, they vanish."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-personal-vehicles
+        note: "Штрафстоянка"
+      - source: beebom-impound
+        note: "То же"
+      - source: pushsquare-wanted
+        note: "То же"
+
+  - id: vehicles-slim-jim
+    statement:
+      ru: "Отмычку Slim Jim выдаёт Мозес в главе 2."
+      en: "Moses gives you the Slim Jim in Chapter 2."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-swap-plates
+        note: "Мозес"
+      - source: gtabase-sell-cars
+        note: "То же"
+      - source: vice-money-fast
+        note: "То же"
+
+  - id: vehicles-buyers-moses-randy
+    statement:
+      ru: "Угнанные машины покупают Мозес с главы 2, только без трекера, и Рэнди с главы 3, дорогие."
+      en: "Stolen cars are bought by Moses from Chapter 2, tracker-free only, and by Randy from Chapter 3, expensive ones."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-sell-cars
+        note: "Покупатели по главам"
+      - source: gamesradar-sell-cars
+        note: "То же"
+      - source: gamerant-advanced-trackers
+        note: "Рэнди"
+
+  - id: vehicles-pns-buys-from
+    statement:
+      ru: "Pay 'n' Spray покупает машины с главы 3, после Welcome to Vice City."
+      en: "Pay 'n' Spray buys cars from Chapter 3, after Welcome to Vice City."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-sell-cars
+        note: "Глава 3"
+      - source: gamesradar-sell-cars
+        note: "То же"
+      - source: gamerant-advanced-trackers
+        note: "То же"
+      - source: meowdb-owning-cars
+        note: "В главе 1 только ремонт и покраска"
+      - source: beebom-sell-cars
+        note: "С главы 3"
+
+  - id: vehicles-pns-daily-limit
+    statement:
+      ru: "У Pay 'n' Spray есть дневной лимит на покупку машин."
+      en: "Pay 'n' Spray has a daily limit on buying cars."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-sell-cars
+        note: "Лимит"
+      - source: vice-money-fast
+        note: "То же"
+      - source: gtabase-sell-cars
+        note: "То же"
+
+  - id: vehicles-moses-limit
+    statement:
+      ru: "У Мозеса есть дневной бюджет на машины и пауза после каждой продажи."
+      en: "Moses has a daily budget for cars and a pause after each sale."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-sell-cars
+        note: "Бюджет"
+      - source: meowdb-owning-cars
+        note: "Пауза и дневной лимит"
+      - source: beebom-sell-cars
+        note: "Пауза после продажи до следующего дня"
+      - source: gameta-moses
+        note: "Дневной бюджет, сообщения игры"
+      - source: gtabites-moses
+        note: "Бюджет и пауза после продажи"
+    variants:
+      - statement:
+          ru: "У Мозеса лимита на продажу нет."
+          en: "Moses has no sale limit."
+        sources:
+          - source: vice-money-fast
+            note: "Без лимита"
+
+  - id: vehicles-condition-price
+    statement:
+      ru: "Целая машина продаётся дороже, цену заранее показывает приложение WAiNK."
+      en: "An undamaged car sells for more, and the WAiNK app shows the price in advance."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-sell-cars
+        note: "Состояние и WAiNK"
+      - source: gtabase-sell-cars
+        note: "То же"
+
+  - id: vehicles-sell-registered
+    statement:
+      ru: "Свою зарегистрированную машину можно продать в Pay 'n' Spray, например чтобы освободить место."
+      en: "Your registered car can be sold at Pay 'n' Spray, for instance to free a slot."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-sell-cars
+        note: "Продажа своей"
+      - source: gamerant-swap-plates
+        note: "То же"
+
+  - id: vehicles-toros-bonus
+    statement:
+      ru: "За целую Pegassi Toros Рэнди доплачивает $7 500 бонуса."
+      en: "Randy pays a $7,500 bonus for an intact Pegassi Toros."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pcgamer-toros
+        note: "Бонус"
+      - source: vice-toros
+        note: "То же"
+      - source: insidergaming-toros
+        note: "То же"
+
+  - id: vehicles-mod-shops-14
+    statement:
+      ru: "Мастерских 14: 12 в любой версии и 2 только в Ultimate Edition, у каждой своя специализация."
+      en: "There are 14 mod shops: 12 in every edition and 2 in the Ultimate Edition only, each with its own specialty."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-mod-shops
+        note: "14 мастерских, 2 из Ultimate Edition"
+      - source: gtabase-mod-shops
+        note: "То же, дата первой публикации не видна, правлена 2026-12-07"
+
+  - id: vehicles-first-mod-shop
+    statement:
+      ru: "Первая мастерская, Coastal Auto Care, открывается в главе 1 миссией Just a Scratch, там же бесплатно чинят и перекрашивают."
+      en: "The first mod shop, Coastal Auto Care, opens in Chapter 1 with Just a Scratch, where repairs and respray are free."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-mod-shops
+        note: "Coastal Auto Care"
+      - source: gamesradar-sell-cars
+        note: "Just a Scratch"
+
+  - id: vehicles-tuning-sections
+    statement:
+      ru: "В мастерской шесть разделов: Pro Builds, Cosmetics, Bodywork, Performance, Wheels и Interior. Покраска, ливреи, наклейки и номера лежат в Cosmetics."
+      en: "A mod shop has six sections: Pro Builds, Cosmetics, Bodywork, Performance, Wheels and Interior. Paint, liveries, decals and plates sit in Cosmetics."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-mod-shops
+        note: "Разделы"
+      - source: gamesradar-respray
+        note: "То же"
+      - source: gamerant-swap-plates
+        note: "Номера"
+      - source: gamingbible-car-mods
+        note: "То же"
+
+  - id: vehicles-nitrous
+    statement:
+      ru: "Нитро ставится на любую машину за $5 000 в разделе Performance > Boost и восстанавливается примерно за 30 секунд."
+      en: "Nitrous fits any car for $5,000 under Performance > Boost and recharges in about 30 seconds."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-nitrous
+        note: "$5000"
+      - source: beebom-nitrous
+        note: "То же"
+
+  - id: vehicles-tuning-lost-unregistered
+    statement:
+      ru: "Тюнинг машины без регистрации может пропасть: мастерская предупреждает об этом."
+      en: "Upgrades on an unregistered car can be lost, and the mod shop warns about it."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-swap-plates
+        note: "Только этот источник"
+      - source: meowdb-owning-cars
+        note: "Предупреждение мастерской"
+
+  - id: vehicles-types
+    statement:
+      ru: "В игре есть машины, мотоциклы, велосипеды, лодки и гидроциклы, самолёты и вертолёты."
+      en: "The game has cars, motorbikes, bicycles, boats and jet skis, planes and helicopters."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-personal-vehicles
+        note: "Машины и мотоциклы"
+      - source: redbull-fastest-cars
+        note: "Все классы"
+      - source: thegamer-planes
+        note: "Авиация"
+      - source: gamerant-refuel-boats
+        note: "Лодки"
+
+  - id: vehicles-motorbikes-register
+    statement:
+      ru: "Мотоциклы регистрируются так же, как машины, и занимают те же места в гаражах."
+      en: "Motorbikes register like cars and take the same garage slots."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-acquire-vehicles
+        note: "Регистрация"
+      - source: vice-garages
+        note: "Те же места"
+
+  - id: vehicles-flying-from-ch1
+    statement:
+      ru: "Летать можно с главы 1: гидросамолёт Mammoth Dodo и вертолёт Maverick стоят в Southwind у Sherwin Boatworks."
+      en: "You can fly from Chapter 1: a Mammoth Dodo seaplane and a Maverick helicopter sit at Sherwin Boatworks in Southwind."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pcgamer-first-plane
+        note: "Место"
+      - source: thegamer-planes
+        note: "То же"
+
+  - id: vehicles-aircraft-not-owned
+    statement:
+      ru: "Самолёт, вертолёт или лодку зарегистрировать нельзя. Исключение одно: после линии доставок Пита его Dodo и ангар на аэродроме Sundown остаются у Джейсона."
+      en: "Planes, helicopters and boats cannot be registered. The one exception: after Pete's delivery chain his Dodo and hangar at Sundown Private Airfield are Jason's."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-acquire-vehicles
+        note: "Только этот источник, Game Rant подтверждает только для вертолётов"
+      - source: spawningpoint-aircraft
+        note: "Нельзя регистрировать, ангаров нет"
+      - source: xboxplay-keep-planes
+        note: "Dodo и ангар Пита"
+      - source: gamerant-keep-planes
+        note: "Dodo единственный, ангар 3 в Sundown"
+      - source: gtaboom-over-and-out
+        note: "Самолёт Пита в любое время"
+
+  - id: vehicles-thrax-fastest
+    statement:
+      ru: "Самой быстрой машиной называют Truffade Thrax. Вариант Andrew Node's Thrax стоит в гараже особняка на Starfish Island, регистрация $70 000."
+      en: "The Truffade Thrax is named the fastest car. The Andrew Node's Thrax variant sits in a mansion garage on Starfish Island, registration $70,000."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-fastest-car
+        note: "Самая быстрая"
+      - source: redbull-fastest-cars
+        note: "То же"
+      - source: gamesradar-cars
+        note: "Место и цена"
+
+  - id: vehicles-speed-scale
+    statement:
+      ru: "Скорость в игре показана шкалой от 0 до 10, а не в км/ч: у Andrew Node's Thrax 9.2, у обычного Thrax 8.7."
+      en: "Speed is shown on a 0 to 10 scale, not in km/h: 9.2 for Andrew Node's Thrax, 8.7 for the regular Thrax."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-fastest-cars
+        note: "Только этот источник"
+      - source: beebom-fastest-cars
+        note: "Thrax 8,7 из 10"
+      - source: gamesgg-fastest-cars
+        note: "9,2 и 8,7, не км/ч"
+
+  - id: vehicles-penumbra-ff
+    statement:
+      ru: "Maibatsu '97 Penumbra FF стоит в гараже виллы на Vespucci Island, регистрация $6 750."
+      en: "The Maibatsu '97 Penumbra FF sits in a villa garage on Vespucci Island, registration $6,750."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-cars
+        note: "Северная сторона острова"
+      - source: redbull-early-cars
+        note: "Центр острова"
+      - source: beebom-register-moses
+        note: "Цена"
+
+  - id: vehicles-firebug-dominator
+    statement:
+      ru: "Vapid Firebug Dominator стоит у мотеля La Cascara в Port Gellhorn, нитро и нагнетатель у него с завода."
+      en: "The Vapid Firebug Dominator sits at the La Cascara motel in Port Gellhorn, with factory nitrous and a supercharger."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-early-cars
+        note: "Место"
+      - source: gfinity-register-first
+        note: "То же"
+      - source: beebom-register-moses
+        note: "То же"
+
+  - id: vehicles-caracara
+    statement:
+      ru: "Особый Vapid Caracara 4x4 стоит в огороженном дворе у June Warehouse в Port Gellhorn, в багажник входит шесть сумок."
+      en: "A special Vapid Caracara 4x4 sits in a fenced yard by June Warehouse in Port Gellhorn, its trunk holds six bags."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-early-cars
+        note: "Место"
+      - source: gfinity-register-first
+        note: "То же"
+
+  - id: vehicles-kamacho-gunrunner
+    statement:
+      ru: "Canis Kamacho Gunrunner с лебёдкой стоит на складе Leonida Carrier Warehouse в Balsero."
+      en: "The Canis Kamacho Gunrunner with a winch sits at the Leonida Carrier Warehouse in Balsero."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-early-cars
+        note: "Место"
+      - source: gfinity-register-first
+        note: "То же"
+
+  - id: vehicles-fuel
+    statement:
+      ru: "Машинам нужно топливо: заправка на АЗС, электромобили заряжаются на станциях, уровень видно над миникартой по кнопке ↓."
+      en: "Cars need fuel: fill up at gas stations, electric cars charge at stations, and the level shows above the minimap on ↓."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-refuel
+        note: "Заправка"
+      - source: pcgamer-refuel-repair
+        note: "То же"
+
+  - id: vehicles-gas-station-repair
+    statement:
+      ru: "На АЗС машину можно починить, цена зависит от повреждений."
+      en: "Gas stations repair cars, the price depends on the damage."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-repair
+        note: "Ремонт"
+      - source: pcgamer-refuel-repair
+        note: "То же"
+      - source: gamesradar-refuel
+        note: "То же"
+
+  - id: vehicles-gas-station-repair-extent
+    statement:
+      ru: "Ремонт на АЗС не доводит машину до 100% и не чинит критические поломки."
+      en: "Gas station repairs do not reach 100% and do not fix critical damage."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-repair
+        note: "Не до 100%"
+      - source: gtabase-modshops-repairs
+        note: "На АЗС мелкий ремонт"
+      - source: clutchpoints-repair
+        note: "Двигатель полностью не чинят"
+      - source: keengamer-car-damage
+        note: "Мелкий ремонт, двигатель нет"
+    variants:
+      - statement:
+          ru: "На АЗС машину чинят полностью."
+          en: "Gas stations repair the car fully."
+        sources:
+          - source: pcgamer-refuel-repair
+            note: "Просто чинят"
+
+  - id: vehicles-scooter-bros
+    statement:
+      ru: "Приложение Scooter Bros открывается после миссии Moses в главе 2: за плату доставляет и восстанавливает свою машину и забирает её со штрафстоянки."
+      en: "The Scooter Bros app opens after Moses in Chapter 2: for a fee it delivers and restores your car and fetches it from the impound."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-scooter-bros
+        note: "Открытие"
+      - source: gamerant-scooter-premium
+        note: "То же"
+      - source: beebom-impound
+        note: "Штрафстоянка"
+      - source: gamesradar-personal-vehicles
+        note: "Услуги"
+      - source: gamerant-swap-plates
+        note: "То же"
+
+  - id: vehicles-scooter-premium-daily
+    statement:
+      ru: "Premium в Scooter Bros оплачивается один раз и даёт 3 бесплатные услуги в день."
+      en: "Scooter Bros Premium is a one-time payment for 3 free services a day."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-scooter-bros
+        note: "3 в день"
+      - source: gamerant-scooter-premium
+        note: "То же"
+
+  - id: vehicles-scooter-premium-price
+    statement:
+      ru: "Premium в Scooter Bros стоит $12 500."
+      en: "Scooter Bros Premium costs $12,500."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: thegamer-scooter-bros
+        note: "$12500"
+      - source: gtabase-repair-free
+        note: "$12500"
+      - source: meowdb-owning-cars
+        note: "$12500 разово"
+      - source: allthings-scooter-bros
+        note: "Кнопка Upgrade за $12500"
+      - source: gametyrant-scooter-premium
+        note: "$12500 разово"
+    variants:
+      - statement:
+          ru: "Premium стоит $12 000."
+          en: "Premium costs $12,000."
+        sources:
+          - source: gamerant-scooter-premium
+            note: "$12000"
+          - source: gamerant-spend-money
+            note: "То же"
+
+  - id: vehicles-scooter-repair
+    statement:
+      ru: "Scooter Bros чинит машины за плату, и в проверке GTABase бесплатные услуги Premium ремонт не покрыли."
+      en: "Scooter Bros repairs cars for a fee, and in GTABase's test Premium's free services did not cover a repair."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-repair-free
+        note: "Ремонт за $925 при Premium"
+      - source: gfinity-repair
+        note: "Чинит за плату"
+      - source: allthings-scooter-bros
+        note: "В приложении Repair с ценой"
+    variants:
+      - statement:
+          ru: "Бесплатные услуги Premium включают ремонт."
+          en: "Premium's free services include repairs."
+        sources:
+          - source: gamerant-spend-money
+            note: "Ремонт в Premium"
+          - source: gametyrant-scooter-premium
+            note: "Premium включает бесплатный ремонт"
+      - statement:
+          ru: "Scooter Bros только доставляет и не чинит."
+          en: "Scooter Bros only delivers and does not repair."
+        sources:
+          - source: gamesradar-repair
+            note: "Без ремонта"
+
+  - id: vehicles-boats-fuel
+    statement:
+      ru: "Лодки и гидроциклы тратят топливо, надёжно заправить их можно только перезагрузкой сохранения, чинить их нельзя."
+      en: "Boats and jet skis burn fuel, reloading a save is the only sure refuel, and they cannot be repaired."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-refuel-boats
+        note: "Только этот источник"
+      - source: xboxplay-refuel-boats
+        note: "Заправки нет, только перезагрузка"
+
+  - id: vehicles-bonus-garages
+    statement:
+      ru: "Бонусные гаражи: Shore Court за предзаказ, Paradise в Watson Bay в Ultimate Edition и Crosstown с GTA+ с главы 3."
+      en: "Bonus garages: Shore Court for pre-order, Paradise in Watson Bay in the Ultimate Edition and Crosstown with GTA+ from Chapter 3."
+    status: disputed   # место Paradise расходится с story-dominator-buggy
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: vice-garages
+        note: "Бонусные гаражи"
+      - source: redbull-garages
+        note: "То же"
+      - source: gamerant-garages
+        note: "То же"
+    variants:
+      - statement:
+          ru: "Paradise Garage стоит в Grassrivers."
+          en: "Paradise Garage is in Grassrivers."
+        sources:
+          - source: allthings-dominator-buggy
+            note: "Paradise Garage в Grassrivers"
+
+  - id: vehicles-buckme-gold-garage-discount
+    statement:
+      ru: "На уровне BuckMe Gold гаражи дешевле на 20%."
+      en: "At BuckMe Gold garages cost 20% less."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-garages
+        note: "Скидка 20%"
+      - source: theclick-buckme-gold
+        note: "То же"
+
+  - id: vehicles-patch-fixes
+    statement:
+      ru: "По заметкам Rockstar, патч 930.087.001 исправил: выброс из машины в Pay 'n' Spray, недоступные Pay 'n' Spray, тихую сигнализацию штрафстоянки, провалы машин под землю и застревание в Joey's Mod Shop."
+      en: "According to Rockstar's notes, patch 930.087.001 fixed: being thrown out of the car in Pay 'n' Spray, unavailable Pay 'n' Spray, a silent impound alarm, cars falling through the ground and getting stuck in Joey's Mod Shop."
+    status: verified
+    confidence: high
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Записи от 30 ноября и 8 декабря; KeenGamer и Game Informer их пересказывают"
+
+  - id: gtaplus-elegy
+    statement:
+      ru: "С GTA+ с главы 3 можно забрать '90 Annis Venturas BLVD Elegy; машина, забранная при подписке, остаётся и после её окончания."
+      en: "With GTA+ the '90 Annis Venturas BLVD Elegy can be claimed from Chapter 3; a car claimed while subscribed stays after the subscription ends."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: rockstar-gta-plus
+        note: "Машина с главы 3"
+      - source: playerone-gtaplus
+        note: "Машина и гараж в Crosstown с главы 3"
+      - source: pushsquare-gtaplus
+        note: "Остаётся навсегда, если забрана при подписке"
+      - source: gamerant-gtaplus-story
+        note: "Забранное остаётся после отмены"

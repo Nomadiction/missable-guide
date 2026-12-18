@@ -1,0 +1,226 @@
+# Источники темы "100%: чеклист, коллекции, трофеи". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: redbull-100-checklist
+  name: "Red Bull, GTA 6 100% Checklist"
+  url: https://www.redbull.com/us-en/gta-6-100-percent-checklist
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-card-sets
+  name: "Red Bull, Collectible Card Sets"
+  url: https://www.redbull.com/us-en/gta-6-collectible-card-sets
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-100-checklist
+  name: "Game Rant, 100% Checklist"
+  url: https://gamerant.com/gta-6-100-percent-checklist/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-strangers-freaks
+  name: "Game Rant, All Strangers and Freaks Missions"
+  url: https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-side-missions
+  name: "KeenGamer, All Side Missions and Questlines"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-side-missions-and-questlines-walkthrough/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-kenton
+  name: "KeenGamer, All 7 Kenton's Treasure Sets"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-watches
+  name: "KeenGamer, All 34 Luxury Watches"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thegamer-trophy-guide
+  name: "TheGamer, Achievement and Trophy Guide"
+  url: https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/
+  tier: B
+  kind: editorial
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: thegamer-how-long
+  name: "TheGamer, How Long to Beat and 100%"
+  url: https://www.thegamer.com/gta-6-how-long-does-it-take-to-beat-complete-100-percent-chapters/
+  tier: B
+  kind: editorial
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-flamingos
+  name: "Push Square, Cocaine Flamingo Locations"
+  url: https://www.pushsquare.com/guides/gta-6-cocaine-flamingo-locations
+  tier: B
+  kind: editorial
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-styles
+  name: "Push Square, Magazine Style Locations"
+  url: https://www.pushsquare.com/guides/gta-6-magazine-style-locations
+  tier: B
+  kind: editorial
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-trophy-list
+  name: "GamesRadar+, Trophy and Achievement List"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-how-long
+  name: "GamesRadar+, How Long to Beat"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-long-to-beat-length/
+  tier: B
+  kind: editorial
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-cards
+  name: "Gfinity, All Collectible Cards Guide"
+  url: https://www.gfinityesports.com/article/gta-6-all-collectible-cards-guide-sets-locations-100-rules
+  tier: B
+  kind: editorial
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamingbible-first-100
+  name: "Gaming Bible, Complete Game Achievement"
+  url: https://www.gamingbible.com/news/gta-6-complete-game-mythic-achievement-115049-20261129
+  tier: B
+  kind: editorial
+  origin: player-checklist-screenshot
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-100-hardest
+  name: "Screen Rant, 100% Completion Hardest Trophy"
+  url: https://screenrant.com/gta-6-100-completion-hardest-trophy-achievement/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: fextralife-strangers
+  name: "Fextralife, Strangers & Freaks"
+  url: https://gta6.wiki.fextralife.com/Strangers_&_Freaks
+  tier: C
+  kind: fan_db
+  origin: fextralife
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: allthings-vehicle-count
+  name: "AllThings.How, How Many Vehicles Are in GTA 6"
+  url: https://allthings.how/?p=362666
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-weapon-count
+  name: "AllThings.How, How Many Weapons Are in GTA 6"
+  url: https://allthings.how/?p=362989
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-checklist
+  name: "NiaDB, GTA 6 100% Checklist"
+  url: https://meowdb.com/gta6/checklist
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-missions
+  name: "NiaDB, GTA 6 Missions List"
+  url: https://meowdb.com/gta6/missions
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-trophies
+  name: "NiaDB, GTA 6 Trophies"
+  url: https://meowdb.com/gta6/trophies
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: alcasthq-strangers
+  name: "AlcastHQ, GTA 6 Strangers and Freaks"
+  url: https://alcasthq.com/gta-6-strangers-and-freaks/
+  tier: D
+  kind: guide
+  origin: alcasthq
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gfinity-waink
+  name: "Gfinity, GTA 6: All WAiNK Locations"
+  url: https://www.gfinityesports.com/article/gta-6-all-waink-locations-landmarks-curiosities-sculptures-tags
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-deck-trophy
+  name: "gta.wiki, Don't Touch My Deck"
+  url: https://gta.wiki/w/Don%27t_Touch_My_Deck
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11

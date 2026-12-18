@@ -1,0 +1,55 @@
+# Источники темы "Места медитации". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gamesradar-meditation
+  name: "GamesRadar+, All 11 GTA 6 meditation spots and how to actually meditate"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vice-focus-meditation
+  name: "Vice, How to Increase Focus in GTA 6"
+  url: https://www.vice.com/en/article/gta-6-how-to-increase-focus-meditation-locations/
+  tier: B
+  kind: guide
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gameinformer-meditation
+  name: "Game Informer, Don't Ignore Meditation In Grand Theft Auto VI"
+  url: https://gameinformer.com/tips-tricks/2026/11/30/dont-ignore-meditation-in-grand-theft-auto-vi-it-helps-you-shoot-better
+  tier: B
+  kind: editorial
+  origin: gameinformer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabase-meditation-guide
+  name: "GTABase, How to Meditate in GTA 6: All Meditation Locations and Rewards"
+  url: https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: fextralife-meditation
+  name: "Fextralife GTA 6 Wiki, All Meditation Spot Locations"
+  url: https://gta6.wiki.fextralife.com/All_Meditation_Spot_Locations
+  tier: C
+  kind: fan_db
+  origin: fextralife
+  licence: CC BY-NC-SA
+  accessed_at: 2026-12-11
+
+- id: dexerto-meditation-map
+  name: "Dexerto GTA 6 Wiki, All Meditation Spot Locations"
+  url: https://www.dexerto.com/wikis/gta-6/meditation-spot-locations/
+  tier: D
+  kind: guide
+  origin: dexerto
+  licence: all rights reserved
+  accessed_at: 2026-12-11

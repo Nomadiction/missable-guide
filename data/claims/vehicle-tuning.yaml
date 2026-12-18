@@ -1,0 +1,467 @@
+id: vehicle-tuning
+title:
+  ru: "Тюнинг и мастерские"
+  en: "Tuning and mod shops"
+spoiler: 1
+chapter_min: 1
+group: vehicles
+order: 20
+
+claims:
+  - id: modshops-names-specialties
+    statement:
+      ru: "Мастерских 14, у каждой свой класс: Coastal Auto Care (ретро), Capri Classic (масл-кары), Two Wheel Fury Motorsport (спортбайки), Euroform Automotive (люкс), Vice Auto Customs (тюнеры), Lowballers Customs (лоурайдеры), Vice Vinyl (плёнки и ливреи), Stockyard Speedshop (хот-роды), Whisler Motorsport (гоночные), Dirt Merchants (кроссовые мотоциклы), Wasteland Off-Road (внедорожники), Ledford Motorcycle Workshop (чопперы), Rideout Customs (донки) и One-Eyed Willie's Auto Shop (внедорожники и ручные ливреи)."
+      en: "The 14 mod shops each serve one class: Coastal Auto Care (retro), Capri Classic (muscle), Two Wheel Fury Motorsport (sports bikes), Euroform Automotive (luxury), Vice Auto Customs (tuner), Lowballers Customs (lowriders), Vice Vinyl (wraps and liveries), Stockyard Speedshop (hot rods), Whisler Motorsport (racing), Dirt Merchants (dirt bikes), Wasteland Off-Road (off-road), Ledford Motorcycle Workshop (choppers), Rideout Customs (donks) and One-Eyed Willie's Auto Shop (off-road and hand-painted liveries)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-mod-shops
+        note: "Все 14 с классами"
+      - source: gtawiki-mod-garages
+        note: "Тот же список по классам"
+      - source: gamesgg-mod-shops
+        note: "Тот же список"
+
+  - id: modshops-ultimate-from-ch1
+    statement:
+      ru: "Rideout Customs и One-Eyed Willie's Auto Shop работают только в Ultimate Edition и открыты с главы 1."
+      en: "Rideout Customs and One-Eyed Willie's Auto Shop are Ultimate Edition only and open from Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-mod-shops
+        note: "Ultimate Edition, с главы 1"
+      - source: pushsquare-ultimate-items
+        note: "Обе с главы 1"
+      - source: gtawiki-mod-garages
+        note: "Две эксклюзивные мастерские"
+
+  - id: modshops-specialist-blue-wrench
+    statement:
+      ru: "Общие доработки делает любая мастерская, а полный набор для класса машины есть только у профильной, на карте она отмечена синим гаечным ключом."
+      en: "Any mod shop does general upgrades, but the full catalogue for a car's class is only at its specialist shop, marked on the map with a blue wrench."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-tips
+        note: "Синий ключ, общее везде"
+      - source: gtawiki-mod-garages
+        note: "Глубокий тюнинг у профильной"
+      - source: spawningpoint-customisation
+        note: "Ключ на миникарте"
+
+  - id: modshops-repair-first
+    statement:
+      ru: "Прежде чем ставить детали, мастерская требует починить машину."
+      en: "A mod shop makes you repair the car before fitting any parts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-fix-car-free
+        note: "Сначала ремонт"
+      - source: keengamer-mod-shops
+        note: "Ремонт до модификаций"
+      - source: meowdb-owning-cars
+        note: "Игра требует ремонт"
+
+  - id: modshops-tracker-register-first
+    statement:
+      ru: "Машину с трекером мастерская не тюнингует, пока её не зарегистрируют."
+      en: "Mod shops will not modify a car with a tracker until it is registered."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-toros
+        note: "Тюнинг только после регистрации"
+      - source: meowdb-owning-cars
+        note: "Трекер блокирует тюнинг"
+      - source: igeeksblog-trackers
+        note: "Трекер блокирует тюнинг"
+
+  - id: modshops-bank-account
+    statement:
+      ru: "Часть дорогих доработок оплачивается только с банковского счёта, наличными их не купить."
+      en: "Some pricier mod shop purchases can only be paid from the bank account, not with cash."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-mod-shops
+        note: "Часть сборок требует счёт"
+      - source: meowdb-mod-shops
+        note: "Пометка Needs a bank account"
+      - source: allthings-coastal-prices
+        note: "Stage 2 и нитро со счёта"
+
+  - id: modshops-stat-preview
+    statement:
+      ru: "Меню мастерской заранее показывает, как деталь меняет скорость, разгон, управляемость на асфальте и бездорожье и прочность."
+      en: "The mod shop menu previews how a part changes speed, acceleration, asphalt and off-road handling and strength."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-mod-shops
+        note: "Пять характеристик в меню"
+      - source: gamesgg-mod-shops
+        note: "Те же характеристики"
+
+  - id: probuilds-tiers
+    statement:
+      ru: "В Pro Builds готовые комплекты идут уровнями Standard, Advanced и Elite; для Ganado Джейсона Retro Build Standard стоит $1 535, Advanced $2 730, а цена Elite зависит от машины."
+      en: "Pro Builds sells full kits in Standard, Advanced and Elite tiers; for Jason's Ganado the Retro Build Standard costs $1,535 and Advanced $2,730, while the Elite price depends on the car."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-mod-shops
+        note: "$1535, $2730, Elite разный"
+      - source: gamesgg-mod-shops
+        note: "Те же цены"
+      - source: meowdb-mod-shops
+        note: "Retro от $1535"
+
+  - id: probuilds-retro-ultimate
+    statement:
+      ru: "В Ultimate Edition для Ganado Джейсона есть бесплатный Retro Build: Pro Builds, Full Kits, пункт Retro Build - Ultimate Edition, ставится в любой мастерской с главы 1."
+      en: "The Ultimate Edition adds a free Retro Build for Jason's Ganado under Pro Builds, Full Kits, Retro Build - Ultimate Edition, at any mod shop from Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: pushsquare-ultimate-items
+        note: "Full Kits, любая мастерская"
+      - source: keengamer-mod-shops
+        note: "Retro бесплатно"
+      - source: meowdb-mod-shops
+        note: "Retro бесплатно в UE"
+
+  - id: modshops-interior
+    statement:
+      ru: "В разделе Interior меняют отделку салона, обивку и цвет строчки, есть рукоятки КПП и рули."
+      en: "The Interior section changes trim, upholstery and stitching colour, and offers shifter heads and steering wheels."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-mod-shops
+        note: "Стиль, обивка, строчка"
+      - source: gamesgg-mod-shops
+        note: "Строчка на Ganado"
+      - source: meowdb-mod-shops
+        note: "Рукоятки и рули"
+
+  - id: modshops-underglow
+    statement:
+      ru: "Подсветка днища есть в разделе Cosmetics мастерской."
+      en: "Underglow is in the Cosmetics section of a mod shop."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-mod-shops
+        note: "Underglow в Cosmetics"
+      - source: meowdb-mod-shops
+        note: "Категория в меню"
+
+  - id: drift-setup
+    statement:
+      ru: "Drift Setup продаётся в Vice Auto Customs в меню Wheel Setup за $5 000, колёса после него поворачивают на больший угол."
+      en: "Drift Setup is sold at Vice Auto Customs in the Wheel Setup menu for $5,000 and lets the wheels turn further."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gamerant-drift
+        note: "$5000, Wheel Setup"
+      - source: xboxplay-drift
+        note: "То же, $5000"
+    variants:
+      - statement:
+          ru: "Drift Setup стоит $5 500."
+          en: "Drift Setup costs $5,500."
+        sources:
+          - source: spawningpoint-customisation
+            note: "$5500"
+          - source: meowdb-mod-shops
+            note: "$5500, со скидкой $4950"
+
+  - id: pns-respray-colours-price
+    statement:
+      ru: "Перекраска в Pay 'n' Spray предлагает пять простых цветов (красный, зелёный, серый, чёрный, синий) без текущего, а цена зависит от машины, примерно $100-400."
+      en: "A Pay 'n' Spray respray offers five plain colours (red, green, grey, black, blue), not the current one, at a price that depends on the car, about $100-400."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-pay-n-spray
+        note: "Пять цветов"
+      - source: meowdb-paint-plates
+        note: "$100 до $400"
+      - source: allthings-pay-n-spray
+        note: "Пять цветов, текущий закрыт"
+
+  - id: pns-repair-before-respray
+    statement:
+      ru: "В Pay 'n' Spray перекраска закрыта, пока машину не починили."
+      en: "At Pay 'n' Spray the respray stays locked until the car is repaired."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-pay-n-spray
+        note: "Сначала ремонт"
+      - source: meowdb-owning-cars
+        note: "Закрыта до ремонта"
+      - source: allthings-pay-n-spray
+        note: "Надпись о ремонте"
+
+  - id: gtaplus-modshop-discount
+    statement:
+      ru: "С подпиской GTA+ в мастерских скидка 10%."
+      en: "GTA+ gives 10% off at vehicle mod shops."
+    status: verified
+    confidence: high
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-gta-plus
+        note: "10% в мастерских"
+      - source: playerone-gtaplus
+        note: "То же"
+
+  - id: modding-challenges
+    statement:
+      ru: "Три испытания Shopping связаны с мастерскими: Vehicle Modder (5 модификаций), Custom Ride (больше $20 000 за один визит) и Serious Modder (больше $125 000 всего)."
+      en: "Three Shopping challenges involve mod shops: Vehicle Modder (5 mods), Custom Ride (over $20,000 in one visit) and Serious Modder (over $125,000 in total)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-mod-shops
+        note: "Три испытания Shopping"
+      - source: gtawiki-challenges-vi
+        note: "Те же условия"
+      - source: finalboss-mod-shops
+        note: "Vehicle Modder, пять"
+
+  - id: engine-transmission-stages
+    statement:
+      ru: "Двигатель улучшается стадиями, в меню есть Stage 4, а коробка уровнями, есть Level 3."
+      en: "The engine upgrades in stages, with Stage 4 on the menu, and the transmission in levels, with Level 3."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-mod-shops
+        note: "Stage 4 в меню"
+      - source: allthings-coastal-prices
+        note: "Stage 1 и 2 на Ganado"
+      - source: beebom-toros
+        note: "Stage 4 и Level 3 на Toros"
+
+  - id: pns-respray-needs-heat
+    statement:
+      ru: "Перекраска в Pay 'n' Spray доступна, только если полиция знает машину, иначе пункт закрыт."
+      en: "Pay 'n' Spray only offers a respray when the car is known to the police; otherwise the option is locked."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-pay-n-spray
+        note: "Надпись, что машину не ищут"
+      - source: spawningpoint-customisation
+        note: "Нужна известность у полиции"
+
+  - id: pns-count
+    statement:
+      ru: "Pay 'n' Spray в Леониде 19."
+      en: "There are 19 Pay 'n' Spray garages in Leonida."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-pay-n-spray
+        note: "19"
+      - source: allthings-pay-n-spray
+        note: "19"
+      - source: spawningpoint-customisation
+        note: "19"
+    variants:
+      - statement:
+          ru: "Pay 'n' Spray 14."
+          en: "There are 14 Pay 'n' Spray garages."
+        sources:
+          - source: finalboss-mod-shops
+            note: "Перечислены 14"
+
+  - id: no-armour-upgrade
+    statement:
+      ru: "В мастерской обычную машину не сделать пуленепробиваемой: такую защиту дают только особые машины с родными защищёнными деталями."
+      en: "A mod shop cannot make an ordinary car bulletproof; that protection comes only from special cars with factory protected parts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-bulletproof
+        note: "Брони тюнингом нет"
+      - source: spawningpoint-customisation
+        note: "Только дуги и каркасы"
+      - source: gamesgg-bulletproof
+        note: "Мастерская не сделает пуленепробиваемой"
+
+  - id: winch-offroad
+    statement:
+      ru: "Лебёдку ставят в мастерской (Bodywork > Towing) на часть пикапов и внедорожников."
+      en: "A winch can be fitted at a mod shop (Bodywork > Towing) on some pickups and off-roaders."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-owning-cars
+        note: "Лебёдка на Canis Crawler"
+      - source: gtawiki-caracara-4x4
+        note: "Лебёдка для буксировки"
+      - source: gamertweak-winch
+        note: "Bodywork > Towing"
+      - source: gtaboss-customization
+        note: "Bodywork > Towing > Winch"
+
+  - id: race-unlock-parts
+    statement:
+      ru: "Часть деталей открывается гонками: например, диски Police Issue Steelie за победы во всех гонках Mud Club."
+      en: "Some parts unlock through racing, for example Police Issue Steelie rims for winning every Mud Club race."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-mod-shops
+        note: "Все гонки Mud Club"
+      - source: spawningpoint-customisation
+        note: "Детали за гонки"
+
+  - id: joey-coastal
+    statement:
+      ru: "Coastal Auto Care держит механик Джоуи: двигатель (Full Engine) он чинит бесплатно, а по звонку чинит машину или подгоняет её."
+      en: "Coastal Auto Care is run by the mechanic Joey; he repairs the engine (Full Engine) for free, and if you call he repairs or delivers the car."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamerant-fix-car-free
+        note: "Джоуи, Coastal, звонок"
+      - source: beebom-just-a-scratch
+        note: "Джоуи владеет Coastal Auto Care"
+      - source: meowdb-joey
+        note: "Звонок для ремонта и доставки"
+      - source: keengamer-mod-shops
+        note: "Full Engine бесплатно"
+
+  - id: standout-registration
+    statement:
+      ru: "Если зарегистрировать уникальную машину (золотой значок), она теряет своё имя и номер, а исходную окраску можно вернуть в мастерской за плату."
+      en: "Registering a Standout car (gold icon) strips its unique name and plate; its original paint can be restored at a mod shop for a fee."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesfuze-registration
+        note: "Имя и номер пропадают"
+      - source: meowdb-paint-plates
+        note: "Restore Finish за плату"
+
+  - id: ganado-upgrades-lost
+    statement:
+      ru: "Вложения в Ganado из главы 1 не теряются насовсем: машина пропадает в конце главы 1, а после финала стоит в гараже McClane в Hamlet с тем же тюнингом."
+      en: "Money spent on the Chapter 1 Ganado is not lost for good: the car is gone at the end of Chapter 1 and waits in the McClane Garage in Hamlet after the finale with its mods."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-mod-shops
+        note: "Ganado по сюжету заменят"
+      - source: keengamer-jason-car
+        note: "После главы 5 в гараже McClane в Hamlet с тюнингом главы 1"
+      - source: insidergaming-jason-car
+        note: "После сюжета, ранний тюнинг сохранён"
+      - source: gamertweak-jason-car
+        note: "После сюжета вернётся с тюнингом"

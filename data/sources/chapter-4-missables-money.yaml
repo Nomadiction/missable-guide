@@ -1,0 +1,191 @@
+# Источники темы "Глава 4: что не пропустить и деньги". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: vgc-ch4-missions
+  name: "VGC, GTA 6 Chapter 4 Mission List"
+  url: https://www.videogameschronicle.com/guide/gta-6-chapter-4-mission-list/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-vcia-takedown
+  name: "VGC, VCIA Takedown Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-vcia-takedown-walkthrough-all-rewards-and-missable-weapons/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-mission-list
+  name: "Red Bull, GTA 6 Complete Mission List"
+  url: https://www.redbull.com/ca-en/gta-6-complete-mission-list
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-ch4-missables
+  name: "Beebom, GTA 6 Chapter 4 Missables"
+  url: https://beebom.com/gta-6-chapter-4-missables-items/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+
+- id: screenrant-ch4-missables
+  name: "Screen Rant, Chapter 4 Missable Weapons, Vehicles and Missions"
+  url: https://screenrant.com/gta-6-chapter-4-missable-weapons-vehicles-missions-collectibles/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-steroids
+  name: "Screen Rant, Steroids Choice in Making Gainz"
+  url: https://screenrant.com/gta-6-steroids-accept-decline-making-gainz-choice/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-omar
+  name: "Screen Rant, Kill or Spare Omar in VCIA Takedown"
+  url: https://screenrant.com/gta-6-kill-spare-omar-vcia-takedown/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-steroids
+  name: "Game Rant, Steroids Choice and Lucia's Body"
+  url: https://gamerant.com/gta-6-steroids-choice-lucia-body-changes/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: comicbook-missable-rewards
+  name: "ComicBook.com, Every Major Missable Mission Reward by Chapter"
+  url: https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/
+  tier: B
+  kind: editorial
+  origin: comicbook
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-softlock
+  name: "Player.One, Softlock Bug Prevents Finishing the Story"
+  url: https://www.player.one/gta-6-softlock-bug-prevents-players-finishing-games-main-story-164649
+  tier: B
+  kind: editorial
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-story-choices
+  name: "KeenGamer, All Major Story Choices and Consequences"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-major-story-choices-and-their-consequences/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-bank-robbery
+  name: "KeenGamer, Best Bank Robbery Guide"
+  url: https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-phone-contacts
+  name: "KeenGamer, All Known Phone Contacts"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-known-phone-contacts-and-what-they-do/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-pool-day
+  name: "GTA BOOM, Pool Day Walkthrough"
+  url: https://www.gtaboom.com/gta-6-pool-day-walkthrough-a87b
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gameriv-steroids
+  name: "GameRiv, Making Gainz: Accept or Decline Steroids"
+  url: https://gameriv.com/gta-6-making-gainz-accept-decline-steroids/
+  tier: D
+  kind: guide
+  origin: gameriv
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-ch4-missables
+  name: "games.gg, Chapter 4 missables and items"
+  url: https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-softlock
+  name: "Beebom, GTA 6 Softlock Bug Blocks Players from Finishing the Story"
+  url: https://beebom.com/gta-6-story-softlock-bug-how-to-fix/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesradar-steroids
+  name: "GamesRadar+, Should you take steroids in the GTA 6 Making Gainz mission?"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-steroids
+  name: "Insider Gaming, Should You Take Steroids in GTA 6? Lucia Gym Missions, Explained"
+  url: https://insider-gaming.com/lucia-steroids-gta-6-gym-missions-explained/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-choices
+  name: "NiaDB, GTA 6 Choices"
+  url: https://meowdb.com/gta6/choices
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabase-steroids
+  name: "GTABase, How to Get Steroids in GTA 6 and Are They Worth It?"
+  url: https://www.gtabase.com/gta-6/articles/how-to-get-steroids-in-gta-6-and-are-they-worth-it
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11

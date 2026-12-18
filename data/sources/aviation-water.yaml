@@ -1,0 +1,199 @@
+# Источники темы "Авиация, лодки и дайвинг". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: keengamer-fighter-jet
+  name: "KeenGamer, GTA 6: How to Get a Fighter Jet, Plane and Helicopter"
+  url: https://www.keengamer.com/articles/guides/gta-6-how-to-get-a-fighter-jet-plane-and-helicopter/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-jets
+  name: "Beebom, How to Get Jets in GTA 6"
+  url: https://beebom.com/how-to-get-jets-in-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-six-stars
+  name: "Beebom, How to Get Six Star Wanted Level in GTA 6"
+  url: https://beebom.com/how-to-get-six-star-wanted-level-in-gta-6-quickly/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-fighter-jet
+  name: "games.gg, GTA 6 Fighter Jet Location"
+  url: https://games.gg/grand-theft-auto-vi/guides/gta-6-fighter-jet-location/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-jet
+  name: "Insider Gaming, jet in GTA 6"
+  url: https://insider-gaming.com/jet-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-parachute
+  name: "PowerPyx, GTA 6 How to Get Parachute"
+  url: https://powerpyx.com/gta-6-how-to-get-parachute
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-parachute
+  name: "Beebom, How to Get a Parachute in GTA 6"
+  url: https://beebom.com/gta-6-parachute-guide/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: shacknews-parachute
+  name: "Shacknews, How to get a parachute in GTA 6"
+  url: https://www.shacknews.com/article/151460/how-to-get-a-parachute-in-gta-6
+  tier: D
+  kind: guide
+  origin: shacknews
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-parachute
+  name: "Insider Gaming, parachute in GTA 6"
+  url: https://insider-gaming.com/parachute-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-jasons-boat
+  name: "Game Rant, How to Fix Jason's Boat in GTA 6"
+  url: https://gamerant.com/what-do-fix-jasons-boat-sinks-gta-6/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-boat-sinking
+  name: "games.gg, GTA 6 boat sinking"
+  url: https://games.gg/grand-theft-auto-vi/guides/gta-6-boat-sinking-why-it-happens-and-how-to-get-your-boat-back/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-scuba
+  name: "Insider Gaming, GTA 6 scuba gear location"
+  url: https://insider-gaming.com/gta-6-scuba-gear-location/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: dtgre-scuba
+  name: "DTG Reviews, Scuba Gear Disappeared After Island Dreams?"
+  url: https://www.dtgre.com/2026/11/gta-6-scuba-gear-missing-jasons-boat-kenton-fix.html
+  tier: D
+  kind: guide
+  origin: dtgre
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-scuba
+  name: "AllThings.How, GTA 6 Scuba Gear in Island Dreams"
+  url: https://allthings.how/?p=365418
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-seaplane
+  name: "AllThings.How, GTA 6 Sea Plane Controls"
+  url: https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-knife-flights
+  name: "PowerPyx, GTA 6 All Knife Flight Locations"
+  url: https://www.powerpyx.com/?p=376969
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-knife-flights
+  name: "games.gg, All 40 Knife Flight Locations"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-knife-flight-locations/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-knife-flights
+  name: "AllThings.How, Knife Flight Locations: All 40 Gaps"
+  url: https://allthings.how/?p=373244
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: timesaver-stunts
+  name: "Timesaver.gg, GTA 6 Stunts"
+  url: https://timesaver.gg/blog/gta-6-stunts
+  tier: D
+  kind: guide
+  origin: timesaver
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtaboss-black-dragon-mallard
+  name: "gtaboss.gg, Lapwing Black Dragon Mallard"
+  url: https://www.gtaboss.gg/gta-6/vehicles/lapwing-black-dragon-mallard
+  tier: D
+  kind: fan_db
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: ofzen-plane-early
+  name: "Of Zen and Computing, How to Get a Plane Early in GTA 6"
+  url: https://www.ofzenandcomputing.com/how-to-get-a-plane-early-in-gta-6/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: theclick-helicopters
+  name: "TheClick, GTA 6 Helicopter Locations"
+  url: https://theclick.gg/gta-6-helicopter-locations
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-12

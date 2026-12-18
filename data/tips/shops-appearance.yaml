@@ -1,0 +1,7 @@
+- id: tip-throwaway-outfit
+  topic: shops-appearance
+  priority: 3
+  advice:
+    ru: "Если при розыске нет машины с нарядами, зайдите в магазин одежды и заберите одноразовый наряд, пригрозив продавцу."
+    en: "If you are wanted and have no car with outfits, step into a clothing store and take a throwaway outfit by threatening the staff."
+  based_on: [throwaway-outfit]

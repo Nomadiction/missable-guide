@@ -1,0 +1,253 @@
+# Источники темы "Машины из сюжета". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: vice-ganado
+  name: "VICE, Jason's Vapid Ganado After Chapter 1"
+  url: https://www.vice.com/en/article/gta-6-jasons-vapid-ganado-after-chapter-1/
+  tier: B
+  kind: editorial
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-jasons-truck
+  name: "GTABase, How to Get Jason's Truck Back"
+  url: https://www.gtabase.com/gta-6/articles/how-to-get-jasons-truck-from-chapter-1-back-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-jason-car
+  name: "Insider Gaming, Can You Get Jason's Car Back in GTA 6"
+  url: https://insider-gaming.com/can-you-get-jasons-car-back-in-gta-6-hidden-garage-location-explained/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamertweak-jason-car
+  name: "Gamertweak, Get Jason's Car, Bike, Stash Cash Back After Chapter 1"
+  url: https://gamertweak.com/get-jasons-car-bike-stash-cash-back-after-chapter-1-gta-6/
+  tier: D
+  kind: guide
+  origin: gamertweak
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vice-helicopters
+  name: "VICE, GTA 6 Helicopter Locations"
+  url: https://www.vice.com/en/article/gta-6-helicopter-locations/
+  tier: B
+  kind: guide
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: xboxplay-keep-helicopters
+  name: "Xbox Play, GTA 6 Keep Helicopters: Where to Store Choppers"
+  url: https://xboxplay.games/gta-6/gta-6-keep-helicopters-where-to-store-save-choppers-77757
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-1010-murals
+  name: "Beebom, GTA 6 1010 Mural Locations: How to Get Free '95 Grotti Cheetah"
+  url: https://beebom.com/gta-6-1010-mural-locations/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-pink-growler
+  name: "GTA BOOM, Vanessa's Garage and Pink Growler"
+  url: https://www.gtaboom.com/gta-6-vanessas-garage-and-pink-growler-7339
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-laptop-puzzle
+  name: "Player.One, Free Sports Car and Secret Garage From a Chapter 3 Laptop Puzzle"
+  url: https://www.player.one/gta-6-players-can-unlock-free-sports-car-secret-garage-solving-chapter-3-laptop-puzzle-164688
+  tier: B
+  kind: editorial
+  origin: game8
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-garages
+  name: "KeenGamer, GTA 6 All Garage Locations and Prices"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: spawningpoint-cutoffs
+  name: "Spawning Point, GTA 6 Chapter Cutoffs, Bayside Laptop, Missable Rewards"
+  url: https://spawningpoint.com/article/gta-6-chapter-cutoffs-bayside-laptop-missable-rewards-2026
+  tier: D
+  kind: guide
+  origin: spawningpoint
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-tempesta
+  name: "PowerPyx, GTA 6 Collect the Tempesta Walkthrough"
+  url: https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: finalboss-moses
+  name: "FinalBoss, GTA 6 Moses Vehicle Locations"
+  url: https://finalboss.io/gta-6-moses-vehicle-deliveries
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-dominator-buggy
+  name: "AllThings.How, How to Get the Dominator Buggy at Paradise Garage"
+  url: https://allthings.how/gta-6-dominator-buggy/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-giorgio-penthouse
+  name: "AllThings.How, Giorgio's Penthouse Safehouse"
+  url: https://allthings.how/gta-6-giorgios-penthouse-safehouse/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: xboxplay-tulip
+  name: "Xbox Play, GTA 6 How to Get the Declasse '72 Tulip"
+  url: https://xboxplay.games/gta-6/gta-6-how-to-get-the-declasse-apos72-tulip-location-77600
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: finalboss-growler
+  name: "FinalBoss, GTA 6 Vanessa's Growler Guide"
+  url: https://finalboss.io/gta-6-vanessas-growler-garage-code-location
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-ultimate-bonuses
+  name: "Red Bull, GTA 6: All Ultimate Edition bonus content and where to find it"
+  url: https://www.redbull.com/ca-en/gta-6-ultimate-edition-bonuses
+  tier: B
+  kind: guide
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: pushsquare-ultimate-items
+  name: "Push Square, GTA 6: How to Get Ultimate Edition Items & Pre-Order Bonuses"
+  url: https://www.pushsquare.com/guides/gta-6-how-to-get-ultimate-edition-items-and-pre-order-bonuses
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-tulip
+  name: "Game Rant, GTA 6: How to Get Declasse '72 Tulip Muscle Car"
+  url: https://gamerant.com/gta-6-declasse-72-tulip-location-muscle-car/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-savage-glory
+  name: "VGC, GTA 6 Operation Savage Glory walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-operation-savage-glory-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesradar-toros
+  name: "GamesRadar+, Where to steal a GTA 6 Pegassi Toros for Randy"
+  url: https://www.gamesradar.com/games/grand-theft-auto/gta-6-pegassi-toros/
+  tier: B
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-growler
+  name: "Beebom, How to Get Vanessa's Growler in GTA 6"
+  url: https://beebom.com/gta-6-vanessas-growler-pink-porsche-location-stats/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesfuze-penthouse
+  name: "GamesFuze, GTA 6: How to unlock the penthouse and supercar garage"
+  url: https://gamesfuze.com/guides/gta-6-how-to-unlock-penthouse-apartment-and-supercar-garage/
+  tier: D
+  kind: guide
+  origin: gamesfuze
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-giorgio
+  name: "NiaDB, Giorgio Gallo"
+  url: https://meowdb.com/gta6/npcs/giorgio-gallo
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: pushsquare-wyman-cars
+  name: "Push Square, Wyman's Classic Car Locations"
+  url: https://pushsquare.com/guides/gta-6-wymans-classic-car-locations
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: powerpyx-wyman-cars
+  name: "PowerPyx, Find Cars for Wyman Walkthrough"
+  url: https://www.powerpyx.com/gta-6-find-cars-for-wyman-walkthrough-all-wyman-car-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: thegamer-ue-exclusives
+  name: "TheGamer, How Ultimate Edition And Pre-Order Exclusives Work"
+  url: https://www.thegamer.com/gta-6-ultimate-edition-exclusive-unlocks-pre-order-bonus-guide-when-how-to-redeem/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-13

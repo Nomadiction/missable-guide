@@ -1,0 +1,23 @@
+- id: tip-postgame-vault-prep
+  topic: postgame-money
+  priority: 1
+  advice:
+    ru: "Перед хранилищем купите у Ясмани наводку на фургон, возьмите обоих героев и проверьте, что Dye Pack Jammer уже есть: без него меченые купюры не продать."
+    en: "Before a vault buy Yasmani's van tip, bring both protagonists and make sure you have the Dye Pack Jammer: marked bills cannot be sold without it."
+  based_on: [postgame-yasmani-tip, postgame-vault-both-heroes, postgame-dye-pack-jammer]
+
+- id: tip-postgame-checking-room
+  topic: postgame-money
+  priority: 1
+  advice:
+    ru: "После главы 4 лимит текущего счёта больше не растёт: держите на нём место, иначе крупная выплата повиснет в ожидании."
+    en: "After Chapter 4 the checking limit stops growing: keep room on it, or a big payout will sit pending."
+  based_on: [postgame-checking-ceiling, postgame-pending-payouts, postgame-checking-tiers]
+
+- id: tip-postgame-no-cheat-money
+  topic: postgame-money
+  priority: 2
+  advice:
+    ru: "Не берите деньги чит-кодом, если играете на трофеи: чит отключит и трофеи, и сохранение."
+    en: "Skip the money cheat if you play for trophies: it disables both trophies and saving."
+  based_on: [postgame-money-cheat]

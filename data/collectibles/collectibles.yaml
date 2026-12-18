@@ -1,0 +1,651 @@
+# Коллекции: категория и наборы внутри неё. Отдельный предмет живёт только точкой в data/locations.
+
+- id: cards
+  title:
+    ru: Коллекционные карты
+    en: Collectible cards
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-cards
+  - cards-set-names
+  - cards-set-sizes
+  - cards-progress-menu
+  - collect-cards-missable
+  - collect-cards-trophy
+  kind: category
+  total: 480
+  required_sets: 15
+  progress_path:
+  - Progress
+  - Collections
+  - Collectible Cards
+  missable: true
+  reward:
+    ru: Трофей Don't Touch My Deck (серебро) за 3 полных набора
+    en: Don't Touch My Deck trophy (silver) for 3 full sets
+- id: cards-vc-flamingos
+  title:
+    ru: Vice City Flamingos
+    en: Vice City Flamingos
+  spoiler: 1
+  chapter_min: 1
+  claims: &id001
+  - cards-set-names
+  - cards-set-sizes
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-vc-narcos
+  title:
+    ru: Vice City Narcos
+    en: Vice City Narcos
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-vc-manatees
+  title:
+    ru: Vice City Manatees
+    en: Vice City Manatees
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-vc-club-de-futbol
+  title:
+    ru: Vice City Club de Futbol
+    en: Vice City Club de Futbol
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 30
+  parent: cards
+- id: cards-lc-swingers
+  title:
+    ru: Liberty City Swingers
+    en: Liberty City Swingers
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-lc-penetrators
+  title:
+    ru: Liberty City Penetrators
+    en: Liberty City Penetrators
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-lc-wrath
+  title:
+    ru: Liberty City Wrath
+    en: Liberty City Wrath
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-ls-corkers
+  title:
+    ru: Los Santos Corkers
+    en: Los Santos Corkers
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-ls-panic
+  title:
+    ru: Los Santos Panic
+    en: Los Santos Panic
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-ls-pounders
+  title:
+    ru: Los Santos Pounders
+    en: Los Santos Pounders
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-backyard-wrestling
+  title:
+    ru: Backyard Wrestling
+    en: Backyard Wrestling
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 12
+  parent: cards
+- id: cards-top-hooker
+  title:
+    ru: America's Next Top Hooker
+    en: America's Next Top Hooker
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 24
+  parent: cards
+- id: cards-jack-of-hearts
+  title:
+    ru: Jack of Hearts Dancers
+    en: Jack of Hearts Dancers
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 36
+  parent: cards
+- id: cards-nine1nine
+  title:
+    ru: Nine1Nine Dancers
+    en: Nine1Nine Dancers
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 36
+  parent: cards
+- id: cards-ratface
+  title:
+    ru: The Legends of Ratface
+    en: The Legends of Ratface
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 36
+  parent: cards
+- id: cards-right-wing
+  title:
+    ru: 'Right Wing: America''s Hero'
+    en: 'Right Wing: America''s Hero'
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 36
+  parent: cards
+- id: cards-ed-comics
+  title:
+    ru: Ed Comics Universe
+    en: Ed Comics Universe
+  spoiler: 1
+  chapter_min: 1
+  claims: *id001
+  kind: set
+  total: 36
+  parent: cards
+- id: cards-delights-dancers
+  title:
+    ru: Delights Dancers
+    en: Delights Dancers
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - cards-set-names
+  - cards-set-sizes
+  - collect-cards-missable
+  kind: set
+  total: 18
+  parent: cards
+  missable: true
+- id: kenton
+  title:
+    ru: Сокровища Кентона
+    en: Kenton's treasures
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-kenton
+  - kenton-set-names
+  - kenton-opens
+  - kenton-progress
+  - kenton-not-missable
+  - kenton-payout
+  kind: category
+  total: 41
+  required_sets: 5
+  available_from: chapter-1
+  missable: false
+  progress_path:
+  - Progress
+  - Collections
+  - Kenton's Treasures
+  reward:
+    ru: Кентон доплачивает за каждый полный набор
+    en: Kenton pays extra for every full set
+- id: kenton-nuestra-senora
+  title:
+    ru: Nuestra Señora de la Noche
+    en: Nuestra Señora de la Noche
+  spoiler: 1
+  chapter_min: 1
+  claims: &id002
+  - kenton-set-names
+  kind: set
+  total: 7
+  parent: kenton
+- id: kenton-etica-laxa
+  title:
+    ru: Ética Laxa
+    en: Ética Laxa
+  spoiler: 1
+  chapter_min: 1
+  claims: *id002
+  kind: set
+  total: 5
+  parent: kenton
+- id: kenton-cinco-torres
+  title:
+    ru: Urca de Cinco Torres
+    en: Urca de Cinco Torres
+  spoiler: 1
+  chapter_min: 1
+  claims: *id002
+  kind: set
+  total: 6
+  parent: kenton
+- id: kenton-lujuriosa
+  title:
+    ru: Lujuriosa
+    en: Lujuriosa
+  spoiler: 1
+  chapter_min: 1
+  claims: *id002
+  kind: set
+  total: 6
+  parent: kenton
+- id: kenton-santa-sierra
+  title:
+    ru: Urca de Santa Sierra
+    en: Urca de Santa Sierra
+  spoiler: 1
+  chapter_min: 1
+  claims: *id002
+  kind: set
+  total: 6
+  parent: kenton
+- id: kenton-belpoint-strait
+  title:
+    ru: Belpoint Strait
+    en: Belpoint Strait
+  spoiler: 1
+  chapter_min: 1
+  claims: &id003
+  - kenton-set-names
+  - kenton-last-sites
+  kind: set
+  total: 5
+  parent: kenton
+  available_from: chapter-3
+- id: kenton-bobcat
+  title:
+    ru: Bobcat Dive Site
+    en: Bobcat Dive Site
+  spoiler: 1
+  chapter_min: 1
+  claims: *id003
+  kind: set
+  total: 6
+  parent: kenton
+  available_from: chapter-3
+- id: waink
+  title:
+    ru: Точки WAiNK
+    en: WAiNK spots
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-wainK
+  - collect-wainK-total
+  - waink-progress
+  - waink-unlock
+  kind: category
+  total: 108
+  required_for_100: 100
+  available_from: chapter-1
+  progress_path:
+  - Progress
+  - Collections
+  - WAiNK Locations
+  reward:
+    ru: Трофей You WAiNKer! (серебро) за 100 точек
+    en: You WAiNKer! trophy (silver) for 100 spots
+- id: waink-landmarks
+  title:
+    ru: Достопримечательности
+    en: Landmarks
+  spoiler: 1
+  chapter_min: 1
+  claims: &id004
+  - collect-wainK-total
+  kind: set
+  total: 31
+  parent: waink
+- id: waink-curiosities
+  title:
+    ru: Диковинки
+    en: Curiosities
+  spoiler: 1
+  chapter_min: 1
+  claims: *id004
+  kind: set
+  total: 35
+  parent: waink
+- id: waink-sculptures
+  title:
+    ru: Скульптуры
+    en: Sculptures
+  spoiler: 1
+  chapter_min: 1
+  claims: *id004
+  kind: set
+  total: 23
+  parent: waink
+- id: waink-billboards
+  title:
+    ru: Билборды
+    en: Billboards
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-wainK-total
+  - peewees-billboards
+  kind: set
+  total: 4
+  parent: waink
+  reward:
+    ru: Наряд Peewees, в котором еда в Peewees бесплатная
+    en: A Peewees outfit that makes Peewees food free
+- id: waink-tags
+  title:
+    ru: Метки
+    en: Tags
+  spoiler: 1
+  chapter_min: 1
+  claims: *id004
+  kind: set
+  total: 15
+  parent: waink
+- id: underwater
+  title:
+    ru: Подводные находки
+    en: Underwater finds
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-underwater
+  - underwater-progress
+  - underwater-beyond-kenton
+  kind: category
+  total: 33
+  required_for_100: 33
+  progress_path:
+  - Progress
+  - Collections
+  - Exploration
+- id: magazines
+  title:
+    ru: Журналы и книги
+    en: Magazines and books
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - completion-exploration
+  - magazines-two-lists
+  - magazines-progress
+  - magazines-read-once
+  kind: category
+  total: 30
+  required_for_100: 30
+  progress_path:
+  - Progress
+  - Collections
+  - Exploration
+  - Magazines, Books & Comics
+- id: meditations
+  title:
+    ru: Медитации
+    en: Meditations
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-meditations
+  - meditation-map-icons
+  kind: category
+  total: 18
+  required_for_100: 15
+  reward:
+    ru: Трофей Positive Mental Attitude (бронза) за все 18
+    en: Positive Mental Attitude trophy (bronze) for all 18
+- id: flamingos
+  title:
+    ru: Фламинго с кокаином
+    en: Cocaine flamingos
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-flamingos
+  - flamingo-progress
+  - flamingo-beak
+  kind: category
+  total: 125
+  required_for_100: 100
+  progress_path:
+  - Progress
+  - Collections
+  - Exploration
+  - Cocaine Flamingos
+- id: styles
+  title:
+    ru: Стили
+    en: Styles
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-styles
+  - styles-watches
+  - collect-magazine-styles
+  - styles-progress
+  - watches-missable
+  kind: category
+  total: 79
+  required_for_100: 70
+  missable: true
+  progress_path:
+  - Progress
+  - Collections
+  - Exploration
+  - Discovered Styles
+- id: styles-magazines
+  title:
+    ru: Стили из журналов
+    en: Magazine styles
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-magazine-styles
+  kind: set
+  total: 45
+  parent: styles
+- id: styles-watches
+  title:
+    ru: Дорогие часы
+    en: Luxury watches
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - styles-watches
+  - watches-missable
+  kind: set
+  total: 34
+  parent: styles
+  missable: true
+- id: vehicle-models
+  title:
+    ru: Модели машин
+    en: Vehicle models
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - completion-discovery
+  - completion-discovery-totals
+  - vehicles-scan-enough
+  - vehicles-trophy-grade
+  kind: category
+  total: 277
+  required_for_100: 200
+  reward:
+    ru: Трофей Whip It Good (бронза) за 100 моделей
+    en: Whip It Good trophy (bronze) for 100 models
+- id: weapons
+  title:
+    ru: Обычное оружие
+    en: Standard weapons
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - completion-discovery
+  - completion-discovery-totals
+  - weapons-count-on-pickup
+  - weapons-progress
+  kind: category
+  total: 66
+  required_for_100: 50
+  progress_path:
+  - Progress
+  - Weapons
+- id: animals
+  title:
+    ru: Животные
+    en: Animals
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - animals-total
+  - animals-categories
+  - animals-progress
+  - animals-binoculars-default
+  kind: category
+  total: 255
+  required_for_100: 100
+  available_from: chapter-1
+  progress_path:
+  - Progress
+  - Animals
+- id: animals-hunting
+  title:
+    ru: Охота
+    en: Hunting
+  spoiler: 1
+  chapter_min: 1
+  claims: &id005
+  - animals-categories
+  kind: set
+  total: 61
+  parent: animals
+- id: animals-birds
+  title:
+    ru: Птицы
+    en: Birds
+  spoiler: 1
+  chapter_min: 1
+  claims: *id005
+  kind: set
+  total: 60
+  parent: animals
+- id: animals-fishing
+  title:
+    ru: Рыбалка
+    en: Fishing
+  spoiler: 1
+  chapter_min: 1
+  claims: *id005
+  kind: set
+  total: 35
+  parent: animals
+- id: animals-cats-dogs
+  title:
+    ru: Кошки и собаки
+    en: Cats and dogs
+  spoiler: 1
+  chapter_min: 1
+  claims: *id005
+  kind: set
+  total: 34
+  parent: animals
+- id: animals-other
+  title:
+    ru: Прочие
+    en: Other
+  spoiler: 1
+  chapter_min: 1
+  claims: *id005
+  kind: set
+  total: 23
+  parent: animals
+- id: animals-mammals
+  title:
+    ru: Млекопитающие
+    en: Mammals
+  spoiler: 1
+  chapter_min: 1
+  claims: *id005
+  kind: set
+  total: 18
+  parent: animals
+- id: animals-aquatic
+  title:
+    ru: Водные
+    en: Aquatic
+  spoiler: 1
+  chapter_min: 1
+  claims: *id005
+  kind: set
+  total: 18
+  parent: animals
+- id: animals-reptiles
+  title:
+    ru: Рептилии и амфибии
+    en: Reptiles and amphibians
+  spoiler: 1
+  chapter_min: 1
+  claims: *id005
+  kind: set
+  total: 6
+  parent: animals
+- id: murals-1010
+  title:
+    ru: Муралы 1010
+    en: 1010 murals
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - story-cheetah-murals
+  kind: category
+  total: 5
+  available_from: chapter-3
+  reward:
+    ru: Cheetah '95 от 1010 и гараж на одно место
+    en: The 1010 custom '95 Cheetah and a one-car garage

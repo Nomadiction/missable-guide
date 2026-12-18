@@ -1,0 +1,199 @@
+# Источники темы "Глава 2: сюжетные миссии". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: vgc-whats-in-the-bag
+  name: "VGC, GTA 6 Whats In The Bag walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-whats-in-the-bag-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-whats-in-the-bag
+  name: "PowerPyx, GTA 6 Whats In The Bag walkthrough"
+  url: https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-ambulance-chaser
+  name: "VGC, GTA 6 Ambulance Chaser walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-ambulance-chaser-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-ambulance-chaser
+  name: "PowerPyx, GTA 6 Ambulance Chaser walkthrough"
+  url: https://www.powerpyx.com/gta-6-ambulance-chaser-move-the-ambulance-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-just-moved-in
+  name: "VGC, GTA 6 Just Moved In walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-just-moved-in-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-just-moved-in
+  name: "PowerPyx, GTA 6 Just Moved In walkthrough"
+  url: https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-girls-trip
+  name: "VGC, GTA 6 Girls Trip walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-girls-trip-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-girls-trip
+  name: "PowerPyx, GTA 6 Girls Trip walkthrough"
+  url: https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-daily-driver
+  name: "VGC, GTA 6 Daily Driver walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-daily-driver-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-daily-driver
+  name: "PowerPyx, GTA 6 Daily Driver walkthrough"
+  url: https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-slam-dunk
+  name: "VGC, GTA 6 Slam Dunk walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-slam-dunk-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-slam-dunk
+  name: "PowerPyx, GTA 6 Slam Dunk walkthrough"
+  url: https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-slam-dunk
+  name: "gta.wiki, Slam Dunk"
+  url: https://gta.wiki/w/Slam_Dunk
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-breakfast-run
+  name: "VGC, GTA 6 Breakfast Run walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-breakfast-run-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-breakfast-run
+  name: "PowerPyx, GTA 6 Breakfast Run walkthrough"
+  url: https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-breakfast-run
+  name: "gta.wiki, Breakfast Run"
+  url: https://gta.wiki/w/Breakfast_Run
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-coffee-break
+  name: "VGC, GTA 6 Coffee Break walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-coffee-break-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-coffee-break
+  name: "PowerPyx, GTA 6 Coffee Break walkthrough"
+  url: https://www.powerpyx.com/gta-6-coffee-break-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-afternoon-delight
+  name: "VGC, GTA 6 Afternoon Delight walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-afternoon-delight-walkthrough-safe-code-jasons-dance-choice-and-rewards/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-afternoon-delight
+  name: "PowerPyx, GTA 6 Afternoon Delight walkthrough"
+  url: https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-afternoon-delight
+  name: "gta.wiki, Afternoon Delight"
+  url: https://gta.wiki/w/Afternoon_Delight
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-checking-out
+  name: "PowerPyx, GTA 6 Checking Out walkthrough"
+  url: https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11

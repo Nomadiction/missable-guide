@@ -1,0 +1,15 @@
+- id: tip-ch5-bird-stealth
+  topic: story-chapter-5
+  priority: 2
+  advice:
+    ru: "В Bird in the Hand не поднимайте шум до люка на крыше ангара: бонус Professional пропадает с первым выстрелом."
+    en: "In Bird in the Hand stay quiet until the hangar roof hatch: the Professional bonus is gone with the first shot."
+  based_on: [ch5-bird-professional]
+
+- id: tip-ch5-fee-last
+  topic: story-chapter-5
+  priority: 1
+  advice:
+    ru: "Делайте всё, что осталось, до оплаты гонорара Эйба: перевод сразу открывает финал."
+    en: "Finish everything you still want to do before paying Abe's fee: the transfer opens the finale at once."
+  based_on: [ch5-unfinished-business, ch5-fee-no-travel]

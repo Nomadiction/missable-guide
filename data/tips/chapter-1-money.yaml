@@ -1,0 +1,49 @@
+- id: tip-ch1-move-5000
+  topic: chapter-1-money
+  priority: 1
+  advice:
+    ru: "До старта Tourist Trap переведите $5 000 в Family Savings: это единственные деньги, которые перейдут в главу 2."
+    en: "Before you start Tourist Trap, move $5,000 into Family Savings: it is the only money that reaches Chapter 2."
+  based_on: [ch1-money-lost, ch1-family-savings-survives, ch1-point-of-no-return, family-savings-ch1-cap]
+
+- id: tip-ch1-spend-on-weapons
+  topic: chapter-1-money
+  priority: 2
+  advice:
+    ru: "Остаток потратьте на оружие и тату: они остаются, а наличные, счёт и тайник пропадут."
+    en: "Spend the rest on weapons and tattoos: they are kept, while cash, checking and the stash are lost."
+  based_on: [ch1-money-lost, ch1-purchased-weapons-kept, ch1-tattoos-kept]
+
+- id: tip-ch1-no-car-upgrades
+  topic: chapter-1-money
+  priority: 3
+  advice:
+    ru: "Не тратьтесь на тюнинг машины Джейсона в главе 1, так как машина пропадёт вместе с ним."
+    en: "Do not pay for upgrades to Jason's car in Chapter 1, since the car is lost along with them."
+  based_on: [ch1-vehicle-lost]
+
+- id: tip-ch1-clothes
+  topic: chapter-1-money
+  priority: 4
+  advice:
+    ru: "Одежду в главе 1 покупайте только ту, что нужна сейчас: источники расходятся, останется ли она."
+    en: "In Chapter 1 buy only the clothes you need right now: sources disagree on whether they are kept."
+  based_on: [ch1-clothes]
+
+- id: tip-ch1-rainy-day
+  topic: chapter-1-money
+  spoiler: 2
+  chapter_min: 3
+  priority: 5
+  advice:
+    ru: "После переезда вернитесь в дом Джейсона за Rainy Day Fund на $5 000."
+    en: "After the move, go back to Jason's house for the $5,000 Rainy Day Fund."
+  based_on: [rainy-day-fund-amount, rainy-day-fund-timing]
+
+- id: tip-ch1-bank-before-recalibration
+  topic: chapter-1-money
+  priority: 6
+  advice:
+    ru: "Сдайте наличные в банк до миссии Recalibration, а не до Tourist Trap."
+    en: "Bank your cash before the mission Recalibration, not before Tourist Trap."
+  based_on: [recalibration-cash-lost]

@@ -1,0 +1,415 @@
+id: cheat-codes
+title:
+  ru: "Чит-коды"
+  en: "Cheat codes"
+spoiler: 1
+chapter_min: 1
+group: controls
+order: 20
+
+claims:
+  - id: cheats-unlock-after-story
+    statement:
+      ru: "До финала сюжета коды не работают: после титров в меню прогресса появляется вкладка Cheats, и почти каждый код ещё открывается своим условием. Прогресс по условиям засчитывается и до финала."
+      en: "Codes do not work before the story ends: after the credits a Cheats tab appears in the Progress menu, and almost every code also opens with its own condition. Progress on conditions counts before the ending too."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-cheats
+        note: "Коды открываются только после сюжета, вкладка Cheats появляется после титров"
+      - source: vgc-cheats
+        note: "Меню Cheats закрыто до конца основного сюжета"
+      - source: gamerant-cheats
+        note: "Коды открываются после финала и по своим условиям"
+      - source: gtabase-cheats
+        note: "Список в меню прогресса после сюжета, у каждого кода своё условие"
+
+  - id: cheats-entry-method
+    statement:
+      ru: "Код вводится на крестовине: нажать вверх, чтобы достать телефон, зажать L1, нажать R1 и, держа обе кнопки, набрать последовательность. Телефонных номеров для кодов нет."
+      en: "A code is entered on the D-pad: press up to take out the phone, hold L1, press R1 and, holding both, input the sequence. There are no phone-number cheats."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-cheats
+        note: "Вверх для телефона, зажать L1 и нажать R1, затем крестовина, номера не набираются"
+      - source: beebom-cheats
+        note: "Телефон, обе верхние кнопки, последовательность на крестовине"
+      - source: gtabase-cheats
+        note: "Тот же порядок, все коды только на крестовине"
+      - source: gtaboom-cheats
+        note: "Тот же способ ввода"
+
+  - id: cheats-session-trophies-saves
+    statement:
+      ru: "Включённый код до конца сессии отключает трофеи и сохранение. Перезапуск игры и загрузка сохранения без кодов возвращают и то, и другое, а прогресс сессии с кодом пропадает."
+      en: "An active code disables trophies and saving for the rest of the session. Restarting and loading a save made without codes restores both, and progress from the session with the code is lost."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    recheck_after_patch: true
+    sources:
+      - source: vgc-cheats
+        note: "Трофеи отключаются на текущую сессию, сохраняться с кодом нельзя"
+      - source: gtabase-cheats
+        note: "Трофеи и сохранение выключены до выхода из игры, прогресс после кода теряется"
+      - source: gtaboom-cheats
+        note: "Сохранение и трофеи отключаются на сессию"
+      - source: gamerant-cheats
+        note: "Коды отключают трофеи и сохранение, срок не назван"
+
+  - id: cheats-count
+    statement:
+      ru: "Встроенных кодов 61: 10 для героя, 11 боевых, 21 на появление транспорта, 3 для окружения и 16 фильтров экрана."
+      en: "There are 61 built-in codes: 10 player, 11 combat, 21 vehicle spawns, 3 environment and 16 screen filters."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-cheats
+        note: "61 код"
+      - source: gamerant-cheats
+        note: "61 код"
+      - source: gtabase-cheats
+        note: "61 код в тех же пяти группах"
+      - source: theloadout-cheats
+        note: "61 в тех же пяти группах"
+      - source: comicbook-cheats
+        note: "61 строка в таблице"
+      - source: beebom-cheats
+        note: "61, те же группы, без Super Jump"
+      - source: meowdb-cheats
+        note: "Вкладки меню читов в игре: 10, 11, 21, 16"
+
+  - id: cheat-unlock-conditions
+    statement:
+      ru: "Условия открытия кодов, кроме четырёх, которым хватает финала, это испытания и счётчики из меню прогресса: тренировки, медали в тирах, гонки, трюковые прыжки, находки и время с партнёром. Условие каждого кода указано в таблице кодов."
+      en: "Codes other than the four that need only the ending open through challenges and counters from the Progress menu: workouts, shooting range medals, races, stunt jumps, discoveries and time with your partner. Each code's condition is in the codes table."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-cheats
+        note: "Условие открытия для каждого кода, коды не приводит"
+      - source: gtabase-cheats
+        note: "Условие открытия у каждого кода"
+
+  - id: cheat-codes-early-lists
+    statement:
+      ru: "Последовательности восемнадцати кодов совпадают у всех источников: деньги, Unlimited Focus, Attack Force, Cycle Weather, Raise Heat Level, Raise Wanted Level, Body Armor, Max Ammo, Infinite Ammo, No Reload, Exploding Balls, Vehicle Force, три машины (Boomazoom, MTL Pumper, HVY Bulldozer) и три фильтра (Cataclysm, Dollhouse, Faded Glory)."
+      en: "The sequences of eighteen codes match across all sources: money, Unlimited Focus, Attack Force, Cycle Weather, Raise Heat Level, Raise Wanted Level, Body Armor, Max Ammo, Infinite Ammo, No Reload, Exploding Balls, Vehicle Force, three vehicles (Boomazoom, MTL Pumper, HVY Bulldozer) and three filters (Cataclysm, Dollhouse, Faded Glory)."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-cheats
+        note: "Эти коды есть в первом списке, остальные помечены TBA"
+      - source: beebom-cheats
+        note: "Те же последовательности"
+      - source: gamerant-cheats
+        note: "Те же последовательности"
+      - source: gtabase-cheats
+        note: "Те же последовательности"
+      - source: gtaboom-cheats
+        note: "Те же последовательности, автор проверял код на деньги на своём сохранении"
+
+  - id: cheat-codes-late-lists
+    statement:
+      ru: "Последовательности остальных кодов, кроме танка Rhino и All Explosive Weapons, совпадают в полных списках, которые появились в начале декабря."
+      en: "The sequences of the other codes, except the Rhino tank and All Explosive Weapons, match in the full lists published in early December."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    recheck_after_patch: true
+    sources:
+      - source: gamerant-cheats
+        note: "Полный список от 3 декабря"
+      - source: gtabase-cheats
+        note: "Полный список, обновлён 10 декабря"
+      - source: gtaboom-cheats
+        note: "Полный список от 9 декабря"
+
+  - id: cheat-rhino-tank-code
+    statement:
+      ru: "Код танка Rhino: влево, вверх, вправо, вниз, влево, вправо, влево, вверх."
+      en: "The Rhino tank code is left, up, right, down, left, right, left, up."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-cheats
+        note: "Последние три нажатия вправо, влево, вверх"
+      - source: gtaboom-cheats
+        note: "То же"
+      - source: theclick-cheats
+        note: "Та же последовательность, у PowerPyx код танка повторяет код Mallard"
+      - source: alcasthq-cheats
+        note: "Та же последовательность"
+      - source: shiftdelete-cheats
+        note: "То же, вариант это копия кода Lapwing"
+    variants:
+      - statement:
+          ru: "Код танка Rhino кончается тремя нажатиями вверх, как код самолёта Lapwing Mallard."
+          en: "The Rhino tank code ends with three presses up, the same as the Lapwing Mallard code."
+        sources:
+          - source: gamerant-cheats
+            note: "Даёт танку и самолёту один и тот же код без пояснения"
+          - source: powerpyx-cheats
+            note: "Код Rhino совпадает с Mallard"
+
+  - id: cheat-all-explosive-weapons-code
+    statement:
+      ru: "Код All Explosive Weapons кончается нажатием влево."
+      en: "The All Explosive Weapons code ends with a press left."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gamerant-cheats
+        note: "Последнее нажатие влево"
+      - source: gtabase-cheats
+        note: "То же"
+      - source: gtaboom-cheats
+        note: "То же"
+      - source: theclick-cheats
+        note: "Девять нажатий, последнее влево"
+      - source: conquestcapped-cheats
+        note: "То же"
+      - source: pcgamer-cheats
+        note: "Кончается влево"
+      - source: alcasthq-cheats
+        note: "То же"
+      - source: shiftdelete-cheats
+        note: "То же"
+      - source: powerpyx-cheats
+        note: "Последнее нажатие влево"
+
+  - id: cheat-super-jump
+    statement:
+      ru: "В полных списках из 61 кода нет кода Super Jump и нет кода за прыжки через разводной мост."
+      en: "The full lists of 61 codes have no Super Jump code and none unlocked by drawbridge jumps."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: redbull-cheats
+        note: "Все 61 код, Super Jump нет"
+      - source: gfinity-cheats
+        note: "Все коды игрока, Super Jump нет"
+      - source: pcgamer-cheats
+        note: "То же"
+      - source: beebom-cheats
+        note: "61 код, Super Jump нет"
+
+  - id: cheats-conflict
+    statement:
+      ru: "Некоторые коды выключают друг друга, например Attack Force и Unlimited Focus."
+      en: "Some codes switch each other off, for example Attack Force and Unlimited Focus."
+    status: unverified   # один источник
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-cheats
+        note: "Пример конфликта Attack Force и Unlimited Focus"
+
+  - id: cheats-toggle-off
+    statement:
+      ru: "Повторный ввод кода, который включает эффект, выключает его."
+      en: "Entering a code that switches on an effect again turns it off."
+    status: verified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-cheats
+        note: "Повторный ввод выключает код"
+      - source: ofzen-cheats
+        note: "Повторный ввод выключает"
+      - source: beatcop-cheats
+        note: "То же"
+
+  - id: cheats-four-story-only
+    statement:
+      ru: "Четыре кода открываются одним прохождением сюжета: $250 000, Unlimited Focus, Attack Force и Cycle Weather. Остальным нужно ещё своё условие."
+      en: "Four codes unlock with the story alone: $250,000, Unlimited Focus, Attack Force and Cycle Weather. The rest also need their own condition."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-14
+    sources:
+      - source: vgc-cheats
+        note: "Четыре за сюжет, остальным испытания"
+      - source: gamerant-cheats
+        note: "Те же четыре"
+      - source: theloadout-cheats
+        note: "Те же четыре"
+    variants:
+      - statement:
+          ru: "У каждого из этих четырёх кодов тоже своё испытание: $250 000 за $250 000, вырученные за краденое, Unlimited Focus за 100 убийств в голову, Attack Force за 100 врагов, убитых или вырубленных в рукопашной, Cycle Weather за открытую карту целиком."
+          en: "Each of these four codes also has its own challenge: $250,000 for making $250,000 from fenced goods, Unlimited Focus for 100 headshot kills, Attack Force for 100 enemies killed or knocked out in melee, Cycle Weather for revealing the whole map."
+        sources:
+          - source: insidergaming-cheats-list
+            note: "Условие каждого из четырёх кодов в таблице"
+          - source: gtaboom-cheats
+            note: "Те же четыре условия"
+
+  - id: cheats-tab-lists-locked
+    statement:
+      ru: "Во вкладке Cheats видны все коды, и у закрытых указано испытание, которое их открывает."
+      en: "The Cheats tab lists every code, and locked ones show the challenge that unlocks them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: redbull-cheats
+        note: "Все коды и что осталось для открытия"
+      - source: insidergaming-cheats-list
+        note: "Закрытые с условием"
+      - source: meowdb-cheats
+        note: "Замок и Unavailable, код после открытия"
+
+  - id: cheats-tab-path
+    statement:
+      ru: "Вкладка Cheats открывается из меню паузы: L1 или R1 до Progress, потом вправо до Cheats."
+      en: "The Cheats tab is in the pause menu: L1 or R1 to Progress, then right to Cheats."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-cheats
+        note: "Progress, вправо до Cheats"
+      - source: gtaboom-cheats
+        note: "То же"
+
+  - id: cheats-money-repeat
+    statement:
+      ru: "Код на $250 000 не включается и не выключается: каждый ввод добавляет ещё $250 000."
+      en: "The $250,000 code is not a toggle: each entry adds another $250,000."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-cheats
+        note: "Каждый ввод даёт $250,000"
+      - source: gtaboom-cheats
+        note: "Разовые коды не выключаются, повтор даёт награду снова"
+
+  - id: cheats-no-invincibility
+    statement:
+      ru: "Кода на неуязвимость нет, ближе всего к нему Body Armor и No Fall Damage."
+      en: "There is no invincibility code, the closest are Body Armor and No Fall Damage."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-cheats
+        note: "Нет, ближе всего броня и без урона от падения"
+      - source: insidergaming-cheats-list
+        note: "Нет, ближе всего No Fall Damage"
+      - source: gtaboom-cheats
+        note: "Нет"
+
+  - id: cheats-no-wanted-lower
+    statement:
+      ru: "Кода, который снимает розыск, нет: коды на розыск и Heat его только поднимают."
+      en: "No code lowers the wanted level: the wanted and Heat codes only raise it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-cheats
+        note: "Только поднимают"
+      - source: insidergaming-cheats-list
+        note: "Только Raise Heat и Raise Wanted"
+      - source: gtaboom-cheats
+        note: "Снижения нет"
+
+  - id: cheats-vehicle-by-category
+    statement:
+      ru: "Большинство кодов на машины открывается испытаниями одной категории: часть испытаний (например, пять) даёт одну машину, все испытания категории дают другую."
+      en: "Most vehicle codes unlock through one challenge category: some of its challenges (five, say) give one vehicle, all of them give another."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gamerant-cheats
+        note: "Пять испытаний категории или все"
+      - source: redbull-cheats
+        note: "Часть испытаний даёт одну машину, все дают другую"
+      - source: insidergaming-cheats-list
+        note: "Например, пять испытаний на выживание"
+
+  - id: cheats-vehicle-by-discovery
+    statement:
+      ru: "Некоторые коды на машины открываются, когда сама машина найдена и отмечена в меню прогресса."
+      en: "Some vehicle codes unlock once that vehicle is discovered in the Progress menu."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gamerant-cheats
+        note: "Машина найдена в Progress"
+      - source: insidergaming-cheats-list
+        note: "То же"
+      - source: beebom-cheats
+        note: "То же"

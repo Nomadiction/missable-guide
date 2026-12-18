@@ -1,0 +1,23 @@
+- id: tip-finale-manual-save
+  topic: finale-endings
+  priority: 1
+  advice:
+    ru: "До встречи с Эйбом сделайте ручное сохранение в отдельный слот: после титров игра может вернуть уже за выбор с Мендесом, а отношения и профиль там не поменять."
+    en: "Make a manual save in a separate slot before meeting Abe: after the credits the game may return you past the Mendez choice, where relationship and profile are fixed."
+  based_on: [finale-point-of-no-return, finale-after-credits-return, finale-relationship-lock]
+
+- id: tip-finale-best-ending-prep
+  topic: finale-endings
+  priority: 1
+  advice:
+    ru: "Для лучшей концовки до встречи с Эйбом поднимите отношения до Hot Together, держите профиль обоих не хуже Hardened и копите Family Savings до $2 000 000."
+    en: "For the best ending, before meeting Abe raise the relationship to Hot Together, keep both profiles at Hardened or better and build Family Savings to $2,000,000."
+  based_on: [ending-best-relationship, ending-best-profile, ending-best-savings]
+
+- id: tip-finale-violent-no-swim
+  topic: finale-endings
+  priority: 2
+  advice:
+    ru: "С профилем Violent и хуже не выбирайте Swim For It: полиция откроет огонь."
+    en: "With a Violent or worse profile, do not pick Swim For It: the police will open fire."
+  based_on: [ending-swim-for-it-violent]

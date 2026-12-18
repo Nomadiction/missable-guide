@@ -1,0 +1,82 @@
+# Сгенерировано из утверждений тем story-chapter-1..4, глав 5, финала и Strangers & Freaks.
+
+- id: ending-best
+  title:
+    ru: Лучшая концовка
+    en: Best ending
+  claims:
+  - ending-best
+  - endings-branches
+  - ending-best-relationship
+  - ending-best-savings
+  - ending-best-profile
+  requirements:
+  - &id001
+    ru: Застрелить Мендеса в Protective Custody и остаться парой.
+    en: Shoot Mendez in Protective Custody and stay together.
+    claim: endings-branches
+  - ru: Отношения Hot Together, 4 из 4.
+    en: Hot Together relationship, 4 of 4.
+    claim: ending-best-relationship
+  - ru: $2 000 000 в Family Savings.
+    en: $2,000,000 in Family Savings.
+    claim: ending-best-savings
+  - ru: Профиль Professional у обоих героев.
+    en: Professional profile for both protagonists.
+    claim: ending-best-profile
+  outcome:
+    ru: Джейсон берёт вину на себя и садится, через два года Люсия выкупает его, и семья живёт вместе с Томасом.
+    en: Jason takes the blame and goes to prison, two years later Lucia buys his release, and the family lives together with
+      Thomas.
+  spoiler: 3
+  chapter_min: 5
+- id: ending-swamp
+  title:
+    ru: Сделка с Мендесом
+    en: Mendez's deal
+  claims:
+  - ending-swamp
+  - finale-protective-custody-choice
+  requirements:
+  - ru: В Protective Custody дождаться подсказки Take Deal и принять сделку.
+    en: In Protective Custody wait for the Take Deal prompt and accept.
+    claim: finale-protective-custody-choice
+  outcome:
+    ru: Мендес убивает обоих героев в болоте.
+    en: Mendez kills both protagonists in the swamp.
+  spoiler: 3
+  chapter_min: 5
+- id: ending-no-surrender
+  title:
+    ru: No Surrender
+    en: No Surrender
+  claims:
+  - ending-no-surrender
+  - endings-branches
+  requirements:
+  - *id001
+  - ru: На мосту выбрать No Surrender.
+    en: Choose No Surrender on the bridge.
+    claim: ending-no-surrender
+  outcome:
+    ru: Оба героя гибнут в перестрелке у заграждения.
+    en: Both protagonists die in the shootout at the roadblock.
+  spoiler: 3
+  chapter_min: 5
+- id: ending-swim-for-it-harsh-profile
+  title:
+    ru: Swim For It при жёстком профиле
+    en: Swim For It with a harsh profile
+  claims:
+  - ending-swim-for-it-violent
+  - endings-branches
+  requirements:
+  - *id001
+  - ru: На мосту выбрать Swim For It при профиле Violent или хуже.
+    en: Choose Swim For It on the bridge with a Violent profile or worse.
+    claim: ending-swim-for-it-violent
+  outcome:
+    ru: Полиция открывает огонь по паре.
+    en: The police open fire on the couple.
+  spoiler: 3
+  chapter_min: 5

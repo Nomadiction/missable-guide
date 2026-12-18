@@ -1,0 +1,217 @@
+# Источники темы "Глава 1: статы, Focus и Criminal Profile". Уровни A..E описаны в
+# docs/research/01-source-inventory.md. Поле origin ставится, когда несколько страниц принадлежат одному сайту или
+# пересказывают один материал. Все страницы прочитаны 2026-12-10, кроме Forbes (прочитан на валидации фазы 1).
+
+- id: screenrant-stats
+  name: Screen Rant, Permanent Stat Increases
+  url: https://screenrant.com/gta-6-permanent-stat-strength-cardio-focus-increase/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-profile
+  name: Screen Rant, Improve Criminal Profile Fast
+  url: https://screenrant.com/gta-6-improve-criminal-profile-fast/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-daily-routine
+  name: Red Bull, Daily Routine Guide
+  url: https://www.redbull.com/int-en/gta-6-daily-routine-guide
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-focus
+  name: Red Bull, Focus Mode Guide
+  url: https://www.redbull.com/int-en/gta-6-focus-mode-guide
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-profile
+  name: Red Bull, Criminal Profile Levels Explained
+  url: https://www.redbull.com/int-en/gta-6-criminal-profile-levels-explained
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-focus
+  name: Game Rant, Focus Unlock and Upgrade Guide
+  url: https://gamerant.com/gta-6-focus-unlock-upgrade-guide/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-profile
+  name: VGC, Criminal Profiles Explained
+  url: https://www.videogameschronicle.com/guide/gta-6-criminal-profiles-explained/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: svg-profile
+  name: SVG, Criminal Profiles Explained
+  url: https://www.svg.com/2323470/gta-6-criminal-profiles-explained/
+  tier: B
+  kind: editorial
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-profile
+  name: KeenGamer, Criminal Profile System Explained
+  url: https://www.keengamer.com/articles/guides/gta-vi-criminal-profile-system-explained/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vice-profile
+  name: VICE, How to Lower Criminal Profile
+  url: https://www.vice.com/en/article/gta-6-how-to-lower-criminal-profile/
+  tier: B
+  kind: editorial
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-tips
+  name: Push Square, Tips and Tricks
+  url: https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know
+  tier: B
+  kind: editorial
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: dexerto-profile
+  name: Dexerto, Why Rockstar Added Criminal Profile
+  url: https://www.dexerto.com/gta/rockstar-explains-why-gta-6-added-its-criminal-profile-system-3431455/
+  tier: B
+  kind: editorial
+  origin: eurogamer-nelson-interview   # пересказ интервью Роба Нельсона журналу Eurogamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: forbes-profile
+  name: Forbes, Clearing Up False Info About Criminal Profile
+  url: https://www.forbes.com/sites/paultassi/2026/11/23/clearing-up-false-info-about-the-gta-6-criminal-profile-system/
+  tier: B
+  kind: editorial
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: powerpyx-stats
+  name: PowerPyx, How to Increase Character Stats
+  url: https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-focus
+  name: GTA BOOM, Focus and Stealth Guide
+  url: https://www.gtaboom.com/gta-6-focus-stealth-guide-02ba
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-focus
+  name: allthings.how, Level Up Focus
+  url: https://allthings.how/?p=363441
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-profile
+  name: allthings.how, Criminal Profile
+  url: https://allthings.how/?p=363307
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-profile
+  name: meowdb, Criminal Profile
+  url: https://meowdb.com/gta6/criminal-profile
+  tier: D
+  kind: guide
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: spawningpoint-stats
+  name: Spawning Point, Secret Upgrades and Permanent Stats
+  url: https://spawningpoint.com/article/gta-6-secret-upgrades-permanent-stats-gym-guide-2026
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: theclick-profile-hud
+  name: "The Click, How to Show Criminal Profile Notifications in GTA 6"
+  url: https://www.theclick.gg/?p=128740
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gfinity-activate-focus
+  name: "Gfinity, GTA 6: How to Activate Focus"
+  url: https://www.gfinityesports.com/article/gta-6-how-to-activate-focus
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-focus
+  name: "games.gg, How to Increase Focus and Focus Levels"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-increase-focus-and-focus-levels/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: consolepulse-settings
+  name: "ConsolePulse, GTA 6 Settings Guide"
+  url: https://consolepulse.com/playstation/gta/guides/gta-6-settings-guide
+  tier: D
+  kind: guide
+  origin: consolepulse
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: nerdschalk-ui
+  name: "Nerdschalk, Grand Theft Auto VI UI settings"
+  url: https://nerdschalk.com/grand-theft-auto-vi-ui-settings/
+  tier: D
+  kind: guide
+  origin: nerdschalk
+  licence: all rights reserved
+  accessed_at: 2026-12-11

@@ -1,0 +1,456 @@
+id: chapter-2-missables-motel
+title:
+  ru: "Глава 2: пропускаемое и мотель"
+  en: "Chapter 2: missables and the motel"
+spoiler: 2
+chapter_min: 2
+group: story
+order: 50
+chapter: chapter-2
+
+claims:
+  - id: ch2-final-missions-order
+    statement:
+      ru: "Из основных миссий главы 2 последними идут Slam Dunk, Breakfast Run, Coffee Break и Afternoon Delight, после неё открывается Checking Out."
+      en: "The last main Chapter 2 missions are Slam Dunk, Breakfast Run, Coffee Break and Afternoon Delight, after which Checking Out opens."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Тот же порядок основных миссий главы 2"
+      - source: gtawiki-checking-out
+        note: "Checking Out открывается после Afternoon Delight"
+      - source: vgc-ch2-missions
+        note: "Тот же порядок, но между Afternoon Delight и Checking Out ставит ещё две миссии Билли"
+
+  - id: checking-out-bathroom-door
+    statement:
+      ru: "Глава 2 кончается в номере мотеля у двери ванной: на карте Checking Out значится раньше, но невозврат наступает только там."
+      en: "Chapter 2 ends at the bathroom door of the motel room: Checking Out shows on the map earlier, but the point of no return is only there."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch2
+        note: "Миссия стартует у двери ванной в номере, на карте значится как переезд в Vice City"
+      - source: keengamer-ch2-guide
+        note: "Та же дверь, совет сделать отдельное ручное сохранение"
+      - source: gamingbible-ch2
+        note: "Невозврат наступает в ванной, с карты миссию можно выбрать раньше"
+
+  - id: save-anywhere-free-roam
+    statement:
+      ru: "Ручное сохранение делается из меню паузы в любом месте свободной игры, кровать или убежище для этого не нужны."
+      en: "Manual saves are made from the pause menu anywhere in free roam; no bed or safehouse is needed."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-save
+        note: "Сохранение через меню паузы вне миссии, кровать и дом не нужны, в миссии и прологе закрыто"
+      - source: outputlag-save
+        note: "То же самое"
+
+  - id: lucia-errands-before-checking-out
+    statement:
+      ru: "Поручения Люсии Pick Up a Gun, New Look, How Do I Look? и Behind on Payments пропадают, если не закрыть их до Checking Out."
+      en: "Lucia's errands Pick Up a Gun, New Look, How Do I Look? and Behind on Payments are lost if not done before Checking Out."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch2
+        note: "Все четыре со сроком до Checking Out"
+      - source: keengamer-ch2-guide
+        note: "Те же поручения: салон, магазины одежды, оружие"
+      - source: ofzen-ch2-missables
+        note: "Тот же список"
+
+  - id: linda-rent-order
+    statement:
+      ru: "Если зайти к Линде до того, как Люсия пойдёт за продуктами, аренда составит $900 вместо $1 080."
+      en: "If you visit Linda before Lucia goes grocery shopping, the rent is $900 instead of $1,080."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Порядок поручений влияет на аренду: $900 против $1080"
+      - source: gtaboom-behind-payments
+        note: "Те же суммы и то же условие, своё прохождение"
+
+  - id: motel-bill-cash-grows
+    statement:
+      ru: "Счёт Линды платится только наличными на ресепшене, банкомат стоит в лобби. Пока счёт не оплачен, сумма растёт."
+      en: "Linda's bill is paid in cash only at reception, with an ATM in the lobby. While it stays unpaid, the amount grows."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    recheck_after_patch: true
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Платить наличными, банкомат в лобби, иначе сумма вырастет"
+      - source: gtaboom-behind-payments
+        note: "Перевод BuckMe Линда не берёт, банкомат в лобби, долг растёт"
+      - source: screenrant-ch2
+        note: "Счёт начинается с $900 и может вырасти"
+
+  - id: necklace-collateral
+    statement:
+      ru: "Если в главе 1 Джейсон купил Люсии ожерелье, она оставляет его Линде в залог. Оплата долга в Behind on Payments возвращает ожерелье."
+      en: "If Jason bought Lucia the necklace in Chapter 1, she leaves it with Linda as collateral. Paying the debt in Behind on Payments gets it back."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch2
+        note: "Ожерелье лежит залогом у Линды и возвращается при оплате"
+      - source: keengamer-ch2-guide
+        note: "Ожерелье из главы 1 возвращается при оплате"
+      - source: gtaboom-overnight
+        note: "Ожерелье можно оставить в залог вместо полной оплаты"
+
+  - id: motel-office-after-checking-out
+    statement:
+      ru: "Позже, после Checking Out, офис мотеля можно вскрыть и забрать оттуда отданные Линде деньги и ожерелье, если долг остался неоплаченным."
+      en: "Later, after Checking Out, the motel office can be broken into to take back the money paid to Linda and the necklace if the debt was never paid."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtawiki-starlet
+        note: "Мотель закрыт, номера заколочены, но лобби открыто, деньги и ожерелье лежат в ящике офиса"
+      - source: gamingbible-ch2
+        note: "Автор вернулся в главе 4, вскрыл офис отмычкой и забрал деньги и ожерелье"
+    variants:
+      - statement:
+          ru: "После переезда офис и кухня мотеля закрыты."
+          en: "After the move the motel office and kitchen are closed."
+        sources:
+          - source: leonidahub-ch2
+            note: "Офис и кухня после переезда недоступны"
+
+  - id: play-nurse-visits
+    statement:
+      ru: "Пока Джейсон лечится, Люсия навещает его в номере, когда значок мотеля на карте розовый: это двигает его выздоровление и их отношения."
+      en: "While Jason recovers, Lucia visits him in the room whenever the motel icon turns pink, which moves his recovery and their relationship along."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Визиты по розовому значку мотеля"
+      - source: screenrant-ch2
+        note: "Задача Play Nurse, срок до Slam Dunk"
+
+  - id: wyman-encounter-ch2-only
+    statement:
+      ru: "Встреча с Вайманом на парковке мотеля доступна только в главе 2."
+      en: "The encounter with Wyman in the motel parking lot is available only in Chapter 2."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Помочь Вайману за Люсию, держать обороты, после переезда только загрузка старого сохранения"
+      - source: screenrant-ch2
+        note: "Задача Help Wyman со сроком до Checking Out"
+      - source: outputlag-missables
+        note: "Задание Ваймана может закрыться с концом главы 2"
+
+  - id: motel-shotgun
+    statement:
+      ru: "На кровати в номере мотеля лежит дробовик, забрать его нужно до Checking Out."
+      en: "A shotgun lies on the bed in the motel room; take it before Checking Out."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch2
+        note: "Забрать дробовик с кровати перед уходом"
+      - source: keengamer-ch2-guide
+        note: "То же"
+
+  - id: ch2-mission-money
+    statement:
+      ru: "В Slam Dunk на аэродроме можно обыскать тело доктора Билла и забрать деньги, а после Afternoon Delight Вики переводит $10 000."
+      en: "In Slam Dunk you can search Dr. Bill's body at the airstrip for money, and after Afternoon Delight Vicki sends $10,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch2
+        note: "Около $1000 с тела доктора Билла сверх оплаты миссии, $10000 от Вики"
+      - source: keengamer-ch2-guide
+        note: "Обыскать доктора Билла до отъезда, $10000 от Вики приходят на следующий игровой день"
+
+  - id: vicki-performance
+    statement:
+      ru: "После Girls' Trip Вики выступает в Delights Cabaret примерно с 15:00 до 18:00 игрового времени, а после Afternoon Delight выступления уже не будет. Наград за него нет."
+      en: "After Girls' Trip, Vicki performs at Delights Cabaret roughly from 3 PM to 6 PM in-game, and after Afternoon Delight the show is gone. It gives no reward."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    recheck_after_patch: true
+    sources:
+      - source: screenrant-vicki
+        note: "Окно с 15:00 до 18:00, после Afternoon Delight Вики уходит, награды нет, у части игроков позже не срабатывало"
+      - source: conquestcapped-missables
+        note: "Разовая сцена, идти сразу после Girls' Trip"
+      - source: theclick-ch2
+        note: "Повторное открытие клуба её не возвращает"
+
+  - id: ambulance-chaser-deadline
+    statement:
+      ru: "Угнанную скорую из Ambulance Chaser нужно уничтожить до Slam Dunk, иначе её найдёт полиция и задача пропадёт."
+      en: "The ambulance from Ambulance Chaser must be destroyed before Slam Dunk, or the police find it and the task is lost."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-ch2
+        note: "Избавиться от скорой до Slam Dunk, иначе её может найти полиция"
+      - source: gtaboom-behind-payments
+        note: "Неуничтоженная скорая может поднять счёт за номер"
+      - source: gtaboss-ambulance
+        note: "Пропадает, если начать Slam Dunk"
+    variants:
+      - statement:
+          ru: "Ambulance Chaser это обычная сюжетная миссия, упустить её нельзя."
+          en: "Ambulance Chaser is a regular story mission and cannot be missed."
+        sources:
+          - source: gtawiki-ambulance
+            note: "Тип миссии: сюжетная"
+          - source: keengamer-walkthrough
+            note: "Миссия в списке основных"
+          - source: vgc-ambulance-chaser
+            note: "Основная миссия главы 2"
+          - source: powerpyx-ambulance-chaser
+            note: "Основная миссия, срока нет"
+
+  - id: bowling-pawn-robberies
+    statement:
+      ru: "Ограбления Kingpin Bowling и Avery Pawn пропадают, если не сделать их до Checking Out."
+      en: "The Kingpin Bowling and Avery Pawn robberies are lost if not done before Checking Out."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: screenrant-ch2
+        note: "Оба ограбления со сроком до Checking Out"
+      - source: gamingbible-ch2
+        note: "Оба в списке того, что пропадает"
+    variants:
+      - statement:
+          ru: "Боулинг можно ограбить снова в главе 3."
+          en: "The bowling alley can be robbed again in Chapter 3."
+        sources:
+          - source: keengamer-ch2-guide
+            note: "Боулинг снова доступен для ограбления в главе 3"
+          - source: leonidahub-ch2
+            note: "Сейф боулинга можно взять позже"
+          - source: ofzen-ch3-missables
+            note: "Боулинг вернётся в главе 3"
+
+  - id: mud-club-continues
+    statement:
+      ru: "Задания Билли в Mud Club продолжаются в главе 3, Checking Out их не закрывает."
+      en: "Billy's Mud Club jobs continue into Chapter 3; Checking Out does not lock them."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Thrillbillies открывается после Coffee Break, задания Билли идут и в главе 3"
+      - source: rarethief-wyman-cars
+        note: "Автор отложил всё на потом и получил награды, проверял на Ultimate Edition"
+      - source: beebom-ch2-missables
+        note: "Продолжается в главе 3"
+      - source: finalboss-billy
+        note: "Следующее сообщение в главе 3"
+      - source: ofzen-ch2-missables
+        note: "Переходит в главу 3"
+
+  - id: starlet-collectibles
+    statement:
+      ru: "Пять коллекционных предметов мотеля Starlet пропадают со стартом Checking Out."
+      en: "The five collectibles at the Starlet Motel are lost once Checking Out starts."
+    status: verified
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rosenberry-ch2
+        note: "С номером пропадают и предметы в приёмной, кафетерии и прачечной"
+      - source: ofzen-ch2-missables
+        note: "Всё, что привязано к мотелю, закрывается вместе с главой"
+      - source: beebom-ch2-missables
+        note: "Пять предметов, забрать до Checking Out"
+
+  - id: collectibles-not-needed-for-100
+    statement:
+      ru: "Часть книг и карточек внутри зданий по сюжету становится недоступной, но на трофеи и 100% это не влияет: многие есть в других местах, и полные наборы не нужны."
+      en: "Some books and cards inside buildings become unreachable as the story moves on, but trophies and 100% are not affected: many exist elsewhere and full sets are not required."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-trophy
+        note: "Часть книг и карточек в зданиях пропадает по сюжету, многие есть в других местах или не нужны для 100%"
+      - source: powerpyx-trophy
+        note: "Упускаемое не влияет ни на трофеи, ни на 100%"
+      - source: keengamer-ch2-guide
+        note: "Для 100% нужно 15 наборов карточек из 18"
+
+  - id: no-missable-trophies-ch2
+    statement:
+      ru: "В главе 2 нет трофеев, которые можно упустить насовсем."
+      en: "Chapter 2 has no trophies that can be missed for good."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-trophy
+        note: "Упускаемых трофеев в игре ноль"
+      - source: powerpyx-trophy
+        note: "Упускаемых трофеев ноль, трофей Trust выдаётся по сюжету в Breakfast Run"
+
+  - id: motel-cards-three
+    statement:
+      ru: "Три карточки мотеля Starlet: Вики (Delights Dancers) у унитаза в ванной офиса, Victor Maravilla (Los Santos Corkers) на холодильнике в общей кухне, Bryson Powers (Vice City Narcos) на стиральной машине в прачечной."
+      en: "The three Starlet Motel cards: Vicki (Delights Dancers) by the toilet in the office bathroom, Victor Maravilla (Los Santos Corkers) on the fridge in the shared kitchen, Bryson Powers (Vice City Narcos) on a washing machine in the laundry room."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: screenrant-ch2
+        note: "Все три с местами"
+      - source: beebom-ch2-missables
+        note: "То же"
+      - source: keengamer-ch2-guide
+        note: "То же"
+
+  - id: motel-books-two
+    statement:
+      ru: "Две книги мотеля Starlet: Help Me, Help You, Help Me: The Pyramid of Success на стойке ресепшена у компьютера и Children of Wizard Wang на стойке кафетерия у окна."
+      en: "The two Starlet Motel books: Help Me, Help You, Help Me: The Pyramid of Success on the reception desk by the computer, and Children of Wizard Wang on the cafeteria counter by the window."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: screenrant-ch2
+        note: "Обе с местами"
+      - source: keengamer-ch2-guide
+        note: "То же"
+      - source: beebom-ch2-missables
+        note: "Те же, второе название коротко"
+
+  - id: lucia-errands-shops
+    statement:
+      ru: "Поручение Pick Up a Gun делается в Gellhorn Outfitters, New Look в салоне Pearl House Hair Salon."
+      en: "The Pick Up a Gun errand is done at Gellhorn Outfitters, New Look at Pearl House Hair Salon."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: screenrant-ch2
+        note: "Gellhorn Outfitters, Pearl House Hair Salon"
+      - source: keengamer-ch2-guide
+        note: "То же"
+
+  - id: delights-pool-opponent
+    statement:
+      ru: "В Delights Cabaret есть соперник по бильярду, и сыграть с ним нужно до Checking Out: потом он недоступен."
+      en: "Delights Cabaret has a pool opponent, and you must play him before Checking Out, as he is unavailable afterwards."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: beebom-ch2-missables
+        note: "Бильярд в Delights пропадает после переезда"
+    variants:
+      - statement:
+          ru: "Соперник по бильярду стоит у центрального стола в Delights, а клуб позже открывается снова."
+          en: "The pool opponent is at the centre table in Delights, and the club reopens later."
+        sources:
+          - source: keengamer-ch2-guide
+            note: "Клуб открывается снова"

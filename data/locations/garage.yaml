@@ -1,0 +1,194 @@
+# Точки слоя garage без координат: округ и район взяты из проверенных утверждений, ориентир словами. На схеме карты
+# точка стоит в своём районе, координаты появятся с игрой владельца.
+
+- id: garage-mitchell-auto-center
+  title:
+    ru: "Гараж Mitchell Auto Center"
+    en: "Mitchell Auto Center garage"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - garage-locations
+  - garage-price-list
+  - daily-driver-free-garage
+  layer: garage
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Округ Kelly у Port Gellhorn, покупается в приложении за $5 000."
+    en: "Kelly County near Port Gellhorn, bought in the app for $5,000."
+  available_from: chapter-2
+- id: garage-7th-avenue
+  title:
+    ru: "Гараж 7th Avenue"
+    en: "7th Avenue garage"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - garage-locations
+  - garage-price-list
+  - daily-driver-free-garage
+  layer: garage
+  region: vice-city
+  district: salton
+  landmark_hint:
+    ru: "Salton, покупается в приложении за $15 000."
+    en: "Salton, bought in the app for $15,000."
+  available_from: chapter-2
+- id: garage-store-n-bolt
+  title:
+    ru: "Гараж Store n' Bolt"
+    en: "Store n' Bolt garage"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - garage-locations
+  - garage-price-list
+  - daily-driver-free-garage
+  layer: garage
+  region: ambrosia
+  landmark_hint:
+    ru: "Ambrosia, покупается в приложении за $21 000."
+    en: "Ambrosia, bought in the app for $21,000."
+  available_from: chapter-2
+- id: garage-wyatt-motors
+  title:
+    ru: "Гараж Wyatt Motors"
+    en: "Wyatt Motors garage"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - garage-locations
+  - garage-price-list
+  - daily-driver-free-garage
+  layer: garage
+  region: ambrosia
+  landmark_hint:
+    ru: "Ambrosia, покупается в приложении за $27 000."
+    en: "Ambrosia, bought in the app for $27,000."
+  available_from: chapter-2
+- id: garage-atlantic-court
+  title:
+    ru: "Гараж Atlantic Court"
+    en: "Atlantic Court garage"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - garage-locations
+  - garage-price-list
+  - daily-driver-free-garage
+  - garages-for-sale-eight
+  layer: garage
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Ocean Beach, самый дорогой гараж в приложении, $50 000."
+    en: "Ocean Beach, the most expensive garage in the app at $50,000."
+  available_from: chapter-2
+- id: garage-thompson-court
+  title:
+    ru: "Гараж Thompson Court"
+    en: "Thompson Court garage"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - garage-thompson-court
+  layer: garage
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Ocean Beach, два места, бесплатно после миссии Company Cars."
+    en: "Ocean Beach, two spaces, free after the mission Company Cars."
+  available_from: chapter-4
+- id: garage-ne-15th-street
+  title:
+    ru: "Гараж NE 15th Street"
+    en: "NE 15th Street garage"
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - garage-ch5-pair
+  layer: garage
+  region: vice-city
+  district: stockyard
+  landmark_hint:
+    ru: "Stockyard, два места, бесплатно после Operation Savage Glory."
+    en: "Stockyard, two spaces, free after Operation Savage Glory."
+  available_from: chapter-5
+- id: garage-pegassi-residences
+  title:
+    ru: "Гараж Pegassi Residences"
+    en: "Pegassi Residences garage"
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - garage-ch5-pair
+  - penthouse-place
+  - tequesta-retreat-island
+  layer: garage
+  region: vice-city
+  landmark_hint:
+    ru: "Tequesta Retreat, остров восточнее Tequesta; три места, самый большой гараж в игре, бесплатно после Operation Savage Glory."
+    en: "Tequesta Retreat, the island east of Tequesta; three spaces, the largest garage in the game, free after Operation Savage Glory."
+  available_from: chapter-5
+- id: garage-caledonia-boulevard
+  title:
+    ru: "Гараж Caledonia Boulevard"
+    en: "Caledonia Boulevard garage"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - garage-caledonia
+  - garage-bonus-lockers
+  layer: garage
+  region: vice-city
+  district: crosstown
+  landmark_hint:
+    ru: "Crosstown, одно место, только с подпиской GTA+."
+    en: "Crosstown, one space, only with a GTA+ subscription."
+  available_from: chapter-3
+- id: garage-shore-court
+  title:
+    ru: "Гараж Shore Court"
+    en: "Shore Court garage"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - garage-shore-court-pack
+  - garage-bonus-lockers
+  layer: garage
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Ocean Beach, из набора Vintage Vice City Pack."
+    en: "Ocean Beach, from the Vintage Vice City Pack."
+- id: garage-station
+  title:
+    ru: "Гараж Station"
+    en: "Station garage"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - daily-driver-free-garage
+  - story-garages-free
+  layer: garage
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Port Gellhorn, одно место, бесплатно после миссии Daily Driver."
+    en: "Port Gellhorn, one space, free after the mission Daily Driver."
+  available_from: chapter-2
+- id: garage-del-rio-boulevard
+  title:
+    ru: "Гараж на Del Rio Boulevard"
+    en: "Del Rio Boulevard garage"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - story-growler-garage
+  - ch3-vanessa-laptop-growler
+  layer: garage
+  region: vice-city
+  district: la-perle
+  landmark_hint:
+    ru: "У Auntie's Place в La Perle, одно место с розовым Pfister Growler; открывает ноутбук Ванессы."
+    en: "By Auntie's Place in La Perle, one space with the pink Pfister Growler; Vanessa's laptop opens it."
+  available_from: chapter-3

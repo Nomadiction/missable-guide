@@ -1,0 +1,316 @@
+# Источники темы "Глава 3: что не пропустить и деньги". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: vgc-ch3-missions
+  name: "VGC, GTA 6 Chapter 3 Mission List"
+  url: https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-jasons-stash
+  name: "VGC, How to Recover Jason's Stash"
+  url: https://www.videogameschronicle.com/guide/gta-6-recover-jasons-stash-grand-theft-auto/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-halifax-choice
+  name: "VGC, Should You Shoot Halifax in Dubious Provenance"
+  url: https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-dealers-choice
+  name: "VGC, Dealer's Choice Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-dealers-choice-walkthrough-should-you-choose-cut-or-pure/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-cartel-heist
+  name: "VGC, The Cartel Heist Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-ch3-missables
+  name: "KeenGamer, Chapter 3 Missables Before The Cartel Heist"
+  url: https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-halifax
+  name: "KeenGamer, Benedict Halifax Dubious Provenance Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-tu-930
+  name: "KeenGamer, Title Update 930.087.001 Fixes Progress Blockers"
+  url: https://www.keengamer.com/articles/news/gta-6-title-update-930-087-001-fixes-progress-blockers-and-missing-story-missions/
+  tier: B
+  kind: editorial
+  origin: rockstar-patch-notes
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-randy-wish-list
+  name: "KeenGamer, All Randy's Wish List Car Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-ch3-missables
+  name: "Beebom, GTA 6 Chapter 3 Missables"
+  url: https://beebom.com/gta-6-chapter-3-missables-items/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-safehouses
+  name: "Beebom, GTA 6 Safehouse Locations"
+  url: https://beebom.com/gta-6-safehouse-locations/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-mission-list
+  name: "Player.One, GTA 6 Full Mission List"
+  url: https://www.player.one/gta-6-full-mission-list-everything-you-need-check-off-finish-main-story-164678
+  tier: B
+  kind: editorial
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-money-guide
+  name: "Player.One, GTA 6 Money Guide by Chapter"
+  url: https://www.player.one/gta-6-money-guide-chapter-25000-jewelry-stores-30000-cars-205000-bank-vaults-164633
+  tier: B
+  kind: editorial
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-snap-gun
+  name: "Screen Rant, GTA 6 Snap Gun and Alarm Robbery"
+  url: https://screenrant.com/gta-6-snap-gun-alarm-robbery/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamingbible-missing-persons
+  name: "Gaming Bible, Missing Persons Softlock Glitch"
+  url: https://www.gamingbible.com/news/gta-6-missing-persons-softlock-glitch-838670-20261123
+  tier: B
+  kind: editorial
+  origin: gamingbible
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-jason-grayed-out
+  name: "Game Rant, Jason Grayed Out Bug"
+  url: https://gamerant.com/gta-6-patch-jason-grayed-out-cant-switch-bug/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-cartel-heist
+  name: "GTA BOOM, The Cartel Heist Walkthrough"
+  url: https://www.gtaboom.com/gta-6-the-cartel-heist-walkthrough-full-guide-max-payout-tips-24f2
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-the-stash
+  name: "gta.wiki, The Stash"
+  url: https://gta.wiki/w/The_Stash
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gamesgg-cartel-heist
+  name: "games.gg, The Cartel Heist Walkthrough"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-cartel-heist-walkthrough-payout-vault/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: ibtimes-ch3-softlock
+  name: "IBTimes UK, Chapter 3 Softlock"
+  url: https://www.ibtimes.co.uk/gta-6-patch-chapter-3-softlock-red-barn-exploit-1834362
+  tier: D
+  kind: editorial
+  origin: ibtimes
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: shacknews-tu-930
+  name: "Shacknews, GTA 6 Title Update Patch Notes 11/30/26"
+  url: https://shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26
+  tier: D
+  kind: editorial
+  origin: rockstar-patch-notes
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-ch3-missables
+  name: "games.gg, All Chapter 3 missables in GTA 6"
+  url: https://games.gg/grand-theft-auto-vi/guides/all-chapter-3-missables-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboss-dealers-choice
+  name: "GTA Boss, GTA 6 Dealer's Choice Mission Walkthrough"
+  url: https://www.gtaboss.gg/gta-6/guides/gta-6-mission-dealers-choice
+  tier: D
+  kind: guide
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: nerdschalk-dealers-choice
+  name: "NerdsChalk, Dealer's Choice walkthrough"
+  url: https://nerdschalk.com/dealers-choice-walkthrough-first-part-gta-6/
+  tier: D
+  kind: guide
+  origin: nerdschalk
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamesgg-choices
+  name: "games.gg, All choices and consequences in GTA 6"
+  url: https://games.gg/grand-theft-auto-vi/guides/all-choices-and-consequences-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-randy-wish-list
+  name: "VGC, All Randy's Wish List car locations"
+  url: https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-cartel-heist
+  name: "Insider Gaming, How To Beat The Cartel Heist"
+  url: https://insider-gaming.com/gta-6-cartel-heist-how-keep-nicole-alive/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-save-nicole
+  name: "Beebom, How to Save Nicole in GTA 6"
+  url: https://beebom.com/how-to-save-nicole-in-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pcgamer-perfect-cartel-heist
+  name: "PC Gamer, How to pull off the perfect Cartel Heist"
+  url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/
+  tier: B
+  kind: guide
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vice-save-nicole
+  name: "Vice, Can You Save Nicole in GTA 6?"
+  url: https://www.vice.com/en/article/can-you-save-nicole-in-gta-6/
+  tier: B
+  kind: guide
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-cartel-stealth
+  name: "Game Rant, GTA 6 Cartel Heist Stealth Walkthrough"
+  url: https://gamerant.com/gta-6-cartel-heist-stealth-guide-save-nicole/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-randy-supercars
+  name: "Insider Gaming, Where to Find All of Randy's Wishlist Supercars"
+  url: https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtabase-ch3-before-heist
+  name: "GTABase, Things to Do Before the Last Mission of Chapter 3"
+  url: https://www.gtabase.com/gta-6/articles/things-to-do-before-the-last-mission-of-chapter-3-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: vgc-halifax
+  name: "VGC, Dubious Provenance walkthrough: Should you trust Halifax?"
+  url: https://www.videogameschronicle.com/guide/gta-6-dubious-provenance-walkthrough-should-you-trust-halifax/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-halifax
+  name: "Insider Gaming, Should You Trust Halifax or Not"
+  url: https://insider-gaming.com/should-you-trust-halifax-in-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11

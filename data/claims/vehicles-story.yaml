@@ -1,0 +1,465 @@
+id: vehicles-story
+title:
+  ru: "Машины из сюжета"
+  en: "Story vehicles"
+spoiler: 2
+chapter_min: 1
+group: vehicles
+order: 30
+
+claims:
+  - id: story-ganado-return
+    statement:
+      ru: "Пикап Джейсона Vapid '70 Ganado после сюжета стоит в гараже McClane в East Hamlet у Palmetto Avenue, рядом с оружейным магазином, и гараж даёт отдельное место."
+      en: "After the story Jason's Vapid '70 Ganado sits in the McClane garage in East Hamlet off Palmetto Avenue, next to the gun store, and the garage gives an extra slot."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vice-ganado
+        note: "Место"
+      - source: gtabase-jasons-truck
+        note: "То же"
+
+  - id: story-ganado-tuning
+    statement:
+      ru: "Ganado возвращается в том же виде, что в главе 1, с тюнингом."
+      en: "The Ganado comes back as it was in Chapter 1, upgrades included."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: gtabase-jasons-truck
+        note: "С тюнингом"
+      - source: insidergaming-jason-car
+        note: "С тюнингом из начала игры"
+      - source: gamertweak-jason-car
+        note: "Свой Ganado сохраняет тюнинг"
+      - source: keengamer-jason-car
+        note: "После главы 5 в гараже McClane с тюнингом главы 1"
+
+  - id: story-toros-place
+    statement:
+      ru: "Pegassi Toros из списка Рэнди стоит под навесом у восточной башни Pegassi Residences в Tequesta Retreat."
+      en: "The Pegassi Toros from Randy's list sits under the canopy by the east tower of Pegassi Residences in Tequesta Retreat."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vice-toros
+        note: "Место"
+      - source: insidergaming-toros
+        note: "То же"
+
+  - id: story-toros-after-move
+    statement:
+      ru: "После переезда в Pegassi Residences в главе 5 эту Toros угнать нельзя, остаётся вторая на набережной Vice Beach."
+      en: "After moving into Pegassi Residences in Chapter 5 this Toros can no longer be stolen, a second one remains on the Vice Beach waterfront."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vice-toros
+        note: "Вторая на набережной"
+      - source: insidergaming-toros
+        note: "Toros у Pegassi Residences"
+    variants:
+      - statement:
+          ru: "Вторая Toros стоит в шестиугольном автосалоне на северо-востоке Southside."
+          en: "The second Toros stands in the hexagonal showroom in northeast Southside."
+        sources:
+          - source: powerpyx-randy-list
+            note: "Салон в Southside"
+          - source: keengamer-randy-wish-list
+            note: "То же"
+      - statement:
+          ru: "Другие Toros: на юге Casanova Island, на Starfish Island и, возможно, в автосалоне Southside."
+          en: "Other Toros spawns: south Casanova Island, Starfish Island and possibly the Southside showroom."
+        sources:
+          - source: gamesradar-toros
+            note: "Список мест"
+      - statement:
+          ru: "Обычная Toros стоит у домов в богатом жилом районе на севере Капри."
+          en: "A regular Toros is parked at houses in the upscale residential area of north Capri."
+        sources:
+          - source: allthings-toros
+            note: "Подъезды домов на севере Капри"
+          - source: altchar-toros
+            note: "Жилой район Капри"
+
+  - id: story-maverick-pegassi
+    statement:
+      ru: "Единственный вертолёт, который остаётся навсегда, это Buckingham Maverick Джорджо на крыше Pegassi Residences: он появляется после главной миссии главы 5 и возвращается, даже если его разбить."
+      en: "The only helicopter you keep for good is Giorgio's Buckingham Maverick on the Pegassi Residences roof: it appears after the main Chapter 5 mission and respawns even if wrecked."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-helicopters
+        note: "Единственный, возвращается"
+      - source: vice-helicopters
+        note: "Возвращается на площадку, глава 5"
+      - source: xboxplay-keep-helicopters
+        note: "Только Maverick Джорджо, после главы 5"
+
+  - id: story-ch3-cheetah
+    statement:
+      ru: "В главе 3 пост в Snapmatic ведёт к бесплатному гаражу с уникальной Cheetah, но пост со временем исчезает, а розовый Growler можно забрать только до The Cartel Heist."
+      en: "In Chapter 3 a Snapmatic post leads to a free garage with a unique Cheetah, but the post expires, and the pink Growler can only be taken before The Cartel Heist."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-points-of-no-return
+        note: "Оба срока"
+      - source: beebom-1010-murals
+        note: "Пост пропадает, забрать до главы 4"
+      - source: gtaboom-pink-growler
+        note: "Growler до The Cartel Heist"
+      - source: playerone-laptop-puzzle
+        note: "Growler теряется в главе 4"
+
+  - id: story-shirley-penumbra
+    statement:
+      ru: "Penumbra из заданий Ширли в главе 1 не появляется снова, если её разбить или бросить."
+      en: "The Penumbra from Shirley's jobs in Chapter 1 does not come back if wrecked or abandoned."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Не появляется снова"
+      - source: ofzen-ch1-missables
+        note: "Не возвращается, если разбить или бросить; сайт пишет, что со слов игроков"
+
+  - id: story-growler-garage
+    statement:
+      ru: "Розовый Pfister Growler Ванессы стоит в бесплатном гараже на одну машину на Del Rio Boulevard у Auntie's Place в La Perle: гараж открывает головоломка с ноутбуком Ванессы в квартире Bayside в главе 3."
+      en: "Vanessa's pink Pfister Growler sits in a free one-car garage on Del Rio Boulevard by Auntie's Place in La Perle, opened by the puzzle on Vanessa's laptop in the Bayside apartment in Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-garages
+        note: "Головоломка с ноутбуком, Growler"
+      - source: gtaboom-pink-growler
+        note: "Ноутбук в спальне"
+      - source: playerone-laptop-puzzle
+        note: "Auntie's Place, одно место"
+
+  - id: story-growler-registration
+    statement:
+      ru: "Growler регистрируется сам и бесплатно, когда открывают гараж Ванессы."
+      en: "The Growler registers itself for free when you open Vanessa's garage."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: playerone-laptop-puzzle
+        note: "Регистрация при выезде"
+      - source: finalboss-growler
+        note: "Сообщение при открытии ворот"
+      - source: beebom-growler
+        note: "Открыл гараж, машина твоя"
+    variants:
+      - statement:
+          ru: "Growler надо проверить в My Vehicles, иначе зарегистрировать у Мозеса."
+          en: "Check the Growler in My Vehicles, otherwise register it with Moses."
+        sources:
+          - source: gtaboom-pink-growler
+            note: "Проверить, иначе Мозес"
+      - statement:
+          ru: "Growler регистрируется сам и бесплатно, когда садишься за руль в гараже."
+          en: "The Growler registers itself for free when you sit in the driver's seat inside the garage."
+        sources:
+          - source: keengamer-la-perle-garage
+            note: "Бесплатно, после посадки в машину"
+
+  - id: story-cheetah-murals
+    statement:
+      ru: "Cheetah '95 от художника 1010 дают за снимки пяти муралов 1010 после поста в Snapmatic, который появляется в главе 3 после Dealer's Choice; вместе с машиной открывается гараж на одно место."
+      en: "The 1010 custom '95 Cheetah is the reward for photographing five 1010 murals after the Snapmatic post that appears in Chapter 3 after Dealer's Choice, and it comes with a one-car garage."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-1010-murals
+        note: "После Dealer's Choice, пять муралов"
+      - source: keengamer-garages
+        note: "Гараж на одно место"
+
+  - id: story-cheetah-register
+    statement:
+      ru: "Чтобы Cheetah осталась навсегда, её надо зарегистрировать."
+      en: "The Cheetah has to be registered to keep it for good."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-1010-murals
+        note: "Регистрация $32750"
+      - source: spawningpoint-cutoffs
+        note: "Нужна регистрация"
+
+  - id: story-tempesta
+    statement:
+      ru: "Pegassi Tempesta, которую в главе 3 угоняли для Рауля, Рэнди дарит в главе 4 после своего четвёртого задания Delivery Day: она ждёт в гараже Domestic Timbers в Balsero."
+      en: "The Pegassi Tempesta stolen for Raul in Chapter 3 is Randy's gift in Chapter 4 after his fourth job, Delivery Day, waiting in the Domestic Timbers garage in Balsero."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-tempesta
+        note: "После Delivery Day, Domestic Timbers"
+      - source: keengamer-randy-wish-list
+        note: "Награда после Delivery Day"
+      - source: keengamer-garages
+        note: "Domestic Timbers"
+
+  - id: story-tempesta-registration
+    statement:
+      ru: "Tempesta Рауля достаётся бесплатно, но регистрация стоит $11 600, машину можно и продать."
+      en: "Raul's Tempesta is given to you for free, but registering it costs $11,600; you can also sell it."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-randy-wish-list
+        note: "Бесплатно сама"
+      - source: powerpyx-tempesta
+        note: "$11600"
+      - source: playerone-randy-list
+        note: "$11600"
+
+  - id: story-moses-sultan
+    statement:
+      ru: "После всех заказов Мозеса, которые начинаются в главе 2, он дарит уникальный Emperor Sultan в маленьком гараже у своей мастерской в Port Gellhorn; чтобы оставить его, нужна регистрация."
+      en: "After all of Moses' requests, which start in Chapter 2, he gives a unique Emperor Sultan in the small garage beside his Port Gellhorn shop, and it must be registered to keep it."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-moses-dropoffs
+        note: "Подарок после последнего заказа"
+      - source: finalboss-moses
+        note: "Заказы с главы 2"
+
+  - id: story-dominator-buggy
+    statement:
+      ru: "Dominator Buggy '67 Уаймана стоит в Paradise Garage в Grassrivers и открывается в главе 2 после Thrillbillies."
+      en: "Wyman's '67 Dominator Buggy waits in Paradise Garage in Grassrivers and unlocks in Chapter 2 after Thrillbillies."
+    status: disputed   # место Paradise Garage расходится с vehicles-bonus-garages
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-12
+    sources:
+      - source: keengamer-garages
+        note: "После Thrillbillies"
+      - source: allthings-dominator-buggy
+        note: "Paradise Garage, только Ultimate Edition"
+    variants:
+      - statement:
+          ru: "Paradise Garage стоит в Watson Bay."
+          en: "Paradise Garage is in Watson Bay."
+        sources:
+          - source: vice-garages
+            note: "Paradise в Watson Bay"
+          - source: redbull-garages
+            note: "То же"
+
+  - id: story-dominator-ultimate
+    statement:
+      ru: "Dominator Buggy есть только в Ultimate Edition."
+      en: "The Dominator Buggy is Ultimate Edition content only."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-dominator-buggy
+        note: "Первый источник"
+      - source: redbull-ultimate-bonuses
+        note: "Ultimate, глава 2"
+      - source: pushsquare-ultimate-items
+        note: "То же"
+
+  - id: story-giorgio-penthouse
+    statement:
+      ru: "Впервые герои ночуют в пентхаусе Джорджо в конце Starting From Zero, а после Operation Savage Glory (глава 5) он становится убежищем, и машины из его гаража можно брать себе."
+      en: "The couple first sleeps at Giorgio's penthouse at the end of Starting From Zero; after Operation Savage Glory (Chapter 5) it becomes your safehouse and his garage cars are yours."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-savage-glory
+        note: "Убежище после Savage Glory"
+      - source: gamerant-penthouse
+        note: "Машины из Skygarage можно брать"
+      - source: allthings-giorgio-penthouse
+        note: "То же"
+      - source: redbull-garages
+        note: "Первая ночь после Starting From Zero"
+      - source: gamesfuze-penthouse
+        note: "Убежище после Savage Glory"
+      - source: meowdb-giorgio
+        note: "То же, машины Sky Garage"
+
+  - id: story-tulip
+    statement:
+      ru: "Declasse '72 Tulip, угнанный в миссии главы 2 Breakfast Run, становится личной машиной Джейсона и регистрируется сам."
+      en: "The Declasse '72 Tulip stolen in the Chapter 2 mission Breakfast Run becomes Jason's car and registers itself."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: xboxplay-tulip
+        note: "Первый источник"
+      - source: gamerant-tulip
+        note: "Сам становится личной машиной"
+
+  - id: story-enduro-lost
+    statement:
+      ru: "Мотоцикл Dinka Enduro из Ultimate Edition пропадает в конце главы 1; возврат после сюжета гайды описывают только для пикапа Ganado, не для Enduro."
+      en: "The Ultimate Edition Dinka Enduro is lost at the end of Chapter 1; guides describe getting the Ganado pickup back after the story, but not the Enduro."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamertweak-jason-car
+        note: "Первый источник"
+      - source: redbull-garages
+        note: "Пропадает с концом главы 1"
+      - source: screenrant-ch1-missables
+        note: "В списке потерь"
+
+  - id: story-wyman-classic-cars
+    statement:
+      ru: "Только в Ultimate Edition: после того как забран Dominator Buggy в главе 2, пишет Уайман и открывается Find Cars for Wyman, пять машин: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car и '72 Deviant. Для первых четырёх сканируют обломки в WAiNK, для Deviant сканов нет, и каждую машину Уайман собирает за плату через BuckMe."
+      en: "Ultimate Edition only: after collecting the Dominator Buggy in Chapter 2, Wyman texts you and Find Cars for Wyman opens, with five cars: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car and '72 Deviant. The first four need wreck scans in WAiNK, the Deviant none, and Wyman builds each car for a fee via BuckMe."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: pushsquare-wyman-cars
+        note: "Пять машин, сканы, оплата BuckMe"
+      - source: powerpyx-wyman-cars
+        note: "Эксклюзив Ultimate, Deviant без сканов"
+
+  - id: story-wyman-cars-register
+    statement:
+      ru: "Машины Уаймана хранятся на его свалке у Capri; чтобы вызывать их через Scooter Bros, их регистрируют за небольшую плату."
+      en: "Wyman's cars are kept at his scrapyard by Capri; to call them via Scooter Bros you register them for a small fee."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: pushsquare-wyman-cars
+        note: "Свалка у Capri, регистрация за плату"
+      - source: powerpyx-wyman-cars
+        note: "Свалка к востоку от Capri, Scooter Bros"
+
+  - id: story-ue-cheetah-95
+    statement:
+      ru: "В Ultimate Edition '95 Grotti Cheetah открывается в главе 5 и стоит в Pegassi Residences."
+      en: "In the Ultimate Edition the '95 Grotti Cheetah unlocks in Chapter 5 and is at Pegassi Residences."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: thegamer-ue-exclusives
+        note: "Глава 5, парковка Pegassi Residences"
+      - source: redbull-ultimate-bonuses
+        note: "Глава 5, Pegassi Residences"
+
+  - id: story-company-cars-choice
+    statement:
+      ru: "В Company Cars Джейсон и Люсия выбирают из одних и тех же пяти машин: Pfister Comet S2, Pfister '88 Comet, Canis Kamacho, Gallivanter Baller ST-D и Grotti Carbonizzare."
+      en: "In Company Cars Jason and Lucia each pick from the same five cars: Pfister Comet S2, Pfister '88 Comet, Canis Kamacho, Gallivanter Baller ST-D and Grotti Carbonizzare."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: vgc-company-cars
+        note: "Пять машин"
+      - source: keengamer-company-cars
+        note: "Те же пять, первым выбирает тот, кем играешь"

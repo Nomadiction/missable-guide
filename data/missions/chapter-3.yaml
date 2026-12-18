@@ -1,0 +1,484 @@
+# Сгенерировано из утверждений тем story-chapter-1..4, глав 5, финала и Strangers & Freaks. Необязательные
+# задания Галифакса и Ясмани и миссия хранилищ дописаны вручную по темам о пропускаемом, деньгах и ограблениях.
+
+- id: welcome-to-vice-city
+  title:
+    ru: Welcome to Vice City
+    en: Welcome to Vice City
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: both
+  missable: false
+- id: dealers-choice
+  title:
+    ru: Dealer's Choice
+    en: Dealer's Choice
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: jason
+  missable: false
+- id: meet-the-heders
+  title:
+    ru: Meet the Heders
+    en: Meet the Heders
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: both
+  missable: false
+- id: dubious-provenance
+  title:
+    ru: Dubious Provenance
+    en: Dubious Provenance
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  chapter: chapter-3
+  type: main
+  missable: false
+- id: mami-knows-best
+  title:
+    ru: Mami Knows Best
+    en: Mami Knows Best
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: lucia
+  missable: false
+- id: south-leonida-real-estate
+  title:
+    ru: South Leonida Real Estate
+    en: South Leonida Real Estate
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  - sc3-order
+  chapter: chapter-3
+  type: main
+  playable: lucia
+  missable: false
+- id: tyrone
+  title:
+    ru: Tyrone
+    en: Tyrone
+  spoiler: 2
+  chapter_min: 3
+  # The title is also a character's name or a plain word, so it counts as a name only next to its kind's word.
+  title_is_common: true
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: jason
+  missable: false
+- id: here-kitty-kitty
+  title:
+    ru: Here, Kitty Kitty
+    en: Here, Kitty Kitty
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: jason
+  missable: false
+- id: car-service
+  title:
+    ru: Car Service
+    en: Car Service
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: lucia
+  missable: false
+- id: top-billing
+  title:
+    ru: Top Billing
+    en: Top Billing
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: both
+  missable: false
+- id: boobie-time
+  title:
+    ru: Boobie Time
+    en: Boobie Time
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: jason
+  missable: false
+- id: first-impressions
+  title:
+    ru: First Impressions
+    en: First Impressions
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: both
+  missable: false
+- id: caught-slipping
+  title:
+    ru: Caught Slipping
+    en: Caught Slipping
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: both
+  missable: false
+- id: crosstown-traffic
+  title:
+    ru: Crosstown Traffic
+    en: Crosstown Traffic
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: lucia
+  missable: false
+- id: credit-check
+  title:
+    ru: Credit Check
+    en: Credit Check
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: both
+  missable: false
+- id: clonin-keys-makin-gs
+  title:
+    ru: Clonin' Keys, Makin' Gs
+    en: Clonin' Keys, Makin' Gs
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: both
+  missable: false
+- id: sinfrontera-national-bank
+  title:
+    ru: Sinfrontera National Bank
+    en: Sinfrontera National Bank
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  chapter: chapter-3
+  type: main
+  missable: false
+- id: security-expert
+  title:
+    ru: Security Expert
+    en: Security Expert
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  chapter: chapter-3
+  type: main
+  missable: false
+- id: ride-or-die
+  title:
+    ru: Ride or Die
+    en: Ride or Die
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: jason
+  missable: false
+- id: company-property
+  title:
+    ru: Company Property
+    en: Company Property
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  chapter: chapter-3
+  type: main
+  missable: false
+- id: the-missing-link
+  title:
+    ru: The Missing Link
+    en: The Missing Link
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  chapter: chapter-3
+  type: main
+  playable: lucia
+  missable: false
+- id: safe-word
+  title:
+    ru: Safe Word
+    en: Safe Word
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  chapter: chapter-3
+  type: main
+  missable: false
+- id: cooties
+  title:
+    ru: Cooties
+    en: Cooties
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  chapter: chapter-3
+  type: main
+  missable: false
+- id: bricked-up
+  title:
+    ru: Bricked Up
+    en: Bricked Up
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-heroes
+  - sc3-order
+  chapter: chapter-3
+  type: main
+  playable: both
+  missable: false
+- id: hidden-charges
+  title:
+    ru: Hidden Charges
+    en: Hidden Charges
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-order
+  chapter: chapter-3
+  type: main
+  missable: false
+- id: the-cartel-heist
+  title:
+    ru: The Cartel Heist
+    en: The Cartel Heist
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sc3-mission-list
+  - sc3-cartel-heist
+  chapter: chapter-3
+  type: heist
+  missable: false
+- id: race-against-yago
+  title:
+    ru: Race Against Yago
+    en: Race Against Yago
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sf-yago-race-timed
+  - sf-yago
+  chapter: chapter-3
+  type: stranger
+  giver: Yago
+  playable: jason
+  missable: true
+  closes_when: timed
+  prerequisites:
+  - dealers-choice
+- id: yago-chain
+  title:
+    ru: Цепочка Яго
+    en: Yago's chain
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sf-yago
+  chapter: chapter-3
+  type: stranger
+  giver: Yago
+  playable: jason
+  prerequisites:
+  - dealers-choice
+- id: andy-chain
+  title:
+    ru: Цепочка Энди (Cellerica)
+    en: Andy's chain (Cellerica)
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sf-andy
+  - sf-andy-reward
+  chapter: chapter-3
+  type: stranger
+  giver: Andy
+  playable: lucia
+  prerequisites:
+  - mami-knows-best
+  - car-service
+- id: papa-audacity-chain
+  title:
+    ru: Цепочка Papa Audacity
+    en: Papa Audacity's chain
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sf-papa-audacity
+  - sf-dacitycoin
+  chapter: chapter-3
+  type: stranger
+  giver: Papa Audacity
+- id: randy-chain
+  title:
+    ru: Цепочка Рэнди
+    en: Randy's chain
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sf-randy
+  chapter: chapter-3
+  type: stranger
+  giver: Randy
+  prerequisites:
+  - clonin-keys-makin-gs
+- id: halifax-part-2
+  title:
+    ru: Галифакс, часть 2
+    en: Halifax, part 2
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-halifax-finish-in-chapter
+  chapter: chapter-3
+  type: optional
+  giver: Halifax
+  missable: true
+  closes_when: end_of_chapter
+  prerequisites:
+  - dubious-provenance
+- id: halifax-part-3
+  title:
+    ru: Галифакс, часть 3
+    en: Halifax, part 3
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-halifax-finish-in-chapter
+  - ch3-trust-halifax
+  chapter: chapter-3
+  type: optional
+  giver: Halifax
+  missable: true
+  closes_when: end_of_chapter
+  prerequisites:
+  - halifax-part-2
+- id: yasmani-jewelry-jobs
+  title:
+    ru: Jewelry Jobs
+    en: Jewelry Jobs
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-jewelry-jobs
+  - yasmani-payday-job
+  - snap-gun
+  - smash-unlock
+  - atm-winch
+  - trophy-sneakthief
+  - char-nico-pickup
+  chapter: chapter-3
+  type: optional
+  giver: Yasmani
+  prerequisites:
+  - boobie-time
+- id: yasmani-payday-loans-jobs
+  title:
+    ru: Payday Loans Jobs
+    en: Payday Loans Jobs
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - yasmani-payday-job
+  - yasmani-payday-tip
+  chapter: chapter-3
+  type: optional
+  giver: Yasmani
+  prerequisites:
+  - yasmani-jewelry-jobs
+  - credit-check
+- id: yasmani-atm-jobs
+  title:
+    ru: ATM Jobs
+    en: ATM Jobs
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - yasmani-atm-one-day
+  - yasmani-atm-payout
+  - atm-winch
+  chapter: chapter-3
+  type: optional
+  giver: Yasmani
+  prerequisites:
+  - yasmani-jewelry-jobs
+  - credit-check

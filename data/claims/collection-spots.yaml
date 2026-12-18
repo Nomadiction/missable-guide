@@ -1,0 +1,340 @@
+id: collection-spots
+title:
+  ru: "Места коллекций: сокровища Кентона и билборды Peewees"
+  en: "Collection spots: Kenton's treasures and Peewees billboards"
+spoiler: 1
+chapter_min: 1
+group: completion
+order: 50
+
+claims:
+  - id: kenton-sites-total
+    statement:
+      ru: "Мест погружений Кентона семь, по одному на набор: пять затонувших кораблей у Key Lento и два участка дна без корабля у Belpoint и Bobcat Key. Крушение из миссии Island Dreams в эти семь не входит."
+      en: "Kenton has seven dive sites, one per set: five wrecks off Key Lento and two open seabed sites by Belpoint and Bobcat Key. The Island Dreams wreck is not one of them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-kenton
+        note: "Семь, пять у Key Lento"
+      - source: pushsquare-underwater
+        note: "Пять крушений, два без корабля"
+      - source: playerone-underwater
+        note: "Пять крушений, два открытых"
+      - source: powerpyx-kenton
+        note: "Семь наборов, Ocio не в счёт"
+
+  - id: kenton-site-noche
+    statement:
+      ru: "Nuestra Señora de la Noche лежит у южной оконечности Key Lento, юго-восточнее неё, в круге поиска ближе к острову; нужны лодка и акваланг."
+      en: "Nuestra Señora de la Noche lies off the southern tip of Key Lento, south-east of it, in the search circle nearer the island; a boat and scuba gear are needed."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-kenton
+        note: "Юго-восточнее южной оконечности"
+      - source: pushsquare-underwater
+        note: "Южнее Key Lento"
+      - source: finalboss-kenton
+        note: "Южнее Key Lento"
+      - source: gtaboom-diving-1
+        note: "Ближний к острову круг"
+    variants:
+      - statement:
+          ru: "Nuestra Señora de la Noche лежит восточнее Key Lento."
+          en: "Nuestra Señora de la Noche lies east of Key Lento."
+        sources:
+          - source: gamerant-noche
+            note: "Восточнее Key Lento"
+
+  - id: kenton-site-etica-laxa
+    statement:
+      ru: "Nuestra Señora de la Ética Laxa лежит южнее Noche, у острова Abismo Key, который дамба Keylime Causeway связывает с Key Lento; нужны лодка и акваланг."
+      en: "Nuestra Señora de la Ética Laxa lies south of La Noche, off Abismo Key, which the Keylime Causeway links to Key Lento; a boat and scuba gear are needed."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-kenton
+        note: "Южнее Noche, у Abismo Key"
+      - source: pushsquare-underwater
+        note: "Южнее Key Lento и Abismo"
+      - source: gamerant-etica-laxa
+        note: "Юго-восточнее Key Lento"
+      - source: gtaboom-diving-1
+        note: "Дальше на юг, Abismo Key"
+      - source: gtawiki-key-lento
+        note: "Дамба Keylime Causeway"
+
+  - id: kenton-site-cinco-torres
+    statement:
+      ru: "Urca de Cinco Torres лежит у юго-восточного берега Key Lento среди мелких зелёных островков, сразу восточнее островка в форме крючка; до Lujuriosa несколько минут вплавь."
+      en: "Urca de Cinco Torres lies off Key Lento's south-east coast among small green islets, just east of a hook-shaped islet, a short swim from Lujuriosa."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-kenton
+        note: "Восточнее островка-крючка"
+      - source: pushsquare-underwater
+        note: "Юго-восток, зелёные островки"
+      - source: gamerant-cinco-torres
+        note: "Южнее Key Lento, рядом Lujuriosa"
+      - source: gtaboom-diving-2
+        note: "Восточнее островка-крючка"
+      - source: finalboss-kenton
+        note: "Юго-восток, зелёные островки"
+
+  - id: kenton-site-lujuriosa
+    statement:
+      ru: "Nuestra Señora Lujuriosa лежит в той же группе островков у юго-востока Key Lento, юго-западнее островка-крючка, рядом с Cinco Torres."
+      en: "Nuestra Señora Lujuriosa lies in the same islet group off south-east Key Lento, south-west of the hook-shaped islet, next to Cinco Torres."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-kenton
+        note: "Юго-западнее крючка"
+      - source: gtaboom-diving-2
+        note: "Между островками у Key Lento"
+      - source: pushsquare-underwater
+        note: "Юго-восток, те же островки"
+      - source: gamerant-lujuriosa
+        note: "Южнее, рядом Cinco Torres"
+
+  - id: kenton-site-santa-sierra
+    statement:
+      ru: "Urca de Santa Sierra самое дальнее крушение у Key Lento: в открытой воде восточнее острова, за группой островков с Cinco Torres и Lujuriosa."
+      en: "Urca de Santa Sierra is the farthest wreck off Key Lento, in open water east of the island, beyond the islet group with Cinco Torres and Lujuriosa."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-kenton
+        note: "Самое дальнее, восточнее"
+      - source: pushsquare-underwater
+        note: "Восточнее Key Lento"
+      - source: gtaboom-diving-2
+        note: "Дальше всех от берега"
+      - source: finalboss-kenton
+        note: "Восточная метка, открытая вода"
+
+  - id: kenton-site-belpoint-strait
+    statement:
+      ru: "В Belpoint Strait корабля нет: это глубокий желоб между двумя подводными скалами у южной оконечности Belpoint, западнее Bobcat Bight, плыть удобно от Capri."
+      en: "Belpoint Strait has no wreck: it is a deep trench between two underwater cliffs off Belpoint's southern tip, west of Bobcat Bight, best reached from Capri."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-kenton
+        note: "Юг Belpoint, западнее Bobcat Bight"
+      - source: gtaboom-belpoint
+        note: "От Capri, желоб между скалами"
+
+  - id: kenton-site-bobcat
+    statement:
+      ru: "В Bobcat Dive Site корабля нет: место в открытом море западнее острова Bobcat Key у западного берега округа Mariana, лодку с аквалангом нужно привести свою."
+      en: "Bobcat Dive Site has no wreck: it is in open sea west of Bobcat Key off Mariana County's west coast, and you bring your own boat with scuba gear."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-kenton
+        note: "Западнее Bobcat Key"
+      - source: gtaboom-bobcat
+        note: "Западнее Bobcat Key"
+      - source: powerpyx-kenton
+        note: "Дальше на запад по берегу"
+      - source: gamerant-bobcat
+        note: "Западнее Grassrivers, далеко"
+
+  - id: peewees-billboards-total
+    statement:
+      ru: "Билбордов Peewees четыре, по одному в округах Vice-Dale, Mariana, Leonard и Lummox, и все они считаются точками WAiNK."
+      en: "There are four Peewees billboards, one each in Vice-Dale, Mariana, Leonard and Lummox counties, and all count as WAiNK spots."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-peewees
+        note: "Четыре, по округам, раздел WAiNK"
+      - source: pushsquare-peewees
+        note: "Одна на округ, WAiNK"
+      - source: gamerant-peewees
+        note: "Те же четыре"
+      - source: vgc-peewees
+        note: "Четыре"
+
+  - id: peewees-billboard-mariana
+    statement:
+      ru: "Билборд Peewees в Mariana стоит между полосами шоссе US-82, где северный край Grassrivers сходится с North Mariana County, рядом с Richardson Hunting Supplies; по какую сторону от лавки, источники расходятся."
+      en: "The Mariana Peewees billboard stands in the US-82 median where northern Grassrivers meets North Mariana County, next to Richardson Hunting Supplies; sources differ on which side of the store."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-peewees
+        note: "Между полосами, у Richardson"
+      - source: pushsquare-peewees
+        note: "US-82, граница Grassrivers"
+      - source: vgc-peewees
+        note: "Шоссе между North Mariana и Grassrivers"
+      - source: gamerant-peewees
+        note: "Дорога между теми же"
+
+  - id: peewees-billboard-vice-dale
+    statement:
+      ru: "Билборд Peewees в Vice-Dale стоит в Balsero на северо-западном краю Vice City, с южной стороны съезда с US-35 на US-10, северо-западнее Randy's Leonida Auto World."
+      en: "The Vice-Dale Peewees billboard is in Balsero on Vice City's north-west edge, on the south side of the US-35 ramp onto US-10, north-west of Randy's Leonida Auto World."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-peewees
+        note: "Balsero, у съезда"
+      - source: pushsquare-peewees
+        note: "US-35 на US-10"
+      - source: vgc-peewees
+        note: "Северо-запад города, у Randy's"
+      - source: gamerant-peewees
+        note: "Северо-западнее Randy's"
+
+  - id: peewees-billboard-leonard
+    statement:
+      ru: "Билборд Peewees в Leonard стоит у восточного берега Lake Leonida на восточной обочине SR-27, у северо-западного угла Mount Hailes Club; одни гайды называют место Waning Sands, другие North Leonard County."
+      en: "The Leonard Peewees billboard is by Lake Leonida's east shore on the east side of SR-27, near the north-west corner of Mount Hailes Club; guides call the area Waning Sands or North Leonard County."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-peewees
+        note: "Восточный берег, Mount Hailes"
+      - source: pushsquare-peewees
+        note: "SR-27, южнее One-Eyed Willie's"
+      - source: vgc-peewees
+        note: "Северо-восточнее озера"
+      - source: gamerant-peewees
+        note: "North Leonard, над озером"
+
+  - id: peewees-billboard-lummox
+    statement:
+      ru: "Билборд Peewees в Lummox стоит на западной обочине US-628 у западного края Mount Kalaga National Park, восточнее или юго-восточнее Grayson."
+      en: "The Lummox Peewees billboard stands on the west side of US-628 at the western edge of Mount Kalaga National Park, east or south-east of Grayson."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-peewees
+        note: "Юго-восточнее Grayson"
+      - source: pushsquare-peewees
+        note: "US-628, восточнее Grayson"
+      - source: vgc-peewees
+        note: "Между Grayson и тропой"
+      - source: gamerant-peewees
+        note: "Восточнее Grayson"
+
+  - id: kenton-wreck-doubloon
+    statement:
+      ru: "В каждом из пяти наборов с затонувших кораблей Кентона есть один дублон: Stained, Battered, Rusty, Shiny и Worn. В наборах Belpoint Strait и Bobcat Dive Site дублонов нет."
+      en: "Each of Kenton's five wreck sets holds one doubloon: Stained, Battered, Rusty, Shiny and Worn. The Belpoint Strait and Bobcat Dive Site sets have none."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-kenton
+        note: "Полные списки, дублон в пяти наборах"
+      - source: pushsquare-underwater
+        note: "Дублон в пяти, в двух нет"
+
+  - id: kenton-ocio-ten-doubloons
+    statement:
+      ru: "У крушения Nuestra Señora del Ocio из миссии Island Dreams лежат 10 золотых дублонов."
+      en: "The Nuestra Señora del Ocio wreck from Island Dreams holds 10 gold doubloons."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: pushsquare-underwater
+        note: "10 дублонов"
+      - source: meowdb-kenton-wrecks
+        note: "10 gold doubloons"
+
+  - id: kenton-scuba-at-shop
+    statement:
+      ru: "Акваланг выдают у лавки Кентона Island Dreams в Key Lento: на причале и на лодке Кентона, которая там стоит."
+      en: "Scuba gear is available at Kenton's Island Dreams shop in Key Lento, on the dock and on Kenton's boat moored there."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-kenton
+        note: "Комплект на корме лодки и на причале"
+      - source: pushsquare-underwater
+        note: "Island Dreams или лодка Кентона"
+
+  - id: peewees-puzzle-belville
+    statement:
+      ru: "Каждый отсканированный билборд Peewees открывает на снимке две буквы, и из восьми букв складывается Belville, и приз выдают в Peewees этого района."
+      en: "Each scanned Peewees billboard reveals two letters on the photo, and the eight letters spell Belville, where the Peewees hands out the prize."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: pushsquare-peewees
+        note: "Буквы на снимках, приз в Belville"
+      - source: gamerant-peewees
+        note: "Две буквы, анаграмма Belville"

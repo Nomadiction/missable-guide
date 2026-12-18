@@ -1,0 +1,155 @@
+# Источники темы "Чит-коды". Уровни A..E описаны в docs/research/01-source-inventory.md.
+# Редакции B своих источников не называют, кроме VICE, которая ссылается на GTABase: её origin поэтому gtabase.
+
+- id: redbull-cheats
+  name: Red Bull, GTA 6 Cheat Codes
+  url: https://www.redbull.com/us-en/gta-6-cheat-codes
+  tier: B
+  kind: editorial
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-cheats
+  name: Beebom, GTA 6 Cheat Codes
+  url: https://beebom.com/gta-6-cheat-codes/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-cheats
+  name: Game Rant, All GTA 6 Cheat Codes
+  url: https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-cheats
+  name: VGC, GTA 6 Cheats and How to Unlock Them
+  url: https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtabase-cheats
+  name: GTABase, GTA 6 Cheats PS5
+  url: https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-cheats
+  name: GTA BOOM, GTA 6 Cheats
+  url: https://gtaboom.com/gta-6-cheats-9nd6
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: theloadout-cheats
+  name: "The Loadout, GTA 6 Cheats: All 61 Codes and How to Unlock Them"
+  url: https://theloadout.com/gta-6-cheats-all-61-codes-and-how-to-unlock-them
+  tier: B
+  kind: guide
+  origin: theloadout
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: comicbook-cheats
+  name: "ComicBook, What Every Cheat In GTA 6 Does"
+  url: https://comicbook.com/gaming/feature/what-every-cheat-in-gta-6-does-which-cheats-are-best-to-use/
+  tier: B
+  kind: guide
+  origin: comicbook
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: theclick-cheats
+  name: "The Click, GTA 6 Cheat Codes: All 61 Cheats, Inputs and Unlocks"
+  url: https://www.theclick.gg/gta-6-cheat-codes/
+  tier: D
+  kind: guide
+  origin: gamesradar
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: conquestcapped-cheats
+  name: "ConquestCapped, All GTA 6 Cheats and How to Unlock Them"
+  url: https://conquestcapped.com/guides/gta-6/cheats/
+  tier: D
+  kind: guide
+  origin: conquestcapped
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: ofzen-cheats
+  name: "Of Zen and Computing, All GTA 6 Cheat Codes and How to Unlock Them"
+  url: https://www.ofzenandcomputing.com/all-gta-6-cheat-codes-and-how-to-unlock-them/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beatcop-cheats
+  name: "Beat Cop Game, All GTA 6 cheat codes and how to unlock them"
+  url: https://beatcopgame.com/all-gta-6-cheat-codes-and-how-to-unlock-them/
+  tier: D
+  kind: guide
+  origin: beatcop
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-cheats
+  name: "NiaDB, GTA 6 Cheat Codes"
+  url: https://meowdb.com/gta6/cheats
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: pcgamer-cheats
+  name: "PC Gamer, All GTA 6 cheats and how to unlock them"
+  url: https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/
+  tier: B
+  kind: guide
+  origin: pcgamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gfinity-cheats
+  name: "Gfinity, Complete GTA 6 Cheat Codes List & How to Unlock"
+  url: https://www.gfinityesports.com/article/complete-gta-6-cheat-codes-list-how-to-unlock
+  tier: B
+  kind: guide
+  origin: gfinity
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: alcasthq-cheats
+  name: "AlcastHQ, GTA 6 Cheats: All 61 Cheat Codes"
+  url: https://alcasthq.com/gta-6-cheats/
+  tier: D
+  kind: guide
+  origin: alcasthq
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: shiftdelete-cheats
+  name: "ShiftDelete, GTA 6 Cheats: All 61 Codes"
+  url: https://shiftdelete.net/en/gta-6-cheats
+  tier: D
+  kind: guide
+  origin: shiftdelete
+  licence: all rights reserved
+  accessed_at: 2026-12-11

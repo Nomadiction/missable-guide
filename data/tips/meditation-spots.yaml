@@ -1,0 +1,25 @@
+- id: tip-meditation-pairs
+  topic: meditation-spots
+  spoiler: 2
+  chapter_min: 2
+  priority: 2
+  advice:
+    ru: "Ездите к местам вдвоём и медитируйте на каждом дважды подряд, переключаясь на месте: Ascent откроется, только когда оба пройдут все восемь мест."
+    en: "Travel as a pair and meditate twice at each spot, switching on site: Ascent opens only once both have done all eight."
+  based_on: [meditation-ascent-together, meditation-structure, meditation-unlock-coffee-break]
+
+- id: tip-meditation-lummox-trip
+  topic: meditation-spots
+  priority: 3
+  advice:
+    ru: "Water Wheel, Jutting Cliff и Waterfall удобно пройти за одну поездку по Lummox."
+    en: "Water Wheel, Jutting Cliff and Waterfall fit into one Lummox trip."
+  based_on: [meditation-water-wheel, meditation-jutting-cliff, meditation-waterfall]
+
+- id: tip-meditation-no-quit
+  topic: meditation-spots
+  priority: 2
+  advice:
+    ru: "Не выходите из медитации посередине: неполная сессия не засчитывается."
+    en: "Do not quit a meditation halfway: a partial session gives nothing."
+  based_on: [meditation-session]

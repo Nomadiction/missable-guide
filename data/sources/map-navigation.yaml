@@ -1,0 +1,82 @@
+# Источники темы "Карта и навигация". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: beebom-waypoints
+  name: "Beebom, How to Set and Track Waypoints in GTA 6"
+  url: https://beebom.com/how-to-set-and-track-waypoints-in-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: redbull-best-settings
+  name: "Red Bull, GTA 6 best settings PS5/Xbox"
+  url: https://www.redbull.com/us-en/gta-6-best-settings-ps5-xbox
+  tier: B
+  kind: guide
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-open-map
+  name: "AllThings.How, How to Open the Map in GTA 6 and Set a Destination or Marker"
+  url: https://allthings.how/gta-6-open-map-set-destination-marker/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-map-index
+  name: "AllThings.How, How to Find Any Store, Gym, Bar or Bus Stop With the Map Index"
+  url: https://allthings.how/?p=363555
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-enterable-buildings
+  name: "Game Rant, GTA 6's Overlooked Map Feature Is a Game-Changer for Exploration"
+  url: https://gamerant.com/gta-6-enterable-buildings-map-marked/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-12
+
+- id: pushsquare-enterable-buildings
+  name: "Push Square, GTA 6's Map Has a Useful Feature I've Only Just Noticed"
+  url: https://www.pushsquare.com/news/2026/11/gta-6s-map-has-a-useful-feature-ive-only-just-noticed
+  tier: B
+  kind: editorial
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-12
+
+- id: powerpyx-autodrive
+  name: "PowerPyx, GTA 6 How to Use Autodrive"
+  url: https://www.powerpyx.com/?p=379718
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: playerone-autodrive
+  name: "Player.One, GTA 6 Auto Drive trick"
+  url: https://www.player.one/gta-6-auto-drive-trick-lets-players-travel-across-leonida-without-steering-paying-taxi-164659
+  tier: B
+  kind: guide
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: beebom-autodrive
+  name: "Beebom, How to Auto-Drive in GTA 6"
+  url: https://beebom.com/how-to-auto-drive-in-gta-6/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-13

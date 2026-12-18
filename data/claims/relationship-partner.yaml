@@ -1,0 +1,578 @@
+id: relationship-partner
+title:
+  ru: "Отношения и напарник"
+  en: "Relationship and partner"
+spoiler: 2
+chapter_min: 2
+group: systems
+order: 60
+
+claims:
+  - id: rel-four-levels
+    statement:
+      ru: "Уровней отношений четыре: Running on Empty (1), второй, Crazy in Love (3) и Hot Together (4)."
+      en: "There are four relationship levels: Running on Empty (1), a second one, Crazy in Love (3) and Hot Together (4)."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-relationship
+        note: "Четыре уровня"
+      - source: gamesradar-romance
+        note: "То же"
+      - source: insidergaming-relationship-max
+        note: "То же"
+      - source: gtabase-relationship
+        note: "То же"
+
+  - id: rel-level2-name
+    statement:
+      ru: "Второй уровень называется Partners in Crime."
+      en: "The second level is called Partners in Crime."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-relationship
+        note: "Partners In Crime (2/4)"
+      - source: gamesradar-romance
+        note: "То же"
+      - source: gtawiki-relationship
+        note: "То же"
+      - source: playerone-romance
+        note: "Partners in Crime, вторая ступень"
+
+  - id: rel-where-shown
+    statement:
+      ru: "Уровень виден в меню Jason & Lucia (тачпад), а удержание вправо на крестовине показывает его на экране."
+      en: "The level shows in the Jason & Lucia menu (touchpad), and holding D-pad right shows it on screen."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-relationship
+        note: "Меню и крестовина"
+      - source: redbull-abilities
+        note: "То же"
+      - source: meowdb-relationship
+        note: "Меню"
+
+  - id: rel-heart-icon
+    statement:
+      ru: "Когда напарнику что-то понравилось, под полосой здоровья появляется сердечко; числа у отношений нет, только уровень."
+      en: "When the partner likes something, a small heart appears under the health bar; there is no number, only the level."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-romance
+        note: "Сердечко"
+      - source: gtabase-relationship
+        note: "Без числа"
+      - source: meowdb-relationship
+        note: "То же"
+
+  - id: rel-small-gestures
+    statement:
+      ru: "Отношения поднимают мелочи: держаться за руки (R2), отдать еду или напиток, быстро отвечать на сообщения и звонки, спать рядом в убежище."
+      en: "Small things raise the relationship: holding hands (R2), handing over food or a drink, answering texts and calls quickly, sleeping side by side at the safehouse."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-relationship
+        note: "Руки, ответы, сон"
+      - source: gamesradar-romance
+        note: "Руки, еда"
+      - source: insidergaming-relationship-max
+        note: "То же"
+      - source: gtabase-relationship
+        note: "Еда, ответы"
+
+  - id: rel-shared-activities
+    statement:
+      ru: "Быстрее всего отношения растут от общих дел: ограблений вдвоём, зала и спорта, покупки одежды напарнику."
+      en: "Shared activities raise it fastest: robberies together, the gym and sports, buying clothes for the partner."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-relationship
+        note: "Ограбления, спорт"
+      - source: gamesradar-romance
+        note: "То же"
+      - source: gtabase-relationship
+        note: "То же"
+      - source: insidergaming-relationship-max
+        note: "Одежда, мини-гольф"
+
+  - id: rel-play-both
+    statement:
+      ru: "Если играть почти всё время одним героем, отношения проседают, так что переключаться нужно на обоих."
+      en: "Playing almost only one character wears the relationship down, so switch between both."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-relationship
+        note: "Вклад обоих"
+      - source: gamesradar-romance
+        note: "То же"
+
+  - id: rel-check-in
+    statement:
+      ru: "Когда герои порознь, удержание вправо на крестовине позволяет отправить напарнику короткое сообщение, и это поддерживает отношения."
+      en: "When apart, holding D-pad right lets you send the partner a quick check-in message, which keeps the relationship up."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-relationship
+        note: "Быстрое сообщение"
+      - source: gamesradar-switch-characters
+        note: "Вправо и треугольник, WhatUp"
+
+  - id: rel-what-lowers
+    statement:
+      ru: "Отношения падают, если игнорировать сообщения и звонки, долго быть порознь или бросить напарника в дороге."
+      en: "The relationship drops if you ignore texts and calls, stay apart too long or abandon the partner on the road."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtabase-relationship
+        note: "Что роняет"
+      - source: gamesradar-romance
+        note: "То же"
+      - source: insidergaming-relationship-max
+        note: "Игнор"
+
+  - id: rel-level4-decays
+    statement:
+      ru: "Только что набранный четвёртый уровень легко падает обратно до третьего."
+      en: "A freshly reached level 4 easily drops back to level 3."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: insidergaming-relationship-max
+        note: "Автор терял четвёртый уровень"
+      - source: meowdb-relationship
+        note: "Сообщения игроков"
+
+  - id: rel-recoverable
+    statement:
+      ru: "Упавшие отношения всегда можно поднять обратно."
+      en: "A fallen relationship can always be rebuilt."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-relationship
+        note: "Восстанавливается"
+      - source: gtabase-relationship
+        note: "То же"
+      - source: gamesradar-romance
+        note: "То же"
+
+  - id: rel-irredeemable
+    statement:
+      ru: "Irredeemable остаётся у героя до конца прохождения, отключает набор Focus от профиля и закрывает часть концовок."
+      en: "Irredeemable stays with that character for the rest of the playthrough, removes profile-based Focus gains and locks out some endings."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-romance
+        note: "Первый источник"
+      - source: redbull-profile
+        note: "Навсегда до конца прохождения, влияет на финал"
+      - source: vice-profile
+        note: "Irredeemable не снять"
+      - source: gtaboss-criminal-profile
+        note: "До конца сохранения, часть концовок закрыта"
+      - source: spawningpoint-criminal-profile
+        note: "Остаётся, Focus от профиля пропадает"
+      - source: gamingdeputy-irredeemable
+        note: "Навсегда, лучшие концовки закрыты"
+
+  - id: rel-ch1-swamped
+    statement:
+      ru: "В миссии Swamped (глава 1) рассказать Люсии про уход Брайана на покой полезно для отношений. Если промолчать, она узнает от Кэла в миссии Recalibration, и отношения просядут."
+      en: "In Swamped (Chapter 1), telling Lucia about Brian's retirement helps the relationship. Stay quiet and she learns it from Cal in Recalibration, and the relationship takes a hit."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-relationship
+        note: "Таблица выборов"
+      - source: gtabase-endings
+        note: "То же"
+      - source: gamerant-swamped-brian
+        note: "Заметный рост, иначе удар в Recalibration"
+
+  - id: rel-ch1-day-release
+    statement:
+      ru: "В миссии Day Release (глава 1) герои уходят от охраны отеля прыжком из окна, и выбор Hold Hands немного поднимает отношения."
+      en: "In Day Release (Chapter 1) the couple escapes hotel security by jumping out of a window, and choosing Hold Hands raises the relationship a little."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtawiki-relationship
+        note: "Таблица выборов"
+      - source: gtabase-endings
+        note: "То же"
+      - source: gamerant-day-release
+        note: "Hold Hands при прыжке из окна"
+
+  - id: rel-effects
+    statement:
+      ru: "Уровень меняет диалоги и поведение пары, а близкие сцены открываются на верхних уровнях."
+      en: "The level changes dialogue and how the pair behaves, and intimate scenes open at the top levels."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: insidergaming-relationship-max
+        note: "Четвёртый уровень"
+      - source: gamesradar-romance
+        note: "Диалоги"
+      - source: vgc-relationship
+        note: "То же"
+
+  - id: switch-unlock-coffee-break
+    statement:
+      ru: "Свободная смена героя открывается в главе 2, в миссии Coffee Break сразу после Breakfast Run."
+      en: "Free character switching opens in Chapter 2, in Coffee Break right after Breakfast Run."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-unlock-switching
+        note: "Coffee Break"
+      - source: gtabase-play-as-lucia
+        note: "То же"
+      - source: beebom-switching
+        note: "То же"
+      - source: gamerant-unlock-lucia
+        note: "То же"
+
+  - id: lucia-playable-ch2
+    statement:
+      ru: "Люсия становится доступна в свободной игре в начале главы 2, после What's in the Bag?, и почти всю главу играешь только ей, пока Джейсон ранен."
+      en: "Lucia becomes playable in free roam at the start of Chapter 2, after What's in the Bag?, and for most of the chapter you play only her while Jason is hurt."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gtabase-play-as-lucia
+        note: "После What's in the Bag?"
+      - source: gamerant-unlock-lucia
+        note: "То же"
+      - source: thegamer-unlock-switching
+        note: "Только Люсия"
+      - source: allthings-ch2-list
+        note: "Только Люсия, пока Джейсон восстанавливается"
+      - source: gamesgg-lucia
+        note: "С начала главы 2, свободное переключение с Breakfast Run"
+
+  - id: switch-blocked
+    statement:
+      ru: "Смена недоступна в миссиях одного героя (метка J или L), когда напарник занят (серый портрет) и часто внутри убежища."
+      en: "Switching is blocked in one-character missions (J or L marker), when the partner is busy (grey portrait) and often inside a safehouse."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-switch-characters
+        note: "Занят, метки"
+      - source: beebom-switching
+        note: "Пять причин"
+      - source: gamerant-unlock-lucia
+        note: "Убежище"
+
+  - id: switch-distance
+    statement:
+      ru: "Если напарник рядом, смена мгновенная, а если далеко, камера отъезжает на карту, как в GTA V, и это занимает несколько секунд."
+      en: "A nearby partner swaps instantly, a distant one gets a map zoom-out like GTA V that takes a few seconds."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: thegamer-unlock-switching
+        note: "Мгновенно или с картой"
+      - source: redbull-abilities
+        note: "То же"
+
+  - id: partner-roams
+    statement:
+      ru: "Герой, которым не управляешь, сам ходит по Леониде, поэтому после смены оказываешься там, где он сейчас."
+      en: "The character you are not playing moves around Leonida, so a switch puts you wherever they are now."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-unlock-lucia
+        note: "Сам по себе"
+      - source: beebom-switching
+        note: "То же"
+
+  - id: partner-meet-up
+    statement:
+      ru: "Порознь вправо и треугольник или звонок из контактов вызывают напарника: он приедет к тебе или в точку назначения."
+      en: "When apart, D-pad right plus Triangle or a call from Contacts brings the partner, who drives to you or to your destination."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-switch-characters
+        note: "Вправо и треугольник"
+      - source: gamerant-unlock-lucia
+        note: "То же"
+      - source: beebom-switching
+        note: "То же"
+
+  - id: partner-drives
+    statement:
+      ru: "Напарника можно посадить за руль до метки, а в пути попросить ускориться, сбавить, остановиться или уехать с машиной отдельно."
+      en: "The partner can drive you to the waypoint, and on the way speed up, slow down, pull over or split off with the car."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-switch-characters
+        note: "Скорость и разделение"
+      - source: allthings-partner-menu
+        note: "Подписи меню"
+      - source: thegamer-unlock-switching
+        note: "За рулём"
+
+  - id: partner-distract-law
+    statement:
+      ru: "При розыске напарник может отделиться и увести полицию за собой."
+      en: "With a wanted level the partner can split off and draw the police away."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: allthings-partner-menu
+        note: "DISTRACT LAW"
+      - source: thegamer-unlock-switching
+        note: "Отвлечь копов"
+      - source: gamesradar-switch-characters
+        note: "Разделиться"
+
+  - id: partner-robbery-roles
+    statement:
+      ru: "В ограблении магазина напарник ждёт в машине как водитель или заходит внутрь и держит персонал на прицеле."
+      en: "In a store robbery the partner waits in the car as the driver or comes in and holds the staff at gunpoint."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-switch-characters
+        note: "Машина или внутрь"
+      - source: gamerant-pawn-partner
+        note: "То же"
+      - source: thegamer-unlock-switching
+        note: "Водитель"
+
+  - id: stash-bags-two
+    statement:
+      ru: "Каждый герой несёт до двух сумок с добычей, и сумку можно бросить напарнику."
+      en: "Each character carries up to two loot bags, and a bag can be thrown to the partner."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-switch-characters
+        note: "Две сумки"
+      - source: redbull-abilities
+        note: "То же"
+      - source: rockstar-launch-updates
+        note: "Исправлена передача сумок"
+
+  - id: weapon-handover
+    statement:
+      ru: "Оружие можно передавать между Джейсоном и Люсией."
+      en: "Weapons can be handed between Jason and Lucia."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Исправлена передача оружия"
+      - source: gamesradar-switch-characters
+        note: "Отдать оружие"
+      - source: thegamer-unlock-switching
+        note: "То же"
+
+  - id: weapons-shared-loadout
+    statement:
+      ru: "Купленное оружие открывается обоим героям, но набор и обвесы у каждого свои."
+      en: "A bought weapon unlocks for both, but each character keeps their own loadout and attachments."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-weapon-ownership
+        note: "Копия обоим"
+      - source: gfinity-money-inventory
+        note: "Возможно, пересказ GamesRadar"
+      - source: gtabase-loadout
+        note: "Обоим, настраивают отдельно"
+
+  - id: pocket-cash-each
+    statement:
+      ru: "Наличные у каждого героя свои, до $20 000, и теряются при смерти или аресте."
+      en: "Each character has their own pocket cash, up to $20,000, lost on death or arrest."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gfinity-money-inventory
+        note: "Свои наличные"
+      - source: meowdb-buckme
+        note: "До $20000"
+      - source: gamesgg-money
+        note: "То же"
+
+  - id: checking-per-character
+    statement:
+      ru: "Расчётный счёт BuckMe у каждого героя свой."
+      en: "Each character has their own BuckMe checking account."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gfinity-money-inventory
+        note: "Раздельные счета"
+    variants:
+      - statement:
+          ru: "Счёт у Джейсона и Люсии общий."
+          en: "Jason and Lucia share one account."
+        sources:
+          - source: redbull-abilities
+            note: "Общий счёт"
+
+  - id: stats-per-character
+    statement:
+      ru: "Сила, кардио, Focus и Criminal Profile у каждого героя свои."
+      en: "Strength, Cardio, Focus and the Criminal Profile are tracked per character."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-abilities
+        note: "Раздельно"
+      - source: gamerant-unlock-lucia
+        note: "То же"
+      - source: gtabase-play-as-lucia
+        note: "То же"
+
+  - id: melee-styles
+    statement:
+      ru: "Focus у обоих одинаковый, а в рукопашной Люсия дерётся как кикбоксер, Джейсон как уличный боец."
+      en: "Both share the same Focus, but in melee Lucia fights like a kickboxer and Jason like a street brawler."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: redbull-abilities
+        note: "Стили"
+      - source: gamerant-unlock-lucia
+        note: "То же"

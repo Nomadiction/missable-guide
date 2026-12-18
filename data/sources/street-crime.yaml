@@ -1,0 +1,136 @@
+# Источники темы "Уличный криминал: угон, кражи, взлом". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: keengamer-steal-any-car
+  name: "KeenGamer, GTA 6: How to Steal Any Car (Key Cloner, Slim Jim, Trackers)"
+  url: https://www.keengamer.com/articles/guides/gta-6-how-to-steal-any-car-key-cloner-slim-jim-trackers/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-steal-cars
+  name: "Beebom, How to Steal Any Car in GTA 6"
+  url: https://beebom.com/gta-6-steal-cars/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-slim-jim
+  name: "Beebom, How to Get Slim Jim in GTA 6"
+  url: https://beebom.com/gta-6-slim-jim-how-to-get/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-key-cloner
+  name: "Beebom, How to Get the Key Cloner in GTA 6 and Steal Any Car"
+  url: https://beebom.com/gta-6-key-cloner/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: shacknews-stealing-cars
+  name: "Shacknews, Complete guide to stealing vehicles in GTA 6"
+  url: https://shacknews.com/article/151426/stealing-cars-explained-gta6
+  tier: D
+  kind: guide
+  origin: shacknews
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: jalopnik-car-theft
+  name: "Jalopnik, From Key Cloning To Car Trackers: How GTA 6 Is Making Car Theft A Bigger Hassle"
+  url: https://www.jalopnik.com/2326363/gta-6-grand-theft-auto-car-theft-key-cloning-slim-jim-tracker/
+  tier: D
+  kind: editorial
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-key-cloner
+  name: "NiaMeowDB, GTA 6 Key Cloner"
+  url: https://meowdb.com/gta6/key-cloner
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-carjacking
+  name: "gta.wiki, Carjacking"
+  url: https://gta.wiki/w/Carjacking
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamewith-mugging
+  name: "GameWith, GTA6 強奪のやり方と稼げる金額"
+  url: https://gamewith.jp/gta6/588476
+  tier: D
+  kind: guide
+  origin: gamewith
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: bloxodes-burglary
+  name: "Bloxodes, GTA 6 How to Break Into Houses"
+  url: https://bloxodes.com/articles/gta-6-how-to-break-into-houses
+  tier: D
+  kind: guide
+  origin: bloxodes
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: criticalhits-burglary
+  name: "Critical Hits, GTA 6: Como Fazer Roubos a Casas"
+  url: https://criticalhits.com.br/dicas/gta-6-como-fazer-roubos-a-casas
+  tier: D
+  kind: guide
+  origin: criticalhits
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: altchar-snap-gun
+  name: "AltChar, Grand Theft Auto 6: How to Open Locked Doors Without Triggering the Alarm"
+  url: https://www.altchar.com/guides/grand-theft-auto-6-how-to-open-locked-doors-without-triggering-the-alarm-aSQsl8P20XQr
+  tier: D
+  kind: guide
+  origin: altchar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: keengamer-gun-nut
+  name: "KeenGamer, How to Get the Gun Nut SMS-01 Sniper Rifle Early in GTA 6"
+  url: https://www.keengamer.com/articles/guides/how-to-get-the-gun-nut-sms-01-sniper-rifle-early-in-gta-6/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: insidergaming-snap-gun
+  name: "Insider Gaming, Where To Find the Snap Gun in GTA 6: Lockpick Doors and Avoid Alarms"
+  url: https://insider-gaming.com/gta-6-snap-gun-how-to-lockpick-doors/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-12
+
+- id: gamesfuze-moses
+  name: "GamesFuze, GTA 6 Moses Mission Guide"
+  url: https://gamesfuze.com/guides/gta-6-moses-mission-guide/
+  tier: D
+  kind: guide
+  origin: gamesfuze
+  licence: all rights reserved
+  accessed_at: 2026-12-13

@@ -1,0 +1,254 @@
+# Источники темы "Коллекции: WAiNK, машины, животные, оружие, медитации". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: gamerant-trophy-list
+  name: "Game Rant, GTA 6 Trophy Guide & Achievements List"
+  url: https://gamerant.com/gta-6-trophy-guide-achievements-list/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-study-animals
+  name: "Game Rant, How to Study Animals in GTA 6"
+  url: https://gamerant.com/gta-6-how-to-study-animals/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-peewees
+  name: "Game Rant, Peewees Billboard Locations In GTA 6"
+  url: https://gamerant.com/gta-6-peewees-billboard-location-reward-puzzle-grand-prize/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-meditation
+  name: "Game Rant, All Meditation Spots In GTA 6"
+  url: https://gamerant.com/gta-6-meditation-spot-locations-around-leonida-positive-mental-attitude/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-hunting
+  name: "KeenGamer, GTA 6 Hunting Guide: All 61 Hunting Animals"
+  url: https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-standouts
+  name: "KeenGamer, GTA 6 Standout Vehicles: How to Find, Register, and Respawn"
+  url: https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-meditation
+  name: "VGC, GTA 6: All Meditation Spot locations"
+  url: https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-peewees
+  name: "VGC, GTA 6: All Peewees Billboard locations, rewards"
+  url: https://www.videogameschronicle.com/guide/gta-6-peewees-billboard-locations-rewards/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-meditation
+  name: "Beebom, All GTA 6 Meditation Spots Locations"
+  url: https://beebom.com/gta-6-meditation-spots-locations/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-waink-sculptures
+  name: "Push Square, GTA 6 WAiNK Sculpture Locations"
+  url: https://www.pushsquare.com/guides/guides/gta-6-waink-sculpture-locations
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-animals
+  name: "Player.One, GTA 6 Has 255 Animal Entries but Players Only Need to Study 100"
+  url: https://www.player.one/gta-6-has-255-animal-entries-players-only-need-study-100-100-completion-checklist-164655
+  tier: B
+  kind: editorial
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-car-theft
+  name: "Player.One, GTA 6 Car Theft Guide: How to Scan Trackers With WAiNK"
+  url: https://www.player.one/gta-6-car-theft-guide-how-scan-trackers-waink-register-stolen-cars-stop-them-disappearing-164631
+  tier: B
+  kind: editorial
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-whip-it-good
+  name: "gta.wiki, Whip It Good"
+  url: https://gta.wiki/w/Whip_It_Good
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-waink-scans
+  name: "gta.wiki, WAiNK Scans"
+  url: https://gta.wiki/w/WAiNK_Scans
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+
+- id: finalboss-waink
+  name: "FinalBoss, GTA 6 WAiNK Scan Locations"
+  url: https://finalboss.io/gta-6-waink-scan-locations
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: finalboss-weapons
+  name: "FinalBoss, GTA 6 Weapons Guide: What Counts for 100%"
+  url: https://finalboss.io/gta-6-weapons-list
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-1010-murals
+  name: "KeenGamer, All 5 1010 Mural Locations and Cheetah Garage Code"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-5-1010-mural-locations-and-cheetah-garage-code/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-street-art
+  name: "NiaDB, GTA 6 street art"
+  url: https://meowdb.com/gta6/collectibles/street-art
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: keengamer-unwanted-attention
+  name: "KeenGamer, GTA 6 Unwanted Attention Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-unwanted-attention-walkthrough/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: meowdb-collectibles
+  name: "NiaDB, GTA 6 Collectibles and 100% Checklist"
+  url: https://meowdb.com/gta6/collectibles
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: redbull-wildlife
+  name: "Red Bull, GTA 6 wildlife"
+  url: https://www.redbull.com/int-en/gta-6-wildlife
+  tier: B
+  kind: guide
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-equipment
+  name: "PowerPyx, GTA 6 All Equipment"
+  url: https://www.powerpyx.com/?p=375611
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-peewees
+  name: "Insider Gaming, All Peewees Billboards Locations in GTA 6 & Reward"
+  url: https://insider-gaming.com/peewees-billboards-gta-6/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: powerpyx-peewees
+  name: "PowerPyx, GTA 6 All Peewees Billboard Locations"
+  url: https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-wildlife
+  name: "NiaDB, GTA 6 Animals"
+  url: https://meowdb.com/gta6/wildlife
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-howto
+  name: "NiaDB, GTA 6 How To"
+  url: https://meowdb.com/gta6/how-to
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-meditation
+  name: "NiaDB, GTA 6 Meditation Spots"
+  url: https://meowdb.com/gta6/collectibles/meditation
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: pushsquare-peewees
+  name: "Push Square, GTA 6 Peewees billboard locations and grand prize puzzle solution"
+  url: https://pushsquare.com/guides/gta-6-peewees-billboard-locations-and-grand-prize-puzzle-solution
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-11

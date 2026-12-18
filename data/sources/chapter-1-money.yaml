@@ -1,0 +1,280 @@
+# Источники темы "Деньги главы 1". Уровни A..E описаны в docs/research/01-source-inventory.md.
+# Поле origin ставится, когда страница пересказывает чужой материал: по нему считается независимость.
+
+- id: rockstar-tu-930-087-001
+  name: Rockstar Support, Title Update 930.087.001
+  url: https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s
+  tier: A
+  kind: patch_notes
+  origin: rockstar-patch-notes   # пересказы заметок получают тот же origin
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gamerant-buckme-5000
+  name: Game Rant, BuckMe Family Savings
+  url: https://gamerant.com/gta-6-deposit-5000-buckme-family-savings-account/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: keengamer-buckme-guide
+  name: KeenGamer, BuckMe Guide
+  url: https://www.keengamer.com/articles/guides/gta-6-buckme-guide-all-tiers-and-how-to-raise-your-limit/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: keengamer-ch2-lost-money
+  name: KeenGamer, Chapter 2 Lost Money
+  url: https://www.keengamer.com/articles/guides/gta-6-chapter-2-lost-money-what-carries-over-and-how-to-get-it-back/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: svg-ch1-ending
+  name: SVG, Chapter 1 Ending
+  url: https://www.svg.com/2325670/gta-6-chapter-1-ending-twist-lose-money-jason-car/
+  tier: B
+  kind: editorial
+  origin: static-media   # сайты Static Media с одной системой публикации, поэтому один origin
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: playerone-rainy-day
+  name: Player.One, Rainy Day Funds
+  url: https://www.player.one/gta-6-guide-how-make-5000-fast-chapter-2-164602
+  tier: B
+  kind: editorial
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gtabase-money-safe
+  name: GTABase, How to Keep Your Money Safe
+  url: https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gtabase-missions
+  name: GTABase, Missions List
+  url: https://www.gtabase.com/gta-6/missions/
+  tier: C
+  kind: fan_db
+  origin: gtabase
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gtaboom-buckme
+  name: GTA BOOM, BuckMe Guide
+  url: https://www.gtaboom.com/gta-6-buckme-guide-how-the-family-savings-milestones-work-2990
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: rarethief-ch1-money
+  name: Rare Thief, Money After Chapter 1
+  url: https://rarethief.com/do-you-lose-your-money-after-chapter-1-in-gta-vi/
+  tier: D
+  kind: guide
+  origin: rarethief
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: allthings-ch1-money
+  name: allthings.how, Money After Chapter 1
+  url: https://allthings.how/gta-6-lose-money-after-chapter-1/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: outputlag-missables
+  name: Output Lag, Missables
+  url: https://outputlag.com/guides/gta-6-missables/
+  tier: D
+  kind: guide
+  origin: outputlag
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: tech4gamers-family-savings
+  name: Tech4Gamers, Family Savings
+  url: https://gta.tech4gamers.com/gta-6/guides/family-savings/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gta6guides-save-future
+  name: gta6guides.cc, Save for the Future
+  url: https://gta6guides.cc/missions/save-for-the-future/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: meowdb-buckme
+  name: meowdb, BuckMe
+  url: https://meowdb.com/gta6/buckme
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gamesgg-family-savings
+  name: games.gg, Family Savings
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-family-savings-save-for-the-future-tiers/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: grindcoast-end-ch1
+  name: grindcoast, End of Chapter 1
+  url: https://grindcoast.com/gta-6-news/gta-6-end-of-chapter-1
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gametruth-ch1-ponr
+  name: gametruth, Chapter 1 Point of No Return
+  url: https://www.gametruth.com/guides/gta-6-chapter-1-point-of-no-return/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: game-checklists-missables
+  name: game-checklists, Missables
+  url: https://game-checklists.com/gta6/guides/missables/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: playgta6-stash
+  name: playgta6, Jason's Stash
+  url: https://playgta6.co.uk/how-to-recover-jasons-stash-gta-6/
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: cutpro-jason-house
+  name: cut.pro, Jason's House After Chapter 1
+  url: https://cut.pro/en/blog/gta-6-jasons-house-after-chapter-1-2026
+  tier: D
+  kind: guide
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gurugamer-ch1-money
+  name: GuruGamer, Keep Your Money
+  url: https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606
+  tier: D
+  kind: guide
+  origin: gtabase   # вероятно, повторяет предупреждение GTABase о миссии Recalibration
+  licence: all rights reserved
+  accessed_at: 2026-12-09
+
+- id: gamesgg-tourist-trap
+  name: "games.gg, Tourist Trap walkthrough, what you lose"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-tourist-trap-mission-walkthrough-what-you-lose/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-jasons-house
+  name: "Insider Gaming, What Happens If You Go Back to Jason's House"
+  url: https://insider-gaming.com/jasons-house-gta-6-what-happens-return/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: pushsquare-jasons-house
+  name: "Push Square, GTA 6: Can You Go Back to Jason's House in Key Lento?"
+  url: https://www.pushsquare.com/guides/gta-6-can-you-go-back-to-jasons-house-in-key-lento
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: screenrant-money-ch2
+  name: "Screen Rant, GTA 6: How To Make Money Fast In Chapter 2"
+  url: https://screenrant.com/gta-6-make-money-fast-chapter-2/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-save-future
+  name: "Beebom, GTA 6 Save for the Future Mission Guide"
+  url: https://beebom.com/gta-6-save-for-the-future-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: howtovideogame-savings
+  name: "HowToVideoGame, What Happens When You Reach the Family Savings Goal in GTA 6"
+  url: https://howtovideogame.com/gta-6-savings-goal/
+  tier: D
+  kind: guide
+  origin: howtovideogame
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: rarethief-buckme
+  name: "Rare Thief, GTA VI BuckMe Limit"
+  url: https://rarethief.com/how-to-increase-your-buckme-limit-in-gta-vi/
+  tier: D
+  kind: guide
+  origin: rarethief
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesgg-coffee-break
+  name: "games.gg, Coffee Break: Best Choice and Mission Walkthrough"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-coffee-break-best-choice-mission-walkthrough/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamingpromax-recal
+  name: "GamingProMax, GTA 6 Recalibration Walkthrough"
+  url: https://gamingpromax.com/gta-6-recalibration-walkthrough/
+  tier: D
+  kind: guide
+  origin: gamingpromax
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gta6bugs-clothes
+  name: "GTA6Bugs, Clothes missing after Chapter 1"
+  url: https://gta6bugs.com/bugs/gta-6-clothes-missing-after-chapter-1
+  tier: D
+  kind: guide
+  origin: gta6bugs
+  licence: all rights reserved
+  accessed_at: 2026-12-11

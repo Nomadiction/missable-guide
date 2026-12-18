@@ -1,0 +1,15 @@
+- id: tip-kenton-set-before-selling
+  topic: collectibles-items
+  priority: 1
+  advice:
+    ru: "Сокровища Кентона выгоднее сдавать набором: за полный набор он доплачивает."
+    en: "Hand in Kenton's treasures as full sets: he pays extra for a complete one."
+  based_on: [kenton-payout]
+
+- id: tip-style-scan-then-salon
+  topic: collectibles-items
+  priority: 1
+  advice:
+    ru: "Отсканированный журнал сам стиль не надевает: зайдите в парикмахерскую или тату-салон."
+    en: "A scanned magazine does not apply the style by itself: visit a salon or tattoo parlour."
+  based_on: [styles-apply]

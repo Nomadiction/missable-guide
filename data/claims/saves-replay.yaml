@@ -1,0 +1,498 @@
+id: saves-replay
+title:
+  ru: "Сохранения, провал и повтор миссий"
+  en: "Saving, failing and replaying missions"
+spoiler: 0
+chapter_min: 1
+group: systems
+order: 10
+
+claims:
+  - id: save-autosave-when
+    statement:
+      ru: "Автосохранение срабатывает после сюжетных миссий и крупных побочных заданий, а внутри миссии и после мелких дел в свободной игре его нет, поэтому прогресс между миссиями держится только на ручном сохранении."
+      en: "The autosave fires after story missions and larger side missions, never mid-mission or after small free-roam tasks, so progress between missions survives only through a manual save."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: kotaku-autosave
+        note: "После миссий, не после мелочей"
+      - source: vgc-autosave
+        note: "После миссий, редко"
+      - source: engadget-autosave
+        note: "Не в середине миссии"
+      - source: meowdb-howto
+        note: "Свободная игра теряется"
+
+  - id: save-autosave-wasted-busted
+    statement:
+      ru: "Автосохранение перезаписывается и после смерти или ареста героя."
+      en: "The autosave is also overwritten when the hero dies or is arrested."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: engadget-autosave
+        note: "Сохраняет при смерти и аресте"
+      - source: ibtimes-save
+        note: "После wasted или busted"
+      - source: finalboss-autosave
+        note: "Wasted и Busted обновляют"
+
+  - id: save-autosave-purchases
+    statement:
+      ru: "Автосохранение, судя по наблюдениям редакции, срабатывает и после дорогих покупок."
+      en: "Based on the editors' play, the autosave also fires after expensive purchases."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: engadget-autosave
+        note: "После дорогих покупок"
+
+  - id: save-autosave-icon
+    statement:
+      ru: "Пока игра сохраняется, на экране крутится круглый значок; выключать консоль или закрывать игру в это время нельзя, иначе запись может испортиться."
+      en: "While the game saves, a spinning round icon shows on screen; do not turn off the console or close the game until it is gone, or the save may be corrupted."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: engadget-autosave
+        note: "Белый крутящийся круг"
+      - source: giga-save
+        note: "Крутящийся значок, не выключать"
+
+  - id: save-autosave-icon-details
+    statement:
+      ru: "Значок сохранения стоит в правом нижнем углу, но появляется не при каждом сохранении."
+      en: "The save icon sits in the bottom right corner, but it does not show for every save."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: giga-save
+        note: "Правый нижний угол"
+      - source: engadget-autosave
+        note: "Появляется не всегда"
+
+  - id: save-autosave-patch-fix
+    statement:
+      ru: "Обновление 01.002.002 от 2026-11-23 исправило автосохранение, которое срабатывало неправильно, а заметки к 930.087.001 от 2026-12-08 ещё раз улучшили его работу."
+      en: "Update 01.002.002 of 2026-11-23 fixed the autosave not working correctly, and the 930.087.001 notes of 2026-12-08 improved it again."
+    status: verified
+    confidence: high
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: rockstar-launch-updates
+        note: "Запись от 2026-11-23"
+      - source: rockstar-tu-930-087-001
+        note: "Запись от 2026-12-08"
+      - source: vgc-autosave-patch
+        note: "Пересказ заметок 2026-11-23"
+      - source: gameinformer-dec-update
+        note: "Пересказ заметок 2026-12-08"
+
+  - id: save-menu-path
+    statement:
+      ru: "Ручное сохранение: кнопка Options, вкладка Game, пункт Save Game, затем пустой слот или старая запись поверх; загрузка там же, в пункте Load Game."
+      en: "Manual save: press Options, open the Game tab, choose Save Game and pick an empty slot or overwrite one; loading is in the same tab under Load Game."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-save
+        note: "Options, Game, Save"
+      - source: powerpyx-how-to-save
+        note: "Game, Save Game"
+      - source: ibtimes-save
+        note: "Вкладка Game, Save Game"
+      - source: engadget-autosave
+        note: "Вкладка Game, Save Game"
+
+  - id: save-game-tab-no-quit
+    statement:
+      ru: "Во вкладке Game три пункта: Save Game, Load Game и New Game. Выхода из игры в меню нет, поэтому перед закрытием через PS5 надо сохраниться вручную."
+      en: "The Game tab has three entries: Save Game, Load Game and New Game. There is no quit option, so save manually before closing the game from the PS5 menu."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-howto
+        note: "Три пункта, выхода нет"
+      - source: vgc-autosave
+        note: "Сохранить, загрузить, новая игра"
+
+  - id: save-blocked-situations
+    statement:
+      ru: "Пункт Save Game серый во время миссии, в бою, пока героя ищет полиция, и в падении, например при прыжке с моста."
+      en: "Save Game is greyed out during a mission, in combat, while the police are after you and while falling, for example off a bridge."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: kotaku-autosave
+        note: "Миссия, бой, погоня, прыжок"
+      - source: vgc-autosave
+        note: "Миссия, погоня, падение"
+      - source: meowdb-howto
+        note: "Погоня, бой, падение"
+      - source: giga-save
+        note: "Даже одна звезда"
+
+  - id: save-prologue-locked
+    statement:
+      ru: "В прологе ручное сохранение закрыто, работает только автосохранение; ручное открывается, когда Джейсон после первой работы на Брайана приходит в свой дом у пристани."
+      en: "Manual saving is locked through the prologue, only the autosave works; it unlocks when Jason reaches his marina house after the first job for Brian."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-save
+        note: "Открывается у дома Джейсона"
+      - source: ibtimes-save
+        note: "После первой работы на Брайана"
+      - source: finalboss-autosave
+        note: "В прологе недоступно"
+
+  - id: save-slot-total
+    statement:
+      ru: "Слотов всего 16: 15 ручных и отдельный слот автосохранения, который виден в списке Load Game."
+      en: "There are 16 slots in total: 15 manual ones plus a separate autosave slot that shows in the Load Game list."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-save
+        note: "15 ручных плюс автосохранение"
+      - source: ibtimes-save
+        note: "Отдельный 16-й слот"
+      - source: engadget-autosave
+        note: "15 ручных и автосохранение"
+      - source: powerpyx-how-to-save
+        note: "15 ручных, автосохранение одно"
+    variants:
+      - statement:
+          ru: "Слотов 15, и один из них занят автосохранением."
+          en: "There are 15 slots, one of them taken by the autosave."
+        sources:
+          - source: vgc-autosave
+            note: "15 слотов, один под автосохранение"
+
+  - id: save-cloud-ps-plus
+    statement:
+      ru: "На PS5 сохранения попадают в облако только с подпиской PlayStation Plus."
+      en: "On PS5, saves go to cloud storage only with a PlayStation Plus subscription."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-save
+        note: "Облако PlayStation Plus"
+      - source: ibtimes-save
+        note: "Нужна подписка PS Plus"
+
+  - id: save-quit-midmission
+    statement:
+      ru: "Если выключить игру посреди миссии, она отменяется: после загрузки герой в свободной игре, а миссию придётся начать с начала."
+      en: "Closing the game mid-mission cancels it: after loading you are in free roam and the mission restarts from the beginning."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-restart-mission
+        note: "Миссия начнётся заново"
+      - source: kotaku-autosave
+        note: "Прогресс миссии теряется"
+
+  - id: save-load-overwrites-autosave
+    statement:
+      ru: "Если загрузить старое ручное сохранение и играть дальше, следующее автосохранение затрёт более новый прогресс, поэтому текущую игру стоит сначала записать в свободный слот."
+      en: "Load an older manual save and keep playing, and the next autosave overwrites your newer progress, so save the current run to a spare slot first."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-save
+        note: "Автосохранение перезаписывается"
+      - source: powerpyx-how-to-save
+        note: "Загрузка затирает автосохранение"
+      - source: finalboss-autosave
+        note: "Сначала сохранить текущее"
+      - source: meowdb-howto
+        note: "Предупреждение при загрузке"
+
+  - id: save-load-spawn-point
+    statement:
+      ru: "После загрузки герой появляется не там, где сохранился, а в одной из точек появления; в главе 1 это чаще всего дом Джейсона в Key Lento."
+      en: "After loading, the hero appears not where you saved but at one of the spawn points; in Chapter 1 that is usually Jason's house in Key Lento."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamepro-spawn-points
+        note: "Точки появления, дом Джейсона"
+      - source: meowdb-howto
+        note: "Загрузка ставит домой"
+
+  - id: save-load-unregistered-lost
+    statement:
+      ru: "При загрузке пропадает то, что не убрано на хранение: незарегистрированная машина исчезает вместе с грузом в багажнике."
+      en: "Loading drops whatever was not stored: an unregistered car disappears together with what is in its trunk."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamepro-spawn-points
+        note: "Машина с добычей пропала"
+      - source: meowdb-howto
+        note: "Не убранное теряется"
+
+  - id: save-load-list-labels
+    statement:
+      ru: "Запись в списке загрузки называется по последней миссии или заданию, рядом процент прохождения, дата и время; автосохранение помечено (Autosave), а записи можно удалять прямо из списка."
+      en: "A save in the load list is named after the last mission or task, with completion percentage, date and time; the autosave is marked (Autosave), and saves can be deleted from the list."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: meowdb-howto
+        note: "Имя, процент, дата, удаление"
+
+  - id: save-fail-screen-buttons
+    statement:
+      ru: "После провала или смерти в миссии (экран FAILED или WASTED) справа внизу три действия: Cross повторяет с контрольной точки, Square пропускает участок, Triangle начинает миссию заново."
+      en: "After failing or dying in a mission (FAILED or WASTED screen), the bottom right offers three actions: Cross retries from the checkpoint, Square skips the section, Triangle restarts the mission."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-restart-mission
+        note: "Cross, Square, Triangle"
+      - source: allthings-checkpoint
+        note: "Те же кнопки, справа внизу"
+
+  - id: save-skip-checkpoint
+    statement:
+      ru: "Skip Checkpoint есть только на экране провала, в меню паузы его нет: он переносит к следующей контрольной точке, которая бывает ещё до трудного места, а всю миссию пропустить нельзя."
+      en: "Skip Checkpoint exists only on the fail screen, not in the pause menu: it moves you to the next checkpoint, which may still be before the hard part, and a whole mission cannot be skipped."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-restart-mission
+        note: "Только после провала, не всю миссию"
+      - source: allthings-checkpoint
+        note: "Только экран провала, бывает мало"
+
+  - id: save-pause-mission-panel
+    statement:
+      ru: "Во время миссии в меню паузы справа есть панель миссии: Retry Checkpoint, Restart Mission и, не во всех миссиях, Quit Mission, который возвращает в свободную игру."
+      en: "During a mission, the pause menu has a mission panel on the right: Retry Checkpoint, Restart Mission and, not in every mission, Quit Mission, which returns you to free roam."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-restart-mission
+        note: "Панель миссии справа"
+      - source: allthings-checkpoint
+        note: "Quit не во всех миссиях"
+      - source: meowdb-howto
+        note: "Quit в части миссий"
+
+  - id: save-retry-vs-restart
+    statement:
+      ru: "Retry Checkpoint возвращает к началу текущего участка с его целями и репликами, а Restart Mission к первому участку миссии."
+      en: "Retry Checkpoint returns you to the start of the current section with its objectives and dialogue, while Restart Mission goes back to the first section."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-restart-mission
+        note: "Участок и первый участок"
+      - source: allthings-checkpoint
+        note: "Участок с начала"
+
+  - id: save-quit-not-everywhere
+    statement:
+      ru: "В Gone Fishing на панели нет Quit Mission, а в Down to Earth после провала Quit Mission появляется и на экране провала, на кнопке Circle."
+      en: "In Gone Fishing the panel has no Quit Mission, while in Down to Earth Quit Mission also appears on the fail screen, on Circle."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: allthings-checkpoint
+        note: "Gone Fishing и Down to Earth"
+
+  - id: save-no-medals
+    statement:
+      ru: "Медалей и оценок за миссии, как золото в GTA V, в игре нет: миссию проходят как угодно, дополнительных целей нет."
+      en: "Missions have no medals or ratings like GTA V's gold: you play them any way you like, with no bonus objectives."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-replay
+        note: "Системы медалей нет"
+      - source: powerpyx-replay
+        note: "Золотых медалей нет"
+      - source: beebom-replay
+        note: "Без Gold Medal"
+      - source: engadget-replay
+        note: "Нет целей на золото"
+
+  - id: save-no-new-game-plus
+    statement:
+      ru: "Режима New Game Plus нет: пройти сюжет ещё раз можно только с новой игры, без накопленного."
+      en: "There is no New Game Plus: the only way to play the story again is a new game, without your progress."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-replay
+        note: "Нет на старте"
+      - source: gamesgg-ngplus
+        note: "Только новая игра"
+      - source: timesaver-after-story
+        note: "Нет New Game Plus"
+      - source: outputlag-missables
+        note: "Нет New Game Plus"
+
+  - id: save-no-chapter-select
+    statement:
+      ru: "После титров список миссий или выбор главы не открывается."
+      en: "Finishing the story unlocks no mission list or chapter select."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-replay
+        note: "Нет выбора главы"
+      - source: finalboss-autosave
+        note: "Списка миссий нет"
+
+  - id: save-repeatable-content
+    statement:
+      ru: "Вместо миссий повторяются занятия: гонки, трюки, бильярд и другие мини-игры, а ещё ограбления магазинов и банков."
+      en: "Instead of missions, activities repeat: races, stunts, pool and other minigames, plus store and bank robberies."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-replay
+        note: "Гонки, трюки, ограбления"
+      - source: engadget-replay
+        note: "Мини-игры и ограбления"
+      - source: finalboss-autosave
+        note: "Занятия и ограбления повторяются"
+
+  - id: save-replay-rockstar-reason
+    statement:
+      ru: "По словам Скотта Бутчарда из Rockstar, повтор миссий рассматривали в начале разработки, но сейчас его нет, так как он обесценивал выборы игрока и спорил с сюжетом."
+      en: "Per Rockstar's Scott Butchard, mission replay was considered early in development but is not currently supported because it diminished the player's choices and clashed with the story."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-14
+    sources:
+      - source: kotaku-replay-reason
+        note: "Письмо Rockstar для Kotaku"
+      - source: levelup-replay-reason
+        note: "Пересказ Kotaku"
+
+  - id: save-simplified-minigames
+    statement:
+      ru: "Настройка Simplified Mini Games (Settings, вкладка Gameplay) упрощает угон с отмычкой, вскрытие сейфов, тренировки и броски в кольцо: меньше зависит от тайминга и нажатия курков, что помогает и в эпизодах миссий."
+      en: "The Simplified Mini Games setting (Settings, Gameplay tab) eases hotwiring, safecracking, workouts and shooting hoops, with less reliance on timing and trigger control, which also helps in mission sequences."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: kotaku-accessibility
+        note: "Взлом, тренировки, кольцо"
+      - source: insider-simplified-minigames
+        note: "Gameplay, сейфы, отмычки"

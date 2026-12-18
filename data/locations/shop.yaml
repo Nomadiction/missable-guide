@@ -1,0 +1,125 @@
+# Точки слоя shop без координат: район из проверенных утверждений, ориентир словами.
+
+- id: shop-twa-ponya
+  title:
+    ru: "Тату-салон Twa Ponya"
+    en: "Twa Ponya tattoo parlour"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places
+  - tattoo-shop-count
+  layer: shop
+  region: vice-city
+  district: la-perle
+  landmark_hint:
+    ru: "La Perle; один из 11 тату-салонов."
+    en: "La Perle; one of 11 tattoo parlours."
+
+- id: shop-inkomplete
+  title:
+    ru: "Тату-салон Inkomplete"
+    en: "Inkomplete tattoo parlour"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places
+  - tattoo-shop-count
+  layer: shop
+  region: vice-city
+  district: rockridge
+  landmark_hint:
+    ru: "Rockridge; один из 11 тату-салонов."
+    en: "Rockridge; one of 11 tattoo parlours."
+
+- id: shop-hyper-ink
+  title:
+    ru: "Тату-салон Hyper Ink"
+    en: "Hyper Ink tattoo parlour"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places
+  - tattoo-shop-count
+  layer: shop
+  region: vice-city
+  district: little-cuba
+  landmark_hint:
+    ru: "Little Cuba; один из 11 тату-салонов."
+    en: "Little Cuba; one of 11 tattoo parlours."
+
+- id: shop-dominion-ink
+  title:
+    ru: "Тату-салон Dominion Ink"
+    en: "Dominion Ink tattoo parlour"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places
+  - tattoo-shop-count
+  layer: shop
+  region: vice-city
+  district: downtown
+  landmark_hint:
+    ru: "Downtown; один из 11 тату-салонов."
+    en: "Downtown; one of 11 tattoo parlours."
+
+- id: shop-blood-sugar
+  title:
+    ru: "Тату-салон Blood Sugar"
+    en: "Blood Sugar tattoo parlour"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places
+  - tattoo-shop-count
+  layer: shop
+  region: ambrosia
+  landmark_hint:
+    ru: "Ambrosia; один из 11 тату-салонов."
+    en: "Ambrosia; one of 11 tattoo parlours."
+
+- id: shop-electric-fang
+  title:
+    ru: "Тату-салон Electric Fang"
+    en: "Electric Fang tattoo parlour"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-count
+  layer: shop
+  region: vice-city
+  district: stockyard
+  landmark_hint:
+    ru: "Stockyard; только в Ultimate Edition."
+    en: "Stockyard; Ultimate Edition only."
+
+- id: shop-stock-305
+  title:
+    ru: "Магазин одежды Stock 305"
+    en: "Stock 305 clothing store"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - clothes-stock305-ultimate
+  - masks-where
+  layer: shop
+  region: vice-city
+  district: stockyard
+  landmark_hint:
+    ru: "Stockyard; только в Ultimate Edition, продаёт и маски."
+    en: "Stockyard; Ultimate Edition only, also sells masks."
+
+- id: shop-saras-salon
+  title:
+    ru: "Парикмахерская Sara's Unisex Salon"
+    en: "Sara's Unisex Salon"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - salon-saras-ultimate
+  layer: shop
+  region: hamlet
+  landmark_hint:
+    ru: "Hamlet; только в Ultimate Edition."
+    en: "Hamlet; Ultimate Edition only."

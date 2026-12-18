@@ -1,0 +1,9 @@
+- id: tip-vehicles-ganado-back
+  topic: vehicles-story
+  spoiler: 2
+  chapter_min: 5
+  priority: 2
+  advice:
+    ru: "После финала заберите пикап Джейсона из гаража McClane в East Hamlet: гараж добавит ещё одно место."
+    en: "After the finale collect Jason's pickup from the McClane garage in East Hamlet: the garage adds one more slot."
+  based_on: [story-ganado-return]

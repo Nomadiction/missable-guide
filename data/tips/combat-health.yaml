@@ -1,0 +1,23 @@
+- id: tip-combat-before-shootout
+  topic: combat-health
+  priority: 2
+  advice:
+    ru: "Перед большой перестрелкой съешьте еду со значком сердца, наденьте жилет и возьмите Zombix: усиление держится до смерти, жилет до поломки."
+    en: "Before a big shootout eat heart-marked food, put on a vest and carry Zombix: the buff lasts until death, the vest until it breaks."
+  based_on: [food-heart-icon, buffs-end-on-death, armor-equip-steps, zombix-full-heal-found]
+
+- id: tip-combat-accessible
+  topic: combat-health
+  priority: 3
+  advice:
+    ru: "Если бой в поздних миссиях не идёт, включите Accessible Combat: его можно выключить обратно в любой момент."
+    en: "If late-mission fights stall you, turn on Accessible Combat: it can be switched back off at any time."
+  based_on: [accessible-combat, accessible-combat-anytime]
+
+- id: tip-combat-boost-hero
+  topic: combat-health
+  priority: 2
+  advice:
+    ru: "Circles of Hell и спасение пришельца проходите тем героем, кем чаще деретесь: усиление достаётся тому, кто закончил задание."
+    en: "Run Circles of Hell and the alien rescue with the character you fight with most: the boost goes to whoever finishes."
+  based_on: [boost-goes-to-finisher, boost-circles-of-hell, boost-alien-rescue]

@@ -1,0 +1,106 @@
+# Checks every push and pull request, and puts the Mini App on GitHub Pages from the main branch.
+# The order is the one AGENTS.md gives for a change in data/: check, build, style, then the app on top of the bundle.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  # A manual run deploys too, for a push that came before Pages was switched on.
+  workflow_dispatch:
+
+# A newer push to a pull request cancels the older run; on main a running deploy is let finish.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  data:
+    name: Data, manual and scripts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      # The owner keeps these folders off the public repository (decision of 2026-12-12): prompts name colleagues, and
+      # memory and review logs carry local paths. .gitignore keeps them out; this catches a forced add.
+      - name: No private working folders
+        run: |
+          tracked="$(git ls-files -- prompts memory docs/review_logs .claude)"
+          if [ -n "$tracked" ]; then echo "::error::Private folders are tracked, see .gitignore"; echo "$tracked"; exit 1; fi
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: scripts/requirements.txt
+      - run: pip install -r scripts/requirements.txt
+      - run: python scripts/validate_data.py
+      - run: python scripts/build_manual.py
+      # The manual is committed and never edited by hand, so a rebuild must not change it or add a page.
+      - name: Manual matches data/
+        run: |
+          changes="$(git status --porcelain -- docs/manual)"
+          if [ -n "$changes" ]; then echo "$changes"; exit 1; fi
+      - run: python scripts/build_bundle.py
+      - run: python scripts/style_lint.py
+      - run: python -m unittest discover -s scripts/tests
+      - uses: actions/upload-artifact@v5
+        with:
+          name: bundle
+          path: build/bundle
+          retention-days: 7
+
+  app:
+    name: Mini App
+    needs: data
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: project
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v6
+        with:
+          name: bundle
+          path: build/bundle
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: project/package-lock.json
+      - run: npm ci
+      # Type check, lint, format, unit tests and the production build.
+      - run: npm run check
+      # WebKit too, the engine of Telegram on iOS: about a minute and 60 MB more per run (owner's choice, 2026-12-12).
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm run e2e
+        env:
+          E2E_WEBKIT: '1'
+      - if: failure()
+        uses: actions/upload-artifact@v5
+        with:
+          name: e2e-report
+          path: |
+            project/e2e/report
+            project/e2e/test-results
+          retention-days: 7
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: project/dist
+
+  deploy:
+    name: GitHub Pages
+    needs: app
+    # Waits for the owner to switch Pages on and set the repository variable PAGES_ENABLED to true.
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PAGES_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

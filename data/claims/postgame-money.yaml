@@ -1,0 +1,568 @@
+id: postgame-money
+title:
+  ru: "Деньги после сюжета: хранилища, Рэнди, BuckMe"
+  en: "Money after the story: vaults, Randy, BuckMe"
+spoiler: 2
+chapter_min: 4
+group: money
+order: 60
+
+claims:
+  - id: postgame-bank-jobs-count
+    statement:
+      ru: "Ограблений банков 22: 14 маленьких отделений и 8 крупных банков с хранилищем."
+      en: "There are 22 bank jobs: 14 small branches and 8 large banks with a vault."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-bank-robbery
+        note: "22, 14 и 8"
+      - source: gtawiki-bank-jobs
+        note: "То же"
+      - source: redbull-money-fast
+        note: "То же"
+      - source: finalboss-vaults
+        note: "То же"
+
+  - id: postgame-vault-locations
+    statement:
+      ru: "Хранилища: четыре в Ocean Beach (два Lombank, Fleeca и Shorefront), два в Downtown (Lombank и Fleeca), Fleeca в Tequesta и Fleeca у аэропорта VCIA."
+      en: "Vaults: four in Ocean Beach (two Lombank, a Fleeca and a Shorefront), two in Downtown (Lombank and Fleeca), a Fleeca in Tequesta and a Fleeca by VCIA airport."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-bank-robbery
+        note: "Список"
+      - source: pcgamer-vaults
+        note: "То же"
+      - source: finalboss-vaults
+        note: "То же"
+
+  - id: postgame-vault-unlock
+    statement:
+      ru: "Хранилища открывает необязательная миссия That's Where the Money Is… в конце главы 4: её запускает цель Wait at the Cafe после VCIA Takedown."
+      en: "Vaults open with the optional mission That's Where the Money Is… at the end of Chapter 4, started from the Wait at the Cafe goal after VCIA Takedown."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-vaults
+        note: "Миссия"
+      - source: keengamer-bank-robbery
+        note: "То же"
+      - source: pcgamer-vaults
+        note: "То же"
+      - source: gtawiki-bank-jobs
+        note: "То же"
+      - source: dexerto-money-fast
+        note: "То же"
+
+  - id: postgame-vault-unlock-alternative
+    statement:
+      ru: "Без сюжета в хранилища не попасть: нужна пройденная миссия That's Where the Money Is… в конце главы 4 и наводка Ясмани за $10 000."
+      en: "You cannot reach the vaults early: you need the end-of-Chapter-4 mission That's Where the Money Is… and Yasmani's $10,000 tip."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: gamesradar-vaults
+        note: "Оба условия"
+      - source: powerpyx-tail-van
+        note: "Конец главы 4 и наводка за $10000"
+      - source: insidergaming-rob-vaults
+        note: "Не раньше That's Where the Money Is…"
+
+  - id: postgame-vault-method
+    statement:
+      ru: "Дверь хранилища не вскрыть ни дрелью, ни взрывчаткой: нужно издалека проследить за инкассаторским фургоном и войти, пока охранник открыл хранилище для доставки."
+      en: "A vault door cannot be drilled or blown: tail the armored van from a distance and get in while the guard opens the vault for the delivery."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pcgamer-vaults
+        note: "Фургон"
+      - source: gamesradar-vaults
+        note: "То же"
+      - source: keengamer-bank-robbery
+        note: "То же"
+      - source: gtawiki-bank-jobs
+        note: "То же"
+
+  - id: postgame-yasmani-tip
+    statement:
+      ru: "Наводка Ясмани на маршрут фургона стоит $10 000."
+      en: "Yasmani's tip on the van route costs $10,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-bank-robbery
+        note: "$10000"
+      - source: pcgamer-vaults
+        note: "То же"
+      - source: gamesradar-vaults
+        note: "То же"
+      - source: gtawiki-bank-jobs
+        note: "То же"
+
+  - id: postgame-dye-pack-jammer
+    statement:
+      ru: "Без Dye Pack Jammer меченые купюры не продать, его даёт миссия Credit Check в главе 3."
+      en: "Without the Dye Pack Jammer marked bills cannot be sold, and Credit Check in Chapter 3 gives it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-bank-robbery
+        note: "Jammer"
+      - source: gtawiki-bank-jobs
+        note: "То же"
+      - source: redbull-money-fast
+        note: "То же"
+
+  - id: postgame-vault-both-heroes
+    statement:
+      ru: "В хранилище стоит идти обоими героями: добычи хватает на четыре сумки."
+      en: "Take both protagonists into a vault: the loot fills four bags."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pcgamer-vaults
+        note: "Четыре сумки"
+      - source: keengamer-bank-robbery
+        note: "То же"
+
+  - id: postgame-vault-wanted
+    statement:
+      ru: "Ограбление хранилища даёт 4 звезды розыска."
+      en: "A vault robbery brings a 4-star wanted level."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pcgamer-vaults
+        note: "4 звезды после тревоги"
+      - source: gamesradar-vaults
+        note: "То же"
+      - source: keengamer-bank-robbery
+        note: "То же"
+      - source: gtawiki-bank-jobs
+        note: "Сразу"
+
+  - id: postgame-vault-map-sum
+    statement:
+      ru: "Сумма на карте показывает возможную добычу всего банка вместе с кассами и сейфами, а не гарантированную выплату."
+      en: "The amount on the map is the possible take of the whole bank, tills and safes included, not a guaranteed payout."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-vaults
+        note: "Сумма на карте"
+      - source: keengamer-bank-robbery
+        note: "То же"
+
+  - id: postgame-yasmani-fence
+    statement:
+      ru: "Больше всех за меченые купюры платит Ясмани в Little Cuba."
+      en: "Yasmani in Little Cuba pays the most for marked bills."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-bank-robbery
+        note: "Скупщик"
+      - source: gtawiki-bank-jobs
+        note: "То же"
+
+  - id: postgame-vaults-after-credits
+    statement:
+      ru: "После титров хранилища можно грабить снова."
+      en: "Vaults can be robbed again after the credits."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-bank-robbery
+        note: "Главный заработок в конце"
+      - source: beebom-free-roam
+        note: "Банки снова доступны"
+
+  - id: postgame-vault-trophy
+    statement:
+      ru: "Трофей Maximum Withdrawal (серебро) дают за 5 ограбленных хранилищ."
+      en: "The Maximum Withdrawal trophy (silver) is for robbing 5 vaults."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-bank-robbery
+        note: "Трофей"
+      - source: gtawiki-bank-jobs
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "Серебро"
+      - source: meowdb-trophies
+        note: "Серебро"
+      - source: gtawiki-trophies-list
+        note: "Серебро"
+      - source: powerpyx-trophy
+        note: "Maximum Withdrawal серебро"
+    variants:
+      - statement:
+          ru: "Maximum Withdrawal бронзовый."
+          en: "Maximum Withdrawal is bronze."
+        sources:
+          - source: pushsquare-trophy
+            note: "Бронза в списке"
+
+  - id: postgame-randy-rewards
+    statement:
+      ru: "За весь список Рэнди миссия Delivery Day даёт $25 000, Pegassi Tempesta Рауля с тюнингом, гараж Domestic Timbers и трофей Supply & Demand."
+      en: "For the whole of Randy's list, Delivery Day gives $25,000, Raul's tuned Pegassi Tempesta, the Domestic Timbers garage and the Supply & Demand trophy."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-randy-list
+        note: "Награды"
+      - source: keengamer-randy-wish-list
+        note: "То же"
+      - source: playerone-randy-list
+        note: "То же"
+
+  - id: postgame-randy-prices
+    statement:
+      ru: "Без бонуса за состояние Рэнди платит, например, $20 200 за Piccia Furia и Gallivanter Baller ST-D, $17 150 за Pegassi Vitello и $3 150 за Bravado Banshee."
+      en: "Without the condition bonus Randy pays, for example, $20,200 for the Piccia Furia and Gallivanter Baller ST-D, $17,150 for the Pegassi Vitello and $3,150 for the Bravado Banshee."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-randy-wish-list
+        note: "Таблица цен"
+      - source: powerpyx-randy-list
+        note: "То же"
+
+  - id: postgame-randy-condition-bonus
+    statement:
+      ru: "За идеальное состояние Рэнди доплачивает до $10 000."
+      en: "Randy pays up to $10,000 extra for perfect condition."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-randy-wish-list
+        note: "Первый источник"
+      - source: allthings-randy
+        note: "До $10000 за чистую машину"
+      - source: gtaboss-randy
+        note: "Бонус зависит от машины"
+
+  - id: postgame-tempesta-registration
+    statement:
+      ru: "Tempesta Рауля достаётся бесплатно, но регистрация стоит $11 600, машину можно и продать."
+      en: "Raul's Tempesta is given to you for free, but registering it costs $11,600; you can also sell it."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-randy-wish-list
+        note: "Машина бесплатно"
+      - source: playerone-randy-list
+        note: "$11600"
+      - source: powerpyx-collect-tempesta
+        note: "Регистрация $11600 или продажа"
+
+  - id: postgame-dale-mamba
+    statement:
+      ru: "Миссия ¡Dale Mamba! приносит $12 110."
+      en: "The ¡Dale Mamba! mission pays $12,110."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: playerone-randy-list
+        note: "$12110"
+      - source: keengamer-randy-wish-list
+        note: "Цена Mamba в таблице"
+
+  - id: postgame-stores-reopen
+    statement:
+      ru: "Ограбленный магазин закрывается вместе с соседними, а через какое-то время открывается снова."
+      en: "A robbed store closes along with nearby ones and reopens after a while."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Исправление закрытия магазинов от 30 ноября"
+      - source: insidergaming-robberies
+        note: "Закрытие и открытие"
+      - source: gamesgg-robberies
+        note: "То же"
+
+  - id: postgame-gang-hideouts
+    statement:
+      ru: "Логова банд после зачистки на время пустеют, потом банда возвращается вместе с деньгами и наркотиками."
+      en: "Gang hideouts stay empty for a while after clearing, then the gang returns with cash and drugs."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: insidergaming-robberies
+        note: "Возврат банды"
+      - source: gamesgg-robberies
+        note: "То же"
+      - source: redbull-money-fast
+        note: "То же"
+
+  - id: postgame-hideouts-count
+    statement:
+      ru: "Логов банд всего 39."
+      en: "There are 39 gang hideouts."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dexerto-money-fast
+        note: "39"
+      - source: redbull-money-fast
+        note: "То же"
+
+  - id: postgame-unique-loot-once
+    statement:
+      ru: "Особые ценности логов (машины, именное оружие, часы, карточки) второй раз не появляются."
+      en: "Special hideout loot (cars, named weapons, watches, cards) does not come back."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: insidergaming-robberies
+        note: "Только гайд-сайты"
+      - source: gamesgg-robberies
+        note: "То же"
+      - source: insidergaming-robberies
+        note: "Ценности не возвращаются"
+    variants:
+      - statement:
+          ru: "Особая добыча возвращается вместе с бандой, если её не зарегистрировали и не продали."
+          en: "Special loot comes back with the gang unless it was registered or sold."
+        sources:
+          - source: gamesradar-illegal-ops
+            note: "Возвращается"
+
+  - id: postgame-no-businesses
+    statement:
+      ru: "Бизнесов и пассивного дохода в сюжетном режиме нет: купить можно только гаражи."
+      en: "Story mode has no businesses or passive income: only garages can be bought."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dexerto-spend-money
+        note: "Первый источник"
+      - source: dtgre-businesses
+        note: "Только гаражи"
+
+  - id: postgame-checking-tiers
+    statement:
+      ru: "Лимит текущего счёта растёт по сюжету: $15 000 после Buck Me в главе 1, $100 000 после Coffee Break в главе 2, $500 000 после Credit Check в главе 3 и $2 000 000 в начале главы 4."
+      en: "The checking limit grows with the story: $15,000 after Buck Me in Chapter 1, $100,000 after Coffee Break in Chapter 2, $500,000 after Credit Check in Chapter 3 and $2,000,000 at the start of Chapter 4."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vice-bank-limit
+        note: "Ступени"
+      - source: keengamer-buckme-guide
+        note: "То же"
+      - source: gamesradar-family-savings
+        note: "Растёт по сюжету"
+
+  - id: postgame-checking-ceiling
+    statement:
+      ru: "Потолок текущего счёта $2 000 000, выше он не поднимается."
+      en: "The checking account tops out at $2,000,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vice-bank-limit
+        note: "Потолок"
+      - source: keengamer-buckme-guide
+        note: "То же"
+      - source: gtaboom-buckme
+        note: "То же"
+      - source: gamesgg-family-savings
+        note: "То же"
+
+  - id: postgame-pending-payouts
+    statement:
+      ru: "Выплаты, которые не влезли в полный текущий счёт, ждут и зачисляются, когда появится место."
+      en: "Payouts that do not fit a full checking account wait and land once there is room."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-buckme-limit
+        note: "Ожидающие выплаты"
+      - source: vice-bank-limit
+        note: "То же"
+      - source: keengamer-buckme-guide
+        note: "То же"
+
+  - id: postgame-limit-raised-by
+    statement:
+      ru: "Лимит текущего счёта поднимают сюжетные миссии: Rockstar пишет, что лимиты растут по ходу сюжета."
+      en: "Story missions raise the checking limit: Rockstar says limits grow as the story progresses."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Только сюжет"
+      - source: gamesradar-family-savings
+        note: "То же"
+      - source: vice-bank-limit
+        note: "Цели совпадают, но растёт по сюжету"
+      - source: insidergaming-buckme-limits
+        note: "По ходу сюжета"
+      - source: gtabase-buckme-limit
+        note: "Сюжетные миссии, побочное не нужно"
+      - source: rockstar-buckme-limit
+        note: "Растёт по ходу сюжета, без слова только"
+      - source: allthings-buckme-limit
+        note: "Лимит растёт по сюжету"
+    variants:
+      - statement:
+          ru: "Лимит поднимают цели Family Savings."
+          en: "Family Savings goals raise the limit."
+        sources:
+          - source: gtaboom-buckme
+            note: "Цели"
+          - source: redbull-money-fast
+            note: "То же"
+          - source: gtabase-money-safe
+            note: "Таблица целей и лимитов"
+          - source: playerone-family-savings
+            note: "Цели копилки тоже поднимают"
+
+  - id: postgame-money-cheat
+    statement:
+      ru: "После сюжета открывается чит на $250 000, но любой чит отключает трофеи и сохранение до конца сессии, так что эти деньги в сохранение не попадут."
+      en: "A $250,000 cheat opens after the story, but any cheat disables trophies and saving for the session, so the money never reaches your save."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: dexerto-money-fast
+        note: "Чит на деньги"
+      - source: redbull-money-fast
+        note: "То же"
+      - source: beebom-free-roam
+        note: "Отключение"
+      - source: gamesgg-after-story
+        note: "То же"
+
+  - id: postgame-patch-money-fixes
+    statement:
+      ru: "По заметкам Rockstar, запись от 30 ноября чинит заблокированные выплаты процентов BuckMe и магазины, которые после ограбления закрывались слишком надолго или не закрывались вовсе."
+      en: "According to Rockstar's notes, the 30 November entry fixes blocked BuckMe interest payouts and stores that stayed closed too long after a robbery or never closed."
+    status: verified
+    confidence: high
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Запись от 30 ноября"

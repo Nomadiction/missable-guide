@@ -1,0 +1,163 @@
+# Источники темы "Тюнинг и мастерские". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: keengamer-bulletproof
+  name: "KeenGamer, All Bulletproof Car Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-bulletproof-car-locations-and-how-to-get-them/
+  tier: B
+  kind: editorial
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: rockstar-gta-plus
+  name: "Rockstar Games, GTA+ (GTA VI)"
+  url: https://www.rockstargames.com/VI/gta-plus
+  tier: A
+  kind: official
+  origin: rockstar
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-drift
+  name: "Game Rant, How to Drift in GTA 6"
+  url: https://gamerant.com/gta-6-how-to-drift-cars-grand-theft-auto-6/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamerant-fix-car-free
+  name: "Game Rant, How to Fix Your Car for Free in GTA 6"
+  url: https://gamerant.com/gta-6-fix-car-engine-how-free/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: beebom-toros
+  name: "Beebom, Pegassi Toros Location"
+  url: https://beebom.com/gta-6-pegassi-toros/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-mod-garages
+  name: "gta.wiki, Mod Garages"
+  url: https://gta.wiki/w/Mod_Garages
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-challenges-vi
+  name: "gta.wiki, Challenges in GTA VI"
+  url: https://gta.wiki/w/Challenges_in_GTA_VI
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gtawiki-pay-n-spray
+  name: "gta.wiki, Pay 'n' Spray"
+  url: https://gta.wiki/w/Pay_%27n%27_Spray
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-paint-plates
+  name: "NiaDB, paint and plates"
+  url: https://meowdb.com/gta6/paint-and-plates
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-mod-shops
+  name: "NiaDB, mod shops"
+  url: https://meowdb.com/gta6/mod-shops
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-13
+
+- id: gamesgg-mod-shops
+  name: "games.gg, Grand Theft Auto 6 Mod Shops"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-mod-shops-locations-specialties/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: finalboss-mod-shops
+  name: "FinalBoss, GTA 6 Mod Shops and Pay 'n' Spray Locations"
+  url: https://finalboss.io/gta-6-mod-shops-pay-n-spray
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: spawningpoint-customisation
+  name: "Spawning Point, GTA 6 Car Customisation Guide"
+  url: https://spawningpoint.com/article/gta-6-car-customization-mod-shops-tuning-builds-guide-2026
+  tier: D
+  kind: guide
+  origin: spawningpoint
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: xboxplay-drift
+  name: "xboxplay.games, GTA 6 How to Drift"
+  url: https://xboxplay.games/gta-6/gta-6-how-to-drift-best-drift-cars-tuning-setup-77844
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-pay-n-spray
+  name: "AllThings.How, GTA 6 Pay 'n' Spray Locations"
+  url: https://allthings.how/?p=364561
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: allthings-coastal-prices
+  name: "AllThings.How, Car Customization Prices at Coastal Auto Care"
+  url: https://allthings.how/?p=362537
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: gamesfuze-registration
+  name: "GamesFuze, Car Registration Guide"
+  url: https://gamesfuze.com/guides/gta-6-car-registration-guide-unique-cars-plates-original-paint/
+  tier: D
+  kind: guide
+  origin: gamesfuze
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: igeeksblog-trackers
+  name: "iGeeksBlog, GTA 6 vehicle trackers explained"
+  url: https://www.igeeksblog.com/gta-6-vehicle-trackers-remove/
+  tier: D
+  kind: guide
+  origin: igeeksblog
+  licence: all rights reserved
+  accessed_at: 2026-12-11

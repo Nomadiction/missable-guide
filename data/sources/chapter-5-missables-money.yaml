@@ -1,0 +1,217 @@
+# Источники темы "Глава 5: что не пропустить и деньги". Уровни A..E описаны в docs/research/01-source-inventory.md.
+
+- id: vgc-ch5-missions
+  name: "VGC, GTA 6 Chapter 5 Mission List"
+  url: https://www.videogameschronicle.com/guide/gta-6-chapter-5-mission-list/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-protective-custody
+  name: "VGC, Protective Custody: Proceed or Postpone"
+  url: https://www.videogameschronicle.com/guide/gta-6-protective-custody-walkthrough-should-you-proceed-or-postpone/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vgc-starting-from-zero
+  name: "VGC, Starting From Zero Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-starting-from-zero-walkthrough/
+  tier: B
+  kind: editorial
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: vice-ch5-missions
+  name: "VICE, GTA 6 Chapter 5 Mission List"
+  url: https://www.vice.com/en/article/gta-6-chapter-5-mission-list/
+  tier: B
+  kind: editorial
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-missions-list
+  name: "Beebom, GTA 6 Missions List and Walkthrough"
+  url: https://beebom.com/gta-6-missions-list-walkthrough/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: beebom-best-ending
+  name: "Beebom, GTA 6 Best Ending"
+  url: https://beebom.com/gta-6-best-ending/
+  tier: B
+  kind: editorial
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-points-of-no-return
+  name: "Game Rant, Missables and Points of No Return"
+  url: https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-ch5-locked-free-roam
+  name: "Game Rant, Chapter 5 Locked Missions and Free Roam"
+  url: https://gamerant.com/gta-6-chapter-5-locked-missions-free-roam/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gamerant-choices
+  name: "Game Rant, All Choices and Consequences"
+  url: https://gamerant.com/gta-6-all-choices-consequences/
+  tier: B
+  kind: editorial
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: screenrant-mattia
+  name: "Screen Rant, Help or Refuse Mattia in VC Baby"
+  url: https://screenrant.com/gta-6-mattia-help-refuse-vc-baby/
+  tier: B
+  kind: editorial
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: playerone-family-savings
+  name: "Player.One, Family Savings Guide"
+  url: https://www.player.one/gta-6-family-savings-guide-explains-whether-depositing-2-million-buckme-worth-it-164727
+  tier: B
+  kind: editorial
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gameinformer-dec-update
+  name: "Game Informer, Latest Update Fixes Broken Story Missions"
+  url: https://gameinformer.com/2026/12/08/grand-theft-auto-vi-latest-update-fixes-broken-story-missions-autosave-and-player-model
+  tier: B
+  kind: editorial
+  origin: rockstar-patch-notes
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-pay-abes-fee
+  name: "PowerPyx, Pay Abe's Fee Walkthrough"
+  url: https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-protective-custody
+  name: "PowerPyx, Protective Custody Walkthrough"
+  url: https://www.powerpyx.com/gta-6-protective-custody-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: powerpyx-savage-glory
+  name: "PowerPyx, Operation Savage Glory Walkthrough"
+  url: https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-savage-glory
+  name: "GTA BOOM, Operation Savage Glory Walkthrough"
+  url: https://gtaboom.com/gta-6-operation-savage-glory-walkthrough-5aab
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtaboom-pay-abes-fee
+  name: "GTA BOOM, Pay Abe's Fee Walkthrough"
+  url: https://www.gtaboom.com/gta-6-pay-abes-fee-walkthrough-1145
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: gtawiki-savage-glory
+  name: "gta.wiki, Operation Savage Glory"
+  url: https://gta.wiki/w/Operation_Savage_Glory
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gtawiki-missions
+  name: "gta.wiki, Missions in GTA VI"
+  url: https://gta.wiki/w/Missions_in_GTA_VI
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-10
+
+- id: gamesgg-ch5-missions
+  name: "games.gg, GTA 6 Chapter 5 mission list"
+  url: https://games.gg/grand-theft-auto-vi/guides/gta-6-chapter-5-mission-list/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: allthings-savage-glory
+  name: "AllThings.How, GTA 6 Operation Savage Glory walkthrough"
+  url: https://allthings.how/gta-6-operation-savage-glory-walkthrough/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: techwiser-mattia
+  name: "TechWiser, GTA 6: should you shoot Mattia"
+  url: https://techwiser.com/gta-6-should-you-shoot-mattia/
+  tier: D
+  kind: guide
+  origin: techwiser
+  licence: all rights reserved
+  accessed_at: 2026-12-10
+
+- id: insidergaming-ch5-missions
+  name: "Insider Gaming, GTA 6 Chapter 5 Mission List"
+  url: https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order/
+  tier: B
+  kind: guide
+  origin: insider-gaming
+  licence: all rights reserved
+  accessed_at: 2026-12-11
+
+- id: meowdb-missions-ch5
+  name: "NiaDB, GTA 6 Chapter 5 Missions"
+  url: https://meowdb.com/gta6/missions/chapter-5
+  tier: C
+  kind: fan_db
+  origin: meowdb
+  licence: all rights reserved
+  accessed_at: 2026-12-11

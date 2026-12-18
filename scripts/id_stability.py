@@ -1,0 +1,161 @@
+"""Stability of the ids the app stores progress under: missions, collectibles and points on the map.
+
+Once an id is released, players have progress marks under it, so it may leave data/ only with a recorded
+replacement that the app moves the marks to.
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+import yaml
+
+import datamodel
+from compact_json import COMPACT_SEPARATORS
+from fact_dataset import Dataset
+
+# File of the released ids, kept in the repository because the previous build's manifest is not.
+REGISTRY_FILE_NAME = "released_ids.yaml"
+# Record kinds the app stores progress under: keys of the registry and names of their Dataset fields.
+TRACKED_KINDS = ("missions", "collectibles", "locations")
+# Key of the list of replacements {kind, old, new} in the registry.
+REPLACEMENTS_KEY = "replacements"
+# Fields every replacement carries, all of them text.
+REPLACEMENT_FIELDS = ("kind", "old", "new")
+# Characters one CloudStorage value holds; the app keeps every done mission id in one value.
+CLOUD_VALUE_LIMIT = 4096
+# Header of the registry, so whoever opens it knows the file is rewritten by a script and what to add by hand.
+REGISTRY_HEADER = (
+    "# Id, выпущенные в приложении: по ним у игроков хранятся отметки прогресса. Списки дописывает\n"
+    "# scripts/record_release.py при выпуске и переписывает файл целиком, так что комментарии внутри теряются.\n"
+    "# Если id пришлось переименовать или удалить, впишите замену в\n"
+    "# replacements: {kind: missions, old: старый-id, new: новый-id}.\n"
+)
+
+
+def read_registry(data_dir: Path) -> tuple[dict, list[str]]:
+    """Return the registry of released ids and a line per problem in it; both empty before the first release.
+
+    Replacements are written by hand, so a typo in the file is reported like an error in data/, not raised.
+    """
+    path = data_dir / REGISTRY_FILE_NAME
+    if not path.exists():
+        return {}, []
+    try:
+        registry = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    except (yaml.YAMLError, UnicodeDecodeError) as error:
+        return {}, [datamodel.describe_read_error(path, error)]
+    errors = _check_registry_shape(registry)
+    return ({}, errors) if errors else (registry, [])
+
+
+def check_released_ids(registry: dict, dataset: Dataset) -> list[str]:
+    """Return a line per released id gone without a replacement and per replacement that is not a rename.
+
+    The registry must come from read_registry without errors.
+    """
+    current = _collect_tracked_ids(dataset)
+    replacements = registry.get(REPLACEMENTS_KEY, [])
+    replaced = {(replacement["kind"], replacement["old"]) for replacement in replacements}
+    return [
+        *_find_ids_gone_without_replacement(registry, current, replaced),
+        *_find_replacements_pointing_nowhere(replacements, current),
+        *_find_replacements_of_current_ids(replacements, current),
+    ]
+
+
+def check_mark_storage(dataset: Dataset) -> list[str]:
+    """Return a line when the ids of every mission would not fit the one CloudStorage value the app keeps them in."""
+    # Counted as the app stores it, with JSON.stringify.
+    size = len(json.dumps(list(dataset.missions), ensure_ascii=False, separators=COMPACT_SEPARATORS))
+    if size <= CLOUD_VALUE_LIMIT:
+        return []
+    return [
+        f"done marks of all missions take {size} characters, more than one CloudStorage value holds "
+        f"({CLOUD_VALUE_LIMIT}): the app must split them by chapter first"
+    ]
+
+
+def add_released_ids(registry: dict, dataset: Dataset) -> dict:
+    """Return the registry with the current ids appended to each kind, keeping every id released before."""
+    updated = dict(registry)
+    for kind, ids in _collect_tracked_ids(dataset).items():
+        released = list(registry.get(kind, []))
+        updated[kind] = released + [record_id for record_id in ids if record_id not in released]
+    updated.setdefault(REPLACEMENTS_KEY, [])
+    return updated
+
+
+def write_registry(data_dir: Path, registry: dict) -> None:
+    """Overwrite the registry file with its header; YAML comments the owner added by hand are lost."""
+    text = yaml.safe_dump(registry, allow_unicode=True, sort_keys=False)
+    (data_dir / REGISTRY_FILE_NAME).write_text(f"{REGISTRY_HEADER}{text}", encoding="utf-8", newline="\n")
+
+
+def _collect_tracked_ids(dataset: Dataset) -> dict[str, list[str]]:
+    return {kind: list(getattr(dataset, kind)) for kind in TRACKED_KINDS}
+
+
+def _check_registry_shape(registry: object) -> list[str]:
+    if not isinstance(registry, dict):
+        return [f"{REGISTRY_FILE_NAME}: must map {', '.join(TRACKED_KINDS)} to id lists"]
+    unknown_keys = [key for key in registry if key not in (*TRACKED_KINDS, REPLACEMENTS_KEY)]
+    bad_lists = [kind for kind in TRACKED_KINDS if not _is_list_of_text(registry.get(kind, []))]
+    return [
+        *(f"{REGISTRY_FILE_NAME}: unknown key '{key}'" for key in unknown_keys),
+        *(f"{REGISTRY_FILE_NAME}: {kind} must be a list of ids" for kind in bad_lists),
+        *_check_replacements(registry.get(REPLACEMENTS_KEY, [])),
+    ]
+
+
+def _check_replacements(replacements: object) -> list[str]:
+    if not isinstance(replacements, list):
+        return [f"{REGISTRY_FILE_NAME}: {REPLACEMENTS_KEY} must be a list"]
+    return [
+        f"{REGISTRY_FILE_NAME}: replacement {number} needs kind, old and new as text, kind one of "
+        f"{', '.join(TRACKED_KINDS)}"
+        for number, replacement in enumerate(replacements, start=1)
+        if not _is_sound_replacement(replacement)
+    ]
+
+
+def _is_list_of_text(value: object) -> bool:
+    return isinstance(value, list) and all(isinstance(item, str) for item in value)
+
+
+def _is_sound_replacement(replacement: object) -> bool:
+    return (
+        isinstance(replacement, dict)
+        and all(isinstance(replacement.get(field), str) for field in REPLACEMENT_FIELDS)
+        and replacement["kind"] in TRACKED_KINDS
+    )
+
+
+def _find_ids_gone_without_replacement(
+    registry: dict, current: dict[str, list[str]], replaced: set[tuple[str, str]]
+) -> list[str]:
+    return [
+        f"released {kind} id '{record_id}' is gone from data/ and has no replacement"
+        for kind, ids in current.items()
+        for record_id in registry.get(kind, [])
+        if record_id not in ids and (kind, record_id) not in replaced
+    ]
+
+
+def _find_replacements_of_current_ids(replacements: list[dict], current: dict[str, list[str]]) -> list[str]:
+    """The app moves the marks of an old id to the new one, so a typo naming a live id would move live marks."""
+    return [
+        f"replacement of {replacement['kind']} id '{replacement['old']}' names an id still in data/"
+        for replacement in replacements
+        if replacement["old"] in current[replacement["kind"]]
+    ]
+
+
+def _find_replacements_pointing_nowhere(replacements: list[dict], current: dict[str, list[str]]) -> list[str]:
+    return [
+        f"replacement of {replacement['kind']} id '{replacement['old']}' points to '{replacement['new']}', "
+        "which is not in data/"
+        for replacement in replacements
+        if replacement["new"] not in current[replacement["kind"]]
+    ]

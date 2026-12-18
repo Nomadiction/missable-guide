@@ -1,0 +1,416 @@
+id: chapter-5-missables-money
+title:
+  ru: "Глава 5: что не пропустить и деньги"
+  en: "Chapter 5: missables and money"
+spoiler: 2
+chapter_min: 5
+group: story
+order: 110
+chapter: chapter-5
+
+claims:
+  - id: ch5-mission-list
+    statement:
+      ru: "В главе 5 семь сюжетных миссий: Bird in the Hand, Taking Liberties, VC Baby, Doggie Bag, Operation Savage Glory, Protective Custody и The End of the Road."
+      en: "Chapter 5 has seven story missions: Bird in the Hand, Taking Liberties, VC Baby, Doggie Bag, Operation Savage Glory, Protective Custody and The End of the Road."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-ch5-missions
+        note: "Список"
+      - source: vice-ch5-missions
+        note: "Список"
+      - source: keengamer-walkthrough
+        note: "Список"
+      - source: gtawiki-missions
+        note: "Список"
+
+  - id: ch5-abe-steps
+    statement:
+      ru: "Между Operation Savage Glory и Protective Custody в списке сюжета стоят ещё три шага: Honest Abe, Unfinished Business и Pay Abe's Fee."
+      en: "Between Operation Savage Glory and Protective Custody the story list has three more steps: Honest Abe, Unfinished Business and Pay Abe's Fee."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-missions-list
+        note: "Три шага"
+      - source: vice-ch5-missions
+        note: "То же"
+      - source: powerpyx-pay-abes-fee
+        note: "То же"
+
+  - id: ch5-vc-baby-order
+    statement:
+      ru: "VC Baby и Doggie Bag можно проходить в любом порядке: чаще гайды ставят VC Baby раньше, часть ставит Doggie Bag."
+      en: "VC Baby and Doggie Bag can be played in either order: most guides list VC Baby first, some list Doggie Bag first."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-ch5-missions
+        note: "VC Baby раньше"
+      - source: vice-ch5-missions
+        note: "То же"
+      - source: keengamer-walkthrough
+        note: "То же"
+      - source: gtawiki-missions
+        note: "То же"
+      - source: meowdb-missions-ch5
+        note: "То же"
+      - source: playerone-mission-list
+        note: "VC Baby третья, Doggie Bag четвёртая"
+      - source: beebom-missions-list
+        note: "Doggie Bag раньше"
+      - source: powerpyx-savage-glory
+        note: "То же"
+      - source: insidergaming-ch5-missions
+        note: "То же"
+      - source: gamesgg-ch5-missions
+        note: "Порядок может меняться"
+
+  - id: ch5-point-of-no-return
+    statement:
+      ru: "Точка невозврата перед финалом: у двери офиса Эйба в Protective Custody игра спрашивает Proceed или Postpone. Proceed запускает финальные миссии подряд, Postpone возвращает в свободную игру."
+      en: "The point of no return before the finale: at Abe's office door in Protective Custody the game asks Proceed or Postpone. Proceed runs the final missions back to back, Postpone returns you to free roam."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-points-of-no-return
+        note: "Proceed или Postpone"
+      - source: vgc-protective-custody
+        note: "То же"
+      - source: vice-ch5-missions
+        note: "То же"
+      - source: powerpyx-protective-custody
+        note: "То же"
+      - source: gtaboom-protective-custody
+        note: "То же"
+
+  - id: ch5-no-missable-side-jobs
+    statement:
+      ru: "Навсегда пропускаемых побочных заданий в главе 5 источники не называют: закрываются только варианты концовки."
+      en: "Sources name no permanently missable side jobs in Chapter 5: only ending options close."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vice-ch5-missions
+        note: "Пропускаемого нет"
+      - source: gamerant-points-of-no-return
+        note: "То же"
+      - source: keengamer-walkthrough
+        note: "Для главы 5 пропускаемого нет"
+
+  - id: ch5-vice-small-missables
+    statement:
+      ru: "В финале можно потерять наличные в кармане, а Pegassi Toros у входа в Pegassi Residences после переезда не взять."
+      en: "Cash in your pocket can be lost in the finale, and the Pegassi Toros at the Pegassi Residences entrance cannot be taken after the move."
+    status: verified
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vice-ch5-missions
+        note: "Первый источник"
+      - source: gamesgg-ch5-missions
+        note: "Наличные и Toros после переезда"
+
+  - id: ch5-abe-fee-150k
+    statement:
+      ru: "Второй гонорар Эйба $150 000 платится через BuckMe с текущего счёта, без него Protective Custody не открывается."
+      en: "Abe's second fee of $150,000 is paid through BuckMe from checking, and Protective Custody stays locked without it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vice-ch5-missions
+        note: "Сумма"
+      - source: powerpyx-pay-abes-fee
+        note: "Сумма и способ"
+      - source: gtaboom-pay-abes-fee
+        note: "После оплаты звонит Эйб"
+
+  - id: ch5-checking-frozen
+    statement:
+      ru: "В начале главы 5 текущий счёт заморожен."
+      en: "At the start of Chapter 5 the checking account is frozen."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: vgc-starting-from-zero
+        note: "Счета заморожены"
+      - source: beebom-ch4-missables
+        note: "Перевести деньги до главы 5"
+
+  - id: ch5-savage-glory-payout
+    statement:
+      ru: "После Operation Savage Glory Джорджо платит $50 000 через BuckMe."
+      en: "After Operation Savage Glory Giorgio pays $50,000 through BuckMe."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-savage-glory
+        note: "$50000"
+      - source: gtaboom-savage-glory
+        note: "То же"
+      - source: gtawiki-savage-glory
+        note: "То же"
+
+  - id: ch5-unfreeze-after-savage-glory
+    statement:
+      ru: "После Operation Savage Glory текущий счёт размораживается."
+      en: "After Operation Savage Glory the checking account unfreezes."
+    status: unverified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gtaboom-savage-glory
+        note: "Первый источник"
+      - source: allthings-savage-glory
+        note: "Checking Account reactivated"
+
+  - id: ch5-family-savings-no-withdraw
+    statement:
+      ru: "Деньги из Family Savings не снять: там они не тратятся и не теряются."
+      en: "Family Savings money cannot be withdrawn: it is never spent or lost there."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-best-ending
+        note: "Не снимаются"
+      - source: playerone-family-savings
+        note: "То же"
+      - source: keengamer-buckme-guide
+        note: "То же"
+
+  - id: ch5-savings-transfer-method
+    statement:
+      ru: "Наличные сначала кладутся на текущий счёт через банкомат, потом в приложении BuckMe кнопкой Buck Yourself переводятся в Family Savings, и снять их оттуда нельзя."
+      en: "Cash first goes into Checking at an ATM, then the BuckMe app's Buck Yourself button moves it into Family Savings, where it cannot be withdrawn."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: beebom-best-ending
+        note: "Банкомат"
+      - source: keengamer-buckme-guide
+        note: "Buck Yourself в приложении"
+      - source: playerone-family-savings
+        note: "То же"
+      - source: meowdb-buckme
+        note: "Оба шага"
+
+  - id: ch5-postgame-deposits
+    statement:
+      ru: "Вклады после титров на концовку уже не влияют, за цель $2 000 000 после титров приходит разово $200 000."
+      en: "Deposits after the credits no longer affect the ending, and reaching $2,000,000 afterwards pays a one-off $200,000."
+    status: disputed
+    confidence: low
+    spoiler: 3   # вариант называет условие лучшей концовки
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: playerone-family-savings
+        note: "Со слов других сайтов"
+    variants:
+      - statement:
+          ru: "Вклады после титров на концовку влияют: пополнив Family Savings до $2 000 000, финал можно переиграть ради лучшей концовки."
+          en: "Deposits after the credits do count: top up Family Savings to $2,000,000 and replay the finale for the best ending."
+        sources:
+          - source: gtabase-endings
+            note: "Пополнить после титров и переиграть финал"
+
+  - id: ch5-pegassi-residences
+    statement:
+      ru: "После Operation Savage Glory открывается убежище Pegassi Residences, пентхаус Джорджо."
+      en: "Operation Savage Glory unlocks the Pegassi Residences safehouse, Giorgio's penthouse."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-safehouses
+        note: "Убежища по главам"
+      - source: powerpyx-savage-glory
+        note: "То же"
+      - source: gtaboom-savage-glory
+        note: "То же"
+
+  - id: ch5-wanted-cleared
+    statement:
+      ru: "Operation Savage Glory снимает постоянный розыск: уровень падает до нуля, зарегистрированные машины снова доступны."
+      en: "Operation Savage Glory lifts the permanent wanted level: it drops to zero and registered cars are available again."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-ch5-locked-free-roam
+        note: "Розыск снят"
+      - source: gtawiki-savage-glory
+        note: "То же"
+      - source: gtaboom-savage-glory
+        note: "Heat cleared"
+
+  - id: ch5-no-free-roam-before-savage-glory
+    statement:
+      ru: "До Operation Savage Glory свободной игры нет, миссии идут цепочкой."
+      en: "Until Operation Savage Glory there is no free roam, the missions run in a chain."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-ch5-locked-free-roam
+        note: "Первый источник"
+      - source: gamesgg-ch5-missions
+        note: "Savage Glory открывает свободную игру"
+
+  - id: ch5-vc-baby-mattia
+    statement:
+      ru: "В VC Baby, если довезти Маттиа до больницы быстрее четырёх минут, Criminal Profile получает бонус Delivered. Отказ явного штрафа не даёт."
+      en: "In VC Baby, getting Mattia to the hospital in under four minutes gives the Delivered Criminal Profile bonus. Refusing carries no clear penalty."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-choices
+        note: "Бонус Delivered"
+      - source: screenrant-mattia
+        note: "Бонус и отказ без штрафа"
+
+  - id: ch5-starting-from-zero
+    statement:
+      ru: "В Starting From Zero, если ни в кого не стрелять, профиль получает очки Restrained, исход миссии тот же."
+      en: "In Starting From Zero, shooting no one gives Restrained profile points and the same outcome."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-choices
+        note: "Очки Restrained, второго источника нет"
+      - source: techwiser-mattia
+        note: "Restrained, исход тот же"
+
+  - id: ch5-irredeemable-permanent
+    statement:
+      ru: "Уровень профиля Irredeemable уже не исправить."
+      en: "The Irredeemable profile level cannot be undone."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: beebom-best-ending
+        note: "Не исправить"
+      - source: gtabase-endings
+        note: "То же, пути назад нет"
+
+  - id: ch5-patch-no-chapter-5
+    statement:
+      ru: "Заметки патча 930.087.001 не называют ни одной миссии главы 5: в записи от 8 декабря названы Fully Catered, Power Play и The Cartel Heist."
+      en: "The 930.087.001 notes name no Chapter 5 mission: the 8 December entry names Fully Catered, Power Play and The Cartel Heist."
+    status: verified
+    confidence: high
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: rockstar-tu-930-087-001
+        note: "Обе записи"
+      - source: gameinformer-dec-update
+        note: "Пересказ записи от 8 декабря"
+
+  - id: ch5-name
+    statement:
+      ru: "Глава 5 называется Top of the World, Ma."
+      en: "Chapter 5 is called Top of the World, Ma."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Название"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: gtabase-missions
+        note: "То же"
+      - source: fextralife-ch5
+        note: "То же"
+
+  - id: ch5-heroes
+    statement:
+      ru: "Bird in the Hand, Taking Liberties и Protective Custody играются вдвоём."
+      en: "Bird in the Hand, Taking Liberties and Protective Custody are played as both."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Герои"
+      - source: gtabase-missions
+        note: "То же"

@@ -1,0 +1,689 @@
+id: collectibles-items
+title:
+  ru: "Коллекции: карты, сокровища, журналы, фламинго, стили"
+  en: "Collectibles: cards, treasures, magazines, flamingos, styles"
+spoiler: 1
+chapter_min: 1
+group: completion
+order: 30
+
+claims:
+  - id: cards-set-names
+    statement:
+      ru: "Наборов карт 18: Vice City Flamingos, Vice City Narcos, Vice City Manatees, Vice City Club de Futbol, Liberty City Swingers, Liberty City Penetrators, Liberty City Wrath, Los Santos Corkers, Los Santos Panic, Los Santos Pounders, Backyard Wrestling, America's Next Top Hooker, Delights Dancers, Jack of Hearts Dancers, Nine1Nine Dancers, The Legends of Ratface, Right Wing: America's Hero и Ed Comics Universe."
+      en: "The 18 card sets are Vice City Flamingos, Vice City Narcos, Vice City Manatees, Vice City Club de Futbol, Liberty City Swingers, Liberty City Penetrators, Liberty City Wrath, Los Santos Corkers, Los Santos Panic, Los Santos Pounders, Backyard Wrestling, America's Next Top Hooker, Delights Dancers, Jack of Hearts Dancers, Nine1Nine Dancers, The Legends of Ratface, Right Wing: America's Hero and Ed Comics Universe."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-cards
+        note: "Все 18 названий"
+      - source: pushsquare-cards
+        note: "Те же 18"
+
+  - id: cards-set-sizes
+    statement:
+      ru: "В Backyard Wrestling 12 карт, в Delights Dancers 18, в Club de Futbol 30, в Jack of Hearts Dancers, Nine1Nine Dancers и трёх наборах комиксов по 36, в остальных по 24."
+      en: "Backyard Wrestling has 12 cards, Delights Dancers 18, Club de Futbol 30, Jack of Hearts Dancers, Nine1Nine Dancers and the three comic sets 36 each, and the other sets 24 each."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-cards
+        note: "Счёт по наборам"
+      - source: pushsquare-cards
+        note: "Тот же счёт"
+      - source: meowdb-cards
+        note: "Те же размеры, Corkers 24"
+      - source: redbull-card-sets
+        note: "18 наборов, 480 карт, Corkers 24"
+
+  - id: cards-value
+    statement:
+      ru: "Деньги карта даёт только при продаже: обычная стоит около $20, редкие цветные и металлические варианты тысячи."
+      en: "A card is worth money only when sold: a standard one fetches about $20, rare colour and metal variants thousands."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-cards
+        note: "От $20 до $4800"
+      - source: gamerant-cards
+        note: "От $20 до примерно $6000"
+
+  - id: cards-progress-menu
+    statement:
+      ru: "Прогресс по картам виден в Progress > Collections > Collectible Cards."
+      en: "Card progress is shown under Progress > Collections > Collectible Cards."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-cards
+        note: "Через раздел Progress"
+      - source: pushsquare-cards
+        note: "Тот же путь"
+      - source: screenrant-deck-trophy
+        note: "Тот же путь"
+
+  - id: cards-collection-box
+    statement:
+      ru: "Непроданные карты лежат в коллекционной коробке в убежище."
+      en: "Unsold cards are kept in a collection box at the safehouse."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-cards
+        note: "Деревянная коробка в квартире"
+      - source: keengamer-cards
+        note: "Проданная карта уходит из коробки"
+
+  - id: cards-focus-hint
+    statement:
+      ru: "Режим Focus подсвечивает карты рядом, а у карты в зоне досягаемости появляется жёлтый значок."
+      en: "Focus mode highlights nearby cards, and a yellow card icon shows when one is within reach."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-cards
+        note: "Первый источник"
+      - source: xboxplay-cards
+        note: "Focus подсвечивает, жёлтый значок"
+
+  - id: cards-random-containers
+    statement:
+      ru: "Жёлтые контейнеры на карте мира дают случайные карты, обычные карты лежат на постоянных местах."
+      en: "Yellow containers around the map give random cards, while standard cards sit at fixed spots."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-cards
+        note: "Первый источник"
+      - source: redbull-card-sets
+        note: "Жёлтые ящики дают случайные карты"
+
+  - id: cards-delights-choice
+    statement:
+      ru: "Одна карта Delights Dancers появляется в главе 3, только если в миссии главы 2 Afternoon Delight помочь Фрэнки и танцовщицам."
+      en: "One Delights Dancers card appears in Chapter 3 only if you help Frankie and the dancers in the Chapter 2 mission Afternoon Delight."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamerant-delights-cards
+        note: "Выбор в Afternoon Delight"
+      - source: screenrant-deck-trophy
+        note: "Глава 3, если помочь"
+
+  - id: kenton-set-names
+    statement:
+      ru: "Наборов Кентона семь, в них 41 сокровище: Nuestra Señora de la Noche (7), Ética Laxa (5), Urca de Cinco Torres (6), Lujuriosa (6), Urca de Santa Sierra (6), Belpoint Strait (5) и Bobcat Dive Site (6)."
+      en: "Kenton has seven sets with 41 treasures: Nuestra Señora de la Noche (7), Ética Laxa (5), Urca de Cinco Torres (6), Lujuriosa (6), Urca de Santa Sierra (6), Belpoint Strait (5) and Bobcat Dive Site (6)."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-kenton
+        note: "Семь названий и счёт"
+      - source: powerpyx-kenton
+        note: "Семь наборов, крушение из Island Dreams не в счёт"
+      - source: playerone-underwater
+        note: "Семь наборов, Ocio не набор"
+      - source: gamerant-bobcat
+        note: "Bobcat: шесть сокровищ"
+
+  - id: kenton-opens
+    statement:
+      ru: "Поиск сокровищ открывается после миссии главы 1 Island Dreams у лавки Кентона в Key Lento, места погружений отмечены на карте фиолетовыми сундуками."
+      en: "Treasure diving opens after the Chapter 1 mission Island Dreams at Kenton's shop in Key Lento, and the dive sites show on the map as purple chests."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kenton
+        note: "После Island Dreams"
+      - source: powerpyx-kenton
+        note: "Фиолетовые сундуки после Island Dreams"
+      - source: thegamer-trophy-guide
+        note: "Фиолетовые метки"
+
+  - id: kenton-last-sites
+    statement:
+      ru: "Последние два места, Belpoint Strait и Bobcat Dive Site, открываются в главе 3 после миссии Кентона Maritime Dispute."
+      en: "The last two sites, Belpoint Strait and Bobcat Dive Site, open in Chapter 3 after Kenton's mission Maritime Dispute."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-kenton
+        note: "Последние два после Maritime Dispute"
+      - source: gamerant-bobcat
+        note: "Bobcat после Maritime Disputes"
+    variants:
+      - statement:
+          ru: "Belpoint Strait и Bobcat Dive Site открываются после сюжетной миссии главы 3 Meet the Heders, а сдать находки Кентону можно после Maritime Disputes."
+          en: "Belpoint Strait and Bobcat Dive Site open after the Chapter 3 story mission Meet the Heders, and the finds can be handed to Kenton after Maritime Disputes."
+        sources:
+          - source: gtaboom-belpoint
+            note: "Belpoint после Meet the Heders"
+          - source: gtaboom-bobcat
+            note: "Bobcat после Meet the Heders"
+
+  - id: kenton-gear
+    statement:
+      ru: "Для погружений нужны акваланг, металлоискатель и лодка: на лодке Кентона акваланг есть."
+      en: "The dives need scuba gear, the metal detector and a boat, and Kenton's boat carries scuba gear."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kenton
+        note: "Акваланг, детектор, лодка"
+      - source: powerpyx-kenton
+        note: "Лодка с аквалангом, детектор"
+      - source: gamerant-bobcat
+        note: "Акваланг на лодке Кентона"
+
+  - id: kenton-detector
+    statement:
+      ru: "Под водой металлоискатель меняет свет с красного на зелёный и пищит чаще по мере приближения к сокровищу."
+      en: "Underwater the metal detector light turns from red to green and beeps faster as you get closer to a treasure."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kenton
+        note: "С красного на зелёный"
+      - source: gamerant-bobcat
+        note: "Зелёный сигнал и писк"
+
+  - id: kenton-payout
+    statement:
+      ru: "Кентон покупает каждое сокровище отдельно, а за полный набор доплачивает."
+      en: "Kenton buys each treasure separately and pays extra for a complete set."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kenton
+        note: "Доплата за набор"
+      - source: pushsquare-underwater
+        note: "Больше за набор"
+      - source: gamerant-bobcat
+        note: "Сдать за деньги"
+
+  - id: kenton-200-each
+    statement:
+      ru: "За одно сокровище Кентон платит около $200."
+      en: "Kenton pays about $200 per treasure."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kenton
+        note: "Первый источник"
+      - source: beebom-money-spots
+        note: "$200 за монету"
+      - source: redbull-money-fast
+        note: "Около $200"
+
+  - id: kenton-trophy
+    statement:
+      ru: "Трофей This Was No Boat Accident (бронза) дают за последнюю миссию Кентона."
+      en: "This Was No Boat Accident (bronze) is for Kenton's final mission."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kenton
+        note: "Последняя миссия, бронза"
+      - source: thegamer-trophy-guide
+        note: "Последняя миссия Кентона"
+
+  - id: kenton-not-missable
+    statement:
+      ru: "Цепочку Кентона не упустить: после главы 1 он пропадает, но в конце главы 2 или в главе 3 звонит снова, и всё можно закончить после финала."
+      en: "Kenton's questline cannot be missed: he leaves after Chapter 1, calls again in late Chapter 2 or Chapter 3, and everything can be finished after the finale."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kenton
+        note: "Ничего не пропускается"
+      - source: powerpyx-kenton
+        note: "Не пропускается, есть свободная игра"
+
+  - id: kenton-progress
+    statement:
+      ru: "Прогресс по сокровищам виден в Progress > Collections > Kenton's Treasures и в карточке контакта Kenton Rees."
+      en: "Treasure progress is shown under Progress > Collections > Kenton's Treasures and on the Kenton Rees contact page."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-kenton
+        note: "Оба пути"
+      - source: thegamer-trophy-guide
+        note: "Kenton's Treasures"
+      - source: powerpyx-kenton
+        note: "Shipwrecks Cleared у Кентона"
+
+  - id: underwater-kenton-overlap
+    statement:
+      ru: "Шесть мест Кентона засчитываются как подводные находки, Belpoint Strait и Bobcat Dive Site нет. Для находки хватает доплыть до места, для набора нужны все сокровища."
+      en: "Six Kenton sites count as underwater discoveries, Belpoint Strait and Bobcat Dive Site do not. A discovery needs only a visit, a set needs every treasure."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: pushsquare-underwater
+        note: "Шесть в счёт"
+      - source: keengamer-kenton
+        note: "Bobcat не в счёт"
+      - source: powerpyx-kenton
+        note: "Хватает посетить"
+
+  - id: underwater-beyond-kenton
+    statement:
+      ru: "Кроме мест Кентона, в 33 находки входят пять станций BURG, туши животных, скульптуры и другие точки на дне."
+      en: "Besides Kenton's sites, the 33 discoveries include five BURG stations, animal carcasses, sculptures and other seabed spots."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-underwater
+        note: "Только этот источник считает станции"
+      - source: pushsquare-underwater
+        note: "BURG 1-5, туши, две скульптуры"
+
+  - id: underwater-progress
+    statement:
+      ru: "Подводные находки считаются в Progress > Collections > Exploration, на карте их можно отфильтровать."
+      en: "Underwater discoveries are counted under Progress > Collections > Exploration and can be filtered on the map."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-underwater
+        note: "Меню и фильтр карты"
+      - source: pushsquare-underwater
+        note: "Collections > Exploration"
+
+  - id: underwater-no-own-reward
+    statement:
+      ru: "Отдельной награды за все 33 находки источники не называют: деньги приносят только сокровища, дублоны и осколки метеорита, которые покупает Кентон."
+      en: "Sources name no reward for all 33 discoveries: money comes only from the treasures, doubloons and meteorite fragments Kenton buys."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-underwater
+        note: "Дублоны Кентону"
+      - source: gamerant-burg
+        note: "Метеориты Кентону"
+      - source: pushsquare-underwater
+        note: "Награды за все 33 нет"
+      - source: meowdb-collectibles
+        note: "Только трофеи"
+
+  - id: magazines-two-lists
+    statement:
+      ru: "Строка 100% на 30 журналов и книг считает два списка: 27 журналов, книг и комиксов и отдельный список Book Swaps."
+      en: "The 100% row of 30 magazines and books counts two lists: 27 magazines, books and comics, and a separate Book Swaps list."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-magazines
+        note: "27 плюс Book Swaps, всего 30"
+      - source: pushsquare-magazines
+        note: "27, Book Swaps отдельно"
+
+  - id: magazines-read-once
+    statement:
+      ru: "Каждое издание достаточно прочитать один раз, и у большинства есть копии в других местах."
+      en: "Each title needs to be read only once, and most have copies elsewhere."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-magazines
+        note: "Читать один раз, копии есть"
+      - source: screenrant-ch1-missables
+        note: "Могут быть копии"
+      - source: screenrant-ch3-missables
+        note: "Есть в других местах"
+
+  - id: magazines-lost-locations
+    statement:
+      ru: "Копии части изданий пропадают вместе с местами сюжета: дом Джейсона в конце главы 1, мотель Starlet в конце главы 2, квартира главы 3 после ограбления картеля. На 100% это не влияет."
+      en: "Copies of some titles go with story locations: Jason's house at the end of Chapter 1, the Starlet Motel at the end of Chapter 2 and the Chapter 3 apartment after the cartel heist. This does not affect 100%."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch1-missables
+        note: "Дом Джейсона"
+      - source: screenrant-ch2
+        note: "Два издания в мотеле"
+      - source: gamerant-ch3-before
+        note: "Квартира в Bayside, 100% не страдает"
+      - source: gtaboom-jason-house
+        note: "Дом сгорает в Home Sweet Home"
+      - source: pushsquare-magazines
+        note: "Прочитать до конца глав 1, 2 и 3"
+
+  - id: magazines-progress
+    statement:
+      ru: "Прогресс по журналам виден в Progress > Collections > Exploration > Magazines, Books & Comics, но какие уже прочитаны, игра не показывает."
+      en: "Magazine progress is under Progress > Collections > Exploration > Magazines, Books & Comics, but the game does not show which ones are read."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-magazines
+        note: "Путь и нет списка прочитанного"
+      - source: pushsquare-magazines
+        note: "Collections > Exploration"
+
+  - id: magazines-lore
+    statement:
+      ru: "Чтение даёт в основном историю мира, а журнал Off the Hook в лодочном сарае Джейсона отмечает на карте места рыбалки."
+      en: "Reading gives mostly lore, while the Off the Hook magazine in Jason's boathouse marks fishing spots on the map."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-magazines
+        note: "Первый источник"
+      - source: redbull-fishing
+        note: "Off the Hook отмечает места"
+
+  - id: flamingo-beak
+    statement:
+      ru: "Фламинго с кокаином отличается чёрно-белым клювом."
+      en: "A cocaine flamingo has a black-and-white beak."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-flamingos
+        note: "Чёрно-белый клюв"
+      - source: pushsquare-flamingos
+        note: "Белый клюв"
+
+  - id: flamingo-decoys
+    statement:
+      ru: "Фламинго с чёрно-жёлтым клювом не считаются и не разбиваются."
+      en: "Flamingos with a black-and-yellow beak do not count and cannot be broken."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-flamingos
+        note: "Первый источник"
+      - source: gtawiki-flamingos
+        note: "Жёлто-чёрные не разбиваются"
+      - source: redbull-100-checklist
+        note: "В счёт только чёрно-белые"
+
+  - id: flamingo-break
+    statement:
+      ru: "Фламинго засчитан, когда разбит выстрелом. Пакет кокаина внутри можно продать, но для счёта это не нужно."
+      en: "A flamingo counts once it is shot and broken. The cocaine package inside can be sold, but that is not needed for the count."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-flamingos
+        note: "Выстрел, продажа не нужна"
+      - source: pushsquare-flamingos
+        note: "Выстрел или бита, кокаин продаётся"
+
+  - id: flamingo-progress
+    statement:
+      ru: "Счёт фламинго виден в Progress > Collections > Exploration > Cocaine Flamingos, строка появляется после первого найденного."
+      en: "The flamingo count is under Progress > Collections > Exploration > Cocaine Flamingos, and the entry appears after the first find."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-flamingos
+        note: "Путь, после первого"
+      - source: pushsquare-flamingos
+        note: "Collections > Exploration"
+
+  - id: flamingo-no-map
+    statement:
+      ru: "Найденные фламинго на карте не отмечаются, а списка мест в меню нет."
+      en: "Found flamingos are not marked on the map, and the menu has no list of spots."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-flamingos
+        note: "Только этот источник"
+
+  - id: styles-watches
+    statement:
+      ru: "Кроме 45 журнальных стилей, в 79 стилей входят 34 дорогих часов."
+      en: "Besides the 45 magazine styles, the 79 styles include 34 luxury watches."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-styles
+        note: "13, 15, 17 и 34"
+      - source: keengamer-watches
+        note: "34 часов"
+      - source: beebom-watches
+        note: "34 часов"
+
+  - id: styles-scan
+    statement:
+      ru: "Журнал со стилем не подбирают, а сканируют в WAiNK: зажать вверх на крестовине, навести, R1. Хватает одного скана."
+      en: "A style magazine is not picked up but scanned with WAiNK: hold D-pad up, aim, press R1. One scan is enough."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-styles
+        note: "Скан WAiNK"
+      - source: keengamer-tattoo-magazines
+        note: "Вверх и R1"
+      - source: gamerant-lucia-styles
+        note: "Скан WAiNK"
+
+  - id: styles-apply
+    statement:
+      ru: "Скан только открывает стиль: причёску и макияж выбирают в парикмахерской, татуировку в тату-салоне."
+      en: "A scan only unlocks a style: hair and makeup are applied at a salon, tattoos at a tattoo parlour."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-styles
+        note: "Салоны и тату-студии"
+      - source: gamerant-lucia-styles
+        note: "В салоне"
+      - source: keengamer-tattoo-magazines
+        note: "Раздел Awards в салоне"
+
+  - id: watches-where
+    statement:
+      ru: "Часы находят в мире, чаще всего в укрытиях банд, носят через гардероб убежища, раздел Accessories."
+      en: "Watches are found in the world, most often in gang hideouts, and are worn from the safehouse wardrobe under Accessories."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-styles
+        note: "Укрытия банд, Accessories"
+      - source: keengamer-watches
+        note: "Укрытия, гардероб"
+      - source: beebom-watches
+        note: "Постоянные и случайные места"
+
+  - id: watches-not-sellable
+    statement:
+      ru: "Часы не продаются, кроме двух, которые для Ясмани крадут по заданию."
+      en: "Watches cannot be sold, except the two that Yasmani's jobs ask you to steal."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-watches
+        note: "Первый источник"
+      - source: beebom-sell-watches
+        note: "Нигде, кроме заказа Ясмани"
+
+  - id: watches-missable
+    statement:
+      ru: "Часть часов можно упустить: одни зависят от выбора в разговоре или предложения Галифакса в главе 3, другие от времени суток и случайных встреч. На 100% это не влияет."
+      en: "Some watches can be missed: some depend on a dialogue choice or Halifax's offer in Chapter 3, others on time of day and random encounters. This does not affect 100%."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: screenrant-ch3-missables
+        note: "Часы за предложение Галифакса"
+      - source: keengamer-watches
+        note: "Выбор в разговоре, время суток"
+      - source: beebom-watches
+        note: "Случайные и по времени"
+
+  - id: styles-progress
+    statement:
+      ru: "Прогресс по стилям виден в Progress > Collections > Exploration > Discovered Styles, со счётчиком на каждую категорию."
+      en: "Style progress is under Progress > Collections > Exploration > Discovered Styles, with a counter per category."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: powerpyx-styles
+        note: "Счётчик по категориям"
+      - source: keengamer-tattoo-magazines
+        note: "Счётчик тату"

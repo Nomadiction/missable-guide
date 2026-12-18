@@ -1,0 +1,412 @@
+id: story-chapter-2
+title:
+  ru: "Глава 2: сюжетные миссии"
+  en: "Chapter 2: story missions"
+spoiler: 2
+chapter_min: 2
+group: story
+order: 40
+chapter: chapter-2
+
+claims:
+  - id: sc2-name
+    statement:
+      ru: "Глава 2 называется Paradise Lost."
+      en: "Chapter 2 is called Paradise Lost."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Название"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: gtabase-missions
+        note: "То же"
+      - source: fextralife-ch2
+        note: "То же"
+
+  - id: sc2-mission-list
+    statement:
+      ru: "В списке сюжета главы 2 11 миссий: What's in the Bag?, Ambulance Chaser, Just Moved In, Girls' Trip, Moses, Daily Driver, Slam Dunk, Breakfast Run, Coffee Break, Afternoon Delight, Checking Out."
+      en: "The Chapter 2 story list has 11 missions: What's in the Bag?, Ambulance Chaser, Just Moved In, Girls' Trip, Moses, Daily Driver, Slam Dunk, Breakfast Run, Coffee Break, Afternoon Delight, Checking Out."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Список"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: gamesradar-mission-list
+        note: "То же плюс две необязательные с пометкой"
+
+  - id: sc2-heroes
+    statement:
+      ru: "За Люсию играются Ambulance Chaser, Girls' Trip, Moses, Daily Driver и Slam Dunk, вдвоём Breakfast Run, Coffee Break и Afternoon Delight. После Coffee Break героев можно переключать свободно."
+      en: "Ambulance Chaser, Girls' Trip, Moses, Daily Driver and Slam Dunk are played as Lucia, Breakfast Run, Coffee Break and Afternoon Delight as both. After Coffee Break you can switch freely."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: keengamer-walkthrough
+        note: "Герои"
+      - source: gtabase-missions
+        note: "То же"
+
+  - id: sc2-billy-optional
+    statement:
+      ru: "Thrillbillies и Twist Wrist, Smash, Grab это необязательные миссии Билли, в список сюжета они не входят."
+      en: "Thrillbillies and Twist Wrist, Smash, Grab are Billy's optional missions, not part of the story list."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-mission-list
+        note: "Optional"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: keengamer-walkthrough
+        note: "То же"
+
+  - id: sc2-journal-steps
+    statement:
+      ru: "Play Nurse, Overnight Charges, New Look, How Do I Look?, Got Pills?, Behind on Payments и Prepare for Vice City не входят в Story Recap главы 2, хотя часть из них показывается в списке сюжета."
+      en: "Play Nurse, Overnight Charges, New Look, How Do I Look?, Got Pills?, Behind on Payments and Prepare for Vice City are not in the Chapter 2 Story Recap, though some of them show in the story list."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: keengamer-walkthrough
+        note: "Нет в списке"
+      - source: gamerant-mission-list
+        note: "То же"
+      - source: allthings-ch2-list
+        note: "Нет среди 13 плиток Story Recap"
+
+  - id: ch2-whats-in-the-bag
+    statement:
+      ru: "What's in the Bag? играется за Люсию в мотеле: в сумке из Visitor Center статуэтка с запиской под ней и жёсткий диск, который не к чему подключить."
+      en: "What's in the Bag? is played as Lucia in the motel: the Visitor Center bag holds a statuette with a note under it and a hard drive they have nothing to plug into."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-whats-in-the-bag
+        note: "Статуэтка, записка, диск"
+      - source: powerpyx-whats-in-the-bag
+        note: "То же, за Люсию"
+
+  - id: ch2-ambulance-chaser
+    statement:
+      ru: "В Ambulance Chaser наркоманы угоняют скорую из сарая у мотеля, Люсия гонится за ней на квадроцикле, а потом сжигает её канистрой или подрывает выстрелом."
+      en: "In Ambulance Chaser addicts drive the ambulance off from a barn near the motel, Lucia chases it on a quad bike, then burns it with a gas can or blows it up with a shot."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-ambulance-chaser
+        note: "Сарай, квадроцикл, взорвать"
+      - source: powerpyx-ambulance-chaser
+        note: "Сарай, ATV, бензин"
+
+  - id: ch2-just-moved-in-groceries
+    statement:
+      ru: "В Just Moved In Люсия собирает восемь товаров в магазине напротив мотеля, и за полный набор отношения с Джейсоном растут."
+      en: "In Just Moved In Lucia gathers eight items at the store across from the motel, and getting all of them raises her relationship with Jason."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-just-moved-in
+        note: "Восемь товаров, прибавка"
+      - source: powerpyx-just-moved-in
+        note: "Восемь товаров, отношения"
+
+  - id: ch2-girls-trip-dunk
+    statement:
+      ru: "В Girls' Trip таблетки Вики оказываются пустышкой, и Люсия ищет Данка по цепочке: трейлер, лодочная верфь, автомойка, где нападают Kolts и начинается погоня."
+      en: "In Girls' Trip Vicki's pills turn out to be fakes, and Lucia tracks Dunk from his trailer to the boatyard to the car wash, where the Kolts attack and a chase starts."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-girls-trip
+        note: "Цепочка поиска"
+      - source: powerpyx-girls-trip
+        note: "Подделка, Kolts"
+
+  - id: ch2-daily-driver
+    statement:
+      ru: "Daily Driver Мозес присылает сообщением: угнать '82 Canis Crawler со свалки с охраной, скрытно или с боем."
+      en: "Moses texts Daily Driver: steal an '82 Canis Crawler from a guarded scrapyard, by stealth or by force."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-daily-driver
+        note: "Мозес, Crawler, скрытно или бой"
+      - source: powerpyx-daily-driver
+        note: "Сообщение с фото, Crawler"
+
+  - id: ch2-slam-dunk-docks
+    statement:
+      ru: "В Slam Dunk время само переходит на день, пока ждёшь у мусорных баков, а с доков Kolts надо уезжать задним ходом: вперёд почти верная смерть."
+      en: "In Slam Dunk time skips to afternoon on its own while you wait by the dumpsters, and at the Kolts docks you must reverse out, since driving forward is almost certain death."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-slam-dunk
+        note: "Пропуск времени, задний ход"
+      - source: powerpyx-slam-dunk
+        note: "Ждать дня, задний ход"
+
+  - id: ch2-slam-dunk-fence
+    statement:
+      ru: "После Slam Dunk Данк становится скупщиком, а доктора Билла в этой миссии убивают Kolts."
+      en: "After Slam Dunk, Dunk becomes a fence, and Doctor Bill is killed by the Kolts in that mission."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: powerpyx-slam-dunk
+        note: "Данк скупщик"
+      - source: gtawiki-slam-dunk
+        note: "Данк скупщик, Билла убивают"
+
+  - id: ch2-breakfast-run-start-timer
+    statement:
+      ru: "Breakfast Run открывается звонком Джейсона после Slam Dunk примерно через половину игровых суток; в ограблениях миссии на кассу и посетителей даётся по 60 секунд."
+      en: "Breakfast Run opens with Jason's call about half an in-game day after Slam Dunk; the robberies in it give 60 seconds for the till and the customers."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-breakfast-run
+        note: "Звонок, полдня, таймер"
+      - source: powerpyx-breakfast-run
+        note: "Полдня, минута"
+      - source: gtawiki-breakfast-run
+        note: "60 секунд"
+
+  - id: ch2-coffee-break-jobs
+    statement:
+      ru: "В Coffee Break надо купить Люсии кофе из автомата на кухне мотеля, после чего открываются четыре задания в любом порядке: Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling и Impounded Vehicle."
+      en: "In Coffee Break you buy Lucia a coffee from the motel kitchen machine, which opens four jobs in any order: Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling and Impounded Vehicle."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-coffee-break
+        note: "Кофе, четыре задания"
+      - source: powerpyx-coffee-break
+        note: "Кофе за $2, те же четыре"
+
+  - id: ch2-afternoon-delight-entry-safe
+    statement:
+      ru: "Afternoon Delight начинается звонком Вики после Coffee Break: в Delights вечер для женщин, так что Люсия входит через дверь, а Джейсон через забор сзади; код сейфа 2008."
+      en: "Afternoon Delight starts with Vicki's call after Coffee Break: it is ladies' night at Delights, so Lucia uses the front door and Jason gets in over the back fence; the safe code is 2008."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-afternoon-delight
+        note: "Звонок, вход, 2008"
+      - source: powerpyx-afternoon-delight
+        note: "То же, 2008"
+      - source: gtawiki-afternoon-delight
+        note: "После Coffee Break, 2-0-0-8"
+
+  - id: ch2-afternoon-delight-dance
+    statement:
+      ru: "Если Джейсон соглашается выступить на сцене, Люсию ловят у сейфа и ему приходится её выручать; если отказывается, он стреляет в потолок и налёт начинается сразу. Плата в обоих случаях одна."
+      en: "If Jason agrees to dance, Lucia is caught at the safe and he has to rescue her; if he refuses, he fires into the ceiling and the robbery starts at once. The payout is the same either way."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-afternoon-delight
+        note: "Два пути, плата одна"
+      - source: powerpyx-afternoon-delight
+        note: "Спасение после танца"
+      - source: gtawiki-afternoon-delight
+        note: "Переодеться после танца"
+
+  - id: ch2-checking-out-chase
+    statement:
+      ru: "В Checking Out Люсия догоняет машину Джейсона на мотоцикле и по подсказке прыгает на неё; если слишком отстать, миссия проваливается."
+      en: "In Checking Out Lucia chases Jason's car on a motorcycle and jumps onto it on the prompt; falling too far behind fails the mission."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-11
+    sources:
+      - source: vgc-checking-out
+        note: "Прыжок, провал при отставании"
+      - source: powerpyx-checking-out
+        note: "Держаться рядом, прыжок"
+
+  - id: ch2-moses-mission
+    statement:
+      ru: "В миссии Moses Люсия учится сканировать машины в WAiNK, вскрывает Montagne XL отмычкой Slim Jim и регистрирует новую машину у Мозеса."
+      en: "In the Moses mission Lucia learns to scan cars with WAiNK, opens a Montagne XL with the Slim Jim and registers her new car with Moses."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: vgc-moses-mission
+        note: "Скан, Slim Jim, Montagne XL, регистрация у Мозеса"
+      - source: gtawiki-moses-mission
+        note: "Цели по порядку"
+
+  - id: ch2-impounded-vehicle
+    statement:
+      ru: "Задание Impounded Vehicle ведёт на штрафстоянку Port Gellhorn: полицейские замечают героя на въезде и дают две звезды розыска."
+      en: "The Impounded Vehicle job sends you to the Port Gellhorn impound lot: officers spot you on the way in and give two wanted stars."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: keengamer-impound
+        note: "Стоянка Port Gellhorn, две звезды"
+      - source: gamesgg-impounded-vehicle
+        note: "Стоянка у участка, две звезды"
+
+  - id: ch2-thrillbillies-race
+    statement:
+      ru: "В Thrillbillies обоим героям покупают гоночную одежду у лотка Mud Club и берут мотоцикл напрокат за $250; выигрывать гонку не обязательно."
+      en: "In Thrillbillies you buy race clothes for both heroes at the Mud Club stall and rent a bike for $250; you do not have to win the race."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: pushsquare-thrillbillies
+        note: "Одежда обоим, прокат $250, не прийти последним"
+      - source: gtaboom-thrillbillies
+        note: "Одежда у лотка, Sanchez за $250"
+      - source: gamesgg-thrillbillies
+        note: "Побеждать не нужно"
+
+  - id: ch2-twist-wrist-van
+    statement:
+      ru: "В Twist Wrist, Smash, Grab Джейсон с людьми Билли на мотоциклах догоняет инкассаторский фургон, подрывает его задние двери и уходит от полиции."
+      en: "In Twist Wrist, Smash, Grab Jason rides dirt bikes with Billy's crew, chases an armoured van, blows its rear doors and escapes the police."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: vgc-twist-wrist
+        note: "Фургон, заряд на задние двери, погоня"
+      - source: gtaboom-twist-wrist
+        note: "Бомба на задние двери, Джейсон"
+
+  - id: ch2-breakfast-run-stores
+    statement:
+      ru: "Ограбления в Breakfast Run начинаются с Hank's Waffles в Port Gellhorn, дальше винный и комиссионный магазины, и в одном из магазинов продавец стреляет в ответ."
+      en: "The Breakfast Run robberies start at Hank's Waffles in Port Gellhorn, then a liquor store and a thrift store, and in one shop the clerk shoots back."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: vgc-breakfast-run
+        note: "Hank's Waffles, винный, комиссионка, продавец стреляет"
+      - source: gtawiki-breakfast-run
+        note: "Hank's Waffles, Uncle Jack's Liquor, комиссионка в Hamlet"
+
+  - id: ch2-checking-out-ambush
+    statement:
+      ru: "Checking Out начинается с нападения вооружённых людей на мотель, и Джейсон с боем пробивается к Люсии в кафетерий."
+      en: "Checking Out opens with armed men attacking the motel, and Jason fights his way to Lucia in the cafeteria."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: vgc-checking-out
+        note: "Бой на парковке, Люсия держит кафе"
+      - source: gtawiki-checking-out
+        note: "Джейсон пробивается к Люсии в кафетерий"
+
+  - id: ch2-checking-out-attackers
+    statement:
+      ru: "На мотель в Checking Out нападают те же люди, что гонятся за парой ещё с главы 1."
+      en: "The attackers in Checking Out are the same men who have been after the couple since Chapter 1."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-13
+    sources:
+      - source: vgc-checking-out
+        note: "Те же, что с Tourist Trap"
+      - source: gtawiki-checking-out
+        note: "Люди в масках из больницы"

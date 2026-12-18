@@ -1,0 +1,31 @@
+- id: tip-off-the-hook-early
+  topic: radio-fishing-hunting
+  priority: 2
+  advice:
+    ru: "Прочитайте журнал Off the Hook в мастерской Джейсона до конца главы 1: он отмечает места рыбалки, а потом мастерская может закрыться."
+    en: "Read Off the Hook in Jason's workshop before Chapter 1 ends: it marks fishing spots, and the workshop may close later."
+  based_on: [fishing-off-the-hook-timing]
+
+- id: tip-candy-cane-early
+  topic: radio-fishing-hunting
+  priority: 3
+  advice:
+    ru: "Заберите бесплатную приманку Candy Cane у Ambrosia заранее: без неё не поймать Candy Fish, а она нужна для Pro Angler."
+    en: "Pick up the free Candy Cane Lure near Ambrosia early: the Candy Fish, needed for Pro Angler, bites only on it."
+  based_on: [fishing-candy-cane, fishing-survival-challenges]
+
+- id: tip-hunt-right-rifle
+  topic: radio-fishing-hunting
+  priority: 1
+  advice:
+    ru: "На охоте берите винтовку по размеру зверя и стреляйте в красные точки в Focus: испорченную тушу Брет не купит."
+    en: "Hunt with the rifle that matches the animal and aim at the red spots in Focus: Bret will not buy a ruined carcass."
+  based_on: [hunting-carcass-condition, hunting-weapons]
+
+- id: tip-headphones
+  topic: radio-fishing-hunting
+  priority: 2
+  advice:
+    ru: "Пешком радио не слышно, пока не купите наушники в магазине электроники, причём пара нужна каждому герою."
+    en: "On foot you hear nothing until you buy headphones in an electronics shop, and each character needs a pair."
+  based_on: [radio-headphones]

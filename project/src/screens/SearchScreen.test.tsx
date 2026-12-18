@@ -1,0 +1,92 @@
+import { screen, waitFor, within } from '@testing-library/react';
+import { beforeEach, describe, expect, it } from 'vitest';
+
+import { MISSIONS_KEY } from '../libs/progress/constants/progressKey';
+import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
+import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
+import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
+import { createMemoryStorage } from '../test/memoryStorage';
+import { renderAppAt } from '../test/renderAppAt';
+
+describe('search', () => {
+  let server: FakeBundleServer;
+  beforeEach(() => {
+    server = installFakeBundleServer();
+  });
+
+  it('moves the mark of a renamed mission before it says the mission is done', async () => {
+    server.manifest = { ...server.manifest, replacements: [{ kind: 'missions', old: 'kirk-job', new: 'side-job' }] };
+    const storage = createMemoryStorage({
+      [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO),
+      [MISSIONS_KEY]: JSON.stringify(['kirk-job']),
+    });
+    renderAppAt('/search?q=кирк', CHAPTER_TWO, storage);
+    const missions = await screen.findByRole('list', { name: 'Миссии' });
+    await waitFor(() => expect(within(missions).getByRole('link', { name: /Пройдена/ })).toBeInTheDocument());
+    await waitFor(() => expect(storage.values.get(MISSIONS_KEY)).toBe('["side-job"]'));
+  });
+
+  it('finds topics and facts as the player types and keeps the query in the address', async () => {
+    const { router, user } = renderAppAt('/search');
+    expect(await screen.findByText('Введите хотя бы две буквы.')).toBeInTheDocument();
+    await user.type(screen.getByLabelText('Что найти'), 'деньг');
+    expect(router.state.location.search).toBe('?q=%D0%B4%D0%B5%D0%BD%D1%8C%D0%B3');
+    expect(await screen.findByRole('link', { name: /Деньги во второй главе/ })).toBeInTheDocument();
+    // The count is read out, and a topic of a later chapter is neither counted nor shown.
+    expect(screen.getByRole('status')).toHaveTextContent(/^Нашлось: \d+ результат/);
+    expect(screen.queryByText(/Деньги третьей главы/)).not.toBeInTheDocument();
+  });
+
+  it('says plainly when nothing matches and never shows what spoilers hide', async () => {
+    renderAppAt('/search?q=поворот');
+    expect(await screen.findByText('По запросу "поворот" ничего нет.')).toHaveAttribute('role', 'status');
+  });
+
+  it('groups found missions under their own heading, each row leading to the mission', async () => {
+    renderAppAt('/search?q=кирк');
+    const missions = await screen.findByRole('list', { name: 'Миссии' });
+    expect(within(missions).getByRole('link', { name: /Подработка у Кирка/ })).toHaveAttribute(
+      'href',
+      '/mission/side-job',
+    );
+    expect(screen.queryByText(/Последний бой/)).not.toBeInTheDocument();
+  });
+
+  it('leads a found collection to the progress screen', async () => {
+    renderAppAt('/search?q=фламинго');
+    const collections = await screen.findByRole('list', { name: 'Коллекции' });
+    expect(within(collections).getByRole('link', { name: 'Фламинго' })).toHaveAttribute('href', '/progress');
+  });
+
+  it('lists found places under their own heading', async () => {
+    renderAppAt('/search?q=harbor');
+    const places = await screen.findByRole('list', { name: 'Места' });
+    expect(within(places).getByRole('link', { name: /Harbor/ })).toBeInTheDocument();
+  });
+
+  it('shows a found point as its card', async () => {
+    renderAppAt('/search?q=дока');
+    const points = await screen.findByRole('list', { name: 'Точки' });
+    expect(within(points).getByText('Машина у дока')).toBeInTheDocument();
+  });
+
+  it('lists found vehicles, each leading to its screen', async () => {
+    renderAppAt('/search?q=runner');
+    const vehicles = await screen.findByRole('list', { name: 'Машины' });
+    expect(within(vehicles).getByRole('link', { name: /Declasse Runner/ })).toHaveAttribute(
+      'href',
+      '/vehicle/dock-runner',
+    );
+  });
+
+  it('lists found tips under their own heading', async () => {
+    renderAppAt('/search?q=совет номер');
+    const tips = await screen.findByRole('list', { name: 'Советы' });
+    expect(within(tips).getAllByRole('listitem')).toHaveLength(7);
+  });
+
+  it('shows a matching fact as the same card as everywhere else', async () => {
+    renderAppAt('/search?q=квартир');
+    expect(await screen.findByRole('article')).toHaveTextContent('Квартиру лучше купить до третьей главы.');
+  });
+});
