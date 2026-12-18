@@ -511,3 +511,88 @@ claims:
         sources:
           - source: gmtreks-missables
             note: "Пять миссий, которые можно пропустить навсегда"
+
+  - id: ch1-day-release-lucia-sunglasses
+    statement:
+      ru: "В миссии Day Release Люсия получает солнцезащитные очки, если поговорить с парой у перил на средней палубе яхты, у лестницы вниз. Повтора миссий нет, так что шанс один."
+      en: "In Day Release Lucia gets a pair of sunglasses by talking to the couple at the railing on the yacht's middle deck, by the stairs down. With no mission replay, this is the only chance."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-ch1-missables
+        note: "Пара у перил на средней палубе, у входа вниз"
+      - source: screenrant-ch1-missables
+        note: "Lucia's Sunglasses, пара у лестницы на средней палубе"
+
+  - id: ch1-don-gone-aviators
+    statement:
+      ru: "В миссии Don Gone на полке в ванной трейлера Донни лежат очки-авиаторы для Джейсона, взять их можно только в этой миссии."
+      en: "In Don Gone Jason can take aviator sunglasses from the bathroom shelf in Donnie's trailer, and only during that mission."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-ch1-missables
+        note: "Авиаторы в ванной трейлера"
+      - source: screenrant-ch1-missables
+        note: "Donnie's Aviator Sunglasses на полке в ванной"
+
+  - id: ch1-home-sweet-home-andy-jacket
+    statement:
+      ru: "В миссии Home Sweet Home Люсия получает куртку Энди, если вызвать Энди и дойти до его машины незамеченной; если её заметят, куртки не будет."
+      en: "In Home Sweet Home Lucia gets Andy's jacket if she calls Andy and reaches his car unseen; if she is spotted, there is no jacket."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-ch1-missables
+        note: "Позвонить Энди, дойти незамеченной"
+      - source: screenrant-ch1-missables
+        note: "Andy's Jacket, дойти до машины незамеченной"
+
+  - id: ch1-clock-out
+    statement:
+      ru: "После Day Release Люсия может днём позвонить и попросить забрать её с работы: это необязательная миссия Clock Out. Приехать надо до 16:00, награда это рост отношений."
+      en: "After Day Release Lucia may call during the day and ask to be picked up from work: the optional mission Clock Out. Get there before 4 PM; the reward is a relationship increase."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: screenrant-ch1-missables
+        note: "Clock Out после Day Release, до 16:00, рост отношений"
+      - source: gameriv-clock-out
+        note: "После Day Release, до 16:00, рост отношений"
+
+  - id: ch1-pipework-macizo-cigars
+    statement:
+      ru: "В конце Pipework у дома Мэнди остаётся коробка сигар Macizo, в ней три штуки. Бесплатно её можно взять только в этой миссии."
+      en: "At the end of Pipework a box of Macizo cigars, three inside, is left by Mandy's house. The free box is only available during that mission."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-ch1-missables
+        note: "Коробка из трёх сигар у Мэнди после Pipework"
+      - source: theclick-macizo-cigars
+        note: "Мэнди выбрасывает коробку у дома, три сигары, только в Pipework"

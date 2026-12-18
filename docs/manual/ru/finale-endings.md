@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 3.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-13.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
@@ -33,6 +33,10 @@
 - После финала открывается полный чеклист прохождения на 100% (Progress > Stats). Источники: [Beebom, GTA 6 Endings](https://beebom.com/gta-6-endings/), [gta.wiki, The End of the Road](https://gta.wiki/wiki/The_End_of_the_Road), [Digit, GTA 6 Endings Explained](https://www.digit.in/features/gaming/gta-6-endings-explained-all-six-outcomes-and-how-to-get-them.html/amp/). Уверенность: средняя.
 - Сцена после титров: Кэл Хэмптон ждёт, пока расшифруются файлы с жёсткого диска, засыпает и просыпается, когда расшифровка готова. Источники: [Insider Gaming, What's on the Hard Drive in GTA 6? GTA 6 Ending Explained](https://insider-gaming.com/gta-6-hard-drive-ending/), [Beebom, What Is on the Encrypted Hard Drive in GTA 6](https://beebom.com/gta-6-encrypted-hard-drive-contents/), [Player.One, Post-Credits Scene Teases a Mystery](https://www.player.one/gta-6-post-credits-scene-teases-mystery-that-could-lead-dlc-164719), [games.gg, Does Cal betray Jason or die in GTA 6](https://games.gg/grand-theft-auto-vi/guides/does-cal-betray-jason-or-die-in-gta-6-his-ending-explained/). Уверенность: низкая.
 - За финальную миссию дают трофей You Gotta Know When to Get Off. Источники: [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [AllThings.How, GTA 6 Trophy and Achievement List](https://allthings.how/?p=366027), [FinalBoss, GTA 6 trophy and achievement guide](https://finalboss.io/gta-6-trophy-achievement-guide). Уверенность: низкая.
+- Если Мендеса застрелили, пара вместе и с хорошими отношениями, выбран Swim For It, но в Family Savings меньше $2 000 000, Джейсон остаётся в тюрьме, а Люсия растит сына, и сын навещает отца. Источники: [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/), [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/). Уверенность: средняя.
+- В концовке Stay Down Джейсон погибает, а Люсия выживает и может вернуться к преступлениям. Источники: [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/), [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/). Уверенность: средняя.
+- В концовке Defend Jason у башни погибают оба героя. Источники: [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/), [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/). Уверенность: средняя.
+- В концовке разрыва Люсия отвечает перед законом и потом возвращается к сыну, пути пары расходятся. Источники: [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/), [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/). Уверенность: средняя.
 
 ## Спорное
 

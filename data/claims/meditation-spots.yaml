@@ -506,3 +506,52 @@ claims:
         note: "Открывается после остальных"
       - source: keengamer-meditation
         note: "Каждая медитация поднимает Focus"
+
+  - id: meditation-map-filter
+    statement:
+      ru: "Все места медитации показывает фильтр карты Meditate Around Leonida в разделе Exploration со значком лупы."
+      en: "The Meditate Around Leonida map filter, under Exploration (the magnifying glass icon), shows all meditation spots."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: keengamer-meditation
+        note: "Фильтр Meditate Around Leonida в Exploration"
+      - source: allthings-meditation
+        note: "Тот же фильтр в Exploration"
+
+  - id: meditation-ch1-how-to-start
+    statement:
+      ru: "После Down to Earth медитацию главы 1 начинают так: найти Люсию в доме Джейсона, навести на неё L2 и выбрать Accept. Занятие необязательное."
+      en: "After Down to Earth the Chapter 1 meditation starts like this: find Lucia at Jason's house, aim at her with L2 and choose Accept. It is optional."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: keengamer-meditation
+        note: "После Down to Earth удержать L2 на Люсии и принять"
+      - source: allthings-meditation
+        note: "После Down to Earth найти Люсию в доме, L2, Accept"
+
+  - id: meditation-smooth-sand-access
+    statement:
+      ru: "До Smooth Sand добираются по воде, удобнее всего на лодке: это песчаная отмель."
+      en: "Smooth Sand is reached over water, best by boat: it is a sandbar."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: keengamer-meditation
+        note: "На лодке или вплавь"
+      - source: vgc-meditation
+        note: "Для Smooth Sand нужна лодка"

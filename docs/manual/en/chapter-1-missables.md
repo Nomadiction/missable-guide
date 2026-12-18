@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-11.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -37,6 +37,11 @@ Checked on patch: 930.087.001. Date checked: 2026-12-11.
 - In the mission Hey Arnold! Jason decides whether to spare or kill Arnold. If spared, Arnold sends $10,000 in Chapter 4. Sources: [GamesRadar+, Should You Spare Arnold](https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/), [Game Rant, Hey Arnold!](https://gamerant.com/gta-6-shoot-or-spare-arnold-grand-theft-auto-6-hey-arnold/), [Output Lag, Missables](https://outputlag.com/guides/gta-6-missables/). Confidence: medium.
 - The Hey Arnold! choice changes Jason's Criminal Profile at once: sparing counts as restraint, killing as violence. Sources: [GamesRadar+, Should You Spare Arnold](https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/), [Game Rant, Hey Arnold!](https://gamerant.com/gta-6-shoot-or-spare-arnold-grand-theft-auto-6-hey-arnold/). Confidence: medium.
 - The errands for Lucia's homecoming and the repairs to Jason's house are available only until she leaves prison, and the repairs raise the relationship level. Sources: [KeenGamer, Chapter 1 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/), [VGC, GTA 6 Jason's House: How to fix all projects](https://www.videogameschronicle.com/guide/gta-6-jasons-house-how-to-fix-all-projects-around-jasons-house/), [SVG, How To Fix All 4 Projects At Jason's House In GTA 6](https://www.svg.com/2323431/gta-6-how-fix-projects-jason-house/). Confidence: low.
+- In Day Release Lucia gets a pair of sunglasses by talking to the couple at the railing on the yacht's middle deck, by the stairs down. With no mission replay, this is the only chance. Sources: [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/), [Screen Rant, GTA 6: All Missables In Chapter 1](https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/). Confidence: medium.
+- In Don Gone Jason can take aviator sunglasses from the bathroom shelf in Donnie's trailer, and only during that mission. Sources: [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/), [Screen Rant, GTA 6: All Missables In Chapter 1](https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/). Confidence: medium.
+- In Home Sweet Home Lucia gets Andy's jacket if she calls Andy and reaches his car unseen; if she is spotted, there is no jacket. Sources: [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/), [Screen Rant, GTA 6: All Missables In Chapter 1](https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/). Confidence: medium.
+- After Day Release Lucia may call during the day and ask to be picked up from work: the optional mission Clock Out. Get there before 4 PM; the reward is a relationship increase. Sources: [Screen Rant, GTA 6: All Missables In Chapter 1](https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/), [GameRiv, GTA 6: How to Complete the Secret Clock Out Mission With Lucia](https://gameriv.com/gta-6-clock-out-secret-lucia-mission/). Confidence: medium.
+- At the end of Pipework a box of Macizo cigars, three inside, is left by Mandy's house. The free box is only available during that mission. Sources: [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/), [The Click, GTA 6 Macizo Cigars Location: Mandy's Pipework Reward](https://theclick.gg/gta-6-macizo-cigars-location). Confidence: medium.
 
 ## Disputed
 

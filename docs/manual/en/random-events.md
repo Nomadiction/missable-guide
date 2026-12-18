@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-13.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Facts
 
@@ -27,6 +27,10 @@ Checked on patch: 930.087.001. Date checked: 2026-12-13.
 - Around Ocean Beach in Vice City a naked man named Gene asks for a ride home; you are chased on the way, and at the house you must cover for him to his wife: then he gives you a Haute Grandeur watch, while telling the truth gets nothing. Sources: [Game Rant, Should You Cover For Gene](https://gamerant.com/gta-6-cover-snitch-gene-choice/), [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/). Confidence: medium.
 - In the abandoned Marbelle Hotel on NW 8th Street, southern Crosstown, enter from the back with a flashlight and survive a supernatural encounter behind the open door on the right upstairs; a note above gives code 955214, and the safe downstairs holds a Crowex Ambassador 'Breakfast' watch and cash. Sources: [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/), [Beebom, All GTA 6 Luxury Watches and Where to Find Them](https://beebom.com/gta-6-luxury-watches-locations/). Confidence: medium.
 - In a house by Key Lento Marina the occupants vary; if a VR gamer is inside, the house has a safe with a B&G Ark Royal Quantum watch; otherwise leave and return or reload a save. Sources: [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/), [Beebom, All GTA 6 Luxury Watches and Where to Find Them](https://beebom.com/gta-6-luxury-watches-locations/). Confidence: medium.
+- In a random encounter at a farm the farmer asks you to catch his runaway cow Tootsie: loading her into the trailer pays $1,000, and setting her free pays nothing. Sources: [Game Rant, All Tootsie the Talking Cow Locations in GTA 6](https://gamerant.com/gta-6-tootsie-talking-cow-locations/), [FinalBoss, GTA 6 Free or Load Tootsie? Best Choice & $1,500 Reward](https://finalboss.io/gta-6-free-or-load-tootsie). Confidence: medium.
+- Besides the rifle, the Hunter's Knife can be looted from the Hunter's body on Hyde Island. Sources: [KeenGamer, GTA 6: Manhunt Mission Walkthrough](https://www.keengamer.com/articles/guides/gta-6-manhunt-mission-walkthrough/), [Screen Rant, GTA 6: Should You Help The Stranger Move Her Couch?](https://screenrant.com/gta-6-stranger-couch-hyde-island-manhunt/), [VGC, GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter](https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/). Confidence: medium.
+- Die on Hyde Island and you wake up on the mainland, and must sail back to the island to try again. Sources: [Screen Rant, GTA 6: Should You Help The Stranger Move Her Couch?](https://screenrant.com/gta-6-stranger-couch-hyde-island-manhunt/), [VGC, GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter](https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/). Confidence: medium.
+- At night two ghosts argue at the lighthouse. A journal by the fireplace in a ruined house on an islet north-west of the lighthouse leads to a sunken boat east of the lighthouse, where the Cursed Knife lies on the seabed. The knife is the puzzle's reward. Sources: [VGC, GTA 6: Find the Cursed Knife and Ghost Ship easter egg walkthrough](https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/), [KeenGamer, GTA 6: Ghost Ship Walkthrough and Cursed Knife Location](https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/). Confidence: medium.
 
 ## Disputed
 

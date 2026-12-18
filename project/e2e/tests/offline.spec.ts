@@ -50,6 +50,18 @@ test('online, a fresh manifest wins over the kept one and drops the files of an 
   await expect.poll(() => hasKept(page, '/bundle/data.ru.old.json')).toBe(false);
 });
 
+test('a fresh page drops the scripts it no longer links and keeps the pictures', async ({ page }) => {
+  await page.evaluate(async (name) => {
+    const cache = await caches.open(name);
+    await cache.put(new URL('assets/old-0000.js', location.href).href, new Response(''));
+    await cache.put(new URL('assets/money-0000.webp', location.href).href, new Response(''));
+  }, CACHE_NAME);
+  await page.reload();
+  await expect(page.getByRole('heading', CHAPTER_HEADING)).toBeVisible();
+  await expect.poll(() => hasKept(page, '/assets/old-0000.js')).toBe(false);
+  expect(await hasKept(page, '/assets/money-0000.webp')).toBe(true);
+});
+
 test('a new release opens while the other language is still on its way', async ({ page, context, browserName }) => {
   test.skip(browserName === 'webkit', 'WebKit does not route requests made by a service worker');
   await page.evaluate(async (name) => {

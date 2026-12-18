@@ -233,3 +233,20 @@ claims:
         note: "Обе в аэропорту"
       - source: keengamer-walkthrough
         note: "Обе в VCIA"
+
+  - id: story-coming-home-hamlet-correctional
+    statement:
+      ru: "Джейсон забирает Люсию из тюрьмы Hamlet Correctional и везёт в бар Rusty Anchor в Key Lento."
+      en: "Jason picks Lucia up from Hamlet Correctional and takes her to the Rusty Anchor bar in Key Lento."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-coming-home
+        note: "Тюрьма Hamlet Correctional, потом Rusty Anchor в Key Lento"
+      - source: allthings-prison
+        note: "Hamlet Correctional, потом Rusty Anchor в Key Lento; миссию называет Pick Up Lucia, а не Coming Home"

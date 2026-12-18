@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
@@ -37,6 +37,11 @@
 - В миссии Hey Arnold! Джейсон решает, пощадить Арнольда или убить. Если пощадить, в главе 4 Арнольд присылает $10 000. Источники: [GamesRadar+, Should You Spare Arnold](https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/), [Game Rant, Hey Arnold!](https://gamerant.com/gta-6-shoot-or-spare-arnold-grand-theft-auto-6-hey-arnold/), [Output Lag, Missables](https://outputlag.com/guides/gta-6-missables/). Уверенность: средняя.
 - Выбор в Hey Arnold! сразу меняет Criminal Profile Джейсона: пощада идёт в сдержанную сторону, убийство в жестокую. Источники: [GamesRadar+, Should You Spare Arnold](https://www.gamesradar.com/games/grand-theft-auto/should-you-spare-arnold-in-gta-6/), [Game Rant, Hey Arnold!](https://gamerant.com/gta-6-shoot-or-spare-arnold-grand-theft-auto-6-hey-arnold/). Уверенность: средняя.
 - Поручения к возвращению Люсии и ремонт дома Джейсона доступны только до её выхода из тюрьмы, а ремонт поднимает уровень отношений. Источники: [KeenGamer, Chapter 1 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/), [VGC, GTA 6 Jason's House: How to fix all projects](https://www.videogameschronicle.com/guide/gta-6-jasons-house-how-to-fix-all-projects-around-jasons-house/), [SVG, How To Fix All 4 Projects At Jason's House In GTA 6](https://www.svg.com/2323431/gta-6-how-fix-projects-jason-house/). Уверенность: низкая.
+- В миссии Day Release Люсия получает солнцезащитные очки, если поговорить с парой у перил на средней палубе яхты, у лестницы вниз. Повтора миссий нет, так что шанс один. Источники: [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/), [Screen Rant, GTA 6: All Missables In Chapter 1](https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/). Уверенность: средняя.
+- В миссии Don Gone на полке в ванной трейлера Донни лежат очки-авиаторы для Джейсона, взять их можно только в этой миссии. Источники: [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/), [Screen Rant, GTA 6: All Missables In Chapter 1](https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/). Уверенность: средняя.
+- В миссии Home Sweet Home Люсия получает куртку Энди, если вызвать Энди и дойти до его машины незамеченной; если её заметят, куртки не будет. Источники: [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/), [Screen Rant, GTA 6: All Missables In Chapter 1](https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/). Уверенность: средняя.
+- После Day Release Люсия может днём позвонить и попросить забрать её с работы: это необязательная миссия Clock Out. Приехать надо до 16:00, награда это рост отношений. Источники: [Screen Rant, GTA 6: All Missables In Chapter 1](https://screenrant.com/gta-6-chapter-1-missable-collectibles-quests-interactions/), [GameRiv, GTA 6: How to Complete the Secret Clock Out Mission With Lucia](https://gameriv.com/gta-6-clock-out-secret-lucia-mission/). Уверенность: средняя.
+- В конце Pipework у дома Мэнди остаётся коробка сигар Macizo, в ней три штуки. Бесплатно её можно взять только в этой миссии. Источники: [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/), [The Click, GTA 6 Macizo Cigars Location: Mandy's Pipework Reward](https://theclick.gg/gta-6-macizo-cigars-location). Уверенность: средняя.
 
 ## Спорное
 

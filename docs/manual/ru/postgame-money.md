@@ -4,11 +4,11 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
-1. Перед хранилищем купите у Ясмани наводку на фургон, возьмите обоих героев и проверьте, что Dye Pack Jammer уже есть: без него меченые купюры не продать.
+1. Перед хранилищем купите у Ясмани наводку на фургон, возьмите обоих героев и проверьте, что Dye Pack Jammer уже есть: без него меченые купюры не продать. Совет опирается на спорный факт, см. раздел "Спорное".
 2. После главы 4 лимит текущего счёта больше не растёт: держите на нём место, иначе крупная выплата повиснет в ожидании.
 3. Не берите деньги чит-кодом, если играете на трофеи: чит отключит и трофеи, и сохранение.
 
@@ -20,7 +20,6 @@
 - Без сюжета в хранилища не попасть: нужна пройденная миссия That's Where the Money Is… в конце главы 4 и наводка Ясмани за $10 000. Источники: [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [PowerPyx, Yasmani Tail the Security Van Walkthrough](https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/), [Insider Gaming, How to rob bank vaults in GTA 6](https://insider-gaming.com/how-to-rob-bank-vaults-gta-6-method-missions/). Уверенность: низкая.
 - Дверь хранилища не вскрыть ни дрелью, ни взрывчаткой: нужно издалека проследить за инкассаторским фургоном и войти, пока охранник открыл хранилище для доставки. Источники: [PC Gamer, How to Open a Vault](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/), [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954). Уверенность: средняя.
 - Наводка Ясмани на маршрут фургона стоит $10 000. Источники: [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [PC Gamer, How to Open a Vault](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/), [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954). Уверенность: средняя.
-- Без Dye Pack Jammer меченые купюры не продать, его даёт миссия Credit Check в главе 3. Источники: [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954), [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide). Уверенность: средняя.
 - В хранилище стоит идти обоими героями: добычи хватает на четыре сумки. Источники: [PC Gamer, How to Open a Vault](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/), [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/). Уверенность: средняя.
 - Ограбление хранилища даёт 4 звезды розыска. Источники: [PC Gamer, How to Open a Vault](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/), [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954). Уверенность: средняя.
 - Сумма на карте показывает возможную добычу всего банка вместе с кассами и сейфами, а не гарантированную выплату. Источники: [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/). Уверенность: средняя.
@@ -44,6 +43,9 @@
 ## Спорное
 
 Источники расходятся, поэтому показаны все варианты.
+
+- Вариант 1: Без Dye Pack Jammer меченые купюры не продать, его даёт миссия Credit Check в главе 3. Источники: [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954), [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide).
+- Вариант 2: Сумку меченых купюр со станции в Gullet Marsh можно сдать скупщику уже в главе 1, например на склад Брайана. Источники: [Player.One, GTA 6 Giant Crab Easter Egg Guide Shows How to Find $10,000 in Loot and Unlock a Unique Weapon](https://www.player.one/gta-6-giant-crab-easter-egg-guide-shows-how-find-10000-loot-unlock-unique-weapon-164689), [KeenGamer, GTA 6 Giant Crab Location and Safe Code](https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/).
 
 - Вариант 1: Трофей Maximum Withdrawal (серебро) дают за 5 ограбленных хранилищ. Источники: [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [NiaDB, GTA 6 Trophies](https://meowdb.com/gta6/trophies), [gta.wiki, Achievements and Trophies in GTA VI](https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/).
 - Вариант 2: Maximum Withdrawal бронзовый. Источники: [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap).

@@ -2,7 +2,7 @@
 
 Страница собрана скриптом из `data/`. Руками не править: правка делается в данных.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-13.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
@@ -27,6 +27,8 @@
 - Заказанная машина RydeMe видна на мини-карте, по ней её и находят. Источники: [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/), [Push Square, Tips and Tricks](https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know). Уверенность: средняя.
 - В настройках UI, раздел Navigation, у компаса своя строка, отдельная от мини-карты: Off, Dynamic или On. Источники: [Beebom, GTA 6 Minimap and Compass Navigation Guide](https://beebom.com/gta-6-minimap-and-compass-navigation-experience-guide/), [AllThings.How, How to Show or Hide the Minimap, Compass and Street Names](https://allthings.how/gta-6-hud-settings-minimap-street-names/). Уверенность: средняя.
 - Компас это полоса вверху экрана с метками, целями и местами рядом. Источники: [Beebom, GTA 6 Minimap and Compass Navigation Guide](https://beebom.com/gta-6-minimap-and-compass-navigation-experience-guide/), [AllThings.How, How to Show or Hide the Minimap, Compass and Street Names](https://allthings.how/gta-6-hud-settings-minimap-street-names/). Уверенность: средняя.
+- У настройки GPS Voice четыре варианта, последний из них Off. Источники: [Game Rant, How to Turn Off the Minimap in GTA 6 (Keep Compass & GPS Tones)](https://gamerant.com/gta-6-turn-off-minimap-keep-compass-gps/), [All Things How, GTA 6 Accessibility Options](https://allthings.how/gta-6-accessibility-options/). Уверенность: средняя.
+- Мини-карта в режиме Dynamic скрыта, пока герой не сядет за руль или не поставит точку на карте. Источники: [Beebom, GTA 6 Minimap and Compass Navigation Guide](https://beebom.com/gta-6-minimap-and-compass-navigation-experience-guide/), [Game Rant, How to Turn Off the Minimap in GTA 6 (Keep Compass & GPS Tones)](https://gamerant.com/gta-6-turn-off-minimap-keep-compass-gps/). Уверенность: средняя.
 
 ## Спорное
 

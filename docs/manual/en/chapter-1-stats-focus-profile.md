@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 1.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-11.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -35,6 +35,10 @@ Checked on patch: 930.087.001. Date checked: 2026-12-11.
 - From Psycho onward you can no longer surrender to the police. Sources: [VGC, Criminal Profiles Explained](https://www.videogameschronicle.com/guide/gta-6-criminal-profiles-explained/), [Red Bull, Criminal Profile Levels Explained](https://www.redbull.com/int-en/gta-6-criminal-profile-levels-explained), [Screen Rant, Improve Criminal Profile Fast](https://screenrant.com/gta-6-improve-criminal-profile-fast/). Confidence: medium.
 - The Criminal Profile affects which endings are available. Sources: [VICE, How to Lower Criminal Profile](https://www.vice.com/en/article/gta-6-how-to-lower-criminal-profile/), [Screen Rant, Improve Criminal Profile Fast](https://screenrant.com/gta-6-improve-criminal-profile-fast/), [Red Bull, Criminal Profile Levels Explained](https://www.redbull.com/int-en/gta-6-criminal-profile-levels-explained). Confidence: medium.
 - The profile and stats are shown in the pause menu on the Jason & Lucia tab; hold D-pad right for a quick look at the profile icon. Sources: [Screen Rant, Improve Criminal Profile Fast](https://screenrant.com/gta-6-improve-criminal-profile-fast/), [PowerPyx, How to Increase Character Stats](https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus), [allthings.how, Criminal Profile](https://allthings.how/?p=363307). Confidence: medium.
+- From Psycho onward the police are more likely to open fire on sight. Sources: [Red Bull, Criminal Profile Levels Explained](https://www.redbull.com/int-en/gta-6-criminal-profile-levels-explained), [KeenGamer, Criminal Profile System Explained](https://www.keengamer.com/articles/guides/gta-vi-criminal-profile-system-explained/), [Push Square, Wanted Level and Heat Explained](https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained). Confidence: medium.
+- Irredeemable comes from carrying on with the killing while already at Psycho; there is no single action that sets it at once. Sources: [Red Bull, Criminal Profile Levels Explained](https://www.redbull.com/int-en/gta-6-criminal-profile-levels-explained), [KeenGamer, Criminal Profile System Explained](https://www.keengamer.com/articles/guides/gta-vi-criminal-profile-system-explained/), [Game Rant, What Happens At Irredeemable in GTA 6?](https://gamerant.com/gta-6-irredeemable-criminal-profile-explained/). Confidence: medium.
+- Dolores the snake, at Jason's Key Lento house, can be fed for a Focus boost. Sources: [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide), [SVG, GTA 6: Where To Find Dolores The Snake After Chapter 1's Ending](https://www.svg.com/2325063/gta-6-dolores-the-snake-location-after-chapter-1-ending/), [GameRiv, GTA 6: How to Get a Free Focus Boost by Feeding Dolores the Snake](https://gameriv.com/gta-6-how-to-get-a-free-focus-boost-by-feeding-dolores-the-snake/). Confidence: medium.
+- Cigarettes and cigars give a temporary Focus boost but cost some health. Sources: [Beebom, How to Increase Stats in GTA 6](https://beebom.com/how-to-increase-stats-in-gta-6/), [The Click, GTA 6 Macizo Cigars Location: Mandy's Pipework Reward](https://theclick.gg/gta-6-macizo-cigars-location). Confidence: medium.
 
 ## Disputed
 

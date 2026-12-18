@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-13.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Facts
 
@@ -19,6 +19,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-13.
 - At the end of Chapter 1 Jason's house in Key Lento burns down. Sources: [Insider Gaming, What Happens If You Go Back to Jason's House](https://insider-gaming.com/jasons-house-gta-6-what-happens-return/), [Beebom, GTA 6 Safehouse Locations](https://beebom.com/gta-6-safehouse-locations/). Confidence: medium.
 - Sinfrontera National Bank, robbed in The Cartel Heist at the end of Chapter 3, is in Tequesta. Sources: [VGC, GTA 6 Sinfrontera](https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough-how-to-scope-out-the-bank/), [gta.wiki, Sinfrontera National Bank](https://gta.wiki/w/Sinfrontera_National_Bank). Confidence: medium.
 - The Chapter 4 missions Too Much Baggage and VCIA Takedown take place at the Vice City airport (VCIA). Sources: [Beebom, GTA 6 Missions List and Walkthrough](https://beebom.com/gta-6-missions-list-walkthrough/), [KeenGamer, All Chapters and Story Missions in Order](https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/). Confidence: medium.
+- Jason picks Lucia up from Hamlet Correctional and takes her to the Rusty Anchor bar in Key Lento. Sources: [Beebom, GTA 6 Coming Home Mission Guide](https://beebom.com/gta-6-coming-home-mission/), [All Things How, GTA 6 Prison Location](https://allthings.how/gta-6-prison-location/). Confidence: medium.
 
 ## Disputed
 

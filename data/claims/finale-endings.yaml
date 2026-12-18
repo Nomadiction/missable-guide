@@ -565,3 +565,83 @@ claims:
         note: "За финальную миссию"
       - source: finalboss-trophies
         note: "То же"
+
+  - id: ending-jason-takes-the-fall
+    statement:
+      ru: "Если Мендеса застрелили, пара вместе и с хорошими отношениями, выбран Swim For It, но в Family Savings меньше $2 000 000, Джейсон остаётся в тюрьме, а Люсия растит сына, и сын навещает отца."
+      en: "If Mendez is shot, the couple stay together on good terms and you pick Swim For It, but Family Savings hold less than $2,000,000, Jason stays in prison while Lucia raises their son, and his son visits him in prison."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: vgc-endings
+        note: "Swim For It, меньше $2 000 000, Джейсон не выходит, сын навещает его"
+      - source: screenrant-endings
+        note: "Hot Together, Swim For It, меньше $2 000 000, свидание через стекло"
+
+  - id: ending-swim-exit-prompt
+    statement:
+      ru: "Если пропустить подсказку Exit после Swim For It, концовка может стать плохой (Failed Escape)."
+      en: "Missing the Exit prompt after Swim For It can turn the ending into Failed Escape."
+    status: unverified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: vgc-endings
+        note: "Failed Escape бывает и при пропущенной подсказке Exit"
+      - source: screenrant-endings
+        note: "В Failed Escape при истёкшей подсказке Exit гибнет и Люсия"
+
+  - id: ending-stay-down-outcome
+    statement:
+      ru: "В концовке Stay Down Джейсон погибает, а Люсия выживает и может вернуться к преступлениям."
+      en: "In the Stay Down ending Jason dies while Lucia survives and may return to crime."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: vgc-endings
+        note: "Джейсон убит, Люсия выживает и возвращается к преступлениям"
+      - source: screenrant-endings
+        note: "Джейсон гибнет, Люсия без $2 000 000 готовит новое ограбление"
+
+  - id: ending-defend-jason-outcome
+    statement:
+      ru: "В концовке Defend Jason у башни погибают оба героя."
+      en: "In the Defend Jason ending at the tower both protagonists die."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: vgc-endings
+        note: "Оба убиты"
+      - source: screenrant-endings
+        note: "Джейсона ранят, Люсия отстреливается, оба гибнут"
+
+  - id: ending-breakup-lucia-outcome
+    statement:
+      ru: "В концовке разрыва Люсия отвечает перед законом и потом возвращается к сыну, пути пары расходятся."
+      en: "In the breakup ending Lucia faces the law and then returns to her son, and the couple go separate ways."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: screenrant-endings
+        note: "Люсия сдаётся и идёт на сделку, возвращается к семье"
+      - source: vgc-endings
+        note: "Люсия ненадолго в тюрьме, потом воссоединяется с сыном, пути пары расходятся"

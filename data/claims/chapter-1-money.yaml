@@ -478,3 +478,84 @@ claims:
         note: "Четыре-пять охранников за магазином"
       - source: keengamer-money-fast
         note: "Сейф с наличными за Three Sheets Liquor"
+
+  - id: ch1-crab-outpost-loot
+    statement:
+      ru: "На заброшенной исследовательской станции в Gullet Marsh, юго-западнее подписи Pelican Valley на карте и к северу от Keys, лежат около $1 100 в сейфе, сумка меченых купюр, Crabshack VF5 и гидроцикл. Плыть туда лучше на лодке: в болоте аллигаторы."
+      en: "The abandoned research outpost in Gullet Marsh, south-west of the Pelican Valley map label and north of the Keys, holds about $1,100 in the safe, a stash bag of marked bills, the Crabshack VF5 and a jet ski. Go by boat: the swamp has alligators."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: keengamer-giant-crab
+        note: "Место, лодка из-за аллигаторов, около $1 100 в сейфе, меченые купюры, VF5 и гидроцикл в лодочном сарае"
+      - source: playerone-giant-crab
+        note: "Глава 1 после Gone Fishing, сейф около $1 100, сумка купюр, VF5, гидроцикл"
+
+  - id: ch1-crab-outpost-codes
+    statement:
+      ru: "Коды станции в Gullet Marsh: пароль компьютера CLEAVES вырезан на полу спальни, сейф открывает 0072 (удвоенный номер удачного образца 0036), дверь лодочного сарая 0212."
+      en: "Codes at the Gullet Marsh outpost: the computer password CLEAVES is carved into the bedroom floor, the safe opens with 0072 (double the successful specimen number, 0036), and the boathouse door is 0212."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: keengamer-giant-crab
+        note: "CLEAVES на полу спальни, 0072 как удвоенный 0036, 0212 по записке из сейфа"
+      - source: playerone-giant-crab
+        note: "CLEAVES на полу маленькой спальни, 0072, 0212 у лодочного сарая"
+
+  - id: ch1-brian-fence-only-ch1
+    statement:
+      ru: "Склад Брайана закрывается навсегда с концом главы 1."
+      en: "Brian's Lockup closes for good when Chapter 1 ends."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: redbull-fences
+        note: "Склад Брайана работает только в главе 1"
+      - source: keengamer-early-money-spots
+        note: "Склад Брайана закрывается навсегда в конце главы 1"
+
+  - id: ch1-parrot-vent-stash
+    statement:
+      ru: "За Three Sheets Liquor в Key Lento красный попугай указывает на генератор, а в вентиляции рядом лежит больше $1 000. Сейф в самом магазине это отдельная добыча."
+      en: "Behind Three Sheets Liquor in Key Lento the red parrot points to a generator, and the vent next to it holds over $1,000. The safe inside the store is separate loot."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: redbull-money-fast
+        note: "Спросить попугая о деньгах, вентиляция у генератора $1 300 до $1 500, сейф отдельно"
+      - source: gtaboom-parrot-stash
+        note: "Попугай указывает на генератор, в вентиляции $1 000 до $1 400, сейф отдельно"
+
+  - id: ch1-buckme-fleeca
+    statement:
+      ru: "Buck Me начинается в отделении Fleeca в Key Lento, а приветственные $100 обучение предлагает сразу перевести в Family Savings."
+      en: "Buck Me starts at the Fleeca branch in Key Lento, and the tutorial has you move the $100 welcome bonus straight into Family Savings."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-buck-me-mission
+        note: "Fleeca юго-западнее дома Джейсона, $100 переводят в Family Savings через Buck Yourself"
+      - source: redbull-money-fast
+        note: "Встреча с Люсией в Fleeca в Key Lento, $100 можно перевести в Family Savings"

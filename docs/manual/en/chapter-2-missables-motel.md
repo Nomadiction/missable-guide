@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-13.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -36,6 +36,8 @@ Checked on patch: 930.087.001. Date checked: 2026-12-13.
 - The three Starlet Motel cards: Vicki (Delights Dancers) by the toilet in the office bathroom, Victor Maravilla (Los Santos Corkers) on the fridge in the shared kitchen, Bryson Powers (Vice City Narcos) on a washing machine in the laundry room. Sources: [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/), [Beebom, GTA 6 Chapter 2 Missables](https://beebom.com/gta-6-chapter-2-missables-items/), [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/). Confidence: medium.
 - The two Starlet Motel books: Help Me, Help You, Help Me: The Pyramid of Success on the reception desk by the computer, and Children of Wizard Wang on the cafeteria counter by the window. Sources: [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/), [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/), [Beebom, GTA 6 Chapter 2 Missables](https://beebom.com/gta-6-chapter-2-missables-items/). Confidence: medium.
 - The Pick Up a Gun errand is done at Gellhorn Outfitters, New Look at Pearl House Hair Salon. Sources: [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/), [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/). Confidence: medium.
+- The Harley card from the Delights Dancers set sits on a seat against the wall inside Delights Cabaret in Port Gellhorn. Sources: [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/), [GAMES.GG, Delights Cabaret Location and Activities: Grand Theft Auto 6](https://games.gg/grand-theft-auto-vi/guides/delights-cabaret-location-activities-grand-theft-auto-6/). Confidence: medium.
+- A yard sale in southern Port Gellhorn sells the Genuine Cowboy Hat for $35. Sources: [Beebom, How to Get Arthur Morgan's Hat in GTA 6](https://beebom.com/gta-6-arthur-morgans-hat/), [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/). Confidence: medium.
 
 ## Disputed
 

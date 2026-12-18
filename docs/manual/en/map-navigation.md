@@ -2,7 +2,7 @@
 
 This page is built by a script from `data/`. Do not edit by hand: change the data.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-13.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -27,6 +27,8 @@ Checked on patch: 930.087.001. Date checked: 2026-12-13.
 - A booked RydeMe car shows on the minimap, so you can find it. Sources: [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/), [Push Square, Tips and Tricks](https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know). Confidence: medium.
 - In the UI settings under Navigation, the compass has its own row, apart from the minimap: Off, Dynamic or On. Sources: [Beebom, GTA 6 Minimap and Compass Navigation Guide](https://beebom.com/gta-6-minimap-and-compass-navigation-experience-guide/), [AllThings.How, How to Show or Hide the Minimap, Compass and Street Names](https://allthings.how/gta-6-hud-settings-minimap-street-names/). Confidence: medium.
 - The compass is a strip at the top of the screen with markers, objectives and nearby places. Sources: [Beebom, GTA 6 Minimap and Compass Navigation Guide](https://beebom.com/gta-6-minimap-and-compass-navigation-experience-guide/), [AllThings.How, How to Show or Hide the Minimap, Compass and Street Names](https://allthings.how/gta-6-hud-settings-minimap-street-names/). Confidence: medium.
+- The GPS Voice setting has four options, the last one being Off. Sources: [Game Rant, How to Turn Off the Minimap in GTA 6 (Keep Compass & GPS Tones)](https://gamerant.com/gta-6-turn-off-minimap-keep-compass-gps/), [All Things How, GTA 6 Accessibility Options](https://allthings.how/gta-6-accessibility-options/). Confidence: medium.
+- The Dynamic minimap stays hidden until you drive or set a waypoint. Sources: [Beebom, GTA 6 Minimap and Compass Navigation Guide](https://beebom.com/gta-6-minimap-and-compass-navigation-experience-guide/), [Game Rant, How to Turn Off the Minimap in GTA 6 (Keep Compass & GPS Tones)](https://gamerant.com/gta-6-turn-off-minimap-keep-compass-gps/). Confidence: medium.
 
 ## Disputed
 

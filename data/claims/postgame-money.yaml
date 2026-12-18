@@ -130,12 +130,12 @@ claims:
     statement:
       ru: "Без Dye Pack Jammer меченые купюры не продать, его даёт миссия Credit Check в главе 3."
       en: "Without the Dye Pack Jammer marked bills cannot be sold, and Credit Check in Chapter 3 gives it."
-    status: verified
-    confidence: medium
+    status: disputed
+    confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-18
     sources:
       - source: keengamer-bank-robbery
         note: "Jammer"
@@ -143,6 +143,15 @@ claims:
         note: "То же"
       - source: redbull-money-fast
         note: "То же"
+    variants:
+      - statement:
+          ru: "Сумку меченых купюр со станции в Gullet Marsh можно сдать скупщику уже в главе 1, например на склад Брайана."
+          en: "The bag of marked bills from the Gullet Marsh outpost can be sold to a fence in Chapter 1, for example at Brian's Lockup."
+        sources:
+          - source: playerone-giant-crab
+            note: "Сумку меченых купюр советуют нести скупщику, в главе 1 это склад Брайана"
+          - source: keengamer-giant-crab
+            note: "Сумку меченых купюр продать скупщику, скупщик не назван"
 
   - id: postgame-vault-both-heroes
     statement:

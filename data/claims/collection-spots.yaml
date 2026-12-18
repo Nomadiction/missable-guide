@@ -338,3 +338,36 @@ claims:
         note: "Буквы на снимках, приз в Belville"
       - source: gamerant-peewees
         note: "Две буквы, анаграмма Belville"
+
+  - id: kenton-rugger-fortune
+    statement:
+      ru: "После миссии Maritime Disputes для погружений открывается лодка Rugger Fortune."
+      en: "Completing Maritime Disputes unlocks the Rugger Fortune boat for future dives."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: pushsquare-underwater
+        note: "Rugger Fortune после Maritime Disputes"
+      - source: playerone-underwater
+        note: "Maritime Disputes открывает Rugger Fortune"
+
+  - id: kenton-sharks-speargun
+    statement:
+      ru: "Под водой встречаются акулы, от них спасает гарпун Arras Bullhead. Патронов к нему мало, так что их лучше беречь для акул."
+      en: "Sharks turn up underwater, and the Arras Bullhead speargun keeps them off. Its ammo is limited, so save it for sharks."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: keengamer-kenton
+        note: "Акулы под водой, патроны Arras Bullhead беречь для них"
+      - source: gamesgg-underwater-sharks
+        note: "Arras Bullhead против акул, патронов мало"

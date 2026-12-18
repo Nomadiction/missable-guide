@@ -336,3 +336,35 @@ claims:
         note: "Метки и места рядом вверху экрана"
       - source: allthings-hud
         note: "Полоса вверху по центру"
+
+  - id: map-gps-voice
+    statement:
+      ru: "У настройки GPS Voice четыре варианта, последний из них Off."
+      en: "The GPS Voice setting has four options, the last one being Off."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: gamerant-minimap-gps
+        note: "Четыре варианта и что делает каждый"
+      - source: allthings-accessibility
+        note: "GPS Voice, четыре варианта, Off четвёртый"
+
+  - id: map-minimap-dynamic-when
+    statement:
+      ru: "Мини-карта в режиме Dynamic скрыта, пока герой не сядет за руль или не поставит точку на карте."
+      en: "The Dynamic minimap stays hidden until you drive or set a waypoint."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-minimap-compass
+        note: "Видна за рулём и при отмеченной цели"
+      - source: gamerant-minimap-gps
+        note: "Скрыта, пока не сядешь за руль или не поставишь точку"

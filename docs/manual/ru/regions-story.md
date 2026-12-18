@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-13.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Факты
 
@@ -19,6 +19,7 @@
 - В конце главы 1 дом Джейсона в Key Lento сгорает. Источники: [Insider Gaming, What Happens If You Go Back to Jason's House](https://insider-gaming.com/jasons-house-gta-6-what-happens-return/), [Beebom, GTA 6 Safehouse Locations](https://beebom.com/gta-6-safehouse-locations/). Уверенность: средняя.
 - Банк Sinfrontera National Bank, который грабят в The Cartel Heist в конце главы 3, стоит в Tequesta. Источники: [VGC, GTA 6 Sinfrontera](https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough-how-to-scope-out-the-bank/), [gta.wiki, Sinfrontera National Bank](https://gta.wiki/w/Sinfrontera_National_Bank). Уверенность: средняя.
 - Миссии главы 4 Too Much Baggage и VCIA Takedown проходят в аэропорту Vice City (VCIA). Источники: [Beebom, GTA 6 Missions List and Walkthrough](https://beebom.com/gta-6-missions-list-walkthrough/), [KeenGamer, All Chapters and Story Missions in Order](https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/). Уверенность: средняя.
+- Джейсон забирает Люсию из тюрьмы Hamlet Correctional и везёт в бар Rusty Anchor в Key Lento. Источники: [Beebom, GTA 6 Coming Home Mission Guide](https://beebom.com/gta-6-coming-home-mission/), [All Things How, GTA 6 Prison Location](https://allthings.how/gta-6-prison-location/). Уверенность: средняя.
 
 ## Спорное
 

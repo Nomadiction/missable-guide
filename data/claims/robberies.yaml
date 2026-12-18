@@ -482,12 +482,12 @@ claims:
     statement:
       ru: "Точки банд открываются постепенно по сюжету: первые, Kolt & Associates и Kingfishers, в главе 2."
       en: "Gang operations open gradually with the story: the first, Kolt & Associates and Kingfishers, in Chapter 2."
-    status: verified
-    confidence: medium
+    status: disputed
+    confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-18
     sources:
       - source: insidergaming-illegal-ops
         note: "Постепенно"
@@ -495,6 +495,13 @@ claims:
         note: "Kingpin Bowling в главе 2"
       - source: meowdb-gangs
         note: "По главам"
+    variants:
+      - statement:
+          ru: "Первая точка банды вне сюжета, Kingfishers: Fishing Shacks к северо-западу от Key Lento, открыта уже в главе 1: там почти $2 000 и уникальное оружие."
+          en: "The first gang operation outside the story, Kingfishers: Fishing Shacks northwest of Key Lento, is open in Chapter 1: close to $2,000 and a unique weapon."
+        sources:
+          - source: redbull-money-fast
+            note: "Fishing Shacks в таблице как глава 1, первая операция вне сюжета"
 
   - id: bank-small-drawer-safe
     statement:

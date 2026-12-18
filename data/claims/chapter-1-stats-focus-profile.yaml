@@ -438,3 +438,73 @@ claims:
         note: "Переключатель есть"
       - source: allthings-hud
         note: "То же"
+
+  - id: profile-police-fire-on-sight
+    statement:
+      ru: "С уровня Psycho полиция чаще сразу открывает огонь."
+      en: "From Psycho onward the police are more likely to open fire on sight."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: redbull-profile
+        note: "На Psycho и Irredeemable полиция гораздо чаще стреляет сразу"
+      - source: keengamer-profile
+        note: "На Psycho полиция чаще стреляет при виде героя"
+      - source: pushsquare-wanted
+        note: "Psycho и Irredeemable стреляют сразу"
+
+  - id: irredeemable-how-reached
+    statement:
+      ru: "Irredeemable получают, если и дальше устраивать бойню, уже будучи на Psycho; отдельного действия, которое сразу ставит этот уровень, нет."
+      en: "Irredeemable comes from carrying on with the killing while already at Psycho; there is no single action that sets it at once."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: redbull-profile
+        note: "Слишком долго оставаться на Psycho"
+      - source: keengamer-profile
+        note: "Продолжать жестокость после Psycho"
+      - source: gamerant-irredeemable
+        note: "Путь Violent, Psycho, Irredeemable через массовые убийства"
+
+  - id: dolores-feeding-focus
+    statement:
+      ru: "Змею Dolores в доме Джейсона на Key Lento можно кормить, и это даёт Джейсону прибавку Focus."
+      en: "Dolores the snake, at Jason's Key Lento house, can be fed for a Focus boost."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: redbull-daily-routine
+        note: "Кормить Dolores, прибавка Focus"
+      - source: svg-dolores
+        note: "Змея в доме на Key Lento, кормление даёт бафф Focus"
+      - source: gameriv-dolores
+        note: "Террариум в доме на Key Lento, кормление поднимает Focus"
+
+  - id: cigars-focus-health
+    statement:
+      ru: "Сигареты и сигары на время поднимают Focus, но отнимают немного здоровья."
+      en: "Cigarettes and cigars give a temporary Focus boost but cost some health."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-stats
+        note: "Временный Focus, тратят здоровье"
+      - source: theclick-macizo-cigars
+        note: "Сигара Macizo временно поднимает Focus и стоит здоровья"

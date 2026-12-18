@@ -109,6 +109,71 @@ a {
   text-decoration: none;
 }
 
+.kit-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: var(--space-item);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kit-link-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  aspect-ratio: 3 / 2;
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+/* The solid base keeps the words readable while the picture loads or when it is not kept offline. */
+.kit-link-tile-pictured {
+  background: var(--color-picture-base);
+  color: var(--color-on-scrim);
+}
+
+.kit-link-tile-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+/* Positioned after the picture, so the words paint over it without a stacking level of their own. */
+.kit-link-tile-words {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-tight);
+  padding: var(--space-item);
+  border-radius: inherit;
+}
+
+/* Solid behind every line the words take, white on it stays above 10:1 over any picture; it fades only above them. */
+.kit-link-tile-pictured .kit-link-tile-words {
+  padding-top: var(--space-section);
+  background: linear-gradient(to top, var(--color-scrim) calc(100% - var(--space-section)), transparent);
+}
+
+.kit-link-tile-title {
+  font-weight: 600;
+  font-size: var(--font-size-section);
+}
+
+.kit-link-tile-meta {
+  font-size: var(--font-size-small);
+}
+
+.kit-link-tile:not(.kit-link-tile-pictured) .kit-link-tile-meta {
+  color: var(--color-hint);
+}
+
 .kit-text-row {
   display: flex;
   align-items: center;

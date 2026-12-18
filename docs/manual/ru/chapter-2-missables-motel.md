@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-13.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
@@ -36,6 +36,8 @@
 - Три карточки мотеля Starlet: Вики (Delights Dancers) у унитаза в ванной офиса, Victor Maravilla (Los Santos Corkers) на холодильнике в общей кухне, Bryson Powers (Vice City Narcos) на стиральной машине в прачечной. Источники: [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/), [Beebom, GTA 6 Chapter 2 Missables](https://beebom.com/gta-6-chapter-2-missables-items/), [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/). Уверенность: средняя.
 - Две книги мотеля Starlet: Help Me, Help You, Help Me: The Pyramid of Success на стойке ресепшена у компьютера и Children of Wizard Wang на стойке кафетерия у окна. Источники: [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/), [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/), [Beebom, GTA 6 Chapter 2 Missables](https://beebom.com/gta-6-chapter-2-missables-items/). Уверенность: средняя.
 - Поручение Pick Up a Gun делается в Gellhorn Outfitters, New Look в салоне Pearl House Hair Salon. Источники: [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/), [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/). Уверенность: средняя.
+- Карта Harley из набора Delights Dancers лежит на сиденье у стены в Delights Cabaret в Port Gellhorn. Источники: [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/), [GAMES.GG, Delights Cabaret Location and Activities: Grand Theft Auto 6](https://games.gg/grand-theft-auto-vi/guides/delights-cabaret-location-activities-grand-theft-auto-6/). Уверенность: средняя.
+- На дворовой распродаже на юге Port Gellhorn продают ковбойскую шляпу Genuine Cowboy Hat за $35. Источники: [Beebom, How to Get Arthur Morgan's Hat in GTA 6](https://beebom.com/gta-6-arthur-morgans-hat/), [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/). Уверенность: средняя.
 
 ## Спорное
 

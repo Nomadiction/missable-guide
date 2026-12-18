@@ -4,11 +4,11 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-11.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
-1. Before a vault buy Yasmani's van tip, bring both protagonists and make sure you have the Dye Pack Jammer: marked bills cannot be sold without it.
+1. Before a vault buy Yasmani's van tip, bring both protagonists and make sure you have the Dye Pack Jammer: marked bills cannot be sold without it. This tip rests on a disputed fact, see "Disputed".
 2. After Chapter 4 the checking limit stops growing: keep room on it, or a big payout will sit pending.
 3. Skip the money cheat if you play for trophies: it disables both trophies and saving.
 
@@ -20,7 +20,6 @@ Checked on patch: 930.087.001. Date checked: 2026-12-11.
 - You cannot reach the vaults early: you need the end-of-Chapter-4 mission That's Where the Money Is… and Yasmani's $10,000 tip. Sources: [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [PowerPyx, Yasmani Tail the Security Van Walkthrough](https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/), [Insider Gaming, How to rob bank vaults in GTA 6](https://insider-gaming.com/how-to-rob-bank-vaults-gta-6-method-missions/). Confidence: low.
 - A vault door cannot be drilled or blown: tail the armored van from a distance and get in while the guard opens the vault for the delivery. Sources: [PC Gamer, How to Open a Vault](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/), [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954). Confidence: medium.
 - Yasmani's tip on the van route costs $10,000. Sources: [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [PC Gamer, How to Open a Vault](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/), [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954). Confidence: medium.
-- Without the Dye Pack Jammer marked bills cannot be sold, and Credit Check in Chapter 3 gives it. Sources: [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954), [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide). Confidence: medium.
 - Take both protagonists into a vault: the loot fills four bags. Sources: [PC Gamer, How to Open a Vault](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/), [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/). Confidence: medium.
 - A vault robbery brings a 4-star wanted level. Sources: [PC Gamer, How to Open a Vault](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/), [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954). Confidence: medium.
 - The amount on the map is the possible take of the whole bank, tills and safes included, not a guaranteed payout. Sources: [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/). Confidence: medium.
@@ -44,6 +43,9 @@ Checked on patch: 930.087.001. Date checked: 2026-12-11.
 ## Disputed
 
 Sources disagree, so every variant is shown.
+
+- Variant 1: Without the Dye Pack Jammer marked bills cannot be sold, and Credit Check in Chapter 3 gives it. Sources: [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954), [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide).
+- Variant 2: The bag of marked bills from the Gullet Marsh outpost can be sold to a fence in Chapter 1, for example at Brian's Lockup. Sources: [Player.One, GTA 6 Giant Crab Easter Egg Guide Shows How to Find $10,000 in Loot and Unlock a Unique Weapon](https://www.player.one/gta-6-giant-crab-easter-egg-guide-shows-how-find-10000-loot-unlock-unique-weapon-164689), [KeenGamer, GTA 6 Giant Crab Location and Safe Code](https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/).
 
 - Variant 1: The Maximum Withdrawal trophy (silver) is for robbing 5 vaults. Sources: [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [NiaDB, GTA 6 Trophies](https://meowdb.com/gta6/trophies), [gta.wiki, Achievements and Trophies in GTA VI](https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/).
 - Variant 2: Maximum Withdrawal is bronze. Sources: [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap).

@@ -6,6 +6,7 @@ const CACHE_NAME = 'guide-v1';
 const ASSETS_FOLDER = 'assets/';
 const BUNDLE_FOLDER = 'bundle/';
 const MANIFEST_FILE = `${BUNDLE_FOLDER}manifest.json`;
+const SCRIPT_OR_STYLE = /\.(?:js|css)$/;
 // A weak connection waits this long for a fresh page before the kept one is shown.
 const PAGE_TIMEOUT_MS = 4000;
 
@@ -168,9 +169,10 @@ function listBundleFiles(manifest) {
   return names;
 }
 
+// Pictures are named only inside the scripts, so they are never dropped here; they change rarely and weigh little.
 async function dropOldAssets(cache, page) {
   const linked = new Set(listLinkedAssets(page));
-  await dropUnlisted(cache, ASSETS_FOLDER, (url) => linked.has(url));
+  await dropUnlisted(cache, ASSETS_FOLDER, (url) => linked.has(url) || !SCRIPT_OR_STYLE.test(url));
 }
 
 async function dropUnlisted(cache, folder, isListed) {

@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-11.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -31,6 +31,9 @@ Checked on patch: 930.087.001. Date checked: 2026-12-11.
 - Meditation progress is in the pause menu: Progress > Collections > Exploration > Meditations. Sources: [Fextralife GTA 6 Wiki, All Meditation Spot Locations](https://gta6.wiki.fextralife.com/All_Meditation_Spot_Locations), [PowerPyx, GTA 6 All Meditation Spot Locations](https://www.powerpyx.com/gta-6-all-meditation-spot-locations/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/). Confidence: medium.
 - A session lasts several minutes and alternates breathing (hold both triggers until the meter fills, then release) and focus (use both sticks to recentre two dots). Leaving early gives no credit. Sources: [GamesRadar+, All 11 GTA 6 meditation spots and how to actually meditate](https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/), [Game Informer, Don't Ignore Meditation In Grand Theft Auto VI](https://gameinformer.com/tips-tricks/2026/11/30/dont-ignore-meditation-in-grand-theft-auto-vi-it-helps-you-shoot-better), [GTABase, How to Meditate in GTA 6: All Meditation Locations and Rewards](https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards). Confidence: medium.
 - Ascent is the last spot: it opens after the others and completes Positive Mental Attitude, and like any meditation it raises Focus. Sources: [Game Rant, All Meditation Spots In GTA 6](https://gamerant.com/gta-6-meditation-spot-locations-around-leonida-positive-mental-attitude/), [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/). Confidence: medium.
+- The Meditate Around Leonida map filter, under Exploration (the magnifying glass icon), shows all meditation spots. Sources: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [All Things How, GTA 6 Meditation Spots: How to Meditate](https://allthings.how/gta-6-meditation-spots-how-to-meditate/). Confidence: medium.
+- After Down to Earth the Chapter 1 meditation starts like this: find Lucia at Jason's house, aim at her with L2 and choose Accept. It is optional. Sources: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [All Things How, GTA 6 Meditation Spots: How to Meditate](https://allthings.how/gta-6-meditation-spots-how-to-meditate/). Confidence: medium.
+- Smooth Sand is reached over water, best by boat: it is a sandbar. Sources: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/). Confidence: medium.
 
 ## Disputed
 

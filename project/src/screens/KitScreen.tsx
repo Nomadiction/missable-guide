@@ -17,6 +17,7 @@ import { HintText } from '../libs/kit/HintText';
 import { KeyCap } from '../libs/kit/KeyCap';
 import { KeyCombo } from '../libs/kit/KeyCombo';
 import { LinkRow } from '../libs/kit/LinkRow';
+import { LinkTile } from '../libs/kit/LinkTile';
 import { LiveRegion } from '../libs/kit/LiveRegion';
 import { Notice } from '../libs/kit/Notice';
 import { PagerLinks } from '../libs/kit/PagerLinks';
@@ -29,6 +30,7 @@ import { SearchField } from '../libs/kit/SearchField';
 import { Section } from '../libs/kit/Section';
 import { Skeleton } from '../libs/kit/Skeleton';
 import { TextRow } from '../libs/kit/TextRow';
+import { TileGrid } from '../libs/kit/TileGrid';
 import { TokenSwatch } from '../libs/kit/TokenSwatch';
 import { VisuallyHidden } from '../libs/kit/VisuallyHidden';
 import { buildPath } from '../libs/routing/buildPath';
@@ -47,7 +49,13 @@ const COLOUR_TOKENS = [
   '--color-warning-text',
   '--color-border',
   '--color-focus',
+  '--color-scrim',
+  '--color-on-scrim',
+  '--color-picture-base',
 ];
+// A stand-in picture for the pictured tile, drawn inline so the reference needs no file.
+const SAMPLE_PICTURE =
+  "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f4b860'/%3E%3Cstop offset='1' stop-color='%23126e82'/%3E%3C/linearGradient%3E%3Crect width='3' height='2' fill='url(%23g)'/%3E%3C/svg%3E";
 // Every other token of tokens.css, so the reference names the whole scale a screen may use.
 const SCALE_TOKENS = [
   '--font-body',
@@ -118,6 +126,22 @@ export function KitScreen() {
           <LinkRow to={buildPath('kit')} title="Topic" meta="Topic" hiddenContext="(for the Trust trophy)" />
           <TextRow>{strings.lockedTopic(3)}</TextRow>
         </RowList>
+      </Section>
+      <Section title="Tiles">
+        <HintText>
+          A tile opens a group of topics. With a picture the words sit on a dark scrim, without one the tile is plain;
+          the meta is a count, as on a row.
+        </HintText>
+        <TileGrid label="Example tiles">
+          <LinkTile to={buildPath('kit')} title="Topic" meta={strings.topicCount(3)} imageUrl={SAMPLE_PICTURE} />
+          <LinkTile
+            to={buildPath('kit')}
+            title="Topic with a long name over two lines"
+            meta={strings.topicCount(2)}
+            imageUrl={SAMPLE_PICTURE}
+          />
+          <LinkTile to={buildPath('kit')} title="Topic" meta={strings.topicCount(1)} />
+        </TileGrid>
       </Section>
       <Section title="External link">
         <HintText>

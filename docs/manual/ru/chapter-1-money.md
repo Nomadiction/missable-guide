@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-13.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Советы
 
@@ -35,6 +35,11 @@
 - В самом северном доме на сваях к северо-востоку от Corsair Key лежат наличные и наркотики, а ещё деньги под незакреплённой доской пола. Источники: [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [Insider Gaming, GTA 6 Early Game Locations to Make Money](https://insider-gaming.com/gta-6-early-game-locations-make-money/). Уверенность: средняя.
 - В обшарпанном мотеле к юго-западу от Hamlet сначала надо справиться с тигром, а уже потом забирать наличные. Источники: [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [Insider Gaming, GTA 6 Early Game Locations to Make Money](https://insider-gaming.com/gta-6-early-game-locations-make-money/). Уверенность: средняя.
 - За магазином Three Sheets Liquor стоит точка банды с охраной, в задней комнате сейф с наличными. Источники: [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [Insider Gaming, GTA 6 Early Game Locations to Make Money](https://insider-gaming.com/gta-6-early-game-locations-make-money/), [KeenGamer, GTA VI Best Ways to Make Money Fast](https://www.keengamer.com/articles/guides/gta-vi-best-ways-to-make-money-fast/). Уверенность: средняя.
+- На заброшенной исследовательской станции в Gullet Marsh, юго-западнее подписи Pelican Valley на карте и к северу от Keys, лежат около $1 100 в сейфе, сумка меченых купюр, Crabshack VF5 и гидроцикл. Плыть туда лучше на лодке: в болоте аллигаторы. Источники: [KeenGamer, GTA 6 Giant Crab Location and Safe Code](https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/), [Player.One, GTA 6 Giant Crab Easter Egg Guide Shows How to Find $10,000 in Loot and Unlock a Unique Weapon](https://www.player.one/gta-6-giant-crab-easter-egg-guide-shows-how-find-10000-loot-unlock-unique-weapon-164689). Уверенность: средняя.
+- Коды станции в Gullet Marsh: пароль компьютера CLEAVES вырезан на полу спальни, сейф открывает 0072 (удвоенный номер удачного образца 0036), дверь лодочного сарая 0212. Источники: [KeenGamer, GTA 6 Giant Crab Location and Safe Code](https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/), [Player.One, GTA 6 Giant Crab Easter Egg Guide Shows How to Find $10,000 in Loot and Unlock a Unique Weapon](https://www.player.one/gta-6-giant-crab-easter-egg-guide-shows-how-find-10000-loot-unlock-unique-weapon-164689). Уверенность: средняя.
+- Склад Брайана закрывается навсегда с концом главы 1. Источники: [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [KeenGamer, GTA 6 Best Early Money Farming Spots and Secret Cash Stashes](https://www.keengamer.com/articles/guides/gta-6-best-early-money-farming-spots-and-secret-cash-stashes/). Уверенность: средняя.
+- За Three Sheets Liquor в Key Lento красный попугай указывает на генератор, а в вентиляции рядом лежит больше $1 000. Сейф в самом магазине это отдельная добыча. Источники: [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [GTA BOOM, GTA 6 Early Money: The Three Sheets Liquor Parrot Stash](https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d). Уверенность: средняя.
+- Buck Me начинается в отделении Fleeca в Key Lento, а приветственные $100 обучение предлагает сразу перевести в Family Savings. Источники: [Beebom, GTA 6 Buck Me Mission Guide](https://beebom.com/gta-6-buck-me-mission/), [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide). Уверенность: средняя.
 
 ## Спорное
 

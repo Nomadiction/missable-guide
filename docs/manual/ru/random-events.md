@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-13.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
 
 ## Факты
 
@@ -27,6 +27,10 @@
 - В районе Ocean Beach в Vice City голый мужчина по имени Gene просит отвезти его домой; по дороге за машиной гонятся, а у дома нужно выгородить его перед женой: тогда он отдаёт часы Haute Grandeur, а если сказать правду, часов не будет. Источники: [Game Rant, Should You Cover For Gene](https://gamerant.com/gta-6-cover-snitch-gene-choice/), [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/). Уверенность: средняя.
 - В заброшенном отеле Marbelle на NW 8th Street в южном Crosstown заходят сзади с фонарём и на втором этаже за открытой дверью справа переживают мистическую встречу; наверху записка с кодом 955214, а сейф внизу даёт часы Crowex Ambassador 'Breakfast' и наличные. Источники: [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/), [Beebom, All GTA 6 Luxury Watches and Where to Find Them](https://beebom.com/gta-6-luxury-watches-locations/). Уверенность: средняя.
 - В доме у пристани Key Lento Marina жильцы меняются; если внутри игрок в VR-шлеме, в доме есть сейф с часами B&G Ark Royal Quantum, а при других жильцах нужно уйти и вернуться или загрузить сохранение. Источники: [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/), [Beebom, All GTA 6 Luxury Watches and Where to Find Them](https://beebom.com/gta-6-luxury-watches-locations/). Уверенность: средняя.
+- В случайной встрече на ферме фермер просит поймать сбежавшую корову Tootsie: за погрузку в прицеп он платит $1 000, а если корову отпустить, денег не будет. Источники: [Game Rant, All Tootsie the Talking Cow Locations in GTA 6](https://gamerant.com/gta-6-tootsie-talking-cow-locations/), [FinalBoss, GTA 6 Free or Load Tootsie? Best Choice & $1,500 Reward](https://finalboss.io/gta-6-free-or-load-tootsie). Уверенность: средняя.
+- Кроме винтовки, с тела Охотника на Hyde Island снимается его нож, Hunter's Knife. Источники: [KeenGamer, GTA 6: Manhunt Mission Walkthrough](https://www.keengamer.com/articles/guides/gta-6-manhunt-mission-walkthrough/), [Screen Rant, GTA 6: Should You Help The Stranger Move Her Couch?](https://screenrant.com/gta-6-stranger-couch-hyde-island-manhunt/), [VGC, GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter](https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/). Уверенность: средняя.
+- Если погибнуть на Hyde Island, герой приходит в себя на большой земле, и за новой попыткой надо снова плыть на остров. Источники: [Screen Rant, GTA 6: Should You Help The Stranger Move Her Couch?](https://screenrant.com/gta-6-stranger-couch-hyde-island-manhunt/), [VGC, GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter](https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/). Уверенность: средняя.
+- Ночью у маяка спорят два призрака. Дневник у камина в развалинах дома на островке северо-западнее маяка ведёт к затонувшей лодке к востоку от маяка, на дне в ней лежит Cursed Knife. Этот нож и есть награда за загадку. Источники: [VGC, GTA 6: Find the Cursed Knife and Ghost Ship easter egg walkthrough](https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/), [KeenGamer, GTA 6: Ghost Ship Walkthrough and Cursed Knife Location](https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/). Уверенность: средняя.
 
 ## Спорное
 

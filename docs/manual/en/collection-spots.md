@@ -2,9 +2,9 @@
 
 This page is built by a script from `data/`. Do not edit by hand: change the data.
 
-Spoiler warning, level 1.
+Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-13.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Facts
 
@@ -24,6 +24,8 @@ Checked on patch: 930.087.001. Date checked: 2026-12-13.
 - The Nuestra Señora del Ocio wreck from Island Dreams holds 10 gold doubloons. Sources: [Push Square, GTA 6: All Underwater Discoveries Locations & Kenton's Treasures](https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures), [NiaDB, GTA 6 Kenton wrecks](https://meowdb.com/gta6/collectibles/kenton-wrecks). Confidence: medium.
 - Scuba gear is available at Kenton's Island Dreams shop in Key Lento, on the dock and on Kenton's boat moored there. Sources: [KeenGamer, All 7 Kenton's Treasure Sets](https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/), [Push Square, GTA 6: All Underwater Discoveries Locations & Kenton's Treasures](https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures). Confidence: medium.
 - Each scanned Peewees billboard reveals two letters on the photo, and the eight letters spell Belville, where the Peewees hands out the prize. Sources: [Push Square, GTA 6 Peewees billboard locations and grand prize puzzle solution](https://pushsquare.com/guides/gta-6-peewees-billboard-locations-and-grand-prize-puzzle-solution), [Game Rant, Peewees Billboard Locations In GTA 6](https://gamerant.com/gta-6-peewees-billboard-location-reward-puzzle-grand-prize/). Confidence: medium.
+- Completing Maritime Disputes unlocks the Rugger Fortune boat for future dives. Sources: [Push Square, GTA 6: All Underwater Discoveries Locations & Kenton's Treasures](https://www.pushsquare.com/guides/gta-6-underwater-discoveries-locations-and-kentons-treasures), [Player.One, GTA 6 Underwater Treasure Guide](https://www.player.one/gta-6-underwater-treasure-guide-reveals-how-find-hidden-wrecks-complete-all-33-discoveries-164733). Confidence: medium.
+- Sharks turn up underwater, and the Arras Bullhead speargun keeps them off. Its ammo is limited, so save it for sharks. Sources: [KeenGamer, All 7 Kenton's Treasure Sets](https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/), [GAMES.GG, Grand Theft Auto 6 Underwater Discoveries, Treasure and Sharks Guide](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-underwater-discoveries-treasure-sharks-guide/). Confidence: medium.
 
 ## Disputed
 

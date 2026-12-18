@@ -454,3 +454,35 @@ claims:
         sources:
           - source: keengamer-ch2-guide
             note: "Клуб открывается снова"
+
+  - id: ch2-delights-harley-card
+    statement:
+      ru: "Карта Harley из набора Delights Dancers лежит на сиденье у стены в Delights Cabaret в Port Gellhorn."
+      en: "The Harley card from the Delights Dancers set sits on a seat against the wall inside Delights Cabaret in Port Gellhorn."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Карта Harley на сиденье кабинки"
+      - source: gamesgg-delights-cabaret
+        note: "Harley на сиденье у стены"
+
+  - id: ch2-genuine-cowboy-hat
+    statement:
+      ru: "На дворовой распродаже на юге Port Gellhorn продают ковбойскую шляпу Genuine Cowboy Hat за $35."
+      en: "A yard sale in southern Port Gellhorn sells the Genuine Cowboy Hat for $35."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-arthur-hat
+        note: "Orchard Avenue на юге Port Gellhorn, $35"
+      - source: screenrant-ch2
+        note: "Шляпа за $35 на распродаже на юге Port Gellhorn"

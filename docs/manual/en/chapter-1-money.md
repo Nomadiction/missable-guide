@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-13.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -35,6 +35,11 @@ Checked on patch: 930.087.001. Date checked: 2026-12-13.
 - The northernmost stilt house northeast of Corsair Key has cash and drugs, plus more money under a loose floorboard. Sources: [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [Insider Gaming, GTA 6 Early Game Locations to Make Money](https://insider-gaming.com/gta-6-early-game-locations-make-money/). Confidence: medium.
 - At the run-down motel southwest of Hamlet you deal with a tiger first, then take the cash. Sources: [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [Insider Gaming, GTA 6 Early Game Locations to Make Money](https://insider-gaming.com/gta-6-early-game-locations-make-money/). Confidence: medium.
 - Behind Three Sheets Liquor is a guarded gang site with a cash safe in the back room. Sources: [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [Insider Gaming, GTA 6 Early Game Locations to Make Money](https://insider-gaming.com/gta-6-early-game-locations-make-money/), [KeenGamer, GTA VI Best Ways to Make Money Fast](https://www.keengamer.com/articles/guides/gta-vi-best-ways-to-make-money-fast/). Confidence: medium.
+- The abandoned research outpost in Gullet Marsh, south-west of the Pelican Valley map label and north of the Keys, holds about $1,100 in the safe, a stash bag of marked bills, the Crabshack VF5 and a jet ski. Go by boat: the swamp has alligators. Sources: [KeenGamer, GTA 6 Giant Crab Location and Safe Code](https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/), [Player.One, GTA 6 Giant Crab Easter Egg Guide Shows How to Find $10,000 in Loot and Unlock a Unique Weapon](https://www.player.one/gta-6-giant-crab-easter-egg-guide-shows-how-find-10000-loot-unlock-unique-weapon-164689). Confidence: medium.
+- Codes at the Gullet Marsh outpost: the computer password CLEAVES is carved into the bedroom floor, the safe opens with 0072 (double the successful specimen number, 0036), and the boathouse door is 0212. Sources: [KeenGamer, GTA 6 Giant Crab Location and Safe Code](https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/), [Player.One, GTA 6 Giant Crab Easter Egg Guide Shows How to Find $10,000 in Loot and Unlock a Unique Weapon](https://www.player.one/gta-6-giant-crab-easter-egg-guide-shows-how-find-10000-loot-unlock-unique-weapon-164689). Confidence: medium.
+- Brian's Lockup closes for good when Chapter 1 ends. Sources: [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [KeenGamer, GTA 6 Best Early Money Farming Spots and Secret Cash Stashes](https://www.keengamer.com/articles/guides/gta-6-best-early-money-farming-spots-and-secret-cash-stashes/). Confidence: medium.
+- Behind Three Sheets Liquor in Key Lento the red parrot points to a generator, and the vent next to it holds over $1,000. The safe inside the store is separate loot. Sources: [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [GTA BOOM, GTA 6 Early Money: The Three Sheets Liquor Parrot Stash](https://www.gtaboom.com/gta-6-early-money-the-three-sheets-liquor-parrot-stash-555d). Confidence: medium.
+- Buck Me starts at the Fleeca branch in Key Lento, and the tutorial has you move the $100 welcome bonus straight into Family Savings. Sources: [Beebom, GTA 6 Buck Me Mission Guide](https://beebom.com/gta-6-buck-me-mission/), [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide). Confidence: medium.
 
 ## Disputed
 

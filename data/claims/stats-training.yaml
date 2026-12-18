@@ -150,12 +150,12 @@ claims:
     statement:
       ru: "Силу и кардио можно тренировать примерно раз в игровые сутки: следующее окно открывается примерно через день."
       en: "Strength and Cardio can be trained about once per in-game day: the next window opens about a day later."
-    status: verified
+    status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-18
     sources:
       - source: comicbook-stats
         note: "Около суток, протеин полдня"
@@ -163,6 +163,13 @@ claims:
         note: "Одна тренировка в сутки"
       - source: spawningpoint-stats
         note: "Сессия за игровой день"
+    variants:
+      - statement:
+          ru: "За игровые сутки можно провести до трёх тренировок."
+          en: "Up to three workouts can be done per in-game day."
+        sources:
+          - source: thegamer-max-health
+            note: "Up to three workouts per day, целый день в зале не провести"
 
   - id: decay-not-single-miss
     statement:
@@ -409,3 +416,51 @@ claims:
         note: "Три стата"
       - source: insidergaming-fitness
         note: "Strength, cardio, focus"
+
+  - id: gyms-price-list
+    statement:
+      ru: "Взносы в залах: Muscle Sands бесплатно, Grand Majestic Gym $250, Vice Seven Condominiums Gym $450, Dynamix Fitness $600, Venus Fitness $600, Zenith $750, Aichi Condominiums Outdoor Gym $950, Y Hotel Fitness Club $1 200, Ajax Gym (Lawton Theater) $1 800."
+      en: "Gym fees: Muscle Sands free, Grand Majestic Gym $250, Vice Seven Condominiums Gym $450, Dynamix Fitness $600, Venus Fitness $600, Zenith $750, Aichi Condominiums Outdoor Gym $950, Y Hotel Fitness Club $1,200, Ajax Gym (Lawton Theater) $1,800."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: powerpyx-gyms
+        note: "Девять залов и цены"
+      - source: redbull-daily-routine
+        note: "Таблица залов с теми же ценами"
+
+  - id: workout-low-stamina-fails
+    statement:
+      ru: "Тренироваться уставшим не стоит: с низкой выносливостью подход не закончить, и тренировка проваливается."
+      en: "Do not train while exhausted: with low stamina you cannot finish the set, and the workout fails."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: thegamer-max-health
+        note: "Без выносливости подход не закончить, тренировка проваливается"
+      - source: keengamer-stamina
+        note: "Не тренироваться уставшим, ждать окна"
+
+  - id: cardio-machine-score-90
+    statement:
+      ru: "Для зачёта кардио называют счёт от 90: один источник пишет так про бокс, другой про велотренажёр."
+      en: "A score of 90 or more is given as the cardio pass mark: one source says so for boxing, another for the exercise bike."
+    status: unverified
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: beebom-stats
+        note: "Счёт от 90 только у бокса, дорожка и велотренажёр по инструкции"
+      - source: allthings-cardio
+        note: "Счёт от 90 только у велотренажёра"

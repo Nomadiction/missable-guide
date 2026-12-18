@@ -10,7 +10,7 @@ export default defineConfig({
       output: {
         // Libraries change far less often than the app, so they sit in their own files and stay cached across deploys.
         // All of them load at start, so index.html names every one and the offline worker keeps them all.
-        advancedChunks: {
+        codeSplitting: {
           groups: [
             { name: 'react', test: /node_modules[\\/](react|react-dom|scheduler|react-router)[\\/]/ },
             { name: 'telegram', test: /node_modules[\\/](@tma\.js|valibot|fp-ts)[\\/]/ },

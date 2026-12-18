@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 3.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-13.
+Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Tips
 
@@ -33,6 +33,10 @@ Checked on patch: 930.087.001. Date checked: 2026-12-13.
 - The full 100% checklist opens after the finale (Progress > Stats). Sources: [Beebom, GTA 6 Endings](https://beebom.com/gta-6-endings/), [gta.wiki, The End of the Road](https://gta.wiki/wiki/The_End_of_the_Road), [Digit, GTA 6 Endings Explained](https://www.digit.in/features/gaming/gta-6-endings-explained-all-six-outcomes-and-how-to-get-them.html/amp/). Confidence: medium.
 - The post-credits scene: Cal Hampton waits for the hard drive files to decrypt, falls asleep and wakes when they are done. Sources: [Insider Gaming, What's on the Hard Drive in GTA 6? GTA 6 Ending Explained](https://insider-gaming.com/gta-6-hard-drive-ending/), [Beebom, What Is on the Encrypted Hard Drive in GTA 6](https://beebom.com/gta-6-encrypted-hard-drive-contents/), [Player.One, Post-Credits Scene Teases a Mystery](https://www.player.one/gta-6-post-credits-scene-teases-mystery-that-could-lead-dlc-164719), [games.gg, Does Cal betray Jason or die in GTA 6](https://games.gg/grand-theft-auto-vi/guides/does-cal-betray-jason-or-die-in-gta-6-his-ending-explained/). Confidence: low.
 - Finishing the final mission gives the trophy You Gotta Know When to Get Off. Sources: [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [AllThings.How, GTA 6 Trophy and Achievement List](https://allthings.how/?p=366027), [FinalBoss, GTA 6 trophy and achievement guide](https://finalboss.io/gta-6-trophy-achievement-guide). Confidence: low.
+- If Mendez is shot, the couple stay together on good terms and you pick Swim For It, but Family Savings hold less than $2,000,000, Jason stays in prison while Lucia raises their son, and his son visits him in prison. Sources: [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/), [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/). Confidence: medium.
+- In the Stay Down ending Jason dies while Lucia survives and may return to crime. Sources: [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/), [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/). Confidence: medium.
+- In the Defend Jason ending at the tower both protagonists die. Sources: [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/), [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/). Confidence: medium.
+- In the breakup ending Lucia faces the law and then returns to her son, and the couple go separate ways. Sources: [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/), [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/). Confidence: medium.
 
 ## Disputed
 

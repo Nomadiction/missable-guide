@@ -464,3 +464,69 @@ claims:
         note: "Сначала VR-игрок, потом сейф"
       - source: beebom-watches
         note: "Перезагрузка до VR-игрока"
+
+  - id: re-tootsie-cow
+    statement:
+      ru: "В случайной встрече на ферме фермер просит поймать сбежавшую корову Tootsie: за погрузку в прицеп он платит $1 000, а если корову отпустить, денег не будет."
+      en: "In a random encounter at a farm the farmer asks you to catch his runaway cow Tootsie: loading her into the trailer pays $1,000, and setting her free pays nothing."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: gamerant-tootsie
+        note: "Погрузить $1 000, отпустить без денег, фермер злится"
+      - source: finalboss-tootsie
+        note: "Погрузить $1 000, отпустить без оплаты"
+
+  - id: re-manhunt-hunter-knife
+    statement:
+      ru: "Кроме винтовки, с тела Охотника на Hyde Island снимается его нож, Hunter's Knife."
+      en: "Besides the rifle, the Hunter's Knife can be looted from the Hunter's body on Hyde Island."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: keengamer-manhunt
+        note: "Hunter's Knife в списке наград"
+      - source: screenrant-couch-manhunt
+        note: "С Охотника снимаются нож и патроны"
+      - source: vgc-manhunt
+        note: "Нож Охотника на теле"
+
+  - id: re-manhunt-death
+    statement:
+      ru: "Если погибнуть на Hyde Island, герой приходит в себя на большой земле, и за новой попыткой надо снова плыть на остров."
+      en: "Die on Hyde Island and you wake up on the mainland, and must sail back to the island to try again."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: screenrant-couch-manhunt
+        note: "После смерти на большую землю, попытка заново"
+      - source: vgc-manhunt
+        note: "После смерти возвращаешься в Vice City и снова едешь на остров"
+
+  - id: re-ghost-ship-cursed-knife
+    statement:
+      ru: "Ночью у маяка спорят два призрака. Дневник у камина в развалинах дома на островке северо-западнее маяка ведёт к затонувшей лодке к востоку от маяка, на дне в ней лежит Cursed Knife. Этот нож и есть награда за загадку."
+      en: "At night two ghosts argue at the lighthouse. A journal by the fireplace in a ruined house on an islet north-west of the lighthouse leads to a sunken boat east of the lighthouse, where the Cursed Knife lies on the seabed. The knife is the puzzle's reward."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-18
+    sources:
+      - source: vgc-ghost-ship
+        note: "Призраки после 22:00, дневник на островке, лодка к востоку, награда только нож"
+      - source: keengamer-ghost-ship
+        note: "Два призрака, дневник у камина на островке, нож в лодке к востоку, другой награды нет"
