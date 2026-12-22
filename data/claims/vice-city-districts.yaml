@@ -13,18 +13,7 @@ sections:
       ru: "Районы"
       en: "Districts"
     claims:
-      - vc-downtown
-      - vc-little-cuba
-      - vc-la-perle
-      - vc-crosstown
-      - vc-rockridge
-      - vc-stockyard
-      - vc-balsero
-      - vc-salton
-      - vc-tequesta
-      - vc-bayside
-      - vc-southside
-      - vc-peacock-bay
+      - vc-districts
       - vc-decor-district
       - vc-port
       - vc-airport-area
@@ -68,26 +57,17 @@ sections:
       ru: "Соседи"
       en: "Neighbours"
     claims:
-      - adjacent-ocean-beach-washington-beach
-      - adjacent-bayside-crosstown
-      - adjacent-downtown-tequesta
-      - adjacent-crosstown-downtown
-      - adjacent-balsero-salton
-      - adjacent-little-cuba-salton
-      - adjacent-peacock-bay-southside
-      - adjacent-balsero-rockridge
-      - adjacent-crosstown-la-perle
-      - adjacent-crosstown-rockridge
-      - adjacent-downtown-little-cuba
-      - adjacent-little-cuba-crosstown
-      - adjacent-little-cuba-rockridge
-      - adjacent-peacock-bay-tequesta
+      - vc-neighbors-crosstown
+      - vc-neighbors-little-cuba
+      - vc-neighbors-balsero
+      - vc-neighbors-chain
+      - vc-neighbors-beach
 
 claims:
-  - id: vc-downtown
+  - id: vc-districts
     statement:
-      ru: "В Vice City есть район Downtown."
-      en: "Vice City has a district called Downtown."
+      ru: "В Vice City есть районы Downtown, Little Cuba, La Perle, Crosstown, Rockridge, Stockyard, Balsero, Salton, Tequesta, Bayside, Southside и Peacock Bay."
+      en: "Vice City's districts include Downtown, Little Cuba, La Perle, Crosstown, Rockridge, Stockyard, Balsero, Salton, Tequesta, Bayside, Southside and Peacock Bay."
     status: verified
     confidence: medium
     spoiler: 0
@@ -96,211 +76,31 @@ claims:
     checked_at: 2026-12-10
     sources:
       - source: gamerant-tattoo-shops
-        note: "Тату-салон в центре Downtown"
+        note: "Downtown: тату-салон в центре района; Little Cuba: тату-салон; La Perle: тату-салон; Crosstown: тату-салон; Rockridge: на границе с La Perle; Stockyard: тату-салон"
       - source: keengamer-jewelry-stores
-        note: "Магазины Downtown у I-397"
+        note: "Downtown: магазины у I-397; Tequesta: восточнее I-97; Peacock Bay: со стороны города, у I-97"
       - source: svg-map-guide
-        note: "Downtown в списке районов"
-
-  - id: vc-little-cuba
-    statement:
-      ru: "В Vice City есть район Little Cuba."
-      en: "Vice City has a district called Little Cuba."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
+        note: "Downtown: в списке районов; Salton: в списке районов; Bayside: в списке районов"
       - source: redbull-fences
-        note: "Скупщик Ясмани"
-      - source: gamerant-tattoo-shops
-        note: "Тату-салон"
+        note: "Little Cuba: скупщик Ясмани; La Perle: квартира Тайрона; Balsero: скупщик Рэнди"
       - source: keengamer-vc-robberies
-        note: "Casa Guardia"
+        note: "Little Cuba: Casa Guardia; La Perle: укрытия San4San; Stockyard: под развязкой; Balsero: склад Leonida Carrier; Southside: укрытия на севере и юге"
       - source: comicbook-litter-labs
-        note: "Лаборатория"
-
-  - id: vc-la-perle
-    statement:
-      ru: "В Vice City есть район La Perle."
-      en: "Vice City has a district called La Perle."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: redbull-fences
-        note: "Квартира Тайрона"
-      - source: gamerant-tattoo-shops
-        note: "Тату-салон"
-      - source: keengamer-vc-robberies
-        note: "Укрытия San4San"
-      - source: comicbook-litter-labs
-        note: "Лаборатория"
-
-  - id: vc-crosstown
-    statement:
-      ru: "В Vice City есть район Crosstown."
-      en: "Vice City has a district called Crosstown."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: gamerant-tattoo-shops
-        note: "Тату-салон"
-      - source: comicbook-litter-labs
-        note: "Лаборатории"
+        note: "Little Cuba: лаборатория; La Perle: лаборатория; Crosstown: лаборатории; Rockridge: четыре лаборатории; Balsero: три лаборатории; Salton: две лаборатории; Tequesta: лаборатория на северо-западе"
       - source: keengamer-litter-labs
-        note: "У Central Crosstown Lockup"
-
-  - id: vc-rockridge
-    statement:
-      ru: "В Vice City есть район Rockridge."
-      en: "Vice City has a district called Rockridge."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: gamerant-tattoo-shops
-        note: "На границе с La Perle"
-      - source: keengamer-litter-labs
-        note: "У больницы"
-      - source: comicbook-litter-labs
-        note: "Четыре лаборатории"
-
-  - id: vc-stockyard
-    statement:
-      ru: "В Vice City есть район Stockyard."
-      en: "Vice City has a district called Stockyard."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: gamerant-tattoo-shops
-        note: "Тату-салон"
-      - source: keengamer-vc-robberies
-        note: "Под развязкой"
+        note: "Crosstown: у Central Crosstown Lockup; Rockridge: у больницы; Salton: север и юг района"
       - source: beebom-garages
-        note: "Гараж NE 15th Street"
-
-  - id: vc-balsero
-    statement:
-      ru: "В Vice City есть район Balsero."
-      en: "Vice City has a district called Balsero."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: redbull-fences
-        note: "Скупщик Рэнди"
-      - source: keengamer-vc-robberies
-        note: "Склад Leonida Carrier"
-      - source: comicbook-litter-labs
-        note: "Три лаборатории"
-
-  - id: vc-salton
-    statement:
-      ru: "В Vice City есть район Salton."
-      en: "Vice City has a district called Salton."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: keengamer-litter-labs
-        note: "Север и юг Salton"
-      - source: comicbook-litter-labs
-        note: "Две лаборатории"
-      - source: svg-map-guide
-        note: "В списке районов"
-
-  - id: vc-tequesta
-    statement:
-      ru: "В Vice City есть район Tequesta."
-      en: "Vice City has a district called Tequesta."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: keengamer-jewelry-stores
-        note: "Восточнее I-97"
-      - source: comicbook-litter-labs
-        note: "Лаборатория на северо-западе"
-
-  - id: vc-bayside
-    statement:
-      ru: "В Vice City есть район Bayside."
-      en: "Vice City has a district called Bayside."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
+        note: "Stockyard: гараж NE 15th Street"
       - source: redbull-garages
-        note: "Квартира 201"
-      - source: svg-map-guide
-        note: "В списке районов"
+        note: "Bayside: квартира 201; Southside: Southside Storage"
       - source: gtawiki-bayside
-        note: "Своя страница"
-
-  - id: vc-southside
-    statement:
-      ru: "В Vice City есть район Southside."
-      en: "Vice City has a district called Southside."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: keengamer-vc-robberies
-        note: "Укрытия на севере и юге"
-      - source: redbull-garages
-        note: "Southside Storage"
+        note: "Bayside: своя страница"
       - source: gtawiki-southside
-        note: "Своя страница"
-
-  - id: vc-peacock-bay
-    statement:
-      ru: "В Vice City есть район Peacock Bay."
-      en: "Vice City has a district called Peacock Bay."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: keengamer-jewelry-stores
-        note: "Со стороны города, у I-97"
+        note: "Southside: своя страница"
       - source: beebom-locations
-        note: "В списке"
+        note: "Peacock Bay: в списке"
       - source: gtawiki-vicecity
-        note: "В списке"
+        note: "Peacock Bay: в списке"
 
   - id: vc-decor-district
     statement:
@@ -324,8 +124,8 @@ claims:
 
   - id: vc-port
     statement:
-      ru: "В Vice City есть порт Port Vice City."
-      en: "Vice City has a port area called Port Vice City."
+      ru: "У Vice City есть свой порт, Port Vice City."
+      en: "Vice City has its own port, Port Vice City."
     status: verified
     confidence: low
     spoiler: 0
@@ -344,8 +144,8 @@ claims:
 
   - id: vc-airport-area
     statement:
-      ru: "Международный аэропорт Vice City (VCIA) это отдельное место округа Vice-Dale, а не район города."
-      en: "Vice City International Airport (VCIA) is a separate place in Vice-Dale County, not a city district."
+      ru: "Международный аэропорт Vice City (VCIA) не входит в районы города: это отдельное место в округе Vice-Dale."
+      en: "Vice City International Airport (VCIA) is not one of the city's districts: it is a separate place in Vice-Dale County."
     status: verified
     confidence: low
     spoiler: 0
@@ -364,8 +164,8 @@ claims:
 
   - id: vc-old-names-absent
     statement:
-      ru: "Дорелизных названий Little Haiti, Vice Point и VC Port нет среди районов игры."
-      en: "The pre-release names Little Haiti, Vice Point and VC Port are not among the game's districts."
+      ru: "Районов Little Haiti, Vice Point и VC Port в игре нет: эти названия ходили до выхода."
+      en: "The game has no districts called Little Haiti, Vice Point or VC Port: those names were around before release."
     status: verified
     confidence: low
     spoiler: 0
@@ -386,8 +186,8 @@ claims:
 
   - id: vc-la-perle-little-haiti
     statement:
-      ru: "La Perle это игровой вариант майамского района Little Haiti."
-      en: "La Perle is the game's version of Miami's Little Haiti."
+      ru: "Прообраз La Perle: майамский район Little Haiti."
+      en: "La Perle is modelled on Miami's Little Haiti."
     status: verified
     confidence: low
     spoiler: 0
@@ -404,8 +204,8 @@ claims:
 
   - id: vice-beach-east
     statement:
-      ru: "Vice Beach лежит восточнее материковой части Vice City, через залив с островами."
-      en: "Vice Beach lies east of mainland Vice City, across a bay with islands in between."
+      ru: "Vice Beach лежит на востоке, через залив от материковой части Vice City. Между ними острова."
+      en: "Vice Beach lies to the east, across the bay from mainland Vice City. There are islands in between."
     status: verified
     confidence: medium
     spoiler: 0
@@ -424,8 +224,8 @@ claims:
 
   - id: vice-beach-parts
     statement:
-      ru: "Ocean Beach и Washington Beach это части Vice Beach, а не Vice City."
-      en: "Ocean Beach and Washington Beach are parts of Vice Beach, not of Vice City."
+      ru: "Ocean Beach и Washington Beach относятся к Vice Beach, а не к Vice City."
+      en: "Ocean Beach and Washington Beach belong to Vice Beach, not to Vice City."
     status: verified
     confidence: medium
     spoiler: 0
@@ -444,8 +244,8 @@ claims:
 
   - id: ocean-beach-south
     statement:
-      ru: "Ocean Beach это южная часть Vice Beach, Washington Beach лежит севернее."
-      en: "Ocean Beach is the southern part of Vice Beach, and Washington Beach lies further north."
+      ru: "Ocean Beach занимает юг Vice Beach, Washington Beach лежит севернее."
+      en: "Ocean Beach takes up the south of Vice Beach, and Washington Beach is further north."
     status: verified
     confidence: medium
     spoiler: 0
@@ -460,8 +260,8 @@ claims:
 
   - id: vice-beach-separate-city
     statement:
-      ru: "Vice Beach это отдельный город агломерации, а не район Vice City."
-      en: "Vice Beach is a separate city of the metro area, not a district of Vice City."
+      ru: "Vice Beach это отдельный город рядом с Vice City, а не его район."
+      en: "Vice Beach is a separate city next to Vice City, not one of its districts."
     status: verified
     confidence: low
     spoiler: 0
@@ -496,8 +296,8 @@ claims:
 
   - id: rockridge-borders-la-perle
     statement:
-      ru: "Rockridge граничит с La Perle, Rockridge с юго-западной стороны."
-      en: "Rockridge borders La Perle, with Rockridge on the south-west side."
+      ru: "Rockridge примыкает к La Perle с юго-запада."
+      en: "Rockridge borders La Perle from the south-west."
     status: verified
     confidence: medium
     spoiler: 0
@@ -512,8 +312,8 @@ claims:
 
   - id: stockyard-east-of-la-perle
     statement:
-      ru: "Stockyard лежит сразу восточнее La Perle."
-      en: "Stockyard lies right east of La Perle."
+      ru: "Stockyard начинается сразу к востоку от La Perle."
+      en: "Stockyard starts right east of La Perle."
     status: verified
     confidence: medium
     spoiler: 0
@@ -528,8 +328,8 @@ claims:
 
   - id: little-cuba-borders-rockridge
     statement:
-      ru: "Little Cuba лежит к югу от Rockridge."
-      en: "Little Cuba lies south of Rockridge."
+      ru: "Little Cuba лежит южнее Rockridge."
+      en: "Little Cuba is south of Rockridge."
     status: verified
     confidence: medium
     spoiler: 0
@@ -544,8 +344,8 @@ claims:
 
   - id: balsero-west-of-river
     statement:
-      ru: "Balsero лежит на западном берегу реки, севернее аэропорта."
-      en: "Balsero lies on the west bank of the river, north of the airport."
+      ru: "Balsero стоит на западном берегу реки, севернее аэропорта."
+      en: "Balsero is on the west bank of the river, north of the airport."
     status: verified
     confidence: medium
     spoiler: 0
@@ -560,8 +360,8 @@ claims:
 
   - id: southside-south
     statement:
-      ru: "Southside это крайний юг Vice City, южнее аэропорта."
-      en: "Southside is the far south of Vice City, below the airport."
+      ru: "Southside это самый юг Vice City, ещё южнее аэропорта."
+      en: "Southside is the far south of Vice City, even further south than the airport."
     status: verified
     confidence: medium
     spoiler: 0
@@ -576,7 +376,7 @@ claims:
 
   - id: bayside-north
     statement:
-      ru: "Bayside лежит на севере Vice City."
+      ru: "Bayside находится на севере Vice City."
       en: "Bayside is in the north of Vice City."
     status: verified
     confidence: medium
@@ -592,8 +392,8 @@ claims:
 
   - id: tequesta-retreat-island
     statement:
-      ru: "Tequesta Retreat это остров восточнее Tequesta, к нему ведёт мост."
-      en: "Tequesta Retreat is an island east of Tequesta, reached by a bridge."
+      ru: "Tequesta Retreat это остров к востоку от Tequesta, туда ведёт мост."
+      en: "Tequesta Retreat is an island east of Tequesta, and a bridge takes you there."
     status: verified
     confidence: medium
     spoiler: 0
@@ -608,8 +408,8 @@ claims:
 
   - id: waxman-route
     statement:
-      ru: "С материка на Ocean Beach ведёт дорога через Waxman Island."
-      en: "A road across Waxman Island leads from the mainland to Ocean Beach."
+      ru: "С материка на Ocean Beach можно проехать через Waxman Island."
+      en: "You can drive from the mainland to Ocean Beach across Waxman Island."
     status: verified
     confidence: medium
     spoiler: 0
@@ -638,8 +438,8 @@ claims:
 
   - id: rialto-route
     statement:
-      ru: "Второй путь между центром и Vice Beach идёт через острова Rialto, Vespucci Island посередине."
-      en: "A second route between downtown and Vice Beach crosses the Rialto Islands, with Vespucci Island in the middle."
+      ru: "Второй путь из центра в Vice Beach идёт через острова Rialto, посередине будет Vespucci Island."
+      en: "A second route from downtown to Vice Beach crosses the Rialto Islands, with Vespucci Island halfway."
     status: verified
     confidence: medium
     spoiler: 0
@@ -654,8 +454,8 @@ claims:
 
   - id: la-perle-san4san
     statement:
-      ru: "La Perle это территория банды San4San."
-      en: "La Perle is San4San gang territory."
+      ru: "La Perle держит банда San4San."
+      en: "La Perle is San4San turf."
     status: verified
     confidence: medium
     spoiler: 0
@@ -670,8 +470,8 @@ claims:
 
   - id: southside-ptt
     statement:
-      ru: "Southside это территория банды PTT Youngin$."
-      en: "Southside is PTT Youngin$ gang territory."
+      ru: "Southside держит банда PTT Youngin$."
+      en: "Southside is PTT Youngin$ turf."
     status: verified
     confidence: medium
     spoiler: 0
@@ -686,8 +486,8 @@ claims:
 
   - id: rockridge-hospital
     statement:
-      ru: "В Rockridge стоят больница Vice City и стадион Fleeca Field."
-      en: "Rockridge holds Vice City Hospital and the Fleeca Field stadium."
+      ru: "В Rockridge находятся больница Vice City и стадион Fleeca Field."
+      en: "Vice City Hospital and the Fleeca Field stadium are in Rockridge."
     status: verified
     confidence: medium
     spoiler: 0
@@ -702,8 +502,8 @@ claims:
 
   - id: ingame-district-labels
     statement:
-      ru: "На карте в игре при полном отдалении подписаны только Vice City, Vice Beach и VCIA, без районов; есть ли подписи районов вблизи, не подтверждено."
-      en: "Zoomed out, the in-game map labels only Vice City, Vice Beach and VCIA, with no districts; district labels at closer zoom are unconfirmed."
+      ru: "Если отдалить карту в игре до конца, на ней подписаны только Vice City, Vice Beach и VCIA, без районов. Появляются ли названия районов вблизи, не подтверждено."
+      en: "Zoom the in-game map all the way out and it names only Vice City, Vice Beach and VCIA, with no districts. Whether district names appear closer in is unconfirmed."
     status: disputed
     confidence: low
     spoiler: 0
@@ -715,16 +515,16 @@ claims:
         note: "Снимок карты: районов нет"
     variants:
       - statement:
-          ru: "Карта в игре подписывает районы Vice City."
-          en: "The in-game map labels the Vice City districts."
+          ru: "На карте в игре районы Vice City подписаны."
+          en: "The in-game map does name the Vice City districts."
         sources:
           - source: outputlag-map
             note: "Районы подписаны"
 
-  - id: adjacent-ocean-beach-washington-beach
+  - id: vc-neighbors-crosstown
     statement:
-      ru: "Районы Ocean Beach и Washington Beach соседние на карте."
-      en: "Ocean Beach and Washington Beach are neighbouring districts on the map."
+      ru: "Рядом с Crosstown лежат Bayside, La Perle, Downtown, Rockridge и Little Cuba."
+      en: "Crosstown is next to Bayside, La Perle, Downtown, Rockridge and Little Cuba."
     status: verified
     confidence: low
     spoiler: 0
@@ -733,14 +533,14 @@ claims:
     checked_at: 2026-12-11
     sources:
       - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
+        note: "Ближайшие ориентиры каждой пары районов стоят вплотную"
       - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
+        note: "Подписи каждой пары районов рядом"
 
-  - id: adjacent-bayside-crosstown
+  - id: vc-neighbors-little-cuba
     statement:
-      ru: "Районы Bayside и Crosstown соседние на карте."
-      en: "Bayside and Crosstown are neighbouring districts on the map."
+      ru: "Кроме Crosstown, рядом с Little Cuba лежат Downtown, Rockridge и Salton."
+      en: "Besides Crosstown, Little Cuba is next to Downtown, Rockridge and Salton."
     status: verified
     confidence: low
     spoiler: 0
@@ -749,14 +549,14 @@ claims:
     checked_at: 2026-12-11
     sources:
       - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
+        note: "Ближайшие ориентиры каждой пары районов стоят вплотную"
       - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
+        note: "Подписи каждой пары районов рядом"
 
-  - id: adjacent-downtown-tequesta
+  - id: vc-neighbors-balsero
     statement:
-      ru: "Районы Downtown и Tequesta соседние на карте."
-      en: "Downtown and Tequesta are neighbouring districts on the map."
+      ru: "Рядом с Balsero лежат Rockridge и Salton."
+      en: "Balsero is next to Rockridge and Salton."
     status: verified
     confidence: low
     spoiler: 0
@@ -765,14 +565,14 @@ claims:
     checked_at: 2026-12-11
     sources:
       - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
+        note: "Ближайшие ориентиры каждой пары районов стоят вплотную"
       - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
+        note: "Подписи каждой пары районов рядом"
 
-  - id: adjacent-crosstown-downtown
+  - id: vc-neighbors-chain
     statement:
-      ru: "Районы Crosstown и Downtown соседние на карте."
-      en: "Crosstown and Downtown are neighbouring districts on the map."
+      ru: "Downtown, Tequesta, Peacock Bay и Southside лежат цепочкой: каждый рядом со следующим."
+      en: "Downtown, Tequesta, Peacock Bay and Southside form a chain, each next to the one after it."
     status: verified
     confidence: low
     spoiler: 0
@@ -781,14 +581,14 @@ claims:
     checked_at: 2026-12-11
     sources:
       - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
+        note: "Ближайшие ориентиры каждой пары районов стоят вплотную"
       - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
+        note: "Подписи каждой пары районов рядом"
 
-  - id: adjacent-balsero-salton
+  - id: vc-neighbors-beach
     statement:
-      ru: "Районы Balsero и Salton соседние на карте."
-      en: "Balsero and Salton are neighbouring districts on the map."
+      ru: "Ocean Beach и Washington Beach в Vice Beach лежат рядом."
+      en: "In Vice Beach, Ocean Beach and Washington Beach are next to each other."
     status: verified
     confidence: low
     spoiler: 0
@@ -799,148 +599,4 @@ claims:
       - source: gtadb-landmarks
         note: "Ближайшие ориентиры двух районов стоят вплотную"
       - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
-
-  - id: adjacent-little-cuba-salton
-    statement:
-      ru: "Районы Little Cuba и Salton соседние на карте."
-      en: "Little Cuba and Salton are neighbouring districts on the map."
-    status: verified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
-      - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
-
-  - id: adjacent-peacock-bay-southside
-    statement:
-      ru: "Районы Peacock Bay и Southside соседние на карте."
-      en: "Peacock Bay and Southside are neighbouring districts on the map."
-    status: verified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
-      - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
-
-  - id: adjacent-balsero-rockridge
-    statement:
-      ru: "Районы Balsero и Rockridge соседние на карте."
-      en: "Balsero and Rockridge are neighbouring districts on the map."
-    status: verified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
-      - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
-
-  - id: adjacent-crosstown-la-perle
-    statement:
-      ru: "Районы Crosstown и La Perle соседние на карте."
-      en: "Crosstown and La Perle are neighbouring districts on the map."
-    status: verified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
-      - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
-
-  - id: adjacent-crosstown-rockridge
-    statement:
-      ru: "Районы Crosstown и Rockridge соседние на карте."
-      en: "Crosstown and Rockridge are neighbouring districts on the map."
-    status: verified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
-      - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
-
-  - id: adjacent-downtown-little-cuba
-    statement:
-      ru: "Районы Downtown и Little Cuba соседние на карте."
-      en: "Downtown and Little Cuba are neighbouring districts on the map."
-    status: verified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
-      - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
-
-  - id: adjacent-little-cuba-crosstown
-    statement:
-      ru: "Районы Little Cuba и Crosstown соседние на карте."
-      en: "Little Cuba and Crosstown are neighbouring districts on the map."
-    status: verified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
-      - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
-
-  - id: adjacent-little-cuba-rockridge
-    statement:
-      ru: "Районы Little Cuba и Rockridge соседние на карте."
-      en: "Little Cuba and Rockridge are neighbouring districts on the map."
-    status: verified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
-      - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
-
-  - id: adjacent-peacock-bay-tequesta
-    statement:
-      ru: "Районы Peacock Bay и Tequesta соседние на карте."
-      en: "Peacock Bay and Tequesta are neighbouring districts on the map."
-    status: verified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: gtadb-landmarks
-        note: "Ближайшие ориентиры двух районов стоят вплотную"
-      - source: rockstar-leonida-poster
-        note: "Подписи районов рядом"
+        note: "Подписи двух районов рядом"

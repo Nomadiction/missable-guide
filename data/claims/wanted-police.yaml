@@ -54,7 +54,6 @@ sections:
     claims:
       - arrest-cash-cap
       - arrest-cash-lost
-      - arrest-buckme-fee
       - arrest-fee-amount
       - arrest-bank-protects
       - arrest-stash-bags-lost
@@ -84,8 +83,8 @@ sections:
 claims:
   - id: wanted-six-stars
     statement:
-      ru: "Розыск достигает шести звёзд."
-      en: "The wanted level goes up to six stars."
+      ru: "Максимум розыска: шесть звёзд."
+      en: "The wanted level tops out at six stars."
     status: verified
     confidence: medium
     spoiler: 1
@@ -106,8 +105,8 @@ claims:
 
   - id: wanted-needs-report
     statement:
-      ru: "Полиция приходит, только если о преступлении сообщили: свидетель, сигнализация, камера или трекер угнанной машины."
-      en: "Police come only once a crime is reported: a witness, an alarm, a camera or a stolen car's tracker."
+      ru: "Полиция приедет, только если о преступлении сообщит свидетель, сигнализация, камера или трекер в угнанной машине."
+      en: "Police won't come until the crime is reported: by a witness, an alarm, a camera or a stolen car's tracker."
     status: verified
     confidence: medium
     spoiler: 1
@@ -124,8 +123,8 @@ claims:
 
   - id: wanted-restricted-areas
     statement:
-      ru: "В охраняемых зонах (военная база, угон самолёта в аэропорту) погоня начинается сразу, без свидетеля, и даёт не меньше 4 звёзд."
-      en: "Restricted areas (the military base, stealing a plane at the airport) start a chase at once, no witness needed, at 4 stars or more."
+      ru: "В охраняемых зонах свидетель не нужен: на военной базе или при угоне самолёта в аэропорту погоня начнётся сразу, минимум с 4 звёзд."
+      en: "Restricted areas need no witness: at the military base, or if you steal a plane at the airport, the chase starts at once with at least 4 stars."
     status: verified
     confidence: medium
     spoiler: 1
@@ -142,8 +141,8 @@ claims:
 
   - id: wanted-hollow-stars
     statement:
-      ru: "Полые звёзды значат, что о преступлении сообщили, но подозреваемый неизвестен."
-      en: "Hollow stars mean a crime was reported but the suspect is unknown."
+      ru: "Пустые звёзды значат, что о преступлении уже сообщили, но полиция не знает, что это вы."
+      en: "Hollow stars mean the crime was reported, but the police don't know it was you."
     status: verified
     confidence: medium
     spoiler: 1
@@ -164,8 +163,8 @@ claims:
 
   - id: wanted-solid-white
     statement:
-      ru: "Сплошные белые звёзды значат, что полиция видит игрока и преследует."
-      en: "Solid white stars mean the police see you and are chasing."
+      ru: "Сплошные белые звёзды значат, что полиция вас видит и гонится за вами."
+      en: "Solid white stars mean the police see you and are chasing you."
     status: verified
     confidence: medium
     spoiler: 1
@@ -186,8 +185,8 @@ claims:
 
   - id: wanted-flashing-color
     statement:
-      ru: "Когда полиция потеряла героя и ищет, звёзды становятся серыми."
-      en: "When the police lose you and search, the stars turn grey."
+      ru: "Когда полиция потеряла вас и ищет, звёзды становятся серыми."
+      en: "When the police lose you and start searching, the stars turn grey."
     status: disputed
     confidence: low
     spoiler: 1
@@ -211,16 +210,16 @@ claims:
           - source: stealthygaming-wanted
             note: "Мигающие белые звёзды"
       - statement:
-          ru: "Звёзды сплошные красные, пока героя ищут."
-          en: "Solid red stars while the hero is searched for."
+          ru: "Пока вас ищут, звёзды сплошные красные."
+          en: "While they search for you, the stars are solid red."
         sources:
           - source: gtawiki-wanted-vi
             note: "Сплошные красные звёзды, пока герой в зоне поиска; раньше писал белые"
 
   - id: wanted-red-stars
     statement:
-      ru: "Красные звёзды значат, что прямой погони нет, но игрок в зоне розыска, и у полиции есть его приметы."
-      en: "Red stars mean no direct chase, but you are in the search zone and the police have your description."
+      ru: "Красные звёзды значат, что прямой погони нет, но вы в зоне розыска, и полиция знает ваши приметы."
+      en: "Red stars mean nobody is chasing you right now, but you are in the search zone and the police have your description."
     status: verified
     confidence: medium
     spoiler: 1
@@ -239,8 +238,8 @@ claims:
 
   - id: wanted-red-outline
     statement:
-      ru: "Красный контур звёзд значит, что игрок в зоне розыска, но текущим приметам уже не соответствует."
-      en: "A red star outline means you are in the search zone but no longer match the description."
+      ru: "Красный контур звёзд значит, что вы в зоне розыска, но под приметы уже не подходите."
+      en: "Stars with a red outline mean you are in the search zone but no longer match the description."
     status: verified
     confidence: medium
     spoiler: 1
@@ -257,8 +256,8 @@ claims:
 
   - id: wanted-heat-icons
     statement:
-      ru: "Под звёздами стоят иконки того, что знает полиция: лицо, одежда, машина, оружие, напарник и камеры."
-      en: "Icons under the stars show what the police know: face, clothes, car, weapon, partner and cameras."
+      ru: "Значки под звёздами показывают, какие приметы есть у полиции: лицо, одежда, машина, оружие, напарник, камеры."
+      en: "The icons under the stars show what the police go by: face, clothes, car, weapon, partner, cameras."
     status: verified
     confidence: medium
     spoiler: 1
@@ -277,8 +276,8 @@ claims:
 
   - id: wanted-forces
     statement:
-      ru: "При 1 звезде едут пара офицеров, с 3 звёзд добавляются вертолёт, собаки и блокпосты, с 4 звёзд SWAT и истребители."
-      en: "At 1 star a couple of officers come, from 3 stars a helicopter, dogs and roadblocks join, from 4 stars SWAT and fighter jets."
+      ru: "За 1 звезду приедет пара полицейских. С 3 звёзд добавятся вертолёт, собаки и блокпосты, с 4 звёзд SWAT и истребители."
+      en: "At 1 star a couple of officers show up. From 3 stars you also get a helicopter, dogs and roadblocks, from 4 stars SWAT and fighter jets."
     status: verified
     confidence: medium
     spoiler: 1
@@ -295,8 +294,8 @@ claims:
 
   - id: wanted-six-stars-no-escape
     statement:
-      ru: "При шести звёздах зона розыска накрывает всю карту, и погоня кончается только арестом или смертью."
-      en: "At six stars the search zone covers the whole map and the chase ends only in arrest or death."
+      ru: "От шести звёзд не уйти: зона розыска накрывает всю карту, и погоня кончится только арестом или смертью."
+      en: "You can't escape six stars: the search zone covers the whole map, and the chase ends only in arrest or death."
     status: verified
     confidence: medium
     spoiler: 1
@@ -315,8 +314,8 @@ claims:
 
   - id: wanted-police-via-focus
     statement:
-      ru: "Полицейских нет на миникарте, их видно через Focus."
-      en: "Police are not on the minimap, you see them through Focus."
+      ru: "На миникарте полицейских нет, ищите их через Focus."
+      en: "The minimap doesn't show police, so use Focus to spot them."
     status: verified
     confidence: medium
     spoiler: 1
@@ -331,8 +330,8 @@ claims:
 
   - id: wanted-escape-order
     statement:
-      ru: "Чтобы уйти, сначала разорвите зрительный контакт, потом выйдите из красной зоны и не возвращайтесь: новое преступление или замеченная примета в зоне возвращают прежний уровень."
-      en: "To escape, break line of sight first, then leave the red zone and stay out: a new crime or a spotted feature inside the zone restores the level."
+      ru: "Чтобы уйти от полиции, сначала скройтесь из виду, потом выйдите из красной зоны и не возвращайтесь. Если в зоне вы снова нарушите закон или вас узнают по приметам, прежний уровень вернётся."
+      en: "To lose the police, break line of sight first, then leave the red zone and stay out. If you commit another crime there or get recognised by your description, the old level comes back."
     status: verified
     confidence: medium
     spoiler: 1
@@ -353,8 +352,8 @@ claims:
 
   - id: wanted-change-clothes
     statement:
-      ru: "Смена одежды целиком снимает иконку одежды: магазин, гардероб убежища или запасной комплект в багажнике своей машины. Одной вещи мало."
-      en: "A full change of clothes clears the clothing icon: a store, a safehouse wardrobe or a spare outfit in your own car's trunk. One item is not enough."
+      ru: "Чтобы убрать значок одежды, переоденьтесь целиком: одной вещи мало. Подойдёт магазин, гардероб в убежище или запасной комплект в багажнике своей машины."
+      en: "To clear the clothing icon, change your whole outfit: one item is not enough. Use a store, a safehouse wardrobe or a spare outfit in your own car's trunk."
     status: verified
     confidence: medium
     spoiler: 1
@@ -373,7 +372,7 @@ claims:
 
   - id: wanted-face-icon
     statement:
-      ru: "Иконку лица снимают аксессуары или новая причёска."
+      ru: "Значок лица убирают аксессуары или новая причёска."
       en: "Accessories or a new haircut clear the face icon."
     status: verified
     confidence: medium
@@ -393,8 +392,8 @@ claims:
 
   - id: wanted-mask-after
     statement:
-      ru: "Маска, надетая уже после преступления, иконку лица не убирает."
-      en: "A mask put on after the crime does not clear the face icon."
+      ru: "Если надеть маску уже после преступления, значок лица останется."
+      en: "If you put a mask on after the crime, the face icon stays."
     status: disputed
     confidence: low
     spoiler: 1
@@ -408,8 +407,8 @@ claims:
         note: "Маска после ограбления, значок остался"
     variants:
       - statement:
-          ru: "Шляпу, очки или маску можно надеть в любой момент, и иконка уйдёт."
-          en: "A hat, glasses or mask can go on at any time and the icon clears."
+          ru: "Шляпу, очки или маску можно надеть в любой момент, и значок пропадёт."
+          en: "You can put on a hat, glasses or a mask at any time, and the icon goes away."
         sources:
           - source: pushsquare-wanted
             note: "В любой момент"
@@ -420,8 +419,8 @@ claims:
 
   - id: wanted-weapon-icon
     statement:
-      ru: "Пистолет можно убрать в кобуру, а длинное оружие видно и убранным: его надо положить в багажник или выбросить."
-      en: "A pistol can be holstered, but a long gun stays visible: put it in the trunk or drop it."
+      ru: "Чтобы пистолет не был виден, достаточно убрать его в кобуру. Длинное оружие видно, даже если его убрать: положите его в багажник или выбросьте."
+      en: "A pistol can simply go in its holster. A long gun shows even when put away, so leave it in the trunk or drop it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -438,8 +437,8 @@ claims:
 
   - id: wanted-split-up
     statement:
-      ru: "Если Джейсон и Люсия расходятся, иконка напарника снимается."
-      en: "If Jason and Lucia split up, the partner icon clears."
+      ru: "Если Джейсон и Люсия разойдутся, значок напарника пропадёт."
+      en: "If Jason and Lucia split up, the partner icon goes away."
     status: verified
     confidence: medium
     spoiler: 1
@@ -458,8 +457,8 @@ claims:
 
   - id: wanted-split-up-star
     statement:
-      ru: "Если разойтись, снимается значок узнанной пары, а если розыск поднял именно он, может уйти и звезда."
-      en: "Splitting up clears the recognised-couple icon, and if that clue raised the wanted level, a star can drop too."
+      ru: "Если разойтись, значок узнанной пары пропадёт. Если розыск вырос именно из-за него, может уйти и звезда."
+      en: "Splitting up clears the recognised-couple icon. If that is what raised the level, a star can go away too."
     status: verified
     confidence: low
     spoiler: 1
@@ -482,8 +481,8 @@ claims:
 
   - id: wanted-cctv
     statement:
-      ru: "Обычную камеру можно разбить на месте, облачную нельзя: тревога всё равно сработает."
-      en: "A regular camera can be smashed on the spot, a cloud camera cannot: the alarm goes off anyway."
+      ru: "Обычную камеру можно разбить прямо на месте. С облачной это не поможет: тревога всё равно сработает."
+      en: "You can smash a regular camera on the spot. With a cloud camera that won't help: the alarm goes off anyway."
     status: verified
     confidence: medium
     spoiler: 1
@@ -514,8 +513,8 @@ claims:
 
   - id: wanted-no-lowering-cheat
     statement:
-      ru: "Чит-кода на снижение розыска нет."
-      en: "There is no cheat to lower the wanted level."
+      ru: "Чит-кода, который снижает розыск, нет."
+      en: "No cheat code lowers the wanted level."
     status: verified
     confidence: medium
     spoiler: 1
@@ -530,8 +529,8 @@ claims:
 
   - id: wanted-six-stars-disguise
     statement:
-      ru: "При шести звёздах смена одежды, внешности и машины звёзды не снижает."
-      en: "At six stars changing clothes, looks or car does not lower the stars."
+      ru: "При шести звёздах маскировка не поможет: ни одежда, ни внешность, ни другая машина звёзд не убавят."
+      en: "At six stars a disguise won't help: new clothes, a new look or another car won't lower the stars."
     status: verified
     confidence: medium
     spoiler: 1
@@ -546,8 +545,8 @@ claims:
 
   - id: wanted-dont-kill-cops
     statement:
-      ru: "Стрельба по полиции и убийства поднимают уровень, лучше бить по колёсам или прижимать огнём."
-      en: "Shooting and killing police raises the level, aim for tires or use suppressing fire instead."
+      ru: "Не стреляйте в полицейских и не убивайте их: розыск вырастет. Лучше бейте по колёсам или прижимайте полицейских огнём."
+      en: "Don't shoot or kill police: the wanted level goes up. Aim for the tires or pin the officers down with fire instead."
     status: verified
     confidence: medium
     spoiler: 1
@@ -564,8 +563,8 @@ claims:
 
   - id: arrest-cash-cap
     statement:
-      ru: "Наличных при себе не больше $20 000."
-      en: "You carry at most $20,000 in cash."
+      ru: "С собой можно носить не больше $20 000 наличными."
+      en: "You can carry at most $20,000 in cash."
     status: verified
     confidence: medium
     spoiler: 1
@@ -582,8 +581,8 @@ claims:
 
   - id: arrest-cash-lost
     statement:
-      ru: "При аресте и смерти теряются все наличные при себе, и ещё небольшой сбор списывается с текущего счёта BuckMe."
-      en: "Arrest or death costs all pocket cash, plus a small fee from your BuckMe checking account."
+      ru: "При аресте или смерти вы теряете все наличные при себе, а с текущего счёта BuckMe уходит небольшой сбор."
+      en: "If you are arrested or die, you lose all the cash on you, and a small fee comes out of your BuckMe checking account."
     status: verified
     confidence: low
     spoiler: 1
@@ -592,11 +591,11 @@ claims:
     checked_at: 2026-12-11
     sources:
       - source: gamerant-arrested
-        note: "Все наличные"
+        note: "Все наличные и сбор BuckMe"
       - source: redbull-wanted-heat
         note: "То же"
       - source: gamesgg-die-arrested
-        note: "То же"
+        note: "Все наличные"
       - source: gtabase-wanted-heat
         note: "Все наличные и сбор BuckMe"
       - source: meowdb-wanted-level
@@ -607,31 +606,15 @@ claims:
         note: "Все наличные и сбор со счёта"
       - source: gamingpromax-arrested
         note: "То же"
-
-  - id: arrest-buckme-fee
-    statement:
-      ru: "При аресте и смерти со счёта BuckMe списывается сбор."
-      en: "Arrest and death take a fee from your BuckMe account."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: gamerant-arrested
-        note: "Сбор"
       - source: gamerant-die-or-surrender
-        note: "То же"
-      - source: redbull-wanted-heat
-        note: "То же"
+        note: "Сбор BuckMe"
       - source: gamespot-arrested
         note: "То же"
 
   - id: arrest-fee-amount
     statement:
-      ru: "Сбор при аресте и смерти не фиксированный: в примерах от $25 до $3 739."
-      en: "The arrest and death fee is not fixed: examples run from $25 to $3,739."
+      ru: "Сбор за арест или смерть бывает разным: в известных примерах от $25 до $3 739."
+      en: "The fee for an arrest or death varies: known examples run from $25 to $3,739."
     status: disputed
     confidence: low
     spoiler: 1
@@ -651,8 +634,8 @@ claims:
         note: "Небольшой"
     variants:
       - statement:
-          ru: "Сбор не больше $843 и берётся с главы 2."
-          en: "The fee is at most $843 and starts in Chapter 2."
+          ru: "Сбор не больше $843, и берут его начиная с главы 2."
+          en: "The fee is at most $843, and it starts in Chapter 2."
         sources:
           - source: gamerant-die-or-surrender
             note: "До $843"
@@ -661,8 +644,8 @@ claims:
 
   - id: arrest-bank-protects
     statement:
-      ru: "Деньги на счёте BuckMe и в тайнике под полом при аресте и смерти не теряются, счёт открывает миссия Buck Me в главе 1."
-      en: "Money in BuckMe and the floor stash survives arrest and death, and Buck Me in Chapter 1 opens the account."
+      ru: "Деньги на счёте BuckMe и в тайнике под полом при аресте и смерти остаются, со счёта уйдёт только сбор. Счёт открывается в главе 1, в миссии Buck Me."
+      en: "You keep the money in your BuckMe account and the floor stash when you are arrested or die, apart from a fee from the account. The account opens in Chapter 1, in the Buck Me mission."
     status: verified
     confidence: medium
     spoiler: 1
@@ -673,14 +656,14 @@ claims:
       - source: pcgamer-bank-cash
         note: "Банк и тайник"
       - source: gamerant-arrested
-        note: "То же"
+        note: "Банк и тайник, со счёта сбор"
       - source: redbull-wanted-heat
-        note: "То же"
+        note: "Банк и тайник, со счёта сбор"
 
   - id: arrest-stash-bags-lost
     statement:
-      ru: "Сумки с награбленным при аресте и смерти теряются."
-      en: "Stash bags are lost on arrest and death."
+      ru: "Сумки с добычей при аресте и смерти пропадают."
+      en: "You lose your loot bags when you are arrested or die."
     status: verified
     confidence: medium
     spoiler: 1
@@ -699,8 +682,8 @@ claims:
 
   - id: arrest-impound-conditions
     statement:
-      ru: "Узнанную полицией личную машину могут эвакуировать и когда её бросили, и когда героя арестовали в ней."
-      en: "A personal car the police recognised can be impounded both when you abandon it and when you are arrested in it."
+      ru: "Если полиция узнала вашу личную машину, её могут увезти на штрафстоянку: и когда вы её бросили, и когда вас арестовали в ней."
+      en: "If the police recognised your personal car, it can end up in the impound lot, both when you abandon it and when you are arrested in it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -729,8 +712,8 @@ claims:
 
   - id: arrest-respawn-place
     statement:
-      ru: "После ареста игрок появляется в последнем убежище или рядом с ним."
-      en: "After an arrest you respawn at or near your last safehouse."
+      ru: "После ареста вы появитесь в последнем убежище или рядом с ним."
+      en: "After an arrest you respawn at your last safehouse or near it."
     status: disputed
     confidence: low
     spoiler: 1
@@ -744,13 +727,13 @@ claims:
         note: "То же"
     variants:
       - statement:
-          ru: "Игрок появляется рядом с местом ареста."
+          ru: "Вы появитесь рядом с местом ареста."
           en: "You respawn near the arrest spot."
         sources:
           - source: gamesgg-die-arrested
             note: "Рядом с местом"
       - statement:
-          ru: "Игрок появляется рядом с местом ареста, а не у полиции."
+          ru: "Вы появитесь рядом с местом ареста, а не у полицейского участка."
           en: "You respawn near where you were busted, not at a police station."
         sources:
           - source: gtawiki-busted
@@ -758,8 +741,8 @@ claims:
 
   - id: surrender-how
     statement:
-      ru: "Сдаться можно, зажав R1 с убранным оружием, и дождаться наручников."
-      en: "Surrender by holding R1 with your weapon away and waiting for the cuffs."
+      ru: "Чтобы сдаться, уберите оружие, зажмите R1 и дождитесь наручников."
+      en: "To surrender, put your weapon away, hold R1 and wait for the cuffs."
     status: verified
     confidence: medium
     spoiler: 1
@@ -776,8 +759,8 @@ claims:
 
   - id: surrender-two-stars
     statement:
-      ru: "Сдаться можно только при двух звёздах и меньше, и не с оружием в руках."
-      en: "You can surrender only at two stars or fewer, and not with a weapon out."
+      ru: "Сдаться можно, только если звёзд не больше двух и в руках нет оружия."
+      en: "You can surrender only with two stars or fewer and no weapon in your hands."
     status: disputed
     confidence: low
     spoiler: 1
@@ -789,16 +772,16 @@ claims:
         note: "Только этот источник"
     variants:
       - statement:
-          ru: "Сдаться можно и на трёх звёздах, по крайней мере в миссии."
-          en: "You can surrender at three stars too, at least during a mission."
+          ru: "Сдаться можно и при трёх звёздах, по крайней мере в миссии."
+          en: "You can surrender with three stars too, at least during a mission."
         sources:
           - source: allthings-surrender
             note: "Сдача на трёх звёздах в миссии"
 
   - id: surrender-psycho
     statement:
-      ru: "Профили Psycho и Irredeemable сдаться не могут, полиция по ним стреляет сразу."
-      en: "Psycho and Irredeemable profiles cannot surrender, the police open fire at once."
+      ru: "С профилем Psycho или Irredeemable сдаться нельзя: полиция сразу открывает огонь."
+      en: "With a Psycho or Irredeemable profile you can't surrender: the police open fire at once."
     status: verified
     confidence: medium
     spoiler: 1
@@ -815,8 +798,8 @@ claims:
 
   - id: surrender-violent
     statement:
-      ru: "При профиле Violent сдаться ещё можно; возможность сдаться пропадает с профиля Psycho."
-      en: "With a Violent profile you can still surrender; the option goes away from the Psycho profile up."
+      ru: "С профилем Violent сдаться ещё можно, а начиная с Psycho уже нет."
+      en: "With a Violent profile you can still surrender, but from Psycho up you can't."
     status: verified
     confidence: low
     spoiler: 1
@@ -835,8 +818,8 @@ claims:
 
   - id: surrender-profile-unchanged
     statement:
-      ru: "Добровольная сдача профиль не меняет."
-      en: "Surrendering does not change your profile."
+      ru: "Если сдаться самому, профиль не изменится."
+      en: "Giving yourself up does not change your profile."
     status: verified
     confidence: medium
     spoiler: 1
@@ -851,8 +834,8 @@ claims:
 
   - id: surrender-break-free
     statement:
-      ru: "Если вырваться при задержании, розыск растёт."
-      en: "Breaking free during an arrest raises the wanted level."
+      ru: "Если вырваться при задержании, розыск вырастет."
+      en: "If you break free during an arrest, the wanted level goes up."
     status: verified
     confidence: medium
     spoiler: 1
@@ -867,8 +850,8 @@ claims:
 
   - id: profiles-separate
     statement:
-      ru: "Criminal Profile у Джейсона и Люсии раздельные."
-      en: "Jason and Lucia have separate Criminal Profiles."
+      ru: "У Джейсона свой Criminal Profile, у Люсии свой."
+      en: "Jason and Lucia each have their own Criminal Profile."
     status: verified
     confidence: medium
     spoiler: 1
@@ -883,8 +866,8 @@ claims:
 
   - id: wanted-store-robbery-stars
     statement:
-      ru: "Звёзды за ограбление магазина зависят от хода: без выстрелов одна, с выстрелом две."
-      en: "Stars for a store robbery depend on how it goes: one without shots, two with a shot."
+      ru: "За ограбление магазина дают одну звезду, если обойтись без выстрелов, и две, если выстрелить."
+      en: "Robbing a store gives one star if you don't fire a shot and two if you do."
     status: disputed
     confidence: low
     spoiler: 1
@@ -896,22 +879,22 @@ claims:
         note: "Одна без выстрелов, две с выстрелом"
     variants:
       - statement:
-          ru: "Ограбление магазина даёт 3 звезды."
-          en: "A store robbery gives 3 stars."
+          ru: "За ограбление магазина дают 3 звезды."
+          en: "Robbing a store gives 3 stars."
         sources:
           - source: redbull-wanted-heat
             note: "3 звезды"
       - statement:
-          ru: "Разбитая витрина или дверь в Avery Pawn даёт 2 звезды."
-          en: "A smashed case or door at Avery Pawn gives 2 stars."
+          ru: "За разбитую витрину или дверь в Avery Pawn дают 2 звезды."
+          en: "Smashing a case or a door at Avery Pawn gives 2 stars."
         sources:
           - source: keengamer-port-gellhorn-robberies
             note: "2 звезды"
 
   - id: wanted-trophy-hot-together
     statement:
-      ru: "Трофей Hot Together дают за то, чтобы уйти от 4 звёзд вместе с напарником."
-      en: "Hot Together is for escaping 4 stars together with your partner."
+      ru: "Трофей Hot Together дают, если уйти от 4 звёзд вместе с напарником."
+      en: "You get the Hot Together trophy for escaping 4 stars together with your partner."
     status: verified
     confidence: medium
     spoiler: 1
@@ -926,8 +909,8 @@ claims:
 
   - id: wanted-trophy-retail-therapy
     statement:
-      ru: "Трофей Retail Therapy дают за 3 ограбленных подряд магазина с напарником без потери розыска."
-      en: "Retail Therapy is for robbing 3 stores in a row with your partner without losing the wanted level."
+      ru: "Трофей Retail Therapy дают, если вместе с напарником ограбить 3 магазина подряд и не потерять розыск."
+      en: "You get the Retail Therapy trophy for robbing 3 stores in a row with your partner without losing the wanted level."
     status: verified
     confidence: medium
     spoiler: 1
@@ -942,8 +925,8 @@ claims:
 
   - id: wanted-patch-fixes
     statement:
-      ru: "По заметкам Rockstar, запись от 30 ноября чинит розыск без свидетелей и неверный рост и спад уровня, сигнализацию штрафстоянки и уничтожение камер, а запись от 8 декабря неверное применение розыска."
-      en: "According to Rockstar's notes, the 30 November entry fixes wanted levels without witnesses, wrong rises and drops, the impound alarm and destroying cameras, and the 8 December entry fixes wanted levels applied wrongly."
+      ru: "По заметкам Rockstar от 30 ноября исправлены ошибки с розыском без свидетелей, ростом и спадом уровня, сигнализацией штрафстоянки и уничтожением камер. Запись от 8 декабря исправляет неверно начисленный розыск."
+      en: "According to Rockstar's 30 November notes, wanted levels without witnesses, wrong rises and drops, the impound alarm and destroying cameras are fixed. The 8 December entry fixes wanted levels applied incorrectly."
     status: verified
     confidence: high
     spoiler: 1

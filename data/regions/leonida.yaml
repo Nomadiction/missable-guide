@@ -149,10 +149,10 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-downtown
-  - adjacent-downtown-tequesta
-  - adjacent-crosstown-downtown
-  - adjacent-downtown-little-cuba
+  - vc-districts
+  - vc-neighbors-chain
+  - vc-neighbors-crosstown
+  - vc-neighbors-little-cuba
   kind: district
   parent: vice-city
   neighbors:
@@ -166,11 +166,9 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-little-cuba
-  - adjacent-little-cuba-salton
-  - adjacent-downtown-little-cuba
-  - adjacent-little-cuba-crosstown
-  - adjacent-little-cuba-rockridge
+  - vc-districts
+  - vc-neighbors-little-cuba
+  - vc-neighbors-crosstown
   kind: district
   parent: vice-city
   neighbors:
@@ -185,10 +183,10 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-la-perle
+  - vc-districts
   - rockridge-borders-la-perle
   - stockyard-east-of-la-perle
-  - adjacent-crosstown-la-perle
+  - vc-neighbors-crosstown
   kind: district
   parent: vice-city
   neighbors:
@@ -202,12 +200,8 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-crosstown
-  - adjacent-bayside-crosstown
-  - adjacent-crosstown-downtown
-  - adjacent-crosstown-la-perle
-  - adjacent-crosstown-rockridge
-  - adjacent-little-cuba-crosstown
+  - vc-districts
+  - vc-neighbors-crosstown
   kind: district
   parent: vice-city
   neighbors:
@@ -223,11 +217,11 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-rockridge
+  - vc-districts
   - rockridge-borders-la-perle
-  - adjacent-balsero-rockridge
-  - adjacent-crosstown-rockridge
-  - adjacent-little-cuba-rockridge
+  - vc-neighbors-balsero
+  - vc-neighbors-crosstown
+  - vc-neighbors-little-cuba
   kind: district
   parent: vice-city
   neighbors:
@@ -242,7 +236,7 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-stockyard
+  - vc-districts
   - stockyard-east-of-la-perle
   - decor-north-of-stockyard
   kind: district
@@ -271,10 +265,9 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-balsero
+  - vc-districts
   - balsero-west-of-river
-  - adjacent-balsero-salton
-  - adjacent-balsero-rockridge
+  - vc-neighbors-balsero
   kind: district
   parent: vice-city
   neighbors:
@@ -288,9 +281,9 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-salton
-  - adjacent-balsero-salton
-  - adjacent-little-cuba-salton
+  - vc-districts
+  - vc-neighbors-balsero
+  - vc-neighbors-little-cuba
   kind: district
   parent: vice-city
   neighbors:
@@ -303,9 +296,8 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-tequesta
-  - adjacent-downtown-tequesta
-  - adjacent-peacock-bay-tequesta
+  - vc-districts
+  - vc-neighbors-chain
   kind: district
   parent: vice-city
   neighbors:
@@ -318,9 +310,9 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-bayside
+  - vc-districts
   - bayside-north
-  - adjacent-bayside-crosstown
+  - vc-neighbors-crosstown
   kind: district
   parent: vice-city
   neighbors:
@@ -333,9 +325,9 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-southside
+  - vc-districts
   - southside-south
-  - adjacent-peacock-bay-southside
+  - vc-neighbors-chain
   kind: district
   parent: vice-city
   neighbors:
@@ -348,9 +340,8 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-peacock-bay
-  - adjacent-peacock-bay-southside
-  - adjacent-peacock-bay-tequesta
+  - vc-districts
+  - vc-neighbors-chain
   kind: district
   parent: vice-city
   neighbors:
@@ -375,7 +366,7 @@
   claims:
   - vice-beach-parts
   - ocean-beach-south
-  - adjacent-ocean-beach-washington-beach
+  - vc-neighbors-beach
   kind: district
   parent: vice-beach
   neighbors:
@@ -390,7 +381,7 @@
   claims:
   - vice-beach-parts
   - ocean-beach-south
-  - adjacent-ocean-beach-washington-beach
+  - vc-neighbors-beach
   kind: district
   parent: vice-beach
   neighbors:

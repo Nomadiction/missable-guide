@@ -2,30 +2,30 @@
   topic: wanted-police
   priority: 1
   advice:
-    ru: "Держите запасной комплект одежды в багажнике своей машины: полная смена одежды снимает иконку одежды прямо в погоне."
-    en: "Keep a spare outfit in your own car's trunk: a full change clears the clothing icon mid-chase."
+    ru: "Возите запасной комплект одежды в багажнике своей машины: переоденетесь целиком прямо в погоне, и значок одежды пропадёт."
+    en: "Keep a spare outfit in your own car's trunk: change completely mid-chase and the clothing icon goes away."
   based_on: [wanted-change-clothes]
 
 - id: tip-wanted-break-sight
   topic: wanted-police
   priority: 1
   advice:
-    ru: "Уходя от полиции, сначала разорвите зрительный контакт, потом покиньте красную зону и не грешите в ней снова."
-    en: "When fleeing, break line of sight first, then leave the red zone and commit no crime inside it."
+    ru: "Уходите от полиции по порядку: скройтесь из виду, выйдите из красной зоны и не нарушайте в ней закон снова."
+    en: "Lose the police in order: break line of sight, leave the red zone and don't commit another crime inside it."
   based_on: [wanted-escape-order]
 
 - id: tip-wanted-bank-cash
   topic: wanted-police
   priority: 2
   advice:
-    ru: "Заводите наличные на счёт BuckMe до рискованных дел: при аресте и смерти наличные в кармане теряются, а счёт и тайник нет."
-    en: "Bank your cash before risky jobs: pocket cash is lost on arrest and death, the account and the stash are not."
+    ru: "Кладите наличные на счёт BuckMe до рискованного дела: при аресте и смерти деньги в кармане пропадут, а со счёта уйдёт только сбор."
+    en: "Bank your cash before a risky job: if you are arrested or die, you lose everything in your pocket, but only a fee from the account."
   based_on: [arrest-bank-protects, arrest-cash-cap]
 
 - id: tip-wanted-surrender-early
   topic: wanted-police
   priority: 2
   advice:
-    ru: "Если погоня безнадёжна, сдавайтесь при низком розыске, убрав оружие: сдача профиль не портит."
-    en: "If the chase is hopeless, surrender at a low level with your weapon away: surrendering does not hurt your profile."
+    ru: "Если не уйти, уберите оружие и сдавайтесь, пока звёзд мало: профиль от этого не испортится."
+    en: "If you can't get away, put your weapon away and surrender while the level is low: it won't hurt your profile."
   based_on: [surrender-how, surrender-profile-unchanged]
