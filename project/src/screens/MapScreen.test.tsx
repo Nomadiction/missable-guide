@@ -110,7 +110,8 @@ describe('map', () => {
   it('draws the scheme in the language of the guide', async () => {
     renderAppAt('/map', { ...CHAPTER_TWO, language: 'en' });
     expect(await screen.findByText(/Our own rough map/)).toBeInTheDocument();
-    expect(server.requests).toContain(MAP_STATE_FILE_EN);
+    // The skeleton already carries the caption, so the drawing may be asked for a moment later.
+    await waitFor(() => expect(server.requests).toContain(MAP_STATE_FILE_EN));
     expect(server.requests).not.toContain(MAP_STATE_FILE);
   });
 

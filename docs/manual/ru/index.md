@@ -10,7 +10,7 @@
 - [Глава 1: сюжетные миссии](story-chapter-1.md)
 - [Глава 1: что не пропустить до Tourist Trap](chapter-1-missables.md)
 - [Глава 2: сюжетные миссии](story-chapter-2.md)
-- [Глава 2: пропускаемое и мотель](chapter-2-missables-motel.md)
+- [Глава 2: что не пропустить и мотель](chapter-2-missables-motel.md)
 - [Глава 3: сюжетные миссии](story-chapter-3.md)
 - [Глава 3: что не пропустить и деньги](chapter-3-missables-money.md)
 - [Глава 4: сюжетные миссии](story-chapter-4.md)
@@ -39,7 +39,7 @@
 
 ## Занятия
 
-- [Активности: тир, гольф, бильярд, баскетбол, видеоигры, рыбалка, гонки, дроны, трюки](activities.md)
+- [Активности](activities.md)
 - [Strangers & Freaks: побочные цепочки](strangers-freaks.md)
 - [Случайные события и встречи](random-events.md)
 - [Радио, рыбалка и охота](radio-fishing-hunting.md)
@@ -55,7 +55,7 @@
 ## Оружие и бой
 
 - [Оружие: магазины, снаряжение, потери](weapons.md)
-- [Уникальное и пропускаемое оружие](weapons-unique.md)
+- [Уникальное оружие и что не пропустить](weapons-unique.md)
 - [Бой и здоровье](combat-health.md)
 
 ## Системы

@@ -7,6 +7,80 @@ chapter_min: 1
 group: systems
 order: 20
 
+sections:
+  - id: stars
+    title:
+      ru: "Звёзды"
+      en: "Stars"
+    claims:
+      - wanted-six-stars
+      - wanted-needs-report
+      - wanted-restricted-areas
+      - wanted-hollow-stars
+      - wanted-solid-white
+      - wanted-flashing-color
+      - wanted-red-stars
+      - wanted-red-outline
+      - wanted-forces
+      - wanted-store-robbery-stars
+  - id: icons
+    title:
+      ru: "Приметы"
+      en: "What they know"
+    claims:
+      - wanted-heat-icons
+      - wanted-change-clothes
+      - wanted-face-icon
+      - wanted-mask-after
+      - wanted-weapon-icon
+      - wanted-split-up
+      - wanted-split-up-star
+      - wanted-cctv
+  - id: escape
+    title:
+      ru: "Как уйти"
+      en: "Getting away"
+    claims:
+      - wanted-six-stars-no-escape
+      - wanted-police-via-focus
+      - wanted-escape-order
+      - wanted-no-lowering-cheat
+      - wanted-six-stars-disguise
+      - wanted-dont-kill-cops
+  - id: arrest
+    title:
+      ru: "Арест и смерть"
+      en: "Arrest and death"
+    claims:
+      - arrest-cash-cap
+      - arrest-cash-lost
+      - arrest-buckme-fee
+      - arrest-fee-amount
+      - arrest-bank-protects
+      - arrest-stash-bags-lost
+      - arrest-impound-conditions
+      - arrest-respawn-place
+  - id: surrender
+    title:
+      ru: "Сдаться"
+      en: "Surrender"
+    claims:
+      - surrender-how
+      - surrender-two-stars
+      - surrender-psycho
+      - surrender-violent
+      - surrender-profile-unchanged
+      - surrender-break-free
+      - profiles-separate
+  - id: trophies-fixes
+    title:
+      ru: "Трофеи и обновления"
+      en: "Trophies and updates"
+    claims:
+      - wanted-trophy-hot-together
+      - wanted-trophy-retail-therapy
+      - wanted-patch-fixes
+
 claims:
   - id: wanted-six-stars
     statement:

@@ -1,4 +1,6 @@
-import { useId } from 'react';
+import { useId, useLayoutEffect, useRef } from 'react';
+
+import { scrollToCheckedChoice } from './scrollToCheckedChoice';
 
 export interface Choice<T extends string> {
   value: T;
@@ -27,6 +29,13 @@ export function ChoiceGroup<T extends string>({
 }: ChoiceGroupProps<T>) {
   const name = useId();
   const hintId = `${name}-hint`;
+  const listRef = useRef<HTMLDivElement>(null);
+  // A choice read from the address may stand past the edge of a row of chips, where nobody would see it is on.
+  useLayoutEffect(() => {
+    if (listRef.current) {
+      scrollToCheckedChoice(listRef.current);
+    }
+  }, [value]);
   return (
     <fieldset className="kit-fieldset" data-look={look} aria-describedby={hint ? hintId : undefined}>
       <legend>{legend}</legend>
@@ -35,7 +44,7 @@ export function ChoiceGroup<T extends string>({
           {hint}
         </p>
       )}
-      <div className="kit-choice-list">
+      <div className="kit-choice-list" ref={listRef}>
         {choices.map((choice) => {
           const inputId = `${name}-${choice.value}`;
           return (

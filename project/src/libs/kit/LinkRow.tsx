@@ -9,6 +9,8 @@ export interface LinkRowProps {
   to: string;
   title: string;
   meta?: string;
+  // A second line under the title, for words too long to stand beside it.
+  subtitle?: string;
   // Words only a screen reader hears, for rows whose visible words repeat down a list (the topic of every trophy).
   hiddenContext?: string;
   // The plate of a section, for rows that lead to a part of the guide rather than to one record.
@@ -16,12 +18,16 @@ export interface LinkRowProps {
 }
 
 // A row of a RowList that opens another screen.
-export function LinkRow({ to, title, meta, hiddenContext, icon }: LinkRowProps) {
+export function LinkRow({ to, title, meta, subtitle, hiddenContext, icon }: LinkRowProps) {
   return (
     <li>
       <Link className="kit-link-row" to={to}>
         {icon && <IconTile name={icon} />}
-        <span className="kit-link-row-title">{title}</span>
+        <span className="kit-link-row-title">
+          {title}
+          {subtitle && ' '}
+          {subtitle && <span className="kit-link-row-subtitle">{subtitle}</span>}
+        </span>
         {/* The space keeps the title and the count apart in the link's accessible name. */}
         {meta && ' '}
         {meta && <span className="kit-link-row-meta">{meta}</span>}

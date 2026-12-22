@@ -7,6 +7,63 @@ chapter_min: 1
 group: completion
 order: 20
 
+sections:
+  - id: general
+    title:
+      ru: "Общее"
+      en: "General"
+    claims:
+      - trophies-grade-breakdown
+      - trophies-platinum
+      - trophies-hidden-count
+      - trophies-none-missable
+      - trophies-difficulty
+      - trophies-platinum-hours
+  - id: story
+    title:
+      ru: "За сюжет"
+      en: "Story"
+    claims:
+      - trophies-story-chapters
+      - trophies-chapter-timing
+      - trophies-story-missions
+  - id: side-chains
+    title:
+      ru: "За побочные цепочки"
+      en: "Side chains"
+    claims:
+      - trophy-lone-rider
+      - trophy-road-to-rehabilitation
+      - trophy-spin-on-this
+  - id: crime
+    title:
+      ru: "Криминал"
+      en: "Crime"
+    claims:
+      - trophy-catch-me-if-you-can
+      - trophy-challenging-tank
+      - trophy-sneakthief
+      - trophy-classic-blitz
+      - trophy-pest-control
+      - trophy-capital-offense
+      - trophy-lets-go-bowling
+      - trophy-dime-on-the-dollar
+  - id: misc
+    title:
+      ru: "За занятия и находки"
+      en: "Activities and finds"
+    claims:
+      - trophy-master-of-none-types
+      - trophy-one-last-thing
+      - trophy-gunslinger
+      - trophy-goodtime-state
+      - trophy-in-the-beginning
+      - trophy-personal-best
+      - trophy-actions-speak-louder
+      - trophy-truth-is-out-there
+      - trophy-ten-pin
+      - trophy-treat-yo-self
+
 claims:
   - id: trophies-grade-breakdown
     statement:

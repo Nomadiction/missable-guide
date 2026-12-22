@@ -60,8 +60,8 @@ describe('chapter home', () => {
     expect(await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' })).toBeInTheDocument();
     expect(readRows('Пропадёт с концом главы')).toEqual([
       'Конец второй главы Точка невозврата',
-      'Подработка у Кирка Можно пропустить',
-      'Звонок Можно пропустить',
+      'Подработка у Кирка Можно упустить',
+      'Звонок Можно упустить',
     ]);
     const gone = screen.getByRole('region', { name: 'Пропадёт с концом главы' });
     expect(within(gone).getByText('Дробовик в номере надо забрать до конца главы.')).toBeInTheDocument();
@@ -81,7 +81,7 @@ describe('chapter home', () => {
     expect(readRows('Миссии')).toContain('Сюжетная миссия');
     expect(screen.queryByText(/Последний бой|Кирк погибнет/)).not.toBeInTheDocument();
     const missions = screen.getByRole('list', { name: 'Миссии' });
-    expect(within(missions).getByRole('link', { name: 'Подработка у Кирка Можно пропустить' })).toHaveAttribute(
+    expect(within(missions).getByRole('link', { name: 'Подработка у Кирка Можно упустить' })).toHaveAttribute(
       'href',
       '/mission/side-job',
     );
@@ -117,7 +117,7 @@ describe('chapter home', () => {
       within(switcher)
         .getAllByRole('link')
         .map((link) => link.textContent),
-    ).toEqual(['← Глава 2', 'Глава 4 →']);
+    ).toEqual(['←Глава 2', 'Глава 4→']);
   });
 
   it('offers a player who has not started the buttons, the settings and the chapters, not a closed chapter', async () => {

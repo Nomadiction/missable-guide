@@ -7,6 +7,7 @@ import type {
   Region,
   Tip,
   Topic,
+  TopicSection,
   Vehicle,
 } from '../../../libs/bundle/bundleTypes';
 import { isVehicleType } from '../../../libs/bundle/isVehicleType';
@@ -15,8 +16,14 @@ import type { AppSettings } from '../../../libs/settings/settingsTypes';
 import { classifyFactVisibility, type SpoilerFields } from '../../../libs/spoilers/classifyFactVisibility';
 import { MIN_QUERY_LENGTH } from '../constants/search';
 
+export interface FoundSection {
+  topic: Topic;
+  section: TopicSection;
+}
+
 export interface SearchResults {
   topics: Topic[];
+  sections: FoundSection[];
   missions: Mission[];
   places: Region[];
   points: Location[];
@@ -28,6 +35,7 @@ export interface SearchResults {
 
 const NO_RESULTS: SearchResults = {
   topics: [],
+  sections: [],
   missions: [],
   places: [],
   points: [],
@@ -48,14 +56,21 @@ export function searchGuide(query: string, data: MainFile, settings: AppSettings
   if (needle.length < MIN_QUERY_LENGTH) {
     return NO_RESULTS;
   }
+  const isShown = (record: SpoilerFields) => classifyFactVisibility(record, settings) === 'shown';
+  const hasNeedle = <T extends object>(record: T, readTexts: (record: T) => (string | undefined)[]) =>
+    readNormalizedTexts(record, readTexts).some((text) => text.includes(needle));
   const findMatching = <T extends SpoilerFields>(records: T[], readTexts: (record: T) => (string | undefined)[]): T[] =>
-    records.filter(
-      (record) =>
-        classifyFactVisibility(record, settings) === 'shown' &&
-        readNormalizedTexts(record, readTexts).some((text) => text.includes(needle)),
-    );
+    records.filter((record) => isShown(record) && hasNeedle(record, readTexts));
   return {
     topics: findMatching(data.topics, (topic) => [topic.title]),
+    // A section has no spoiler level of its own, so it is found once its topic is open.
+    sections: data.topics
+      .filter(isShown)
+      .flatMap((topic) =>
+        (topic.sections ?? [])
+          .filter((section) => hasNeedle(section, ({ title }) => [title]))
+          .map((section) => ({ topic, section })),
+      ),
     missions: findMatching(data.missions, (mission) => [mission.title, mission.giver]),
     places: findMatching(data.regions, (region) => [region.title]),
     // A point is also found by the words that lead to it on the spot.

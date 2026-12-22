@@ -96,6 +96,10 @@ export const MAIN_FILE: MainFile = {
       spoiler: 0,
       chapter_min: 0,
       facts: ['cheats-entry-method', 'cheats-toggle-off'],
+      sections: [
+        { id: 'turn-off', title: 'Как выключить', facts: ['cheats-toggle-off'] },
+        { id: 'enter', title: 'Как ввести', facts: ['cheats-entry-method'] },
+      ],
     },
     { id: 'postgame-money', title: 'Деньги после сюжета', group: 'money', spoiler: 1, chapter_min: 1, facts: [] },
     {
@@ -105,7 +109,11 @@ export const MAIN_FILE: MainFile = {
       spoiler: 2,
       chapter_min: 3,
       facts: ['late-pay', 'late-bonus'],
+      sections: [{ id: 'first-pay', title: 'Первая выплата', facts: ['late-pay', 'late-bonus'] }],
     },
+    { id: 'wanted-police', title: 'Розыск', group: 'systems', spoiler: 1, chapter_min: 1, facts: [] },
+    // Two starter topics of the empty search, this one closed before chapter 1.
+    { id: 'vehicles', title: 'Транспорт', group: 'vehicles', spoiler: 2, chapter_min: 1, facts: [] },
     { id: 'finale', title: 'Финал', group: 'story', spoiler: 3, chapter_min: 5, facts: ['ending-fate'] },
   ],
   facts: [

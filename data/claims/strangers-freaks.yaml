@@ -7,6 +7,106 @@ chapter_min: 1
 group: activities
 order: 20
 
+sections:
+  - id: trophy
+    title:
+      ru: "Трофей"
+      en: "Trophy"
+    claims:
+      - sf-trophy
+      - sf-trophy-counts
+      - sf-trophy-excluded
+      - sf-trophy-moses
+      - sf-trophy-others
+      - sf-shayna-no-trophy
+      - sf-yago-race-trophy
+      - sf-tyrone-no-trophy
+      - sf-randy-no-trophy
+      - sf-dodos-trophy
+  - id: chapter-1
+    title:
+      ru: "С главы 1"
+      en: "From Chapter 1"
+    claims:
+      - sf-kirk-start
+      - sf-kirk-finale-hero
+      - sf-kirk-rewards
+      - sf-shirley
+      - sf-kenton-not-missable
+  - id: chapter-2
+    title:
+      ru: "С главы 2"
+      en: "From Chapter 2"
+    claims:
+      - sf-kyle
+      - sf-kyle-choice
+      - sf-alvan
+      - sf-moses
+      - sf-moses-sultan
+      - sf-bret
+      - sf-billy
+  - id: chapter-3
+    title:
+      ru: "С главы 3"
+      en: "From Chapter 3"
+    claims:
+      - sf-yago
+      - sf-yago-job-count
+      - sf-yago-race-timed
+      - sf-andy
+      - sf-andy-reward
+      - sf-papa-audacity
+      - sf-dacitycoin
+      - sf-randy
+      - sf-tyrone
+      - sf-papa-either-hero
+      - sf-papa-sandking
+      - sf-papa-stunts
+      - sf-papa-sanchez
+      - sf-andy-structure
+      - sf-andy-fee-buckme
+      - sf-andy-read-label
+      - sf-andy-cap
+      - sf-no-paws-start
+      - sf-no-paws-route
+      - sf-no-paws-reward
+      - sf-no-paws-missable
+  - id: chapter-4
+    title:
+      ru: "С главы 4"
+      en: "From Chapter 4"
+    claims:
+      - sf-pilot-pete
+      - sf-eddie-acosta
+      - sf-shayna
+      - sf-shayna-chapter
+      - sf-pete-five-jobs
+      - sf-pete-safe-code
+      - sf-pete-passing-torch
+      - sf-pete-backseat-pilot
+      - sf-pete-deliveries-unlock
+      - sf-pete-deadlines
+      - sf-eddie-party-trigger
+      - sf-eddie-demand
+      - sf-eddie-no-followup
+      - sf-shayna-route
+      - sf-shayna-raph
+      - sf-shayna-loot
+  - id: other
+    title:
+      ru: "Остальное"
+      en: "Everything else"
+    claims:
+      - sf-dr-merle
+      - sf-freddie
+      - sf-freddie-money
+      - sf-dodos-rising
+      - sf-patch-optional-missions
+      - sf-dodos-order
+      - sf-dodos-reward
+      - sf-dodos-chapter
+      - sf-ch5-none
+
 claims:
   - id: sf-kirk-start
     statement:

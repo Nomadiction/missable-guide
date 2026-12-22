@@ -145,6 +145,12 @@ p {
   min-width: 0;
 }
 
+.kit-link-row-subtitle {
+  display: block;
+  color: var(--color-hint);
+  font-size: var(--font-size-small);
+}
+
 .kit-link-row:active {
   background: var(--color-pressed);
 }
@@ -714,6 +720,7 @@ p {
 .kit-pager a {
   display: inline-flex;
   align-items: center;
+  gap: var(--space-tight);
   min-height: var(--target-control);
   padding: 0 var(--space-item);
   border-radius: var(--radius-chip);

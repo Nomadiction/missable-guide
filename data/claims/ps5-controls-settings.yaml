@@ -7,6 +7,72 @@ chapter_min: 0
 group: controls
 order: 10
 
+sections:
+  - id: schemes
+    title:
+      ru: "Схемы"
+      en: "Schemes"
+    claims:
+      - control-schemes-three
+      - controls-screens-count
+      - control-default-bike-pedal
+      - controls-classic-on-foot
+      - controls-classic-vehicle-duck
+      - controls-classic-other-screens
+      - controls-left-handed
+  - id: buttons
+    title:
+      ru: "Кнопки"
+      en: "Buttons"
+    claims:
+      - controls-default-general
+      - controls-default-on-foot
+      - controls-default-aiming
+      - controls-default-melee
+      - control-default-grapple
+      - controls-default-vehicle
+      - control-default-headlights
+      - controls-default-bike
+      - controls-default-aircraft
+      - controls-default-swim-parachute
+      - control-default-switch-character
+      - controls-default-sticks
+      - control-default-yell
+      - control-default-exit-engine-running
+  - id: sticks-aim
+    title:
+      ru: "Настройки стиков и прицела"
+      en: "Stick and aim settings"
+    claims:
+      - setting-sensitivity-default-7
+      - setting-aim-curve-default-standard
+      - setting-aim-curve-options
+      - setting-deadzone-default
+      - setting-targeting-default-partial
+  - id: movement
+    title:
+      ru: "Настройки движения"
+      en: "Movement settings"
+    claims:
+      - setting-adaptive-speed-limiter-default-on
+      - setting-aircraft-inverted-default-on
+      - setting-movement-speed-default-walk
+      - setting-combat-movement-speed-default
+      - setting-nitrous-default-hold
+      - setting-vehicle-camera-height-default
+  - id: screen-gamepad
+    title:
+      ru: "Настройки экрана и геймпада"
+      en: "Screen and controller settings"
+    claims:
+      - setting-touchpad-default-map
+      - setting-vibration-default-10
+      - setting-motion-blur-path
+      - setting-motion-blur-default-10
+      - setting-focus-rebind
+      - setting-metric-24h
+      - setting-world-interaction-markers
+
 claims:
   - id: control-schemes-three
     statement:

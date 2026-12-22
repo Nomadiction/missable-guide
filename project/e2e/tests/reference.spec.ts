@@ -23,11 +23,11 @@ test('later chapters stay closed and a topic keeps its filter on reload', async 
     .first()
     .click();
   // The box follows the address, which changes a frame after the click, so check() would read it too early.
-  await page.getByLabel('Только то, что можно пропустить').click();
+  await page.getByLabel('Только то, что можно упустить').click();
   await expect(page).toHaveURL(/missable=1/);
-  await expect(page.getByLabel('Только то, что можно пропустить')).toBeChecked();
+  await expect(page.getByLabel('Только то, что можно упустить')).toBeChecked();
   await page.reload();
-  await expect(page.getByLabel('Только то, что можно пропустить')).toBeChecked();
+  await expect(page.getByLabel('Только то, что можно упустить')).toBeChecked();
 });
 
 test('a disputed fact shows the other version and its sources on demand', async ({ page }) => {
@@ -50,4 +50,19 @@ test('a disputed fact shows the other version and its sources on demand', async 
   // Any patch number: the line must survive the next title update.
   await expect(disputed.getByText(/Проверено \d{1,2} [а-я]+ \d{4} г\., обновление \d+(\.\d+)+/)).toBeVisible();
   await disputed.screenshot({ path: 'e2e/screenshots/04-disputed-card.png' });
+});
+
+test('a long topic narrows to one section and keeps it on reload', async ({ page }) => {
+  await answerFirstLaunch(page, 'Глава 1');
+  await page.goto('./#/topic/activities');
+  await expect(page.getByRole('region', { name: 'Тир' })).toBeVisible();
+  await page.screenshot({ path: 'e2e/screenshots/15-topic-sections.png' });
+  await page.getByRole('radio', { name: 'Гонки' }).click();
+  await expect(page).toHaveURL(/section=races/);
+  await expect(page.getByRole('region', { name: 'Тир' })).toHaveCount(0);
+  await page.reload();
+  await expect(page.getByRole('radio', { name: 'Гонки' })).toBeChecked();
+  // The chip starts past the edge of a phone screen, so the row has to bring it into view.
+  await expect(page.getByRole('radio', { name: 'Гонки' })).toBeInViewport({ ratio: 1 });
+  await expect(page.getByRole('region', { name: 'Гонки' }).getByRole('article').first()).toBeVisible();
 });

@@ -18,14 +18,14 @@ export function PagerLinks({ label, previous, next }: PagerLinksProps) {
       {previous && (
         <Link to={previous.to}>
           {/* The arrow only points; a screen reader would read it as "left arrow" before the name. */}
-          <span aria-hidden="true">← </span>
+          <span aria-hidden="true">←</span>
           {previous.text}
         </Link>
       )}
       {next && (
         <Link className="kit-pager-next" to={next.to}>
           {next.text}
-          <span aria-hidden="true"> →</span>
+          <span aria-hidden="true">→</span>
         </Link>
       )}
     </nav>

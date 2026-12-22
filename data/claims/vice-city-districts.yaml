@@ -7,6 +7,82 @@ chapter_min: 0
 group: world
 order: 20
 
+sections:
+  - id: districts
+    title:
+      ru: "Районы"
+      en: "Districts"
+    claims:
+      - vc-downtown
+      - vc-little-cuba
+      - vc-la-perle
+      - vc-crosstown
+      - vc-rockridge
+      - vc-stockyard
+      - vc-balsero
+      - vc-salton
+      - vc-tequesta
+      - vc-bayside
+      - vc-southside
+      - vc-peacock-bay
+      - vc-decor-district
+      - vc-port
+      - vc-airport-area
+      - vc-old-names-absent
+      - vc-la-perle-little-haiti
+      - la-perle-san4san
+      - southside-ptt
+      - ingame-district-labels
+  - id: vice-beach
+    title:
+      ru: "Vice Beach"
+      en: "Vice Beach"
+    claims:
+      - vice-beach-east
+      - vice-beach-parts
+      - ocean-beach-south
+      - vice-beach-separate-city
+  - id: where
+    title:
+      ru: "Где что находится"
+      en: "Where things are"
+    claims:
+      - decor-north-of-stockyard
+      - rockridge-borders-la-perle
+      - stockyard-east-of-la-perle
+      - little-cuba-borders-rockridge
+      - balsero-west-of-river
+      - southside-south
+      - bayside-north
+      - tequesta-retreat-island
+      - rockridge-hospital
+  - id: roads
+    title:
+      ru: "Дороги через залив"
+      en: "Roads across the bay"
+    claims:
+      - waxman-route
+      - rialto-route
+  - id: neighbours
+    title:
+      ru: "Соседи"
+      en: "Neighbours"
+    claims:
+      - adjacent-ocean-beach-washington-beach
+      - adjacent-bayside-crosstown
+      - adjacent-downtown-tequesta
+      - adjacent-crosstown-downtown
+      - adjacent-balsero-salton
+      - adjacent-little-cuba-salton
+      - adjacent-peacock-bay-southside
+      - adjacent-balsero-rockridge
+      - adjacent-crosstown-la-perle
+      - adjacent-crosstown-rockridge
+      - adjacent-downtown-little-cuba
+      - adjacent-little-cuba-crosstown
+      - adjacent-little-cuba-rockridge
+      - adjacent-peacock-bay-tequesta
+
 claims:
   - id: vc-downtown
     statement:

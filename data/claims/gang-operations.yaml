@@ -7,6 +7,66 @@ chapter_min: 2
 group: money
 order: 40
 
+sections:
+  - id: gangs
+    title:
+      ru: "Операции банд"
+      en: "Gang operations"
+    claims:
+      - gang-ops-per-gang
+      - gang-ops-what
+      - gang-ops-discovery
+      - gang-ops-19-story-marked
+      - gang-ops-map-filter
+      - gang-ops-progress-gangs
+      - gang-ops-take-range
+      - robbery-map-tabs
+  - id: payday
+    title:
+      ru: "Payday Loans"
+      en: "Payday Loans"
+    claims:
+      - payday-take-ranges
+      - payday-marked-bills
+      - yasmani-payday-job
+  - id: shops
+    title:
+      ru: "Магазины и витрины"
+      en: "Shops and jewellers"
+    claims:
+      - smash-split
+      - smash-safe-required
+      - smash-take-jewelry
+      - smash-take-pawn
+      - stickup-take
+  - id: atm
+    title:
+      ru: "Банкоматы"
+      en: "ATMs"
+    claims:
+      - yasmani-atm-one-day
+      - yasmani-atm-payout
+  - id: labs
+    title:
+      ru: "Лаборатории"
+      en: "Labs"
+    claims:
+      - kitty-labs-activity
+      - kitty-labs-count
+      - kitty-labs-finale-15
+  - id: optional
+    title:
+      ru: "Необязательные задания"
+      en: "Optional tasks"
+    claims:
+      - optional-tasks-icons
+      - optional-tasks-pool
+      - optional-tasks-meditations
+      - optional-tasks-meditation-double
+      - optional-tasks-labs
+      - optional-tasks-expire
+      - optional-tasks-start
+
 claims:
   - id: gang-ops-per-gang
     statement:

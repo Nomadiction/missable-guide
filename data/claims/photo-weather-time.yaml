@@ -7,6 +7,62 @@ chapter_min: 1
 group: activities
 order: 50
 
+sections:
+  - id: sleep
+    title:
+      ru: "Сон"
+      en: "Sleep"
+    claims:
+      - sleep-four-presets
+      - sleep-preset-times
+      - sleep-how
+      - sleep-own-safehouse-only
+      - sleep-hourglass-risk
+      - sleep-stamina-effect
+  - id: time
+    title:
+      ru: "Время суток"
+      en: "Time of day"
+    claims:
+      - repairs-skip-time
+      - day-length
+      - clock-on-phone
+      - night-police
+      - night-buildings-occupied
+      - kirk-night-meet
+      - ch2-clock-bug-fixed
+  - id: weather
+    title:
+      ru: "Погода"
+      en: "Weather"
+    claims:
+      - weather-bug-fixed
+      - rain-storms-random
+      - hurricane-rare
+      - hurricane-effects
+      - hurricane-slippery
+  - id: photo-studio
+    title:
+      ru: "Photo Studio"
+      en: "Photo Studio"
+    claims:
+      - photo-studio-from-prologue
+      - photo-studio-lights
+      - photo-studio-filters
+      - photo-studio-hide
+      - photo-studio-no-weather-time
+      - photo-studio-cutscenes
+      - photo-studio-vehicle-lights
+      - photo-studio-poses
+  - id: camera
+    title:
+      ru: "Камера телефона"
+      en: "Phone camera"
+    claims:
+      - phone-camera-rear
+      - phone-selfie-poses
+      - phone-gallery-full-bug-fixed
+
 claims:
   - id: sleep-four-presets
     statement:

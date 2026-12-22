@@ -99,6 +99,20 @@ class BundleFacts(unittest.TestCase):
         topic = read_main_file(build_bundle.build_bundle_files(dataset, {}, BUILT_AT))["topics"][0]
         self.assertEqual(topic["chapter"], "ch1")
 
+    def test_topic_carries_its_sections_with_shown_facts_only(self):
+        title = {"ru": "Раздел", "en": "Section"}
+        claims = [build_claim("v"), build_claim("u", status="unverified", sources=("d2",))]
+        sections = [
+            {"id": "shown", "title": title, "claims": ["u", "v"]},
+            {"id": "waiting", "title": title, "claims": ["u"]},
+        ]
+        dataset = load_dataset(claims, topic_sections=sections)
+        topic = read_main_file(build_bundle.build_bundle_files(dataset, {}, BUILT_AT), lang="en")["topics"][0]
+        self.assertEqual(topic["sections"], [{"id": "shown", "title": "Section", "facts": ["v"]}])
+
+    def test_topic_without_sections_names_none(self):
+        self.assertNotIn("sections", build_main_file(build_reference_claims())["topics"][0])
+
     def test_every_text_is_in_the_language_of_its_file(self):
         data = build_main_file(build_reference_claims(), lang="en", tips=[build_tip("t", "v")])
         self.assertEqual(data["topics"][0]["title"], "Topic")

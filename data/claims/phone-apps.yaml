@@ -7,6 +7,61 @@ chapter_min: 1
 group: systems
 order: 70
 
+sections:
+  - id: apps
+    title:
+      ru: "Приложения"
+      en: "Apps"
+    claims:
+      - phone-apps-list
+      - phone-no-browser
+      - phone-reminders
+      - phone-news-crimes
+      - phone-plugins
+      - whatup-backstory
+      - snapmatic-no-posting
+      - snapmatic-interactions
+      - snapmatic-stash-posts
+  - id: camera
+    title:
+      ru: "Камера и фото"
+      en: "Camera and photos"
+    claims:
+      - camera-controls
+      - photo-studio-open
+      - photo-studio-tools
+      - photo-studio-save
+  - id: rides
+    title:
+      ru: "Такси и транспорт"
+      en: "Taxis and transport"
+    claims:
+      - no-map-teleport
+      - paradise-taxi
+      - taxi-cash-rydeme-bank
+      - skip-flat-100
+      - ride-driver-menu
+      - rydeme-unlock
+      - rydeme-classes
+      - fare-by-distance
+      - ride-road-only
+      - rydeme-ban
+      - skip-moves-clock
+      - transit-stops
+      - bus-skip-price
+      - gtaplus-transit
+  - id: fitness
+    title:
+      ru: "Fitness и статы"
+      en: "Fitness and stats"
+    claims:
+      - fitness-app-sections
+      - stats-four-levels
+      - focus-no-window
+      - workout-white-line
+      - fitness-couple
+      - protein-recovery
+
 claims:
   - id: phone-apps-list
     statement:

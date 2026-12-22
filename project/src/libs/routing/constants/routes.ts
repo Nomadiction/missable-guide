@@ -37,6 +37,7 @@ export const SEARCH_PARAMS = {
   layer: 'layer',
   collection: 'collection',
   onlyTakeable: 'takeable',
+  section: 'section',
 } as const;
 
 // Value of a filter parameter that is on. An off filter leaves the address.

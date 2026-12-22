@@ -63,6 +63,14 @@ export interface Topic {
   facts: string[];
   // Id of the chapter the topic is about, only on chapter topics.
   chapter?: string;
+  // Parts of a long topic in reading order, every fact in exactly one. A short topic has none.
+  sections?: TopicSection[];
+}
+
+export interface TopicSection {
+  id: string;
+  title: string;
+  facts: string[];
 }
 
 export interface Chapter {

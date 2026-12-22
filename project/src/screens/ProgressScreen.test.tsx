@@ -60,7 +60,7 @@ describe('progress', () => {
         .map((row) => row.textContent),
     ).toEqual(['Фламинго7 из 100']);
     const cards = screen.getByRole('region', { name: 'Карты' });
-    expect(within(cards).getByRole('list', { name: 'Пометки' })).toHaveTextContent('Можно пропустить');
+    expect(within(cards).getByRole('list', { name: 'Пометки' })).toHaveTextContent('Можно упустить');
     expect(readFields(cards)).toEqual([
       'Собрано: 0 из 48',
       'Полных наборов: 0 из 2',

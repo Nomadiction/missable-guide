@@ -7,6 +7,59 @@ chapter_min: 2
 group: systems
 order: 60
 
+sections:
+  - id: relationship
+    title:
+      ru: "Отношения"
+      en: "Relationship"
+    claims:
+      - rel-four-levels
+      - rel-level2-name
+      - rel-where-shown
+      - rel-heart-icon
+      - rel-small-gestures
+      - rel-shared-activities
+      - rel-play-both
+      - rel-check-in
+      - rel-what-lowers
+      - rel-level4-decays
+      - rel-recoverable
+      - rel-irredeemable
+      - rel-ch1-swamped
+      - rel-ch1-day-release
+      - rel-effects
+  - id: switching
+    title:
+      ru: "Смена героя"
+      en: "Switching"
+    claims:
+      - switch-unlock-coffee-break
+      - lucia-playable-ch2
+      - switch-blocked
+      - switch-distance
+      - partner-roams
+  - id: partner
+    title:
+      ru: "Помощь напарника"
+      en: "What the partner does"
+    claims:
+      - partner-meet-up
+      - partner-drives
+      - partner-distract-law
+      - partner-robbery-roles
+      - stash-bags-two
+      - weapon-handover
+  - id: own-shared
+    title:
+      ru: "Что общее, что своё"
+      en: "Shared and separate"
+    claims:
+      - weapons-shared-loadout
+      - pocket-cash-each
+      - checking-per-character
+      - stats-per-character
+      - melee-styles
+
 claims:
   - id: rel-four-levels
     statement:

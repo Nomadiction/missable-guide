@@ -4,6 +4,8 @@ test('search finds topics and facts and keeps the query in the address', async (
   await page.goto('./#/welcome');
   await page.getByRole('button', { name: 'Начать' }).click();
   await page.getByRole('link', { name: 'Поиск' }).click();
+  // Before the story every starter topic of the real guide is open, so all six are links.
+  await expect(page.getByRole('list', { name: 'С чего начать' }).getByRole('link')).toHaveCount(6);
   await page.getByLabel('Что найти').fill('медитац');
   await expect(page).toHaveURL(/q=/);
   await expect(page.getByRole('region', { name: 'Факты' }).getByRole('article').first()).toBeVisible();
@@ -11,6 +13,16 @@ test('search finds topics and facts and keeps the query in the address', async (
 
   await page.getByLabel('Что найти').fill('ыыыыы');
   await expect(page.getByText('По запросу "ыыыыы" ничего нет.')).toBeVisible();
+});
+
+test('a found section opens its topic narrowed to that section', async ({ page }) => {
+  await page.goto('./#/welcome');
+  await page.getByRole('button', { name: 'Начать' }).click();
+  await page.getByRole('link', { name: 'Поиск' }).click();
+  await page.getByLabel('Что найти').fill('гонки');
+  await page.getByRole('list', { name: 'Разделы тем' }).getByRole('link', { name: 'Гонки Активности' }).click();
+  await expect(page.getByRole('heading', { level: 1, name: 'Активности' })).toBeVisible();
+  await expect(page.getByRole('radio', { name: 'Гонки' })).toBeChecked();
 });
 
 test('search keeps every letter typed at a normal pace and an edit in the middle of a word', async ({ page }) => {

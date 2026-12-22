@@ -7,6 +7,71 @@ chapter_min: 1
 group: world
 order: 50
 
+sections:
+  - id: safehouses
+    title:
+      ru: "Убежища: общее"
+      en: "Safehouses: basics"
+    claims:
+      - safehouses-five-no-buying
+      - safehouse-old-closed
+      - wardrobe-outfits-trunk
+      - safehouse-sleep
+      - safehouse-shower
+      - rydeme-home
+  - id: homes
+    title:
+      ru: "Где вы живёте по главам"
+      en: "Your home by chapter"
+    claims:
+      - safehouse-jason-house
+      - safehouse-jason-house-features
+      - stash-floorboard
+      - stash-cap-20000
+      - house-repairs-count
+      - safehouse-starlet-motel
+      - bayside-leave-ocean-beach
+      - safehouse-console
+      - y-hotel-room-701
+      - y-hotel-features
+      - y-hotel-call-car
+      - y-hotel-fridge-paid
+      - y-hotel-gym
+      - penthouse-place
+      - penthouse-features
+      - penthouse-skygarage-register
+      - penthouse-after-story
+  - id: garages
+    title:
+      ru: "Гаражи"
+      en: "Garages"
+    claims:
+      - garages-unlock-gradually
+      - garage-price-list
+      - garage-gold-price
+      - garage-locations
+      - garage-bonita-district
+      - garage-little-boxes
+      - garage-thompson-court
+      - garage-ch5-pair
+      - garage-southside-storage
+      - garage-diablo-roofing
+      - garage-caledonia
+      - garage-shore-court-pack
+      - garage-bonus-lockers
+      - unregistered-parked-stays
+      - gtaplus-sale-bonus
+  - id: delivery-impound
+    title:
+      ru: "Доставка и штрафстоянка"
+      en: "Delivery and impound"
+    claims:
+      - scooter-bros-delivery
+      - scooter-bros-premium
+      - registered-car-recover
+      - impound-how
+      - impound-lots-count
+
 claims:
   - id: safehouses-five-no-buying
     statement:

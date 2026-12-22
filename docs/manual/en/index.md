@@ -39,7 +39,7 @@ An unofficial GTA VI guide for PS5. A page with spoilers warns about their level
 
 ## Activities
 
-- [Activities: ranges, golf, pool, basketball, video games, fishing, races, drones, stunts](activities.md)
+- [Activities](activities.md)
 - [Strangers & Freaks: side chains](strangers-freaks.md)
 - [Random events and encounters](random-events.md)
 - [Radio, fishing and hunting](radio-fishing-hunting.md)

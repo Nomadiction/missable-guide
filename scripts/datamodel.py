@@ -25,6 +25,7 @@ import region_reference
 import russian_text
 import source_checks
 import story_reference
+import topic_sections
 import trophy_reference
 import vehicle_reference
 from fact_dataset import (
@@ -314,7 +315,7 @@ def _check_topic(topic: dict) -> list[str]:
         problems.append(f"topic id '{topic['id']}' is taken by a built manual page")
     if not is_whole_number(topic.get("order")) or topic["order"] < 1:
         problems.append("order must be a positive whole number")
-    return [*problems, *_check_spoiler_and_chapter(topic)]
+    return [*problems, *_check_spoiler_and_chapter(topic), *topic_sections.check_topic_sections(topic)]
 
 
 def _check_spoiler_and_chapter(record: dict) -> list[str]:

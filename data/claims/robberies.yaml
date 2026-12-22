@@ -7,6 +7,86 @@ chapter_min: 4
 group: money
 order: 50
 
+sections:
+  - id: completion
+    title:
+      ru: "Для 100%"
+      en: "For 100%"
+    claims:
+      - stickups-for-100
+      - completion-robbery-rows
+      - illegal-ops-40
+  - id: stores
+    title:
+      ru: "Магазины"
+      en: "Stores"
+    claims:
+      - stickup-threaten
+      - stickups-total
+      - any-store-robbable
+      - store-closes-after
+      - restock-smaller-take
+      - map-card-take
+      - safe-code-focus
+      - safe-codes-random
+      - threats-free-profile
+  - id: jewellers
+    title:
+      ru: "Ювелирные и ломбарды"
+      en: "Jewellers and pawn shops"
+    claims:
+      - smash-n-grab
+      - smash-unlock
+      - snap-gun
+  - id: banks
+    title:
+      ru: "Банки и банкоматы"
+      en: "Banks and ATMs"
+    claims:
+      - atm-winch
+      - bank-small-drawer-safe
+      - banks-open-credit-check
+      - vaults-unlock
+      - vault-tail-van
+      - vault-deposit-boxes
+      - van-tip-price
+      - vault-payout
+  - id: payday
+    title:
+      ru: "Payday Loans"
+      en: "Payday Loans"
+    claims:
+      - payday-loans-seven
+      - yasmani-payday-tip
+      - bad-luck-trophy
+  - id: street
+    title:
+      ru: "На улице"
+      en: "On the street"
+    claims:
+      - mugging
+      - armored-truck-street
+  - id: gangs
+    title:
+      ru: "Банды"
+      en: "Gangs"
+    claims:
+      - gang-op-key-valuables
+      - gang-op-disbanded
+      - gang-ops-gradual
+  - id: fences
+    title:
+      ru: "Скупщики"
+      en: "Fences"
+    claims:
+      - fence-goods-types
+      - fences-seven
+      - fence-rates
+      - fence-payment
+      - partner-fence
+      - marked-bills-jammer
+      - yasmani-marked-bills
+
 claims:
   - id: stickup-threaten
     statement:

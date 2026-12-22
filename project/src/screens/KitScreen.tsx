@@ -185,6 +185,7 @@ export function KitScreen() {
           <LinkRow to={buildPath('kit')} title="Topic" meta={strings.factCount(12)} />
           <LinkRow to={buildPath('kit')} title={strings.endingTopicTitle} />
           <LinkRow to={buildPath('kit')} title="Topic" meta="Topic" hiddenContext="(for the Trust trophy)" />
+          <LinkRow to={buildPath('kit')} title="Topic section" subtitle="The topic it belongs to" />
           <TextRow>{strings.lockedTopic(3)}</TextRow>
         </RowList>
         <HintText>

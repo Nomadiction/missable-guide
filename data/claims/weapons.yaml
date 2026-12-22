@@ -7,6 +7,72 @@ chapter_min: 1
 group: combat
 order: 10
 
+sections:
+  - id: shops
+    title:
+      ru: "Магазины"
+      en: "Shops"
+    claims:
+      - weapons-first-shop
+      - weapons-store-count
+      - weapons-expanded-stores
+      - weapons-launchers-expanded-only
+      - weapons-stock-grows
+      - weapons-cash-limit
+      - weapons-gear-up-discount
+      - weapons-gear-up-clerk
+      - weapons-standard-count
+  - id: loadout
+    title:
+      ru: "Снаряжение"
+      en: "Loadout"
+    claims:
+      - weapons-attachments
+      - weapons-loadout-slots
+      - weapons-long-guns-visible
+      - weapons-collection-access
+      - weapons-foreign-car-trunk
+      - weapons-shared-between-heroes
+      - weapons-packs-to-trunk
+  - id: losses
+    title:
+      ru: "Что теряется"
+      en: "What you lose"
+    claims:
+      - weapons-picked-up-lost
+      - weapons-owned-survive-arrest
+      - weapons-trunk-survives
+      - weapons-pocket-cash-lost
+  - id: choice
+    title:
+      ru: "Что купить"
+      en: "What to buy"
+    claims:
+      - weapons-duke-556
+      - weapons-best-pistol
+      - weapons-drifter-shotgun
+      - weapons-snipers
+      - weapons-launchers-prices
+      - weapons-free-launcher-bunker
+      - weapons-brass-knuckles
+  - id: armor-ammo
+    title:
+      ru: "Броня и патроны"
+      en: "Armor and ammo"
+    claims:
+      - weapons-body-armor
+      - weapons-armor-not-repaired
+      - weapons-ammo-pack
+      - weapons-explosives-pack
+  - id: police-fixes
+    title:
+      ru: "Полиция и обновления"
+      en: "Police and updates"
+    claims:
+      - weapons-nonlethal-profile
+      - weapons-suppressor-police
+      - weapons-patch-nov-30-fixes
+
 claims:
   - id: weapons-first-shop
     statement:

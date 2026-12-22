@@ -1,11 +1,69 @@
 id: weapons-unique
 title:
-  ru: "Уникальное и пропускаемое оружие"
+  ru: "Уникальное оружие и что не пропустить"
   en: "Unique and missable weapons"
 spoiler: 2
 chapter_min: 1
 group: combat
 order: 20
+
+sections:
+  - id: rules
+    title:
+      ru: "Как это работает"
+      en: "How it works"
+    claims:
+      - unique-weapons-per-store
+      - unique-weapons-no-mods
+      - unique-weapons-permanent
+      - unique-weapons-count
+  - id: missable
+    title:
+      ru: "Можно упустить"
+      en: "Missable"
+    claims:
+      - unique-donnie-revolver
+      - unique-monty-missable
+      - unique-gil-kalinga
+      - unique-francisco-lmg
+  - id: buy
+    title:
+      ru: "Купить"
+      en: "Buy"
+    claims:
+      - unique-mahi-nipper
+      - unique-shop-variants-prices
+      - unique-jack-sheepe-hl38
+      - unique-darknite-drifter
+      - unique-big-shots-variants
+      - unique-nite-raptor-k17
+      - unique-star-spangled-556
+      - unique-vice-city-heathen
+      - unique-bruiser-super400
+      - unique-watcher-pro-moreland
+  - id: find
+    title:
+      ru: "Найти или получить"
+      en: "Find or earn"
+    claims:
+      - unique-nipper-free
+      - unique-raul-1922-place
+      - unique-raul-1922-chapter
+      - unique-hunter-cabin-pair
+      - unique-crabshack-vf5
+      - unique-marabunta-hobo
+      - unique-gang-operation-variants
+      - unique-couch-potato-mustang
+      - unique-lyle-revolver
+      - unique-guardian-es18
+      - unique-scrapper-vf5c
+      - unique-buntosaurus-bat
+      - unique-cargo-hl38
+      - unique-grx-556
+      - unique-duval-signature-es9
+      - unique-clunker-556
+      - unique-unpacked-comshot
+      - unique-killtelligence-sm69
 
 claims:
   - id: unique-weapons-per-store

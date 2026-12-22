@@ -17,12 +17,13 @@ import { useProgress } from '../libs/progress/useProgress';
 import { buildPath } from '../libs/routing/buildPath';
 import { SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
+import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
 import { FactList } from '../modules/facts/components/FactList';
 import { LocationList } from '../modules/map/components/LocationList';
 import { PlaceList } from '../modules/map/components/PlaceList';
 import { MissionList } from '../modules/missions/components/MissionList';
 import { ReferenceTopicList } from '../modules/reference/components/ReferenceTopicList';
-import { MIN_QUERY_LENGTH } from '../modules/search/constants/search';
+import { MIN_QUERY_LENGTH, STARTER_TOPIC_IDS } from '../modules/search/constants/search';
 import { searchGuide } from '../modules/search/helpers/searchGuide';
 import { VehicleList } from '../modules/vehicles/components/VehicleList';
 
@@ -76,13 +77,35 @@ function SearchResults({ data, manifest, query }: SearchResultsProps) {
   const isTooShort = query.trim().length < MIN_QUERY_LENGTH;
   const foundStatus = found === 0 ? strings.searchNothing(query.trim()) : strings.searchFound(found);
   const status = isTooShort ? strings.searchTooShort : foundStatus;
+  const starterTopics = data.topics.filter(
+    (topic) => STARTER_TOPIC_IDS.includes(topic.id) && classifyFactVisibility(topic, settings) === 'shown',
+  );
   const regionsById = new Map(data.regions.map((region) => [region.id, region]));
   return (
     <>
       <LiveRegion>{status}</LiveRegion>
+      {isTooShort && starterTopics.length > 0 && (
+        <Section title={strings.searchStartersTitle}>
+          <ReferenceTopicList label={strings.searchStartersTitle} topics={starterTopics} settings={settings} />
+        </Section>
+      )}
       {results.topics.length > 0 && (
         <Section title={strings.searchTopics}>
           <ReferenceTopicList label={strings.searchTopics} topics={results.topics} settings={settings} />
+        </Section>
+      )}
+      {results.sections.length > 0 && (
+        <Section title={strings.searchSections}>
+          <RowList label={strings.searchSections}>
+            {results.sections.map(({ topic, section }) => (
+              <LinkRow
+                key={`${topic.id}/${section.id}`}
+                to={buildPath('topic', { topicId: topic.id }, { [SEARCH_PARAMS.section]: section.id })}
+                title={section.title}
+                subtitle={topic.title}
+              />
+            ))}
+          </RowList>
         </Section>
       )}
       {results.missions.length > 0 && (

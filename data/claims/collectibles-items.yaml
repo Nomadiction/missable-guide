@@ -7,6 +7,76 @@ chapter_min: 1
 group: completion
 order: 30
 
+sections:
+  - id: cards
+    title:
+      ru: "Карты"
+      en: "Cards"
+    claims:
+      - cards-set-names
+      - cards-set-sizes
+      - cards-value
+      - cards-progress-menu
+      - cards-collection-box
+      - cards-focus-hint
+      - cards-random-containers
+      - cards-delights-choice
+  - id: treasures
+    title:
+      ru: "Сокровища Кентона"
+      en: "Kenton's treasures"
+    claims:
+      - kenton-set-names
+      - kenton-opens
+      - kenton-last-sites
+      - kenton-gear
+      - kenton-detector
+      - kenton-payout
+      - kenton-200-each
+      - kenton-trophy
+      - kenton-not-missable
+      - kenton-progress
+  - id: underwater
+    title:
+      ru: "Подводные находки"
+      en: "Underwater finds"
+    claims:
+      - underwater-kenton-overlap
+      - underwater-beyond-kenton
+      - underwater-progress
+      - underwater-no-own-reward
+  - id: magazines
+    title:
+      ru: "Журналы и книги"
+      en: "Magazines and books"
+    claims:
+      - magazines-two-lists
+      - magazines-read-once
+      - magazines-lost-locations
+      - magazines-progress
+      - magazines-lore
+  - id: flamingos
+    title:
+      ru: "Фламинго"
+      en: "Flamingos"
+    claims:
+      - flamingo-beak
+      - flamingo-decoys
+      - flamingo-break
+      - flamingo-progress
+  - id: styles
+    title:
+      ru: "Стили и часы"
+      en: "Styles and watches"
+    claims:
+      - styles-watches
+      - styles-scan
+      - styles-apply
+      - watches-where
+      - watches-not-sellable
+      - watches-missable
+      - styles-progress
+
 claims:
   - id: cards-set-names
     statement:

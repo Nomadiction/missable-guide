@@ -7,6 +7,66 @@ chapter_min: 1
 group: world
 order: 60
 
+sections:
+  - id: clothes
+    title:
+      ru: "Одежда"
+      en: "Clothes"
+    claims:
+      - clothes-store-chains
+      - clothes-store-count
+      - clothes-stock305-ultimate
+      - clothes-price-range
+      - wardrobe-tabs
+      - store-changing-rooms
+      - trunk-registered-only
+      - throwaway-outfit
+      - clothes-once-hair-again
+      - well-dressed
+      - found-accessories-save
+      - edition-outfits-wardrobe
+      - masks-where
+  - id: hair
+    title:
+      ru: "Причёски"
+      en: "Hair"
+    claims:
+      - salon-count
+      - salon-saras-ultimate
+      - salon-mirror
+      - hair-no-growth
+      - styles-gtaplus-discount
+  - id: tattoos
+    title:
+      ru: "Тату и пирсинг"
+      en: "Tattoos and piercings"
+    claims:
+      - tattoo-shop-places
+      - tattoo-shop-count
+      - tattoo-top-prices
+      - tattoo-zones-levels
+      - tattoo-bank-only
+      - tattoo-removal
+      - grillz-prices
+  - id: body
+    title:
+      ru: "Тело и еда"
+      en: "Body and food"
+    claims:
+      - body-two-scales
+      - body-gain-weight
+      - body-max-weight
+      - hunger-recovery
+      - gyms-membership
+      - zombix-heal
+  - id: shops
+    title:
+      ru: "Магазины"
+      en: "Shops"
+    claims:
+      - stores-always-open
+      - pawn-buys
+
 claims:
   - id: clothes-store-chains
     statement:

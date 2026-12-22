@@ -37,6 +37,35 @@ describe('search', () => {
     expect(screen.queryByText(/Деньги третьей главы/)).not.toBeInTheDocument();
   });
 
+  it('offers topics to start from until something is typed', async () => {
+    const { user } = renderAppAt('/search');
+    const starters = await screen.findByRole('list', { name: 'С чего начать' });
+    expect(within(starters).getByRole('link', { name: /Розыск/ })).toHaveAttribute('href', '/topic/wanted-police');
+    await user.type(screen.getByLabelText('Что найти'), 'деньг');
+    await waitFor(() => expect(screen.queryByRole('list', { name: 'С чего начать' })).not.toBeInTheDocument());
+  });
+
+  it('offers no starter topic that spoilers keep closed', async () => {
+    renderAppAt('/search', { ...CHAPTER_TWO, chapter: 0 });
+    const starters = await screen.findByRole('list', { name: 'С чего начать' });
+    expect(starters).toHaveTextContent(/Розыск/);
+    expect(within(starters).getAllByRole('listitem')).toHaveLength(1);
+  });
+
+  it('leads a found section to its topic narrowed to that section', async () => {
+    renderAppAt('/search?q=как ввести');
+    const sections = await screen.findByRole('list', { name: 'Разделы тем' });
+    expect(within(sections).getByRole('link', { name: 'Как ввести Кнопки и коды' })).toHaveAttribute(
+      'href',
+      '/topic/pad-and-codes?section=enter',
+    );
+  });
+
+  it('keeps the sections of a closed topic out of the results', async () => {
+    renderAppAt('/search?q=первая выплата');
+    expect(await screen.findByText('По запросу "первая выплата" ничего нет.')).toBeInTheDocument();
+  });
+
   it('says plainly when nothing matches and never shows what spoilers hide', async () => {
     renderAppAt('/search?q=поворот');
     expect(await screen.findByText('По запросу "поворот" ничего нет.')).toHaveAttribute('role', 'status');

@@ -1,11 +1,110 @@
 id: activities
 title:
-  ru: "Активности: тир, гольф, бильярд, баскетбол, видеоигры, рыбалка, гонки, дроны, трюки"
-  en: "Activities: ranges, golf, pool, basketball, video games, fishing, races, drones, stunts"
+  ru: "Активности"
+  en: "Activities"
 spoiler: 1
 chapter_min: 1
 group: activities
 order: 10
+
+sections:
+  - id: range
+    title:
+      ru: "Тир"
+      en: "Shooting range"
+    claims:
+      - range-venues
+      - range-medals
+      - range-waiver
+      - range-rodgers-ch2
+      - range-both-heroes
+      - range-rewards
+      - range-challenge-list
+      - shootist-grade
+  - id: golf
+    title:
+      ru: "Гольф"
+      en: "Golf"
+    claims:
+      - golf-courses
+      - golf-prices
+      - golf-solo-or-both
+      - golf-challenges-paid
+      - golf-clothes
+  - id: table-games
+    title:
+      ru: "Бильярд и баскетбол"
+      en: "Pool and basketball"
+    claims:
+      - pool-opponents
+      - pool-tables
+      - hoops-total
+  - id: video-games
+    title:
+      ru: "Видеоигры"
+      en: "Video games"
+    claims:
+      - videogames-four
+      - videogames-launch-enough
+      - videogames-ch2-console
+      - stick-fiddler
+      - stick-fiddler-bang
+  - id: playlists
+    title:
+      ru: "Плейлисты"
+      en: "Playlists"
+    claims:
+      - playlists-two
+      - playlist-ch3-poster
+  - id: fishing
+    title:
+      ru: "Рыбалка"
+      en: "Fishing"
+    claims:
+      - fishing-from-start
+      - fish-not-sellable
+      - cal-fishing-challenge
+      - baited-my-tackle
+      - fishing-in-100
+  - id: races
+    title:
+      ru: "Гонки"
+      en: "Races"
+    claims:
+      - races-fees
+      - races-both-heroes
+      - races-intro-payout
+      - races-chain
+      - races-unique-trophy
+      - races-types
+      - race-challenges
+  - id: drones
+    title:
+      ru: "Дроны"
+      en: "Drones"
+    claims:
+      - drones-three-trials
+      - drones-fee
+      - drones-payouts
+      - top-fun-grade
+  - id: stunts
+    title:
+      ru: "Трюки"
+      en: "Stunts"
+    claims:
+      - stunts-four-types
+      - stunts-progress
+      - cunning-stunts-grade
+      - stunt-jumps-reward
+  - id: challenges
+    title:
+      ru: "Испытания и трофей"
+      en: "Challenges and a trophy"
+    claims:
+      - challenges-categories
+      - challenges-menu
+      - challenges-fitness-both
+      - master-of-none
 
 claims:
   - id: range-venues

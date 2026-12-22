@@ -33,7 +33,7 @@ test('a mission of the chapter says when it is gone and what is known about it',
   await page.getByRole('button', { name: 'Начать' }).click();
   await page
     .getByRole('list', { name: 'Пропадёт с концом главы' })
-    .getByRole('link', { name: /Можно пропустить$/ })
+    .getByRole('link', { name: /Можно упустить$/ })
     .first()
     .click();
   await expect(page).toHaveURL(/#\/mission\//);

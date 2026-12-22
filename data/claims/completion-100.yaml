@@ -7,6 +7,66 @@ chapter_min: 1
 group: completion
 order: 10
 
+sections:
+  - id: checklist
+    title:
+      ru: "Чеклист"
+      en: "Checklist"
+    claims:
+      - completion-after-finale
+      - completion-rows
+      - completion-story-tasks
+      - completion-exploration
+      - completion-discovery
+      - completion-discovery-totals
+      - completion-nothing-missable
+      - completion-trophy
+      - completion-no-ingame-reward
+      - completion-story-mission-count
+      - completion-hours
+      - completion-patch-fixes
+  - id: collections
+    title:
+      ru: "Коллекции"
+      en: "Collections"
+    claims:
+      - collect-cards
+      - collect-cards-pawn
+      - collect-cards-missable
+      - collect-cards-trophy
+      - collect-kenton
+      - collect-underwater
+      - collect-flamingos
+      - collect-wainK
+      - collect-wainK-total
+      - collect-meditations
+      - collect-styles
+      - collect-magazine-styles
+  - id: strangers
+    title:
+      ru: "Strangers & Freaks"
+      en: "Strangers & Freaks"
+    claims:
+      - strangers-after-finale
+      - strangers-trophy
+      - strangers-trophy-moses
+  - id: missable
+    title:
+      ru: "Можно упустить"
+      en: "Missable"
+    claims:
+      - missable-shirley
+      - missable-yago-race
+      - missable-shayna-call
+  - id: trophies
+    title:
+      ru: "Трофеи"
+      en: "Trophies"
+    claims:
+      - trophies-total
+      - trophies-activities
+      - trophies-none-glitched
+
 claims:
   - id: completion-after-finale
     statement:

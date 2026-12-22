@@ -7,6 +7,86 @@ chapter_min: 1
 group: vehicles
 order: 10
 
+sections:
+  - id: own
+    title:
+      ru: "Своя машина"
+      en: "Your own car"
+    claims:
+      - vehicles-no-buying
+      - vehicles-garage-space-needed
+      - vehicles-registration-price-range
+      - vehicles-advanced-tracker-unlock
+      - vehicles-motorbikes-register
+      - vehicles-aircraft-not-owned
+      - vehicles-bonus-garages
+      - vehicles-buckme-gold-garage-discount
+      - gtaplus-elegy
+  - id: police
+    title:
+      ru: "Полиция и эвакуация"
+      en: "Police and impound"
+    claims:
+      - vehicles-advanced-tracker-slow
+      - vehicles-car-heat-respray
+      - vehicles-pns-not-while-seen
+      - vehicles-impound
+  - id: steal-sell
+    title:
+      ru: "Угон и продажа"
+      en: "Stealing and selling"
+    claims:
+      - vehicles-slim-jim
+      - vehicles-buyers-moses-randy
+      - vehicles-pns-buys-from
+      - vehicles-pns-daily-limit
+      - vehicles-moses-limit
+      - vehicles-condition-price
+      - vehicles-sell-registered
+      - vehicles-toros-bonus
+  - id: tuning
+    title:
+      ru: "Тюнинг"
+      en: "Tuning"
+    claims:
+      - vehicles-mod-shops-14
+      - vehicles-first-mod-shop
+      - vehicles-tuning-sections
+      - vehicles-nitrous
+      - vehicles-tuning-lost-unregistered
+  - id: repair-fuel
+    title:
+      ru: "Ремонт, топливо, доставка"
+      en: "Repairs, fuel, delivery"
+    claims:
+      - vehicles-fuel
+      - vehicles-gas-station-repair
+      - vehicles-gas-station-repair-extent
+      - vehicles-scooter-bros
+      - vehicles-scooter-premium-daily
+      - vehicles-scooter-premium-price
+      - vehicles-scooter-repair
+      - vehicles-boats-fuel
+  - id: notable
+    title:
+      ru: "Где взять особые"
+      en: "Where to find special ones"
+    claims:
+      - vehicles-flying-from-ch1
+      - vehicles-thrax-fastest
+      - vehicles-penumbra-ff
+      - vehicles-firebug-dominator
+      - vehicles-caracara
+      - vehicles-kamacho-gunrunner
+  - id: general
+    title:
+      ru: "Общее"
+      en: "General"
+    claims:
+      - vehicles-types
+      - vehicles-speed-scale
+      - vehicles-patch-fixes
+
 claims:
   - id: vehicles-no-buying
     statement:

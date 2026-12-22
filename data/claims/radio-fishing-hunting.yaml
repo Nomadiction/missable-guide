@@ -7,6 +7,64 @@ chapter_min: 1
 group: activities
 order: 40
 
+sections:
+  - id: radio
+    title:
+      ru: "Радио"
+      en: "Radio"
+    claims:
+      - radio-station-count
+      - radio-station-genres
+      - radio-talk-stations
+      - radio-hosts
+      - radio-host-emotion
+      - radio-track-count
+      - radio-controls
+      - radio-turn-off
+      - radio-double-tap
+      - radio-vehicle-autostart
+      - radio-world-radios
+      - radio-headphones
+      - radio-podcasts
+      - radio-liquid-city
+      - radio-sniper-poster-ch3
+  - id: fishing
+    title:
+      ru: "Рыбалка"
+      en: "Fishing"
+    claims:
+      - fishing-controls
+      - fishing-reel-setting
+      - fishing-lure-switch
+      - fishing-lures
+      - fishing-lure-shops
+      - fishing-candy-cane
+      - fishing-species-count
+      - fishing-study-vs-catch
+      - fishing-boat
+      - fishing-cal-chain
+      - fishing-survival-challenges
+      - fishing-fisheye-cheat
+      - fishing-off-the-hook-timing
+      - fishing-focus-gain
+  - id: hunting
+    title:
+      ru: "Охота"
+      en: "Hunting"
+    claims:
+      - hunting-veteran-hunted
+      - hunting-carcass-condition
+      - hunting-weapons
+      - hunting-deck1-reward
+      - hunting-deck-structure
+      - hunting-delivery
+      - hunting-deck-rewards
+      - hunting-snapmatic-animals
+      - hunting-secret-animals
+      - hunting-legendary-hunter
+      - hunting-other-challenges
+      - hunting-fair-game-trophy
+
 claims:
   - id: radio-station-count
     statement:

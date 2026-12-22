@@ -1,4 +1,4 @@
-# Activities: ranges, golf, pool, basketball, video games, fishing, races, drones, stunts
+# Activities
 
 This page is built by a script from `data/`. Do not edit by hand: change the data.
 

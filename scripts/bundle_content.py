@@ -144,7 +144,21 @@ def _build_topic(topic: dict, claims: dict[str, dict], lang: str) -> dict:
         "chapter_min": topic["chapter_min"],
         FACTS_KEY: [claim_id for claim_id, claim in claims.items() if claim["topic"] == topic["id"]],
         **({"chapter": topic["chapter"]} if "chapter" in topic else {}),
+        **({"sections": _build_sections(topic["sections"], claims, lang)} if "sections" in topic else {}),
     }
+
+
+def _build_sections(sections: list[dict], claims: dict[str, dict], lang: str) -> list[dict]:
+    """Sections with their shown claims; one whose every claim is still unverified would be an empty heading."""
+    built = [
+        {
+            "id": section["id"],
+            "title": section["title"][lang],
+            FACTS_KEY: [claim_id for claim_id in section["claims"] if claim_id in claims],
+        }
+        for section in sections
+    ]
+    return [section for section in built if section[FACTS_KEY]]
 
 
 def _build_facts(

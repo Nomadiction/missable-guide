@@ -1,6 +1,7 @@
 import type { Chapter, Fact, MainFile, Mission, Tip, Topic } from '../../../libs/bundle/bundleTypes';
 import type { AppSettings } from '../../../libs/settings/settingsTypes';
 import { classifyFactVisibility, type FactVisibility } from '../../../libs/spoilers/classifyFactVisibility';
+import { selectShownTips } from '../../../libs/spoilers/selectShownTips';
 import { MAX_CHAPTER_TIPS } from '../constants/chapterBlocks';
 
 export interface ChapterView {
@@ -38,11 +39,7 @@ export function selectChapterView(data: MainFile, chapterNumber: number, setting
     missableFacts: data.facts.filter(
       (fact) => fact.missable && chapterTopicIds.has(fact.topic) && !factIdsOfUrgentMissions.has(fact.id),
     ),
-    // A tip is judged by its own level, so a tip that spoils nothing shows even under an ending topic.
-    tips: data.tips
-      .filter((tip) => chapterTopicIds.has(tip.topic) && classifyFactVisibility(tip, settings) === 'shown')
-      .sort((first, second) => first.priority - second.priority)
-      .slice(0, MAX_CHAPTER_TIPS),
+    tips: selectShownTips(data.tips, chapterTopicIds, settings).slice(0, MAX_CHAPTER_TIPS),
     topics,
     missions,
   };

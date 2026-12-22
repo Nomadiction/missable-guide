@@ -7,6 +7,76 @@ chapter_min: 1
 group: combat
 order: 30
 
+sections:
+  - id: health
+    title:
+      ru: "Здоровье"
+      en: "Health"
+    claims:
+      - health-regen-partial
+      - sleep-restores-health
+      - food-heart-icon
+      - buff-icons
+      - buffs-end-on-death
+      - safehouse-free-food
+      - zombix-full-heal-found
+      - zombix-carry-five
+      - zombix-takes-a-second
+      - first-aid-kits
+      - death-respawn-nearby
+      - death-in-car-impound
+  - id: adrenaline
+    title:
+      ru: "Адреналин"
+      en: "Adrenaline"
+    claims:
+      - adrenaline-effect
+      - adrenaline-limit-not-sold
+      - adrenaline-hospitals
+  - id: armor
+    title:
+      ru: "Броня"
+      en: "Armor"
+    claims:
+      - armor-single-type
+      - armor-price-by-style
+      - armor-equip-steps
+      - armor-parachute-slot
+      - armor-spare-swap
+  - id: melee
+    title:
+      ru: "Рукопашный бой"
+      en: "Melee"
+    claims:
+      - melee-stamina
+      - grapple-follow-up
+      - wrestling-moves
+      - throw-lethal
+      - stealth-takedown
+  - id: aiming
+    title:
+      ru: "Прицел и помощь в бою"
+      en: "Aiming and assists"
+    claims:
+      - hit-markers
+      - accessible-combat
+      - accessible-combat-anytime
+      - aim-assist-options
+  - id: boosts
+    title:
+      ru: "Постоянные улучшения"
+      en: "Permanent boosts"
+    claims:
+      - boost-circles-of-hell
+      - boost-circles-of-hell-hours
+      - boost-goes-to-finisher
+      - boost-alien-rescue
+      - boost-mushroom-course
+      - boost-strawberry
+      - boost-brainwashing
+      - boost-experimental-drug
+      - boost-iguana-wager
+
 claims:
   - id: health-regen-partial
     statement:

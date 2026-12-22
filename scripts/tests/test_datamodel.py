@@ -65,6 +65,7 @@ class DataDirectory:
         topic_group="story",
         topic_chapter=None,
         topic_order=1,
+        topic_sections=None,
         extra_topics=(),
         **records,
     ):
@@ -75,6 +76,7 @@ class DataDirectory:
         self.topic_id = topic_id
         self.topic_group = topic_group
         self.topic_chapter = topic_chapter
+        self.topic_sections = topic_sections
         self.tips = list(tips)
         # Records keyed by their data/ folder, such as controls, chapters, regions or map_layout.
         self.reference_records = {kind: list(kind_records) for kind, kind_records in records.items()}
@@ -116,7 +118,7 @@ class DataDirectory:
         self._tmp.cleanup()
 
     def _build_topic(self):
-        """A topic_group of None leaves the key out, as in a topic file written without it; so do the other two."""
+        """A topic_group of None leaves the key out, as in a topic file written without it; so do the others."""
         topic = {
             "id": self.topic_id,
             "title": {"ru": "Тема", "en": "Topic"},
@@ -130,6 +132,8 @@ class DataDirectory:
             topic["group"] = self.topic_group
         if self.topic_chapter is not None:
             topic["chapter"] = self.topic_chapter
+        if self.topic_sections is not None:
+            topic["sections"] = self.topic_sections
         return topic
 
 

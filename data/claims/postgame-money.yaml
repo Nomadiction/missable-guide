@@ -7,6 +7,57 @@ chapter_min: 4
 group: money
 order: 60
 
+sections:
+  - id: vaults
+    title:
+      ru: "Хранилища"
+      en: "Vaults"
+    claims:
+      - postgame-bank-jobs-count
+      - postgame-vault-locations
+      - postgame-vault-unlock
+      - postgame-vault-unlock-alternative
+      - postgame-vault-method
+      - postgame-yasmani-tip
+      - postgame-dye-pack-jammer
+      - postgame-vault-both-heroes
+      - postgame-vault-wanted
+      - postgame-vault-map-sum
+      - postgame-yasmani-fence
+      - postgame-vaults-after-credits
+      - postgame-vault-trophy
+  - id: randy
+    title:
+      ru: "Рэнди и машины"
+      en: "Randy and cars"
+    claims:
+      - postgame-randy-rewards
+      - postgame-randy-prices
+      - postgame-randy-condition-bonus
+      - postgame-tempesta-registration
+      - postgame-dale-mamba
+  - id: hideouts
+    title:
+      ru: "Магазины и банды"
+      en: "Stores and gangs"
+    claims:
+      - postgame-stores-reopen
+      - postgame-gang-hideouts
+      - postgame-hideouts-count
+      - postgame-unique-loot-once
+  - id: account
+    title:
+      ru: "Счёт и прочее"
+      en: "Account and the rest"
+    claims:
+      - postgame-no-businesses
+      - postgame-checking-tiers
+      - postgame-checking-ceiling
+      - postgame-pending-payouts
+      - postgame-limit-raised-by
+      - postgame-money-cheat
+      - postgame-patch-money-fixes
+
 claims:
   - id: postgame-bank-jobs-count
     statement:
