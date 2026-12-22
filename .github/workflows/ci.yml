@@ -82,6 +82,8 @@ jobs:
       - run: npm run check
       # WebKit too, the engine of Telegram on iOS: about a minute and 60 MB more per run (owner's choice, 2026-12-12).
       - run: npx playwright install --with-deps chromium webkit
+        # Usually about a minute; a slow Ubuntu mirror can take 13 and still finish, anything longer is stopped.
+        timeout-minutes: 15
       - run: npm run e2e
         env:
           E2E_WEBKIT: '1'

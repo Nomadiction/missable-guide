@@ -57,7 +57,8 @@ async function openScreen(page: Page, screen: Screen) {
 for (const colorScheme of ['light', 'dark'] as const) {
   for (const screen of SCREENS) {
     test(`axe finds no WCAG A or AA violations on ${screen.path} in the ${colorScheme} theme`, async ({ page }) => {
-      await page.emulateMedia({ colorScheme });
+      // Without motion: caught halfway through its fade-in, a screen shows paler text than the player reads.
+      await page.emulateMedia({ colorScheme, reducedMotion: 'reduce' });
       await openScreen(page, screen);
       const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
       expect(
