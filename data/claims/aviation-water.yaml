@@ -10,8 +10,8 @@ order: 40
 claims:
   - id: flying-opens-after-gone-fishing
     statement:
-      ru: "Свободно летать можно с главы 1, сразу после миссии Gone Fishing, и военная база с её самолётами открыта с этого момента."
-      en: "Free flying opens in Chapter 1 right after the mission Gone Fishing, and the military base and its jets are open from then on."
+      ru: "Свободно летать можно уже в главе 1, сразу после миссии Gone Fishing. С этого же момента открыта и военная база с её самолётами."
+      en: "You can fly freely as early as Chapter 1, right after the Gone Fishing mission. The military base and its jets are open from then on too."
     status: verified
     confidence: medium
     spoiler: 1
@@ -28,8 +28,8 @@ claims:
 
   - id: flying-no-licence
     statement:
-      ru: "Самолёт можно угнать и сразу поднять в воздух уже в главе 1."
-      en: "A plane can be stolen and flown right away as early as Chapter 1."
+      ru: "Уже в главе 1 можно угнать самолёт и сразу на нём взлететь."
+      en: "As early as Chapter 1 you can steal a plane and take off right away."
     status: verified
     confidence: medium
     spoiler: 1
@@ -48,8 +48,8 @@ claims:
 
   - id: mile-zero-jet-from-ch1
     statement:
-      ru: "Истребители Hauners P-996 Lazer стоят на авиабазе Mile Zero на Goose Key, угнать их можно уже в главе 1 без денег и особых миссий."
-      en: "Hauners P-996 Lazer fighter jets sit at Mile Zero Air Station on Goose Key and can be stolen as early as Chapter 1 with no money or special missions."
+      ru: "Истребители Hauners P-996 Lazer стоят на авиабазе Mile Zero на Goose Key. Угнать их можно уже в главе 1, без денег и особых миссий."
+      en: "Hauners P-996 Lazer fighter jets sit at Mile Zero Air Station on Goose Key. You can steal one as early as Chapter 1, with no money or special missions."
     status: verified
     confidence: medium
     spoiler: 1
@@ -68,8 +68,8 @@ claims:
 
   - id: mile-zero-jet-wanted
     statement:
-      ru: "Угон истребителя на Mile Zero сразу даёт 5 звёзд, а продолжение боя доводит до 6."
-      en: "Stealing a fighter jet at Mile Zero gives 5 stars at once, and further fighting pushes it to 6."
+      ru: "За угон истребителя на Mile Zero сразу дают 5 звёзд. Если продолжать бой, станет 6."
+      en: "Stealing a fighter jet at Mile Zero gives you 5 stars at once. Keep fighting and it goes up to 6."
     status: disputed
     confidence: low
     spoiler: 1
@@ -83,16 +83,16 @@ claims:
         note: "Lazer даёт 5 звёзд"
     variants:
       - statement:
-          ru: "Угон истребителя даёт 4 или 5 звёзд."
-          en: "Stealing a fighter jet gives 4 or 5 stars."
+          ru: "За угон истребителя дают 4 или 5 звёзд."
+          en: "Stealing a fighter jet gives you 4 or 5 stars."
         sources:
           - source: spawningpoint-aircraft
             note: "4 или 5 звёзд"
 
   - id: stolen-jet-interceptors
     statement:
-      ru: "За угнанным военным самолётом армия высылает истребители с ракетами."
-      en: "The military sends missile-firing fighter jets after a stolen military plane."
+      ru: "Если угнать военный самолёт, армия вышлет за вами истребители с ракетами."
+      en: "If you steal a military plane, the military sends missile-firing fighter jets after you."
     status: verified
     confidence: low
     spoiler: 1
@@ -109,8 +109,8 @@ claims:
 
   - id: parachute-ammu-nation
     statement:
-      ru: "Парашют продаётся в Ammu-Nation, первый магазин по пути это Chuck's Tackle & Shot в Key Lento."
-      en: "Parachutes are sold at Ammu-Nation, and the first store on your way is Chuck's Tackle & Shot in Key Lento."
+      ru: "Парашют продаётся в Ammu-Nation. Первый такой магазин по пути: Chuck's Tackle & Shot в Key Lento."
+      en: "You can buy a parachute at Ammu-Nation. The first store on your way is Chuck's Tackle & Shot in Key Lento."
     status: verified
     confidence: medium
     spoiler: 1
@@ -127,8 +127,8 @@ claims:
 
   - id: parachute-free-badger-tower
     statement:
-      ru: "Бесплатный парашют лежит наверху вышки Badger R&D Tower в Key Lento, к югу от дома Джейсона, с первых часов игры."
-      en: "A free parachute lies at the top of the Badger R&D Tower in Key Lento, south of Jason's house, from the first hours."
+      ru: "Бесплатный парашют лежит наверху вышки Badger R&D Tower в Key Lento, к югу от дома Джейсона. Забрать его можно с первых часов игры."
+      en: "A free parachute lies at the top of the Badger R&D Tower in Key Lento, south of Jason's house. You can grab it from the first hours of the game."
     status: verified
     confidence: low
     spoiler: 1
@@ -159,8 +159,8 @@ claims:
 
   - id: jasons-boat-returns
     statement:
-      ru: "Если лодка Джейсона затонула, чинить её не нужно: стоит отплыть подальше, придёт уведомление, и она бесплатно вернётся к причалу за домом."
-      en: "If Jason's boat sinks it needs no repair: get far enough away, a notification arrives and it returns to the dock behind his house for free."
+      ru: "Если лодка Джейсона затонула, чинить её не нужно. Уплывите подальше и дождитесь уведомления: лодка бесплатно вернётся к причалу за его домом."
+      en: "If Jason's boat sinks, you don't need to repair it. Get far enough away and wait for a notification: the boat returns to the dock behind his house for free."
     status: verified
     confidence: medium
     spoiler: 1
@@ -175,8 +175,8 @@ claims:
 
   - id: jasons-boat-ch1-only
     statement:
-      ru: "Лодка Джейсона в Key Lento доступна только в главе 1, потом её не вернуть."
-      en: "Jason's boat in Key Lento is available only in Chapter 1 and cannot be recovered afterwards."
+      ru: "Лодка Джейсона в Key Lento есть только в главе 1, потом её уже не вернуть."
+      en: "You have Jason's boat in Key Lento only in Chapter 1, and you can't get it back afterwards."
     status: verified
     confidence: medium
     spoiler: 1
@@ -194,7 +194,7 @@ claims:
   - id: boats-no-purchase
     statement:
       ru: "Купить лодку нельзя: лодочных магазинов в игре нет."
-      en: "Boats cannot be bought: the game has no boat shops."
+      en: "You can't buy a boat: the game has no boat shops."
     status: verified
     confidence: medium
     spoiler: 1
@@ -213,8 +213,8 @@ claims:
 
   - id: squalo-ultimate-ch4
     statement:
-      ru: "Владельцы Ultimate Edition получают в главе 4 лодку Shitzu Squalo, она стоит у причала в Washington Beach."
-      en: "Ultimate Edition owners get the Shitzu Squalo boat in Chapter 4, docked in Washington Beach."
+      ru: "С Ultimate Edition вы получите в главе 4 лодку Shitzu Squalo. Она стоит у причала в Washington Beach."
+      en: "With the Ultimate Edition you get the Shitzu Squalo boat in Chapter 4. It is docked in Washington Beach."
     status: verified
     confidence: medium
     spoiler: 1
@@ -231,8 +231,8 @@ claims:
 
   - id: scuba-oxygen-bug-fixed
     statement:
-      ru: "Патч от 2026-11-30 исправил ошибку, из-за которой кислород кончался, хотя на герое был акваланг."
-      en: "The 2026-11-30 patch fixed a bug where oxygen ran out despite wearing scuba gear."
+      ru: "Патч от 2026-11-30 исправил ошибку с аквалангом: кислород кончался, хотя акваланг был на герое."
+      en: "The 2026-11-30 patch fixed a scuba bug: oxygen ran out even though you were wearing the gear."
     status: verified
     confidence: high
     spoiler: 1
@@ -246,7 +246,7 @@ claims:
   - id: scuba-gear-vice-city-dock
     statement:
       ru: "С главы 3 акваланг можно бесплатно взять на причале в Vice City."
-      en: "From Chapter 3, scuba gear can be taken for free at a Vice City dock."
+      en: "From Chapter 3 you can pick up scuba gear for free at a Vice City dock."
     status: verified
     confidence: low
     spoiler: 1
@@ -262,7 +262,7 @@ claims:
   - id: scuba-gear-jason-boat
     statement:
       ru: "После Island Dreams снаряжение для дайвинга можно взять на лодке Кентона."
-      en: "After Island Dreams, scuba gear can be taken on Kenton's boat."
+      en: "After Island Dreams you can pick up scuba gear on Kenton's boat."
     status: verified
     confidence: medium
     spoiler: 1
@@ -279,8 +279,8 @@ claims:
 
   - id: dodo-water-landing
     statement:
-      ru: "Гидросамолёт Mammoth Dodo садится на воду: над открытой водой нужно снизиться и сбросить газ."
-      en: "The Mammoth Dodo seaplane lands on water: get low over open water and ease off the throttle."
+      ru: "Гидросамолёт Mammoth Dodo садится прямо на воду: снизьтесь над открытой водой и сбросьте газ."
+      en: "The Mammoth Dodo seaplane lands right on the water: get low over open water and ease off the throttle."
     status: verified
     confidence: medium
     spoiler: 1
@@ -297,8 +297,8 @@ claims:
 
   - id: sea-sparrow-floats
     statement:
-      ru: "Вертолёт Nagasaki Sea Sparrow стоит на поплавках и садится на воду, искать его надо у воды и в болотах."
-      en: "The Nagasaki Sea Sparrow helicopter has floats and lands on water, and it is found by the water and in the swamps."
+      ru: "Вертолёт Nagasaki Sea Sparrow стоит на поплавках, поэтому садится на воду. Ищите его у воды и в болотах."
+      en: "The Nagasaki Sea Sparrow helicopter has floats, so it can land on water. Look for it by the water and in the swamps."
     status: verified
     confidence: low
     spoiler: 1
@@ -313,8 +313,8 @@ claims:
 
   - id: knife-flight-sideways
     statement:
-      ru: "Полёт с ножом засчитывается, только если самолёт проходит щель между зданиями на боку; подходит любой самолёт."
-      en: "A knife flight counts only if the plane passes the gap between buildings on its side, and any plane works."
+      ru: "Чтобы засчитали пролёт на боку между зданиями, самолёт должен пройти щель именно на боку. Подойдёт любой самолёт."
+      en: "A knife flight counts only if the plane is on its side as it passes through the gap between buildings. Any plane works."
     status: verified
     confidence: medium
     spoiler: 1
@@ -349,8 +349,8 @@ claims:
 
   - id: patch-water-air-fixes
     statement:
-      ru: "Патч от 2026-11-30 исправил падение с лодки во время рыбалки, проваливание NPC сквозь лодки и неправильное поведение самолётов после крушения."
-      en: "The 2026-11-30 patch fixed falling off the boat while fishing, NPCs falling through boats and planes misbehaving after a crash."
+      ru: "Патч от 2026-11-30 исправил ошибки на воде и в воздухе: герой падал с лодки во время рыбалки, NPC проваливались сквозь лодки, а самолёты неправильно вели себя после крушения."
+      en: "The 2026-11-30 patch fixed bugs on the water and in the air: you could fall off the boat while fishing, NPCs fell through boats, and planes misbehaved after a crash."
     status: verified
     confidence: high
     spoiler: 1
@@ -386,8 +386,8 @@ claims:
 
   - id: heli-vice-city-rooftops
     statement:
-      ru: "Вертолётные площадки есть на крышах небоскрёбов Vice City (Maven Residences, Crimson Palms, отель в Ocean Beach), наверх поднимаются изнутри здания, а не по стене."
-      en: "Vice City towers have rooftop helipads (Maven Residences, Crimson Palms, an Ocean Beach hotel), reached from inside the building rather than by climbing."
+      ru: "В Vice City есть вертолётные площадки на крышах небоскрёбов: Maven Residences, Crimson Palms и отеля в Ocean Beach. По стене туда не лезьте, поднимайтесь изнутри здания."
+      en: "Some Vice City towers have rooftop helipads: Maven Residences, Crimson Palms and an Ocean Beach hotel. Don't climb the wall, go up from inside the building."
     status: verified
     confidence: medium
     spoiler: 1
@@ -402,8 +402,8 @@ claims:
 
   - id: heli-rockridge-hospital
     statement:
-      ru: "На крышу больницы в Rockridge ведёт наружная лестница, вертолёт там стоит не всегда."
-      en: "An outside ladder leads to the roof of the Rockridge hospital, and a helicopter is not always there."
+      ru: "На крышу больницы в Rockridge ведёт наружная лестница. Вертолёт там стоит не всегда."
+      en: "An outside ladder leads to the roof of the Rockridge hospital. There isn't always a helicopter up there."
     status: verified
     confidence: medium
     spoiler: 1
@@ -434,8 +434,8 @@ claims:
 
   - id: air-hamlet-helipad
     statement:
-      ru: "На частной вертолётной площадке к востоку от Hamlet охрана стоит у въезда."
-      en: "At the private helipad east of Hamlet guards stand at the entrance."
+      ru: "Въезд на частную вертолётную площадку к востоку от Hamlet охраняют."
+      en: "The entrance to the private helipad east of Hamlet is guarded."
     status: verified
     confidence: medium
     spoiler: 1

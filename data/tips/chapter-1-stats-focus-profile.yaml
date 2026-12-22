@@ -10,16 +10,16 @@
   topic: chapter-1-stats-focus-profile
   priority: 2
   advice:
-    ru: "Не добивайте лежачих и не трогайте мирных и полицию. Если всё же хочется буйства, сначала сделайте ручное сохранение: Irredeemable потом не исправить."
-    en: "Do not finish off downed enemies or attack civilians and police. If you want a rampage anyway, make a manual save first: Irredeemable cannot be undone later."
+    ru: "Не добивайте лежачих и не трогайте мирных и полицию. Если всё же хочется побуянить, сначала сохраните игру вручную: Irredeemable потом не исправить."
+    en: "Don't finish off downed enemies or attack civilians and police. If you want a rampage anyway, save manually first: you can't undo Irredeemable later."
   based_on: [profile-what-worsens, irredeemable-permanent]
 
 - id: tip-ch1-train-both
   topic: chapter-1-stats-focus-profile
   priority: 3
   advice:
-    ru: "Качайте обоих героев: статы у них раздельные. Strength в главе 1 бесплатно растёт на террасе Джейсона, но без регулярных тренировок уровень может упасть."
-    en: "Train both characters: their stats are separate. In Chapter 1 Strength grows for free on Jason's terrace, but without regular workouts a level can drop."
+    ru: "Качайте обоих героев: статы у них раздельные. В главе 1 Strength можно бесплатно поднять на террасе Джейсона, но без регулярных тренировок уровень может упасть."
+    en: "Train both characters: their stats are separate. In Chapter 1 you can raise Strength for free on Jason's terrace, but without regular workouts a level can drop."
   based_on: [stats-three-per-character, stat-training-in-ch1, strength-cardio-decay]
 
 - id: tip-ch1-focus-before-fight
@@ -35,5 +35,5 @@
   priority: 5
   advice:
     ru: "Не пропускайте первую медитацию с Люсией в главе 1: она навсегда поднимает Focus."
-    en: "Do not skip the first meditation with Lucia in Chapter 1: it raises Focus for good."
-  based_on: [first-meditation-ch1]
+    en: "Don't skip the first meditation with Lucia in Chapter 1: it raises Focus for good."
+  based_on: [first-meditation-ch1, strength-cardio-decay]

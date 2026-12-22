@@ -11,8 +11,8 @@ chapter: chapter-1
 claims:
   - id: no-mission-replay
     statement:
-      ru: "Повтора пройденных сюжетных миссий в игре нет: вернуться к миссии можно только из более раннего сохранения."
-      en: "The game has no replay for finished story missions: the only way back is an earlier save."
+      ru: "Пройденную сюжетную миссию не переиграть: вернуться к ней можно только из более раннего сохранения."
+      en: "You can't replay a finished story mission: the only way back is an earlier save."
     status: verified
     confidence: medium
     spoiler: 0
@@ -32,7 +32,7 @@ claims:
 
   - id: manual-save-slots
     statement:
-      ru: "Ручных слотов сохранения 15."
+      ru: "Для ручных сохранений есть 15 слотов."
       en: "There are 15 manual save slots."
     status: verified
     confidence: medium
@@ -52,8 +52,8 @@ claims:
 
   - id: autosave-single
     statement:
-      ru: "Автосохранение одно и перезаписывается по ходу игры."
-      en: "There is a single autosave and it is overwritten as you play."
+      ru: "Слот автосохранения один, и по ходу игры он перезаписывается."
+      en: "There is only one autosave, and it gets overwritten as you play."
     status: verified
     confidence: low
     spoiler: 0
@@ -74,8 +74,8 @@ claims:
 
   - id: recalibration-last-warning
     statement:
-      ru: "Миссия Recalibration сразу ведёт к звонку, с которого начинается Tourist Trap, поэтому последнее сохранение делают до неё."
-      en: "The mission Recalibration leads straight into the call that starts Tourist Trap, so the last save is made before it."
+      ru: "Последнее сохранение сделайте до миссии Recalibration: она сразу ведёт к звонку, с которого начинается Tourist Trap."
+      en: "Make your last save before the mission Recalibration: it leads straight into the call that starts Tourist Trap."
     status: verified
     confidence: medium
     spoiler: 2
@@ -91,8 +91,8 @@ claims:
 
   - id: shirley-missions-deadline
     statement:
-      ru: "Задания соседки Ширли, Get Shirley's Rum и Steal the Scooter, есть только в главе 1 и пропадают со стартом Tourist Trap."
-      en: "The two jobs from Jason's neighbour Shirley, Get Shirley's Rum and Steal the Scooter, exist only in Chapter 1 and vanish when Tourist Trap starts."
+      ru: "Задания соседки Ширли, Get Shirley's Rum и Steal the Scooter, есть только в главе 1. Когда начнётся Tourist Trap, оба пропадут."
+      en: "Jason's neighbour Shirley has two jobs, Get Shirley's Rum and Steal the Scooter. They exist only in Chapter 1 and vanish when Tourist Trap starts."
     status: verified
     confidence: medium
     spoiler: 1
@@ -149,8 +149,8 @@ claims:
 
   - id: shirley-rum-reward
     statement:
-      ru: "Get Shirley's Rum даёт Джейсону прибавку Focus, а Steal the Scooter наград не даёт."
-      en: "Get Shirley's Rum gives Jason a Focus increase, while Steal the Scooter gives no reward."
+      ru: "За Get Shirley's Rum Джейсон получает прибавку Focus, а за Steal the Scooter наград нет."
+      en: "Get Shirley's Rum gives Jason a Focus increase, while Steal the Scooter has no reward."
     status: disputed
     confidence: low
     spoiler: 1
@@ -184,8 +184,8 @@ claims:
 
   - id: balcony-meditation-missable
     statement:
-      ru: "Медитация с Люсией у дома Джейсона доступна только в главе 1, утром после миссии Down to Earth; точное место спорное (meditation-jasons-house-spot)."
-      en: "The meditation with Lucia at Jason's house is available only in Chapter 1, on the morning after the mission Down to Earth; the exact spot is disputed (meditation-jasons-house-spot)."
+      ru: "Помедитировать с Люсией у дома Джейсона можно только в главе 1, утром после миссии Down to Earth. Точное место спорное."
+      en: "You can meditate with Lucia at Jason's house only in Chapter 1, on the morning after the mission Down to Earth. The exact spot is disputed."
     status: verified
     confidence: medium
     spoiler: 1
@@ -207,7 +207,7 @@ claims:
   - id: balcony-meditation-trophy
     statement:
       ru: "Трофей Positive Mental Attitude можно получить и без медитации главы 1: после миссии Coffee Break Люсия снова зовёт медитировать."
-      en: "Positive Mental Attitude can be earned without the Chapter 1 meditation: after Coffee Break Lucia invites Jason again."
+      en: "You can earn Positive Mental Attitude without the Chapter 1 meditation: after Coffee Break, Lucia invites Jason to meditate again."
     status: disputed
     confidence: low
     spoiler: 2
@@ -242,8 +242,8 @@ claims:
         note: "PowerPyx сначала считал пропускаемой"
     variants:
       - statement:
-          ru: "Пропуск медитации главы 1 закрывает трофей Positive Mental Attitude в этом сохранении."
-          en: "Missing the Chapter 1 meditation locks Positive Mental Attitude in that save."
+          ru: "Если пропустить медитацию главы 1, трофей Positive Mental Attitude в этом сохранении уже не получить."
+          en: "If you miss the Chapter 1 meditation, you can't get Positive Mental Attitude in that save."
         sources:
           - source: keengamer-ch1-guide
             note: "Закрывает"
@@ -254,8 +254,8 @@ claims:
           - source: thegamer-trophy-guide
             note: "То же"
       - statement:
-          ru: "Нужна ли она для трофея, не подтверждено."
-          en: "Whether it is needed for the trophy is unconfirmed."
+          ru: "Нужна ли медитация главы 1 для трофея, не подтверждено."
+          en: "Whether the trophy needs the Chapter 1 meditation is unconfirmed."
         sources:
           - source: gameriv-meditation
             note: "Неясно"
@@ -288,8 +288,8 @@ claims:
 
   - id: ring-the-bell-missable
     statement:
-      ru: "Опциональная миссия Ring the Bell! доступна только до миссии Swamped: в бар Rusty Anchor нужно зайти до встречи с Брайаном."
-      en: "The optional mission Ring the Bell! is available only before the mission Swamped: visit the Rusty Anchor bar before meeting Brian."
+      ru: "Необязательная миссия Ring the Bell! доступна только до миссии Swamped: зайдите в бар Rusty Anchor до встречи с Брайаном."
+      en: "The optional mission Ring the Bell! is only available before the mission Swamped: visit the Rusty Anchor bar before you meet Brian."
     status: verified
     confidence: low
     spoiler: 1
@@ -312,8 +312,8 @@ claims:
 
   - id: find-lost-drugs-ch1-only
     statement:
-      ru: "Задание Find the Lost Drugs можно закрыть только в главе 1."
-      en: "The task Find the Lost Drugs can only be finished in Chapter 1."
+      ru: "Задание Find the Lost Drugs можно выполнить только в главе 1."
+      en: "You can only finish the task Find the Lost Drugs in Chapter 1."
     status: verified
     confidence: medium
     spoiler: 1
@@ -332,8 +332,8 @@ claims:
 
   - id: find-lost-drugs-deadline
     statement:
-      ru: "Найденные наркотики нужно продать Донни до миссии Swamped: после неё он перестаёт скупать."
-      en: "The drugs you find must be sold to Donnie before the mission Swamped: after it he stops buying."
+      ru: "Найденные наркотики продайте Донни до миссии Swamped: после неё он перестанет их скупать."
+      en: "Sell the drugs you find to Donnie before the mission Swamped: after it he stops buying."
     status: verified
     confidence: low
     spoiler: 2
@@ -349,8 +349,8 @@ claims:
 
   - id: donnie-revolver-missable
     statement:
-      ru: "Револьвер H&L .38 можно взять только в миссии Don Gone: он лежит в багажнике машины Донни, пока от машины не избавились."
-      en: "The H&L .38 revolver can only be taken during the mission Don Gone: it is in the trunk of Donnie's car until the car is disposed of."
+      ru: "Револьвер H&L .38 можно взять только в миссии Don Gone: он лежит в багажнике машины Донни, пока вы от неё не избавились."
+      en: "You can only take the H&L .38 revolver during the mission Don Gone: it's in the trunk of Donnie's car until you get rid of the car."
     status: verified
     confidence: medium
     spoiler: 2
@@ -367,8 +367,8 @@ claims:
 
   - id: ch1-unique-weapons-kept
     statement:
-      ru: "Купленное и уникальное оружие переходит в главу 2 и лежит в шкафчике оружейного магазина, а подобранное с врагов не переносится."
-      en: "Bought and unique weapons carry over to Chapter 2 and wait in the gun shop locker; weapons picked up from enemies do not."
+      ru: "Купленное и уникальное оружие перейдёт с вами в главу 2 и будет лежать в шкафчике оружейного магазина. Оружие, подобранное с врагов, не перейдёт."
+      en: "Weapons you bought and unique ones carry over to Chapter 2 and wait in the gun shop locker. Weapons picked up from enemies don't."
     status: verified
     confidence: low
     spoiler: 2
@@ -392,8 +392,8 @@ claims:
 
   - id: ch1-house-collectibles
     statement:
-      ru: "Журналы, книги и комиксы в доме Джейсона идут в зачёт 100%, и собрать их можно только в главе 1."
-      en: "The magazines, books and comics in Jason's house count toward 100% completion and can only be collected in Chapter 1."
+      ru: "Журналы, книги и комиксы в доме Джейсона можно собрать только в главе 1, и они идут в зачёт 100%."
+      en: "You can only collect the magazines, books and comics in Jason's house in Chapter 1, and they count toward 100% completion."
     status: verified
     confidence: medium
     spoiler: 1
@@ -410,8 +410,8 @@ claims:
 
   - id: ultimate-edition-vehicles-lost
     statement:
-      ru: "Транспорт из Ultimate Edition, Dinka Enduro и Crest Kayak, пропадает в конце главы 1."
-      en: "The Ultimate Edition vehicles, the Dinka Enduro and the Crest Kayak, are lost at the end of Chapter 1."
+      ru: "Dinka Enduro и Crest Kayak, транспорт из Ultimate Edition, вы потеряете в конце главы 1."
+      en: "You lose the Ultimate Edition vehicles, the Dinka Enduro and the Crest Kayak, at the end of Chapter 1."
     status: verified
     confidence: medium
     spoiler: 2
@@ -427,8 +427,8 @@ claims:
 
   - id: hey-arnold-choice
     statement:
-      ru: "В миссии Hey Arnold! Джейсон решает, пощадить Арнольда или убить. Если пощадить, в главе 4 Арнольд присылает $10 000."
-      en: "In the mission Hey Arnold! Jason decides whether to spare or kill Arnold. If spared, Arnold sends $10,000 in Chapter 4."
+      ru: "В миссии Hey Arnold! вы за Джейсона решаете, пощадить Арнольда или убить. Если пощадить, в главе 4 он пришлёт $10 000."
+      en: "In the mission Hey Arnold! you decide as Jason whether to spare or kill Arnold. Spare him and he sends $10,000 in Chapter 4."
     status: verified
     confidence: medium
     spoiler: 2
@@ -446,8 +446,8 @@ claims:
 
   - id: hey-arnold-profile
     statement:
-      ru: "Выбор в Hey Arnold! сразу меняет Criminal Profile Джейсона: пощада идёт в сдержанную сторону, убийство в жестокую."
-      en: "The Hey Arnold! choice changes Jason's Criminal Profile at once: sparing counts as restraint, killing as violence."
+      ru: "Выбор в Hey Arnold! сразу меняет Criminal Profile Джейсона: пощада сдвигает его к сдержанности, убийство к жестокости."
+      en: "Your choice in Hey Arnold! changes Jason's Criminal Profile at once: sparing him counts as restraint, killing him as violence."
     status: verified
     confidence: medium
     spoiler: 2
@@ -463,8 +463,8 @@ claims:
 
   - id: lucia-homecoming-errands
     statement:
-      ru: "Поручения к возвращению Люсии и ремонт дома Джейсона доступны только до её выхода из тюрьмы, а ремонт поднимает уровень отношений."
-      en: "The errands for Lucia's homecoming and the repairs to Jason's house are available only until she leaves prison, and the repairs raise the relationship level."
+      ru: "Поручения к возвращению Люсии и ремонт дома Джейсона доступны, только пока она не вышла из тюрьмы. Ремонт поднимает уровень отношений."
+      en: "The errands for Lucia's homecoming and the repairs to Jason's house are only available until she leaves prison. The repairs raise the relationship level."
     status: verified
     confidence: low
     spoiler: 2
@@ -482,8 +482,8 @@ claims:
 
   - id: missable-missions-total
     statement:
-      ru: "Пропускаемых опциональных миссий в игре восемь: четыре в главе 1, две в главе 3 и две в главе 4."
-      en: "The game has eight missable optional missions: four in Chapter 1, two in Chapter 3 and two in Chapter 4."
+      ru: "Необязательных миссий, которые можно упустить, в игре восемь: четыре в главе 1, две в главе 3 и две в главе 4."
+      en: "The game has eight optional missions you can miss: four in Chapter 1, two in Chapter 3 and two in Chapter 4."
     status: disputed
     confidence: low
     spoiler: 1
@@ -514,8 +514,8 @@ claims:
 
   - id: ch1-day-release-lucia-sunglasses
     statement:
-      ru: "В миссии Day Release Люсия получает солнцезащитные очки, если поговорить с парой у перил на средней палубе яхты, у лестницы вниз. Повтора миссий нет, так что шанс один."
-      en: "In Day Release Lucia gets a pair of sunglasses by talking to the couple at the railing on the yacht's middle deck, by the stairs down. With no mission replay, this is the only chance."
+      ru: "В миссии Day Release Люсия получит солнцезащитные очки, если поговорит с парой у перил на средней палубе яхты, у лестницы вниз. Миссию не переиграть, так что шанс один."
+      en: "In Day Release Lucia gets sunglasses if she talks to the couple at the railing on the yacht's middle deck, by the stairs down. You can't replay the mission, so this is the only chance."
     status: verified
     confidence: medium
     spoiler: 1
@@ -531,8 +531,8 @@ claims:
 
   - id: ch1-don-gone-aviators
     statement:
-      ru: "В миссии Don Gone на полке в ванной трейлера Донни лежат очки-авиаторы для Джейсона, взять их можно только в этой миссии."
-      en: "In Don Gone Jason can take aviator sunglasses from the bathroom shelf in Donnie's trailer, and only during that mission."
+      ru: "В миссии Don Gone возьмите для Джейсона очки-авиаторы с полки в ванной трейлера Донни: в другой раз их уже не взять."
+      en: "In Don Gone, take the aviator sunglasses for Jason from the bathroom shelf in Donnie's trailer: you can only get them during that mission."
     status: verified
     confidence: medium
     spoiler: 2
@@ -548,8 +548,8 @@ claims:
 
   - id: ch1-home-sweet-home-andy-jacket
     statement:
-      ru: "В миссии Home Sweet Home Люсия получает куртку Энди, если вызвать Энди и дойти до его машины незамеченной; если её заметят, куртки не будет."
-      en: "In Home Sweet Home Lucia gets Andy's jacket if she calls Andy and reaches his car unseen; if she is spotted, there is no jacket."
+      ru: "В миссии Home Sweet Home Люсия получит куртку Энди, если позвонит ему и незаметно дойдёт до его машины. Если её заметят, куртки не будет."
+      en: "In Home Sweet Home Lucia gets Andy's jacket if she calls him and reaches his car unseen. If she's spotted, there is no jacket."
     status: verified
     confidence: medium
     spoiler: 2
@@ -565,8 +565,8 @@ claims:
 
   - id: ch1-clock-out
     statement:
-      ru: "После Day Release Люсия может днём позвонить и попросить забрать её с работы: это необязательная миссия Clock Out. Приехать надо до 16:00, награда это рост отношений."
-      en: "After Day Release Lucia may call during the day and ask to be picked up from work: the optional mission Clock Out. Get there before 4 PM; the reward is a relationship increase."
+      ru: "После Day Release Люсия может днём позвонить и попросить забрать её с работы. Это необязательная миссия Clock Out: приезжайте до 16:00, и отношения вырастут."
+      en: "After Day Release Lucia may call during the day and ask you to pick her up from work. This is the optional mission Clock Out: get there before 4 PM and your relationship goes up."
     status: verified
     confidence: medium
     spoiler: 1
@@ -582,8 +582,8 @@ claims:
 
   - id: ch1-pipework-macizo-cigars
     statement:
-      ru: "В конце Pipework у дома Мэнди остаётся коробка сигар Macizo, в ней три штуки. Бесплатно её можно взять только в этой миссии."
-      en: "At the end of Pipework a box of Macizo cigars, three inside, is left by Mandy's house. The free box is only available during that mission."
+      ru: "В конце Pipework у дома Мэнди останется коробка с тремя сигарами Macizo. Бесплатно её можно взять только в этой миссии."
+      en: "At the end of Pipework, a box with three Macizo cigars is left by Mandy's house. You can only take it for free during that mission."
     status: verified
     confidence: medium
     spoiler: 1

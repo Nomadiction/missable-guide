@@ -10,8 +10,8 @@ order: 30
 claims:
   - id: map-index-dpad-right
     statement:
-      ru: "На карте паузы крестовина вправо открывает Index: сначала сюжетные миссии, крест на записи ставит к ней маршрут."
-      en: "On the pause map, D-pad right opens the Index: story missions come first, and Cross on an entry sets a route to it."
+      ru: "На карте паузы нажмите крестовину вправо, и откроется Index. Сюжетные миссии идут первыми, а крест на любой записи прокладывает к ней маршрут."
+      en: "On the pause map, press D-pad right to open the Index. Story missions come first, and Cross on any entry sets a route to it."
     status: verified
     confidence: medium
     spoiler: 0
@@ -26,8 +26,8 @@ claims:
 
   - id: map-index-sections
     statement:
-      ru: "В Index семь разделов: Personal, Robberies, Activities, Vehicles, Ammu-Nations, Style, Food & Drink."
-      en: "The Index has seven sections: Personal, Robberies, Activities, Vehicles, Ammu-Nations, Style, Food & Drink."
+      ru: "В Index на карте семь разделов: Personal, Robberies, Activities, Vehicles, Ammu-Nations, Style, Food & Drink."
+      en: "The map Index has seven sections: Personal, Robberies, Activities, Vehicles, Ammu-Nations, Style, Food & Drink."
     status: disputed
     confidence: low
     spoiler: 0
@@ -39,16 +39,16 @@ claims:
         note: "Семь значков"
     variants:
       - statement:
-          ru: "Категорий девять."
-          en: "There are nine categories."
+          ru: "В Index на карте девять категорий."
+          en: "The map Index has nine categories."
         sources:
           - source: beebom-map
             note: "Девять"
 
   - id: map-index-discovered-only
     statement:
-      ru: "В Index попадают только места, которые уже найдены; неоткрытых магазинов и спортзалов там нет."
-      en: "The Index lists only places you have already found; undiscovered shops and gyms are not there."
+      ru: "В Index на карте попадают только места, которые вы уже нашли. Неоткрытых магазинов и спортзалов там нет."
+      en: "The map Index lists only places you have already found. Undiscovered shops and gyms aren't there."
     status: verified
     confidence: medium
     spoiler: 0
@@ -63,8 +63,8 @@ claims:
 
   - id: map-set-destination
     statement:
-      ru: "Крест на любой точке карты ставит пункт назначения, в том числе в неоткрытых местах; на мини-карте появляется розовая линия маршрута с расстоянием."
-      en: "Cross on any map point sets the destination, unexplored areas included; the minimap shows a pink route line with the distance."
+      ru: "Чтобы проложить маршрут, нажмите крест на любой точке карты, даже там, где вы ещё не были. На миникарте появится розовая линия и расстояние."
+      en: "To set a route, press Cross on any point of the map, even where you haven't been yet. The minimap shows a pink line and the distance."
     status: verified
     confidence: medium
     spoiler: 0
@@ -95,8 +95,8 @@ claims:
 
   - id: quick-nav-hold-down
     statement:
-      ru: "Удержание крестовины вниз открывает список ближайших магазинов, меток и миссий, R3 на записи ставит маршрут."
-      en: "Holding D-pad down opens a list of nearby shops, markers and missions; R3 on an entry sets a route."
+      ru: "Зажмите крестовину вниз, и откроется список ближайших магазинов, меток и миссий. R3 на записи прокладывает к ней маршрут."
+      en: "Hold D-pad down to open a list of nearby shops, markers and missions. R3 on an entry sets a route to it."
     status: verified
     confidence: medium
     spoiler: 0
@@ -148,8 +148,8 @@ claims:
 
   - id: map-blackout-start
     statement:
-      ru: "Карта целиком открывается после первой миссии главы 1, но вся затемнена, кроме смутных границ, и проясняется по мере поездок."
-      en: "The full map becomes viewable after the first Chapter 1 mission but is blacked out apart from vague borders, and clears as you travel."
+      ru: "Посмотреть карту целиком можно после первой миссии главы 1, но она затемнена, видны только смутные границы. По мере поездок карта проясняется."
+      en: "You can view the full map after the first Chapter 1 mission, but it's blacked out and shows only vague borders. It clears as you travel."
     status: verified
     confidence: medium
     spoiler: 0
@@ -182,8 +182,8 @@ claims:
 
   - id: hud-street-names-off
     statement:
-      ru: "Названия улиц на экране по умолчанию выключены, включаются в HUD Notifications."
-      en: "Street names on screen are off by default and are switched on in HUD Notifications."
+      ru: "Названия улиц на экране по умолчанию выключены. Включить их можно в настройках, в разделе HUD Notifications."
+      en: "Street names on screen are off by default. You can turn them on in the settings, under HUD Notifications."
     status: verified
     confidence: medium
     spoiler: 0
@@ -200,8 +200,8 @@ claims:
 
   - id: minimap-modes
     statement:
-      ru: "При первом запуске игра предлагает три готовых режима мини-карты: Minimap (Dynamic), Minimap & Compass (Dynamic) и Always On."
-      en: "At first start the game offers three minimap presets: Minimap (Dynamic), Minimap & Compass (Dynamic) and Always On."
+      ru: "При первом запуске игра предложит три готовых режима миникарты: Minimap (Dynamic), Minimap & Compass (Dynamic) и Always On."
+      en: "On first launch the game offers three minimap presets: Minimap (Dynamic), Minimap & Compass (Dynamic) and Always On."
     status: verified
     confidence: medium
     spoiler: 0
@@ -218,8 +218,8 @@ claims:
 
   - id: gps-route-settings
     statement:
-      ru: "GPS Route и GPS Turn Indicators находятся в настройках Navigation."
-      en: "GPS Route and GPS Turn Indicators are Navigation settings."
+      ru: "Настройки GPS Route и GPS Turn Indicators ищите в разделе Navigation."
+      en: "You'll find the GPS Route and GPS Turn Indicators settings under Navigation."
     status: verified
     confidence: medium
     spoiler: 0
@@ -236,8 +236,8 @@ claims:
 
   - id: map-enterable-buildings-shade
     statement:
-      ru: "На карте здания, у которых есть вход, закрашены темнее, а те, куда не попасть, бледнее; дверь при этом может быть заперта."
-      en: "On the map, buildings with an entrance are shaded darker and ones you cannot get into are paler; the door may still be locked."
+      ru: "Здания, у которых есть вход, на карте темнее, а те, куда не попасть, бледнее. Но и у тёмного здания дверь может быть заперта."
+      en: "Buildings with an entrance are darker on the map, and ones you can't get into are paler. Even a darker building may have its door locked."
     status: verified
     confidence: medium
     spoiler: 0
@@ -252,8 +252,8 @@ claims:
 
   - id: autodrive-how
     statement:
-      ru: "Автовождение: в Settings > Gameplay поставьте Auto Drive на Unrestricted, отметьте точку на карте, в машине нажмите крестовину вниз и Options (кинокамера) и удерживайте круг. R2 прибавляет скорость, повторное удержание круга возвращает управление."
-      en: "Autodrive: set Settings > Gameplay > Auto Drive to Unrestricted, mark a map point, then in a vehicle press D-pad down and Options (cinematic camera) and hold Circle. R2 speeds up; holding Circle again takes back control."
+      ru: "Чтобы машина ехала сама, в Settings > Gameplay поставьте Auto Drive на Unrestricted и отметьте точку на карте. В машине нажмите крестовину вниз и Options (это кинокамера) и удерживайте круг. R2 прибавит скорость, а если снова зажать круг, управление вернётся к вам."
+      en: "To let the car drive itself, set Auto Drive to Unrestricted in Settings > Gameplay and mark a point on the map. In the vehicle press D-pad down and Options (the cinematic camera) and hold Circle. R2 speeds up, and holding Circle again gives you back control."
     status: verified
     confidence: medium
     spoiler: 0
@@ -268,8 +268,8 @@ claims:
 
   - id: autodrive-vehicles
     statement:
-      ru: "Автовождение работает в наземном транспорте и на лодках, но не в самолётах и вертолётах; топливо в пути расходуется."
-      en: "Autodrive works in ground vehicles and boats, not in planes or helicopters; fuel is used on the way."
+      ru: "Автовождение работает в наземном транспорте и на лодках, а в самолётах и вертолётах нет. Топливо в пути расходуется."
+      en: "Autodrive works in ground vehicles and boats, but not in planes or helicopters. You still use fuel on the way."
     status: verified
     confidence: medium
     spoiler: 0
@@ -284,8 +284,8 @@ claims:
 
   - id: autodrive-traffic-rules
     statement:
-      ru: "При автовождении водитель соблюдает правила движения, поэтому поездка идёт медленнее."
-      en: "On autodrive the driver follows traffic rules, so trips are slower."
+      ru: "На автовождении машина соблюдает правила движения, поэтому едет медленнее."
+      en: "On autodrive the car follows traffic rules, so trips are slower."
     status: verified
     confidence: medium
     spoiler: 0
@@ -300,8 +300,8 @@ claims:
 
   - id: map-rydeme-car-on-minimap
     statement:
-      ru: "Заказанная машина RydeMe видна на мини-карте, по ней её и находят."
-      en: "A booked RydeMe car shows on the minimap, so you can find it."
+      ru: "Машину, которую вы заказали в RydeMe, ищите по миникарте: она там видна."
+      en: "A RydeMe car you booked shows on the minimap, so look for it there."
     status: verified
     confidence: medium
     spoiler: 0
@@ -316,8 +316,8 @@ claims:
 
   - id: map-minimap-compass-rows
     statement:
-      ru: "В настройках UI, раздел Navigation, у компаса своя строка, отдельная от мини-карты: Off, Dynamic или On."
-      en: "In the UI settings under Navigation, the compass has its own row, apart from the minimap: Off, Dynamic or On."
+      ru: "Компас настраивается отдельно от миникарты. В настройках UI, в разделе Navigation, у него своя строка: Off, Dynamic или On."
+      en: "The compass is set separately from the minimap. It has its own row in the UI settings, under Navigation: Off, Dynamic or On."
     status: verified
     confidence: medium
     spoiler: 0
@@ -332,8 +332,8 @@ claims:
 
   - id: map-compass-strip
     statement:
-      ru: "Компас это полоса вверху экрана с метками, целями и местами рядом."
-      en: "The compass is a strip at the top of the screen with markers, objectives and nearby places."
+      ru: "Компас тянется полосой вверху экрана и показывает метки, цели и места рядом."
+      en: "The compass runs along the top of the screen and shows markers, objectives and nearby places."
     status: verified
     confidence: medium
     spoiler: 0
@@ -364,8 +364,8 @@ claims:
 
   - id: map-minimap-dynamic-when
     statement:
-      ru: "Мини-карта в режиме Dynamic скрыта, пока герой не сядет за руль или не поставит точку на карте."
-      en: "The Dynamic minimap stays hidden until you drive or set a waypoint."
+      ru: "В режиме Dynamic миникарта скрыта, пока вы не сядете за руль или не поставите точку на карте."
+      en: "In Dynamic mode the minimap stays hidden until you drive or set a waypoint."
     status: verified
     confidence: medium
     spoiler: 0
@@ -380,8 +380,8 @@ claims:
 
   - id: map-fog-segments
     statement:
-      ru: "Туман на карте сходит участками, а не кругом вокруг героя: достаточно попасть в участок, и он открывается целиком, объезжать каждый угол не нужно."
-      en: "Map fog clears by segments, not in a circle around you: entering a segment uncovers all of it, so you need not cover every corner."
+      ru: "Туман на карте сходит целыми участками, а не кругом вокруг вас. Достаточно попасть на участок, и он откроется весь, объезжать каждый угол не нужно."
+      en: "Map fog clears in whole segments, not in a circle around you. Enter a segment and all of it opens up, so you don't have to cover every corner."
     status: verified
     confidence: medium
     spoiler: 0
@@ -396,8 +396,8 @@ claims:
 
   - id: map-hourglass-timed
     statement:
-      ru: "Песочные часы на значке необязательного задания на карте значат, что у задания есть срок: если долго не браться, оно пропадает навсегда."
-      en: "An hourglass on an optional job's map icon means the job is timed: leave it too long and it is gone for good."
+      ru: "Песочные часы на значке необязательного задания на карте значат, что у него есть срок. Если долго не браться, задание пропадёт навсегда."
+      en: "An hourglass on an optional job's map icon means it has a time limit. Leave the job too long and it's gone for good."
     status: verified
     confidence: medium
     spoiler: 0

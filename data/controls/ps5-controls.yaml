@@ -78,7 +78,7 @@
   claims: [controls-default-general]
   scheme: default
   context: general
-  action: {ru: "Меню партнёра", en: "Partner menu"}
+  action: {ru: "Меню напарника", en: "Partner menu"}
   input: "hold:right"
 
 - id: ctrl-default-quick-navigation

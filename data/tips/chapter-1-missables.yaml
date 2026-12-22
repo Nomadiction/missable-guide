@@ -2,15 +2,15 @@
   topic: chapter-1-missables
   priority: 1
   advice:
-    ru: "До миссии Recalibration сделайте ручное сохранение в отдельный слот: повтора миссий нет, а после неё свободной игры в главе 1 уже не будет."
-    en: "Make a manual save in a separate slot before the mission Recalibration: there is no mission replay, and after it Chapter 1 has no more free roam."
+    ru: "Перед миссией Recalibration сохранитесь вручную в отдельный слот: миссии не переиграть, а после неё свободной игры в главе 1 уже не будет."
+    en: "Before the mission Recalibration, save manually to a separate slot: you can't replay missions, and after it Chapter 1 has no more free roam."
   based_on: [no-mission-replay, manual-save-slots, recalibration-last-warning, ch1-point-of-no-return]
 
 - id: tip-ch1-shirley-early
   topic: chapter-1-missables
   priority: 2
   advice:
-    ru: "Задания Ширли начните заранее: между ними проходит около игрового дня, а со стартом Tourist Trap пропадают оба."
+    ru: "Начните задания Ширли заранее: между ними проходит около игрового дня, а когда начнётся Tourist Trap, пропадут оба."
     en: "Start Shirley's jobs early: about an in-game day passes between them, and both vanish when Tourist Trap starts."
   based_on: [shirley-missions-deadline, shirley-missions-order]
 
@@ -20,8 +20,8 @@
   chapter_min: 2
   priority: 3
   advice:
-    ru: "Утром после Down to Earth согласитесь на медитацию с Люсией у дома Джейсона: после главы 1 её уже нет."
-    en: "On the morning after Down to Earth, accept Lucia's meditation at Jason's house: it is gone after Chapter 1."
+    ru: "Утром после Down to Earth согласитесь на медитацию с Люсией у дома Джейсона: после главы 1 её уже не будет."
+    en: "On the morning after Down to Earth, say yes to meditating with Lucia at Jason's house: it's gone after Chapter 1."
   based_on: [balcony-meditation-missable, balcony-meditation-trophy]
 
 - id: tip-ch1-donnie-revolver
@@ -36,16 +36,16 @@
   topic: chapter-1-missables
   priority: 5
   advice:
-    ru: "Перед Hey Arnold! сохранитесь: выбор не переиграть. Пощада приносит $10 000 в главе 4 и не портит профиль."
-    en: "Save before Hey Arnold!: the choice cannot be replayed. Sparing him brings $10,000 in Chapter 4 and keeps the profile clean."
+    ru: "Сохранитесь перед Hey Arnold!: выбор не переиграть. Если пощадить Арнольда, в главе 4 придут $10 000, а профиль не испортится."
+    en: "Save before Hey Arnold!: you can't replay the choice. Spare Arnold and you get $10,000 in Chapter 4 and keep your profile clean."
   based_on: [hey-arnold-choice, hey-arnold-profile, no-mission-replay]
 
 - id: tip-ch1-house-reading
   topic: chapter-1-missables
   priority: 6
   advice:
-    ru: "Журналы, книги и комиксы в доме Джейсона соберите до Tourist Trap: дом вы потеряете."
-    en: "Collect the magazines, books and comics in Jason's house before Tourist Trap: you lose the house."
+    ru: "Соберите журналы, книги и комиксы в доме Джейсона до Tourist Trap: потом дом вы потеряете."
+    en: "Collect the magazines, books and comics in Jason's house before Tourist Trap: after that you lose the house."
   based_on: [ch1-house-collectibles, ch1-point-of-no-return]
 
 - id: tip-ch1-ring-the-bell
@@ -53,5 +53,5 @@
   priority: 7
   advice:
     ru: "После Day Release зайдите в бар Rusty Anchor до встречи с Брайаном, иначе миссия Ring the Bell! пропадёт."
-    en: "After Day Release, visit the Rusty Anchor bar before meeting Brian, or the mission Ring the Bell! is lost."
+    en: "After Day Release, visit the Rusty Anchor bar before you meet Brian, or you lose the mission Ring the Bell!"
   based_on: [ring-the-bell-missable]

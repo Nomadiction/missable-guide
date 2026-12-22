@@ -90,8 +90,8 @@ sections:
 claims:
   - id: vehicles-no-buying
     statement:
-      ru: "Машину нельзя купить, как в автосалоне: её угоняют и регистрируют как личную за плату."
-      en: "You cannot buy a car from a dealer: you steal it and pay to register it as personal."
+      ru: "Купить машину в автосалоне нельзя. Чтобы она стала вашей, угоните её и заплатите за регистрацию."
+      en: "You can't buy a car from a dealer. To make one yours, steal it and pay to register it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -110,8 +110,8 @@ claims:
 
   - id: vehicles-garage-space-needed
     statement:
-      ru: "Для регистрации нужно свободное место в гараже."
-      en: "Registering needs a free garage slot."
+      ru: "Чтобы зарегистрировать машину, нужно свободное место в гараже."
+      en: "You need a free garage slot to register a car."
     status: verified
     confidence: medium
     spoiler: 1
@@ -128,8 +128,8 @@ claims:
 
   - id: vehicles-registration-price-range
     statement:
-      ru: "Первая регистрация у Мозеса бесплатная, дальше цена зависит от машины: от нескольких тысяч долларов до больше $20 000 за дорогие."
-      en: "The first registration with Moses is free; after that the fee depends on the car, from a few thousand dollars to over $20,000 for expensive ones."
+      ru: "Первая регистрация у Мозеса бесплатная. Дальше цена зависит от машины: от нескольких тысяч долларов, а за дорогие больше $20 000."
+      en: "Your first registration with Moses is free. After that the fee depends on the car, from a few thousand dollars to over $20,000 for expensive ones."
     status: verified
     confidence: low
     spoiler: 1
@@ -148,8 +148,8 @@ claims:
 
   - id: vehicles-advanced-tracker-unlock
     statement:
-      ru: "Машины с продвинутым трекером Pay 'n' Spray регистрирует в главе 4: после доставки '64 Declasse Mamba GT по миссии ¡Dale Mamba! и звонка Рэнди."
-      en: "Pay 'n' Spray registers cars with advanced trackers in Chapter 4, after you deliver the '64 Declasse Mamba GT from ¡Dale Mamba! and Randy calls."
+      ru: "В главе 4 машины с продвинутым трекером начнёт регистрировать Pay 'n' Spray. Для этого доставьте '64 Declasse Mamba GT в миссии ¡Dale Mamba! и дождитесь звонка Рэнди."
+      en: "In Chapter 4 Pay 'n' Spray starts registering cars with advanced trackers. First deliver the '64 Declasse Mamba GT in ¡Dale Mamba! and wait for Randy's call."
     status: verified
     confidence: medium
     spoiler: 1
@@ -170,8 +170,8 @@ claims:
 
   - id: vehicles-advanced-tracker-slow
     statement:
-      ru: "Продвинутый трекер вызывает полицию, если ехать слишком медленно."
-      en: "An advanced tracker calls the police if you drive too slowly."
+      ru: "Не сбавляйте скорость в машине с продвинутым трекером: если ехать слишком медленно, он вызовет полицию."
+      en: "Keep your speed up in a car with an advanced tracker: if you drive too slowly, it calls the police."
     status: verified
     confidence: medium
     spoiler: 1
@@ -190,8 +190,8 @@ claims:
 
   - id: vehicles-car-heat-respray
     statement:
-      ru: "Значок машины под звёздами розыска значит, что полиция знает вашу машину. Перекраска в Pay 'n' Spray снимает метку, можно и просто сменить машину."
-      en: "A car icon under the wanted stars means the police know your car. A Pay 'n' Spray respray clears it, or just switch cars."
+      ru: "Значок машины под звёздами розыска значит, что полиция знает вашу машину. Чтобы он пропал, перекрасьте её в Pay 'n' Spray или просто пересядьте в другую."
+      en: "A car icon under the wanted stars means the police know your car. To clear it, respray the car at Pay 'n' Spray or just switch to another one."
     status: verified
     confidence: medium
     spoiler: 1
@@ -208,8 +208,8 @@ claims:
 
   - id: vehicles-pns-not-while-seen
     statement:
-      ru: "В Pay 'n' Spray не заехать, пока полиция видит игрока и звёзды залиты."
-      en: "You cannot use Pay 'n' Spray while the police can see you and the stars are solid."
+      ru: "В Pay 'n' Spray не заехать, пока полиция вас видит и звёзды сплошные."
+      en: "You can't use Pay 'n' Spray while the police see you and the stars are solid."
     status: verified
     confidence: medium
     spoiler: 1
@@ -226,8 +226,8 @@ claims:
 
   - id: vehicles-impound
     statement:
-      ru: "Если игрока арестовали или убили за рулём своей машины, её увозят на штрафстоянку. Угнанные машины не эвакуируют, они пропадают."
-      en: "If you are arrested or killed in your own car, it goes to the impound. Stolen cars are not towed, they vanish."
+      ru: "Если вас арестуют или убьют за рулём своей машины, её увезут на штрафстоянку. Угнанную машину не эвакуируют, она просто пропадёт."
+      en: "If you are arrested or killed in your own car, it goes to the impound lot. A stolen car isn't towed, it just vanishes."
     status: verified
     confidence: medium
     spoiler: 1
@@ -262,8 +262,8 @@ claims:
 
   - id: vehicles-buyers-moses-randy
     statement:
-      ru: "Угнанные машины покупают Мозес с главы 2, только без трекера, и Рэнди с главы 3, дорогие."
-      en: "Stolen cars are bought by Moses from Chapter 2, tracker-free only, and by Randy from Chapter 3, expensive ones."
+      ru: "Угнанные машины покупают Мозес и Рэнди. Мозес берёт их с главы 2, но только без трекера, а Рэнди с главы 3 берёт дорогие."
+      en: "Moses and Randy buy stolen cars. Moses takes them from Chapter 2, but only without a tracker, and Randy takes expensive ones from Chapter 3."
     status: verified
     confidence: medium
     spoiler: 1
@@ -280,8 +280,8 @@ claims:
 
   - id: vehicles-pns-buys-from
     statement:
-      ru: "Pay 'n' Spray покупает машины с главы 3, после Welcome to Vice City."
-      en: "Pay 'n' Spray buys cars from Chapter 3, after Welcome to Vice City."
+      ru: "Продавать машины в Pay 'n' Spray можно с главы 3, после Welcome to Vice City."
+      en: "You can sell cars at Pay 'n' Spray from Chapter 3, after Welcome to Vice City."
     status: verified
     confidence: low
     spoiler: 2
@@ -321,8 +321,8 @@ claims:
 
   - id: vehicles-moses-limit
     statement:
-      ru: "У Мозеса есть дневной бюджет на машины и пауза после каждой продажи."
-      en: "Moses has a daily budget for cars and a pause after each sale."
+      ru: "У Мозеса есть дневной бюджет на машины, а после каждой продажи он берёт паузу."
+      en: "Moses has a daily budget for cars and takes a break after each sale."
     status: disputed
     confidence: low
     spoiler: 1
@@ -350,8 +350,8 @@ claims:
 
   - id: vehicles-condition-price
     statement:
-      ru: "Целая машина продаётся дороже, цену заранее показывает приложение WAiNK."
-      en: "An undamaged car sells for more, and the WAiNK app shows the price in advance."
+      ru: "За целую машину дают больше, чем за побитую. Цену заранее покажет приложение WAiNK."
+      en: "You get more for an undamaged car. The WAiNK app shows the price in advance."
     status: verified
     confidence: medium
     spoiler: 1
@@ -366,8 +366,8 @@ claims:
 
   - id: vehicles-sell-registered
     statement:
-      ru: "Свою зарегистрированную машину можно продать в Pay 'n' Spray, например чтобы освободить место."
-      en: "Your registered car can be sold at Pay 'n' Spray, for instance to free a slot."
+      ru: "Свою зарегистрированную машину можно продать в Pay 'n' Spray, например если нужно место в гараже."
+      en: "You can sell your own registered car at Pay 'n' Spray, for instance to free up a garage slot."
     status: verified
     confidence: medium
     spoiler: 1
@@ -382,8 +382,8 @@ claims:
 
   - id: vehicles-toros-bonus
     statement:
-      ru: "За целую Pegassi Toros Рэнди доплачивает $7 500 бонуса."
-      en: "Randy pays a $7,500 bonus for an intact Pegassi Toros."
+      ru: "За целую Pegassi Toros Рэнди доплатит бонус $7 500."
+      en: "Randy pays a $7,500 bonus if the Pegassi Toros is undamaged."
     status: verified
     confidence: medium
     spoiler: 2
@@ -401,8 +401,8 @@ claims:
 
   - id: vehicles-mod-shops-14
     statement:
-      ru: "Мастерских 14: 12 в любой версии и 2 только в Ultimate Edition, у каждой своя специализация."
-      en: "There are 14 mod shops: 12 in every edition and 2 in the Ultimate Edition only, each with its own specialty."
+      ru: "В игре 14 мастерских, и у каждой своя специализация. 12 из них есть в любой версии, ещё 2 только в Ultimate Edition."
+      en: "The game has 14 mod shops, each with its own specialty. 12 of them are in every edition, the other 2 only in the Ultimate Edition."
     status: verified
     confidence: medium
     spoiler: 1
@@ -417,8 +417,8 @@ claims:
 
   - id: vehicles-first-mod-shop
     statement:
-      ru: "Первая мастерская, Coastal Auto Care, открывается в главе 1 миссией Just a Scratch, там же бесплатно чинят и перекрашивают."
-      en: "The first mod shop, Coastal Auto Care, opens in Chapter 1 with Just a Scratch, where repairs and respray are free."
+      ru: "Первая мастерская, Coastal Auto Care, открывается в главе 1 с миссией Just a Scratch. Чинят и перекрашивают там бесплатно."
+      en: "The first mod shop, Coastal Auto Care, opens in Chapter 1 with the Just a Scratch mission. Repairs and resprays there are free."
     status: verified
     confidence: medium
     spoiler: 1
@@ -433,8 +433,8 @@ claims:
 
   - id: vehicles-tuning-sections
     statement:
-      ru: "В мастерской шесть разделов: Pro Builds, Cosmetics, Bodywork, Performance, Wheels и Interior. Покраска, ливреи, наклейки и номера лежат в Cosmetics."
-      en: "A mod shop has six sections: Pro Builds, Cosmetics, Bodywork, Performance, Wheels and Interior. Paint, liveries, decals and plates sit in Cosmetics."
+      ru: "В мастерской шесть разделов: Pro Builds, Cosmetics, Bodywork, Performance, Wheels и Interior. Покраску, ливреи, наклейки и номера ищите в Cosmetics."
+      en: "A mod shop has six sections: Pro Builds, Cosmetics, Bodywork, Performance, Wheels and Interior. Look for paint, liveries, decals and plates under Cosmetics."
     status: verified
     confidence: medium
     spoiler: 1
@@ -453,8 +453,8 @@ claims:
 
   - id: vehicles-nitrous
     statement:
-      ru: "Нитро ставится на любую машину за $5 000 в разделе Performance > Boost и восстанавливается примерно за 30 секунд."
-      en: "Nitrous fits any car for $5,000 under Performance > Boost and recharges in about 30 seconds."
+      ru: "Нитро можно поставить на любую машину за $5 000 в разделе Performance > Boost. Заряд восстанавливается примерно за 30 секунд."
+      en: "You can fit nitrous to any car for $5,000 under Performance > Boost. It recharges in about 30 seconds."
     status: verified
     confidence: medium
     spoiler: 1
@@ -469,8 +469,8 @@ claims:
 
   - id: vehicles-tuning-lost-unregistered
     statement:
-      ru: "Тюнинг машины без регистрации может пропасть: мастерская предупреждает об этом."
-      en: "Upgrades on an unregistered car can be lost, and the mod shop warns about it."
+      ru: "Если машина не зарегистрирована, её тюнинг может пропасть. Мастерская об этом предупреждает."
+      en: "If a car isn't registered, you can lose its upgrades. The mod shop warns you about it."
     status: verified
     confidence: low
     spoiler: 1
@@ -505,8 +505,8 @@ claims:
 
   - id: vehicles-motorbikes-register
     statement:
-      ru: "Мотоциклы регистрируются так же, как машины, и занимают те же места в гаражах."
-      en: "Motorbikes register like cars and take the same garage slots."
+      ru: "Мотоциклы регистрируют так же, как машины, и в гараже они занимают такие же места."
+      en: "You register motorbikes the same way as cars, and they take up the same garage slots."
     status: verified
     confidence: medium
     spoiler: 1
@@ -521,8 +521,8 @@ claims:
 
   - id: vehicles-flying-from-ch1
     statement:
-      ru: "Летать можно с главы 1: гидросамолёт Mammoth Dodo и вертолёт Maverick стоят в Southwind у Sherwin Boatworks."
-      en: "You can fly from Chapter 1: a Mammoth Dodo seaplane and a Maverick helicopter sit at Sherwin Boatworks in Southwind."
+      ru: "Летать можно с главы 1: у Sherwin Boatworks в Southwind стоят гидросамолёт Mammoth Dodo и вертолёт Maverick."
+      en: "You can fly from Chapter 1: a Mammoth Dodo seaplane and a Maverick helicopter are parked at Sherwin Boatworks in Southwind."
     status: verified
     confidence: medium
     spoiler: 1
@@ -537,8 +537,8 @@ claims:
 
   - id: vehicles-aircraft-not-owned
     statement:
-      ru: "Самолёт, вертолёт или лодку зарегистрировать нельзя. Исключение одно: после линии доставок Пита его Dodo и ангар на аэродроме Sundown остаются у Джейсона."
-      en: "Planes, helicopters and boats cannot be registered. The one exception: after Pete's delivery chain his Dodo and hangar at Sundown Private Airfield are Jason's."
+      ru: "Самолёт, вертолёт или лодку зарегистрировать на себя нельзя. Из самолётов у Джейсона насовсем остаётся только Dodo: он и ангар на аэродроме Sundown достанутся вам после цепочки доставок для Пита."
+      en: "You can't register a plane, a helicopter or a boat. The Dodo is the only plane Jason gets to keep: it and the hangar at Sundown Private Airfield are yours after Pete's delivery chain."
     status: verified
     confidence: low
     spoiler: 1
@@ -559,8 +559,8 @@ claims:
 
   - id: vehicles-thrax-fastest
     statement:
-      ru: "Самой быстрой машиной называют Truffade Thrax. Вариант Andrew Node's Thrax стоит в гараже особняка на Starfish Island, регистрация $70 000."
-      en: "The Truffade Thrax is named the fastest car. The Andrew Node's Thrax variant sits in a mansion garage on Starfish Island, registration $70,000."
+      ru: "Самой быстрой машиной называют Truffade Thrax. Её вариант Andrew Node's Thrax стоит в гараже особняка на Starfish Island, регистрация обойдётся в $70 000."
+      en: "The Truffade Thrax is named the fastest car. Its Andrew Node's Thrax variant sits in a mansion garage on Starfish Island and costs $70,000 to register."
     status: verified
     confidence: medium
     spoiler: 1
@@ -577,8 +577,8 @@ claims:
 
   - id: vehicles-speed-scale
     statement:
-      ru: "Скорость в игре показана шкалой от 0 до 10, а не в км/ч: у Andrew Node's Thrax 9.2, у обычного Thrax 8.7."
-      en: "Speed is shown on a 0 to 10 scale, not in km/h: 9.2 for Andrew Node's Thrax, 8.7 for the regular Thrax."
+      ru: "Скорость машин игра показывает по шкале от 0 до 10, а не в км/ч. У Andrew Node's Thrax 9.2, у обычного Thrax 8.7."
+      en: "The game rates car speed on a 0 to 10 scale, not in km/h. Andrew Node's Thrax scores 9.2, the regular Thrax 8.7."
     status: verified
     confidence: low
     spoiler: 1
@@ -595,8 +595,8 @@ claims:
 
   - id: vehicles-penumbra-ff
     statement:
-      ru: "Maibatsu '97 Penumbra FF стоит в гараже виллы на Vespucci Island, регистрация $6 750."
-      en: "The Maibatsu '97 Penumbra FF sits in a villa garage on Vespucci Island, registration $6,750."
+      ru: "Maibatsu '97 Penumbra FF стоит в гараже виллы на Vespucci Island. Регистрация обойдётся в $6 750."
+      en: "The Maibatsu '97 Penumbra FF sits in a villa garage on Vespucci Island. It costs $6,750 to register."
     status: verified
     confidence: medium
     spoiler: 1
@@ -613,8 +613,8 @@ claims:
 
   - id: vehicles-firebug-dominator
     statement:
-      ru: "Vapid Firebug Dominator стоит у мотеля La Cascara в Port Gellhorn, нитро и нагнетатель у него с завода."
-      en: "The Vapid Firebug Dominator sits at the La Cascara motel in Port Gellhorn, with factory nitrous and a supercharger."
+      ru: "Vapid Firebug Dominator стоит у мотеля La Cascara в Port Gellhorn. Нитро и нагнетатель у него уже есть с завода."
+      en: "The Vapid Firebug Dominator is parked at the La Cascara motel in Port Gellhorn. It comes with factory nitrous and a supercharger."
     status: verified
     confidence: medium
     spoiler: 1
@@ -631,8 +631,8 @@ claims:
 
   - id: vehicles-caracara
     statement:
-      ru: "Особый Vapid Caracara 4x4 стоит в огороженном дворе у June Warehouse в Port Gellhorn, в багажник входит шесть сумок."
-      en: "A special Vapid Caracara 4x4 sits in a fenced yard by June Warehouse in Port Gellhorn, its trunk holds six bags."
+      ru: "Особый Vapid Caracara 4x4 стоит в огороженном дворе у June Warehouse в Port Gellhorn. В его багажник входит шесть сумок."
+      en: "A special Vapid Caracara 4x4 sits in a fenced yard by June Warehouse in Port Gellhorn. Its trunk holds six bags."
     status: verified
     confidence: medium
     spoiler: 1
@@ -663,8 +663,8 @@ claims:
 
   - id: vehicles-fuel
     statement:
-      ru: "Машинам нужно топливо: заправка на АЗС, электромобили заряжаются на станциях, уровень видно над миникартой по кнопке ↓."
-      en: "Cars need fuel: fill up at gas stations, electric cars charge at stations, and the level shows above the minimap on ↓."
+      ru: "Машинам нужно топливо: обычные заправляйте на АЗС, электромобили заряжайте на станциях. Уровень появится над миникартой, если нажать ↓."
+      en: "Cars need fuel: fill up regular ones at gas stations and charge electric ones at charging stations. Press ↓ to see the level above the minimap."
     status: verified
     confidence: medium
     spoiler: 1
@@ -679,8 +679,8 @@ claims:
 
   - id: vehicles-gas-station-repair
     statement:
-      ru: "На АЗС машину можно починить, цена зависит от повреждений."
-      en: "Gas stations repair cars, the price depends on the damage."
+      ru: "Машину можно починить на АЗС, цена зависит от повреждений."
+      en: "You can repair a car at a gas station, and the price depends on the damage."
     status: verified
     confidence: medium
     spoiler: 1
@@ -697,8 +697,8 @@ claims:
 
   - id: vehicles-gas-station-repair-extent
     statement:
-      ru: "Ремонт на АЗС не доводит машину до 100% и не чинит критические поломки."
-      en: "Gas station repairs do not reach 100% and do not fix critical damage."
+      ru: "На АЗС машину не починят до 100%, и критические поломки там не исправят."
+      en: "A gas station won't repair a car to 100% or fix critical damage."
     status: disputed
     confidence: low
     spoiler: 1
@@ -724,8 +724,8 @@ claims:
 
   - id: vehicles-scooter-bros
     statement:
-      ru: "Приложение Scooter Bros открывается после миссии Moses в главе 2: за плату доставляет и восстанавливает свою машину и забирает её со штрафстоянки."
-      en: "The Scooter Bros app opens after Moses in Chapter 2: for a fee it delivers and restores your car and fetches it from the impound."
+      ru: "Приложение Scooter Bros открывается в главе 2 после миссии Moses. За плату оно пригонит вашу машину, восстановит её или заберёт со штрафстоянки."
+      en: "The Scooter Bros app opens in Chapter 2 after the Moses mission. For a fee it delivers your car, restores it or fetches it from the impound lot."
     status: verified
     confidence: medium
     spoiler: 2
@@ -747,8 +747,8 @@ claims:
 
   - id: vehicles-scooter-premium-daily
     statement:
-      ru: "Premium в Scooter Bros оплачивается один раз и даёт 3 бесплатные услуги в день."
-      en: "Scooter Bros Premium is a one-time payment for 3 free services a day."
+      ru: "За Premium в Scooter Bros платят один раз, и он даёт 3 бесплатные услуги в день."
+      en: "You pay for Scooter Bros Premium once and get 3 free services a day."
     status: verified
     confidence: medium
     spoiler: 1
@@ -787,8 +787,8 @@ claims:
 
   - id: vehicles-scooter-repair
     statement:
-      ru: "Scooter Bros чинит машины за плату, и в проверке GTABase бесплатные услуги Premium ремонт не покрыли."
-      en: "Scooter Bros repairs cars for a fee, and in GTABase's test Premium's free services did not cover a repair."
+      ru: "Scooter Bros чинит машины за плату. Бесплатные услуги Premium в проверке GTABase ремонт не покрыли."
+      en: "Scooter Bros repairs cars for a fee. In GTABase's test, Premium's free services did not cover a repair."
     status: disputed
     confidence: low
     spoiler: 1
@@ -804,7 +804,7 @@ claims:
         note: "В приложении Repair с ценой"
     variants:
       - statement:
-          ru: "Бесплатные услуги Premium включают ремонт."
+          ru: "В бесплатные услуги Premium входит и ремонт."
           en: "Premium's free services include repairs."
         sources:
           - source: gamerant-spend-money
@@ -812,16 +812,16 @@ claims:
           - source: gametyrant-scooter-premium
             note: "Premium включает бесплатный ремонт"
       - statement:
-          ru: "Scooter Bros только доставляет и не чинит."
-          en: "Scooter Bros only delivers and does not repair."
+          ru: "Scooter Bros только доставляет машины, но не чинит их."
+          en: "Scooter Bros only delivers cars and doesn't repair them."
         sources:
           - source: gamesradar-repair
             note: "Без ремонта"
 
   - id: vehicles-boats-fuel
     statement:
-      ru: "Лодки и гидроциклы тратят топливо, надёжно заправить их можно только перезагрузкой сохранения, чинить их нельзя."
-      en: "Boats and jet skis burn fuel, reloading a save is the only sure refuel, and they cannot be repaired."
+      ru: "Лодки и гидроциклы тратят топливо, а починить их нельзя. Надёжный способ заправиться один: перезагрузить сохранение."
+      en: "Boats and jet skis burn fuel and can't be repaired. The only sure way to refuel is to reload a save."
     status: verified
     confidence: low
     spoiler: 1
@@ -836,8 +836,8 @@ claims:
 
   - id: vehicles-bonus-garages
     statement:
-      ru: "Бонусные гаражи: Shore Court за предзаказ, Paradise на северо-восточной окраине Watson Bay у Grassrivers в Ultimate Edition и Crosstown с GTA+."
-      en: "Bonus garages: Shore Court for pre-order, Paradise on the north-eastern edge of Watson Bay near Grassrivers in the Ultimate Edition, and Crosstown with GTA+."
+      ru: "Бонусные гаражи: Shore Court был бонусом за предзаказ, Paradise входит в Ultimate Edition, а Crosstown открывает GTA+. Paradise стоит на северо-восточной окраине Watson Bay у Grassrivers."
+      en: "Bonus garages: Shore Court was a pre-order bonus, Paradise is part of the Ultimate Edition, and Crosstown comes with GTA+. Paradise is on the north-eastern edge of Watson Bay near Grassrivers."
     status: verified
     confidence: medium
     spoiler: 1
@@ -856,8 +856,8 @@ claims:
 
   - id: vehicles-buckme-gold-garage-discount
     statement:
-      ru: "На уровне BuckMe Gold гаражи дешевле на 20%."
-      en: "At BuckMe Gold garages cost 20% less."
+      ru: "С уровнем BuckMe Gold гаражи стоят на 20% дешевле."
+      en: "With BuckMe Gold, garages cost 20% less."
     status: verified
     confidence: medium
     spoiler: 1
@@ -872,8 +872,8 @@ claims:
 
   - id: vehicles-patch-fixes
     statement:
-      ru: "По заметкам Rockstar, патч 930.087.001 исправил: выброс из машины в Pay 'n' Spray, недоступные Pay 'n' Spray, тихую сигнализацию штрафстоянки, провалы машин под землю и застревание в Joey's Mod Shop."
-      en: "According to Rockstar's notes, patch 930.087.001 fixed: being thrown out of the car in Pay 'n' Spray, unavailable Pay 'n' Spray, a silent impound alarm, cars falling through the ground and getting stuck in Joey's Mod Shop."
+      ru: "По заметкам Rockstar, патч 930.087.001 исправил ошибки: героя выбрасывало из машины в Pay 'n' Spray, сами Pay 'n' Spray были недоступны, сигнализация штрафстоянки молчала, машины проваливались под землю, а в Joey's Mod Shop можно было застрять."
+      en: "According to Rockstar's notes, patch 930.087.001 fixed these bugs: getting thrown out of the car in Pay 'n' Spray, unavailable Pay 'n' Spray, a silent impound alarm, cars falling through the ground, and getting stuck in Joey's Mod Shop."
     status: verified
     confidence: high
     spoiler: 1
@@ -886,8 +886,8 @@ claims:
 
   - id: gtaplus-elegy
     statement:
-      ru: "С GTA+ с главы 3 можно забрать '90 Annis Venturas BLVD Elegy; машина, забранная при подписке, остаётся и после её окончания."
-      en: "With GTA+ the '90 Annis Venturas BLVD Elegy can be claimed from Chapter 3; a car claimed while subscribed stays after the subscription ends."
+      ru: "С GTA+ можно забрать '90 Annis Venturas BLVD Elegy, начиная с главы 3. Машина, которую вы забрали при подписке, останется и после её окончания."
+      en: "With GTA+ you can claim the '90 Annis Venturas BLVD Elegy from Chapter 3. A car you claim while subscribed stays yours after the subscription ends."
     status: verified
     confidence: medium
     spoiler: 2

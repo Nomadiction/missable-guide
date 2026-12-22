@@ -68,8 +68,8 @@ sections:
 claims:
   - id: radio-station-count
     statement:
-      ru: "На шкале 20 музыкальных станций и 2 разговорные (The Wipe и WKTT); The Vault Radio добавляется после того, как её откроешь."
-      en: "The dial has 20 music stations and 2 talk stations (The Wipe and WKTT); The Vault Radio joins once you unlock it."
+      ru: "На радио 20 музыкальных станций и 2 разговорные (The Wipe и WKTT). The Vault Radio добавится, когда вы её откроете."
+      en: "The radio has 20 music stations and 2 talk stations (The Wipe and WKTT). The Vault Radio joins them once you unlock it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -106,8 +106,8 @@ claims:
 
   - id: radio-talk-stations
     statement:
-      ru: "The Wipe и WKTT разговорные, музыки на них нет: на The Wipe звонки слушателей и сатира, на WKTT политические комментарии."
-      en: "The Wipe and WKTT are talk stations with no music: The Wipe has listener calls and satire, WKTT political commentary."
+      ru: "На станциях The Wipe и WKTT только говорят, музыки там нет. На The Wipe звонки слушателей и сатира, на WKTT политические комментарии."
+      en: "The Wipe and WKTT are talk stations with no music. The Wipe has listener calls and satire, WKTT has political commentary."
     status: verified
     confidence: medium
     spoiler: 1
@@ -140,8 +140,8 @@ claims:
 
   - id: radio-host-emotion
     statement:
-      ru: "Ведущий Emotion 98.3 Doug Van Dyke, его озвучивает Doug Stanhope. Fernando Martinez вёл эту станцию в старой GTA Vice City."
-      en: "The Emotion 98.3 host is Doug Van Dyke, voiced by Doug Stanhope. Fernando Martinez hosted the station in the original GTA Vice City."
+      ru: "Emotion 98.3 ведёт Doug Van Dyke, его озвучивает Doug Stanhope. В старой GTA Vice City эту станцию вёл Fernando Martinez."
+      en: "Doug Van Dyke, voiced by Doug Stanhope, hosts Emotion 98.3. In the original GTA Vice City the station's host was Fernando Martinez."
     status: verified
     confidence: low
     spoiler: 1
@@ -174,8 +174,8 @@ claims:
 
   - id: radio-controls
     statement:
-      ru: "Радио на PS5: удерживать влево на крестовине, станцию выбрать L1, R1 или правым стиком, отпустить. Так же работает на велосипеде, лодке, самолёте и у радио в мире."
-      en: "Radio on PS5: hold D-pad left, pick a station with L1, R1 or the right stick, release. It works the same on bikes, boats, planes and world radios."
+      ru: "Чтобы выбрать радиостанцию на PS5, держите влево на крестовине, переключайте L1, R1 или правым стиком и отпустите. Так же радио работает на велосипеде, в лодке, в самолёте и на приёмниках в мире."
+      en: "To pick a radio station on PS5, hold D-pad left, choose with L1, R1 or the right stick, then release. It works the same on bikes, boats, planes and world radios."
     status: verified
     confidence: medium
     spoiler: 1
@@ -192,7 +192,7 @@ claims:
 
   - id: radio-turn-off
     statement:
-      ru: "Выключить радио: крест в колесе радио."
+      ru: "Чтобы выключить радио, нажмите крест в колесе радио."
       en: "To turn the radio off, press Cross in the radio wheel."
     status: verified
     confidence: medium
@@ -208,8 +208,8 @@ claims:
 
   - id: radio-double-tap
     statement:
-      ru: "Двойное нажатие влево на крестовине включает и выключает радио."
-      en: "Double-tapping D-pad left toggles the radio."
+      ru: "Чтобы включить или выключить радио, дважды нажмите влево на крестовине."
+      en: "Double-tap D-pad left to turn the radio on or off."
     status: verified
     confidence: low
     spoiler: 1
@@ -226,8 +226,8 @@ claims:
 
   - id: radio-vehicle-autostart
     statement:
-      ru: "Settings > Audio > Vehicle Radio решает, включается ли радио само, когда садишься в машину."
-      en: "Settings > Audio > Vehicle Radio decides whether the radio turns on by itself when you get into a vehicle."
+      ru: "Включается ли радио само, когда вы садитесь в машину, решает настройка Settings > Audio > Vehicle Radio."
+      en: "The Settings > Audio > Vehicle Radio setting decides whether the radio turns on by itself when you get into a vehicle."
     status: verified
     confidence: low
     spoiler: 1
@@ -246,8 +246,8 @@ claims:
 
   - id: radio-world-radios
     statement:
-      ru: "Радио стоят в убежищах и встречаются в мире, управление у них то же."
-      en: "Radios stand in safehouses and around the world, with the same controls."
+      ru: "Радио стоят в убежищах и встречаются в мире. Управлять ими нужно так же, как радио в машине."
+      en: "You'll find radios in safehouses and around the world. The controls are the same as for the radio in a vehicle."
     status: verified
     confidence: medium
     spoiler: 1
@@ -262,8 +262,8 @@ claims:
 
   - id: radio-headphones
     statement:
-      ru: "Пешком радио и подкасты слышно только в наушниках: их продают в магазинах электроники вроде Zeke's Gadgets примерно за $100 до $150, надевают через колесо предметов, и Джейсону с Люсией нужна своя пара каждому."
-      en: "On foot you hear radio and podcasts only with headphones: electronics shops such as Zeke's Gadgets sell them for about $100 to $150, you equip them from the item wheel, and Jason and Lucia each need their own pair."
+      ru: "Пешком радио и подкасты слышно только в наушниках. Их продают в магазинах электроники вроде Zeke's Gadgets, стоят они примерно от $100 до $150, а надевают их через колесо предметов. Своя пара нужна и Джейсону, и Люсии."
+      en: "On foot you hear radio and podcasts only with headphones. Electronics shops such as Zeke's Gadgets sell them for about $100 to $150, and you equip them from the item wheel. Jason and Lucia each need their own pair."
     status: verified
     confidence: medium
     spoiler: 1
@@ -280,8 +280,8 @@ claims:
 
   - id: radio-podcasts
     statement:
-      ru: "В колесе радио есть раздел On Demand (удерживать влево и потянуть правый стик вниз) с пятью подкастами: Final Act; F*ck, Marry, Murder; The Safe Trap; Vice City True Stories; Drunk Kings. Квадрат переключает выпуск, крест включает."
-      en: "The radio wheel has an On Demand section (hold left, push the right stick down) with five podcasts: Final Act; F*ck, Marry, Murder; The Safe Trap; Vice City True Stories; Drunk Kings. Square switches episodes, Cross plays."
+      ru: "В колесе радио пять подкастов: Final Act; F*ck, Marry, Murder; The Safe Trap; Vice City True Stories; Drunk Kings. Чтобы открыть раздел On Demand с ними, держите влево на крестовине и потяните правый стик вниз. Квадрат переключает выпуск, крест включает."
+      en: "The radio wheel has five podcasts: Final Act; F*ck, Marry, Murder; The Safe Trap; Vice City True Stories; Drunk Kings. To open their On Demand section, hold D-pad left and push the right stick down. Square switches episodes, Cross plays."
     status: verified
     confidence: medium
     spoiler: 1
@@ -298,8 +298,8 @@ claims:
 
   - id: radio-liquid-city
     statement:
-      ru: "На Honey FM идёт передача Liquid City с ведущим Liquid Wilson (Craig Robinson) и восемью своими треками."
-      en: "Honey FM carries the Liquid City show, hosted by Liquid Wilson (Craig Robinson), with eight original tracks."
+      ru: "На Honey FM идёт передача Liquid City. Её ведёт Liquid Wilson (Craig Robinson), и в ней восемь своих треков."
+      en: "Honey FM carries the Liquid City show. Its host is Liquid Wilson (Craig Robinson), and it has eight original tracks."
     status: verified
     confidence: medium
     spoiler: 1
@@ -314,8 +314,8 @@ claims:
 
   - id: radio-sniper-poster-ch3
     statement:
-      ru: "Один из четырёх плакатов The Sniper of La Perle, наверху в Jack of Hearts, доступен только с главы 3."
-      en: "One of the four The Sniper of La Perle posters, upstairs at Jack of Hearts, is reachable only from Chapter 3."
+      ru: "Один из четырёх постеров The Sniper of La Perle висит наверху в Jack of Hearts. Добраться до него можно только с главы 3."
+      en: "One of the four posters for The Sniper of La Perle is upstairs at Jack of Hearts. You can reach it only from Chapter 3."
     status: verified
     confidence: medium
     spoiler: 1
@@ -330,8 +330,8 @@ claims:
 
   - id: fishing-controls
     statement:
-      ru: "Рыбалка на PS5: удочку выбрать в колесе снаряжения (L1), удерживать L2, зажать и отпустить R2 для заброса (дольше держишь, дальше летит), вести приманку правым стиком, по подсказке Hook Fish нажать R2, левым стиком тянуть против рыбы, а когда она устанет, быстро крутить правым. Круг сбрасывает заброс, L3+R3 (Focus) показывает рыбу."
-      en: "Fishing on PS5: pick the rod from the equipment wheel (L1), hold L2, hold and release R2 to cast (longer means farther), work the lure with the right stick, press R2 at Hook Fish, pull against the fish with the left stick and reel fast with the right once it tires. Circle resets a cast, L3+R3 (Focus) shows fish."
+      ru: "Чтобы рыбачить на PS5, выберите удочку в колесе снаряжения (L1) и держите L2. Зажмите и отпустите R2 для заброса: чем дольше держите, тем дальше летит. Ведите приманку правым стиком, по подсказке Hook Fish нажмите R2. Левым стиком тяните против рыбы, а когда она устанет, быстро крутите правый. Круг сбрасывает заброс, L3+R3 (Focus) показывает рыбу."
+      en: "To fish on PS5, pick the rod from the equipment wheel (L1) and hold L2. Hold and release R2 to cast: the longer you hold, the farther it goes. Work the lure with the right stick and press R2 at Hook Fish. Pull against the fish with the left stick, and once it tires, reel fast with the right. Circle resets a cast, L3+R3 (Focus) shows fish."
     status: verified
     confidence: medium
     spoiler: 1
@@ -350,8 +350,8 @@ claims:
 
   - id: fishing-reel-setting
     statement:
-      ru: "В Settings > Gameplay > Fishing можно сменить способ подмотки: Hold, Tap или Stick Pull."
-      en: "Settings > Gameplay > Fishing changes the reeling input: Hold, Tap or Stick Pull."
+      ru: "Способ подмотки лески выбирайте в Settings > Gameplay > Fishing: Hold, Tap или Stick Pull."
+      en: "Choose how you reel in under Settings > Gameplay > Fishing: Hold, Tap or Stick Pull."
     status: verified
     confidence: medium
     spoiler: 1
@@ -366,8 +366,8 @@ claims:
 
   - id: fishing-lure-switch
     statement:
-      ru: "С удочкой в руках приманки переключаются влево и вправо на крестовине; пресноводные и морские приманки не взаимозаменяемы."
-      en: "With the rod out, D-pad left and right switch lures; freshwater and saltwater lures are not interchangeable."
+      ru: "С удочкой в руках переключайте приманки влево и вправо на крестовине. Пресноводные и морские друг друга не заменяют."
+      en: "With the rod out, switch lures with D-pad left and right. Freshwater and saltwater lures aren't interchangeable."
     status: verified
     confidence: medium
     spoiler: 1
@@ -382,8 +382,8 @@ claims:
 
   - id: fishing-lures
     statement:
-      ru: "Приманок шесть: малые пресноводная и морская бесплатны с начала, средняя пресноводная $45, средняя морская $56, большая морская $125, Candy Cane бесплатна, но её надо найти."
-      en: "There are six lures: Small Freshwater and Small Saltwater are free from the start, Medium Freshwater costs $45, Medium Saltwater $56, Large Saltwater $125, and the Candy Cane Lure is free but has to be found."
+      ru: "Приманок для рыбы шесть. Малые пресноводная и морская есть с начала и бесплатны, средняя пресноводная стоит $45, средняя морская $56, большая морская $125. Candy Cane тоже бесплатна, но её надо найти."
+      en: "There are six fishing lures. Small Freshwater and Small Saltwater are free from the start, Medium Freshwater costs $45, Medium Saltwater $56 and Large Saltwater $125. The Candy Cane Lure is free too, but you have to find it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -400,8 +400,8 @@ claims:
 
   - id: fishing-lure-shops
     statement:
-      ru: "Приманки продают в Ammu-Nation со значком рыбы; ближе всего в начале Chuck's Tackle & Shot в Key Lento, к востоку от дома Джейсона."
-      en: "Lures are sold at Ammu-Nation stores with a fish icon; the closest early one is Chuck's Tackle & Shot in Key Lento, east of Jason's house."
+      ru: "Приманки для рыбы продают в Ammu-Nation со значком рыбы. В начале игры ближе всего Chuck's Tackle & Shot в Key Lento, к востоку от дома Джейсона."
+      en: "Fishing lures are sold at Ammu-Nation stores with a fish icon. The closest early one is Chuck's Tackle & Shot in Key Lento, east of Jason's house."
     status: verified
     confidence: medium
     spoiler: 1
@@ -420,8 +420,8 @@ claims:
 
   - id: fishing-candy-cane
     statement:
-      ru: "Candy Cane Lure не продаётся: она лежит на верстаке в гараже Anti Sugar Residence к юго-западу от Ambrosia, вход сзади через узкий проход. Только на неё ловится Candy Fish в озере Leonida."
-      en: "The Candy Cane Lure is not sold: it lies on a garage workbench at the Anti Sugar Residence southwest of Ambrosia, entered from the back through a narrow gap. Only it catches the Candy Fish in Lake Leonida."
+      ru: "Приманку Candy Cane Lure не купить: она лежит на верстаке в гараже Anti Sugar Residence, к юго-западу от Ambrosia. Вход сзади, через узкий проход. Только на неё ловится Candy Fish в озере Leonida."
+      en: "You can't buy the Candy Cane Lure: it lies on a garage workbench at the Anti Sugar Residence, southwest of Ambrosia. Go in from the back through a narrow gap. Only this lure catches the Candy Fish in Lake Leonida."
     status: verified
     confidence: medium
     spoiler: 1
@@ -456,8 +456,8 @@ claims:
 
   - id: fishing-study-vs-catch
     statement:
-      ru: "Рыбу можно записать в журнал животных, не поймав: подплыть и изучить её, удерживая R1. Для испытаний по рыбалке это не улов."
-      en: "A fish can be logged in the animal index without catching it: swim close and hold R1 to study it. This does not count as a catch for fishing challenges."
+      ru: "Рыбу можно записать в справочник животных, не поймав: подплывите близко и зажмите R1, чтобы изучить её. Для испытаний по рыбалке это не улов."
+      en: "You can log a fish in the animal compendium without catching it: swim close and hold R1 to study it. For fishing challenges this doesn't count as a catch."
     status: disputed
     confidence: low
     spoiler: 1
@@ -473,16 +473,16 @@ claims:
         note: "Рыбу вносят, изучив вблизи"
     variants:
       - statement:
-          ru: "Рыба записывается только при поимке."
-          en: "Fish are logged only when caught."
+          ru: "Рыба попадает в справочник животных, только если её поймать."
+          en: "A fish is logged in the animal compendium only when you catch it."
         sources:
           - source: redbull-wildlife
             note: "Только поимка"
 
   - id: fishing-boat
     statement:
-      ru: "Ловить можно с берега, причала и лодки: в лодке выбрать Anchor в меню транспорта или заглушить мотор. Некоторые виды живут только на глубине, а в лодке Джейсона удочка есть всегда."
-      en: "You can fish from shore, docks or a boat: on a boat choose Anchor in the vehicle menu or switch the engine off. Some species live only in deep water, and Jason's boat always has a rod."
+      ru: "Рыбачить можно с берега, причала и лодки. В лодке выберите Anchor в меню транспорта или заглушите мотор. Некоторые виды рыбы живут только на глубине, а в лодке Джейсона удочка есть всегда."
+      en: "You can fish from shore, docks or a boat. On a boat, choose Anchor in the vehicle menu or switch the engine off. Some species live only in deep water, and Jason's boat always has a rod."
     status: verified
     confidence: medium
     spoiler: 1
@@ -501,8 +501,8 @@ claims:
 
   - id: fishing-cal-chain
     statement:
-      ru: "После первого задания Кэл просит Atlantic Spadefish тяжелее 6 фунтов (средняя морская приманка, Leonida Straits к югу от Key Lento), потом Channel Catfish, Permit и Cobia; для последних нужна большая морская приманка."
-      en: "After the first challenge Cal asks for an Atlantic Spadefish over 6 lb (Medium Saltwater lure, Leonida Straits south of Key Lento), then a Channel Catfish, a Permit and a Cobia; the last ones need the Large Saltwater lure."
+      ru: "После первого задания Кэл просит Atlantic Spadefish тяжелее 6 фунтов: её ловят на среднюю морскую приманку в Leonida Straits, к югу от Key Lento. Потом нужны Channel Catfish, Permit и Cobia, для последних понадобится большая морская приманка."
+      en: "After his first fishing challenge Cal asks for an Atlantic Spadefish over 6 lb: use the Medium Saltwater lure in Leonida Straits, south of Key Lento. Then come a Channel Catfish, a Permit and a Cobia, and the last ones need the Large Saltwater lure."
     status: verified
     confidence: medium
     spoiler: 1
@@ -519,8 +519,8 @@ claims:
 
   - id: fishing-survival-challenges
     statement:
-      ru: "У рыбалки четыре испытания Survival: Big Fish (рыба от 20 фунтов), Catch of the Day (по 3 рыбы на каждую приманку за игровой день), Angler (4 разных вида меньше чем за 6 минут) и Pro Angler (все 35 видов)."
-      en: "Fishing has four Survival challenges: Big Fish (a fish of 20 lb or more), Catch of the Day (3 fish with each lure type in one in-game day), Angler (4 species in under 6 minutes) and Pro Angler (all 35 species)."
+      ru: "С рыбалкой связаны четыре испытания Survival. Big Fish: рыба от 20 фунтов. Catch of the Day: по 3 рыбы на каждую приманку за игровой день. Angler: 4 разных вида меньше чем за 6 минут. Pro Angler: все 35 видов."
+      en: "Four Survival challenges are about fishing. Big Fish: a fish of 20 lb or more. Catch of the Day: 3 fish with each lure type in one in-game day. Angler: 4 different species in under 6 minutes. Pro Angler: all 35 species."
     status: verified
     confidence: medium
     spoiler: 1
@@ -535,8 +535,8 @@ claims:
 
   - id: fishing-fisheye-cheat
     statement:
-      ru: "Сто пойманных рыб открывают чит-фильтр экрана Fisheye; читы отключают трофеи и сохранение."
-      en: "Catching 100 fish unlocks the Fisheye screen filter cheat; cheats turn off trophies and saving."
+      ru: "Поймайте 100 рыб, и откроется чит-фильтр экрана Fisheye. Читы отключают трофеи и сохранение."
+      en: "Catch 100 fish to unlock the Fisheye screen filter cheat. Cheats turn off trophies and saving."
     status: verified
     confidence: medium
     spoiler: 1
@@ -551,8 +551,8 @@ claims:
 
   - id: fishing-off-the-hook-timing
     statement:
-      ru: "Журнал Off the Hook лежит в мастерской под домом Джейсона, и прочитать его надо до конца главы 1: потом мастерская может закрыться."
-      en: "The Off the Hook magazine is in the workshop under Jason's house; read it before Chapter 1 ends, because the workshop may close after that."
+      ru: "Прочитайте журнал Off the Hook до конца главы 1. Он лежит в мастерской под домом Джейсона, а потом мастерская может закрыться."
+      en: "Read the Off the Hook magazine before Chapter 1 ends. It's in the workshop under Jason's house, and the workshop may close after that."
     status: verified
     confidence: medium
     spoiler: 1
@@ -567,8 +567,8 @@ claims:
 
   - id: fishing-focus-gain
     statement:
-      ru: "Каждый улов навсегда поднимает Focus Джейсона; насколько именно, не подтверждено."
-      en: "Every catch permanently raises Jason's Focus; the exact amount is unconfirmed."
+      ru: "Каждая пойманная рыба навсегда поднимает Focus Джейсона. Насколько именно, не подтверждено."
+      en: "Every fish you catch permanently raises Jason's Focus. The exact amount is unconfirmed."
     status: verified
     confidence: low
     spoiler: 1
@@ -583,8 +583,8 @@ claims:
 
   - id: hunting-veteran-hunted
     statement:
-      ru: "Охота открывается побочной миссией Брета Фогеля Veteran Hunted в главе 2: только Джейсон и без Люсии, начало на севере Lummox County. Магазин Брета Killtelligence Provisions стоит в Mount Kalaga National Park."
-      en: "Hunting opens with Bret Vogel's side mission Veteran Hunted in Chapter 2: Jason only, without Lucia, starting in northern Lummox County. Bret's shop, Killtelligence Provisions, is in Mount Kalaga National Park."
+      ru: "Охота открывается в главе 2 побочной миссией Брета Фогеля Veteran Hunted. Она начинается на севере Lummox County, и проходит её только Джейсон, без Люсии. Магазин Брета Killtelligence Provisions стоит в Mount Kalaga National Park."
+      en: "Hunting opens in Chapter 2 with Bret Vogel's side mission Veteran Hunted. It starts in northern Lummox County and is for Jason only, without Lucia. Bret's shop, Killtelligence Provisions, is in Mount Kalaga National Park."
     status: verified
     confidence: medium
     spoiler: 1
@@ -603,8 +603,8 @@ claims:
 
   - id: hunting-carcass-condition
     statement:
-      ru: "Туша бывает Pristine, Good или Ruined. Pristine: нужное оружие и один выстрел в голову или сердце (красные точки в Focus, L3+R3). Good: нужное оружие, но не в жизненно важное место. Ruined: не то оружие, лишние выстрелы или наезд машиной. Брет берёт только Good и Pristine и за Pristine платит больше."
-      en: "A carcass comes out Pristine, Good or Ruined. Pristine: the right weapon and one shot to the head or heart (the red spots in Focus, L3+R3). Good: the right weapon but a non-vital hit. Ruined: the wrong weapon, overkill or a car. Bret takes only Good and Pristine and pays more for Pristine."
+      ru: "Туша на охоте бывает Pristine, Good или Ruined. Pristine: нужное оружие и один выстрел в голову или сердце (красные точки в Focus, L3+R3). Good: оружие нужное, но место не жизненно важное. Ruined: не то оружие, лишние выстрелы или наезд машиной. Брет берёт только Good и Pristine и за Pristine платит больше."
+      en: "When you hunt, a carcass comes out Pristine, Good or Ruined. Pristine: the right weapon and one shot to the head or heart (the red spots in Focus, L3+R3). Good: the right weapon but a non-vital hit. Ruined: the wrong weapon, extra shots or a car. Bret takes only Good and Pristine and pays more for Pristine."
     status: verified
     confidence: medium
     spoiler: 1
@@ -621,8 +621,8 @@ claims:
 
   - id: hunting-weapons
     statement:
-      ru: "Охотничьих винтовок три: SM-69 на крупного зверя (олень, кабан, медведь, аллигатор, пантера), Hawk & Little Mediator на среднего (койот, лиса, рысь) и Wortham W-22 на птиц и мелких. Свою SM-69 Брет даёт Джейсону в Veteran Hunted."
-      en: "There are three hunting rifles: the SM-69 for big game (deer, boar, bear, alligator, panther), the Hawk & Little Mediator for medium animals (coyote, fox, bobcat) and the Wortham W-22 for birds and small animals. Bret gives Jason his SM-69 in Veteran Hunted."
+      ru: "Охотничьих винтовок три. SM-69 нужна на крупного зверя (олень, кабан, медведь, аллигатор, пантера), Hawk & Little Mediator на среднего (койот, лиса, рысь), Wortham W-22 на птиц и мелких. Свою SM-69 Брет даёт Джейсону в Veteran Hunted."
+      en: "There are three hunting rifles. Use the SM-69 for big game (deer, boar, bear, alligator, panther), the Hawk & Little Mediator for medium animals (coyote, fox, bobcat) and the Wortham W-22 for birds and small animals. Bret gives Jason his SM-69 in Veteran Hunted."
     status: verified
     confidence: medium
     spoiler: 1
@@ -641,8 +641,8 @@ claims:
 
   - id: hunting-deck1-reward
     statement:
-      ru: "Первая колода (олень и олениха) приносит $885 и винтовку Wortham W-22."
-      en: "The first deck (a whitetail buck and doe) pays $885 and the Wortham W-22."
+      ru: "За первую колоду Брета (олень и олениха) дают $885 и винтовку Wortham W-22."
+      en: "Bret's first deck (a whitetail buck and doe) pays $885 and the Wortham W-22 rifle."
     status: disputed
     confidence: low
     spoiler: 1
@@ -656,16 +656,16 @@ claims:
         note: "W-22 за первую колоду"
     variants:
       - statement:
-          ru: "Оленя и олениху дают Hawk & Little Mediator, а W-22 просто покупается в Ammu-Nation."
-          en: "The buck and doe unlock the Hawk & Little Mediator, and the W-22 is simply bought at Ammu-Nation."
+          ru: "За оленя и олениху дают Hawk & Little Mediator, а W-22 просто покупают в Ammu-Nation."
+          en: "The buck and doe get you the Hawk & Little Mediator, and you simply buy the W-22 at Ammu-Nation."
         sources:
           - source: gamerant-hunting-weapons
             note: "Mediator"
 
   - id: hunting-deck-structure
     statement:
-      ru: "В 15 колодах Брета 38 животных. Колоды 1 до 12 просят по 2 или 3 вида по порядку, и Брет отмечает зоны поиска на карте. Колоды 13 до 15 просят по одному уникальному зверю: пантеру на Belpoint Island, койота к северу от Belville и белую лису у Howe Dairy в Emerald Springs, о них Брет звонит, а не пишет."
-      en: "Bret's 15 decks ask for 38 animals. Decks 1 to 12 ask for 2 or 3 species each in a fixed order, with search areas marked on the map. Decks 13 to 15 each ask for one unique animal: a panther on Belpoint Island, a coyote north of Belville and a white fox near Howe Dairy in Emerald Springs; Bret calls about these instead of texting."
+      ru: "В 15 колодах Брета 38 животных. Колоды с 1 по 12 просят по 2 или 3 вида по порядку, и Брет отмечает зоны поиска на карте. Колоды с 13 по 15 просят по одному уникальному зверю: пантеру на Belpoint Island, койота к северу от Belville и белую лису у Howe Dairy в Emerald Springs. О них Брет не пишет, а звонит."
+      en: "Bret's 15 decks ask for 38 animals. Decks 1 to 12 want 2 or 3 species each in a fixed order, with search areas marked on the map. Decks 13 to 15 want one unique animal each: a panther on Belpoint Island, a coyote north of Belville and a white fox near Howe Dairy in Emerald Springs. Bret calls about these instead of texting."
     status: verified
     confidence: medium
     spoiler: 1
@@ -682,8 +682,8 @@ claims:
 
   - id: hunting-delivery
     statement:
-      ru: "Мелкие и средние туши возят в багажнике машины с местами для груза, лучше пикапа, до магазина Брета. Крупных (кабан, медведь, аллигатор, крокодил, пантера) фотографируют и отправляют Брету, он забирает их сам."
-      en: "Small and medium carcasses ride in vehicle storage, a pickup works best, to Bret's shop. Big animals (boar, bear, alligator, crocodile, panther) are photographed and sent to Bret, who collects them himself."
+      ru: "Мелкие и средние туши везите в магазин Брета в машине с местом для груза, лучше в пикапе. Крупных зверей (кабан, медведь, аллигатор, крокодил, пантера) сфотографируйте и отправьте снимок Брету: он заберёт их сам."
+      en: "Take small and medium carcasses to Bret's shop in a vehicle with cargo space, ideally a pickup. Photograph big animals (boar, bear, alligator, crocodile, panther) and send the picture to Bret: he collects them himself."
     status: verified
     confidence: medium
     spoiler: 1
@@ -702,8 +702,8 @@ claims:
 
   - id: hunting-deck-rewards
     statement:
-      ru: "Награды за колоды в основном деньгами; колода 9 открывает снайперскую винтовку Shrewsbury SMS-01, а колода 15 даёт Bret's Rebel, зелёный Karin Rebel, который можно зарегистрировать на себя."
-      en: "Deck rewards are mostly cash; deck 9 unlocks the Shrewsbury SMS-01 sniper rifle, and deck 15 gives Bret's Rebel, a green Karin Rebel you can register as your own."
+      ru: "За колоды Брет платит в основном деньгами. Колода 9 открывает снайперскую винтовку Shrewsbury SMS-01, а колода 15 даёт Bret's Rebel, зелёный Karin Rebel, который можно зарегистрировать на себя."
+      en: "Bret's decks pay mostly cash. Deck 9 unlocks the Shrewsbury SMS-01 sniper rifle, and deck 15 gives you Bret's Rebel, a green Karin Rebel you can register as your own."
     status: verified
     confidence: medium
     spoiler: 1
@@ -722,8 +722,8 @@ claims:
 
   - id: hunting-snapmatic-animals
     statement:
-      ru: "Брет присылает наводки на девять уникальных зверей Snapmatic: оленя, чёрного медведя, крокодила, болотного аллигатора, аллигатора с гольф-поля, кабана, пантеру, койота и белую лису. Они появляются только после наводки, а платят за них примерно от $6 400 до $28 250 по состоянию туши."
-      en: "Bret sends tips about nine unique Snapmatic animals: a buck, a black bear, a crocodile, a swamp alligator, a golf course alligator, a wild boar, a panther, a coyote and a white fox. They appear only after his tip and pay about $6,400 to $28,250 depending on condition."
+      ru: "Брет присылает наводки на девять уникальных зверей Snapmatic: оленя, чёрного медведя, крокодила, болотного аллигатора, аллигатора с гольф-поля, кабана, пантеру, койота и белую лису. Без наводки они не появятся. Платят за них примерно от $6 400 до $28 250, смотря в каком состоянии туша."
+      en: "Bret sends tips about nine unique Snapmatic animals: a buck, a black bear, a crocodile, a swamp alligator, a golf course alligator, a wild boar, a panther, a coyote and a white fox. They don't appear without his tip. They pay about $6,400 to $28,250, depending on condition."
     status: verified
     confidence: medium
     spoiler: 1
@@ -742,8 +742,8 @@ claims:
 
   - id: hunting-secret-animals
     statement:
-      ru: "Ещё два уникальных зверя без наводки Брета: гигантский краб Karkinos (миссия в Gullet Marsh, Pelican Valley) и пантера банды с бусами. За Karkinos в состоянии Pristine Брет платит около $20 000."
-      en: "Two more unique animals come without Bret's tip: the giant Karkinos crab (a mission in Gullet Marsh, Pelican Valley) and the beaded Gang Panther. Bret pays about $20,000 for a Pristine Karkinos."
+      ru: "Два уникальных зверя водятся и без наводки Брета: гигантский краб Karkinos (миссия в Gullet Marsh, Pelican Valley) и пантера банды с бусами. За Karkinos в состоянии Pristine Брет платит около $20 000."
+      en: "Two unique animals come without a tip from Bret: the giant Karkinos crab (a mission in Gullet Marsh, Pelican Valley) and the beaded Gang Panther. Bret pays about $20,000 for a Pristine Karkinos."
     status: verified
     confidence: medium
     spoiler: 1
@@ -762,8 +762,8 @@ claims:
 
   - id: hunting-legendary-hunter
     statement:
-      ru: "Испытание Survival Legendary Hunter просит убить всех восьми уникальных зверей, изучение не считается."
-      en: "The Legendary Hunter Survival challenge asks you to kill all 8 unique animals; studying them does not count."
+      ru: "Для испытания Survival Legendary Hunter нужно убить всех восьмерых уникальных зверей. Изучение не считается."
+      en: "For the Survival challenge Legendary Hunter you have to kill all 8 unique animals. Studying them doesn't count."
     status: verified
     confidence: low
     spoiler: 1
@@ -778,8 +778,8 @@ claims:
 
   - id: hunting-other-challenges
     statement:
-      ru: "Ещё испытания Survival: Hunting Spree (кабан, гремучая змея и пантера за 15 минут без урона), Alligator Kills (3 диких аллигатора) и Zoologist (изучить 20 видов)."
-      en: "More Survival challenges: Hunting Spree (a boar, a rattlesnake and a panther within 15 minutes without taking damage), Alligator Kills (3 wild alligators) and Zoologist (study 20 species)."
+      ru: "С животными связаны и такие испытания Survival: Hunting Spree (кабан, гремучая змея и пантера за 15 минут без урона), Alligator Kills (3 диких аллигатора) и Zoologist (изучить 20 видов)."
+      en: "These Survival challenges are about animals too: Hunting Spree (a boar, a rattlesnake and a panther within 15 minutes without taking damage), Alligator Kills (3 wild alligators) and Zoologist (study 20 species)."
     status: verified
     confidence: low
     spoiler: 1
@@ -796,8 +796,8 @@ claims:
 
   - id: hunting-fair-game-trophy
     statement:
-      ru: "Скрытый бронзовый трофей Fair Game дают за первого уникального зверя, добытого для Брета."
-      en: "Fair Game is a hidden bronze trophy for hunting one unique animal for Bret."
+      ru: "Добудьте для Брета первого уникального зверя, и получите скрытый бронзовый трофей Fair Game."
+      en: "Hunt one unique animal for Bret to get the hidden bronze trophy Fair Game."
     status: verified
     confidence: medium
     spoiler: 1

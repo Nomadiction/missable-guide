@@ -10,8 +10,8 @@ order: 30
 claims:
   - id: story-ganado-return
     statement:
-      ru: "Пикап Джейсона Vapid '70 Ganado после сюжета стоит в гараже McClane в East Hamlet у Palmetto Avenue, рядом с оружейным магазином, и гараж даёт отдельное место."
-      en: "After the story Jason's Vapid '70 Ganado sits in the McClane garage in East Hamlet off Palmetto Avenue, next to the gun store, and the garage gives an extra slot."
+      ru: "После сюжета пикап Джейсона Vapid '70 Ganado ждёт в гараже McClane в East Hamlet, у Palmetto Avenue рядом с оружейным магазином. Сам гараж даёт отдельное место под машину."
+      en: "After the story, Jason's Vapid '70 Ganado pickup waits in the McClane garage in East Hamlet, off Palmetto Avenue next to the gun store. The garage itself gives you an extra slot."
     status: verified
     confidence: medium
     spoiler: 2
@@ -27,8 +27,8 @@ claims:
 
   - id: story-ganado-tuning
     statement:
-      ru: "Ganado возвращается в том же виде, что в главе 1, с тюнингом."
-      en: "The Ganado comes back as it was in Chapter 1, upgrades included."
+      ru: "Пикап Ganado после сюжета вернётся таким же, каким был в главе 1, вместе с тюнингом."
+      en: "After the story the Ganado comes back just as it was in Chapter 1, upgrades included."
     status: verified
     confidence: medium
     spoiler: 2
@@ -64,8 +64,8 @@ claims:
 
   - id: story-toros-after-move
     statement:
-      ru: "После переезда в Pegassi Residences в главе 5 эту Toros угнать нельзя, остаётся вторая на набережной Vice Beach."
-      en: "After moving into Pegassi Residences in Chapter 5 this Toros can no longer be stolen, a second one remains on the Vice Beach waterfront."
+      ru: "Когда в главе 5 вы переедете в Pegassi Residences, Toros, которая там стоит, угнать уже не получится. Останется вторая, на набережной Vice Beach."
+      en: "Once you move into Pegassi Residences in Chapter 5, you can no longer steal the Toros parked there. A second one remains on the Vice Beach waterfront."
     status: disputed
     confidence: low
     spoiler: 2
@@ -87,8 +87,8 @@ claims:
           - source: keengamer-randy-wish-list
             note: "То же"
       - statement:
-          ru: "Другие Toros: на юге Casanova Island, на Starfish Island и, возможно, в автосалоне Southside."
-          en: "Other Toros spawns: south Casanova Island, Starfish Island and possibly the Southside showroom."
+          ru: "Другие Toros стоят на юге Casanova Island, на Starfish Island и, возможно, в автосалоне Southside."
+          en: "Other Toros cars are parked in south Casanova Island, on Starfish Island and possibly in the Southside showroom."
         sources:
           - source: gamesradar-toros
             note: "Список мест"
@@ -103,8 +103,8 @@ claims:
 
   - id: story-maverick-pegassi
     statement:
-      ru: "Единственный вертолёт, который остаётся навсегда, это Buckingham Maverick Джорджо на крыше Pegassi Residences: он появляется после главной миссии главы 5 и возвращается, даже если его разбить."
-      en: "The only helicopter you keep for good is Giorgio's Buckingham Maverick on the Pegassi Residences roof: it appears after the main Chapter 5 mission and respawns even if wrecked."
+      ru: "Навсегда остаётся только один вертолёт: Buckingham Maverick Джорджо на крыше Pegassi Residences. Он появляется после главной миссии главы 5 и возвращается, даже если его разбить."
+      en: "Only one helicopter is yours for good: Giorgio's Buckingham Maverick on the Pegassi Residences roof. It appears after the main Chapter 5 mission and comes back even if you wreck it."
     status: verified
     confidence: low
     spoiler: 2
@@ -122,8 +122,8 @@ claims:
 
   - id: story-ch3-cheetah
     statement:
-      ru: "В главе 3 пост в Snapmatic ведёт к бесплатному гаражу с уникальной Cheetah, но пост со временем исчезает, а розовый Growler можно забрать только до The Cartel Heist."
-      en: "In Chapter 3 a Snapmatic post leads to a free garage with a unique Cheetah, but the post expires, and the pink Growler can only be taken before The Cartel Heist."
+      ru: "В главе 3 не упустите две машины. Пост в Snapmatic ведёт к бесплатному гаражу с уникальной Cheetah, но со временем исчезает. Розовый Growler можно забрать только до The Cartel Heist."
+      en: "Don't miss two cars in Chapter 3. A Snapmatic post leads to a free garage with a unique Cheetah, but the post expires. The pink Growler can only be taken before The Cartel Heist."
     status: verified
     confidence: medium
     spoiler: 2
@@ -143,8 +143,8 @@ claims:
 
   - id: story-shirley-penumbra
     statement:
-      ru: "Penumbra из заданий Ширли в главе 1 не появляется снова, если её разбить или бросить."
-      en: "The Penumbra from Shirley's jobs in Chapter 1 does not come back if wrecked or abandoned."
+      ru: "Берегите Penumbra из заданий Ширли в главе 1: если её разбить или бросить, она больше не появится."
+      en: "Look after the Penumbra from Shirley's jobs in Chapter 1: if you wreck or abandon it, it won't come back."
     status: verified
     confidence: low
     spoiler: 2
@@ -159,8 +159,8 @@ claims:
 
   - id: story-growler-garage
     statement:
-      ru: "Розовый Pfister Growler Ванессы стоит в бесплатном гараже на одну машину на Del Rio Boulevard у Auntie's Place в La Perle: гараж открывает головоломка с ноутбуком Ванессы в квартире Bayside в главе 3."
-      en: "Vanessa's pink Pfister Growler sits in a free one-car garage on Del Rio Boulevard by Auntie's Place in La Perle, opened by the puzzle on Vanessa's laptop in the Bayside apartment in Chapter 3."
+      ru: "Розовый Pfister Growler Ванессы стоит в бесплатном гараже на одну машину на Del Rio Boulevard, у Auntie's Place в La Perle. Чтобы открыть гараж, решите в главе 3 головоломку с ноутбуком Ванессы в квартире Bayside."
+      en: "Vanessa's pink Pfister Growler sits in a free one-car garage on Del Rio Boulevard, by Auntie's Place in La Perle. To open it, solve the puzzle on Vanessa's laptop in the Bayside apartment in Chapter 3."
     status: verified
     confidence: medium
     spoiler: 2
@@ -178,7 +178,7 @@ claims:
 
   - id: story-growler-registration
     statement:
-      ru: "Growler регистрируется сам и бесплатно, когда открывают гараж Ванессы."
+      ru: "Growler зарегистрируется сам и бесплатно, когда вы откроете гараж Ванессы."
       en: "The Growler registers itself for free when you open Vanessa's garage."
     status: disputed
     confidence: low
@@ -195,22 +195,22 @@ claims:
         note: "Открыл гараж, машина твоя"
     variants:
       - statement:
-          ru: "Growler надо проверить в My Vehicles, иначе зарегистрировать у Мозеса."
-          en: "Check the Growler in My Vehicles, otherwise register it with Moses."
+          ru: "Проверьте, есть ли Growler в My Vehicles. Если нет, зарегистрируйте его у Мозеса."
+          en: "Check whether the Growler is in My Vehicles. If not, register it with Moses."
         sources:
           - source: gtaboom-pink-growler
             note: "Проверить, иначе Мозес"
       - statement:
-          ru: "Growler регистрируется сам и бесплатно, когда садишься за руль в гараже."
-          en: "The Growler registers itself for free when you sit in the driver's seat inside the garage."
+          ru: "Growler зарегистрируется сам и бесплатно, когда вы сядете за руль в гараже."
+          en: "The Growler registers itself for free when you get behind the wheel in the garage."
         sources:
           - source: keengamer-la-perle-garage
             note: "Бесплатно, после посадки в машину"
 
   - id: story-cheetah-murals
     statement:
-      ru: "Cheetah '95 от художника 1010 дают за снимки пяти муралов 1010 после поста в Snapmatic, который появляется в главе 3 после Dealer's Choice; вместе с машиной открывается гараж на одно место."
-      en: "The 1010 custom '95 Cheetah is the reward for photographing five 1010 murals after the Snapmatic post that appears in Chapter 3 after Dealer's Choice, and it comes with a one-car garage."
+      ru: "Чтобы получить Cheetah '95 от художника 1010, дождитесь поста в Snapmatic: он появится в главе 3 после Dealer's Choice. Потом сфотографируйте пять муралов 1010. Вместе с машиной откроется гараж на одно место."
+      en: "To get the 1010 custom '95 Cheetah, wait for the Snapmatic post that appears in Chapter 3 after Dealer's Choice. Then photograph five 1010 murals. A one-car garage comes with the car."
     status: verified
     confidence: medium
     spoiler: 2
@@ -226,8 +226,8 @@ claims:
 
   - id: story-cheetah-register
     statement:
-      ru: "Чтобы Cheetah осталась навсегда, её надо зарегистрировать."
-      en: "The Cheetah has to be registered to keep it for good."
+      ru: "Чтобы Cheetah от художника 1010 осталась у вас навсегда, её надо зарегистрировать."
+      en: "To keep the 1010 custom Cheetah for good, you have to register it."
     status: verified
     confidence: low
     spoiler: 2
@@ -242,8 +242,8 @@ claims:
 
   - id: story-tempesta
     statement:
-      ru: "Pegassi Tempesta, которую в главе 3 угоняли для Рауля, Рэнди дарит в главе 4 после своего четвёртого задания Delivery Day: она ждёт в гараже Domestic Timbers в Balsero."
-      en: "The Pegassi Tempesta stolen for Raul in Chapter 3 is Randy's gift in Chapter 4 after his fourth job, Delivery Day, waiting in the Domestic Timbers garage in Balsero."
+      ru: "Pegassi Tempesta, которую в главе 3 угоняли для Рауля, Рэнди подарит вам в главе 4 после своего четвёртого задания, Delivery Day. Машина ждёт в гараже Domestic Timbers в Balsero."
+      en: "In Chapter 4, after his fourth job, Delivery Day, Randy gives you the Pegassi Tempesta that was stolen for Raul in Chapter 3. It waits in the Domestic Timbers garage in Balsero."
     status: verified
     confidence: medium
     spoiler: 2
@@ -260,8 +260,8 @@ claims:
 
   - id: story-tempesta-registration
     statement:
-      ru: "Tempesta Рауля достаётся бесплатно, но регистрация стоит $11 600, машину можно и продать."
-      en: "Raul's Tempesta is given to you for free, but registering it costs $11,600; you can also sell it."
+      ru: "Сама Tempesta Рауля достаётся бесплатно, но регистрация стоит $11 600. Машину можно и продать."
+      en: "Raul's Tempesta itself is free, but registering it costs $11,600. You can also sell it."
     status: verified
     confidence: low
     spoiler: 2
@@ -278,8 +278,8 @@ claims:
 
   - id: story-moses-sultan
     statement:
-      ru: "После всех заказов Мозеса, которые начинаются в главе 2, он дарит уникальный Emperor Sultan в маленьком гараже у своей мастерской в Port Gellhorn; чтобы оставить его, нужна регистрация."
-      en: "After all of Moses' requests, which start in Chapter 2, he gives a unique Emperor Sultan in the small garage beside his Port Gellhorn shop, and it must be registered to keep it."
+      ru: "Выполните все заказы Мозеса, которые начинаются в главе 2, и он подарит уникальный Emperor Sultan. Машина стоит в маленьком гараже у его мастерской в Port Gellhorn. Чтобы оставить её себе, нужна регистрация."
+      en: "Finish all of Moses' requests, which start in Chapter 2, and he gives you a unique Emperor Sultan. It sits in the small garage beside his Port Gellhorn shop. You have to register it to keep it."
     status: verified
     confidence: low
     spoiler: 2
@@ -294,8 +294,8 @@ claims:
 
   - id: story-dominator-buggy
     statement:
-      ru: "Dominator Buggy '67 Уаймана стоит в Paradise Garage на северо-восточной окраине Watson Bay у Grassrivers и открывается в главе 2 после Thrillbillies."
-      en: "Wyman's '67 Dominator Buggy waits in Paradise Garage on the north-eastern edge of Watson Bay near Grassrivers and unlocks in Chapter 2 after Thrillbillies."
+      ru: "Dominator Buggy '67 Уаймана открывается в главе 2 после Thrillbillies. Он стоит в Paradise Garage на северо-восточной окраине Watson Bay у Grassrivers."
+      en: "Wyman's '67 Dominator Buggy unlocks in Chapter 2 after Thrillbillies. It waits in Paradise Garage on the north-eastern edge of Watson Bay near Grassrivers."
     status: verified
     confidence: medium
     spoiler: 2
@@ -335,8 +335,8 @@ claims:
 
   - id: story-giorgio-penthouse
     statement:
-      ru: "Впервые герои ночуют в пентхаусе Джорджо в конце Starting From Zero, а после Operation Savage Glory (глава 5) он становится убежищем, и машины из его гаража можно брать себе."
-      en: "The couple first sleeps at Giorgio's penthouse at the end of Starting From Zero; after Operation Savage Glory (Chapter 5) it becomes your safehouse and his garage cars are yours."
+      ru: "В пентхаусе Джорджо герои впервые ночуют в конце Starting From Zero. После Operation Savage Glory (глава 5) он становится вашим убежищем, и машины из его гаража можно брать себе."
+      en: "Jason and Lucia first sleep at Giorgio's penthouse at the end of Starting From Zero. After Operation Savage Glory (Chapter 5) it becomes your safehouse, and the cars in its garage are yours to take."
     status: verified
     confidence: low
     spoiler: 2
@@ -360,8 +360,8 @@ claims:
 
   - id: story-tulip
     statement:
-      ru: "Declasse '72 Tulip, угнанный в миссии главы 2 Breakfast Run, становится личной машиной Джейсона и регистрируется сам."
-      en: "The Declasse '72 Tulip stolen in the Chapter 2 mission Breakfast Run becomes Jason's car and registers itself."
+      ru: "Declasse '72 Tulip, который угоняют в миссии главы 2 Breakfast Run, сам регистрируется и становится личной машиной Джейсона."
+      en: "The Declasse '72 Tulip stolen in the Chapter 2 mission Breakfast Run registers itself and becomes Jason's personal car."
     status: verified
     confidence: low
     spoiler: 2
@@ -377,8 +377,8 @@ claims:
 
   - id: story-enduro-lost
     statement:
-      ru: "Мотоцикл Dinka Enduro из Ultimate Edition пропадает в конце главы 1; возврат после сюжета гайды описывают только для пикапа Ganado, не для Enduro."
-      en: "The Ultimate Edition Dinka Enduro is lost at the end of Chapter 1; guides describe getting the Ganado pickup back after the story, but not the Enduro."
+      ru: "Мотоцикл Dinka Enduro из Ultimate Edition пропадёт в конце главы 1. После сюжета возвращается пикап Ganado, а о возврате Enduro гайды не пишут."
+      en: "The Dinka Enduro motorbike from the Ultimate Edition is lost at the end of Chapter 1. The Ganado pickup comes back after the story, but guides say nothing about getting the Enduro back."
     status: verified
     confidence: low
     spoiler: 2
@@ -395,8 +395,8 @@ claims:
 
   - id: story-wyman-classic-cars
     statement:
-      ru: "Только в Ultimate Edition: после того как забран Dominator Buggy в главе 2, пишет Уайман и открывается Find Cars for Wyman, пять машин: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car и '72 Deviant. Для первых четырёх сканируют обломки в WAiNK, для Deviant сканов нет, и каждую машину Уайман собирает за плату через BuckMe."
-      en: "Ultimate Edition only: after collecting the Dominator Buggy in Chapter 2, Wyman texts you and Find Cars for Wyman opens, with five cars: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car and '72 Deviant. The first four need wreck scans in WAiNK, the Deviant none, and Wyman builds each car for a fee via BuckMe."
+      ru: "Только в Ultimate Edition: заберите Dominator Buggy в главе 2, и Уайман напишет вам. Откроется Find Cars for Wyman, там пять машин: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car и '72 Deviant. Для первых четырёх сканируйте обломки в WAiNK, для Deviant это не нужно. Каждую машину Уайман собирает за плату через BuckMe."
+      en: "Ultimate Edition only: collect the Dominator Buggy in Chapter 2 and Wyman texts you. That opens Find Cars for Wyman with five cars: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car and '72 Deviant. Scan wrecks in WAiNK for the first four; the Deviant needs no scans. Wyman builds each car for a fee via BuckMe."
     status: verified
     confidence: medium
     spoiler: 2
@@ -412,8 +412,8 @@ claims:
 
   - id: story-wyman-cars-register
     statement:
-      ru: "Машины Уаймана хранятся на его свалке у Capri; чтобы вызывать их через Scooter Bros, их регистрируют за небольшую плату."
-      en: "Wyman's cars are kept at his scrapyard by Capri; to call them via Scooter Bros you register them for a small fee."
+      ru: "Машины Уаймана стоят на его свалке у Capri. Чтобы вызывать их через Scooter Bros, зарегистрируйте их за небольшую плату."
+      en: "Wyman's cars are kept at his scrapyard by Capri. To call them via Scooter Bros, register them for a small fee."
     status: verified
     confidence: medium
     spoiler: 2

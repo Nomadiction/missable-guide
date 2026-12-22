@@ -10,8 +10,8 @@ order: 20
 claims:
   - id: cheats-unlock-after-story
     statement:
-      ru: "До финала сюжета коды не работают: после титров в меню прогресса появляется вкладка Cheats, и почти каждый код ещё открывается своим условием. Прогресс по условиям засчитывается и до финала."
-      en: "Codes do not work before the story ends: after the credits a Cheats tab appears in the Progress menu, and almost every code also opens with its own condition. Progress on conditions counts before the ending too."
+      ru: "Коды не работают, пока вы не пройдёте сюжет. После титров в меню прогресса появится вкладка Cheats, и почти для каждого кода нужно ещё выполнить своё условие. Прогресс по условиям засчитывается и до финала."
+      en: "Codes don't work until you finish the story. After the credits a Cheats tab appears in the Progress menu, and almost every code also needs its own condition met. Progress on the conditions counts before the ending too."
     status: verified
     confidence: medium
     spoiler: 1
@@ -30,8 +30,8 @@ claims:
 
   - id: cheats-entry-method
     statement:
-      ru: "Код вводится на крестовине: нажать вверх, чтобы достать телефон, зажать L1, нажать R1 и, держа обе кнопки, набрать последовательность. Телефонных номеров для кодов нет."
-      en: "A code is entered on the D-pad: press up to take out the phone, hold L1, press R1 and, holding both, input the sequence. There are no phone-number cheats."
+      ru: "Коды вводят на крестовине. Нажмите вверх, чтобы достать телефон, зажмите L1, нажмите R1 и, удерживая обе кнопки, наберите последовательность. Телефонных номеров для кодов нет."
+      en: "You enter codes on the D-pad. Press up to take out the phone, hold L1, press R1 and, holding both, input the sequence. There are no phone-number cheats."
     status: verified
     confidence: medium
     spoiler: 0
@@ -50,8 +50,8 @@ claims:
 
   - id: cheats-session-trophies-saves
     statement:
-      ru: "Включённый код до конца сессии отключает трофеи и сохранение. Перезапуск игры и загрузка сохранения без кодов возвращают и то, и другое, а прогресс сессии с кодом пропадает."
-      en: "An active code disables trophies and saving for the rest of the session. Restarting and loading a save made without codes restores both, and progress from the session with the code is lost."
+      ru: "Включённый код до конца сессии отключает трофеи и сохранение. Чтобы вернуть их, перезапустите игру и загрузите сохранение, сделанное без кодов. Прогресс сессии с кодом пропадёт."
+      en: "An active code turns off trophies and saving for the rest of the session. To get both back, restart the game and load a save made without codes. Progress from the session with the code is lost."
     status: verified
     confidence: medium
     spoiler: 0
@@ -71,8 +71,8 @@ claims:
 
   - id: cheats-count
     statement:
-      ru: "Встроенных кодов 61: 10 для героя, 11 боевых, 21 на появление транспорта, 3 для окружения и 16 фильтров экрана."
-      en: "There are 61 built-in codes: 10 player, 11 combat, 21 vehicle spawns, 3 environment and 16 screen filters."
+      ru: "В игре 61 встроенный код: 10 для героя, 11 боевых, 21 на появление транспорта, 3 для окружения и 16 фильтров экрана."
+      en: "The game has 61 built-in codes: 10 player, 11 combat, 21 vehicle spawns, 3 environment and 16 screen filters."
     status: verified
     confidence: medium
     spoiler: 0
@@ -97,8 +97,8 @@ claims:
 
   - id: cheat-unlock-conditions
     statement:
-      ru: "Условия открытия кодов, кроме четырёх, которым хватает финала, это испытания и счётчики из меню прогресса: тренировки, медали в тирах, гонки, трюковые прыжки, находки и время с партнёром. Условие каждого кода указано в таблице кодов."
-      en: "Codes other than the four that need only the ending open through challenges and counters from the Progress menu: workouts, shooting range medals, races, stunt jumps, discoveries and time with your partner. Each code's condition is in the codes table."
+      ru: "Четырём кодам хватает финала сюжета. Остальные открываются за испытания и счётчики из меню прогресса: тренировки, медали в тирах, гонки, трюковые прыжки, находки и время с напарником. Условие каждого кода указано в таблице кодов."
+      en: "Four codes need only the ending. The rest unlock through challenges and counters from the Progress menu: workouts, shooting range medals, races, stunt jumps, discoveries and time with your partner. The codes table shows each code's condition."
     status: verified
     confidence: medium
     spoiler: 1
@@ -113,8 +113,8 @@ claims:
 
   - id: cheat-codes-early-lists
     statement:
-      ru: "Последовательности восемнадцати кодов совпадают у всех источников: деньги, Unlimited Focus, Attack Force, Cycle Weather, Raise Heat Level, Raise Wanted Level, Body Armor, Max Ammo, Infinite Ammo, No Reload, Exploding Balls, Vehicle Force, три машины (Boomazoom, MTL Pumper, HVY Bulldozer) и три фильтра (Cataclysm, Dollhouse, Faded Glory)."
-      en: "The sequences of eighteen codes match across all sources: money, Unlimited Focus, Attack Force, Cycle Weather, Raise Heat Level, Raise Wanted Level, Body Armor, Max Ammo, Infinite Ammo, No Reload, Exploding Balls, Vehicle Force, three vehicles (Boomazoom, MTL Pumper, HVY Bulldozer) and three filters (Cataclysm, Dollhouse, Faded Glory)."
+      ru: "Последовательности восемнадцати кодов совпадают у всех источников. Это деньги, Unlimited Focus, Attack Force, Cycle Weather, Raise Heat Level, Raise Wanted Level, Body Armor, Max Ammo, Infinite Ammo, No Reload, Exploding Balls и Vehicle Force. Сюда же входят три машины (Boomazoom, MTL Pumper, HVY Bulldozer) и три фильтра (Cataclysm, Dollhouse, Faded Glory)."
+      en: "The sequences of eighteen codes match across all sources. These are money, Unlimited Focus, Attack Force, Cycle Weather, Raise Heat Level, Raise Wanted Level, Body Armor, Max Ammo, Infinite Ammo, No Reload, Exploding Balls and Vehicle Force. The list also has three vehicles (Boomazoom, MTL Pumper, HVY Bulldozer) and three filters (Cataclysm, Dollhouse, Faded Glory)."
     status: verified
     confidence: medium
     spoiler: 0
@@ -135,8 +135,8 @@ claims:
 
   - id: cheat-codes-late-lists
     statement:
-      ru: "Последовательности остальных кодов, кроме танка Rhino и All Explosive Weapons, совпадают в полных списках, которые появились в начале декабря."
-      en: "The sequences of the other codes, except the Rhino tank and All Explosive Weapons, match in the full lists published in early December."
+      ru: "У восемнадцати кодов последовательности совпадают у всех источников. У остальных, кроме танка Rhino и All Explosive Weapons, они совпадают в полных списках, которые появились в начале декабря."
+      en: "For eighteen codes the sequences match across all sources. For the others, except the Rhino tank and All Explosive Weapons, they match in the full lists published in early December."
     status: verified
     confidence: medium
     spoiler: 0
@@ -215,8 +215,8 @@ claims:
 
   - id: cheat-super-jump
     statement:
-      ru: "В полных списках из 61 кода нет кода Super Jump и нет кода за прыжки через разводной мост."
-      en: "The full lists of 61 codes have no Super Jump code and none unlocked by drawbridge jumps."
+      ru: "В полных списках из 61 кода нет ни кода Super Jump, ни кода за прыжки через разводной мост."
+      en: "The full lists of 61 codes have neither a Super Jump code nor one unlocked by drawbridge jumps."
     status: verified
     confidence: low
     spoiler: 0
@@ -249,8 +249,8 @@ claims:
 
   - id: cheats-toggle-off
     statement:
-      ru: "Повторный ввод кода, который включает эффект, выключает его."
-      en: "Entering a code that switches on an effect again turns it off."
+      ru: "Если код включает эффект, введите его ещё раз, и эффект выключится."
+      en: "If a code switches on an effect, enter it again to turn the effect off."
     status: verified
     confidence: low
     spoiler: 0
@@ -267,8 +267,8 @@ claims:
 
   - id: cheats-four-story-only
     statement:
-      ru: "Четыре кода открываются одним прохождением сюжета: $250 000, Unlimited Focus, Attack Force и Cycle Weather. Остальным нужно ещё своё условие."
-      en: "Four codes unlock with the story alone: $250,000, Unlimited Focus, Attack Force and Cycle Weather. The rest also need their own condition."
+      ru: "Четыре кода открываются за одно только прохождение сюжета: $250 000, Unlimited Focus, Attack Force и Cycle Weather. Для остальных нужно выполнить ещё и своё условие."
+      en: "Four codes unlock just for finishing the story: $250,000, Unlimited Focus, Attack Force and Cycle Weather. The rest also need their own condition met."
     status: disputed
     confidence: low
     spoiler: 1
@@ -284,8 +284,8 @@ claims:
         note: "Те же четыре"
     variants:
       - statement:
-          ru: "У каждого из этих четырёх кодов тоже своё испытание: $250 000 за $250 000, вырученные за краденое, Unlimited Focus за 100 убийств в голову, Attack Force за 100 врагов, убитых или вырубленных в рукопашной, Cycle Weather за открытую карту целиком."
-          en: "Each of these four codes also has its own challenge: $250,000 for making $250,000 from fenced goods, Unlimited Focus for 100 headshot kills, Attack Force for 100 enemies killed or knocked out in melee, Cycle Weather for revealing the whole map."
+          ru: "У каждого из этих четырёх кодов тоже своё испытание. $250 000 дают за $250 000, вырученные за краденое, Unlimited Focus за 100 убийств в голову. Attack Force дают за 100 врагов, убитых или вырубленных в рукопашной, Cycle Weather за полностью открытую карту."
+          en: "Each of these four codes has its own challenge too. You get $250,000 for making $250,000 from fenced goods and Unlimited Focus for 100 headshot kills. Attack Force takes 100 enemies killed or knocked out in melee, Cycle Weather takes revealing the whole map."
         sources:
           - source: insidergaming-cheats-list
             note: "Условие каждого из четырёх кодов в таблице"
@@ -294,8 +294,8 @@ claims:
 
   - id: cheats-tab-lists-locked
     statement:
-      ru: "Во вкладке Cheats видны все коды, и у закрытых указано испытание, которое их открывает."
-      en: "The Cheats tab lists every code, and locked ones show the challenge that unlocks them."
+      ru: "Во вкладке Cheats видны все коды. У закрытых написано, какое испытание их откроет."
+      en: "The Cheats tab lists every code. Locked ones show which challenge unlocks them."
     status: verified
     confidence: medium
     spoiler: 1
@@ -312,8 +312,8 @@ claims:
 
   - id: cheats-tab-path
     statement:
-      ru: "Вкладка Cheats открывается из меню паузы: L1 или R1 до Progress, потом вправо до Cheats."
-      en: "The Cheats tab is in the pause menu: L1 or R1 to Progress, then right to Cheats."
+      ru: "Чтобы открыть вкладку Cheats, зайдите в меню паузы, листайте L1 или R1 до Progress, потом вправо до Cheats."
+      en: "To open the Cheats tab, go to the pause menu, press L1 or R1 to reach Progress, then right to Cheats."
     status: verified
     confidence: medium
     spoiler: 1
@@ -328,8 +328,8 @@ claims:
 
   - id: cheats-money-repeat
     statement:
-      ru: "Код на $250 000 не включается и не выключается: каждый ввод добавляет ещё $250 000."
-      en: "The $250,000 code is not a toggle: each entry adds another $250,000."
+      ru: "Код на $250 000 не включается и не выключается: каждый раз, когда вы его вводите, вы получаете ещё $250 000."
+      en: "The $250,000 code is not a toggle: every time you enter it, you get another $250,000."
     status: verified
     confidence: medium
     spoiler: 1
@@ -345,7 +345,7 @@ claims:
   - id: cheats-no-invincibility
     statement:
       ru: "Кода на неуязвимость нет, ближе всего к нему Body Armor и No Fall Damage."
-      en: "There is no invincibility code, the closest are Body Armor and No Fall Damage."
+      en: "There is no invincibility code. The closest are Body Armor and No Fall Damage."
     status: verified
     confidence: medium
     spoiler: 1
@@ -362,8 +362,8 @@ claims:
 
   - id: cheats-no-wanted-lower
     statement:
-      ru: "Кода, который снимает розыск, нет: коды на розыск и Heat его только поднимают."
-      en: "No code lowers the wanted level: the wanted and Heat codes only raise it."
+      ru: "Снять розыск кодом нельзя: коды на розыск и Heat его только поднимают."
+      en: "You can't clear a wanted level with a code: the wanted and Heat codes only raise it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -380,8 +380,8 @@ claims:
 
   - id: cheats-vehicle-by-category
     statement:
-      ru: "Большинство кодов на машины открывается испытаниями одной категории: часть испытаний (например, пять) даёт одну машину, все испытания категории дают другую."
-      en: "Most vehicle codes unlock through one challenge category: some of its challenges (five, say) give one vehicle, all of them give another."
+      ru: "Большинство кодов на машины открывается за испытания одной категории. За часть испытаний (например, пять) дают одну машину, за все испытания категории другую."
+      en: "Most vehicle codes unlock through one challenge category. Some of its challenges (five, say) get you one vehicle, all of them get you another."
     status: verified
     confidence: medium
     spoiler: 1
@@ -398,8 +398,8 @@ claims:
 
   - id: cheats-vehicle-by-discovery
     statement:
-      ru: "Некоторые коды на машины открываются, когда сама машина найдена и отмечена в меню прогресса."
-      en: "Some vehicle codes unlock once that vehicle is discovered in the Progress menu."
+      ru: "Некоторые коды на машины открываются, когда вы нашли саму машину и она отмечена в меню прогресса."
+      en: "Some vehicle codes unlock once you have found that vehicle and it's marked in the Progress menu."
     status: verified
     confidence: medium
     spoiler: 1

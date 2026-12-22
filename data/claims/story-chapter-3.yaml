@@ -31,7 +31,7 @@ claims:
 
   - id: sc3-mission-list
     statement:
-      ru: "В списке сюжета главы 3 26 миссий: Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, South Leonida Real Estate, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Clonin' Keys, Makin' Gs, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, The Missing Link, Safe Word, Cooties, Bricked Up, Hidden Charges, The Cartel Heist."
+      ru: "В главе 3 в списке сюжета 26 миссий: Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, South Leonida Real Estate, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Clonin' Keys, Makin' Gs, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, The Missing Link, Safe Word, Cooties, Bricked Up, Hidden Charges, The Cartel Heist."
       en: "The Chapter 3 story list has 26 missions: Welcome to Vice City, Dealer's Choice, Meet the Heders, Dubious Provenance, Mami Knows Best, South Leonida Real Estate, Tyrone, Here, Kitty Kitty, Car Service, Top Billing, Boobie Time, First Impressions, Caught Slipping, Crosstown Traffic, Credit Check, Clonin' Keys, Makin' Gs, Sinfrontera National Bank, Security Expert, Ride or Die, Company Property, The Missing Link, Safe Word, Cooties, Bricked Up, Hidden Charges, The Cartel Heist."
     status: verified
     confidence: medium
@@ -49,8 +49,8 @@ claims:
 
   - id: sc3-zorrusso
     statement:
-      ru: "Clonin' Keys, Makin' Gs и цель на карте Steal the Zorrusso for Randy это одна миссия."
-      en: "Clonin' Keys, Makin' Gs and the map objective Steal the Zorrusso for Randy are one mission."
+      ru: "Миссия Clonin' Keys, Makin' Gs и цель на карте Steal the Zorrusso for Randy это одно и то же."
+      en: "The mission Clonin' Keys, Makin' Gs and the map objective Steal the Zorrusso for Randy are the same thing."
     status: verified
     confidence: medium
     spoiler: 2
@@ -67,8 +67,8 @@ claims:
 
   - id: sc3-order
     statement:
-      ru: "В Story Recap главы 3 South Leonida Real Estate идёт сразу после Mami Knows Best, а Bricked Up раньше Hidden Charges. В середине главы открыто сразу несколько миссий, поэтому играть их можно в другом порядке."
-      en: "In the Chapter 3 Story Recap, South Leonida Real Estate comes right after Mami Knows Best and Bricked Up comes before Hidden Charges. Several missions are open at once mid-chapter, so you can play them in a different order."
+      ru: "В Story Recap главы 3 South Leonida Real Estate идёт сразу после Mami Knows Best, а Bricked Up раньше Hidden Charges. В середине главы открыто сразу несколько миссий, так что играть можно и в другом порядке."
+      en: "In the Chapter 3 Story Recap, South Leonida Real Estate comes right after Mami Knows Best, and Bricked Up comes before Hidden Charges. Several missions are open at once mid-chapter, so you can play them in a different order."
     status: verified
     confidence: low
     spoiler: 2
@@ -85,8 +85,8 @@ claims:
 
   - id: sc3-heroes
     statement:
-      ru: "За Джейсона играются Dealer's Choice, Tyrone, Here, Kitty Kitty, Boobie Time и Ride or Die, за Люсию Mami Knows Best, South Leonida Real Estate, Car Service, Crosstown Traffic и The Missing Link, вдвоём Welcome to Vice City, Meet the Heders, Top Billing, First Impressions, Caught Slipping, Credit Check, Clonin' Keys, Makin' Gs и Bricked Up."
-      en: "Dealer's Choice, Tyrone, Here, Kitty Kitty, Boobie Time and Ride or Die are played as Jason, Mami Knows Best, South Leonida Real Estate, Car Service, Crosstown Traffic and The Missing Link as Lucia, Welcome to Vice City, Meet the Heders, Top Billing, First Impressions, Caught Slipping, Credit Check, Clonin' Keys, Makin' Gs and Bricked Up as both."
+      ru: "Миссии за Джейсона: Dealer's Choice, Tyrone, Here, Kitty Kitty, Boobie Time и Ride or Die. Миссии за Люсию: Mami Knows Best, South Leonida Real Estate, Car Service, Crosstown Traffic и The Missing Link. Миссии за обоих: Welcome to Vice City, Meet the Heders, Top Billing, First Impressions, Caught Slipping, Credit Check, Clonin' Keys, Makin' Gs и Bricked Up."
+      en: "Missions as Jason: Dealer's Choice, Tyrone, Here, Kitty Kitty, Boobie Time and Ride or Die. Missions as Lucia: Mami Knows Best, South Leonida Real Estate, Car Service, Crosstown Traffic and The Missing Link. Missions as both: Welcome to Vice City, Meet the Heders, Top Billing, First Impressions, Caught Slipping, Credit Check, Clonin' Keys, Makin' Gs and Bricked Up."
     status: verified
     confidence: medium
     spoiler: 2
@@ -101,8 +101,8 @@ claims:
 
   - id: sc3-cartel-heist
     statement:
-      ru: "Глава 3 кончается ограблением The Cartel Heist, это и точка невозврата: после него закрываются квартира Буби, часть миссий Яго и пропускаемые предметы главы."
-      en: "Chapter 3 ends with The Cartel Heist, which is also the point of no return: after it Boobie's apartment, some of Yago's missions and the chapter's missable items close."
+      ru: "Глава 3 кончается ограблением The Cartel Heist, и это точка невозврата. После него уже недоступны квартира Буби, часть миссий Яго и пропускаемые предметы главы."
+      en: "Chapter 3 ends with The Cartel Heist, and that is the point of no return. After it you lose access to Boobie's apartment, some of Yago's missions and the chapter's missable items."
     status: verified
     confidence: medium
     spoiler: 2
@@ -121,8 +121,8 @@ claims:
 
   - id: ch3-meet-the-heders-cutoff-tool
     statement:
-      ru: "Meet the Heders открывается после Dealer's Choice звонком Брайана и даёт обоим героям резак (Cut-off Tool), которым открываются контейнеры SCOOP по всей карте."
-      en: "Meet the Heders opens after Dealer's Choice with Brian's call and gives both heroes the Cut-off Tool, which opens SCOOP containers across the map."
+      ru: "Meet the Heders открывается после Dealer's Choice, когда позвонит Брайан. В ней оба героя получают резак (Cut-off Tool): им вскрывают контейнеры SCOOP по всей карте."
+      en: "Meet the Heders opens after Dealer's Choice, when Brian calls. It gives both heroes the Cut-off Tool, which opens SCOOP containers across the map."
     status: verified
     confidence: medium
     spoiler: 2
@@ -139,8 +139,8 @@ claims:
 
   - id: ch3-tyrone-fence
     statement:
-      ru: "Here, Kitty Kitty играется за Джейсона, её даёт Тайрон в La Perle, и после неё Тайрон скупает у Джейсона краденое."
-      en: "Here, Kitty Kitty is played as Jason, Tyrone gives it in La Perle, and afterwards Tyrone buys stolen goods from Jason."
+      ru: "Here, Kitty Kitty даёт Тайрон в La Perle, вы играете за Джейсона. После неё Тайрон скупает у Джейсона краденое."
+      en: "Tyrone gives Here, Kitty Kitty in La Perle, and you play it as Jason. Afterwards Tyrone buys stolen goods from Jason."
     status: verified
     confidence: medium
     spoiler: 2
@@ -155,8 +155,8 @@ claims:
 
   - id: ch3-car-service-unlock-reward
     statement:
-      ru: "Car Service открывается сообщением Рауля примерно через игровые сутки после Meet the Heders, играется за Люсию, платит $3 000 и делает Рэнди в Leonida Auto World точкой сдачи машин."
-      en: "Car Service opens with Raul's message about one in-game day after Meet the Heders, is played as Lucia, pays $3,000 and makes Randy at Leonida Auto World a vehicle drop-off."
+      ru: "Car Service открывается примерно через игровые сутки после Meet the Heders, когда напишет Рауль. Вы играете за Люсию и получаете $3 000. После этого машины можно сдавать Рэнди в Leonida Auto World."
+      en: "Car Service opens about one in-game day after Meet the Heders, when Raul messages you. You play as Lucia and get $3,000. After that you can drop off vehicles with Randy at Leonida Auto World."
     status: verified
     confidence: medium
     spoiler: 2
@@ -171,8 +171,8 @@ claims:
 
   - id: ch3-car-service-dog
     statement:
-      ru: "В Car Service нападение на сторожевую собаку у ворот портит Criminal Profile."
-      en: "In Car Service attacking the guard dog at the gate hurts the Criminal Profile."
+      ru: "В Car Service не нападайте на сторожевую собаку у ворот: это портит Criminal Profile."
+      en: "In Car Service don't attack the guard dog at the gate: it hurts your Criminal Profile."
     status: verified
     confidence: medium
     spoiler: 2
@@ -187,8 +187,8 @@ claims:
 
   - id: ch3-top-billing-unlock
     statement:
-      ru: "Top Billing открывается после Car Service, её даёт Dre'Quan в Jack of Hearts в Crosstown, играются оба героя."
-      en: "Top Billing opens after Car Service, Dre'Quan gives it at the Jack of Hearts in Crosstown, and both heroes are played."
+      ru: "Top Billing открывается после Car Service, её даёт Дре'Куан в Jack of Hearts в Crosstown. Вы играете за обоих героев."
+      en: "Top Billing opens after Car Service, and Dre'Quan gives it at the Jack of Hearts in Crosstown. You play as both heroes."
     status: verified
     confidence: medium
     spoiler: 2
@@ -203,8 +203,8 @@ claims:
 
   - id: ch3-first-impressions
     statement:
-      ru: "First Impressions открывается после Car Service звонком Рауля, гараж на Waxman Island открывается кодом 2404, за миссию платят $3 000."
-      en: "First Impressions opens after Car Service with Raul's call, the Waxman Island garage opens with code 2404, and the mission pays $3,000."
+      ru: "First Impressions открывается после Car Service, когда позвонит Рауль. Код гаража на Waxman Island 2404. За миссию платят $3 000."
+      en: "First Impressions opens after Car Service, when Raul calls. The Waxman Island garage code is 2404. The mission pays $3,000."
     status: verified
     confidence: medium
     spoiler: 2
@@ -219,8 +219,8 @@ claims:
 
   - id: ch3-caught-slipping-unlock
     statement:
-      ru: "Caught Slipping начинается после Boobie Time и First Impressions, когда герои возвращаются в квартиру в Bayside, и кончается у ячейки, купленной Джейсоном в Big House Storage."
-      en: "Caught Slipping starts after Boobie Time and First Impressions when the pair returns to the Bayside apartment, and ends at the unit Jason bought at Big House Storage."
+      ru: "Caught Slipping начинается после Boobie Time и First Impressions, когда герои возвращаются в квартиру в Bayside. Заканчивается она у ячейки, которую Джейсон купил в Big House Storage."
+      en: "Caught Slipping starts after Boobie Time and First Impressions, when the pair returns to the Bayside apartment. It ends at the unit Jason bought at Big House Storage."
     status: verified
     confidence: medium
     spoiler: 2
@@ -235,8 +235,8 @@ claims:
 
   - id: ch3-caught-slipping-profile
     statement:
-      ru: "В Caught Slipping вора можно остановить выстрелом по ногам."
-      en: "In Caught Slipping you can stop a thief by shooting his legs."
+      ru: "В Caught Slipping вора не обязательно убивать: его можно остановить выстрелом по ногам."
+      en: "In Caught Slipping you don't have to kill the thief: you can stop him by shooting his legs."
     status: verified
     confidence: medium
     spoiler: 2
@@ -251,8 +251,8 @@ claims:
 
   - id: ch3-crosstown-traffic
     statement:
-      ru: "Crosstown Traffic даёт Рауль, начать её можно Люсией в баре в Stockyard или Джейсоном на лодочной станции в La Perle; миссия платит $3 000 и открывает Credit Check и Clonin' Keys, Makin' Gs."
-      en: "Raul gives Crosstown Traffic, which can be started as Lucia at the Stockyard bar or as Jason at the La Perle boatyard; it pays $3,000 and unlocks Credit Check and Clonin' Keys, Makin' Gs."
+      ru: "Crosstown Traffic даёт Рауль. Начать её можно за Люсию в баре в Stockyard или за Джейсона на лодочной станции в La Perle. Миссия платит $3 000 и открывает Credit Check и Clonin' Keys, Makin' Gs."
+      en: "Raul gives Crosstown Traffic. You can start it as Lucia at the Stockyard bar or as Jason at the La Perle boatyard. It pays $3,000 and unlocks Credit Check and Clonin' Keys, Makin' Gs."
     status: verified
     confidence: medium
     spoiler: 2
@@ -267,8 +267,8 @@ claims:
 
   - id: ch3-credit-check-structure
     statement:
-      ru: "Credit Check открывается после Crosstown Traffic: Рауль отправляет пару грабить три отделения Fleeca, первое в Washington Beach, и миссия платит $6 000."
-      en: "Credit Check opens after Crosstown Traffic: Raul sends the pair to rob three Fleeca branches, the first in Washington Beach, and the mission pays $6,000."
+      ru: "Credit Check открывается после Crosstown Traffic. Рауль отправляет пару грабить три отделения Fleeca, первое в Washington Beach. За миссию платят $6 000."
+      en: "Credit Check opens after Crosstown Traffic. Raul sends the pair to rob three Fleeca branches, the first in Washington Beach. The mission pays $6,000."
     status: verified
     confidence: medium
     spoiler: 2
@@ -285,8 +285,8 @@ claims:
 
   - id: ch3-credit-check-third-bank
     statement:
-      ru: "В третьем банке Credit Check охрана выходит из подсобки, поэтому сейф лучше бросить и уходить с тем, что собрано."
-      en: "In Credit Check's third bank guards come out of the back room, so it is better to skip the safe and leave with what you have."
+      ru: "В третьем банке Credit Check из подсобки выходит охрана. Сейф там лучше бросить и уходить с тем, что уже собрали."
+      en: "In the third bank of Credit Check guards come out of the back room. It's better to skip the safe there and leave with what you have."
     status: verified
     confidence: medium
     spoiler: 2
@@ -301,8 +301,8 @@ claims:
 
   - id: ch3-sinfrontera-security-expert
     statement:
-      ru: "Sinfrontera National Bank открывается после Credit Check звонком Рауля, Security Expert с вербовкой Николь начинается сразу после неё, и денег ни одна из двух миссий не даёт."
-      en: "Sinfrontera National Bank opens after Credit Check with Raul's call, Security Expert where Nicole is recruited starts right after it, and neither pays cash."
+      ru: "Sinfrontera National Bank открывается после Credit Check, когда позвонит Рауль. Сразу за ней начинается Security Expert, где вербуют Николь. Денег не дают ни за одну из двух миссий."
+      en: "Sinfrontera National Bank opens after Credit Check, when Raul calls. Security Expert, where Nicole is recruited, starts right after it. Neither mission pays cash."
     status: verified
     confidence: medium
     spoiler: 2
@@ -323,8 +323,8 @@ claims:
 
   - id: ch3-ride-or-die-unlock
     statement:
-      ru: "Ride or Die играется только за Джейсона, её даёт Dre'Quan после Credit Check и Top Billing."
-      en: "Ride or Die is Jason only; Dre'Quan gives it after Credit Check and Top Billing."
+      ru: "Ride or Die даёт Дре'Куан после Credit Check и Top Billing. Играть её можно только за Джейсона."
+      en: "Dre'Quan gives Ride or Die after Credit Check and Top Billing. You can play it only as Jason."
     status: verified
     confidence: medium
     spoiler: 2
@@ -339,8 +339,8 @@ claims:
 
   - id: ch3-cooties
     statement:
-      ru: "Cooties открывается звонком Dre'Quan через пару игровых дней после Ride or Die, съёмку клипа играет Люсия, а наградой выдаётся бита Bae-Luxe's Bat без денег."
-      en: "Cooties opens with Dre'Quan's call a couple of in-game days after Ride or Die, Lucia plays the video shoot, and the reward is Bae-Luxe's Bat with no cash."
+      ru: "Cooties открывается через пару игровых дней после Ride or Die, когда позвонит Дре'Куан. На съёмке клипа вы играете за Люсию. В награду дают биту Bae-Luxe's Bat, денег нет."
+      en: "Cooties opens a couple of in-game days after Ride or Die, when Dre'Quan calls. You play the video shoot as Lucia. The reward is Bae-Luxe's Bat, with no cash."
     status: verified
     confidence: medium
     spoiler: 2
@@ -357,8 +357,8 @@ claims:
 
   - id: ch3-company-property-unlock
     statement:
-      ru: "Company Property, первая подготовка к The Cartel Heist, открывается после Security Expert: Брайан ждёт в баре Skeeter's в Hamlet."
-      en: "Company Property, the first Cartel Heist prep, opens after Security Expert: Brian waits at Skeeter's bar in Hamlet."
+      ru: "Company Property открывается после Security Expert, это первая подготовка к The Cartel Heist. Брайан ждёт в баре Skeeter's в Hamlet."
+      en: "Company Property opens after Security Expert and is the first prep for The Cartel Heist. Brian waits at Skeeter's bar in Hamlet."
     status: verified
     confidence: medium
     spoiler: 2
@@ -373,8 +373,8 @@ claims:
 
   - id: ch3-company-property-professional
     statement:
-      ru: "Если в Company Property довезти все ящики, профиль получает бонус Professional."
-      en: "Keeping every crate in Company Property earns a Professional bonus."
+      ru: "Довезите в Company Property все ящики, и профиль получит бонус Professional."
+      en: "Deliver every crate in Company Property and your profile gets a Professional bonus."
     status: verified
     confidence: medium
     spoiler: 2
@@ -389,8 +389,8 @@ claims:
 
   - id: ch3-charges-by-crates
     statement:
-      ru: "Число зарядов в Hidden Charges равно числу ящиков, сохранённых в Company Property: без потерь 3, минус ящик 2, минус два 1; вернуть заряды можно только загрузкой сохранения до Company Property."
-      en: "The charges in Hidden Charges follow the crates saved in Company Property: none lost gives 3, one lost gives 2, two lost give 1; lost charges come back only by loading a save from before Company Property."
+      ru: "Чем больше ящиков вы сохраните в Company Property, тем больше зарядов будет в Hidden Charges. Сохранили все ящики: будет 3 заряда. Потеряли один: 2, потеряли два: 1. Вернуть заряды можно, только если загрузить сохранение до Company Property."
+      en: "The more crates you save in Company Property, the more charges you get in Hidden Charges. Lose none and you get 3, lose one: 2, lose two: 1. To get charges back, you have to load a save from before Company Property."
     status: verified
     confidence: medium
     spoiler: 2
@@ -405,8 +405,8 @@ claims:
 
   - id: ch3-hidden-charges-unlock
     statement:
-      ru: "Hidden Charges открывается после Company Property и Cooties, её даёт Карим в комнате планирования в Stockyard; если позвать напарника на помощь, он несёт свою сумку с зарядами, и отношения растут."
-      en: "Hidden Charges opens after Company Property and Cooties; Karim gives it in the Stockyard planning room; asking the partner for help makes them carry their own charge bag and raises the relationship."
+      ru: "Hidden Charges открывается после Company Property и Cooties, её даёт Карим в комнате планирования в Stockyard. Позовите напарника на помощь: он понесёт свою сумку с зарядами, и отношения вырастут."
+      en: "Hidden Charges opens after Company Property and Cooties, and Karim gives it in the Stockyard planning room. Ask your partner for help: they carry their own charge bag, and the relationship goes up."
     status: verified
     confidence: medium
     spoiler: 2
@@ -421,8 +421,8 @@ claims:
 
   - id: ch3-hidden-charges-trespass
     statement:
-      ru: "На стройке у западной вышки в Hidden Charges рабочие за секунды сообщают о проникновении, и появляется розыск."
-      en: "At the West tower construction site in Hidden Charges, workers report trespassing within seconds and you get a wanted level."
+      ru: "В Hidden Charges рабочие на стройке у западной вышки за секунды сообщают о проникновении, и вы получаете розыск."
+      en: "In Hidden Charges workers at the West tower construction site report you for trespassing within seconds, and you get a wanted level."
     status: verified
     confidence: medium
     spoiler: 2
@@ -437,8 +437,8 @@ claims:
 
   - id: ch3-monty-choice
     statement:
-      ru: "В конце The Missing Link Монти можно опустить на землю или бросить аллигатору, миссия кончается в обоих случаях, а убийство Монти лишает бонуса Professional."
-      en: "At the end of The Missing Link Monty can be set down or dropped to the alligator; both complete the mission, and killing him forfeits the Professional bonus."
+      ru: "В конце The Missing Link Монти можно опустить на землю или бросить аллигатору. Миссия закончится в обоих случаях, но за убийство Монти вы лишитесь бонуса Professional."
+      en: "At the end of The Missing Link you can set Monty down or drop him to the alligator. The mission is complete either way, but killing him costs you the Professional bonus."
     status: disputed
     confidence: low
     spoiler: 2
@@ -450,8 +450,8 @@ claims:
         note: "Оба исхода, убийство без Professional"
     variants:
       - statement:
-          ru: "Убийство Монти до конца допроса лишает кодов хранилища, после допроса штрафа нет, при пощаде его застреливает Андреа, а Professional даётся за законченный допрос при любом исходе."
-          en: "Killing Monty before the questioning ends loses the vault codes, afterwards there is no penalty, sparing him makes Andrea shoot him, and Professional is given for finished questioning either way."
+          ru: "Если убить Монти до конца допроса, вы не получите коды хранилища, а после допроса штрафа нет. Если пощадить, его застрелит Андреа. Professional дают за законченный допрос при любом исходе."
+          en: "If you kill Monty before the questioning ends, you lose the vault codes; after it there is no penalty. If you spare him, Andrea shoots him. You get Professional for finishing the questioning either way."
         sources:
           - source: dexerto-fr-monty
             note: "Коды хранилища, Андреа стреляет"

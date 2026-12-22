@@ -75,8 +75,8 @@ sections:
 claims:
   - id: safehouses-five-no-buying
     statement:
-      ru: "Убежищ пять, по одному на главу, и купить дом нельзя: из недвижимости продаются только гаражи."
-      en: "There are five safehouses, one per chapter, and no home can be bought: garages are the only property for sale."
+      ru: "Дом купить нельзя: из недвижимости продаются только гаражи. Убежищ в игре пять, по одному на главу."
+      en: "You can't buy a home: garages are the only property for sale. There are five safehouses, one per chapter."
     status: verified
     confidence: medium
     spoiler: 2
@@ -93,8 +93,8 @@ claims:
 
   - id: safehouse-old-closed
     statement:
-      ru: "После переезда прежнее убежище недоступно, оставить его нельзя."
-      en: "Once you move, the previous safehouse is closed and cannot be kept."
+      ru: "После переезда в прежнее убежище уже не попасть, и оставить его за собой нельзя."
+      en: "Once you move, the previous safehouse is closed and you can't keep it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -109,8 +109,8 @@ claims:
 
   - id: safehouse-jason-house
     statement:
-      ru: "Дом Джейсона в Leonida Keys отдаёт ему Брайан, и он служит убежищем всю главу 1."
-      en: "Jason's house in the Leonida Keys is given to him by Brian and serves as the safehouse through Chapter 1."
+      ru: "Дом в Leonida Keys достаётся Джейсону от Брайана и служит вам убежищем всю главу 1."
+      en: "Jason gets his house in the Leonida Keys from Brian, and it is your safehouse all through Chapter 1."
     status: verified
     confidence: medium
     spoiler: 2
@@ -128,7 +128,7 @@ claims:
   - id: safehouse-jason-house-features
     statement:
       ru: "В доме Джейсона есть кровать, шкаф, холодильник, тренажёры на веранде, баскетбольное кольцо и причал для рыбалки."
-      en: "Jason's house has a bed, a wardrobe, a fridge, a deck gym, a basketball hoop and a dock for fishing."
+      en: "Jason's house has a bed, a wardrobe, a fridge, gym equipment on the deck, a basketball hoop and a dock for fishing."
     status: verified
     confidence: medium
     spoiler: 2
@@ -145,8 +145,8 @@ claims:
 
   - id: stash-floorboard
     statement:
-      ru: "Тайник под половицей у кровати Джейсона: по треугольнику туда кладут и оттуда берут наличные."
-      en: "The floorboard stash by Jason's bed takes and gives back cash with Triangle."
+      ru: "У кровати Джейсона под половицей есть тайник. Нажмите треугольник, чтобы положить туда наличные или забрать их."
+      en: "There is a stash under the floorboard by Jason's bed. Press Triangle to put cash in or take it out."
     status: verified
     confidence: medium
     spoiler: 2
@@ -161,8 +161,8 @@ claims:
 
   - id: stash-cap-20000
     statement:
-      ru: "Лимит $20 000 относится к наличным при себе, лимит тайника под половицей источники не называют."
-      en: "The $20,000 cap applies to cash on your person; sources give no cap for the floorboard stash."
+      ru: "Лимит $20 000 касается наличных при себе. Есть ли лимит у тайника под половицей, источники не пишут."
+      en: "The $20,000 cap applies to the cash you carry. Sources don't say whether the floorboard stash has a cap."
     status: verified
     confidence: low
     spoiler: 2
@@ -179,8 +179,8 @@ claims:
 
   - id: house-repairs-count
     statement:
-      ru: "Ремонтов у дома Джейсона четыре; на карте задач пять, так как стена и её покраска в один из трёх цветов идут отдельными строками, но делаются вместе."
-      en: "Jason's house has four repairs; the map shows five tasks because the wall and its paint job (one of three colours) are listed separately but done together."
+      ru: "У дома Джейсона четыре ремонта, хотя на карте отмечено пять задач. Стена и её покраска в один из трёх цветов идут отдельными строками, но делаются вместе."
+      en: "Jason's house has four repairs, though the map shows five tasks. The wall and its paint job (one of three colours) are listed separately but done together."
     status: verified
     confidence: medium
     spoiler: 2
@@ -199,8 +199,8 @@ claims:
 
   - id: safehouse-starlet-motel
     statement:
-      ru: "Убежище главы 2 это номер в мотеле Starlet в Port Gellhorn, его покидают навсегда в миссии Checking Out."
-      en: "The Chapter 2 safehouse is a room at the Starlet Motel in Port Gellhorn, left for good in the mission Checking Out."
+      ru: "Убежищем в главе 2 служит номер в мотеле Starlet в Port Gellhorn. В миссии Checking Out вы покинете его навсегда."
+      en: "Your Chapter 2 safehouse is a room at the Starlet Motel in Port Gellhorn. You leave it for good in the mission Checking Out."
     status: verified
     confidence: medium
     spoiler: 2
@@ -218,8 +218,8 @@ claims:
 
   - id: bayside-leave-ocean-beach
     statement:
-      ru: "Квартиру в Bayside покидают в первой миссии главы 4 Ocean Beach: она начинается, когда после The Cartel Heist возвращаешься в квартиру."
-      en: "The Bayside apartment is left in Ocean Beach, the first Chapter 4 mission, which starts when you return to the flat after The Cartel Heist."
+      ru: "Из квартиры в Bayside вы уезжаете в первой миссии главы 4, Ocean Beach. Она начнётся, когда вы вернётесь в квартиру после The Cartel Heist."
+      en: "You leave the Bayside apartment in Ocean Beach, the first Chapter 4 mission. It starts when you return to the apartment after The Cartel Heist."
     status: verified
     confidence: medium
     spoiler: 2
@@ -235,8 +235,8 @@ claims:
 
   - id: safehouse-console
     statement:
-      ru: "Приставку в доме Джейсона (в игре её зовут и JoySystem, и JoyStation) Кэл подключает в миссии Feng Shui главы 1. На ней три игры: Tenebrae Lux, Street Trash III и Time Jackers: Rewind. По ходу сюжета доступ к ней на время пропадает."
-      en: "Cal sets up the console at Jason's house (called both JoySystem and JoyStation in game) in the Chapter 1 mission Feng Shui. It has three games: Tenebrae Lux, Street Trash III and Time Jackers: Rewind. Access is lost for parts of the story."
+      ru: "Приставку в доме Джейсона подключает Кэл в миссии Feng Shui (глава 1). В игре её зовут и JoySystem, и JoyStation. На ней три игры: Tenebrae Lux, Street Trash III и Time Jackers: Rewind. По ходу сюжета доступ к ней на время пропадает."
+      en: "Cal sets up the console at Jason's house in the mission Feng Shui (Chapter 1). The game calls it both JoySystem and JoyStation. It has three games: Tenebrae Lux, Street Trash III and Time Jackers: Rewind. You lose access to it for parts of the story."
     status: verified
     confidence: low
     spoiler: 2
@@ -255,8 +255,8 @@ claims:
 
   - id: y-hotel-room-701
     statement:
-      ru: "Номер 701 на седьмом этаже Y Hotel становится домом в первой миссии главы 4, Ocean Beach."
-      en: "Room 701 on the seventh floor of the Y Hotel becomes home in Ocean Beach, the first Chapter 4 mission."
+      ru: "В первой миссии главы 4, Ocean Beach, вашим домом становится номер 701 на седьмом этаже Y Hotel."
+      en: "In Ocean Beach, the first Chapter 4 mission, Room 701 on the seventh floor of the Y Hotel becomes your home."
     status: verified
     confidence: medium
     spoiler: 2
@@ -274,11 +274,12 @@ claims:
 
   - id: y-hotel-features
     statement:
-      ru: "В номере 701 гардероб с новыми нарядами главы 4, две спальни, балкон и полка с коллекционными картами."
-      en: "Room 701 has a wardrobe with new Chapter 4 outfits, two bedrooms, a balcony and a shelf with your collectible cards."
+      ru: "В Y Hotel, в номере 701, есть гардероб с новыми нарядами главы 4, две спальни, балкон и полка с вашими коллекционными картами."
+      en: "Room 701 at the Y Hotel has a wardrobe with new Chapter 4 outfits, two bedrooms, a balcony and a shelf with your collectible cards."
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -292,8 +293,8 @@ claims:
 
   - id: y-hotel-call-car
     statement:
-      ru: "В Y Hotel машину подают по телефону из номера или через служащего у входа."
-      en: "At the Y Hotel your car is brought round by the room phone or by the staff at the entrance."
+      ru: "В Y Hotel вам подадут машину: позвоните с телефона в номере или обратитесь к служащему у входа."
+      en: "At the Y Hotel you can have your car brought round: use the phone in the room or ask the staff at the entrance."
     status: verified
     confidence: medium
     spoiler: 2
@@ -322,8 +323,8 @@ claims:
 
   - id: y-hotel-fridge-paid
     statement:
-      ru: "Еда и напитки из холодильника в Y Hotel платные."
-      en: "Food and drink from the Y Hotel fridge cost money."
+      ru: "В Y Hotel за еду и напитки из холодильника придётся платить."
+      en: "At the Y Hotel you pay for food and drink from the fridge."
     status: verified
     confidence: medium
     spoiler: 2
@@ -338,8 +339,8 @@ claims:
 
   - id: y-hotel-gym
     statement:
-      ru: "Абонемент в зал Y Hotel стоит $1 200, а номер 701 (убежище главы 4) даёт бесплатный доступ."
-      en: "The Y Hotel gym membership costs $1,200; Room 701 (the Chapter 4 safehouse) includes free access."
+      ru: "Абонемент в зал Y Hotel стоит $1 200, но с номером 701 (убежище главы 4) вход бесплатный."
+      en: "The Y Hotel gym membership costs $1,200, but with Room 701 (the Chapter 4 safehouse) you get in for free."
     status: verified
     confidence: low
     spoiler: 2
@@ -362,8 +363,8 @@ claims:
 
   - id: penthouse-place
     statement:
-      ru: "Пентхаус Джорджо стоит в Pegassi Residences в Tequesta Retreat и служит домом в главе 5."
-      en: "Giorgio's penthouse is in Pegassi Residences in Tequesta Retreat and is home in Chapter 5."
+      ru: "Пентхаус Джорджо находится в Pegassi Residences в Tequesta Retreat. В главе 5 он служит вам домом."
+      en: "Giorgio's penthouse is in Pegassi Residences in Tequesta Retreat. It is your home in Chapter 5."
     status: verified
     confidence: medium
     spoiler: 2
@@ -381,11 +382,12 @@ claims:
 
   - id: penthouse-features
     statement:
-      ru: "В пентхаусе есть спортзал, бассейн, гардероб, оружейный шкаф, гараж с суперкарами Джорджо и вертолётная площадка."
-      en: "The penthouse has a gym, a pool, a wardrobe, a gun locker, a garage with Giorgio's supercars and a helipad."
+      ru: "В пентхаусе Джорджо есть спортзал, бассейн, гардероб, оружейный шкаф, гараж с его суперкарами и вертолётная площадка."
+      en: "Giorgio's penthouse has a gym, a pool, a wardrobe, a gun locker, a garage with his supercars and a helipad."
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 5
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -397,8 +399,8 @@ claims:
 
   - id: penthouse-skygarage-register
     statement:
-      ru: "Машины Джорджо из гаража пентхауса можно регистрировать на себя."
-      en: "Giorgio's cars in the penthouse garage can be registered to you."
+      ru: "Машины Джорджо из гаража пентхауса можно зарегистрировать на себя."
+      en: "You can register Giorgio's cars from the penthouse garage as your own."
     status: verified
     confidence: low
     spoiler: 2
@@ -413,8 +415,8 @@ claims:
 
   - id: penthouse-after-story
     statement:
-      ru: "После титров игра возвращает к моменту перед финалом, поэтому пентхаус Джорджо снова цел и остаётся убежищем."
-      en: "After the credits the game takes you back to just before the finale, so Giorgio's penthouse is intact again and stays your safehouse."
+      ru: "После титров игра вернёт вас к моменту перед самым финалом. Поэтому пентхаус Джорджо снова цел и остаётся вашим убежищем."
+      en: "After the credits the game takes you back to just before the finale. So Giorgio's penthouse is intact again and stays your safehouse."
     status: verified
     confidence: low
     spoiler: 2
@@ -434,8 +436,8 @@ claims:
 
   - id: wardrobe-outfits-trunk
     statement:
-      ru: "В гардеробе 10 мест под свои наряды, и до пяти нарядов можно положить в багажник личной машины."
-      en: "The wardrobe keeps 10 custom outfits, and up to five outfits can go in your personal vehicle's trunk."
+      ru: "В гардеробе можно хранить 10 своих нарядов, а в багажнике личной машины до пяти."
+      en: "You can keep 10 custom outfits in the wardrobe and up to five in your personal car's trunk."
     status: verified
     confidence: medium
     spoiler: 2
@@ -452,8 +454,8 @@ claims:
 
   - id: safehouse-sleep
     statement:
-      ru: "Сон в кровати убежища переносит время вперёд, к выбранной части суток."
-      en: "Sleeping in a safehouse bed skips time ahead to a chosen part of the day."
+      ru: "Чтобы перемотать время, поспите в кровати убежища: вы сами выбираете, в какую часть суток проснуться."
+      en: "To skip time, sleep in a safehouse bed: you choose which part of the day to wake up in."
     status: verified
     confidence: medium
     spoiler: 2
@@ -473,7 +475,7 @@ claims:
   - id: safehouse-shower
     statement:
       ru: "Душ в убежище даёт прибавку к Focus."
-      en: "A safehouse shower gives a Focus boost."
+      en: "Take a shower at a safehouse to get a Focus boost."
     status: disputed
     confidence: low
     spoiler: 2
@@ -491,16 +493,16 @@ claims:
         note: "Небольшая прибавка Focus"
     variants:
       - statement:
-          ru: "Душ даёт прибавку к выносливости."
-          en: "The shower gives a stamina boost."
+          ru: "Душ в убежище даёт прибавку к выносливости."
+          en: "A shower at a safehouse gives you a stamina boost."
         sources:
           - source: gamesradar-ch1-house
             note: "Выносливость"
 
   - id: rydeme-home
     statement:
-      ru: "В RydeMe можно выбрать текущее убежище точкой поездки, а пропуск дороги стоит $100."
-      en: "RydeMe lets you pick your current safehouse as the destination, and skipping the journey costs $100."
+      ru: "На RydeMe можно доехать до текущего убежища: выберите его точкой поездки. Пропустить дорогу стоит $100."
+      en: "You can take RydeMe to your current safehouse: just pick it as the destination. Skipping the journey costs $100."
     status: verified
     confidence: medium
     spoiler: 2
@@ -515,8 +517,8 @@ claims:
 
   - id: garages-unlock-gradually
     statement:
-      ru: "Не все восемь гаражей продаются сразу: часть появляется в приложении по ходу сюжета."
-      en: "Not all eight garages are on sale at once: some appear in the app as the story goes on."
+      ru: "Купить сразу все восемь гаражей не выйдет: часть появляется в приложении по ходу сюжета."
+      en: "You can't buy all eight garages at once: some appear in the app as the story goes on."
     status: disputed
     confidence: low
     spoiler: 2
@@ -567,8 +569,8 @@ claims:
 
   - id: garage-gold-price
     statement:
-      ru: "С BuckMe Gold приложение показывает цены гаражей на 20% ниже, например Bonita Court за $34 000 вместо $42 500: отсюда второй список цен в гайдах."
-      en: "With BuckMe Gold the app shows garage prices 20% lower, Bonita Court at $34,000 instead of $42,500, which explains the second price list in guides."
+      ru: "С BuckMe Gold приложение показывает цены гаражей на 20% ниже: например, Bonita Court стоит $34 000 вместо $42 500. Поэтому в гайдах есть и второй список цен."
+      en: "With BuckMe Gold the app shows garage prices 20% lower: Bonita Court, for example, is $34,000 instead of $42,500. That is why guides also have a second price list."
     status: verified
     confidence: medium
     spoiler: 2
@@ -630,8 +632,8 @@ claims:
 
   - id: garage-little-boxes
     statement:
-      ru: "Бронзовый трофей Little Boxes дают за покупку всех восьми гаражей из приложения, бесплатные не считаются."
-      en: "The bronze trophy Little Boxes is for buying all eight app garages; free garages do not count."
+      ru: "Чтобы получить бронзовый трофей Little Boxes, купите все восемь гаражей из приложения. Бесплатные гаражи не считаются."
+      en: "To get the bronze trophy Little Boxes, buy all eight garages from the app. Free garages don't count."
     status: verified
     confidence: medium
     spoiler: 2
@@ -648,8 +650,8 @@ claims:
 
   - id: garage-thompson-court
     statement:
-      ru: "Thompson Court в Ocean Beach на два места дают бесплатно после миссии главы 4 Company Cars."
-      en: "Thompson Court in Ocean Beach, two spaces, comes free after the Chapter 4 mission Company Cars."
+      ru: "После миссии Company Cars (глава 4) вам бесплатно достанется гараж Thompson Court в Ocean Beach на два места."
+      en: "After the mission Company Cars (Chapter 4) you get Thompson Court in Ocean Beach for free, a garage with two spaces."
     status: verified
     confidence: low
     spoiler: 2
@@ -667,8 +669,8 @@ claims:
 
   - id: garage-ch5-pair
     statement:
-      ru: "После Operation Savage Glory бесплатно открываются NE 15th Street в Stockyard на два места и гараж Pegassi Residences на три, самый большой в игре."
-      en: "Operation Savage Glory gives NE 15th Street in Stockyard, two spaces, and the Pegassi Residences garage, three spaces, the largest in the game."
+      ru: "После Operation Savage Glory вам бесплатно открываются два гаража: NE 15th Street в Stockyard на два места и гараж Pegassi Residences на три. Гараж Pegassi Residences самый большой в игре."
+      en: "Operation Savage Glory unlocks two free garages: NE 15th Street in Stockyard with two spaces and the Pegassi Residences garage with three. The Pegassi Residences one is the largest in the game."
     status: verified
     confidence: medium
     spoiler: 2
@@ -686,8 +688,8 @@ claims:
 
   - id: garage-southside-storage
     statement:
-      ru: "Гараж с Cheetah от 1010 называется Southside Storage, открывается кодом 1010 и вмещает одну машину."
-      en: "The 1010 Cheetah's garage is Southside Storage, opened with code 1010, with one space."
+      ru: "Гараж с Cheetah от 1010 называется Southside Storage. Он открывается кодом 1010 и вмещает одну машину."
+      en: "The garage with the 1010 Cheetah is called Southside Storage. It opens with code 1010 and fits one car."
     status: verified
     confidence: medium
     spoiler: 2
@@ -702,8 +704,8 @@ claims:
 
   - id: garage-diablo-roofing
     statement:
-      ru: "Гараж Diablo Roofing на одно место дают за все 112 рисунков Ahol."
-      en: "The one-space Diablo Roofing garage is the reward for all 112 Ahol street art pieces."
+      ru: "За все 112 рисунков Ahol дают гараж Diablo Roofing на одно место."
+      en: "For all 112 Ahol street art pieces you get the Diablo Roofing garage with one space."
     status: verified
     confidence: low
     spoiler: 2
@@ -720,8 +722,8 @@ claims:
 
   - id: garage-caledonia
     statement:
-      ru: "Гараж GTA+ называется Caledonia Boulevard Garage: Crosstown, одно место, с главы 3 при активной подписке."
-      en: "The GTA+ garage is Caledonia Boulevard Garage: Crosstown, one space, from Chapter 3 with an active subscription."
+      ru: "С GTA+ вы получаете гараж Caledonia Boulevard Garage: Crosstown на одно место. Он открывается с главы 3, и подписка должна быть активна."
+      en: "GTA+ gives you the Caledonia Boulevard Garage: Crosstown with one space. It is available from Chapter 3 with an active subscription."
     status: verified
     confidence: medium
     spoiler: 2
@@ -737,8 +739,8 @@ claims:
 
   - id: garage-shore-court-pack
     statement:
-      ru: "Shore Court в Ocean Beach с '55 Vapid Stanier входит в набор Vintage Vice City Pack: он был бонусом предзаказа, а теперь продаётся за $4.99."
-      en: "Shore Court in Ocean Beach with the '55 Vapid Stanier is part of the Vintage Vice City Pack, a pre-order bonus now sold for $4.99."
+      ru: "Гараж Shore Court в Ocean Beach и '55 Vapid Stanier входят в набор Vintage Vice City Pack. Раньше его давали за предзаказ, теперь он продаётся за $4.99."
+      en: "The Shore Court garage in Ocean Beach and the '55 Vapid Stanier are part of the Vintage Vice City Pack. It was a pre-order bonus and is now sold for $4.99."
     status: verified
     confidence: low
     spoiler: 2
@@ -759,8 +761,8 @@ claims:
 
   - id: garage-bonus-lockers
     statement:
-      ru: "В бонусных гаражах Paradise, Shore Court и Caledonia Boulevard есть шкаф для оружия и место для сбыта краденого."
-      en: "The bonus garages Paradise, Shore Court and Caledonia Boulevard have a weapon locker and a place to fence stolen goods."
+      ru: "В бонусных гаражах Paradise, Shore Court и Caledonia Boulevard есть шкаф для оружия, и там же можно сбыть краденое."
+      en: "The bonus garages Paradise, Shore Court and Caledonia Boulevard have a weapon locker, and you can fence stolen goods there too."
     status: verified
     confidence: medium
     spoiler: 2
@@ -777,8 +779,8 @@ claims:
 
   - id: scooter-bros-delivery
     statement:
-      ru: "Приложение Scooter Bros привозит любую свою машину за плату, а текущую отгоняет на хранение."
-      en: "The Scooter Bros app delivers any car you own for a fee and takes the current one back to storage."
+      ru: "За плату приложение Scooter Bros привезёт любую вашу машину, а текущую отгонит на хранение."
+      en: "For a fee the Scooter Bros app delivers any car you own and takes your current one back to storage."
     status: verified
     confidence: medium
     spoiler: 2
@@ -795,8 +797,8 @@ claims:
 
   - id: scooter-bros-premium
     statement:
-      ru: "Scooter Bros Premium даёт три бесплатные доставки и одну бесплатную доставку со штрафстоянки в день."
-      en: "Scooter Bros Premium gives three free deliveries and one free impound retrieval a day."
+      ru: "Scooter Bros Premium каждый день даёт три бесплатные доставки и один бесплатный возврат машины со штрафстоянки."
+      en: "Scooter Bros Premium gives you three free deliveries and one free impound retrieval a day."
     status: disputed
     confidence: low
     spoiler: 2
@@ -810,16 +812,16 @@ claims:
         note: "Три доставки и одна со штрафстоянки"
     variants:
       - statement:
-          ru: "Возврат со штрафстоянки Premium не покрывает, за него берут доплату."
-          en: "Premium does not cover impound retrieval, it costs extra."
+          ru: "Premium не покрывает возврат со штрафстоянки: за него придётся доплатить."
+          en: "Premium doesn't cover impound retrieval: you pay extra for it."
         sources:
           - source: gamerant-spend-money
             note: "Три кредита в день (пять с GTA+) на доставки и ремонт, возврат со штрафстоянки за отдельную плату"
 
   - id: registered-car-recover
     statement:
-      ru: "Разбитую или потерянную зарегистрированную машину можно вернуть за плату, незарегистрированная пропадает насовсем."
-      en: "A wrecked or lost registered car can be recovered for a fee; an unregistered one is gone for good."
+      ru: "Если вы разбили или потеряли зарегистрированную машину, её можно вернуть за плату. Незарегистрированная пропадёт насовсем."
+      en: "If you wreck or lose a registered car, you can get it back for a fee. An unregistered one is gone for good."
     status: verified
     confidence: medium
     spoiler: 2
@@ -836,8 +838,8 @@ claims:
 
   - id: impound-how
     statement:
-      ru: "Машину эвакуируют, если погибнуть или попасться в ней либо бросить её в погоне; на карте её видно, а вернуть можно взломом штрафстоянки с розыском или через Scooter Bros."
-      en: "A car is impounded if you die or get busted in it or ditch it in a chase; it shows on the map and comes back by breaking into the lot, with a wanted level, or through Scooter Bros."
+      ru: "Вашу машину увезут на штрафстоянку, если вы погибнете или попадётесь полиции в ней либо бросите её в погоне. На карте её будет видно. Вернуть её можно через Scooter Bros или взломав стоянку, но за взлом вы получите розыск."
+      en: "Your car ends up in the impound lot if you die or get busted in it, or ditch it in a chase. It shows on the map. You can get it back through Scooter Bros or by breaking into the lot, but the break-in gives you a wanted level."
     status: verified
     confidence: medium
     spoiler: 2
@@ -879,8 +881,8 @@ claims:
 
   - id: unregistered-parked-stays
     statement:
-      ru: "Угнанная машина, оставленная в гараже, не пропадает, но своей от этого не становится."
-      en: "A stolen car left in a garage stays there but does not become yours."
+      ru: "Угнанная машина в гараже не пропадёт, но вашей от этого не станет."
+      en: "A stolen car you leave in a garage stays there, but that doesn't make it yours."
     status: verified
     confidence: medium
     spoiler: 2
@@ -897,8 +899,8 @@ claims:
 
   - id: gtaplus-sale-bonus
     statement:
-      ru: "С GTA+ продажа своих машин приносит на 10% больше."
-      en: "With GTA+ selling owned cars pays 10% more."
+      ru: "С GTA+ за продажу своих машин дают на 10% больше."
+      en: "With GTA+ you get 10% more for selling your own cars."
     status: verified
     confidence: low
     spoiler: 2

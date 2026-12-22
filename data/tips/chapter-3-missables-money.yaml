@@ -2,30 +2,30 @@
   topic: chapter-3-missables-money
   priority: 1
   advice:
-    ru: "До The Cartel Heist заберите ноутбук Ванессы и журналы в квартире Бубы, выиграйте гонку у Яго и закончите линию Галифакса: после ограбления это пропадёт."
-    en: "Before The Cartel Heist, take Vanessa's laptop and the magazines from Boobie's flat, win the race against Yago and finish Halifax's line: they vanish after the heist."
+    ru: "До The Cartel Heist заберите ноутбук Ванессы и журналы из квартиры Буби, выиграйте гонку у Яго и закончите линию Галифакса: сразу после ограбления всё это может пропасть."
+    en: "Before The Cartel Heist, take Vanessa's laptop and the magazines from Boobie's flat, win the race against Yago and finish Halifax's line: all of it can be gone right after the heist."
   based_on: [ch3-heist-closes-missables, ch3-bayside-items-lost, ch3-race-against-yago, ch3-halifax-finish-in-chapter]
 
 - id: tip-ch3-mission-loot
   topic: chapter-3-missables-money
   priority: 2
   advice:
-    ru: "В миссиях The Missing Link, Safe Word и Bricked Up смотрите по сторонам: пистолет Монти, Kalinga .50 и сумка с $3 500 берутся только во время миссии."
-    en: "Look around in The Missing Link, Safe Word and Bricked Up: Monty's pistol, the Kalinga .50 and the $3,500 bag can only be taken during the mission."
+    ru: "В миссиях The Missing Link, Safe Word и Bricked Up осматривайтесь: пистолет Монти, Kalinga .50 и сумку с $3 500 можно взять только во время миссии."
+    en: "Look around in The Missing Link, Safe Word and Bricked Up: you can only take Monty's pistol, the Kalinga .50 and the $3,500 bag during the mission."
   based_on: [ch3-monty-pistol, ch3-safe-word-kalinga, ch3-bricked-up-bag]
 
 - id: tip-ch3-save-before-port-gellhorn
   topic: chapter-3-missables-money
   priority: 1
   advice:
-    ru: "Перед финальной встречей дела Missing Persons в Port Gellhorn сделайте ручное сохранение в отдельный слот: баг может оставить Джейсона недоступным."
-    en: "Make a manual save in a separate slot before the final Missing Persons meeting in Port Gellhorn: a bug can lock Jason out."
+    ru: "Перед последней встречей дела Missing Persons в Port Gellhorn сохранитесь вручную в отдельный слот: из-за бага Джейсон может стать недоступен."
+    en: "Before the final Missing Persons meeting in Port Gellhorn, save manually to a separate slot: a bug can lock Jason out."
   based_on: [ch3-missing-persons-bug]
 
 - id: tip-ch3-heist-prep
   topic: chapter-3-missables-money
   priority: 2
   advice:
-    ru: "В Company Property берегите груз, а в Hidden Charges ставьте заряды на все три вышки: от этого зависят заряды и время на ограблении."
-    en: "Protect the cargo in Company Property and charge all three towers in Hidden Charges: they set your charges and time in the heist."
+    ru: "В Company Property берегите груз, а в Hidden Charges ставьте на вышки все заряды, которые у вас есть: от этого зависит, сколько зарядов и времени будет на ограблении."
+    en: "Protect the cargo in Company Property, and in Hidden Charges place every charge you have on the towers: this decides how many charges and how much time you get in the heist."
   based_on: [ch3-heist-prep]

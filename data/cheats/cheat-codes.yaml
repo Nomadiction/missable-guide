@@ -17,7 +17,7 @@
   claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
   input: [up, left, right, up, up, left, right, up, left, right]
   name: "Drunk"
-  effect: {ru: "Герой и партнёр сразу пьянеют.", en: "You and your partner get drunk at once."}
+  effect: {ru: "Герой и напарник сразу пьянеют.", en: "You and your partner get drunk at once."}
   unlock_condition: {ru: "Потратить $2 500 на алкоголь.", en: "Spend $2,500 on alcohol."}
   disables_trophies: true
   disables_saves: true
@@ -502,7 +502,7 @@
   input: [down, down, up, right, right, up, left, left, up, up]
   name: "Golden Hour"
   effect: {ru: "Золотистый фильтр и широкий кадр.", en: "A golden tint and a widescreen frame."}
-  unlock_condition: {ru: "Провести 4 часа, держась за руки с партнёром.", en: "Spend 4 hours holding hands with your partner."}
+  unlock_condition: {ru: "Провести 4 часа, держась за руки с напарником.", en: "Spend 4 hours holding hands with your partner."}
   disables_trophies: true
   disables_saves: true
 
@@ -524,7 +524,7 @@
   input: [down, down, up, right, right, up, left, left, up, down]
   name: "Pinhole"
   effect: {ru: "Фильтр камеры-обскуры.", en: "A pinhole camera filter."}
-  unlock_condition: {ru: "Зачистить с партнёром 25 точек банд.", en: "Clear 25 gang operations with your partner."}
+  unlock_condition: {ru: "Зачистить с напарником 25 точек банд.", en: "Clear 25 gang operations with your partner."}
   disables_trophies: true
   disables_saves: true
 
@@ -568,7 +568,7 @@
   input: [down, down, up, right, right, up, left, left, right, down]
   name: "Videotape"
   effect: {ru: "Картинка старой видеокассеты.", en: "An old videotape look."}
-  unlock_condition: {ru: "50 занятий с партнёром.", en: "Complete 50 activities with your partner."}
+  unlock_condition: {ru: "50 занятий с напарником.", en: "Complete 50 activities with your partner."}
   disables_trophies: true
   disables_saves: true
 
@@ -601,7 +601,7 @@
   input: [down, down, up, right, right, up, left, left, down, right]
   name: "Dollhouse"
   effect: {ru: "Яркие цвета и узкий кадр.", en: "Vivid colours and a narrow frame."}
-  unlock_condition: {ru: "Провести 8 часов с партнёром.", en: "Spend 8 hours with your partner."}
+  unlock_condition: {ru: "Провести 8 часов с напарником.", en: "Spend 8 hours with your partner."}
   disables_trophies: true
   disables_saves: true
 
@@ -645,7 +645,7 @@
   input: [down, down, up, right, right, up, left, left, left, right]
   name: "Faded Glory"
   effect: {ru: "Цветной кинескопный телевизор.", en: "An old colour CRT look."}
-  unlock_condition: {ru: "Ограбить с партнёром 50 магазинов.", en: "Rob 50 stores with your partner."}
+  unlock_condition: {ru: "Ограбить с напарником 50 магазинов.", en: "Rob 50 stores with your partner."}
   disables_trophies: true
   disables_saves: true
 

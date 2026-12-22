@@ -83,8 +83,8 @@ claims:
 
   - id: phone-no-browser
     statement:
-      ru: "Браузера и набора номера в телефоне нет: звонят только по контактам."
-      en: "The phone has no web browser and no dial pad: calls go only through contacts."
+      ru: "В телефоне нет ни браузера, ни набора номера: звонить можно только контактам."
+      en: "The phone has no web browser and no dial pad: you can only call your contacts."
     status: verified
     confidence: medium
     spoiler: 1
@@ -99,8 +99,8 @@ claims:
 
   - id: phone-reminders
     statement:
-      ru: "Пропущенные сообщения, звонки, новости и посты собираются в разделе Reminders."
-      en: "Missed messages, calls, news and posts gather under Reminders."
+      ru: "Пропущенные сообщения, звонки, новости и посты ищите в телефоне в разделе Reminders."
+      en: "Look for missed messages, calls, news and posts under Reminders on your phone."
     status: verified
     confidence: low
     spoiler: 1
@@ -117,8 +117,8 @@ claims:
 
   - id: phone-news-crimes
     statement:
-      ru: "Приложение News пишет о преступлениях, в которых участвовал игрок."
-      en: "The News app reports crimes the player took part in."
+      ru: "Приложение News пишет о преступлениях, в которых вы участвовали."
+      en: "The News app reports on crimes you took part in."
     status: verified
     confidence: medium
     spoiler: 1
@@ -133,8 +133,8 @@ claims:
 
   - id: phone-plugins
     statement:
-      ru: "В настройках телефона есть обои, рингтоны и плагины, например cop_scanner и key_cloner: они приходят по сюжету."
-      en: "Phone settings hold wallpapers, ringtones and plugins such as cop_scanner and key_cloner, which arrive through the story."
+      ru: "В настройках телефона есть обои, рингтоны и плагины, например cop_scanner и key_cloner. Вы получаете их по сюжету."
+      en: "The phone settings have wallpapers, ringtones and plugins such as cop_scanner and key_cloner. You get them through the story."
     status: verified
     confidence: medium
     spoiler: 1
@@ -151,8 +151,8 @@ claims:
 
   - id: whatup-backstory
     statement:
-      ru: "В старых переписках WhatUp спрятана предыстория: Люсия и её инспектор, Джейсон и Брайан до начала игры."
-      en: "Old WhatUp threads hide backstory: Lucia and her parole officer, Jason and Brian before the game starts."
+      ru: "Загляните в старые переписки WhatUp: в них спрятана предыстория. Там Люсия и её инспектор, Джейсон и Брайан до начала игры."
+      en: "Look through the old WhatUp threads: they hide some backstory. You'll find Lucia and her parole officer there, and Jason and Brian before the game starts."
     status: verified
     confidence: medium
     spoiler: 1
@@ -185,8 +185,8 @@ claims:
 
   - id: snapmatic-interactions
     statement:
-      ru: "В Snapmatic можно листать ленту, открывать профили, читать комментарии и ставить лайки, лайк сохраняет пост. Подписки и свои комментарии источники не подтверждают."
-      en: "In Snapmatic you can scroll the feed, open profiles, read comments and like posts; a like saves the post. Following accounts and writing comments are not confirmed."
+      ru: "В Snapmatic можно листать ленту, открывать профили, читать комментарии и ставить лайки. Пост с лайком сохраняется. Можно ли подписываться и писать свои комментарии, не подтверждено."
+      en: "In Snapmatic you can scroll the feed, open profiles, read comments and like posts. Liking a post saves it. Following accounts and writing comments are not confirmed."
     status: verified
     confidence: low
     spoiler: 1
@@ -205,8 +205,8 @@ claims:
 
   - id: snapmatic-stash-posts
     statement:
-      ru: "Посты во вкладке Explore с оружием, деньгами или наркотиками показывают тайники: Set Destination ставит метку, место можно ограбить, добычу продают скупщику. Новые цели появляются раз в несколько миссий, обычно их охраняют."
-      en: "Explore posts showing guns, cash or drugs reveal stashes: Set Destination marks the place, you can rob it and sell the loot to a fence. New targets appear every few missions and are usually guarded."
+      ru: "Посты с оружием, деньгами или наркотиками во вкладке Explore в Snapmatic выдают тайники. Set Destination поставит метку, место можно ограбить, а добычу продать скупщику. Новые цели появляются раз в несколько миссий, обычно их охраняют."
+      en: "Snapmatic posts in Explore that show guns, cash or drugs give away stashes. Set Destination marks the place, you can rob it and sell the loot to a fence. New targets appear every few missions and are usually guarded."
     status: verified
     confidence: low
     spoiler: 1
@@ -221,8 +221,8 @@ claims:
 
   - id: camera-controls
     statement:
-      ru: "В камере телефона R2 делает снимок, R3 переключает на селфи, L1 включает свет, крестовина меняет фильтры и позы."
-      en: "In the phone camera R2 takes the photo, R3 switches to selfie, L1 toggles the light, and the D-pad changes filters and poses."
+      ru: "В камере телефона R2 делает снимок, R3 переключает на селфи, L1 включает свет. Фильтры и позы меняйте крестовиной."
+      en: "In the phone camera R2 takes the photo, R3 switches to selfie and L1 toggles the light. Change filters and poses with the D-pad."
     status: verified
     confidence: low
     spoiler: 1
@@ -239,8 +239,8 @@ claims:
 
   - id: photo-studio-open
     statement:
-      ru: "Режим Photo Studio открывается из паузы: Options, затем квадрат."
-      en: "Photo Studio opens from the pause menu: Options, then Square."
+      ru: "Чтобы открыть Photo Studio, поставьте игру на паузу кнопкой Options и нажмите квадрат."
+      en: "To open Photo Studio, pause the game with Options and press Square."
     status: verified
     confidence: medium
     spoiler: 1
@@ -257,8 +257,8 @@ claims:
 
   - id: photo-studio-tools
     statement:
-      ru: "В Photo Studio есть соотношение сторон, глубина резкости, экспозиция, фильтры и переставляемые источники света."
-      en: "Photo Studio has aspect ratio, depth of field, exposure, filters and movable lights."
+      ru: "В Photo Studio настраиваются соотношение сторон, глубина резкости, экспозиция и фильтры, а источники света можно переставлять."
+      en: "In Photo Studio you can set the aspect ratio, depth of field, exposure and filters, and move the lights around."
     status: verified
     confidence: medium
     spoiler: 1
@@ -275,8 +275,8 @@ claims:
 
   - id: photo-studio-save
     statement:
-      ru: "Снимок Photo Studio сохраняется удержанием крестика и попадает в медиагалерею PS5, а не в галерею телефона."
-      en: "A Photo Studio shot is saved by holding Cross and goes to the PS5 Media Gallery, not the phone gallery."
+      ru: "Чтобы сохранить снимок в Photo Studio, удерживайте крест. Снимок попадёт в медиагалерею PS5, а не в галерею телефона."
+      en: "To save a shot in Photo Studio, hold Cross. It goes to the PS5 Media Gallery, not the phone gallery."
     status: disputed
     confidence: medium
     spoiler: 1
@@ -298,8 +298,8 @@ claims:
 
   - id: no-map-teleport
     statement:
-      ru: "Телепорта по клику на карте нет: быстрое перемещение это оплаченный пропуск поездки на такси, RydeMe или транспорте."
-      en: "There is no click-the-map teleport: fast travel means paying to skip a taxi, RydeMe or transit ride."
+      ru: "Телепортироваться нажатием на карту нельзя. Быстрое перемещение здесь платное: вы пропускаете поездку на такси, RydeMe или общественном транспорте."
+      en: "You can't teleport by clicking the map. Fast travel here means paying to skip a taxi, RydeMe or transit ride."
     status: verified
     confidence: medium
     spoiler: 1
@@ -316,8 +316,8 @@ claims:
 
   - id: paradise-taxi
     statement:
-      ru: "Такси Paradise доступно сразу после Gone Fishing: его вызывают из контактов или ловят на улице."
-      en: "Paradise Taxi is available right after Gone Fishing: call it from Contacts or hail one on the street."
+      ru: "Такси Paradise доступно сразу после Gone Fishing. Вызовите его через контакты или поймайте на улице."
+      en: "Paradise Taxi is available right after Gone Fishing. Call one from Contacts or hail it on the street."
     status: verified
     confidence: medium
     spoiler: 1
@@ -334,8 +334,8 @@ claims:
 
   - id: taxi-cash-rydeme-bank
     statement:
-      ru: "Такси оплачивается наличными, а RydeMe списывает деньги со счёта BuckMe."
-      en: "A taxi is paid in cash, while RydeMe charges the BuckMe account."
+      ru: "За такси вы платите наличными, а RydeMe списывает деньги со счёта BuckMe."
+      en: "You pay for a taxi in cash, while RydeMe charges your BuckMe account."
     status: verified
     confidence: medium
     spoiler: 1
@@ -352,8 +352,8 @@ claims:
 
   - id: skip-flat-100
     statement:
-      ru: "Пропуск поездки на такси или RydeMe стоит $100 сверх тарифа и не зависит от расстояния."
-      en: "Skipping a taxi or RydeMe ride costs $100 on top of the fare, whatever the distance."
+      ru: "Пропуск поездки на такси или RydeMe стоит $100 сверх тарифа при любом расстоянии."
+      en: "Skipping a taxi or RydeMe ride costs $100 on top of the fare, no matter how far you're going."
     status: verified
     confidence: medium
     spoiler: 1
@@ -372,8 +372,8 @@ claims:
 
   - id: ride-driver-menu
     statement:
-      ru: "В поездке L2 открывает меню водителя: пропуск за $100, разговор или просьба поторопиться за $5."
-      en: "During a ride L2 opens the driver menu: skip for $100, talk, or hurry up for $5."
+      ru: "Во время поездки нажмите L2, чтобы открыть меню водителя. Можно пропустить поездку за $100, поговорить или попросить поторопиться за $5."
+      en: "During a ride, press L2 to open the driver menu. You can skip the ride for $100, talk, or ask the driver to hurry for $5."
     status: verified
     confidence: medium
     spoiler: 1
@@ -414,8 +414,8 @@ claims:
 
   - id: rydeme-classes
     statement:
-      ru: "После выбора точки RydeMe предлагает обычную или премиальную поездку."
-      en: "After you pick a destination RydeMe offers a Standard or a Premium ride."
+      ru: "Когда вы выберете точку, RydeMe предложит обычную или премиальную поездку."
+      en: "Once you pick a destination, RydeMe offers a Standard or a Premium ride."
     status: verified
     confidence: medium
     spoiler: 1
@@ -430,8 +430,8 @@ claims:
 
   - id: fare-by-distance
     statement:
-      ru: "Тариф растёт с расстоянием: RydeMe показывает цену до заказа, такси только в машине."
-      en: "The fare grows with distance: RydeMe shows it before booking, the taxi only once you are in the cab."
+      ru: "Чем дальше ехать на такси или RydeMe, тем дороже поездка. RydeMe показывает цену до заказа, такси только в самой машине."
+      en: "The farther you go by taxi or RydeMe, the more it costs. RydeMe shows the price before you book, a taxi only once you're in the cab."
     status: verified
     confidence: medium
     spoiler: 1
@@ -448,8 +448,8 @@ claims:
 
   - id: ride-road-only
     statement:
-      ru: "Заказать поездку можно только туда, куда ведёт дорога: в болота и на часть островов машина не поедет."
-      en: "Rides go only where a road leads: swamps and some islands are off limits."
+      ru: "Заказать поездку можно только туда, куда ведёт дорога. В болота и на часть островов машина не поедет."
+      en: "You can book a ride only to a place a road leads to. Swamps and some islands are off limits."
     status: verified
     confidence: medium
     spoiler: 1
@@ -466,8 +466,8 @@ claims:
 
   - id: rydeme-ban
     statement:
-      ru: "Если напасть на водителя RydeMe или повредить его машину, приложение на время перестаёт принимать заказы."
-      en: "Attacking a RydeMe driver or damaging the car locks you out of the app for a while."
+      ru: "Не нападайте на водителя RydeMe и не повреждайте его машину, иначе приложение на время перестанет принимать заказы."
+      en: "Don't attack a RydeMe driver or damage the car, or you'll be locked out of the app for a while."
     status: verified
     confidence: medium
     spoiler: 1
@@ -498,8 +498,8 @@ claims:
 
   - id: transit-stops
     statement:
-      ru: "Автобусы, поезда, трамваи и паромы ходят по своим остановкам, так что после пропуска поездки остаток пути идёшь пешком."
-      en: "Buses, trains, trams and ferries run between fixed stops, so after a skip you walk the last stretch."
+      ru: "Автобусы, поезда, трамваи и паромы ходят по своим остановкам, поэтому после пропуска поездки остаток пути придётся пройти пешком."
+      en: "Buses, trains, trams and ferries run between fixed stops, so after a skip you have to walk the last stretch."
     status: verified
     confidence: medium
     spoiler: 1
@@ -516,8 +516,8 @@ claims:
 
   - id: bus-skip-price
     statement:
-      ru: "Пропуск поездки на автобусе и поезде платный, бесплатно его не дают."
-      en: "Skipping a bus or train ride costs money; there is no free skip."
+      ru: "Бесплатно пропустить поездку на автобусе или поезде нельзя, за это нужно платить."
+      en: "You can't skip a bus or train ride for free: it costs money."
     status: verified
     confidence: medium
     spoiler: 1
@@ -534,8 +534,8 @@ claims:
 
   - id: gtaplus-transit
     statement:
-      ru: "GTA+ даёт премиальный RydeMe и бесплатный общественный транспорт."
-      en: "GTA+ gives premium RydeMe and free public transport."
+      ru: "С GTA+ вы получаете премиальный RydeMe и бесплатный общественный транспорт."
+      en: "With GTA+ you get premium RydeMe and free public transport."
     status: verified
     confidence: medium
     spoiler: 1
@@ -550,8 +550,8 @@ claims:
 
   - id: fitness-app-sections
     statement:
-      ru: "В приложении Fitness разделы силы, кардио, Focus и раздел тела и питания с телосложением и балансом калорий."
-      en: "The Fitness app has Strength, Cardio, Focus and a Body & Nutrition section with body shape and calorie balance."
+      ru: "В приложении Fitness есть разделы силы, кардио и Focus. Отдельный раздел о теле и питании показывает телосложение и баланс калорий."
+      en: "The Fitness app has Strength, Cardio and Focus sections. A separate Body & Nutrition section shows your body shape and calorie balance."
     status: verified
     confidence: medium
     spoiler: 1
@@ -568,8 +568,8 @@ claims:
 
   - id: stats-four-levels
     statement:
-      ru: "У силы, кардио и Focus по четыре уровня: сила поднимает здоровье, кардио выносливость, Focus длину замедления в бою."
-      en: "Strength, Cardio and Focus have four levels each: Strength raises health, Cardio stamina, Focus the length of combat slow motion."
+      ru: "У силы, кардио и Focus по четыре уровня. Сила прибавляет здоровье, кардио выносливость, а Focus удлиняет замедление в бою."
+      en: "Strength, Cardio and Focus have four levels each. Strength raises your health, Cardio your stamina, and Focus makes slow motion in combat last longer."
     status: verified
     confidence: medium
     spoiler: 1
@@ -584,8 +584,8 @@ claims:
 
   - id: focus-no-window
     statement:
-      ru: "Окна тренировок есть только у силы и кардио; перед потерей уровня игра предупреждает."
-      en: "Only Strength and Cardio have workout windows; the game warns you before a level drops."
+      ru: "Окна тренировок есть только у силы и кардио. Перед потерей уровня игра вас предупредит."
+      en: "Only Strength and Cardio have workout windows. The game warns you before a level drops."
     status: verified
     confidence: medium
     spoiler: 1
@@ -602,8 +602,8 @@ claims:
 
   - id: workout-white-line
     statement:
-      ru: "Тренировка засчитывается, только когда полоса прогресса доходит до белой черты."
-      en: "A workout counts only when the progress bar reaches the white line."
+      ru: "Тренировка засчитается, только если довести полосу прогресса до белой черты."
+      en: "A workout counts only if you bring the progress bar to the white line."
     status: verified
     confidence: medium
     spoiler: 1
@@ -618,8 +618,8 @@ claims:
 
   - id: fitness-couple
     statement:
-      ru: "Уровни у Джейсона и Люсии свои, но тренировка вдвоём в одном зале засчитывается обоим."
-      en: "Jason and Lucia level separately, but training together in one gym counts for both."
+      ru: "У Джейсона и Люсии свои уровни в Fitness. Но если тренироваться вдвоём в одном зале, тренировка засчитается обоим."
+      en: "Jason and Lucia have separate fitness levels. But if they train together in one gym, the workout counts for both."
     status: verified
     confidence: medium
     spoiler: 1
@@ -634,8 +634,8 @@ claims:
 
   - id: protein-recovery
     statement:
-      ru: "Протеин после тренировки сокращает ожидание следующего окна."
-      en: "Protein after a workout shortens the wait for the next window."
+      ru: "Протеин после тренировки сокращает ожидание следующего окна тренировок."
+      en: "Protein after a workout shortens the wait for the next workout window."
     status: verified
     confidence: medium
     spoiler: 1

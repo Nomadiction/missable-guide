@@ -11,8 +11,8 @@ chapter: chapter-2
 claims:
   - id: registration-unlocks-ch2
     statement:
-      ru: "Регистрация угнанных машин открывается в главе 2 у механика Мозеса в Port Gellhorn."
-      en: "Registering stolen cars opens in Chapter 2 with the mechanic Moses in Port Gellhorn."
+      ru: "Регистрировать угнанные машины можно с главы 2: этим занимается механик Мозес в Port Gellhorn."
+      en: "You can register stolen cars from Chapter 2: the mechanic Moses in Port Gellhorn does it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -30,8 +30,8 @@ claims:
 
   - id: ch1-cars-not-kept
     statement:
-      ru: "Угнанные машины из главы 1 сохранить нельзя: до Мозеса регистрации нет."
-      en: "Stolen cars from Chapter 1 cannot be kept: there is no registration before Moses."
+      ru: "Угнанные машины из главы 1 сохранить нельзя: до Мозеса их негде зарегистрировать."
+      en: "You can't keep stolen cars from Chapter 1: there's nowhere to register them before Moses."
     status: verified
     confidence: medium
     spoiler: 1
@@ -47,8 +47,8 @@ claims:
 
   - id: first-registration-free
     statement:
-      ru: "Первая регистрация у Мозеса бесплатная, за следующие он берёт плату, которая зависит от машины."
-      en: "The first registration with Moses is free; later ones cost a fee that depends on the car."
+      ru: "Первую машину Мозес зарегистрирует бесплатно. За следующие придётся платить, и цена зависит от машины."
+      en: "Moses registers your first car for free. After that you pay a fee that depends on the car."
     status: verified
     confidence: medium
     spoiler: 1
@@ -64,8 +64,8 @@ claims:
 
   - id: moses-no-tracker-only
     statement:
-      ru: "Мозес берёт только машины без трекера. Есть ли трекер, показывает сканирование машины в приложении WAiNK."
-      en: "Moses only takes cars with no tracker. Scanning a car in the WAiNK app shows whether it has one."
+      ru: "Мозес берёт только машины без трекера. Чтобы узнать, есть ли трекер, просканируйте машину в приложении WAiNK."
+      en: "Moses only takes cars with no tracker. To find out if a car has one, scan it in the WAiNK app."
     status: verified
     confidence: medium
     spoiler: 1
@@ -83,8 +83,8 @@ claims:
 
   - id: standard-tracker-pay-n-spray
     statement:
-      ru: "Машины со стандартным трекером регистрируют в Pay 'n' Spray с начала главы 3."
-      en: "Cars with a standard tracker are registered at Pay 'n' Spray from the start of Chapter 3."
+      ru: "Машины со стандартным трекером регистрируйте в Pay 'n' Spray: это можно делать с начала главы 3."
+      en: "Register cars with a standard tracker at Pay 'n' Spray: you can do that from the start of Chapter 3."
     status: verified
     confidence: medium
     spoiler: 1
@@ -102,8 +102,8 @@ claims:
 
   - id: respray-before-registration
     statement:
-      ru: "Перед регистрацией у Мозеса машину нужно перекрасить."
-      en: "A car has to be resprayed before Moses will register it."
+      ru: "Перед регистрацией у Мозеса перекрасьте машину: без этого он её не зарегистрирует."
+      en: "Respray the car before you register it with Moses: he won't do it otherwise."
     status: verified
     confidence: medium
     spoiler: 0
@@ -118,8 +118,8 @@ claims:
 
   - id: daily-driver-free-garage
     statement:
-      ru: "Миссия Daily Driver в главе 2 даёт бесплатный гараж Station в Port Gellhorn на одно место и открывает приложение Vice City Real Estate."
-      en: "The Chapter 2 mission Daily Driver gives a free one-slot garage, Station in Port Gellhorn, and unlocks the Vice City Real Estate app."
+      ru: "За миссию Daily Driver в главе 2 дают бесплатный гараж Station в Port Gellhorn на одно место. Она же открывает приложение Vice City Real Estate."
+      en: "The Chapter 2 mission Daily Driver gives you a free one-slot garage, Station in Port Gellhorn. It also unlocks the Vice City Real Estate app."
     status: verified
     confidence: medium
     spoiler: 1
@@ -137,8 +137,8 @@ claims:
 
   - id: garages-for-sale-eight
     statement:
-      ru: "В приложении Vice City Real Estate продаётся восемь гаражей, каждый на одно место."
-      en: "The Vice City Real Estate app sells eight garages, one slot each."
+      ru: "В приложении Vice City Real Estate можно купить восемь гаражей, каждый на одно место."
+      en: "You can buy eight garages in the Vice City Real Estate app, one slot each."
     status: verified
     confidence: medium
     spoiler: 1
@@ -156,8 +156,8 @@ claims:
 
   - id: garage-prices
     statement:
-      ru: "Гаражи стоят от $5 000 до $50 000, все восемь $200 000. Со скидкой 20% за цель $100 000 в Family Savings цены от $4 000 до $40 000, все восемь $160 000."
-      en: "Garages cost $5,000 to $50,000, $200,000 for all eight. With the 20% discount at the $100,000 Family Savings goal they cost $4,000 to $40,000, $160,000 for all eight."
+      ru: "Гаражи стоят от $5 000 до $50 000, все восемь вместе $200 000. За цель $100 000 в Family Savings дают скидку 20%: тогда цены от $4 000 до $40 000, а все восемь $160 000."
+      en: "Garages cost $5,000 to $50,000, or $200,000 for all eight. The $100,000 Family Savings goal gets you a 20% discount: then they cost $4,000 to $40,000, or $160,000 for all eight."
     status: verified
     confidence: low
     spoiler: 1
@@ -187,8 +187,8 @@ claims:
 
   - id: story-garages-free
     statement:
-      ru: "Ещё четыре гаража даются по сюжету бесплатно: Station, Thompson Court, NE 15th Street и Pegassi Residences."
-      en: "Four more garages come free through the story: Station, Thompson Court, NE 15th Street and Pegassi Residences."
+      ru: "Кроме покупных гаражей, ещё четыре дают бесплатно по сюжету: Station, Thompson Court, NE 15th Street и Pegassi Residences."
+      en: "Besides the garages you buy, four more come free through the story: Station, Thompson Court, NE 15th Street and Pegassi Residences."
     status: verified
     confidence: medium
     spoiler: 1
@@ -203,8 +203,8 @@ claims:
 
   - id: vehicle-capacity
     statement:
-      ru: "В основной игре можно держать 18 машин: 16 мест в купленных и сюжетных гаражах и две личные машины. Наградные и бонусные гаражи добавляют места сверх этого."
-      en: "The base game holds 18 vehicles: 16 slots in bought and story garages plus 2 personal vehicles. Reward and bonus garages add slots on top."
+      ru: "В основной игре можно держать 18 машин: 16 в купленных и сюжетных гаражах и ещё две личные. Наградные и бонусные гаражи добавляют места сверх этого."
+      en: "You can keep 18 vehicles in the base game: 16 in bought and story garages plus 2 personal ones. Reward and bonus garages add slots on top."
     status: verified
     confidence: low
     spoiler: 1
@@ -225,8 +225,8 @@ claims:
 
   - id: prepare-for-vice-city-15000
     statement:
-      ru: "Финал главы 2 не откроется, пока не накоплено $15 000: это цель миссии Prepare for Vice City."
-      en: "The Chapter 2 finale will not open until you have $15,000: that is the goal of the mission Prepare for Vice City."
+      ru: "Финал главы 2 не откроется, пока вы не накопите $15 000. Эту цель ставит миссия Prepare for Vice City."
+      en: "The Chapter 2 finale won't open until you have $15,000. The mission Prepare for Vice City sets this goal."
     status: verified
     confidence: medium
     spoiler: 2
@@ -246,8 +246,8 @@ claims:
 
   - id: prepare-for-vice-city-banked
     statement:
-      ru: "$15 000 должны лежать на счёте BuckMe, наличные в зачёт не идут."
-      en: "The $15,000 must be in the BuckMe account; pocket cash does not count."
+      ru: "Держите $15 000 для финала главы 2 на счёте BuckMe: наличные в зачёт не идут."
+      en: "Keep the $15,000 for the Chapter 2 finale in your BuckMe account: pocket cash doesn't count."
     status: verified
     confidence: low
     spoiler: 2
@@ -287,8 +287,8 @@ claims:
 
   - id: ch2-money-kept
     statement:
-      ru: "При переходе в главу 3 деньги не теряются: остаются и наличные, и счёт."
-      en: "No money is lost on the move to Chapter 3: both pocket cash and the bank balance stay."
+      ru: "При переходе в главу 3 деньги не пропадут: останутся и наличные, и деньги на счёте."
+      en: "You don't lose money when you move on to Chapter 3: you keep both your cash and your bank balance."
     status: verified
     confidence: medium
     spoiler: 2
@@ -304,8 +304,8 @@ claims:
 
   - id: ch2-registered-cars-kept
     statement:
-      ru: "Зарегистрированные машины переходят в главу 3, но в начале главы стоят на штрафстоянке, их возвращают через телефон."
-      en: "Registered vehicles carry over to Chapter 3 but start it impounded; you get them back from the phone."
+      ru: "Зарегистрированные машины перейдут в главу 3, но в её начале будут стоять на штрафстоянке. Верните их через телефон."
+      en: "Your registered vehicles carry over to Chapter 3, but they start it in the impound lot. Get them back with your phone."
     status: verified
     confidence: low
     spoiler: 2
@@ -320,8 +320,8 @@ claims:
 
   - id: port-gellhorn-return
     statement:
-      ru: "В Port Gellhorn можно вернуться после главы 2, занятия там остаются."
-      en: "You can return to Port Gellhorn after Chapter 2, and its activities stay."
+      ru: "После главы 2 в Port Gellhorn можно вернуться: занятия там остаются."
+      en: "You can go back to Port Gellhorn after Chapter 2: its activities stay."
     status: verified
     confidence: medium
     spoiler: 2
@@ -336,8 +336,8 @@ claims:
 
   - id: moses-six-deliveries
     statement:
-      ru: "После Crawler из Daily Driver Мозес просит ещё шесть машин: Declasse Yosemite 1500, Karin Futo, Annis Hellion, BF Bandito, Declasse Vamos и Western Nightblade."
-      en: "After the Crawler from Daily Driver, Moses asks for six more vehicles: Declasse Yosemite 1500, Karin Futo, Annis Hellion, BF Bandito, Declasse Vamos and Western Nightblade."
+      ru: "После Crawler из Daily Driver Мозес попросит пригнать ещё шесть машин: Declasse Yosemite 1500, Karin Futo, Annis Hellion, BF Bandito, Declasse Vamos и Western Nightblade."
+      en: "After the Crawler from Daily Driver, Moses asks you to bring six more vehicles: Declasse Yosemite 1500, Karin Futo, Annis Hellion, BF Bandito, Declasse Vamos and Western Nightblade."
     status: verified
     confidence: medium
     spoiler: 2
@@ -352,8 +352,8 @@ claims:
 
   - id: slam-dunk-dunk-1700
     statement:
-      ru: "За Slam Dunk Данк переводит Люсии $1 700, сверх примерно $1 000 с тела доктора Билла."
-      en: "For Slam Dunk, Dunk sends Lucia $1,700, on top of about $1,000 on Dr. Bill's body."
+      ru: "За Slam Dunk Данк переведёт Люсии $1 700. Ещё примерно $1 000 можно забрать с тела доктора Билла."
+      en: "For Slam Dunk, Dunk sends Lucia $1,700. You can take about $1,000 more from Dr. Bill's body."
     status: verified
     confidence: medium
     spoiler: 2
@@ -370,8 +370,8 @@ claims:
 
   - id: thrillbillies-payout
     statement:
-      ru: "Гонка Thrillbillies платит до $2 500 за первое место, за места ниже меньше."
-      en: "The Thrillbillies race pays up to $2,500 for first place, less for lower places."
+      ru: "За первое место в гонке Thrillbillies дают до $2 500, за места ниже меньше."
+      en: "First place in the Thrillbillies race pays up to $2,500. Lower places pay less."
     status: verified
     confidence: medium
     spoiler: 2

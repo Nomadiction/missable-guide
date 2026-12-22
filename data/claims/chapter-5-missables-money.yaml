@@ -49,8 +49,8 @@ claims:
 
   - id: ch5-vc-baby-order
     statement:
-      ru: "VC Baby и Doggie Bag можно проходить в любом порядке: чаще гайды ставят VC Baby раньше, часть ставит Doggie Bag."
-      en: "VC Baby and Doggie Bag can be played in either order: most guides list VC Baby first, some list Doggie Bag first."
+      ru: "VC Baby и Doggie Bag можно проходить в любом порядке. В большинстве гайдов первой стоит VC Baby, в некоторых Doggie Bag."
+      en: "You can play VC Baby and Doggie Bag in either order. Most guides list VC Baby first, some list Doggie Bag first."
     status: verified
     confidence: low
     spoiler: 2
@@ -81,8 +81,8 @@ claims:
 
   - id: ch5-point-of-no-return
     statement:
-      ru: "Точка невозврата перед финалом: у двери офиса Эйба в Protective Custody игра спрашивает Proceed или Postpone. Proceed запускает финальные миссии подряд, Postpone возвращает в свободную игру."
-      en: "The point of no return before the finale: at Abe's office door in Protective Custody the game asks Proceed or Postpone. Proceed runs the final missions back to back, Postpone returns you to free roam."
+      ru: "Точка невозврата перед финалом наступает у двери офиса Эйба в Protective Custody: там игра спросит Proceed или Postpone. Proceed запустит финальные миссии подряд, Postpone вернёт вас в свободную игру."
+      en: "The point of no return before the finale is Abe's office door in Protective Custody, where the game asks Proceed or Postpone. Proceed runs the final missions back to back, Postpone returns you to free roam."
     status: verified
     confidence: medium
     spoiler: 2
@@ -103,8 +103,8 @@ claims:
 
   - id: ch5-no-missable-side-jobs
     statement:
-      ru: "Навсегда пропускаемых побочных заданий в главе 5 источники не называют: закрываются только варианты концовки."
-      en: "Sources name no permanently missable side jobs in Chapter 5: only ending options close."
+      ru: "Побочных заданий, которые пропадают навсегда, в главе 5 вроде нет: в источниках их не называют. Закрываются только варианты концовки."
+      en: "Chapter 5 seems to have no side jobs you can miss for good: sources name none. Only ending options close."
     status: verified
     confidence: medium
     spoiler: 2
@@ -121,8 +121,8 @@ claims:
 
   - id: ch5-vice-small-missables
     statement:
-      ru: "В финале можно потерять наличные в кармане, а Pegassi Toros у входа в Pegassi Residences после переезда не взять."
-      en: "Cash in your pocket can be lost in the finale, and the Pegassi Toros at the Pegassi Residences entrance cannot be taken after the move."
+      ru: "В финале можно потерять наличные в кармане. А Pegassi Toros у входа в Pegassi Residences после переезда уже не взять."
+      en: "You can lose the cash in your pocket in the finale. And you can't take the Pegassi Toros at the Pegassi Residences entrance after the move."
     status: verified
     confidence: low
     spoiler: 2
@@ -138,8 +138,8 @@ claims:
 
   - id: ch5-abe-fee-150k
     statement:
-      ru: "Второй гонорар Эйба $150 000 платится через BuckMe с текущего счёта, без него Protective Custody не открывается."
-      en: "Abe's second fee of $150,000 is paid through BuckMe from checking, and Protective Custody stays locked without it."
+      ru: "Второй гонорар Эйба, $150 000, оплатите через BuckMe с текущего счёта: без него Protective Custody не откроется."
+      en: "Pay Abe's second fee of $150,000 through BuckMe from checking: Protective Custody stays locked without it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -172,8 +172,8 @@ claims:
 
   - id: ch5-savage-glory-payout
     statement:
-      ru: "После Operation Savage Glory Джорджо платит $50 000 через BuckMe."
-      en: "After Operation Savage Glory Giorgio pays $50,000 through BuckMe."
+      ru: "После Operation Savage Glory Джорджо заплатит вам $50 000 через BuckMe."
+      en: "After Operation Savage Glory, Giorgio pays you $50,000 through BuckMe."
     status: verified
     confidence: medium
     spoiler: 2
@@ -190,8 +190,8 @@ claims:
 
   - id: ch5-unfreeze-after-savage-glory
     statement:
-      ru: "После Operation Savage Glory текущий счёт размораживается."
-      en: "After Operation Savage Glory the checking account unfreezes."
+      ru: "После Operation Savage Glory текущий счёт разморозят."
+      en: "After Operation Savage Glory, your checking account is unfrozen."
     status: verified
     confidence: low
     spoiler: 2
@@ -208,8 +208,8 @@ claims:
 
   - id: ch5-family-savings-no-withdraw
     statement:
-      ru: "Деньги из Family Savings не снять: там они не тратятся и не теряются."
-      en: "Family Savings money cannot be withdrawn: it is never spent or lost there."
+      ru: "Деньги из Family Savings не снять: потратить или потерять их там нельзя."
+      en: "You can't withdraw money from Family Savings: it's never spent or lost there."
     status: verified
     confidence: medium
     spoiler: 2
@@ -226,8 +226,8 @@ claims:
 
   - id: ch5-savings-transfer-method
     statement:
-      ru: "Наличные сначала кладутся на текущий счёт через банкомат, потом в приложении BuckMe кнопкой Buck Yourself переводятся в Family Savings, и снять их оттуда нельзя."
-      en: "Cash first goes into Checking at an ATM, then the BuckMe app's Buck Yourself button moves it into Family Savings, where it cannot be withdrawn."
+      ru: "Чтобы пополнить Family Savings, положите наличные на текущий счёт через банкомат, а потом переведите их в приложении BuckMe кнопкой Buck Yourself. Снять их оттуда нельзя."
+      en: "To top up Family Savings, put your cash into Checking at an ATM, then move it with the Buck Yourself button in the BuckMe app. You can't withdraw it from there."
     status: verified
     confidence: medium
     spoiler: 2
@@ -246,8 +246,8 @@ claims:
 
   - id: ch5-postgame-deposits
     statement:
-      ru: "Вклады после титров на концовку уже не влияют, за цель $2 000 000 после титров приходит разово $200 000."
-      en: "Deposits after the credits no longer affect the ending, and reaching $2,000,000 afterwards pays a one-off $200,000."
+      ru: "Вклады в Family Savings после титров на концовку уже не влияют. За цель $2 000 000 после титров один раз придут $200 000."
+      en: "Family Savings deposits after the credits no longer affect the ending. Reaching $2,000,000 after the credits pays a one-off $200,000."
     status: disputed
     confidence: low
     spoiler: 3   # вариант называет условие лучшей концовки
@@ -259,16 +259,16 @@ claims:
         note: "Со слов других сайтов"
     variants:
       - statement:
-          ru: "Вклады после титров на концовку влияют: пополнив Family Savings до $2 000 000, финал можно переиграть ради лучшей концовки."
-          en: "Deposits after the credits do count: top up Family Savings to $2,000,000 and replay the finale for the best ending."
+          ru: "Вклады после титров на концовку влияют: пополните Family Savings до $2 000 000, и финал можно переиграть ради лучшей концовки."
+          en: "Deposits after the credits do count: top up Family Savings to $2,000,000 and you can replay the finale for the best ending."
         sources:
           - source: gtabase-endings
             note: "Пополнить после титров и переиграть финал"
 
   - id: ch5-pegassi-residences
     statement:
-      ru: "После Operation Savage Glory открывается убежище Pegassi Residences, пентхаус Джорджо."
-      en: "Operation Savage Glory unlocks the Pegassi Residences safehouse, Giorgio's penthouse."
+      ru: "После Operation Savage Glory откроется убежище Pegassi Residences, пентхаус Джорджо."
+      en: "After Operation Savage Glory you unlock the Pegassi Residences safehouse, Giorgio's penthouse."
     status: verified
     confidence: medium
     spoiler: 2
@@ -285,8 +285,8 @@ claims:
 
   - id: ch5-wanted-cleared
     statement:
-      ru: "Operation Savage Glory снимает постоянный розыск: уровень падает до нуля, зарегистрированные машины снова доступны."
-      en: "Operation Savage Glory lifts the permanent wanted level: it drops to zero and registered cars are available again."
+      ru: "После Operation Savage Glory постоянный розыск снимут: уровень упадёт до нуля, а зарегистрированные машины снова будут доступны."
+      en: "Operation Savage Glory lifts the permanent wanted level: it drops to zero, and you can use your registered cars again."
     status: verified
     confidence: medium
     spoiler: 2
@@ -303,8 +303,8 @@ claims:
 
   - id: ch5-no-free-roam-before-savage-glory
     statement:
-      ru: "До Operation Savage Glory свободной игры нет, миссии идут цепочкой."
-      en: "Until Operation Savage Glory there is no free roam, the missions run in a chain."
+      ru: "В главе 5 до Operation Savage Glory свободной игры нет: миссии идут одна за другой."
+      en: "In Chapter 5 there's no free roam until Operation Savage Glory: the missions run one after another."
     status: verified
     confidence: low
     spoiler: 2
@@ -319,8 +319,8 @@ claims:
 
   - id: ch5-vc-baby-mattia
     statement:
-      ru: "В VC Baby, если довезти Маттиа до больницы быстрее четырёх минут, Criminal Profile получает бонус Delivered. Отказ явного штрафа не даёт."
-      en: "In VC Baby, getting Mattia to the hospital in under four minutes gives the Delivered Criminal Profile bonus. Refusing carries no clear penalty."
+      ru: "В VC Baby довезите Маттиа до больницы быстрее четырёх минут, и Criminal Profile получит бонус Delivered. За отказ явного штрафа нет."
+      en: "In VC Baby, get Mattia to the hospital in under four minutes for the Delivered Criminal Profile bonus. Refusing carries no clear penalty."
     status: verified
     confidence: medium
     spoiler: 2
@@ -335,8 +335,8 @@ claims:
 
   - id: ch5-starting-from-zero
     statement:
-      ru: "В Starting From Zero, если ни в кого не стрелять, профиль получает очки Restrained, исход миссии тот же."
-      en: "In Starting From Zero, shooting no one gives Restrained profile points and the same outcome."
+      ru: "Если в Starting From Zero ни в кого не стрелять, профиль получит очки Restrained, а исход миссии не изменится."
+      en: "If you shoot no one in Starting From Zero, your profile gets Restrained points and the outcome stays the same."
     status: verified
     confidence: low
     spoiler: 2
@@ -352,7 +352,7 @@ claims:
   - id: ch5-irredeemable-permanent
     statement:
       ru: "Уровень профиля Irredeemable уже не исправить."
-      en: "The Irredeemable profile level cannot be undone."
+      en: "You can't undo the Irredeemable profile level."
     status: verified
     confidence: medium
     spoiler: 2
@@ -367,8 +367,8 @@ claims:
 
   - id: ch5-patch-no-chapter-5
     statement:
-      ru: "Заметки патча 930.087.001 не называют ни одной миссии главы 5: в записи от 8 декабря названы Fully Catered, Power Play и The Cartel Heist."
-      en: "The 930.087.001 notes name no Chapter 5 mission: the 8 December entry names Fully Catered, Power Play and The Cartel Heist."
+      ru: "В заметках патча 930.087.001 нет ни одной миссии главы 5: в записи от 8 декабря названы Fully Catered, Power Play и The Cartel Heist."
+      en: "The 930.087.001 patch notes don't mention any Chapter 5 mission: the 8 December entry names Fully Catered, Power Play and The Cartel Heist."
     status: verified
     confidence: high
     spoiler: 2
@@ -403,8 +403,8 @@ claims:
 
   - id: ch5-heroes
     statement:
-      ru: "Bird in the Hand, Taking Liberties и Protective Custody играются вдвоём."
-      en: "Bird in the Hand, Taking Liberties and Protective Custody are played as both."
+      ru: "В Bird in the Hand, Taking Liberties и Protective Custody вы играете за обоих героев."
+      en: "You play as both characters in Bird in the Hand, Taking Liberties and Protective Custody."
     status: verified
     confidence: medium
     spoiler: 2

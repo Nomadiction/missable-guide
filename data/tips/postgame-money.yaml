@@ -2,16 +2,16 @@
   topic: postgame-money
   priority: 1
   advice:
-    ru: "Перед хранилищем купите у Ясмани наводку на фургон, возьмите обоих героев и проверьте, что Dye Pack Jammer уже есть: без него меченые купюры не продать."
-    en: "Before a vault buy Yasmani's van tip, bring both protagonists and make sure you have the Dye Pack Jammer: marked bills cannot be sold without it."
+    ru: "Перед ограблением хранилища купите у Ясмани наводку на фургон и возьмите обоих героев. Проверьте, что у вас уже есть Dye Pack Jammer: без него меченые купюры не продать."
+    en: "Before you rob a vault, buy Yasmani's van tip and bring both Jason and Lucia. Make sure you already have the Dye Pack Jammer: you can't sell marked bills without it."
   based_on: [postgame-yasmani-tip, postgame-vault-both-heroes, postgame-dye-pack-jammer]
 
 - id: tip-postgame-checking-room
   topic: postgame-money
   priority: 1
   advice:
-    ru: "После главы 4 лимит текущего счёта больше не растёт: держите на нём место, иначе крупная выплата повиснет в ожидании."
-    en: "After Chapter 4 the checking limit stops growing: keep room on it, or a big payout will sit pending."
+    ru: "После главы 4 лимит текущего счёта больше не растёт. Оставляйте на счёте место, иначе крупной выплаты придётся ждать."
+    en: "After Chapter 4 the Checking limit stops growing. Keep some room in the account, or you'll have to wait for a big payout."
   based_on: [postgame-checking-ceiling, postgame-pending-payouts, postgame-checking-tiers]
 
 - id: tip-postgame-no-cheat-money

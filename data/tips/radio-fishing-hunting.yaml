@@ -26,6 +26,6 @@
   topic: radio-fishing-hunting
   priority: 2
   advice:
-    ru: "Пешком радио не слышно, пока не купите наушники в магазине электроники, причём пара нужна каждому герою."
-    en: "On foot you hear nothing until you buy headphones in an electronics shop, and each character needs a pair."
+    ru: "Без наушников радио пешком не слышно. Купите их в магазине электроники, каждому герою нужна своя пара."
+    en: "You can't hear the radio on foot without headphones. Buy them in an electronics shop, and get a pair for each character."
   based_on: [radio-headphones]

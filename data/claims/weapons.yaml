@@ -76,8 +76,8 @@ sections:
 claims:
   - id: weapons-first-shop
     statement:
-      ru: "Оружие продаётся в Ammu-Nation. Первый магазин, Chuck's Tackle & Shot в Key Lento, открывает миссия Gear Up в главе 1."
-      en: "Weapons are sold at Ammu-Nation. The first store, Chuck's Tackle & Shot in Key Lento, opens with the Gear Up mission in Chapter 1."
+      ru: "Оружие продаётся в Ammu-Nation. Первый магазин, Chuck's Tackle & Shot в Key Lento, откроется в главе 1 с миссией Gear Up."
+      en: "You buy weapons at Ammu-Nation. The first store, Chuck's Tackle & Shot in Key Lento, opens in Chapter 1 with the Gear Up mission."
     status: verified
     confidence: medium
     spoiler: 1
@@ -96,8 +96,8 @@ claims:
 
   - id: weapons-store-count
     statement:
-      ru: "Оружейных магазинов 24 четырёх типов: Limited 1, Standard 15, Hunting 2 и Expanded 6."
-      en: "There are 24 gun stores of four types: 1 Limited, 15 Standard, 2 Hunting and 6 Expanded."
+      ru: "В игре 24 оружейных магазина четырёх типов: 1 Limited, 15 Standard, 2 Hunting и 6 Expanded."
+      en: "The game has 24 gun stores of four types: 1 Limited, 15 Standard, 2 Hunting and 6 Expanded."
     status: verified
     confidence: medium
     spoiler: 1
@@ -146,8 +146,8 @@ claims:
 
   - id: weapons-stock-grows
     statement:
-      ru: "Ассортимент растёт по мере покупок, дорогие модели открываются позже."
-      en: "The stock grows as you buy, expensive models unlock later."
+      ru: "Чем больше вы покупаете, тем шире выбор в оружейных магазинах. Дорогие модели открываются позже."
+      en: "The more you buy, the more gun stores have on offer. Expensive models unlock later."
     status: verified
     confidence: medium
     spoiler: 1
@@ -164,8 +164,8 @@ claims:
 
   - id: weapons-cash-limit
     statement:
-      ru: "Наличными оплачиваются покупки до $1 000, всё дороже идёт через счёт BuckMe, который открывается по сюжету главы 1."
-      en: "Purchases up to $1,000 can be paid in cash, anything more goes through the BuckMe account that the Chapter 1 story opens."
+      ru: "Наличными можно оплатить покупки до $1 000. За всё, что дороже, платят со счёта BuckMe, он открывается по сюжету главы 1."
+      en: "You can pay cash for purchases up to $1,000. Anything more goes through your BuckMe account, which opens during the Chapter 1 story."
     status: verified
     confidence: medium
     spoiler: 1
@@ -202,8 +202,8 @@ claims:
 
   - id: weapons-gear-up-clerk
     statement:
-      ru: "За прилавком в Gear Up стоит Эндрю, а Chuck's это название магазина."
-      en: "Andrew is behind the counter in Gear Up; Chuck's is the name of the shop."
+      ru: "Продавца в Gear Up зовут Эндрю, а Chuck's только название магазина."
+      en: "The clerk in Gear Up is Andrew, and Chuck's is just the name of the shop."
     status: verified
     confidence: low
     spoiler: 1
@@ -218,8 +218,8 @@ claims:
 
   - id: weapons-attachments
     statement:
-      ru: "Обвесы: рукоятки, магазины, прицелы, дульные насадки и глушители. Глушитель и фонарик снимаются прямо в меню снаряжения, остальное меняется только в Ammu-Nation."
-      en: "Attachments are grips, magazines, scopes, muzzles and suppressors. Suppressor and flashlight toggle in the loadout menu, the rest changes only at Ammu-Nation."
+      ru: "На оружие ставят рукоятки, магазины, прицелы, дульные насадки и глушители. Глушитель и фонарик можно снять прямо в меню снаряжения, всё остальное меняют только в Ammu-Nation."
+      en: "You can fit weapons with grips, magazines, scopes, muzzles and suppressors. The suppressor and flashlight toggle right in the loadout menu, everything else changes only at Ammu-Nation."
     status: verified
     confidence: medium
     spoiler: 1
@@ -236,8 +236,8 @@ claims:
 
   - id: weapons-loadout-slots
     statement:
-      ru: "В снаряжении два слота пистолетов и два слота длинноствольного оружия, плюс ближний бой, взрывчатка и снаряжение."
-      en: "The loadout has two sidearm slots and two long-gun slots, plus melee, explosives and equipment."
+      ru: "С собой можно взять два пистолета и два длинных ствола. Плюс есть место под оружие ближнего боя, взрывчатку и снаряжение."
+      en: "You can carry two sidearms and two long guns. There is also room for a melee weapon, explosives and equipment."
     status: verified
     confidence: medium
     spoiler: 1
@@ -256,8 +256,8 @@ claims:
 
   - id: weapons-long-guns-visible
     statement:
-      ru: "Пистолеты скрыты, а длинноствольное оружие видно на спине и пугает прохожих и полицию."
-      en: "Sidearms stay hidden, while long guns show on the back and alarm bystanders and police."
+      ru: "Пистолеты на герое скрыты, а длинноствольное оружие видно на спине, и оно пугает прохожих и полицию."
+      en: "Your sidearms stay hidden, but long guns show on your back and alarm bystanders and police."
     status: verified
     confidence: medium
     spoiler: 1
@@ -276,8 +276,8 @@ claims:
 
   - id: weapons-collection-access
     statement:
-      ru: "Лишнее оружие лежит в общей коллекции: она доступна из багажника любой своей машины и из шкафчика в большинстве Ammu-Nation."
-      en: "Spare weapons sit in a shared collection, reachable from the trunk of any of your own cars and from the locker in most Ammu-Nation stores."
+      ru: "Лишнее оружие лежит в общей коллекции. Взять его можно из багажника любой своей машины и из шкафчика в большинстве Ammu-Nation."
+      en: "Spare weapons sit in a shared collection. You can reach it from the trunk of any of your own cars and from the locker in most Ammu-Nation stores."
     status: verified
     confidence: medium
     spoiler: 1
@@ -296,8 +296,8 @@ claims:
 
   - id: weapons-foreign-car-trunk
     statement:
-      ru: "В багажнике чужой машины вещи лежат, но снаряжение через него не поменять."
-      en: "A car that is not yours holds items in the trunk, but you cannot change your loadout from it."
+      ru: "В багажнике чужой машины можно держать вещи, но сменить через него снаряжение нельзя."
+      en: "You can keep items in the trunk of a car that isn't yours, but you can't change your loadout from it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -313,7 +313,7 @@ claims:
   - id: weapons-shared-between-heroes
     statement:
       ru: "Купленное оружие общее для Джейсона и Люсии, а обвесы у каждого свои."
-      en: "Bought weapons are shared by Jason and Lucia, while each keeps their own attachments."
+      en: "Jason and Lucia share the weapons you buy, but each keeps their own attachments."
     status: verified
     confidence: medium
     spoiler: 1
@@ -328,8 +328,8 @@ claims:
 
   - id: weapons-picked-up-lost
     statement:
-      ru: "Подобранное чужое оружие пропадает при смерти, аресте и загрузке сохранения."
-      en: "Picked-up weapons vanish on death, arrest and loading a save."
+      ru: "Подобранное чужое оружие пропадёт, если вас убьют, арестуют или вы загрузите сохранение."
+      en: "Weapons you pick up vanish if you die, get arrested or load a save."
     status: verified
     confidence: medium
     spoiler: 1
@@ -346,8 +346,8 @@ claims:
 
   - id: weapons-owned-survive-arrest
     statement:
-      ru: "Купленное оружие после ареста остаётся: его можно забрать из шкафчика или багажника."
-      en: "Bought weapons survive an arrest: take them back from the locker or the trunk."
+      ru: "Купленное оружие после ареста не пропадёт: заберите его из шкафчика или багажника."
+      en: "You don't lose bought weapons when you are arrested: take them back from the locker or the trunk."
     status: verified
     confidence: medium
     spoiler: 1
@@ -364,8 +364,8 @@ claims:
 
   - id: weapons-trunk-survives
     statement:
-      ru: "Вещи в багажнике своей машины переживают смерть и арест, из багажника чужой машины они удаляются."
-      en: "Items in your own car's trunk survive death and arrest, items in a car that is not yours are removed."
+      ru: "Вещи в багажнике своей машины останутся и после смерти, и после ареста. Из багажника чужой машины они пропадут."
+      en: "Items in your own car's trunk stay there after death or arrest. Items in a car that isn't yours are gone."
     status: verified
     confidence: medium
     spoiler: 1
@@ -380,8 +380,8 @@ claims:
 
   - id: weapons-pocket-cash-lost
     statement:
-      ru: "Наличные в кармане, до $20 000 на героя, теряются при смерти и аресте."
-      en: "Pocket cash, up to $20,000 per protagonist, is lost on death and arrest."
+      ru: "Если вас убьют или арестуют, наличные в кармане пропадут. У каждого героя их может быть до $20 000."
+      en: "If you die or get arrested, you lose the cash in your pocket. Each protagonist can carry up to $20,000."
     status: verified
     confidence: medium
     spoiler: 1
@@ -396,8 +396,8 @@ claims:
 
   - id: weapons-duke-556
     statement:
-      ru: "Автомат Duke 556 стоит $1 450 и требует счёт BuckMe. Его называют самым ровным автоматом за точность, цену и число обвесов."
-      en: "The Duke 556 rifle costs $1,450 and needs a BuckMe account. It is called the most balanced rifle for accuracy, price and attachments."
+      ru: "Автомат Duke 556 стоит $1 450, и для покупки нужен счёт BuckMe. Его называют самым сбалансированным автоматом по точности, цене и числу обвесов."
+      en: "The Duke 556 rifle costs $1,450, and you need a BuckMe account to buy it. It is called the most balanced rifle for accuracy, price and number of attachments."
     status: verified
     confidence: medium
     spoiler: 1
@@ -437,7 +437,7 @@ claims:
 
   - id: weapons-drifter-shotgun
     statement:
-      ru: "Дробовик Shrewsbury Drifter за $1 150 советуют ради урона."
+      ru: "Дробовик Shrewsbury Drifter за $1 150 советуют брать ради урона."
       en: "The Shrewsbury Drifter shotgun at $1,150 is recommended for its damage."
     status: verified
     confidence: medium
@@ -453,8 +453,8 @@ claims:
 
   - id: weapons-snipers
     statement:
-      ru: "Снайперские винтовки: Fairview FF-50 за $3 975 сильнее всех по урону, Fairview FF-SR стоит $2 950."
-      en: "Sniper rifles: the Fairview FF-50 at $3,975 hits hardest, the Fairview FF-SR costs $2,950."
+      ru: "Среди снайперских винтовок сильнее всех бьёт Fairview FF-50 за $3 975. Fairview FF-SR стоит $2 950."
+      en: "Among sniper rifles the Fairview FF-50 hits hardest and costs $3,975. The Fairview FF-SR costs $2,950."
     status: verified
     confidence: medium
     spoiler: 1
@@ -487,8 +487,8 @@ claims:
 
   - id: weapons-free-launcher-bunker
     statement:
-      ru: "Бесплатный Hauners H-AT лежит в бункере у стрельбища Griffin в Balsero."
-      en: "A free Hauners H-AT lies in the bunker by the Griffin range in Balsero."
+      ru: "Гранатомёт Hauners H-AT можно взять бесплатно: он лежит в бункере у стрельбища Griffin в Balsero."
+      en: "You can get a Hauners H-AT launcher for free: it lies in the bunker by the Griffin range in Balsero."
     status: verified
     confidence: medium
     spoiler: 1
@@ -503,8 +503,8 @@ claims:
 
   - id: weapons-standard-count
     statement:
-      ru: "Стандартного огнестрельного оружия 53 модели, часть продаётся только в Ammu-Nation с пометкой Expanded."
-      en: "There are 53 standard firearms, some sold only at Ammu-Nations marked Expanded."
+      ru: "Обычного огнестрельного оружия 53 модели. Часть из них продаётся только в Ammu-Nation с пометкой Expanded."
+      en: "There are 53 standard firearms. Some are sold only at Ammu-Nation stores marked Expanded."
     status: disputed
     confidence: low
     spoiler: 1
@@ -520,7 +520,7 @@ claims:
         note: "53 ствола во вкладке GUNS"
     variants:
       - statement:
-          ru: "Стандартного оружия в продаже 34 модели."
+          ru: "В продаже 34 модели обычного оружия."
           en: "There are 34 standard weapons on sale."
         sources:
           - source: gamespot-best-guns
@@ -528,8 +528,8 @@ claims:
 
   - id: weapons-body-armor
     statement:
-      ru: "Бронежилет стоит от $250 в Ammu-Nation, надевается вручную через снаряжение."
-      en: "Body armor costs from $250 at Ammu-Nation and is put on manually from the loadout."
+      ru: "Бронежилет в Ammu-Nation стоит от $250. Его нужно надеть вручную через снаряжение."
+      en: "Body armor costs from $250 at Ammu-Nation. You have to put it on manually from the loadout."
     status: verified
     confidence: medium
     spoiler: 1
@@ -548,8 +548,8 @@ claims:
 
   - id: weapons-armor-not-repaired
     statement:
-      ru: "Израсходованный бронежилет не восстановить, нужен новый. Бесплатная броня лежит в багажниках полицейских машин."
-      en: "A spent vest cannot be restored, you need a new one. Free armor lies in police car trunks."
+      ru: "Израсходованный бронежилет не починить, нужен новый. Бесплатную броню ищите в багажниках полицейских машин."
+      en: "You can't repair a spent vest, you need a new one. Look for free armor in police car trunks."
     status: verified
     confidence: low
     spoiler: 1
@@ -596,8 +596,8 @@ claims:
 
   - id: weapons-packs-to-trunk
     statement:
-      ru: "Купленные пакеты патронов и взрывчатки отправляются в багажник своей машины."
-      en: "Bought ammo and explosives packs go to your own car's trunk."
+      ru: "Купленные наборы патронов и взрывчатки попадают в багажник вашей машины."
+      en: "Ammo and explosives packs you buy go to your own car's trunk."
     status: verified
     confidence: medium
     spoiler: 1
@@ -630,8 +630,8 @@ claims:
 
   - id: weapons-nonlethal-profile
     statement:
-      ru: "Нелетальные приёмы (выстрел в конечности, удар без убийства, угроза вместо насилия) двигают Criminal Profile к Professional, лишние убийства к Violent и Psycho."
-      en: "Non-lethal moves (limb shots, non-lethal blows, threats instead of violence) push the Criminal Profile toward Professional, extra kills toward Violent and Psycho."
+      ru: "Criminal Profile движется к Professional, если обходиться без убийств: стрелять по конечностям, бить не насмерть, угрожать вместо насилия. Лишние убийства двигают его к Violent и Psycho."
+      en: "Your Criminal Profile moves toward Professional when you avoid killing: shoot limbs, use non-lethal blows, threaten instead of using violence. Extra kills move it toward Violent and Psycho."
     status: verified
     confidence: medium
     spoiler: 1
@@ -648,8 +648,8 @@ claims:
 
   - id: weapons-suppressor-police
     statement:
-      ru: "Глушитель делает выстрелы менее заметными для прохожих, но если о стрельбе сообщат, полиция всё равно приедет: он даёт время, а не защиту от вызова."
-      en: "A suppressor makes shots harder for bystanders to notice, but reported gunfire still brings the police: it buys time rather than preventing a response."
+      ru: "С глушителем прохожим труднее заметить выстрелы. Но если о стрельбе сообщат, полиция всё равно приедет: глушитель даёт время, а не защиту от вызова."
+      en: "With a suppressor, bystanders are less likely to notice your shots. But if someone reports the gunfire, the police still come: a suppressor buys you time, it doesn't keep them away."
     status: verified
     confidence: low
     spoiler: 1
@@ -664,8 +664,8 @@ claims:
 
   - id: weapons-patch-nov-30-fixes
     statement:
-      ru: "По заметкам Rockstar, запись патча от 30 ноября исправляет оружие: своё оружие не бралось в миссию, оружие висело в воздухе или не экипировалось, не работала передача оружия партнёру, часть моделей нельзя было купить, дальние выстрелы не наносили урон."
-      en: "According to Rockstar's notes, the 30 November patch entry fixes weapons: custom weapons could not be taken into missions, weapons floated or failed to equip, handing a weapon to the partner failed, some models could not be bought, long-range shots did no damage."
+      ru: "По заметкам Rockstar, запись патча от 30 ноября исправляет ошибки с оружием: своё оружие не бралось в миссию, оружие висело в воздухе или не экипировалось, его нельзя было передать напарнику, часть моделей нельзя было купить, а дальние выстрелы не наносили урон."
+      en: "According to Rockstar's notes, the 30 November patch entry fixes weapon bugs: you couldn't take custom weapons into missions, weapons floated or failed to equip, you couldn't hand a weapon to your partner, some models couldn't be bought, and long-range shots did no damage."
     status: verified
     confidence: high
     spoiler: 1

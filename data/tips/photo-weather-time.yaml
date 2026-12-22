@@ -2,22 +2,22 @@
   topic: photo-weather-time
   priority: 1
   advice:
-    ru: "Перед сном проверьте карту: задания с песочными часами сон может пропустить."
-    en: "Check the map before sleeping: a sleep can miss hourglass jobs."
+    ru: "Перед сном проверьте карту: пока спите, можно пропустить задания с песочными часами."
+    en: "Check the map before you sleep: you can miss hourglass jobs while you're asleep."
   based_on: [sleep-hourglass-risk, sleep-four-presets]
 
 - id: tip-time-night-jobs
   topic: photo-weather-time
   priority: 2
   advice:
-    ru: "Для ночных дел, вроде цепочки Кирка, спите до Night: ночью и полиция приезжает медленнее."
-    en: "For night jobs such as Kirk's chain, sleep until Night: police also respond more slowly at night."
+    ru: "Для ночных дел, вроде цепочки Кирка, спите до Night. К тому же ночью полиция приезжает медленнее."
+    en: "For night jobs such as Kirk's chain, sleep until Night. Police also respond more slowly at night."
   based_on: [sleep-four-presets, kirk-night-meet, night-police]
 
 - id: tip-weather-hurricane-patience
   topic: photo-weather-time
   priority: 3
   advice:
-    ru: "Ураган после задания Фредди приходит редко, его остаётся только ждать."
-    en: "After Freddie's job a hurricane comes rarely; all you can do is wait."
+    ru: "Ураган после задания Фредди приходит редко, так что остаётся только ждать."
+    en: "Hurricanes are rare even after Freddie's job, so all you can do is wait."
   based_on: [hurricane-rare]

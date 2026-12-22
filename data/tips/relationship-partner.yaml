@@ -2,6 +2,6 @@
   topic: relationship-partner
   priority: 2
   advice:
-    ru: "Четвёртый уровень легко теряется, поэтому перед финалом держите героев вместе, отвечайте на сообщения и не уходите надолго в одиночные дела."
-    en: "Level 4 slips easily, so before the finale keep the pair together, answer messages and avoid long solo stretches."
+    ru: "Четвёртый уровень отношений легко теряется. Поэтому перед финалом держите героев вместе, отвечайте на сообщения и не уходите надолго в одиночные дела."
+    en: "Relationship level 4 slips easily. So before the finale keep the pair together, answer messages and avoid long solo stretches."
   based_on: [rel-level4-decays, rel-what-lowers, rel-small-gestures]

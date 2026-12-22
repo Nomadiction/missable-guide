@@ -2,14 +2,14 @@
   topic: robberies
   priority: 1
   advice:
-    ru: "До миссии Credit Check в главе 3 не грабьте банки и Payday Loans: без глушилки пакет с краской взрывается, и добыча пропадает."
-    en: "Do not rob banks or Payday Loans before Credit Check in Chapter 3: without the jammer the dye pack bursts and the loot is lost."
+    ru: "Не грабьте банки и Payday Loans до миссии Credit Check в главе 3: без глушилки Dye Pack Jammer пакет с краской взорвётся, и добыча пропадёт."
+    en: "Don't rob banks or Payday Loans before Credit Check in Chapter 3: without the Dye Pack Jammer the dye pack bursts and you lose the loot."
   based_on: [marked-bills-jammer, banks-open-credit-check]
 
 - id: tip-hover-fence
   topic: robberies
   priority: 3
   advice:
-    ru: "Перед продажей наведите курсор на скупщика: ставки по видам товара разные, и Ясмани платит больше всех за украшения и меченые деньги."
-    en: "Hover over a fence before selling: rates differ by goods, and Yasmani pays most for jewellery and marked bills."
+    ru: "Перед продажей наведите курсор на скупщика: цена зависит от вида товара. За украшения и меченые купюры больше всех платит Ясмани."
+    en: "Hover over a fence before you sell: the rate depends on the goods. Yasmani pays the most for jewelry and marked bills."
   based_on: [fence-goods-types, fence-rates, yasmani-marked-bills]

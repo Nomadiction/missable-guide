@@ -2,22 +2,22 @@
   topic: weapons
   priority: 1
   advice:
-    ru: "В Gear Up берите Moreland 850 за $350, это половина обычной цены, а Duke 556 копите на потом: дороже $1 000 платят только со счёта BuckMe."
-    en: "In Gear Up take the Moreland 850 for $350, half its usual price, and save the Duke 556 for later: anything over $1,000 is paid only from the BuckMe account."
+    ru: "В Gear Up берите Moreland 850 за $350: это половина обычной цены. Duke 556 оставьте на потом: всё, что дороже $1 000, оплачивают только со счёта BuckMe."
+    en: "In Gear Up take the Moreland 850 for $350: that is half its usual price. Leave the Duke 556 for later: anything over $1,000 can only be paid from the BuckMe account."
   based_on: [weapons-gear-up-discount, weapons-cash-limit, weapons-duke-556]
 
 - id: tip-weapons-keep-in-trunk
   topic: weapons
   priority: 1
   advice:
-    ru: "Держите запасное оружие и пакеты патронов в багажнике своей машины: там они переживают смерть и арест, а подобранное в руках пропадёт."
-    en: "Keep spare weapons and ammo packs in your own car's trunk: they survive death and arrest there, while picked-up guns vanish."
+    ru: "Держите запасное оружие и наборы патронов в багажнике своей машины: там они переживут и смерть, и арест, а подобранное оружие в руках пропадёт."
+    en: "Keep spare weapons and ammo packs in your own car's trunk: they survive death and arrest there, while guns you picked up vanish."
   based_on: [weapons-trunk-survives, weapons-picked-up-lost, weapons-packs-to-trunk]
 
 - id: tip-weapons-bank-cash
   topic: weapons
   priority: 2
   advice:
-    ru: "Перед рискованной миссией заведите наличные на счёт: деньги в кармане теряются при смерти и аресте."
-    en: "Bank your cash before a risky mission: pocket money is lost on death and arrest."
+    ru: "Перед рискованной миссией положите наличные на счёт: если вас убьют или арестуют, деньги в кармане пропадут."
+    en: "Bank your cash before a risky mission: if you die or get arrested, you lose the money in your pocket."
   based_on: [weapons-pocket-cash-lost]

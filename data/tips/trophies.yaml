@@ -24,6 +24,6 @@
   chapter_min: 2
   priority: 2
   advice:
-    ru: "Pest Control и Gunslinger удобно брать в одном заходе на Illegal Operations."
-    en: "Pest Control and Gunslinger fit into the same Illegal Operations run."
+    ru: "Pest Control и Gunslinger удобно взять за один заход на Illegal Operations."
+    en: "You can go for Pest Control and Gunslinger in the same Illegal Operations run."
   based_on: [trophy-pest-control, trophy-gunslinger]

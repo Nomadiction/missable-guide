@@ -10,8 +10,8 @@ order: 40
 claims:
   - id: story-ch1-keys
     statement:
-      ru: "Глава 1 идёт на островах Keys, в основном вокруг дома Джейсона в Key Lento."
-      en: "Chapter 1 is set in the Keys, mostly around Jason's home in Key Lento."
+      ru: "Действие главы 1 проходит на островах Keys, в основном вокруг дома Джейсона в Key Lento."
+      en: "Chapter 1 takes place in the Keys, mostly around Jason's home in Key Lento."
     status: verified
     confidence: medium
     spoiler: 1
@@ -46,8 +46,8 @@ claims:
 
   - id: story-ch3-vice-city
     statement:
-      ru: "Глава 3 начинается миссией Welcome to Vice City: герои переезжают в Vice City."
-      en: "Chapter 3 opens with the mission Welcome to Vice City, when the pair move to Vice City."
+      ru: "Глава 3 начинается с миссии Welcome to Vice City: Джейсон и Люсия переезжают в Vice City."
+      en: "Chapter 3 opens with the mission Welcome to Vice City: Jason and Lucia move to Vice City."
     status: verified
     confidence: medium
     spoiler: 2
@@ -67,8 +67,8 @@ claims:
 
   - id: story-grassrivers-tourist-trap
     statement:
-      ru: "Tourist Trap (конец главы 1) начинается в Key Lento и ведёт к Grassrivers Visitor Center."
-      en: "Tourist Trap (end of Chapter 1) starts in Key Lento and leads to the Grassrivers Visitor Center."
+      ru: "Миссия Tourist Trap в конце главы 1 начинается в Key Lento и ведёт к Grassrivers Visitor Center."
+      en: "The Tourist Trap mission at the end of Chapter 1 starts in Key Lento and leads to the Grassrivers Visitor Center."
     status: verified
     confidence: low
     spoiler: 2
@@ -104,8 +104,8 @@ claims:
 
   - id: story-lummox-not-visited
     statement:
-      ru: "Основной сюжет не заходит в округ Lummox, туда ведут только побочные занятия."
-      en: "The main story never goes to Lummox County, only side activities take you there."
+      ru: "Основной сюжет не заходит в округ Lummox: туда вас приведут только побочные занятия."
+      en: "The main story never goes to Lummox County: only side activities take you there."
     status: verified
     confidence: low
     spoiler: 1
@@ -120,8 +120,8 @@ claims:
 
   - id: story-bayside-apartment
     statement:
-      ru: "В Welcome to Vice City герои получают убежище, квартиру 201 в Bayside Apartments."
-      en: "Welcome to Vice City gives the pair Apartment 201 at Bayside Apartments as their safehouse."
+      ru: "В миссии Welcome to Vice City вы получаете убежище: квартиру 201 в Bayside Apartments."
+      en: "The Welcome to Vice City mission gives you a safehouse: Apartment 201 at Bayside Apartments."
     status: verified
     confidence: medium
     spoiler: 2
@@ -139,8 +139,8 @@ claims:
 
   - id: story-jack-of-hearts
     statement:
-      ru: "Клуб Jack of Hearts стоит в Crosstown, в северной части."
-      en: "The Jack of Hearts club is in Crosstown, on its north side."
+      ru: "Клуб Jack of Hearts стоит в северной части Crosstown."
+      en: "The Jack of Hearts club is in the northern part of Crosstown."
     status: verified
     confidence: medium
     spoiler: 1
@@ -202,8 +202,8 @@ claims:
 
   - id: story-ch3-bank-tequesta
     statement:
-      ru: "Банк Sinfrontera National Bank, который грабят в The Cartel Heist в конце главы 3, стоит в Tequesta."
-      en: "Sinfrontera National Bank, robbed in The Cartel Heist at the end of Chapter 3, is in Tequesta."
+      ru: "Банк Sinfrontera National Bank стоит в Tequesta. Его грабят в миссии The Cartel Heist в конце главы 3."
+      en: "Sinfrontera National Bank is in Tequesta. It's the one you rob in The Cartel Heist at the end of Chapter 3."
     status: verified
     confidence: medium
     spoiler: 2
@@ -253,8 +253,8 @@ claims:
 
   - id: story-dubious-provenance-capri
     statement:
-      ru: "Миссия главы 3 Dubious Provenance идёт в Capri: антикварная лавка Evelyn Andrews Antiques и дом в Capri, откуда начинается погоня."
-      en: "The Chapter 3 mission Dubious Provenance plays out in Capri: the Evelyn Andrews Antiques shop and a house in Capri where the chase starts."
+      ru: "Миссия Dubious Provenance из главы 3 проходит в Capri: сначала антикварная лавка Evelyn Andrews Antiques, потом дом, откуда начинается погоня."
+      en: "The Chapter 3 mission Dubious Provenance takes place in Capri: first the Evelyn Andrews Antiques shop, then a house where the chase starts."
     status: verified
     confidence: medium
     spoiler: 2
@@ -272,8 +272,8 @@ claims:
 
   - id: story-discharge-time-hospital
     statement:
-      ru: "В Discharge Time, последней миссии главы 1, Люсия ищет Джейсона в Vice City Hospital: он лежит в палате 203 на втором этаже."
-      en: "In Discharge Time, the last Chapter 1 mission, Lucia looks for Jason at Vice City Hospital: he is in Room 203 on the second floor."
+      ru: "В Discharge Time, последней миссии главы 1, Люсия ищет Джейсона в Vice City Hospital. Он лежит в палате 203 на втором этаже."
+      en: "In Discharge Time, the last Chapter 1 mission, Lucia looks for Jason at Vice City Hospital. He's in Room 203 on the second floor."
     status: verified
     confidence: medium
     spoiler: 2
@@ -291,8 +291,8 @@ claims:
 
   - id: story-heders-effluvia
     statement:
-      ru: "В Meet the Heders пара ужинает с Брайаном и Лори на крыше бара Effluvia в Vice City."
-      en: "In Meet the Heders the pair have dinner with Brian and Lori at the Effluvia rooftop bar in Vice City."
+      ru: "В миссии Meet the Heders Джейсон и Люсия ужинают с Брайаном и Лори в Effluvia, баре на крыше в Vice City."
+      en: "In the Meet the Heders mission Jason and Lucia have dinner with Brian and Lori at Effluvia, a rooftop bar in Vice City."
     status: verified
     confidence: low
     spoiler: 2

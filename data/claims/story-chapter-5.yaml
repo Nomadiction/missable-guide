@@ -11,8 +11,8 @@ chapter: chapter-5
 claims:
   - id: ch5-bird-start
     statement:
-      ru: "Bird in the Hand начинается сразу после Starting From Zero: пара просыпается в пентхаусе Джорджо, переодевается в гардеробе и идёт к нему в спортзал."
-      en: "Bird in the Hand starts right after Starting From Zero: the couple wakes in Giorgio's penthouse, changes at the wardrobe and meets him in the gym."
+      ru: "Bird in the Hand начинается сразу после Starting From Zero. Пара просыпается в пентхаусе Джорджо: переоденьтесь в гардеробе и идите к нему в спортзал."
+      en: "Bird in the Hand starts right after Starting From Zero. The couple wakes in Giorgio's penthouse: change at the wardrobe and meet him in the gym."
     status: verified
     confidence: medium
     spoiler: 2
@@ -29,8 +29,8 @@ claims:
 
   - id: ch5-bird-hero-switch
     statement:
-      ru: "В Bird in the Hand управление переходит от одного к другому: Люсия в бинокль осматривает базу береговой охраны, Джейсон летит к Кевину и пробирается на авиабазу, Люсия открывает ворота ангара, Джейсон сбивает истребители."
-      en: "In Bird in the Hand control switches: Lucia scouts the Coast Guard base through binoculars, Jason flies to Kevin and infiltrates the air base, Lucia opens the hangar doors, Jason shoots down the jets."
+      ru: "В Bird in the Hand вы играете за героев по очереди. Люсия осматривает в бинокль базу береговой охраны, Джейсон летит к Кевину и пробирается на авиабазу. Потом Люсия открывает ворота ангара, а Джейсон сбивает истребители."
+      en: "In Bird in the Hand you play as the two heroes in turn. Lucia scouts the Coast Guard base through binoculars, Jason flies to Kevin and infiltrates the air base. Then Lucia opens the hangar doors, and Jason shoots down the jets."
     status: verified
     confidence: medium
     spoiler: 2
@@ -47,8 +47,8 @@ claims:
 
   - id: ch5-bird-scout-all
     statement:
-      ru: "Миссия не идёт дальше, пока в бинокль не осмотрены все отмеченные точки базы, гайды насчитывают шесть."
-      en: "The mission does not move on until every marked point of the base is examined, guides count six."
+      ru: "Bird in the Hand не пойдёт дальше, пока вы не осмотрите в бинокль все отмеченные точки базы береговой охраны. Гайды насчитывают их шесть."
+      en: "Bird in the Hand won't move on until you have looked at every marked point of the Coast Guard base through the binoculars. Guides count six of them."
     status: verified
     confidence: medium
     spoiler: 2
@@ -65,8 +65,8 @@ claims:
 
   - id: ch5-bird-professional
     statement:
-      ru: "Бонус Professional в Bird in the Hand за то, что добрался до люка на крыше ангара незамеченным; бой его отменяет."
-      en: "Bird in the Hand's Professional bonus is for reaching the hangar roof hatch undetected; a fight loses it."
+      ru: "Чтобы получить бонус Professional в Bird in the Hand, доберитесь до люка на крыше ангара незамеченным. Если начнётся бой, бонус пропадёт."
+      en: "To get the Professional bonus in Bird in the Hand, reach the hangar roof hatch undetected. If a fight breaks out, you lose it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -83,8 +83,8 @@ claims:
 
   - id: ch5-bird-controls
     statement:
-      ru: "Ночью прибор ночного видения включается удержанием влево на крестовине, решётку стока режут, удерживая R2 и ведя резак стиком."
-      en: "At night, holding D-pad left toggles night vision; the drain grate is cut by holding R2 and moving the torch with the stick."
+      ru: "В ночной части Bird in the Hand зажмите влево на крестовине, чтобы включить прибор ночного видения. Чтобы разрезать решётку стока, держите R2 и ведите резак стиком."
+      en: "In the night part of Bird in the Hand, hold D-pad left to turn on night vision. To cut the drain grate, hold R2 and move the torch with the stick."
     status: verified
     confidence: medium
     spoiler: 2
@@ -99,8 +99,8 @@ claims:
 
   - id: ch5-bird-jets
     statement:
-      ru: "В конце Джейсон из ракетницы сбивает два истребителя: держать прицел, пока метка не покраснеет, и стрелять."
-      en: "At the end Jason downs two fighter jets with a rocket launcher: hold aim until the marker turns red, then fire."
+      ru: "В конце Bird in the Hand Джейсон сбивает из ракетницы два истребителя. Держите прицел, пока метка не покраснеет, и стреляйте."
+      en: "At the end of Bird in the Hand Jason downs two fighter jets with a rocket launcher. Hold your aim until the marker turns red, then fire."
     status: verified
     confidence: medium
     spoiler: 2
@@ -117,8 +117,8 @@ claims:
 
   - id: ch5-taking-liberties
     statement:
-      ru: "Taking Liberties начинается сама в пентхаусе после Bird in the Hand: дойти до спа у спортзала и за Джорджо в его кабинет. Это по сути ролик, без боя, выбора и награды."
-      en: "Taking Liberties starts by itself in the penthouse after Bird in the Hand: walk to the spa by the gym and follow Giorgio to his office. It is essentially a cutscene with no fight, choice or reward."
+      ru: "Taking Liberties начинается сама в пентхаусе после Bird in the Hand. Дойдите до спа у спортзала и идите за Джорджо в его кабинет. По сути это ролик: ни боя, ни выбора, ни награды."
+      en: "Taking Liberties starts by itself in the penthouse after Bird in the Hand. Walk to the spa by the gym and follow Giorgio to his office. It is essentially a cutscene: no fight, no choice, no reward."
     status: verified
     confidence: medium
     spoiler: 2
@@ -155,8 +155,8 @@ claims:
 
   - id: ch5-niko-cameo
     statement:
-      ru: "Нико Беллик из GTA IV появляется только в роликах: в Taking Liberties он приходит к Джорджо от албанской мафии из-за пропавших партий. По имени его не называют, в титрах он The Hitman."
-      en: "Niko Bellic from GTA IV appears only in cutscenes: in Taking Liberties he confronts Giorgio for the Albanian mob over lost shipments. He is not named; the credits list The Hitman."
+      ru: "Нико Беллик из GTA IV появляется только в роликах. В Taking Liberties он приходит к Джорджо от албанской мафии из-за пропавших партий. По имени его не называют, в титрах он The Hitman."
+      en: "Niko Bellic from GTA IV appears only in cutscenes. In Taking Liberties he confronts Giorgio for the Albanian mob over lost shipments. Nobody calls him by name, and the credits list him as The Hitman."
     status: verified
     confidence: medium
     spoiler: 2
@@ -173,8 +173,8 @@ claims:
 
   - id: ch5-niko-delivery
     statement:
-      ru: "Второй раз Нико появляется в конце Operation Savage Glory, когда пара отдаёт ему груз."
-      en: "Niko appears again at the end of Operation Savage Glory, when the couple hands him the shipment."
+      ru: "В конце Operation Savage Glory Нико Беллик появляется во второй раз: пара отдаёт ему груз."
+      en: "Niko Bellic appears for the second time at the end of Operation Savage Glory, when the couple hands him the shipment."
     status: verified
     confidence: medium
     spoiler: 2
@@ -189,8 +189,8 @@ claims:
 
   - id: ch5-vc-baby-start
     statement:
-      ru: "VC Baby даёт Маттиа: подойти к нему и Кэт на диване в гостиной пентхауса, в списке сюжета это Talk to Mattia."
-      en: "VC Baby is given by Mattia: walk up to him and Kat on the living-room sofa; the Story list calls it Talk to Mattia."
+      ru: "VC Baby даёт Маттиа: подойдите к нему и Кэт на диване в гостиной пентхауса. В списке сюжета это Talk to Mattia."
+      en: "Mattia gives VC Baby: walk up to him and Kat on the sofa in the penthouse living room. The story list calls it Talk to Mattia."
     status: verified
     confidence: medium
     spoiler: 2
@@ -207,8 +207,8 @@ claims:
 
   - id: ch5-vc-baby-refuse
     statement:
-      ru: "Если отказать Маттиа, миссия кончается почти сразу: он прыгает с балкона, ломает ногу и всё равно попадает в больницу."
-      en: "Refusing Mattia ends VC Baby almost at once: he jumps off the balcony, breaks his leg and ends up in hospital anyway."
+      ru: "Если отказать Маттиа, VC Baby кончится почти сразу: он прыгнет с балкона, сломает ногу и всё равно попадёт в больницу."
+      en: "If you refuse Mattia, VC Baby ends almost at once: he jumps off the balcony, breaks his leg and ends up in hospital anyway."
     status: verified
     confidence: medium
     spoiler: 2
@@ -225,8 +225,8 @@ claims:
 
   - id: ch5-vc-baby-credits
     statement:
-      ru: "Помощь Маттиа меняет сцену в титрах: он и Кэт с ребёнком в безопасности далеко от Leonida. Сразу награды нет."
-      en: "Helping Mattia changes a scene in the credits: he and Kat are safe with their baby far from Leonida. There is no immediate reward."
+      ru: "Если помочь Маттиа в VC Baby, изменится сцена в титрах: он и Кэт с ребёнком в безопасности далеко от Leonida. Сразу награды не дают."
+      en: "If you help Mattia in VC Baby, a scene in the credits changes: he and Kat are safe with their baby far from Leonida. You get no immediate reward."
     status: verified
     confidence: medium
     spoiler: 3
@@ -243,8 +243,8 @@ claims:
 
   - id: ch5-vc-baby-keyfob
     statement:
-      ru: "Чтобы помочь: Люсия отвлекает Дардана, бросив его телефон в бассейн, Джейсон берёт брелок гаража с дивана и на автомобильном лифте спускается в гараж Джорджо, где годится любая машина."
-      en: "To help: Lucia distracts Dardan by throwing his phone into the pool, Jason takes the garage key fob from the sofa and takes the car lift to Giorgio's garage, where any car will do."
+      ru: "Чтобы помочь Маттиа в VC Baby, Люсия отвлекает Дардана: бросает его телефон в бассейн. Джейсон берёт с дивана брелок гаража и спускается на автомобильном лифте в гараж Джорджо. Машину там берите любую."
+      en: "To help Mattia in VC Baby, Lucia distracts Dardan by throwing his phone into the pool. Jason takes the garage key fob from the sofa and rides the car lift down to Giorgio's garage. Any car there will do."
     status: verified
     confidence: medium
     spoiler: 2
@@ -261,8 +261,8 @@ claims:
 
   - id: ch5-vc-baby-handshake
     statement:
-      ru: "В больнице Маттиа протягивает Джейсону руку, пожать её или нет на выбор; последствий источники не называют."
-      en: "At the hospital Mattia offers Jason a handshake to take or refuse; sources name no consequence."
+      ru: "В больнице в миссии VC Baby Маттиа протягивает Джейсону руку. Пожать её или нет, решаете вы: последствий источники не называют."
+      en: "At the hospital in VC Baby Mattia offers Jason his hand. Shake it or not, it's up to you: sources name no consequence."
     status: verified
     confidence: medium
     spoiler: 2
@@ -277,8 +277,8 @@ claims:
 
   - id: ch5-doggie-bag-start
     statement:
-      ru: "Doggie Bag даёт Винни на балконе у бассейна (Meet Vinny в списке), часть на круизном лайнере играется за Люсию."
-      en: "Doggie Bag is given by Vinny on the pool balcony (Meet Vinny in the list), and the cruise ship part is played as Lucia."
+      ru: "Doggie Bag даёт Винни на балконе у бассейна, в списке сюжета это Meet Vinny. На круизном лайнере вы играете за Люсию."
+      en: "Vinny gives Doggie Bag on the pool balcony, and the story list calls it Meet Vinny. You play the cruise ship part as Lucia."
     status: verified
     confidence: medium
     spoiler: 2
@@ -295,8 +295,8 @@ claims:
 
   - id: ch5-doggie-bag-nonlethal
     statement:
-      ru: "В Doggie Bag пистолет Люсии с глушителем стреляет несмертельными патронами: выстрел в голову только оглушает охранника."
-      en: "In Doggie Bag Lucia's silenced pistol fires non-lethal rounds: a headshot only knocks a guard out."
+      ru: "В Doggie Bag пистолет Люсии с глушителем стреляет несмертельными патронами: даже выстрел в голову только оглушит охранника."
+      en: "In Doggie Bag Lucia's silenced pistol fires non-lethal rounds: even a headshot only knocks a guard out."
     status: verified
     confidence: medium
     spoiler: 2
@@ -311,8 +311,8 @@ claims:
 
   - id: ch5-doggie-bag-rocco
     statement:
-      ru: "Рокко у бассейна на верхней палубе: дождаться, пока подойдёт, дать печенье со снотворным (подсказка Praise), поднять уснувшего и нести в зону посадки на юго-восточном краю лайнера."
-      en: "Rocco is by the pool on the top deck: wait for him to come close, give the drugged biscuit (the prompt reads Praise), pick him up asleep and carry him to the landing zone at the south-east end of the ship."
+      ru: "В Doggie Bag ищите Рокко у бассейна на верхней палубе лайнера. Дождитесь, пока он подойдёт, и дайте печенье со снотворным (подсказка Praise). Когда он уснёт, поднимите его и несите в зону посадки на юго-восточном краю лайнера."
+      en: "In Doggie Bag look for Rocco by the pool on the ship's top deck. Wait for him to come close and give him the drugged biscuit (the prompt reads Praise). Once he is asleep, pick him up and carry him to the landing zone at the south-east end of the ship."
     status: verified
     confidence: medium
     spoiler: 2
@@ -329,8 +329,8 @@ claims:
 
   - id: ch5-savage-glory-unlock
     statement:
-      ru: "Operation Savage Glory открывается только после Doggie Bag и VC Baby, даёт её Винни в пентхаусе."
-      en: "Operation Savage Glory opens only after both Doggie Bag and VC Baby; Vinny gives it in the penthouse."
+      ru: "Operation Savage Glory откроется, только когда пройдены и Doggie Bag, и VC Baby. Её даёт Винни в пентхаусе."
+      en: "Operation Savage Glory opens only after both Doggie Bag and VC Baby. Vinny gives it in the penthouse."
     status: verified
     confidence: medium
     spoiler: 2
@@ -347,8 +347,8 @@ claims:
 
   - id: ch5-savage-glory-split
     statement:
-      ru: "В Savage Glory команды чередуются: Люсия с ORCA минирует мост, поднимает его и через тоннель проникает на базу береговой охраны, Джейсон с вертолёта зачищает грузовое судно и идёт за Рокко к контейнерам. В конце Люсия висит в грузовой сетке под вертолётом и отбивается от погони."
-      en: "Savage Glory alternates teams: Lucia with the ORCAs mines the bridge, raises it and enters the Coast Guard base through a tunnel, Jason clears the cargo ship from a helicopter and follows Rocco to the containers. At the end Lucia rides the cargo net under the helicopter fighting off pursuers."
+      ru: "В Savage Glory команды чередуются. Люсия с ORCA минирует мост, поднимает его и через тоннель проникает на базу береговой охраны. Джейсон с вертолёта зачищает грузовое судно и идёт за Рокко к контейнерам. В конце Люсия висит в грузовой сетке под вертолётом и отбивается от погони."
+      en: "Savage Glory alternates between two teams. Lucia and the ORCAs mine the bridge, raise it and enter the Coast Guard base through a tunnel. Jason clears the cargo ship from a helicopter and follows Rocco to the containers. At the end Lucia hangs in the cargo net under the helicopter and fights off pursuers."
     status: verified
     confidence: medium
     spoiler: 2
@@ -365,8 +365,8 @@ claims:
 
   - id: ch5-savage-glory-fail
     statement:
-      ru: "Миссия проваливается, если патруль береговой охраны заметит Люсию у опоры моста: надо переждать, пока он пройдёт."
-      en: "The mission fails if the Coast Guard patrol spots Lucia at the bridge pillar: wait for it to pass."
+      ru: "Если в Operation Savage Glory патруль береговой охраны заметит Люсию у опоры моста, миссия провалится. Переждите, пока он пройдёт."
+      en: "If the Coast Guard patrol spots Lucia at the bridge pillar in Operation Savage Glory, the mission fails. Wait for it to pass."
     status: verified
     confidence: medium
     spoiler: 2
@@ -381,8 +381,8 @@ claims:
 
   - id: ch5-savage-glory-gear-back
     statement:
-      ru: "После Savage Glory возвращаются гардероб, оружие и снаряжение, а лифт пентхауса ездит в гараж и на вертолётную площадку."
-      en: "After Savage Glory the wardrobe, weapons and gear come back, and the penthouse lift goes to the garage and helipad."
+      ru: "После Savage Glory вам возвращают гардероб, оружие и снаряжение. Лифт пентхауса после неё ездит в гараж и на вертолётную площадку."
+      en: "After Savage Glory you get your wardrobe, weapons and gear back. The penthouse lift then goes to the garage and the helipad."
     status: verified
     confidence: medium
     spoiler: 2
@@ -417,8 +417,8 @@ claims:
 
   - id: ch5-honest-abe-trigger
     statement:
-      ru: "Honest Abe начинается, когда после Savage Glory впервые спускаешься на лифте из пентхауса: ехать в офис Эйба в Lucretia Law Group в Downtown и смотреть один ролик, без боя и выбора."
-      en: "Honest Abe starts the first time you take the penthouse lift down after Savage Glory: drive to Abe's office at Lucretia Law Group in Downtown and watch one cutscene, no fight, no choice."
+      ru: "Honest Abe начинается, когда вы впервые после Savage Glory спускаетесь на лифте из пентхауса. Поезжайте в офис Эйба в Lucretia Law Group в Downtown. Там вас ждёт один ролик, без боя и выбора."
+      en: "Honest Abe starts the first time you take the penthouse lift down after Savage Glory. Drive to Abe's office at Lucretia Law Group in Downtown. There you watch one cutscene, with no fight and no choice."
     status: verified
     confidence: medium
     spoiler: 2
@@ -437,8 +437,8 @@ claims:
 
   - id: ch5-honest-abe-savings
     statement:
-      ru: "В Honest Abe стоит перевести как можно больше денег в Family Savings: деньги вне сбережений к финалу можно потерять."
-      en: "In Honest Abe, move as much money as you can into Family Savings: money outside the savings can be lost by the finale."
+      ru: "В Honest Abe переведите в Family Savings как можно больше денег: то, что останется вне сбережений, к финалу можно потерять."
+      en: "In Honest Abe, move as much money as you can into Family Savings: whatever stays outside the savings can be lost by the finale."
     status: verified
     confidence: medium
     spoiler: 3
@@ -455,8 +455,8 @@ claims:
 
   - id: ch5-unfinished-business
     statement:
-      ru: "После Honest Abe в списке появляется Unfinished Business без метки на карте: это последнее свободное время перед финалом, под ним строка Pay Abe's Fee."
-      en: "After Honest Abe the list shows Unfinished Business with no map marker: the last free roam before the finale, with Pay Abe's Fee under it."
+      ru: "После Honest Abe в списке появляется Unfinished Business без метки на карте, а под ним строка Pay Abe's Fee. Это последнее свободное время перед финалом."
+      en: "After Honest Abe the list shows Unfinished Business with no map marker, and Pay Abe's Fee under it. This is the last free roam before the finale."
     status: verified
     confidence: medium
     spoiler: 2
@@ -473,8 +473,8 @@ claims:
 
   - id: ch5-fee-no-travel
     statement:
-      ru: "Pay Abe's Fee не требует поездки: деньги уходят с телефона через BuckMe, шаг закрывается сразу, Эйб звонит и зовёт подписать бумаги, и в его офисе начинается Protective Custody."
-      en: "Pay Abe's Fee needs no trip: send the money from the phone through BuckMe, the step closes at once, Abe calls to invite the couple to sign, and Protective Custody starts at his office."
+      ru: "Для Pay Abe's Fee никуда ехать не надо: переведите деньги с телефона через BuckMe, и шаг сразу закроется. Эйб позвонит и позовёт подписать бумаги, а в его офисе начнётся Protective Custody."
+      en: "You don't have to go anywhere for Pay Abe's Fee: send the money from your phone through BuckMe, and the step closes at once. Abe calls and invites the couple to sign the papers, and Protective Custody starts at his office."
     status: verified
     confidence: medium
     spoiler: 2
@@ -491,8 +491,8 @@ claims:
 
   - id: ch5-pc-8ball
     statement:
-      ru: "В начале Protective Custody Люсии предлагают забить восьмой шар от трёх бортов; удар необязателен и меняет только реплики Джорджо."
-      en: "At the start of Protective Custody Lucia may sink the 8-ball off three cushions; it is optional and changes only Giorgio's lines."
+      ru: "В начале Protective Custody Люсии предлагают забить восьмой шар от трёх бортов. Бить не обязательно: от удара меняются только реплики Джорджо."
+      en: "At the start of Protective Custody Lucia is offered a shot at the 8-ball off three cushions. It's optional and changes only Giorgio's lines."
     status: verified
     confidence: medium
     spoiler: 3
@@ -509,8 +509,8 @@ claims:
 
   - id: ch5-pc-structure
     statement:
-      ru: "Protective Custody: Джейсон оставляет передачу на скамейке в Panos Plaza, Джорджо их сдаёт и обоих арестовывают, Люсия уходит из засады на конвой и едет к участку, Джейсон с Фицроем пробивается из участка и отбивает штурм NOOSE, потом оба бьются с отрядом Мендеса."
-      en: "Protective Custody: Jason makes the drop at a bench in Panos Plaza, Giorgio betrays them and both are arrested, Lucia escapes an ambush on the transport and rides to the precinct, Jason with Fitzroy fights out of the precinct through a NOOSE assault, then both fight Mendez's task force."
+      ru: "В Protective Custody Джейсон оставляет передачу на скамейке в Panos Plaza, но Джорджо их сдаёт, и обоих арестовывают. Люсия уходит из засады на конвой и едет к участку. Джейсон с Фицроем пробивается из участка и отбивает штурм NOOSE. Потом оба бьются с отрядом Мендеса."
+      en: "In Protective Custody Jason makes the drop at a bench in Panos Plaza, but Giorgio betrays them and both are arrested. Lucia escapes an ambush on the transport and rides to the precinct. Jason and Fitzroy fight their way out of the precinct through a NOOSE assault. Then both fight Mendez's task force."
     status: verified
     confidence: medium
     spoiler: 3
@@ -529,8 +529,8 @@ claims:
 
   - id: ch5-pc-spotted-ok
     statement:
-      ru: "Если полиция заметит Люсию во дворах Hamlet, миссия не проваливается, просто начинается перестрелка."
-      en: "If police spot Lucia in the Hamlet yards, the mission does not fail, a fight just starts."
+      ru: "Если в Protective Custody полиция заметит Люсию во дворах Hamlet, миссия не провалится: просто начнётся перестрелка."
+      en: "If the police spot Lucia in the Hamlet yards in Protective Custody, the mission doesn't fail: it just turns into a shootout."
     status: verified
     confidence: medium
     spoiler: 3
@@ -545,8 +545,8 @@ claims:
 
   - id: ch5-pc-mendez-fight
     statement:
-      ru: "Мендес бьёт из пулемёта на пикапе: прятаться, пока стреляет, отвечать, когда замолчит. В багажниках машин NOOSE оружие и припасы."
-      en: "Mendez fires a mounted gun from his truck: hide while he fires, shoot back when he stops. NOOSE car trunks hold weapons and supplies."
+      ru: "В Protective Custody Мендес бьёт из пулемёта на пикапе: прячьтесь, пока он стреляет, и отвечайте, когда замолчит. Оружие и припасы есть в багажниках машин NOOSE."
+      en: "In Protective Custody Mendez fires a mounted gun from his truck: hide while he shoots and fire back when he stops. There are weapons and supplies in the trunks of the NOOSE cars."
     status: verified
     confidence: medium
     spoiler: 3
@@ -561,8 +561,8 @@ claims:
 
   - id: ch5-take-deal-timing
     statement:
-      ru: "После боя сначала доступен только Shoot Mendez, а Take Deal появляется, если не стрелять и дать Мендесу договорить."
-      en: "After the fight only Shoot Mendez is offered at first; Take Deal appears if you hold fire and let Mendez keep talking."
+      ru: "После боя с Мендесом в Protective Custody сначала доступен только Shoot Mendez. Чтобы появился Take Deal, не стреляйте и дайте Мендесу договорить."
+      en: "After the fight with Mendez in Protective Custody only Shoot Mendez is offered at first. To get Take Deal, hold your fire and let Mendez finish talking."
     status: verified
     confidence: medium
     spoiler: 3
@@ -579,8 +579,8 @@ claims:
 
   - id: ch5-take-deal-path
     statement:
-      ru: "После сделки The End of the Road всё равно играется, но ведёт её Мендес (снаряжение на складе), а концовка на болоте идёт после бегства из пентхауса, без моста."
-      en: "After the deal The End of the Road is still played, led by Mendez (loadout at a warehouse), and the swamp ending follows the penthouse escape, without the bridge."
+      ru: "После сделки с Мендесом вы всё равно играете The End of the Road, но ведёт её Мендес, а снаряжение берут на складе. Концовка на болоте идёт после бегства из пентхауса, без моста."
+      en: "After the deal with Mendez you still play The End of the Road, but he leads it, and you gear up at a warehouse. The swamp ending follows the penthouse escape, without the bridge."
     status: disputed
     confidence: low
     spoiler: 3
@@ -596,8 +596,8 @@ claims:
         note: "Болото без моста"
     variants:
       - statement:
-          ru: "После сделки The End of the Road пропускается, Мендес предаёт пару в отдельной концовке."
-          en: "After the deal The End of the Road is skipped and Mendez betrays the couple in a separate ending."
+          ru: "После сделки с Мендесом The End of the Road пропускается: он предаёт пару в отдельной концовке."
+          en: "After the deal with Mendez The End of the Road is skipped: he betrays the couple in a separate ending."
         sources:
           - source: vgc-shoot-mendez
             note: "Миссия пропускается"
@@ -606,8 +606,8 @@ claims:
 
   - id: ch5-eotr-start-loadout
     statement:
-      ru: "The End of the Road начинается сама в ангаре Брайана в Key Lento; шаг выбора оружия последний шанс взять оружие, бронежилеты и взрывчатку перед долгим боем."
-      en: "The End of the Road starts by itself at Brian's hangar in Key Lento; the weapon step is the last chance to take guns, armor and explosives before a long fight."
+      ru: "The End of the Road начинается сама в ангаре Брайана в Key Lento. На шаге выбора оружия возьмите оружие, бронежилеты и взрывчатку: это последний шанс перед долгим боем."
+      en: "The End of the Road starts by itself at Brian's hangar in Key Lento. Take guns, armor and explosives at the weapon step: it is your last chance before a long fight."
     status: verified
     confidence: medium
     spoiler: 3
@@ -626,8 +626,8 @@ claims:
 
   - id: ch5-eotr-structure
     statement:
-      ru: "В The End of the Road Люсия прикрывает с вертолёта, Джейсон пробивается через пентхаус Джорджо к жёсткому диску, потом Люсия уходит с падающего крана, Джейсон вытаскивает её из-под завала в гараже, и оба уезжают от вертолёта; в прыжке надо стрелять по его экипажу."
-      en: "In The End of the Road Lucia covers from a helicopter while Jason fights through Giorgio's penthouse to the hard drive, then Lucia escapes a falling crane, Jason pulls her from the rubble in the garage, and both drive off chased by a helicopter; shoot its crew during the jump."
+      ru: "В The End of the Road Люсия прикрывает с вертолёта, а Джейсон пробивается через пентхаус Джорджо к жёсткому диску. Потом Люсия уходит с падающего крана, и Джейсон вытаскивает её из-под завала в гараже. Оба уезжают от вертолёта: в прыжке стреляйте по его экипажу."
+      en: "In The End of the Road Lucia covers from a helicopter while Jason fights through Giorgio's penthouse to the hard drive. Then Lucia escapes a falling crane, and Jason pulls her from the rubble in the garage. Both drive off chased by a helicopter: shoot its crew during the jump."
     status: verified
     confidence: medium
     spoiler: 3
@@ -644,8 +644,8 @@ claims:
 
   - id: ch5-eotr-bridge
     statement:
-      ru: "После башни пара едет к Кэлу на Keys, там небезопасно, и дальше на Fleming Key, где полиция перекрывает мост и появляется последний выбор."
-      en: "After the tower the couple drives to Cal's in the Keys, finds it unsafe and goes on to Fleming Key, where police block the bridge and the final choice appears."
+      ru: "В The End of the Road после башни пара едет к Кэлу на Keys, но там небезопасно. Дальше они едут на Fleming Key, где полиция перекрывает мост и появляется последний выбор."
+      en: "In The End of the Road, after the tower the couple drives to Cal's in the Keys, but it isn't safe there. They go on to Fleming Key, where police block the bridge and the final choice appears."
     status: verified
     confidence: medium
     spoiler: 3

@@ -70,8 +70,8 @@ sections:
 claims:
   - id: clothes-store-chains
     statement:
-      ru: "Магазины одежды делятся по цене и стилю: дешёвые Bargain World и Dr Froogal, повседневные This / That и MID, спортивная Eris и вечерняя Nola."
-      en: "Clothing stores split by price and style: cheap Bargain World and Dr Froogal, casual This / That and MID, sporty Eris and nightlife Nola."
+      ru: "Магазины одежды отличаются ценой и стилем. Bargain World и Dr Froogal дешёвые, This / That и MID повседневные, Eris спортивный, а Nola вечерний."
+      en: "Clothing stores differ in price and style. Bargain World and Dr Froogal are cheap, This / That and MID are casual, Eris is sporty and Nola is for nightlife."
     status: verified
     confidence: medium
     spoiler: 1
@@ -88,8 +88,8 @@ claims:
 
   - id: clothes-store-count
     statement:
-      ru: "На карте около 67 точек с одеждой, считая сувенирные и секонд-хенды. Отдельных названий магазинов около 40: сети повторяются по округам."
-      en: "The map has about 67 clothing-store locations, counting souvenir and thrift shops. There are about 40 distinct store names, since chains repeat across counties."
+      ru: "На карте около 67 точек с одеждой, считая сувенирные и секонд-хенды. Разных названий около 40, потому что сети повторяются по округам."
+      en: "The map has about 67 clothing stores, counting souvenir and thrift shops. There are about 40 different names, because chains repeat across counties."
     status: verified
     confidence: low
     spoiler: 1
@@ -130,8 +130,8 @@ claims:
 
   - id: clothes-price-range
     statement:
-      ru: "Вещи стоят от $5 в Bargain World до $8 400 в De'Luge Swimwear."
-      en: "Items cost from $5 at Bargain World to $8,400 at De'Luge Swimwear."
+      ru: "Одежда в магазинах стоит от $5 в Bargain World до $8 400 в De'Luge Swimwear."
+      en: "Clothes in stores cost from $5 at Bargain World to $8,400 at De'Luge Swimwear."
     status: verified
     confidence: low
     spoiler: 1
@@ -164,8 +164,8 @@ claims:
 
   - id: store-changing-rooms
     statement:
-      ru: "В большинстве магазинов одежды и в спортзалах есть примерочная: там можно переодеться в свои вещи и положить наряды в багажник."
-      en: "Most clothing stores and gyms have a changing room where you can change into owned clothes and load outfits into the trunk."
+      ru: "В большинстве магазинов одежды и в спортзалах есть примерочная. В ней можно переодеться в свои вещи и положить наряды в багажник."
+      en: "Most clothing stores and gyms have a changing room. There you can change into clothes you own and load outfits into the trunk."
     status: verified
     confidence: medium
     spoiler: 1
@@ -182,8 +182,8 @@ claims:
 
   - id: trunk-registered-only
     statement:
-      ru: "Наряды хранятся только в багажнике зарегистрированной личной машины, лимит в пять нарядов не растёт, а если машину эвакуировали или разбили, до них не добраться."
-      en: "Outfits are kept only in a registered personal vehicle's trunk, the five-outfit cap does not grow, and an impounded or wrecked car cuts you off from them."
+      ru: "Наряды хранятся только в багажнике зарегистрированной личной машины. Туда помещается пять нарядов, и лимит не растёт. Если машину эвакуировали или разбили, до нарядов не добраться."
+      en: "Outfits are kept only in the trunk of a registered personal vehicle. It holds five, and that limit doesn't grow. If the car is impounded or wrecked, you can't get to the outfits."
     status: verified
     confidence: low
     spoiler: 1
@@ -200,8 +200,8 @@ claims:
 
   - id: throwaway-outfit
     statement:
-      ru: "В любом магазине одежды можно пригрозить продавцу оружием и забрать одноразовый наряд, это сбрасывает примету одежды."
-      en: "In any clothing store you can threaten staff with a weapon and take a throwaway outfit, which clears the outfit heat."
+      ru: "В любом магазине одежды можно пригрозить продавцу оружием и забрать одноразовый наряд. Это сбросит примету одежды."
+      en: "In any clothing store you can threaten the staff with a weapon and take a throwaway outfit. That clears your clothes from the police description."
     status: verified
     confidence: medium
     spoiler: 1
@@ -216,8 +216,8 @@ claims:
 
   - id: clothes-once-hair-again
     statement:
-      ru: "Одежда покупается один раз и остаётся, а за причёску платят при каждой смене, даже если возвращаешь старую."
-      en: "Clothes are bought once and kept, while a hairstyle is paid for every time, even going back to an old one."
+      ru: "Одежду вы покупаете один раз, и она остаётся у вас. За причёску платите при каждой смене, даже если возвращаете старую."
+      en: "You buy clothes once and keep them. You pay for a hairstyle every time you change it, even when you go back to an old one."
     status: verified
     confidence: medium
     spoiler: 1
@@ -232,8 +232,8 @@ claims:
 
   - id: well-dressed
     statement:
-      ru: "Испытание Well Dressed в разделе Shopping засчитывается, когда суммарно потрачено больше $5 000 на одежду."
-      en: "The Shopping challenge Well Dressed counts once you have spent over $5,000 on clothing in total."
+      ru: "Испытание Well Dressed из раздела Shopping засчитают, когда вы потратите на одежду в сумме больше $5 000."
+      en: "The Well Dressed challenge under Shopping counts once you have spent over $5,000 on clothing in total."
     status: verified
     confidence: medium
     spoiler: 1
@@ -248,8 +248,8 @@ claims:
 
   - id: found-accessories-save
     statement:
-      ru: "Найденные шляпы, очки и другие аксессуары пропадают, если не убрать их в гардероб."
-      en: "Found hats, glasses and other accessories are lost unless you store them in the wardrobe."
+      ru: "Найденные шляпы, очки и другие аксессуары убирайте в гардероб, иначе они пропадут."
+      en: "Store the hats, glasses and other accessories you find in the wardrobe, or you lose them."
     status: verified
     confidence: low
     spoiler: 1
@@ -266,8 +266,8 @@ claims:
 
   - id: edition-outfits-wardrobe
     statement:
-      ru: "Наряды из Vintage Vice City Pack и Ultimate Edition в магазинах не продаются: они сами появляются в гардеробе, когда сюжет доходит до нужного места."
-      en: "Vintage Vice City Pack and Ultimate Edition outfits are not sold in stores: they appear in the wardrobe once the story reaches the right point."
+      ru: "Наряды из Vintage Vice City Pack и Ultimate Edition в магазинах не продаются. Они сами появятся в гардеробе, когда сюжет дойдёт до нужного места."
+      en: "You can't buy the Vintage Vice City Pack and Ultimate Edition outfits in stores. They appear in your wardrobe once the story reaches the right point."
     status: verified
     confidence: low
     spoiler: 1
@@ -284,8 +284,8 @@ claims:
 
   - id: masks-where
     statement:
-      ru: "Маски (гетры, банданы, балаклавы) продают Ammu-Nation и часть магазинов одежды, например Suburban и Stock 305 (Ultimate Edition); первая по пути в Chuck's Tackle & Shot в Key Lento."
-      en: "Masks (neck gaiters, bandanas, ski masks) are sold at Ammu-Nation and some clothing stores such as Suburban and Stock 305 (Ultimate Edition); the first on your way is at Chuck's Tackle & Shot in Key Lento."
+      ru: "Маски (гетры, банданы, балаклавы) продают в Ammu-Nation и в части магазинов одежды, например в Suburban и Stock 305 (Ultimate Edition). Первый магазин с масками по пути: Chuck's Tackle & Shot в Key Lento."
+      en: "Masks (neck gaiters, bandanas, ski masks) are sold at Ammu-Nation and some clothing stores such as Suburban and Stock 305 (Ultimate Edition). The first place on your way that sells them is Chuck's Tackle & Shot in Key Lento."
     status: verified
     confidence: low
     spoiler: 1
@@ -302,8 +302,8 @@ claims:
 
   - id: stores-always-open
     statement:
-      ru: "Магазины открыты круглосуточно: в Rockstar объяснили это удобством для игрока."
-      en: "Stores are open around the clock: Rockstar explained it as convenience for the player."
+      ru: "Магазины открыты круглосуточно. В Rockstar объяснили, что так удобнее игроку."
+      en: "Stores are open around the clock. Rockstar said this is for the player's convenience."
     status: disputed
     confidence: low
     spoiler: 1
@@ -318,15 +318,15 @@ claims:
     variants:
       - statement:
           ru: "Часть магазинов ночью закрыта."
-          en: "Some shops close at night."
+          en: "Some shops are closed at night."
         sources:
           - source: redbull-beginners
             note: "Some shops close at night"
 
   - id: salon-count
     statement:
-      ru: "Парикмахерских и салонов красоты на карте 18, они в фильтре Style, раздел Hair & Beauty."
-      en: "The map has 18 barbers and beauty salons, under the Style filter, Hair & Beauty."
+      ru: "На карте 18 парикмахерских и салонов красоты. Ищите их в фильтре Style, раздел Hair & Beauty."
+      en: "The map has 18 barbers and beauty salons. Look for them in the Style filter, under Hair & Beauty."
     status: verified
     confidence: medium
     spoiler: 1
@@ -361,8 +361,8 @@ claims:
 
   - id: salon-mirror
     statement:
-      ru: "Зеркало в ванной убежища бесплатно, но только укорачивает причёску или сбривает бороду."
-      en: "The safehouse bathroom mirror is free but only shortens hair or shaves the beard."
+      ru: "Зеркало в ванной убежища бесплатно, но с ним можно только укоротить причёску или сбрить бороду."
+      en: "The safehouse bathroom mirror is free, but you can only shorten your hair or shave your beard there."
     status: verified
     confidence: medium
     spoiler: 1
@@ -377,8 +377,8 @@ claims:
 
   - id: hair-no-growth
     statement:
-      ru: "Волосы и борода сами не растут, длинную бороду покупают у парикмахера."
-      en: "Hair and beard do not grow on their own; a long beard is bought at a barber."
+      ru: "Волосы и борода сами не растут. Длинную бороду покупайте у парикмахера."
+      en: "Hair and beards don't grow on their own. To get a long beard, buy it at a barber."
     status: verified
     confidence: low
     spoiler: 1
@@ -395,8 +395,8 @@ claims:
 
   - id: styles-gtaplus-discount
     statement:
-      ru: "С GTA+ в части магазинов, у парикмахеров и в тату-салонах скидка около 10%: например, стиль из журнала стоит $157 вместо $175."
-      en: "GTA+ gives about 10% off at selected stores, hairdressers and tattoo parlours: a magazine style costs $157 instead of $175, for example."
+      ru: "С GTA+ в части магазинов, у парикмахеров и в тату-салонах скидка около 10%. Например, стиль из журнала стоит $157 вместо $175."
+      en: "With GTA+ you get about 10% off at some stores, hairdressers and tattoo parlours. A magazine style, for example, costs $157 instead of $175."
     status: verified
     confidence: low
     spoiler: 1
@@ -413,8 +413,8 @@ claims:
 
   - id: tattoo-shop-places
     statement:
-      ru: "Twa Ponya стоит в La Perle, Inkomplete в Rockridge, Hyper Ink в Little Cuba, Dominion Ink в Downtown, Blood Sugar в Ambrosia."
-      en: "Twa Ponya is in La Perle, Inkomplete in Rockridge, Hyper Ink in Little Cuba, Dominion Ink in Downtown, Blood Sugar in Ambrosia."
+      ru: "Где искать тату-салоны: Twa Ponya в La Perle, Inkomplete в Rockridge, Hyper Ink в Little Cuba, Dominion Ink в Downtown, Blood Sugar в Ambrosia."
+      en: "Where to find tattoo parlours: Twa Ponya in La Perle, Inkomplete in Rockridge, Hyper Ink in Little Cuba, Dominion Ink in Downtown, Blood Sugar in Ambrosia."
     status: verified
     confidence: medium
     spoiler: 1
@@ -429,8 +429,8 @@ claims:
 
   - id: tattoo-shop-count
     statement:
-      ru: "Тату-салонов 11, у каждого свой стиль, а Electric Fang в Stockyard есть только в Ultimate Edition."
-      en: "There are 11 tattoo parlours, each with its own style, and Electric Fang in Stockyard is Ultimate Edition only."
+      ru: "В игре 11 тату-салонов, у каждого свой стиль. Electric Fang в Stockyard есть только в Ultimate Edition."
+      en: "The game has 11 tattoo parlours, each with its own style. Electric Fang in Stockyard is Ultimate Edition only."
     status: verified
     confidence: medium
     spoiler: 1
@@ -448,7 +448,7 @@ claims:
   - id: tattoo-top-prices
     statement:
       ru: "Самые дорогие татуировки стоят тысячи долларов: Bubblegum Power $13 500, Three-Eyed Dog Witch $12 285, Fatalitas $9 700."
-      en: "The dearest tattoos cost thousands: Bubblegum Power $13,500, Three-Eyed Dog Witch $12,285, Fatalitas $9,700."
+      en: "The most expensive tattoos cost thousands: Bubblegum Power $13,500, Three-Eyed Dog Witch $12,285, Fatalitas $9,700."
     status: verified
     confidence: medium
     spoiler: 1
@@ -465,8 +465,8 @@ claims:
 
   - id: tattoo-zones-levels
     statement:
-      ru: "Многие рисунки бывают контурными, с тенью и цветными, и каждый следующий вид дороже."
-      en: "Many designs come as outline, shaded and coloured versions, each pricier than the last."
+      ru: "Многие татуировки бывают контурными, с тенью и цветными. Каждый следующий вид дороже."
+      en: "Many tattoos come as outline, shaded and coloured versions. Each one costs more than the last."
     status: verified
     confidence: low
     spoiler: 1
@@ -485,8 +485,8 @@ claims:
 
   - id: tattoo-bank-only
     statement:
-      ru: "Татуировки дороже $1 000 оплачиваются только со счёта BuckMe, наличными нельзя."
-      en: "Tattoos over $1,000 can only be paid from a BuckMe account, not with cash."
+      ru: "Татуировки дороже $1 000 можно оплатить только со счёта BuckMe, наличные не подойдут."
+      en: "You can pay for tattoos over $1,000 only from your BuckMe account, not with cash."
     status: verified
     confidence: low
     spoiler: 1
@@ -505,8 +505,8 @@ claims:
 
   - id: tattoo-removal
     statement:
-      ru: "Татуировку можно свести в салоне за $250."
-      en: "A tattoo can be removed at a parlour for $250."
+      ru: "Свести татуировку в салоне стоит $250."
+      en: "Having a tattoo removed at a parlour costs $250."
     status: verified
     confidence: low
     spoiler: 1
@@ -539,8 +539,8 @@ claims:
 
   - id: body-two-scales
     statement:
-      ru: "Телосложение в приложении Fitness описано двумя шкалами, мышцы и жир, отсюда типы вроде Lean, Athletic или Overweight Strong."
-      en: "Body shape in the Fitness app is described by two scales, muscle and body fat, giving types such as Lean, Athletic or Overweight Strong."
+      ru: "Приложение Fitness описывает телосложение двумя шкалами: мышцы и жир. Из них складываются типы вроде Lean, Athletic или Overweight Strong."
+      en: "The Fitness app describes body shape with two scales: muscle and body fat. Together they give types such as Lean, Athletic or Overweight Strong."
     status: verified
     confidence: medium
     spoiler: 1
@@ -555,8 +555,8 @@ claims:
 
   - id: body-gain-weight
     statement:
-      ru: "Чтобы набрать вес, нужно переедать, например фастфудом, и спать без тренировок: изменение приходит после сна."
-      en: "To gain weight, overeat, fast food for example, and sleep without working out: the change lands after sleeping."
+      ru: "Чтобы набрать вес, переедайте, например фастфудом, и ложитесь спать без тренировок. Вес изменится после сна."
+      en: "To gain weight, overeat, fast food for example, and go to sleep without working out. The change comes after you sleep."
     status: verified
     confidence: medium
     spoiler: 1
@@ -573,8 +573,8 @@ claims:
 
   - id: body-max-weight
     statement:
-      ru: "Даже максимальный вес выглядит умеренно: около 215 фунтов у Джейсона и 142 у Люсии."
-      en: "Even maximum weight looks modest: about 215 lb for Jason and 142 lb for Lucia."
+      ru: "Даже при максимальном весе герои не выглядят очень толстыми: около 215 фунтов у Джейсона и 142 у Люсии."
+      en: "Even at maximum weight the characters don't look very fat: about 215 lb for Jason and 142 lb for Lucia."
     status: verified
     confidence: low
     spoiler: 1
@@ -589,8 +589,8 @@ claims:
 
   - id: hunger-recovery
     statement:
-      ru: "Голод мешает восстановлению здоровья, пока герой не поест."
-      en: "Hunger affects health recovery until the character eats."
+      ru: "Голод мешает восстановлению здоровья, пока вы не поедите."
+      en: "Hunger hampers health recovery until you eat."
     status: verified
     confidence: low
     spoiler: 1
@@ -607,8 +607,8 @@ claims:
 
   - id: gyms-membership
     statement:
-      ru: "В восьми спортзалах нужен абонемент, от $250 в Grand Majestic Gym до $1 800 в Ajax Gym."
-      en: "Eight gyms need a membership, from $250 at Grand Majestic Gym to $1,800 at Ajax Gym."
+      ru: "В восьми спортзалах нужен абонемент. Цены от $250 в Grand Majestic Gym до $1 800 в Ajax Gym."
+      en: "Eight gyms need a membership. Prices run from $250 at Grand Majestic Gym to $1,800 at Ajax Gym."
     status: verified
     confidence: low
     spoiler: 1
@@ -623,8 +623,8 @@ claims:
 
   - id: zombix-heal
     statement:
-      ru: "Здоровье восстанавливает Zombix: его покупают в магазинах, например за $15, и пьют через L1 и квадрат."
-      en: "Zombix restores health: it is bought in shops, for example at $15, and used with L1 and Square."
+      ru: "Чтобы восстановить здоровье, выпейте Zombix: L1 и квадрат. Его продают в магазинах, например за $15."
+      en: "To restore health, drink Zombix with L1 and Square. Shops sell it, for example at $15."
     status: verified
     confidence: medium
     spoiler: 1
@@ -641,8 +641,8 @@ claims:
 
   - id: pawn-buys
     statement:
-      ru: "Ломбард покупает коллекционные карты, метеориты и дублоны, а проданная карта остаётся в коллекции."
-      en: "Pawn shops buy collectible cards, meteorites and doubloons, and a sold card stays in the collection."
+      ru: "Ломбард покупает коллекционные карты, метеориты и дублоны. Проданная карта остаётся в коллекции."
+      en: "Pawn shops buy collectible cards, meteorites and doubloons. A card you sell stays in your collection."
     status: verified
     confidence: medium
     spoiler: 1

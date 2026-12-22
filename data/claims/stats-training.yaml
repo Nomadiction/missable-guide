@@ -10,8 +10,8 @@ order: 50
 claims:
   - id: gyms-nine-total
     statement:
-      ru: "В Вайс-Сити девять спортзалов: Muscle Sands в Ocean Beach бесплатный, остальные берут разовый взнос от $250 до $1 800, общий для Джейсона и Люсии."
-      en: "Vice City has nine gyms: Muscle Sands in Ocean Beach is free and the rest charge a one-time fee from $250 to $1,800 shared by Jason and Lucia."
+      ru: "В Вайс-Сити девять спортзалов. Muscle Sands в Ocean Beach бесплатный, в остальных вы один раз платите от $250 до $1 800, и взнос общий для Джейсона и Люсии."
+      en: "Vice City has nine gyms. Muscle Sands in Ocean Beach is free, the rest charge a one-time fee from $250 to $1,800 that covers both Jason and Lucia."
     status: verified
     confidence: medium
     spoiler: 1
@@ -46,8 +46,8 @@ claims:
 
   - id: gyms-map-filter
     statement:
-      ru: "Залы видны на карте синей гантелью, когда снят туман, и включаются фильтром Map > Activities > Fitness."
-      en: "Gyms show on the map as a blue dumbbell once the fog is cleared, and the Map > Activities > Fitness filter shows them."
+      ru: "Залы отмечены на карте синей гантелью, когда туман снят. Включить их можно фильтром Map > Activities > Fitness."
+      en: "Gyms show on the map as a blue dumbbell once the fog is cleared. You can turn them on with the Map > Activities > Fitness filter."
     status: verified
     confidence: medium
     spoiler: 1
@@ -76,8 +76,8 @@ claims:
 
   - id: jason-home-heavy-bag
     statement:
-      ru: "Дома у Джейсона боксёрскую грушу для кардио берут в сарае под домом и вешают там же."
-      en: "At Jason's house the heavy bag for Cardio is taken from the shed below the house and hung there."
+      ru: "Дома у Джейсона можно качать кардио на боксёрской груше: возьмите её в сарае под домом и повесьте там же."
+      en: "At Jason's house you can train Cardio on a heavy bag: take it from the shed below the house and hang it there."
     status: verified
     confidence: medium
     spoiler: 1
@@ -95,7 +95,7 @@ claims:
   - id: cardio-gym-and-kayak
     statement:
       ru: "Кроме бега, велосипеда и плавания, кардио качают каяк, беговая дорожка, велотренажёр и боксёрская груша."
-      en: "Besides running, cycling and swimming, Cardio is trained by kayaking, the treadmill, the exercise bike and the heavy bag."
+      en: "Besides running, cycling and swimming, you can train Cardio with kayaking, the treadmill, the exercise bike and the heavy bag."
     status: verified
     confidence: medium
     spoiler: 1
@@ -112,8 +112,8 @@ claims:
 
   - id: strength-workout-three-exercises
     statement:
-      ru: "Полная силовая тренировка это три упражнения: после них игра пишет Workout Complete, а если уйти раньше, пишет, что прогресс потерян."
-      en: "A full strength workout is three exercises: the game then shows Workout Complete, and quitting early tells you the gains are lost."
+      ru: "Полная силовая тренировка состоит из трёх упражнений, после них игра пишет Workout Complete. Если уйти раньше, она напишет, что прогресс потерян."
+      en: "A full strength workout takes three exercises, then the game shows Workout Complete. If you quit early, it tells you the gains are lost."
     status: verified
     confidence: medium
     spoiler: 1
@@ -148,8 +148,8 @@ claims:
 
   - id: workout-one-per-day
     statement:
-      ru: "Силу и кардио можно тренировать примерно раз в игровые сутки: следующее окно открывается примерно через день."
-      en: "Strength and Cardio can be trained about once per in-game day: the next window opens about a day later."
+      ru: "Силу и кардио можно тренировать примерно раз в игровые сутки: следующее окно откроется примерно через день."
+      en: "You can train Strength and Cardio about once per in-game day: the next window opens about a day later."
     status: disputed
     confidence: low
     spoiler: 1
@@ -166,15 +166,15 @@ claims:
     variants:
       - statement:
           ru: "За игровые сутки можно провести до трёх тренировок."
-          en: "Up to three workouts can be done per in-game day."
+          en: "You can do up to three workouts per in-game day."
         sources:
           - source: thegamer-max-health
             note: "Up to three workouts per day, целый день в зале не провести"
 
   - id: decay-not-single-miss
     statement:
-      ru: "Один пропущенный период тренировок уровень не снимает: он падает после нескольких игровых суток без тренировок."
-      en: "One missed workout window does not cost a level: it drops after several in-game days without training."
+      ru: "Если пропустить одно окно тренировок, уровень стата не упадёт. Он падает после нескольких игровых суток без тренировок."
+      en: "Missing one workout window doesn't cost you a stat level. It drops after several in-game days without training."
     status: verified
     confidence: low
     spoiler: 1
@@ -205,8 +205,8 @@ claims:
 
   - id: focus-no-daily-cap
     statement:
-      ru: "У Focus нет дневного потолка и окон: его можно качать подряд, пока ждёшь окна для силы и кардио."
-      en: "Focus has no daily cap or windows: it can be trained back to back while you wait for the Strength and Cardio windows."
+      ru: "У Focus нет дневного лимита и окон: качайте его подряд, пока ждёте окна для силы и кардио."
+      en: "Focus has no daily cap or windows: train it back to back while you wait for the Strength and Cardio windows."
     status: verified
     confidence: medium
     spoiler: 1
@@ -221,8 +221,8 @@ claims:
 
   - id: focus-range-repeat
     statement:
-      ru: "Быстрее всего Focus растёт в Rodgers Ranch & Shooting Range с главы 2: пропуск стоит $5, а за каждую попытку Market Range Beginner Focus прибавляет при любом счёте."
-      en: "Focus grows fastest at Rodgers Ranch & Shooting Range from Chapter 2: the pass is $5, and every Market Range Beginner attempt adds Focus whatever the score."
+      ru: "Быстрее всего Focus растёт в Rodgers Ranch & Shooting Range, начиная с главы 2. Пропуск стоит $5, а каждая попытка Market Range Beginner прибавляет Focus при любом счёте."
+      en: "Focus grows fastest at Rodgers Ranch & Shooting Range, starting from Chapter 2. The pass is $5, and every Market Range Beginner attempt adds Focus whatever your score."
     status: verified
     confidence: medium
     spoiler: 1
@@ -276,8 +276,8 @@ claims:
 
   - id: fitness-challenges-daily
     statement:
-      ru: "Испытания Fitness на расстояние: 5 миль пешком, 15 миль на велосипеде и 3 мили вплавь, каждое за одни игровые сутки; Gym Member засчитывается за абонемент в любой зал."
-      en: "Distance Fitness challenges: 5 miles on foot, 15 miles by bicycle and 3 miles swimming, each within one in-game day; Gym Member counts any gym membership."
+      ru: "В испытаниях Fitness на расстояние нужно одолеть 5 миль пешком, 15 миль на велосипеде и 3 мили вплавь, каждое за одни игровые сутки. Для Gym Member хватит абонемента в любой зал."
+      en: "The distance Fitness challenges are 5 miles on foot, 15 miles by bicycle and 3 miles swimming, each within one in-game day. For Gym Member, a membership at any gym is enough."
     status: verified
     confidence: medium
     spoiler: 1
@@ -294,8 +294,8 @@ claims:
 
   - id: fitness-regimes
     statement:
-      ru: "Strength Regime и Cardio Regime требуют держать четвёртый уровень у Джейсона и Люсии одновременно пять игровых суток подряд."
-      en: "Strength Regime and Cardio Regime require level 4 on both Jason and Lucia at once for five in-game days in a row."
+      ru: "Для Strength Regime и Cardio Regime держите четвёртый уровень сразу у обоих, Джейсона и Люсии, пять игровых суток подряд."
+      en: "For Strength Regime and Cardio Regime, keep both Jason and Lucia at level 4 at the same time for five in-game days in a row."
     status: verified
     confidence: medium
     spoiler: 1
@@ -312,8 +312,8 @@ claims:
 
   - id: fitness-route-challenges
     statement:
-      ru: "Маршрутные испытания: Waning Sands Run от ворот пирса The Tip быстрее 13 минут без урона, Tequesta Swim от Tequesta Retreat до Starfish Island быстрее 15 минут, Southwind Cycle от Williams Guest House до Chicky's Tiki Bar быстрее 22 минут без падения."
-      en: "Route challenges: Waning Sands Run from The Tip pier gate in under 13 minutes without damage, Tequesta Swim from Tequesta Retreat to Starfish Island in under 15, Southwind Cycle from Williams Guest House to Chicky's Tiki Bar in under 22 without falling off."
+      ru: "В маршрутных испытаниях важно время. Waning Sands Run: от ворот пирса The Tip, быстрее 13 минут и без урона. Tequesta Swim: от Tequesta Retreat до Starfish Island, быстрее 15 минут. Southwind Cycle: от Williams Guest House до Chicky's Tiki Bar, быстрее 22 минут и без падения."
+      en: "Route challenges are timed. Waning Sands Run: from The Tip pier gate, under 13 minutes, no damage. Tequesta Swim: from Tequesta Retreat to Starfish Island, under 15 minutes. Southwind Cycle: from Williams Guest House to Chicky's Tiki Bar, under 22 minutes, no falling off."
     status: verified
     confidence: medium
     spoiler: 1
@@ -330,8 +330,8 @@ claims:
 
   - id: balanced-workout-late
     statement:
-      ru: "Для Balanced Workout за одни сутки нужны все виды тренажёров, а вместе они есть только в зале пентхауса Pegassi Residences и в Ajax Gym, поэтому испытание делается с главы 5 или после финала."
-      en: "Balanced Workout needs every equipment type in one in-game day, found together only across the Pegassi Residences penthouse gym and Ajax Gym, so it is done from Chapter 5 or after the finale."
+      ru: "Для Balanced Workout нужны все виды тренажёров за одни игровые сутки. Полный набор дают только два зала вместе, в пентхаусе Pegassi Residences и Ajax Gym, поэтому испытание делают с главы 5 или после финала."
+      en: "Balanced Workout needs every equipment type in one in-game day. Only two gyms together cover them all, the Pegassi Residences penthouse gym and Ajax Gym, so do it from Chapter 5 or after the finale."
     status: verified
     confidence: low
     spoiler: 2
@@ -346,8 +346,8 @@ claims:
 
   - id: final-flush-stamina
     statement:
-      ru: "Побочная цепочка The Final Flush доступна с главы 1 и навсегда поднимает максимум выносливости тому, кто её прошёл."
-      en: "The Final Flush side chain is available from Chapter 1 and permanently raises max stamina for the character who completes it."
+      ru: "Побочная цепочка The Final Flush доступна с главы 1. Герою, который её пройдёт, она навсегда поднимет максимум выносливости."
+      en: "The Final Flush side chain is available from Chapter 1. It permanently raises max stamina for the character who completes it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -364,8 +364,8 @@ claims:
 
   - id: final-flush-start
     statement:
-      ru: "The Final Flush начинается со сканирования в WAiNK плаката No Flushers с QR-кодом в туалете на Corsair Key: дальше ответить TRUTH и ехать в Frank's Waffles."
-      en: "The Final Flush starts by scanning a No Flushers QR poster with WAiNK in the Corsair Key restroom, then replying TRUTH and heading to Frank's Waffles."
+      ru: "Чтобы начать The Final Flush, найдите в туалете на Corsair Key плакат No Flushers с QR-кодом и отсканируйте его в WAiNK. Потом ответьте TRUTH и поезжайте в Frank's Waffles."
+      en: "To start The Final Flush, find the No Flushers QR poster in the Corsair Key restroom and scan it with WAiNK. Then reply TRUTH and head to Frank's Waffles."
     status: verified
     confidence: medium
     spoiler: 1
@@ -380,8 +380,8 @@ claims:
 
   - id: fastest-max-route
     statement:
-      ru: "Быстрее всего статы растут так: с Coffee Break в главе 2 тренировать силу и кардио вдвоём в одно окно и пить протеин после, а Focus добирать медитациями и тиром между окнами."
-      en: "Stats grow fastest this way: from Coffee Break in Chapter 2, train Strength and Cardio as a pair in one window with protein afterwards, and fill Focus with meditations and the range between windows."
+      ru: "Быстрее всего статы растут, если с Coffee Break в главе 2 тренировать силу и кардио вдвоём в одно окно, а после пить протеин. Focus добирайте между окнами медитациями и тиром."
+      en: "Stats grow fastest if, from Coffee Break in Chapter 2, you train Strength and Cardio as a pair in one window and have protein afterwards. Between windows, build up Focus with meditations and the range."
     status: verified
     confidence: low
     spoiler: 2
@@ -435,8 +435,8 @@ claims:
 
   - id: workout-low-stamina-fails
     statement:
-      ru: "Тренироваться уставшим не стоит: с низкой выносливостью подход не закончить, и тренировка проваливается."
-      en: "Do not train while exhausted: with low stamina you cannot finish the set, and the workout fails."
+      ru: "Не тренируйтесь, когда герой устал: с низкой выносливостью подход не закончить, и тренировка провалится."
+      en: "Don't train while exhausted: with low stamina you can't finish the set, and the workout fails."
     status: verified
     confidence: medium
     spoiler: 0

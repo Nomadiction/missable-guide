@@ -11,8 +11,8 @@ chapter: chapter-4
 claims:
   - id: ch4-start
     statement:
-      ru: "Глава 4 (Vice City, Baby) открывается миссией Ocean Beach."
-      en: "Chapter 4 (Vice City, Baby) opens with Ocean Beach."
+      ru: "Глава 4 (Vice City, Baby) начинается миссией Ocean Beach."
+      en: "Chapter 4 (Vice City, Baby) starts with Ocean Beach."
     status: verified
     confidence: medium
     spoiler: 2
@@ -27,7 +27,7 @@ claims:
 
   - id: ch4-mission-count
     statement:
-      ru: "В главе 4 25 сюжетных миссий."
+      ru: "Сюжетных миссий в главе 4 всего 25."
       en: "Chapter 4 has 25 story missions."
     status: disputed
     confidence: low
@@ -58,8 +58,8 @@ claims:
 
   - id: ch4-point-of-no-return
     statement:
-      ru: "Точка невозврата главы 4: миссия Sunset, её запускает записка на ресепшене Y Hotel."
-      en: "The Chapter 4 point of no return is Sunset, started by a note at the Y Hotel reception."
+      ru: "Точка невозврата в главе 4: миссия Sunset. Её запускает записка на ресепшене Y Hotel."
+      en: "The point of no return in Chapter 4 is the mission Sunset. A note at the Y Hotel reception starts it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -80,8 +80,8 @@ claims:
 
   - id: ch4-bad-driver
     statement:
-      ru: "Побочная Bad Driver! (Андреа, поиск Фелипе в Millport) открывается после Party Hard и навсегда пропадает, как только начат Power Play."
-      en: "The side job Bad Driver! (Andrea, finding Felipe in Millport) unlocks after Party Hard and is gone for good once Power Play starts."
+      ru: "Побочная миссия Bad Driver! (Андреа, поиск Фелипе в Millport) открывается после Party Hard. Как только начнёте Power Play, она пропадёт навсегда."
+      en: "The side job Bad Driver! (Andrea, finding Felipe in Millport) unlocks after Party Hard. Once you start Power Play, it's gone for good."
     status: verified
     confidence: medium
     spoiler: 2
@@ -101,8 +101,8 @@ claims:
 
   - id: ch4-felipe-choice
     statement:
-      ru: "Если убить Фелипе, Андреа платит $20 000. Если пощадить, открывается Collect Felipe's Gift с машиной Declasse '80 Impaler."
-      en: "Killing Felipe makes Andrea pay $20,000. Sparing him unlocks Collect Felipe's Gift with a Declasse '80 Impaler."
+      ru: "Если убить Фелипе, Андреа заплатит $20 000. Если пощадить, откроется Collect Felipe's Gift с машиной Declasse '80 Impaler."
+      en: "Kill Felipe and Andrea pays you $20,000. Spare him and you unlock Collect Felipe's Gift with a Declasse '80 Impaler."
     status: verified
     confidence: medium
     spoiler: 2
@@ -121,8 +121,8 @@ claims:
 
   - id: ch4-free-call
     statement:
-      ru: "Миссия с Шайной This Is a Free Call From… есть только у Люсии, помечена песочными часами и пропадает навсегда, если её игнорировать. Появиться может уже в главе 3."
-      en: "Shayna's mission This Is a Free Call From… is Lucia's only, marked with an hourglass and lost for good if ignored. It can appear as early as Chapter 3."
+      ru: "Миссия Шайны This Is a Free Call From… есть только у Люсии и помечена песочными часами. Если её игнорировать, она пропадёт навсегда. Появиться может уже в главе 3."
+      en: "Only Lucia gets Shayna's mission This Is a Free Call From…, marked with an hourglass. Ignore it and it's lost for good. It can appear as early as Chapter 3."
     status: verified
     confidence: medium
     spoiler: 2
@@ -142,8 +142,8 @@ claims:
 
   - id: ch4-lmg6
     statement:
-      ru: "LMG-6 Франциско лежит в VCIA Takedown во время финальной перестрелки, его надо подобрать до посадки в фургон, позже не получить."
-      en: "Francisco's LMG-6 lies in VCIA Takedown during the final shootout, pick it up before boarding the van, it cannot be had later."
+      ru: "LMG-6 Франциско лежит в VCIA Takedown во время финальной перестрелки. Подберите его до посадки в фургон: позже его не получить."
+      en: "Francisco's LMG-6 lies in VCIA Takedown during the final shootout. Pick it up before you get in the van: you can't get it later."
     status: verified
     confidence: medium
     spoiler: 2
@@ -163,8 +163,8 @@ claims:
 
   - id: ch4-kz59
     statement:
-      ru: "Винтовка KZ-59 Пита лежит на столе за красной дверью в ангаре Sundown Private Airfield во время Passing the Torch."
-      en: "Pete's KZ-59 rifle is on a table behind the red door in the Sundown Private Airfield hangar during Passing the Torch."
+      ru: "Во время Passing the Torch винтовка Пита KZ-59 лежит на столе за красной дверью в ангаре Sundown Private Airfield."
+      en: "During Passing the Torch, Pete's KZ-59 rifle is on a table behind the red door in the Sundown Private Airfield hangar."
     status: verified
     confidence: medium
     spoiler: 2
@@ -181,8 +181,8 @@ claims:
 
   - id: ch4-kz59-deadline
     statement:
-      ru: "Цепочку Пита можно пройти и позже, жёсткого срока у неё нет."
-      en: "Pete's chain can be done later; it has no hard deadline."
+      ru: "Цепочку Пита можно пройти и позже: жёсткого срока у неё нет."
+      en: "You can do Pete's chain later: it has no hard deadline."
     status: disputed
     confidence: low
     spoiler: 2
@@ -201,15 +201,15 @@ claims:
     variants:
       - statement:
           ru: "Цепочку Пита и винтовку надо успеть до конца главы 4."
-          en: "Pete's chain and the rifle must be done before the end of Chapter 4."
+          en: "You have to finish Pete's chain and get the rifle before the end of Chapter 4."
         sources:
           - source: beebom-ch4-missables
             note: "До конца главы 4"
 
   - id: ch4-sfb1000
     statement:
-      ru: "После Photo/Shoot Dre'Quan дарит мотоцикл Nagasaki SFB 1000, он стоит у Pay 'n' Spray в La Perle."
-      en: "After Photo/Shoot Dre'Quan gifts a Nagasaki SFB 1000, parked by the Pay 'n' Spray in La Perle."
+      ru: "После Photo/Shoot Дре'Куан подарит вам мотоцикл Nagasaki SFB 1000. Он стоит у Pay 'n' Spray в La Perle."
+      en: "After Photo/Shoot, Dre'Quan gives you a Nagasaki SFB 1000. It's parked by the Pay 'n' Spray in La Perle."
     status: verified
     confidence: medium
     spoiler: 2
@@ -224,8 +224,8 @@ claims:
 
   - id: ch4-sr1-only-missables
     statement:
-      ru: "Ещё пропадают DWNPLY K17 из Headliners и наряды Нолы из Watch It, из которых можно взять только один."
-      en: "Also missable: the DWNPLY K17 from Headliners and Nola's outfits from Watch It, of which you can take only one."
+      ru: "DWNPLY K17 из Headliners и наряды Нолы из Watch It можно упустить. Из нарядов взять можно только один."
+      en: "You can miss the DWNPLY K17 from Headliners and Nola's outfits from Watch It. You can take only one of the outfits."
     status: verified
     confidence: low
     spoiler: 2
@@ -241,8 +241,8 @@ claims:
 
   - id: ch4-company-cars
     statement:
-      ru: "В Company Cars Джейсон и Люсия бесплатно берут по машине в Status Auto Imports (Bayside), машины остаются у них."
-      en: "In Company Cars Jason and Lucia each take a free car at Status Auto Imports (Bayside) and keep it."
+      ru: "В Company Cars Джейсон и Люсия бесплатно берут по машине в Status Auto Imports (Bayside) и оставляют их себе."
+      en: "In Company Cars, Jason and Lucia each take a free car at Status Auto Imports (Bayside) and keep it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -259,8 +259,8 @@ claims:
 
   - id: ch4-vcia-payout
     statement:
-      ru: "VCIA Takedown платит $250 000, число собранных сумок и судьба Омара выплату не меняют."
-      en: "VCIA Takedown pays $250,000, the bags collected and Omar's fate do not change it."
+      ru: "За VCIA Takedown платят $250 000. Число собранных сумок и судьба Омара сумму не меняют."
+      en: "VCIA Takedown pays $250,000. The number of bags you collect and Omar's fate don't change that."
     status: verified
     confidence: medium
     spoiler: 2
@@ -275,8 +275,8 @@ claims:
 
   - id: ch4-omar-choice
     statement:
-      ru: "В VCIA Takedown убийство Омара опускает Criminal Profile Джейсона, пощада даёт бонус Restrained или Professional."
-      en: "In VCIA Takedown killing Omar lowers Jason's Criminal Profile, sparing him gives a Restrained or Professional bonus."
+      ru: "Если убить Омара в VCIA Takedown, Criminal Profile Джейсона опустится. За пощаду дают бонус Restrained или Professional."
+      en: "Killing Omar in VCIA Takedown lowers Jason's Criminal Profile. Sparing him gives a Restrained or Professional bonus."
     status: verified
     confidence: medium
     spoiler: 2
@@ -291,8 +291,8 @@ claims:
 
   - id: ch4-lawyer-fee
     statement:
-      ru: "После Party Hard юрфирма присылает счёт адвоката Эйба Гонсалеса на $75 000, оплата идёт через BuckMe, и сюжет ждёт этой оплаты."
-      en: "After Party Hard a law firm bills $75,000 for lawyer Abe Gonzalez, paid through BuckMe, and the story waits for it."
+      ru: "После Party Hard юрфирма пришлёт счёт на $75 000 за адвоката Эйба Гонсалеса. Оплатите его через BuckMe: без этого сюжет дальше не пойдёт."
+      en: "After Party Hard, a law firm bills you $75,000 for the lawyer Abe Gonzalez. Pay it through BuckMe: the story won't move on until you do."
     status: verified
     confidence: medium
     spoiler: 2
@@ -309,8 +309,8 @@ claims:
 
   - id: ch4-vault-heists
     statement:
-      ru: "После VCIA Takedown Yasmani даёт миссию That's Where the Money Is…: она открывает хранилища в 8 банках, от $65 000 до $205 000 за каждое. Нужен глушитель краски из главы 3, грабить можно и после сюжета."
-      en: "After VCIA Takedown Yasmani offers That's Where the Money Is…, opening vaults in 8 banks at $65,000 to $205,000 each. You need the dye pack jammer from Chapter 3, and vaults stay open after the story."
+      ru: "После VCIA Takedown Ясмани даст миссию That's Where the Money Is…, она откроет хранилища в 8 банках: от $65 000 до $205 000 за каждое. Нужен глушитель краски из главы 3. Грабить можно и после сюжета."
+      en: "After VCIA Takedown, Yasmani offers That's Where the Money Is…, which opens vaults in 8 banks worth $65,000 to $205,000 each. You need the dye pack jammer from Chapter 3. You can still rob the vaults after the story."
     status: verified
     confidence: medium
     spoiler: 2
@@ -327,8 +327,8 @@ claims:
 
   - id: ch4-buckme-premium
     statement:
-      ru: "В начале главы 4 BuckMe сам повышает счёт до Premium: лимит текущего счёта $2 000 000."
-      en: "At the start of Chapter 4 BuckMe upgrades you to Premium: the checking limit becomes $2,000,000."
+      ru: "В начале главы 4 BuckMe сам повысит вам счёт до Premium: лимит текущего счёта станет $2 000 000."
+      en: "At the start of Chapter 4, BuckMe upgrades you to Premium by itself: your checking limit becomes $2,000,000."
     status: verified
     confidence: medium
     spoiler: 2
@@ -343,8 +343,8 @@ claims:
 
   - id: ch4-buckme-perks
     statement:
-      ru: "Скидки BuckMe открываются по ступеням целей Family Savings, а не все сразу: 20% на RydeMe при цели $10 000, 20% на гаражи при $100 000, потом 10% на ливреи."
-      en: "BuckMe perks unlock step by step with Family Savings goals, not all at once: 20% off RydeMe at the $10,000 goal, 20% off garages at $100,000, then 10% off liveries."
+      ru: "Скидки BuckMe открываются не все сразу, а по целям Family Savings. Цель $10 000 даёт 20% на RydeMe, цель $100 000 даёт 20% на гаражи, потом идут 10% на ливреи."
+      en: "BuckMe perks don't unlock all at once, they follow your Family Savings goals. The $10,000 goal gives 20% off RydeMe, the $100,000 goal 20% off garages, and then comes 10% off liveries."
     status: verified
     confidence: low
     spoiler: 2
@@ -363,8 +363,8 @@ claims:
 
   - id: ch4-checking-freeze
     statement:
-      ru: "Текущий счёт замораживается в начале Starting From Zero, после Sunset. Sunset начинается с записки на ресепшене Y Hotel, поэтому тратить надо до неё."
-      en: "The checking account freezes at the start of Starting From Zero, after Sunset. Sunset starts with the note at the Y Hotel front desk, so spend before you read it."
+      ru: "Текущий счёт заморозят в начале Starting From Zero, после Sunset. Sunset начинается с записки на ресепшене Y Hotel, поэтому потратьте деньги до неё."
+      en: "Your checking account freezes at the start of Starting From Zero, after Sunset. Sunset starts with the note at the Y Hotel front desk, so spend your money before you read it."
     status: verified
     confidence: low
     spoiler: 2
@@ -381,8 +381,8 @@ claims:
 
   - id: ch4-pete-payouts
     statement:
-      ru: "Passing the Torch платит $12 000, каждый рейс доставок Пита $20 000, если все семь посылок доставлены в срок."
-      en: "Passing the Torch pays $12,000, and each of Pete's delivery runs pays $20,000 if all seven packages land in time."
+      ru: "За Passing the Torch платят $12 000. Каждый рейс доставок Пита приносит $20 000, если все семь посылок доставлены в срок."
+      en: "Passing the Torch pays $12,000. Each of Pete's delivery runs pays $20,000 if all seven packages land in time."
     status: verified
     confidence: medium
     spoiler: 2
@@ -401,8 +401,8 @@ claims:
 
   - id: ch4-steroids-accept
     statement:
-      ru: "Making Gainz: если согласиться на стероиды, сила Люсии сразу 5 из 5 (Max Enhanced), сценки в зале проще, здоровья не прибавляется. На сюжет, отношения и Criminal Profile выбор не влияет."
-      en: "Making Gainz: accepting steroids puts Lucia's strength at 5 of 5 (Max Enhanced) at once and eases the gym prompts, with no extra health. It does not change the story, relationships or Criminal Profile."
+      ru: "Если в Making Gainz согласиться на стероиды, сила Люсии сразу станет 5 из 5 (Max Enhanced), а сценки в зале будут проще. Здоровья не прибавится. На сюжет, отношения и Criminal Profile выбор не влияет."
+      en: "If you accept the steroids in Making Gainz, Lucia's strength goes to 5 of 5 (Max Enhanced) at once and the gym prompts get easier. You get no extra health. The choice doesn't change the story, relationships or Criminal Profile."
     status: verified
     confidence: medium
     spoiler: 2
@@ -419,8 +419,8 @@ claims:
 
   - id: ch4-steroids-refuse
     statement:
-      ru: "Если отказаться от стероидов, сила Люсии всё равно станет 5 из 5; GamesRadar уточняет, что так бывает, если к началу миссии у неё уже телосложение Shredded (сила 4)."
-      en: "If you refuse the steroids, Lucia's Strength still reaches 5 of 5; GamesRadar adds that this happens if she already has the Shredded body type (Strength 4) when the mission starts."
+      ru: "Если отказаться от стероидов, сила Люсии всё равно станет 5 из 5. GamesRadar уточняет: так бывает, если к началу миссии у неё уже телосложение Shredded (сила 4)."
+      en: "If you refuse the steroids, Lucia's Strength still reaches 5 of 5. GamesRadar adds that this happens if she already has the Shredded body type (Strength 4) when the mission starts."
     status: disputed
     confidence: low
     spoiler: 2
@@ -485,8 +485,8 @@ claims:
 
   - id: ch4-raul-softlock
     statement:
-      ru: "Сюжет может встать на Raul's Plan около 72%: Рауль не звонит Люсии. Обход: дождаться звонка Валентины, пройти её задание и оплатить адвоката, после этого Рауль звонит."
-      en: "The story can stall at Raul's Plan around 72%: Raul never calls Lucia. Workaround: wait for Valentina's call, do her mission and pay the lawyer, then Raul calls."
+      ru: "Сюжет может встать на Raul's Plan, около 72%: Рауль не звонит Люсии. Дождитесь звонка Валентины, пройдите её задание и оплатите адвоката, после этого Рауль позвонит."
+      en: "The story can get stuck at Raul's Plan, around 72%: Raul never calls Lucia. Wait for Valentina's call, do her mission and pay the lawyer, and Raul will call."
     status: verified
     confidence: low
     spoiler: 2
@@ -501,8 +501,8 @@ claims:
 
   - id: ch4-raul-softlock-fixed
     statement:
-      ru: "В заметках к патчу 930.087.001 есть общая правка блокеров прогресса во всех главах, но Рауль в них не назван, так что исправлен ли софтлок, не подтверждено."
-      en: "The 930.087.001 patch notes list a general fix for progress blockers in all chapters but do not name Raul, so whether the softlock is fixed is not confirmed."
+      ru: "Исправлен ли баг, когда Рауль не звонит, не подтверждено. В заметках к патчу 930.087.001 есть общая для всех глав правка ошибок, которые не давали пройти дальше, но Рауль в них не назван."
+      en: "It's not confirmed whether the bug where Raul never calls is fixed. The 930.087.001 patch notes list a general fix for progress blockers in all chapters, but they don't name Raul."
     status: verified
     confidence: low
     spoiler: 2
@@ -517,8 +517,8 @@ claims:
 
   - id: ch4-its-a-date-fix
     statement:
-      ru: "По заметкам Rockstar, патч 930.087.001 от 30 ноября чинит метку побочной миссии It's a Date, которая пропадала с карты."
-      en: "According to Rockstar's notes, patch 930.087.001 of 30 November fixes the It's a Date side mission blip disappearing from the map."
+      ru: "По заметкам Rockstar, патч 930.087.001 от 30 ноября чинит побочную миссию It's a Date: её метка пропадала с карты."
+      en: "According to Rockstar's notes, patch 930.087.001 of 30 November fixes the It's a Date side mission: its blip was disappearing from the map."
     status: verified
     confidence: medium
     spoiler: 2

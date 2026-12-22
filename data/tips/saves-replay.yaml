@@ -2,16 +2,16 @@
   topic: saves-replay
   priority: 1
   advice:
-    ru: "Перед каждой сюжетной миссией сохраняйтесь вручную в новый слот: автосохранение одно, в миссии его нет, а загрузка старой записи затирает его."
-    en: "Before every story mission, save manually to a fresh slot: there is one autosave, none mid-mission, and loading an older save overwrites it."
+    ru: "Перед каждой сюжетной миссией сохраняйтесь вручную в новый слот. Автосохранение одно, посреди миссии оно не срабатывает, а загрузка старой записи его затирает."
+    en: "Save manually to a fresh slot before every story mission. There's only one autosave, it doesn't fire mid-mission, and loading an older save overwrites it."
   based_on: [save-autosave-when, save-load-overwrites-autosave, save-quit-midmission]
 
 - id: tip-saves-replay-skip-hard-part
   topic: saves-replay
   priority: 2
   advice:
-    ru: "Если участок миссии не даётся, после провала нажмите Square: Skip Checkpoint перенесёт к следующей точке, а если её мало, провалите ещё раз и пропустите снова."
-    en: "If a mission section will not give, press Square after failing: Skip Checkpoint moves you on, and if that is not far enough, fail again and skip again."
+    ru: "Если участок миссии не даётся, после провала нажмите Square: Skip Checkpoint перенесёт вас к следующей контрольной точке. Если этого мало, провалитесь ещё раз и пропустите снова."
+    en: "If you can't get past a mission section, press Square after failing: Skip Checkpoint moves you to the next checkpoint. If that's not far enough, fail again and skip again."
   based_on: [save-fail-screen-buttons, save-skip-checkpoint]
 
 - id: tip-saves-replay-before-closing
@@ -19,6 +19,6 @@
   spoiler: 1   # утверждения совета стоят на уровне 1, выше темы
   priority: 2
   advice:
-    ru: "Перед выходом из игры сохраняйтесь вручную и не оставляйте добычу в незарегистрированной машине: выхода в меню нет, а после загрузки герой окажется в точке появления без этой машины."
-    en: "Save manually before closing the game and do not leave loot in an unregistered car: there is no quit option, and after loading you appear at a spawn point without that car."
+    ru: "Перед выходом из игры сохраняйтесь вручную: выхода в меню нет. И не оставляйте добычу в незарегистрированной машине: после загрузки вы окажетесь в точке появления без этой машины."
+    en: "Save manually before you close the game: there's no quit option. And don't leave loot in an unregistered car: after loading you appear at a spawn point without that car."
   based_on: [save-game-tab-no-quit, save-load-spawn-point, save-load-unregistered-lost]

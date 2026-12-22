@@ -10,6 +10,6 @@
   topic: collectibles-items
   priority: 1
   advice:
-    ru: "Отсканированный журнал сам стиль не надевает: зайдите в парикмахерскую или тату-салон."
-    en: "A scanned magazine does not apply the style by itself: visit a salon or tattoo parlour."
+    ru: "После скана журнала зайдите в парикмахерскую или тату-салон: сам по себе стиль не появится."
+    en: "After you scan a magazine, visit a salon or tattoo parlour: the style doesn't apply itself."
   based_on: [styles-apply]

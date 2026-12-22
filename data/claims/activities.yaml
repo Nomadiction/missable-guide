@@ -109,8 +109,8 @@ sections:
 claims:
   - id: range-venues
     statement:
-      ru: "Тиров два, Griffin Shooting Range в Balsero и Rodgers Ranch & Shooting Range у Port Gellhorn, в каждом по шесть заданий, всего двенадцать."
-      en: "There are two ranges, Griffin Shooting Range in Balsero and Rodgers Ranch & Shooting Range near Port Gellhorn, with six challenges each, twelve in all."
+      ru: "В игре два тира: Griffin Shooting Range в Balsero и Rodgers Ranch & Shooting Range у Port Gellhorn. В каждом по шесть заданий, всего двенадцать."
+      en: "There are two shooting ranges: Griffin Shooting Range in Balsero and Rodgers Ranch & Shooting Range near Port Gellhorn. Each has six challenges, twelve in all."
     status: verified
     confidence: medium
     spoiler: 1
@@ -127,8 +127,8 @@ claims:
 
   - id: range-medals
     statement:
-      ru: "В Griffin у заданий три уровня сложности (18 золотых медалей), в Rodgers Ranch четыре (24)."
-      en: "Griffin challenges have three difficulty levels (18 golds) and Rodgers Ranch challenges four (24)."
+      ru: "В тире Griffin у заданий три уровня сложности, это 18 золотых медалей. В Rodgers Ranch уровней четыре, золотых медалей 24."
+      en: "Challenges at the Griffin range have three difficulty levels, which makes 18 golds. At Rodgers Ranch they have four, which makes 24."
     status: verified
     confidence: medium
     spoiler: 1
@@ -145,8 +145,8 @@ claims:
 
   - id: range-waiver
     statement:
-      ru: "Задания тира открывает пропуск за $5 у служащего, аренда оружия стоит $10."
-      en: "Range challenges open with a $5 waiver pass from the clerk, and renting a weapon costs $10."
+      ru: "Чтобы открыть задания тира, купите у служащего пропуск за $5. Аренда оружия стоит $10."
+      en: "To open the range challenges, buy a $5 waiver pass from the clerk. Renting a weapon costs $10."
     status: verified
     confidence: low
     spoiler: 1
@@ -179,8 +179,8 @@ claims:
 
   - id: range-both-heroes
     statement:
-      ru: "Задания тира проходят и Джейсон, и Люсия."
-      en: "Both Jason and Lucia can play range challenges."
+      ru: "Задания тира можно проходить и за Джейсона, и за Люсию."
+      en: "You can play the range challenges as either Jason or Lucia."
     status: verified
     confidence: medium
     spoiler: 1
@@ -209,8 +209,8 @@ claims:
 
   - id: range-rewards
     statement:
-      ru: "Золото во всех 42 заданиях открывает отделки оружия Bronze Plating, Stainless Steel и Gold Plating, а магазины тиров продают особые варианты оружия."
-      en: "Gold in all 42 challenges unlocks the Bronze Plating, Stainless Steel and Gold Plating weapon finishes, and the range stores sell special weapon variants."
+      ru: "Соберите в тирах все 42 золотые медали, и откроются отделки оружия Bronze Plating, Stainless Steel и Gold Plating. А в магазинах тиров продают особые варианты оружия."
+      en: "Earn all 42 golds at the ranges to unlock the Bronze Plating, Stainless Steel and Gold Plating weapon finishes. The range stores sell special weapon variants."
     status: verified
     confidence: low
     spoiler: 1
@@ -227,8 +227,8 @@ claims:
 
   - id: range-challenge-list
     statement:
-      ru: "В список испытаний входят два задания тира: Marksman (медаль в обоих тирах за один игровой день) и Pro Marksman (золото на уровне Master в трёх заданиях подряд без провала)."
-      en: "Two range tasks are on the challenge list: Marksman (a medal at both ranges in one in-game day) and Pro Marksman (gold on Master in three events in a row without failing)."
+      ru: "В списке испытаний два задания для тира. Marksman: медаль в обоих тирах за один игровой день. Pro Marksman: золото на уровне Master в трёх заданиях подряд без провала."
+      en: "The challenge list has two range tasks. Marksman: a medal at both ranges in one in-game day. Pro Marksman: gold on Master in three events in a row without failing."
     status: verified
     confidence: medium
     spoiler: 1
@@ -243,7 +243,7 @@ claims:
 
   - id: shootist-grade
     statement:
-      ru: "The Shootist это серебряный трофей."
+      ru: "Трофей The Shootist серебряный."
       en: "The Shootist is a silver trophy."
     status: verified
     confidence: medium
@@ -259,8 +259,8 @@ claims:
 
   - id: pool-opponents
     statement:
-      ru: "Соперников в бильярде семь, для 100% нужно обыграть пятерых."
-      en: "There are seven pool opponents, and 100% needs five of them beaten."
+      ru: "Соперников в бильярде семь, но для 100% хватит обыграть пятерых."
+      en: "There are seven pool opponents, but beating five is enough for 100%."
     status: verified
     confidence: medium
     spoiler: 1
@@ -316,8 +316,8 @@ claims:
 
   - id: golf-courses
     statement:
-      ru: "Площадок мини-гольфа три (King Gator Adventure Golf, Frontier Adventure Golf, Dino Golf), полей для большого гольфа два (Leaf Links, Mount Hailes), и большой гольф в строку мини-гольфа не идёт."
-      en: "There are three mini golf courses (King Gator Adventure Golf, Frontier Adventure Golf, Dino Golf) and two full golf courses (Leaf Links, Mount Hailes), and full golf does not count for the mini golf row."
+      ru: "Площадок мини-гольфа три: King Gator Adventure Golf, Frontier Adventure Golf и Dino Golf. Есть и два поля для большого гольфа, Leaf Links и Mount Hailes, но в строку мини-гольфа большой гольф не идёт."
+      en: "There are three mini golf courses: King Gator Adventure Golf, Frontier Adventure Golf and Dino Golf. There are also two full golf courses, Leaf Links and Mount Hailes, but full golf doesn't count for the mini golf row."
     status: verified
     confidence: medium
     spoiler: 1
@@ -332,8 +332,8 @@ claims:
 
   - id: golf-prices
     statement:
-      ru: "В King Gator 9 лунок стоят $10, 18 лунок $15, а Dino Golf в заброшенном парке бесплатный."
-      en: "King Gator charges $10 for 9 holes and $15 for 18, and Dino Golf in an abandoned park is free."
+      ru: "Мини-гольф в King Gator стоит $10 за 9 лунок и $15 за 18. В Dino Golf, в заброшенном парке, играют бесплатно."
+      en: "Mini golf at King Gator costs $10 for 9 holes and $15 for 18. Dino Golf, in an abandoned park, is free."
     status: verified
     confidence: medium
     spoiler: 1
@@ -348,8 +348,8 @@ claims:
 
   - id: golf-solo-or-both
     statement:
-      ru: "Мини-гольф играют одним героем или обоими вместе."
-      en: "Mini golf is played by one protagonist or both together."
+      ru: "В мини-гольф можно играть одним героем или обоими вместе."
+      en: "You can play mini golf with one character or both together."
     status: verified
     confidence: medium
     spoiler: 1
@@ -380,8 +380,8 @@ claims:
 
   - id: golf-clothes
     statement:
-      ru: "Раунд в King Gator даёт кепку King Gator, раунд во Frontier футболку."
-      en: "A round at King Gator gives a King Gator cap, a round at Frontier a T-shirt."
+      ru: "За раунд мини-гольфа в King Gator дают кепку King Gator, за раунд во Frontier футболку."
+      en: "A round of mini golf at King Gator gets you a King Gator cap, a round at Frontier a T-shirt."
     status: verified
     confidence: low
     spoiler: 1
@@ -396,8 +396,8 @@ claims:
 
   - id: hoops-total
     statement:
-      ru: "Колец для баскетбола 100, в строку 100% идут 90 из них."
-      en: "There are 100 basketball hoops, and 90 of them count for the 100% row."
+      ru: "Баскетбольных колец 100, но для строки 100% хватит 90."
+      en: "There are 100 basketball hoops, but 90 are enough for the 100% row."
     status: verified
     confidence: medium
     spoiler: 1
@@ -418,8 +418,8 @@ claims:
 
   - id: videogames-four
     statement:
-      ru: "Видеоигр четыре: Tenebrae Lux, Street Trash III: Dezombifier и Time Jackers: Rewind на домашней приставке и Bang For Your Buck на игровом автомате."
-      en: "There are four video games: Tenebrae Lux, Street Trash III: Dezombifier and Time Jackers: Rewind on the home console, and Bang For Your Buck on an arcade cabinet."
+      ru: "Видеоигр четыре. Tenebrae Lux, Street Trash III: Dezombifier и Time Jackers: Rewind запускают на домашней приставке, Bang For Your Buck на игровом автомате."
+      en: "There are four video games. You play Tenebrae Lux, Street Trash III: Dezombifier and Time Jackers: Rewind on the home console, and Bang For Your Buck on an arcade cabinet."
     status: verified
     confidence: medium
     spoiler: 1
@@ -434,8 +434,8 @@ claims:
 
   - id: videogames-launch-enough
     statement:
-      ru: "Для строки 100% каждую видеоигру достаточно запустить, проходить не нужно."
-      en: "For the 100% row each video game only has to be launched, not finished."
+      ru: "Для строки 100% каждую видеоигру достаточно запустить, проходить её не нужно."
+      en: "For the 100% row you only have to launch each video game, not finish it."
     status: verified
     confidence: low
     spoiler: 1
@@ -458,8 +458,8 @@ claims:
 
   - id: videogames-ch2-console
     statement:
-      ru: "В главе 2 домашняя приставка игры не запускает, доступ возвращается позже."
-      en: "In Chapter 2 the home console does not start games, and access returns later."
+      ru: "В главе 2 домашняя приставка не запускает игры, доступ к ним вернётся позже."
+      en: "In Chapter 2 the home console won't start games. You get access back later."
     status: verified
     confidence: medium
     spoiler: 1
@@ -474,8 +474,8 @@ claims:
 
   - id: stick-fiddler
     statement:
-      ru: "Stick Fiddler это бронзовый трофей за все уровни любой одной видеоигры."
-      en: "Stick Fiddler is a bronze trophy for every level of any one video game."
+      ru: "Бронзовый трофей Stick Fiddler дают, если пройти все уровни любой одной видеоигры."
+      en: "You get the bronze trophy Stick Fiddler for completing every level of any one video game."
     status: verified
     confidence: medium
     spoiler: 1
@@ -492,8 +492,8 @@ claims:
 
   - id: stick-fiddler-bang
     statement:
-      ru: "Быстрее всего для Stick Fiddler пройти Bang For Your Buck на автомате у Bargain World в Port Gellhorn, от 10 до 15 минут."
-      en: "The quickest route to Stick Fiddler is Bang For Your Buck on the cabinet outside Bargain World in Port Gellhorn, 10 to 15 minutes."
+      ru: "Трофей Stick Fiddler быстрее всего взять в Bang For Your Buck, это от 10 до 15 минут. Автомат стоит у Bargain World в Port Gellhorn."
+      en: "The quickest route to the Stick Fiddler trophy is Bang For Your Buck, 10 to 15 minutes. The cabinet is outside Bargain World in Port Gellhorn."
     status: verified
     confidence: low
     spoiler: 1
@@ -508,8 +508,8 @@ claims:
 
   - id: playlists-two
     statement:
-      ru: "Плейлистов два, The Vault Radio (один постер) и The Sniper of La Perle (четыре постера): оба открываются сканом постеров в WAiNK."
-      en: "There are two playlists, The Vault Radio (one poster) and The Sniper of La Perle (four posters), both unlocked by scanning posters with WAiNK."
+      ru: "Плейлистов два: The Vault Radio (один постер) и The Sniper of La Perle (четыре постера). Чтобы открыть их, отсканируйте постеры в WAiNK."
+      en: "There are two playlists: The Vault Radio (one poster) and The Sniper of La Perle (four posters). Scan the posters with WAiNK to unlock them."
     status: verified
     confidence: medium
     spoiler: 1
@@ -524,8 +524,8 @@ claims:
 
   - id: playlist-ch3-poster
     statement:
-      ru: "Один постер The Sniper of La Perle доступен только с главы 3."
-      en: "One Sniper of La Perle poster is reachable only from Chapter 3."
+      ru: "Один из постеров плейлиста The Sniper of La Perle доступен только с главы 3."
+      en: "One of the posters for the playlist The Sniper of La Perle is reachable only from Chapter 3."
     status: verified
     confidence: low
     spoiler: 1
@@ -546,8 +546,8 @@ claims:
 
   - id: fishing-from-start
     statement:
-      ru: "Рыбачить можно с начала игры без сюжетных миссий, удочка у причала за домом Джейсона, обучение позже в миссии Recalibration."
-      en: "Fishing is open from the start with no story missions, the rod is at the dock behind Jason's house, and the tutorial comes later in Recalibration."
+      ru: "Рыбачить можно с самого начала игры, сюжетные миссии для этого не нужны. Удочка у причала за домом Джейсона, а обучение будет позже, в миссии Recalibration."
+      en: "You can fish from the very start, no story missions needed. The rod is at the dock behind Jason's house, and the tutorial comes later, in the Recalibration mission."
     status: verified
     confidence: medium
     spoiler: 1
@@ -562,8 +562,8 @@ claims:
 
   - id: fish-not-sellable
     statement:
-      ru: "Рыбу нельзя оставить или продать, рыбалка даёт Focus, а не деньги."
-      en: "Fish cannot be kept or sold, and fishing gives Focus, not money."
+      ru: "Рыбу нельзя ни оставить себе, ни продать: рыбалка даёт Focus, а не деньги."
+      en: "You can't keep or sell fish: fishing gives you Focus, not money."
     status: verified
     confidence: medium
     spoiler: 1
@@ -578,8 +578,8 @@ claims:
 
   - id: cal-fishing-challenge
     statement:
-      ru: "После миссии главы 1 Feng Shui Кэл просит поймать в Gambit Bay рыбу Stoplight Parrotfish тяжелее 2 фунтов, стартовой приманки хватает."
-      en: "After the Chapter 1 mission Feng Shui, Cal asks for a Stoplight Parrotfish over 2 lb at Gambit Bay, and the starting lure is enough."
+      ru: "После миссии главы 1 Feng Shui Кэл просит поймать в Gambit Bay рыбу Stoplight Parrotfish тяжелее 2 фунтов. Стартовой приманки для этого хватит."
+      en: "After the Chapter 1 mission Feng Shui, Cal asks you to catch a Stoplight Parrotfish over 2 lb at Gambit Bay. The starting lure is enough."
     status: verified
     confidence: low
     spoiler: 1
@@ -602,8 +602,8 @@ claims:
 
   - id: baited-my-tackle
     statement:
-      ru: "Трофей Baited My Tackle (бронза) дают за задание Кэла."
-      en: "Baited My Tackle (bronze) is for Cal's challenge."
+      ru: "За задание Кэла по рыбалке дают бронзовый трофей Baited My Tackle."
+      en: "You get the bronze trophy Baited My Tackle for Cal's fishing challenge."
     status: verified
     confidence: low
     spoiler: 1
@@ -620,8 +620,8 @@ claims:
 
   - id: fishing-in-100
     statement:
-      ru: "Отдельной строки рыбалки в чеклисте 100% нет, но задания Кэла по рыбалке идут в строку дополнительных заданий."
-      en: "The 100% checklist has no fishing row of its own, but Cal's fishing challenges count toward the optional-tasks row."
+      ru: "Своей строки у рыбалки в чеклисте 100% нет, но задания Кэла по рыбалке идут в строку дополнительных заданий."
+      en: "Fishing has no row of its own in the 100% checklist, but Cal's fishing challenges count toward the optional-tasks row."
     status: verified
     confidence: low
     spoiler: 1
@@ -642,8 +642,8 @@ claims:
 
   - id: races-fees
     statement:
-      ru: "Гонка стоит взнос и аренду машины, а победа окупает оба."
-      en: "A race costs an entry fee and a car rental, and a win covers both."
+      ru: "За гонку вы платите взнос и аренду машины, а победа окупает и то и другое."
+      en: "You pay an entry fee and a car rental for a race, and a win covers both."
     status: verified
     confidence: medium
     spoiler: 1
@@ -658,8 +658,8 @@ claims:
 
   - id: races-both-heroes
     statement:
-      ru: "В гонках участвует и Джейсон, и Люсия."
-      en: "Both Jason and Lucia can race."
+      ru: "В гонках можно участвовать и за Джейсона, и за Люсию."
+      en: "You can race as either Jason or Lucia."
     status: verified
     confidence: medium
     spoiler: 1
@@ -674,8 +674,8 @@ claims:
 
   - id: races-intro-payout
     statement:
-      ru: "В первой гонке у Сантьяго в Salton выбирают одну из трёх машин, за первое место платят $3 000."
-      en: "In the first race with Santiago in Salton you pick one of three cars, and first place pays $3,000."
+      ru: "В первой гонке у Сантьяго в Salton вы выбираете одну из трёх машин. За первое место платят $3 000."
+      en: "In the first race with Santiago in Salton you pick one of three cars. First place pays $3,000."
     status: disputed
     confidence: low
     spoiler: 1
@@ -693,16 +693,16 @@ claims:
         note: "Три машины, первое место $3000"
     variants:
       - statement:
-          ru: "За первое место в Shoreline платят $1 500."
-          en: "First place in Shoreline pays $1,500."
+          ru: "За первое место в гонке Shoreline платят $1 500."
+          en: "First place in the Shoreline race pays $1,500."
         sources:
           - source: gamerant-car-meets
             note: "$1500"
 
   - id: races-chain
     statement:
-      ru: "На каждой площадке минимум две гонки, победа открывает следующую, а повторная победа в счёт не идёт."
-      en: "Each venue has at least two races, a win opens the next, and a repeat win does not count again."
+      ru: "На каждой гоночной площадке минимум две гонки, и победа открывает следующую. Повторная победа в счёт не идёт."
+      en: "Each race venue has at least two races, and a win opens the next one. A repeat win doesn't count again."
     status: verified
     confidence: medium
     spoiler: 1
@@ -717,8 +717,8 @@ claims:
 
   - id: races-unique-trophy
     statement:
-      ru: "Уникальных гонок 40, бронзовый трофей Earn Cash, Not Kudos дают за победы в 20 разных."
-      en: "There are 40 unique races, and the bronze trophy Earn Cash, Not Kudos is for winning 20 different ones."
+      ru: "Уникальных гонок 40. За победы в 20 разных дают бронзовый трофей Earn Cash, Not Kudos."
+      en: "There are 40 unique races. Win 20 different ones to get the bronze trophy Earn Cash, Not Kudos."
     status: verified
     confidence: medium
     spoiler: 1
@@ -765,8 +765,8 @@ claims:
 
   - id: race-challenges
     statement:
-      ru: "Гоночных испытаний 13, у каждого бронза, серебро и золото, для 100% нужно 10 золотых."
-      en: "There are 13 race challenges with bronze, silver and gold, and 100% needs 10 golds."
+      ru: "Гоночных испытаний 13, в каждом есть бронза, серебро и золото. Для 100% нужно золото в 10 из них."
+      en: "There are 13 race challenges, each with bronze, silver and gold. For 100% you need gold in 10 of them."
     status: verified
     confidence: medium
     spoiler: 1
@@ -783,8 +783,8 @@ claims:
 
   - id: drones-three-trials
     statement:
-      ru: "У каждого фургона Top Fun Drones три заезда на время, и следующий открывается, когда побит норматив."
-      en: "Each Top Fun Drones van has three time trials, and beating the par time opens the next."
+      ru: "У каждого фургона Top Fun Drones три заезда на время. Побейте норматив, и откроется следующий."
+      en: "Each Top Fun Drones van has three time trials. Beat the par time and the next one opens."
     status: verified
     confidence: medium
     spoiler: 1
@@ -801,8 +801,8 @@ claims:
 
   - id: drones-fee
     statement:
-      ru: "Вход на гонку дронов стоит $250, одинаково на всех 14 точках."
-      en: "A drone race entry costs $250, the same at all 14 locations."
+      ru: "Вход на гонку дронов стоит $250 на любой из 14 точек."
+      en: "Entering a drone race costs $250 at any of the 14 locations."
     status: verified
     confidence: medium
     spoiler: 1
@@ -821,8 +821,8 @@ claims:
 
   - id: drones-payouts
     statement:
-      ru: "Три заезда серии платят $750, $1 500 и $3 000."
-      en: "The three trials of a series pay $750, $1,500 and $3,000."
+      ru: "За три заезда одной серии гонок дронов платят $750, $1 500 и $3 000."
+      en: "The three trials of a drone race series pay $750, $1,500 and $3,000."
     status: verified
     confidence: medium
     spoiler: 1
@@ -874,8 +874,8 @@ claims:
 
   - id: top-fun-grade
     statement:
-      ru: "Top Fun это бронзовый трофей за победу на каждой из 14 площадок."
-      en: "Top Fun is a bronze trophy for a win at each of the 14 locations."
+      ru: "Бронзовый трофей Top Fun дают за победу на каждой из 14 площадок гонок дронов."
+      en: "Win at each of the 14 drone race locations to get the bronze trophy Top Fun."
     status: verified
     confidence: medium
     spoiler: 1
@@ -890,8 +890,8 @@ claims:
 
   - id: stunts-four-types
     statement:
-      ru: "Трюки бывают четырёх видов: 130 трюковых прыжков, 202 пролёта под мостом, 40 пролётов ножом между зданиями и 25 бейсджампов, всего 397, и в трофей и 100% идёт любая смесь."
-      en: "Stunts come in four types: 130 stunt jumps, 202 under-bridge flights, 40 knife flights and 25 base jumps, 397 in all, and any mix counts toward the trophy and 100%."
+      ru: "Трюков всего 397, они четырёх видов: 130 трюковых прыжков, 202 пролёта под мостом, 40 пролётов на боку между зданиями и 25 бейсджампов. В трофей и в 100% идёт любая смесь."
+      en: "There are 397 stunts of four types: 130 stunt jumps, 202 under-bridge flights, 40 knife flights between buildings and 25 base jumps. Any mix counts toward the trophy and 100%."
     status: verified
     confidence: medium
     spoiler: 1
@@ -926,7 +926,7 @@ claims:
 
   - id: cunning-stunts-grade
     statement:
-      ru: "Cunning Stunts это серебряный трофей."
+      ru: "Трофей Cunning Stunts серебряный."
       en: "Cunning Stunts is a silver trophy."
     status: verified
     confidence: low
@@ -944,8 +944,8 @@ claims:
 
   - id: stunt-jumps-reward
     statement:
-      ru: "За все трюковые прыжки дают награду: заметки Rockstar от 30 ноября чинят прыжки, из-за которых она не открывалась."
-      en: "Completing all stunt jumps gives a reward: Rockstar's 30 November notes fix jumps that kept it from unlocking."
+      ru: "За все трюковые прыжки дают награду. По заметкам Rockstar от 30 ноября, прыжки, из-за которых она не открывалась, исправлены."
+      en: "Completing all stunt jumps gives a reward. According to Rockstar's 30 November notes, the jumps that kept it from unlocking are fixed."
     status: verified
     confidence: low
     spoiler: 1
@@ -960,8 +960,8 @@ claims:
 
   - id: challenges-categories
     statement:
-      ru: "80 испытаний делятся на восемь категорий по десять: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival и Vehicle."
-      en: "The 80 challenges fall into eight categories of ten: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival and Vehicle."
+      ru: "Испытаний 80, по десять в каждой из восьми категорий: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival и Vehicle."
+      en: "There are 80 challenges, ten in each of eight categories: Combat, Criminal, Exploration, Fitness, Shopping, Sports, Survival and Vehicle."
     status: verified
     confidence: medium
     spoiler: 1
@@ -976,8 +976,8 @@ claims:
 
   - id: challenges-menu
     statement:
-      ru: "Испытания перечислены в Progress > Challenges."
-      en: "Challenges are listed under Progress > Challenges."
+      ru: "Список испытаний смотрите в Progress > Challenges."
+      en: "Find the list of challenges under Progress > Challenges."
     status: verified
     confidence: low
     spoiler: 1
@@ -994,8 +994,8 @@ claims:
 
   - id: challenges-fitness-both
     statement:
-      ru: "Два испытания Fitness требуют держать уровень стата у Джейсона и Люсии одновременно."
-      en: "Two Fitness challenges need a stat level held on both Jason and Lucia at once."
+      ru: "Для двух испытаний Fitness нужно, чтобы Джейсон и Люсия одновременно держали нужный уровень стата."
+      en: "Two Fitness challenges need Jason and Lucia to hold the required stat level at the same time."
     status: verified
     confidence: low
     spoiler: 1
@@ -1012,8 +1012,8 @@ claims:
 
   - id: master-of-none
     statement:
-      ru: "Master of None это бронзовый трофей за девять видов активностей, каждый хотя бы раз вне сюжетных миссий."
-      en: "Master of None is a bronze trophy for nine activity types, each done at least once outside story missions."
+      ru: "Бронзовый трофей Master of None дают за девять видов активностей. Каждый попробуйте хотя бы раз вне сюжетных миссий."
+      en: "The bronze trophy Master of None is for nine activity types. Do each at least once outside story missions."
     status: verified
     confidence: medium
     spoiler: 1

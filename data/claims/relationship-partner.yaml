@@ -83,8 +83,8 @@ claims:
 
   - id: rel-level2-name
     statement:
-      ru: "Второй уровень называется Partners in Crime."
-      en: "The second level is called Partners in Crime."
+      ru: "Второй уровень отношений называется Partners in Crime."
+      en: "The second relationship level is called Partners in Crime."
     status: verified
     confidence: low
     spoiler: 2
@@ -103,8 +103,8 @@ claims:
 
   - id: rel-where-shown
     statement:
-      ru: "Уровень виден в меню Jason & Lucia (тачпад), а удержание вправо на крестовине показывает его на экране."
-      en: "The level shows in the Jason & Lucia menu (touchpad), and holding D-pad right shows it on screen."
+      ru: "Уровень отношений виден в меню Jason & Lucia (тачпад). Ещё можно зажать вправо на крестовине, и он появится на экране."
+      en: "You can see the relationship level in the Jason & Lucia menu (touchpad). Holding D-pad right also shows it on screen."
     status: verified
     confidence: medium
     spoiler: 2
@@ -121,8 +121,8 @@ claims:
 
   - id: rel-heart-icon
     statement:
-      ru: "Когда напарнику что-то понравилось, под полосой здоровья появляется сердечко; числа у отношений нет, только уровень."
-      en: "When the partner likes something, a small heart appears under the health bar; there is no number, only the level."
+      ru: "Когда напарнику что-то понравилось, под полосой здоровья появляется сердечко. Числа у отношений нет, только уровень."
+      en: "When your partner likes something, a small heart appears under the health bar. The relationship has no number, only a level."
     status: verified
     confidence: medium
     spoiler: 2
@@ -139,8 +139,8 @@ claims:
 
   - id: rel-small-gestures
     statement:
-      ru: "Отношения поднимают мелочи: держаться за руки (R2), отдать еду или напиток, быстро отвечать на сообщения и звонки, спать рядом в убежище."
-      en: "Small things raise the relationship: holding hands (R2), handing over food or a drink, answering texts and calls quickly, sleeping side by side at the safehouse."
+      ru: "Отношения растут от мелочей: держитесь за руки (R2), отдавайте напарнику еду или напитки, быстро отвечайте на сообщения и звонки, спите рядом в убежище."
+      en: "Small things raise the relationship: hold hands (R2), hand over food or a drink, answer texts and calls quickly, sleep side by side at the safehouse."
     status: verified
     confidence: medium
     spoiler: 2
@@ -159,8 +159,8 @@ claims:
 
   - id: rel-shared-activities
     statement:
-      ru: "Быстрее всего отношения растут от общих дел: ограблений вдвоём, зала и спорта, покупки одежды напарнику."
-      en: "Shared activities raise it fastest: robberies together, the gym and sports, buying clothes for the partner."
+      ru: "Быстрее всего отношения растут от общих дел: грабьте вдвоём, ходите в зал и занимайтесь спортом, покупайте напарнику одежду."
+      en: "The relationship grows fastest when you do things together: rob places as a pair, go to the gym and play sports, buy clothes for your partner."
     status: verified
     confidence: medium
     spoiler: 2
@@ -179,8 +179,8 @@ claims:
 
   - id: rel-play-both
     statement:
-      ru: "Если играть почти всё время одним героем, отношения проседают, так что переключаться нужно на обоих."
-      en: "Playing almost only one character wears the relationship down, so switch between both."
+      ru: "Если играть почти всё время одним героем, отношения проседают, поэтому переключайтесь между обоими."
+      en: "If you play almost only one character, the relationship wears down, so switch between both."
     status: verified
     confidence: medium
     spoiler: 2
@@ -195,8 +195,8 @@ claims:
 
   - id: rel-check-in
     statement:
-      ru: "Когда герои порознь, удержание вправо на крестовине позволяет отправить напарнику короткое сообщение, и это поддерживает отношения."
-      en: "When apart, holding D-pad right lets you send the partner a quick check-in message, which keeps the relationship up."
+      ru: "Когда герои порознь, зажмите вправо на крестовине и отправьте напарнику короткое сообщение: это поддерживает отношения."
+      en: "When the two are apart, hold D-pad right and send your partner a quick check-in message: it keeps the relationship up."
     status: verified
     confidence: medium
     spoiler: 2
@@ -211,8 +211,8 @@ claims:
 
   - id: rel-what-lowers
     statement:
-      ru: "Отношения падают, если игнорировать сообщения и звонки, долго быть порознь или бросить напарника в дороге."
-      en: "The relationship drops if you ignore texts and calls, stay apart too long or abandon the partner on the road."
+      ru: "Отношения падают, если не отвечать на сообщения и звонки, долго быть порознь или бросить напарника в дороге."
+      en: "The relationship drops if you ignore texts and calls, stay apart too long or abandon your partner on the road."
     status: verified
     confidence: medium
     spoiler: 2
@@ -229,8 +229,8 @@ claims:
 
   - id: rel-level4-decays
     statement:
-      ru: "Только что набранный четвёртый уровень легко падает обратно до третьего."
-      en: "A freshly reached level 4 easily drops back to level 3."
+      ru: "Четвёртый уровень отношений, если вы его только что набрали, легко падает обратно до третьего."
+      en: "If you've only just reached relationship level 4, it easily drops back to level 3."
     status: verified
     confidence: low
     spoiler: 2
@@ -245,8 +245,8 @@ claims:
 
   - id: rel-recoverable
     statement:
-      ru: "Упавшие отношения всегда можно поднять обратно."
-      en: "A fallen relationship can always be rebuilt."
+      ru: "Если отношения упали, их всегда можно поднять обратно."
+      en: "If the relationship has dropped, you can always rebuild it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -263,8 +263,8 @@ claims:
 
   - id: rel-irredeemable
     statement:
-      ru: "Irredeemable остаётся у героя до конца прохождения, отключает набор Focus от профиля и закрывает часть концовок."
-      en: "Irredeemable stays with that character for the rest of the playthrough, removes profile-based Focus gains and locks out some endings."
+      ru: "Профиль Irredeemable остаётся у героя до конца прохождения. С ним пропадает набор Focus от профиля и закрывается часть концовок."
+      en: "The Irredeemable profile stays with that character for the rest of the playthrough. It removes profile-based Focus gains and locks you out of some endings."
     status: verified
     confidence: low
     spoiler: 2
@@ -287,8 +287,8 @@ claims:
 
   - id: rel-ch1-swamped
     statement:
-      ru: "В миссии Swamped (глава 1) рассказать Люсии про уход Брайана на покой полезно для отношений. Если промолчать, она узнает от Кэла в миссии Recalibration, и отношения просядут."
-      en: "In Swamped (Chapter 1), telling Lucia about Brian's retirement helps the relationship. Stay quiet and she learns it from Cal in Recalibration, and the relationship takes a hit."
+      ru: "В миссии Swamped (глава 1) расскажите Люсии, что Брайан уходит на покой: это полезно для отношений. Если промолчать, она узнает от Кэла в миссии Recalibration, и отношения просядут."
+      en: "In Swamped (Chapter 1), tell Lucia about Brian's retirement: it helps the relationship. If you stay quiet, she learns it from Cal in Recalibration, and the relationship takes a hit."
     status: verified
     confidence: low
     spoiler: 2
@@ -305,8 +305,8 @@ claims:
 
   - id: rel-ch1-day-release
     statement:
-      ru: "В миссии Day Release (глава 1) герои уходят от охраны отеля прыжком из окна, и выбор Hold Hands немного поднимает отношения."
-      en: "In Day Release (Chapter 1) the couple escapes hotel security by jumping out of a window, and choosing Hold Hands raises the relationship a little."
+      ru: "В миссии Day Release (глава 1) герои уходят от охраны отеля прыжком из окна. Выберите Hold Hands, и отношения немного вырастут."
+      en: "In Day Release (Chapter 1) the couple escapes hotel security by jumping out of a window. Choose Hold Hands, and the relationship goes up a little."
     status: verified
     confidence: low
     spoiler: 2
@@ -323,8 +323,8 @@ claims:
 
   - id: rel-effects
     statement:
-      ru: "Уровень меняет диалоги и поведение пары, а близкие сцены открываются на верхних уровнях."
-      en: "The level changes dialogue and how the pair behaves, and intimate scenes open at the top levels."
+      ru: "От уровня отношений зависят диалоги и то, как ведёт себя пара. Близкие сцены открываются на верхних уровнях."
+      en: "The relationship level changes dialogue and how the pair behaves. Intimate scenes open at the top levels."
     status: verified
     confidence: medium
     spoiler: 2
@@ -341,8 +341,8 @@ claims:
 
   - id: switch-unlock-coffee-break
     statement:
-      ru: "Свободная смена героя открывается в главе 2, в миссии Coffee Break сразу после Breakfast Run."
-      en: "Free character switching opens in Chapter 2, in Coffee Break right after Breakfast Run."
+      ru: "Свободно менять героя можно с главы 2: смена открывается в миссии Coffee Break, сразу после Breakfast Run."
+      en: "You can switch characters freely from Chapter 2: switching opens in Coffee Break, right after Breakfast Run."
     status: verified
     confidence: medium
     spoiler: 2
@@ -361,8 +361,8 @@ claims:
 
   - id: lucia-playable-ch2
     statement:
-      ru: "Люсия становится доступна в свободной игре в начале главы 2, после What's in the Bag?, и почти всю главу играешь только ей, пока Джейсон ранен."
-      en: "Lucia becomes playable in free roam at the start of Chapter 2, after What's in the Bag?, and for most of the chapter you play only her while Jason is hurt."
+      ru: "В начале главы 2, после What's in the Bag?, в свободной игре становится доступна Люсия. Почти всю главу вы играете только ей, пока Джейсон ранен."
+      en: "At the start of Chapter 2, after What's in the Bag?, you can play as Lucia in free roam. For most of the chapter you play only her while Jason is hurt."
     status: verified
     confidence: low
     spoiler: 2
@@ -383,8 +383,8 @@ claims:
 
   - id: switch-blocked
     statement:
-      ru: "Смена недоступна в миссиях одного героя (метка J или L), когда напарник занят (серый портрет) и часто внутри убежища."
-      en: "Switching is blocked in one-character missions (J or L marker), when the partner is busy (grey portrait) and often inside a safehouse."
+      ru: "Сменить героя нельзя в миссиях для одного (метка J или L) и когда напарник занят (серый портрет). Часто смена недоступна и внутри убежища."
+      en: "You can't switch in one-character missions (J or L marker) or when your partner is busy (grey portrait). Switching is often blocked inside a safehouse too."
     status: verified
     confidence: medium
     spoiler: 2
@@ -401,8 +401,8 @@ claims:
 
   - id: switch-distance
     statement:
-      ru: "Если напарник рядом, смена мгновенная, а если далеко, камера отъезжает на карту, как в GTA V, и это занимает несколько секунд."
-      en: "A nearby partner swaps instantly, a distant one gets a map zoom-out like GTA V that takes a few seconds."
+      ru: "Если напарник рядом, герой меняется мгновенно. Если он далеко, камера отъезжает на карту, как в GTA V, и это занимает несколько секунд."
+      en: "If your partner is nearby, you switch instantly. If they're far away, the camera zooms out to the map like in GTA V, which takes a few seconds."
     status: verified
     confidence: medium
     spoiler: 2
@@ -417,8 +417,8 @@ claims:
 
   - id: partner-roams
     statement:
-      ru: "Герой, которым не управляешь, сам ходит по Леониде, поэтому после смены оказываешься там, где он сейчас."
-      en: "The character you are not playing moves around Leonida, so a switch puts you wherever they are now."
+      ru: "Герой, которым вы не управляете, сам ходит по Леониде. Поэтому после смены вы окажетесь там, где он сейчас."
+      en: "The character you aren't playing moves around Leonida on their own. So when you switch, you end up wherever they are now."
     status: verified
     confidence: medium
     spoiler: 2
@@ -433,8 +433,8 @@ claims:
 
   - id: partner-meet-up
     statement:
-      ru: "Порознь вправо и треугольник или звонок из контактов вызывают напарника: он приедет к тебе или в точку назначения."
-      en: "When apart, D-pad right plus Triangle or a call from Contacts brings the partner, who drives to you or to your destination."
+      ru: "Если герои порознь, вызовите напарника: нажмите вправо и треугольник или позвоните ему из контактов. Он приедет к вам или в точку назначения."
+      en: "When the two are apart, call your partner over: press D-pad right plus Triangle or phone them from Contacts. They drive to you or to your destination."
     status: verified
     confidence: medium
     spoiler: 2
@@ -451,8 +451,8 @@ claims:
 
   - id: partner-drives
     statement:
-      ru: "Напарника можно посадить за руль до метки, а в пути попросить ускориться, сбавить, остановиться или уехать с машиной отдельно."
-      en: "The partner can drive you to the waypoint, and on the way speed up, slow down, pull over or split off with the car."
+      ru: "Напарника можно посадить за руль, и он довезёт вас до метки. В пути попросите его ускориться, сбавить, остановиться или уехать на машине отдельно."
+      en: "You can let your partner drive you to the waypoint. On the way, ask them to speed up, slow down, pull over or split off with the car."
     status: verified
     confidence: medium
     spoiler: 2
@@ -469,8 +469,8 @@ claims:
 
   - id: partner-distract-law
     statement:
-      ru: "При розыске напарник может отделиться и увести полицию за собой."
-      en: "With a wanted level the partner can split off and draw the police away."
+      ru: "Когда вы в розыске, напарник может отделиться и увести полицию за собой."
+      en: "When you're wanted, your partner can split off and draw the police away."
     status: verified
     confidence: medium
     spoiler: 2
@@ -487,8 +487,8 @@ claims:
 
   - id: partner-robbery-roles
     statement:
-      ru: "В ограблении магазина напарник ждёт в машине как водитель или заходит внутрь и держит персонал на прицеле."
-      en: "In a store robbery the partner waits in the car as the driver or comes in and holds the staff at gunpoint."
+      ru: "Когда вы грабите магазин, напарник ждёт в машине как водитель или заходит внутрь и держит персонал на прицеле."
+      en: "When you rob a store, your partner waits in the car as the driver or comes in and holds the staff at gunpoint."
     status: verified
     confidence: medium
     spoiler: 2
@@ -505,8 +505,8 @@ claims:
 
   - id: stash-bags-two
     statement:
-      ru: "Каждый герой несёт до двух сумок с добычей, и сумку можно бросить напарнику."
-      en: "Each character carries up to two loot bags, and a bag can be thrown to the partner."
+      ru: "Каждый герой несёт до двух сумок с добычей. Сумку можно бросить напарнику."
+      en: "Each character carries up to two loot bags. You can throw a bag to your partner."
     status: verified
     confidence: medium
     spoiler: 2
@@ -523,8 +523,8 @@ claims:
 
   - id: weapon-handover
     statement:
-      ru: "Оружие можно передавать между Джейсоном и Люсией."
-      en: "Weapons can be handed between Jason and Lucia."
+      ru: "Джейсон и Люсия могут передавать оружие друг другу."
+      en: "Jason and Lucia can hand weapons to each other."
     status: verified
     confidence: medium
     spoiler: 2
@@ -559,8 +559,8 @@ claims:
 
   - id: pocket-cash-each
     statement:
-      ru: "Наличные у каждого героя свои, до $20 000, и теряются при смерти или аресте."
-      en: "Each character has their own pocket cash, up to $20,000, lost on death or arrest."
+      ru: "Наличные у каждого героя свои, до $20 000. При смерти или аресте они пропадают."
+      en: "Each character has their own pocket cash, up to $20,000. You lose it on death or arrest."
     status: verified
     confidence: medium
     spoiler: 2
@@ -590,8 +590,8 @@ claims:
         note: "Раздельные счета"
     variants:
       - statement:
-          ru: "Счёт у Джейсона и Люсии общий."
-          en: "Jason and Lucia share one account."
+          ru: "Счёт BuckMe у Джейсона и Люсии общий."
+          en: "Jason and Lucia share one BuckMe account."
         sources:
           - source: redbull-abilities
             note: "Общий счёт"
@@ -599,7 +599,7 @@ claims:
   - id: stats-per-character
     statement:
       ru: "Сила, кардио, Focus и Criminal Profile у каждого героя свои."
-      en: "Strength, Cardio, Focus and the Criminal Profile are tracked per character."
+      en: "Each character has their own Strength, Cardio, Focus and Criminal Profile."
     status: verified
     confidence: medium
     spoiler: 2
@@ -616,8 +616,8 @@ claims:
 
   - id: melee-styles
     statement:
-      ru: "Focus у обоих одинаковый, а в рукопашной Люсия дерётся как кикбоксер, Джейсон как уличный боец."
-      en: "Both share the same Focus, but in melee Lucia fights like a kickboxer and Jason like a street brawler."
+      ru: "Focus у обоих героев работает одинаково, а рукопашная разная: Люсия дерётся как кикбоксер, Джейсон как уличный боец."
+      en: "Focus works the same for both characters, but they fight differently in melee: Lucia like a kickboxer, Jason like a street brawler."
     status: verified
     confidence: medium
     spoiler: 2

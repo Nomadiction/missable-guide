@@ -66,8 +66,8 @@ sections:
 claims:
   - id: sleep-four-presets
     statement:
-      ru: "Во сне в кровати своего убежища выбирают одно из четырёх времени пробуждения: Morning, Noon, Evening или Night."
-      en: "Sleeping in your safehouse bed offers four wake-up times: Morning, Noon, Evening or Night."
+      ru: "Когда ложитесь спать в кровати своего убежища, выберите одно из четырёх времён пробуждения: Morning, Noon, Evening или Night."
+      en: "When you sleep in your safehouse bed, you pick one of four wake-up times: Morning, Noon, Evening or Night."
     status: verified
     confidence: medium
     spoiler: 1
@@ -84,8 +84,8 @@ claims:
 
   - id: sleep-preset-times
     statement:
-      ru: "Варианты будят около 7:00, 12:30, 18:00 и в полночь; точный час выбрать нельзя."
-      en: "The presets wake you at about 7:00, 12:30, 18:00 and midnight; an exact hour cannot be picked."
+      ru: "После сна вы проснётесь около 7:00, 12:30, 18:00 или в полночь. Точный час выбрать нельзя."
+      en: "Sleep wakes you at about 7:00, 12:30, 18:00 or midnight. You can't pick an exact hour."
     status: verified
     confidence: low
     spoiler: 1
@@ -108,8 +108,8 @@ claims:
 
   - id: sleep-how
     statement:
-      ru: "Лечь на кровать (Rest), нажать квадрат (Sleep) и выбрать время крестовиной вверх и вниз."
-      en: "Lie on the bed (Rest), press Square to Sleep and pick the time with D-pad up and down."
+      ru: "Чтобы поспать, лягте на кровать (Rest), нажмите квадрат (Sleep) и выберите время крестовиной вверх и вниз."
+      en: "To sleep, lie on the bed (Rest), press Square (Sleep) and pick the time with D-pad up and down."
     status: verified
     confidence: medium
     spoiler: 1
@@ -156,8 +156,8 @@ claims:
 
   - id: sleep-hourglass-risk
     statement:
-      ru: "Сон может пропустить задания с ограничением по времени, на карте они с песочными часами; перед сном проверьте карту."
-      en: "Sleeping can miss time-limited jobs, marked on the map with an hourglass; check the map before sleeping."
+      ru: "Перед сном проверьте карту: пока вы спите, можно пропустить задания с ограничением по времени. На карте они отмечены песочными часами."
+      en: "Check the map before you sleep: you can miss time-limited jobs while you're asleep. They are marked with an hourglass on the map."
     status: verified
     confidence: medium
     spoiler: 1
@@ -174,8 +174,8 @@ claims:
 
   - id: repairs-skip-time
     statement:
-      ru: "Время суток сдвигают ещё некоторые сюжетные миссии."
-      en: "Some story missions also change the time of day."
+      ru: "Некоторые сюжетные миссии сдвигают время суток."
+      en: "Some story missions change the time of day."
     status: verified
     confidence: medium
     spoiler: 1
@@ -211,16 +211,16 @@ claims:
         note: "6 минут на игровой час"
     variants:
       - statement:
-          ru: "Сутки длятся 120 реальных минут: 5 минут на игровой час."
-          en: "A day lasts 120 real minutes: 5 minutes per in-game hour."
+          ru: "Полные игровые сутки длятся 120 реальных минут: 5 минут на игровой час."
+          en: "A full in-game day lasts 120 real minutes: 5 minutes per in-game hour."
         sources:
           - source: thegamer-day-length
             note: "120 минут"
 
   - id: clock-on-phone
     statement:
-      ru: "Игровое время видно на телефоне: крестовина вверх."
-      en: "The game time is shown on the phone: D-pad up."
+      ru: "Чтобы узнать игровое время, достаньте телефон: крестовина вверх."
+      en: "To check the game time, take out your phone with D-pad up."
     status: verified
     confidence: medium
     spoiler: 1
@@ -235,8 +235,8 @@ claims:
 
   - id: sleep-stamina-effect
     statement:
-      ru: "Сон влияет на выносливость: без сна она получает штраф, а выспавшийся герой получает бонус."
-      en: "Sleep affects stamina: without it there is a penalty, and a rested character gets a bonus."
+      ru: "Сон влияет на выносливость: без него вы получите штраф, а если выспаться, бонус."
+      en: "Sleep affects your stamina: go without it and you get a penalty, rest well and you get a bonus."
     status: verified
     confidence: medium
     spoiler: 1
@@ -267,8 +267,8 @@ claims:
 
   - id: night-buildings-occupied
     statement:
-      ru: "Ночью в доступных зданиях чаще кто-то есть, чем днём."
-      en: "At night enterable buildings are more likely to have people inside than by day."
+      ru: "Ночью в зданиях, куда можно зайти, люди попадаются чаще, чем днём."
+      en: "At night, buildings you can enter are more likely to have people inside than by day."
     status: verified
     confidence: medium
     spoiler: 1
@@ -297,8 +297,8 @@ claims:
 
   - id: kirk-night-meet
     statement:
-      ru: "Цепочка Кирка про Skunk Ape идёт ночью: встреча у Pelican River ночью, а чучела после заката светятся ярче и находятся легче."
-      en: "Kirk's Skunk Ape chain runs at night: the meeting at Pelican River is at night, and the effigies glow brighter after dark and are easier to find."
+      ru: "Цепочка Кирка про Skunk Ape идёт ночью. На встречу у Pelican River приезжайте ночью, а чучела после заката светятся ярче, и найти их легче."
+      en: "Kirk's Skunk Ape chain runs at night. Come to the meeting at Pelican River at night, and look for the effigies after dark: they glow brighter and are easier to find."
     status: verified
     confidence: medium
     spoiler: 1
@@ -349,8 +349,8 @@ claims:
 
   - id: rain-storms-random
     statement:
-      ru: "Дождь и грозы приходят случайно и не требуют открытия, в отличие от ураганов."
-      en: "Rain and thunderstorms come at random and need no unlock, unlike hurricanes."
+      ru: "Дождь и грозы начинаются случайно, и открывать их, в отличие от ураганов, не нужно."
+      en: "Rain and thunderstorms come at random, and unlike hurricanes you don't have to unlock them."
     status: verified
     confidence: medium
     spoiler: 1
@@ -365,8 +365,8 @@ claims:
 
   - id: hurricane-rare
     statement:
-      ru: "Даже после задания Фредди ураган редкое случайное событие."
-      en: "Even after Freddie's job a hurricane is a rare random event."
+      ru: "Даже после задания Фредди ураган остаётся редким случайным событием."
+      en: "Even after you do Freddie's job, a hurricane is still a rare random event."
     status: verified
     confidence: medium
     spoiler: 1
@@ -383,8 +383,8 @@ claims:
 
   - id: hurricane-effects
     statement:
-      ru: "В ураган сильный ливень и ветер, летит мусор, видимость падает, деревья гнутся, а машины сносит ветром."
-      en: "A hurricane brings heavy rain and wind, flying debris and low visibility; trees bend and vehicles fight the wind."
+      ru: "В ураган идёт сильный ливень с ветром, летит мусор, видно хуже. Деревья гнутся, а машины сносит ветром."
+      en: "A hurricane brings heavy rain and wind, flying debris and low visibility. Trees bend, and vehicles fight the wind."
     status: verified
     confidence: medium
     spoiler: 1
@@ -401,8 +401,8 @@ claims:
 
   - id: hurricane-slippery
     statement:
-      ru: "В ураган на дорогах стоит вода и падает видимость, так что ехать стоит медленнее."
-      en: "In a hurricane water lies on the roads and visibility drops, so drive slower."
+      ru: "В ураган езжайте медленнее: на дорогах стоит вода, и видно хуже."
+      en: "Drive slower in a hurricane: there is water on the roads and visibility drops."
     status: verified
     confidence: medium
     spoiler: 1
@@ -417,8 +417,8 @@ claims:
 
   - id: photo-studio-from-prologue
     statement:
-      ru: "Photo Studio работает с первого управления Люсией в прологе, а камера телефона появляется, когда управление переходит к Джейсону."
-      en: "Photo Studio works from the first moment you control Lucia in the prologue; the phone camera arrives once you control Jason."
+      ru: "Photo Studio работает с первого момента, когда вы управляете Люсией в прологе. Камера телефона появится, когда управление перейдёт к Джейсону."
+      en: "Photo Studio works from the first moment you control Lucia in the prologue. The phone camera arrives once you control Jason."
     status: verified
     confidence: medium
     spoiler: 1
@@ -435,8 +435,8 @@ claims:
 
   - id: photo-studio-lights
     statement:
-      ru: "В Photo Studio можно поставить до пяти источников света и менять их цвет, яркость, размер и угол луча."
-      en: "Photo Studio takes up to five lights with adjustable colour, intensity, size and beam angle."
+      ru: "В Photo Studio можно поставить до пяти источников света и настроить их цвет, яркость, размер и угол луча."
+      en: "In Photo Studio you can place up to five lights and adjust their colour, intensity, size and beam angle."
     status: verified
     confidence: medium
     spoiler: 1
@@ -488,7 +488,7 @@ claims:
   - id: photo-studio-hide
     statement:
       ru: "В Photo Studio можно убрать героя из кадра и выключить эффекты интерфейса, например индикатор низкого здоровья."
-      en: "Photo Studio can hide the character and turn off HUD effects such as the low-health indicator."
+      en: "In Photo Studio you can hide the character and turn off HUD effects such as the low-health indicator."
     status: verified
     confidence: medium
     spoiler: 1
@@ -503,8 +503,8 @@ claims:
 
   - id: photo-studio-no-weather-time
     statement:
-      ru: "Погоду и время суток Photo Studio не меняет."
-      en: "Photo Studio cannot change the weather or time of day."
+      ru: "Поменять погоду или время суток в Photo Studio нельзя."
+      en: "You can't change the weather or time of day in Photo Studio."
     status: verified
     confidence: medium
     spoiler: 1
@@ -540,7 +540,7 @@ claims:
   - id: photo-studio-vehicle-lights
     statement:
       ru: "В Photo Studio можно включать фары и поворотники машины."
-      en: "Photo Studio can switch a vehicle's headlights and turn signals."
+      en: "In Photo Studio you can switch a vehicle's headlights and turn signals on."
     status: verified
     confidence: low
     spoiler: 1
@@ -578,8 +578,8 @@ claims:
 
   - id: phone-camera-rear
     statement:
-      ru: "Основная камера телефона: зум до 5x крестовиной вверх и вниз, 17 фильтров влево и вправо, сетка 3x3 на L3 и вспышка на L1."
-      en: "The phone's rear camera: up to 5x zoom on D-pad up and down, 17 filters on left and right, a 3x3 grid on L3 and a light on L1."
+      ru: "Основная камера телефона приближает до 5x (крестовина вверх и вниз), в ней 17 фильтров (влево и вправо). L3 включает сетку 3x3, L1 вспышку."
+      en: "The phone's rear camera zooms up to 5x (D-pad up and down) and has 17 filters (left and right). L3 turns on a 3x3 grid, L1 a light."
     status: verified
     confidence: medium
     spoiler: 1
@@ -596,7 +596,7 @@ claims:
 
   - id: phone-selfie-poses
     statement:
-      ru: "В режиме селфи у Джейсона 6 поз и 7 выражений лица, а Partner Pose меняет позу партнёра."
+      ru: "В режиме селфи у Джейсона 6 поз и 7 выражений лица, а Partner Pose меняет позу напарника."
       en: "In selfie mode Jason has 6 poses and 7 facial expressions, and Partner Pose changes the partner's pose."
     status: verified
     confidence: medium
@@ -640,7 +640,7 @@ claims:
 
   - id: phone-selfie-to-partner
     statement:
-      ru: "Селфи можно отправить партнёру и получить ответ."
+      ru: "Селфи можно отправить напарнику и получить ответ."
       en: "Selfies can be sent to your partner for a reaction."
     status: unverified
     confidence: low

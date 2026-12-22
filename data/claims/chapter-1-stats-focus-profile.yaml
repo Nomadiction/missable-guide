@@ -11,8 +11,8 @@ chapter: chapter-1
 claims:
   - id: stats-three-per-character
     statement:
-      ru: "У Джейсона и Люсии по три стата: Strength поднимает запас здоровья, Cardio запас выносливости, Focus длительность замедления Combat Focus. Статы у героев раздельные."
-      en: "Jason and Lucia each have three stats: Strength raises max health, Cardio max stamina, Focus the length of the Combat Focus slow-down. Each character's stats are separate."
+      ru: "У Джейсона и Люсии по три стата, и у каждого героя они свои. Strength поднимает запас здоровья, Cardio запас выносливости, а с Focus дольше длится замедление Combat Focus."
+      en: "Jason and Lucia each have three stats of their own. Strength raises max health, Cardio raises max stamina, and Focus makes the Combat Focus slow-down last longer."
     status: verified
     confidence: medium
     spoiler: 0
@@ -49,8 +49,8 @@ claims:
 
   - id: stat-training-in-ch1
     statement:
-      ru: "В главе 1 Strength можно качать бесплатно на тренажёрах на террасе дома Джейсона."
-      en: "In Chapter 1, Strength can be trained for free on the weights on Jason's terrace."
+      ru: "В главе 1 Strength можно качать бесплатно: тренажёры стоят на террасе дома Джейсона."
+      en: "In Chapter 1 you can train Strength for free with the weights on Jason's terrace."
     status: verified
     confidence: medium
     spoiler: 1
@@ -81,8 +81,8 @@ claims:
 
   - id: stat-max-level-four
     statement:
-      ru: "Каждый стат прокачивается до четвёртого уровня."
-      en: "Each stat can be raised to level 4."
+      ru: "Обычный предел для каждого стата: четвёртый уровень."
+      en: "Each stat normally tops out at level 4."
     status: verified
     confidence: medium
     spoiler: 0
@@ -99,8 +99,8 @@ claims:
 
   - id: strength-cardio-decay
     statement:
-      ru: "Strength и Cardio держатся на регулярных тренировках: если долго пропускать окна в приложении Fitness, стат может потерять уровень. Focus не падает."
-      en: "Strength and Cardio rely on regular workouts: skip the Fitness app windows for too long and a stat can lose a level. Focus does not drop."
+      ru: "Strength и Cardio нужно поддерживать: если долго пропускать окна тренировок в приложении Fitness, стат может потерять уровень. Focus не падает."
+      en: "Strength and Cardio need upkeep: skip the workout windows in the Fitness app for too long and a stat can lose a level. Focus doesn't drop."
     status: verified
     confidence: medium
     spoiler: 0
@@ -118,8 +118,8 @@ claims:
 
   - id: focus-unlocks-down-to-earth
     statement:
-      ru: "Combat Focus открывается в миссии главы 1 Down to Earth, обучение идёт прямо в перестрелке. Подсветка предметов через Focus доступна раньше."
-      en: "Combat Focus unlocks in the Chapter 1 mission Down to Earth, with a tutorial during the shootout. Focus item highlighting is available earlier."
+      ru: "Combat Focus открывается в миссии главы 1 Down to Earth, учат ему прямо в перестрелке. Подсвечивать предметы через Focus можно и раньше."
+      en: "Combat Focus unlocks in the Chapter 1 mission Down to Earth, and you learn it right in the shootout. You can use Focus to highlight items even earlier."
     status: verified
     confidence: medium
     spoiler: 1
@@ -134,8 +134,8 @@ claims:
 
   - id: focus-l3-r3
     statement:
-      ru: "Focus включается одновременным нажатием L3 и R3."
-      en: "Focus is triggered by pressing L3 and R3 together."
+      ru: "Чтобы включить Focus, нажмите L3 и R3 одновременно."
+      en: "To turn on Focus, press L3 and R3 together."
     status: verified
     confidence: medium
     spoiler: 0
@@ -153,8 +153,8 @@ claims:
 
   - id: focus-free-outside-combat
     statement:
-      ru: "Шкала Focus тратится только в бою: подсветка предметов и целей вне боя её не расходует."
-      en: "The Focus bar is spent only in combat: highlighting items and targets outside combat costs nothing."
+      ru: "Шкала Focus тратится только в бою. Подсветка предметов и целей вне боя её не расходует."
+      en: "The Focus bar is spent only in combat. Highlighting items and targets outside combat costs nothing."
     status: verified
     confidence: low
     spoiler: 0
@@ -172,7 +172,7 @@ claims:
 
   - id: focus-refill
     statement:
-      ru: "Шкала Focus восстанавливается сама со временем. Быстрее её возвращают или временно продлевают кофе и чай, душ или раковина, сон и Adrenaline."
+      ru: "Шкала Focus со временем восстанавливается сама. Кофе и чай, душ или раковина, сон и Adrenaline вернут её быстрее или на время продлят."
       en: "The Focus bar refills on its own over time. Coffee and tea, a shower or sink, sleep and Adrenaline refill it faster or extend it for a while."
     status: verified
     confidence: medium
@@ -189,8 +189,8 @@ claims:
 
   - id: focus-combat-bonus-by-profile
     statement:
-      ru: "Какие действия в бою дают бонус к Focus, решает профиль: при Professional и Hardened нелетальные приёмы, при Violent и Psycho выстрелы в голову, при Irredeemable бонуса нет."
-      en: "The profile decides which combat actions give a Focus bonus: non-lethal takedowns at Professional and Hardened, headshots at Violent and Psycho, none at Irredeemable."
+      ru: "Бонус к Focus в бою зависит от профиля. На Professional и Hardened его дают нелетальные приёмы, на Violent и Psycho выстрелы в голову, а на Irredeemable бонуса нет."
+      en: "Your profile decides what earns a Focus bonus in combat: non-lethal takedowns at Professional and Hardened, headshots at Violent and Psycho, and nothing at Irredeemable."
     status: verified
     confidence: medium
     spoiler: 1
@@ -300,8 +300,8 @@ claims:
 
   - id: focus-yellow-red-zones
     statement:
-      ru: "В Combat Focus жёлтые точки на враге (руки, ноги, колени) выводят его из боя без убийства, а красные (голова, сердце) убивают."
-      en: "In Combat Focus, yellow points on an enemy (arms, legs, knees) take him down without killing, while red points (head, heart) kill."
+      ru: "В Combat Focus стреляйте по жёлтым точкам на враге (руки, ноги, колени), чтобы вывести его из боя без убийства. Попадание в красные точки (голова, сердце) убивает."
+      en: "In Combat Focus, shoot the yellow points on an enemy (arms, legs, knees) to take him down without killing. Hits to the red points (head, heart) kill."
     status: verified
     confidence: medium
     spoiler: 0
@@ -319,8 +319,8 @@ claims:
 
   - id: irredeemable-permanent
     statement:
-      ru: "Irredeemable в этом сохранении не исправить, помогает только загрузка более раннего сохранения. Остальные четыре уровня можно поправить."
-      en: "Irredeemable cannot be fixed on that save; only loading an earlier save helps. The other four levels can be recovered."
+      ru: "Уровень Irredeemable в этом сохранении уже не исправить, поможет только загрузка более раннего. Остальные четыре уровня поправить можно."
+      en: "You can't fix Irredeemable on that save, only loading an earlier one helps. You can recover from the other four levels."
     status: verified
     confidence: medium
     spoiler: 1
@@ -341,7 +341,7 @@ claims:
   - id: psycho-no-surrender
     statement:
       ru: "С уровня Psycho сдаться полиции уже нельзя."
-      en: "From Psycho onward you can no longer surrender to the police."
+      en: "From Psycho onward you can't surrender to the police anymore."
     status: verified
     confidence: medium
     spoiler: 1
@@ -358,8 +358,8 @@ claims:
 
   - id: mission-kills-and-profile
     statement:
-      ru: "Убийства вооружённых врагов, в том числе в миссиях, засчитываются, но сами по себе не опускают профиль ниже Hardened. Вниз ведут добивание лежачих, убийства мирных и полиции."
-      en: "Killing armed enemies, missions included, does count, but on its own does not push the profile below Hardened. Finishing off downed enemies and killing civilians and police does."
+      ru: "Убийства вооружённых врагов засчитываются, в том числе в миссиях, но сами по себе не опустят профиль ниже Hardened. Ниже его тянут добивание лежачих и убийства мирных и полиции."
+      en: "Killing armed enemies counts, missions included, but on its own it won't push your profile below Hardened. Finishing off downed enemies and killing civilians and police will."
     status: disputed
     confidence: low
     spoiler: 1
@@ -375,15 +375,15 @@ claims:
     variants:
       - statement:
           ru: "Убийства, которых требует миссия, профиль не портят вовсе."
-          en: "Kills a mission requires do not affect the profile at all."
+          en: "Kills that a mission requires don't affect your profile at all."
         sources:
           - source: forbes-profile
             note: "Автор прошёл игру и пишет, что убийства врагов в миссиях профиль не портят"
 
   - id: profile-affects-endings
     statement:
-      ru: "От Criminal Profile зависит, какие концовки будут доступны."
-      en: "The Criminal Profile affects which endings are available."
+      ru: "От Criminal Profile зависит, какие концовки вам будут доступны."
+      en: "Your Criminal Profile affects which endings you can get."
     status: verified
     confidence: medium
     spoiler: 1
@@ -401,8 +401,8 @@ claims:
 
   - id: profile-and-stats-in-menu
     statement:
-      ru: "Профиль и статы видны в меню паузы на вкладке Jason & Lucia, значок профиля можно быстро посмотреть удержанием D-pad вправо."
-      en: "The profile and stats are shown in the pause menu on the Jason & Lucia tab; hold D-pad right for a quick look at the profile icon."
+      ru: "Профиль и статы смотрите в меню паузы на вкладке Jason & Lucia. Чтобы быстро увидеть значок профиля, удерживайте D-pad вправо."
+      en: "Find your profile and stats in the pause menu on the Jason & Lucia tab. Hold D-pad right for a quick look at the profile icon."
     status: verified
     confidence: medium
     spoiler: 0
@@ -459,8 +459,8 @@ claims:
 
   - id: irredeemable-how-reached
     statement:
-      ru: "Irredeemable получают, если и дальше устраивать бойню, уже будучи на Psycho; отдельного действия, которое сразу ставит этот уровень, нет."
-      en: "Irredeemable comes from carrying on with the killing while already at Psycho; there is no single action that sets it at once."
+      ru: "До Irredeemable доходят, если и дальше устраивать бойню уже на уровне Psycho. Одного поступка, который сразу ставит Irredeemable, нет."
+      en: "You reach Irredeemable by carrying on with the killing when you're already at Psycho. No single action puts you there at once."
     status: verified
     confidence: medium
     spoiler: 0
@@ -477,8 +477,8 @@ claims:
 
   - id: dolores-feeding-focus
     statement:
-      ru: "Змею Dolores в доме Джейсона на Key Lento можно кормить, и это даёт Джейсону прибавку Focus."
-      en: "Dolores the snake, at Jason's Key Lento house, can be fed for a Focus boost."
+      ru: "Кормите змею Dolores в доме Джейсона на Key Lento: Джейсон получит прибавку Focus."
+      en: "Feed Dolores the snake at Jason's Key Lento house and Jason gets a Focus boost."
     status: verified
     confidence: medium
     spoiler: 1

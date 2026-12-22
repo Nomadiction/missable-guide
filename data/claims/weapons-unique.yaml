@@ -68,8 +68,8 @@ sections:
 claims:
   - id: unique-weapons-per-store
     statement:
-      ru: "Почти в каждом оружейном магазине продаётся свой уникальный вариант, например Honky Tonk Mustang .357 за $3 780 в Phil's."
-      en: "Almost every gun store sells its own unique variant, for example the Honky Tonk Mustang .357 for $3,780 at Phil's."
+      ru: "Почти в каждом оружейном магазине продают свой уникальный вариант оружия. Например, в Phil's это Honky Tonk Mustang .357 за $3 780."
+      en: "Almost every gun store sells its own unique weapon variant. At Phil's, for example, it's the Honky Tonk Mustang .357 for $3,780."
     status: verified
     confidence: medium
     spoiler: 2
@@ -86,8 +86,8 @@ claims:
 
   - id: unique-weapons-no-mods
     statement:
-      ru: "Уникальные варианты модифицировать нельзя."
-      en: "Unique variants cannot be modified."
+      ru: "Уникальные варианты оружия модифицировать нельзя."
+      en: "You can't modify unique weapon variants."
     status: verified
     confidence: medium
     spoiler: 2
@@ -104,8 +104,8 @@ claims:
 
   - id: unique-weapons-permanent
     statement:
-      ru: "Уникальное оружие остаётся навсегда, даже после смерти, ареста или если его выбросить, и открывается обоим героям."
-      en: "Unique weapons stay for good, even after death, arrest or dropping them, and unlock for both protagonists."
+      ru: "Уникальное оружие остаётся у вас навсегда, даже если вы погибнете, попадёте под арест или выбросите его. Оно открывается обоим героям."
+      en: "Unique weapons are yours for good, even if you die, get arrested or drop them. They unlock for both protagonists."
     status: verified
     confidence: medium
     spoiler: 2
@@ -143,8 +143,8 @@ claims:
         note: "Счётчик 0 из 130"
     variants:
       - statement:
-          ru: "Уникальных вариантов 127."
-          en: "There are 127 unique variants."
+          ru: "Уникальных вариантов оружия 127."
+          en: "There are 127 unique weapon variants."
         sources:
           - source: pcgamer-unique-weapons
             note: "127"
@@ -153,8 +153,8 @@ claims:
 
   - id: unique-nipper-free
     statement:
-      ru: "Бесплатный Assassin Nipper .38 с глушителем лежит в разбитой лодке в Permit Keys и доступен с главы 1."
-      en: "A free suppressed Assassin Nipper .38 lies in a wrecked boat in Permit Keys, available from Chapter 1."
+      ru: "Assassin Nipper .38 с глушителем можно взять бесплатно с главы 1: он лежит в разбитой лодке в Permit Keys."
+      en: "You can get a suppressed Assassin Nipper .38 for free from Chapter 1: it lies in a wrecked boat in Permit Keys."
     status: verified
     confidence: medium
     spoiler: 2
@@ -169,8 +169,8 @@ claims:
 
   - id: unique-donnie-revolver
     statement:
-      ru: "Donnie's H&L .38 из миссии Don Gone (глава 1) нужно забрать из багажника машины Донни, пока её не уничтожили."
-      en: "Donnie's H&L .38 from Don Gone (Chapter 1) must be taken from the trunk of Donnie's car before it is destroyed."
+      ru: "В миссии Don Gone (глава 1) заберите Donnie's H&L .38 из багажника машины Донни, пока её не уничтожили."
+      en: "In Don Gone (Chapter 1), take Donnie's H&L .38 from the trunk of Donnie's car before the car is destroyed."
     status: verified
     confidence: medium
     spoiler: 2
@@ -187,8 +187,8 @@ claims:
 
   - id: unique-monty-missable
     statement:
-      ru: "Monty's 1922 из The Missing Link (глава 3, за Люсию) пропускается навсегда: после выхода со склада катсцена запирает комнату."
-      en: "Monty's 1922 from The Missing Link (Chapter 3, as Lucia) is missable for good: a cutscene locks the room once you leave the warehouse."
+      ru: "В The Missing Link (глава 3, за Люсию) заберите Monty's 1922 до выхода со склада. Потом катсцена закроет комнату, и оружие пропадёт навсегда."
+      en: "In The Missing Link (Chapter 3, as Lucia), take Monty's 1922 before you leave the warehouse. After that a cutscene locks the room and the gun is gone for good."
     status: verified
     confidence: medium
     spoiler: 2
@@ -204,8 +204,8 @@ claims:
 
   - id: unique-gil-kalinga
     statement:
-      ru: "Gil's Kalinga .50 из Safe Word (глава 3) выдают за вскрытие тренировочного сейфа, и если бросить мини-игру, его не получить."
-      en: "Gil's Kalinga .50 from Safe Word (Chapter 3) is the reward for cracking the practice safe, and quitting the minigame loses it."
+      ru: "Gil's Kalinga .50 дают в Safe Word (глава 3) за вскрытие тренировочного сейфа. Не бросайте мини-игру, иначе вы его не получите."
+      en: "You get Gil's Kalinga .50 in Safe Word (Chapter 3) for cracking the practice safe. Don't quit the minigame, or you won't get it."
     status: verified
     confidence: low
     spoiler: 2
@@ -227,8 +227,8 @@ claims:
 
   - id: unique-francisco-lmg
     statement:
-      ru: "Francisco's LMG 6 из VCIA Takedown (глава 4) надо подобрать до отъезда в фургоне, иначе его, возможно, не получить."
-      en: "Francisco's LMG 6 from VCIA Takedown (Chapter 4) should be picked up before leaving in the van, or it may be lost."
+      ru: "В VCIA Takedown (глава 4) подберите Francisco's LMG 6 до отъезда в фургоне. Потом его, возможно, уже не получить."
+      en: "In VCIA Takedown (Chapter 4), pick up Francisco's LMG 6 before you leave in the van. You may not be able to get it later."
     status: verified
     confidence: low
     spoiler: 2
@@ -260,8 +260,8 @@ claims:
 
   - id: unique-raul-1922-chapter
     statement:
-      ru: "Raul's 1922 появляется там с начала главы 5."
-      en: "Raul's 1922 appears there from the start of Chapter 5."
+      ru: "Raul's 1922 появляется в кабинете Рауля с начала главы 5."
+      en: "Raul's 1922 appears in Raul's office from the start of Chapter 5."
     status: disputed
     confidence: low
     spoiler: 2
@@ -276,16 +276,16 @@ claims:
         note: "То же"
     variants:
       - statement:
-          ru: "Он там уже после VCIA Takedown, в главе 4."
-          en: "It is there already after VCIA Takedown, in Chapter 4."
+          ru: "Raul's 1922 лежит в кабинете Рауля уже после VCIA Takedown, в главе 4."
+          en: "Raul's 1922 is in Raul's office as early as Chapter 4, after VCIA Takedown."
         sources:
           - source: outputlag-unique-weapons
             note: "После VCIA Takedown"
 
   - id: unique-mahi-nipper
     statement:
-      ru: "Mahi Nipper .38 продаётся за $1 160 в Chuck's Tackle & Shot в Key Lento после миссии Gear Up."
-      en: "The Mahi Nipper .38 sells for $1,160 at Chuck's Tackle & Shot in Key Lento after the mission Gear Up."
+      ru: "Mahi Nipper .38 можно купить за $1 160 в Chuck's Tackle & Shot в Key Lento после миссии Gear Up."
+      en: "You can buy the Mahi Nipper .38 for $1,160 at Chuck's Tackle & Shot in Key Lento after the Gear Up mission."
     status: verified
     confidence: medium
     spoiler: 2
@@ -300,8 +300,8 @@ claims:
 
   - id: unique-hunter-cabin-pair
     statement:
-      ru: "В болотах Pelican Valley бесплатно лежат два варианта: Swamp Bait Akulus в разрушенной хижине у воды и Cruel Huntsman's SM-69 на мостках у охотничьей хижины."
-      en: "Two free variants lie in the Pelican Valley swamps: the Swamp Bait Akulus in a ruined cabin by the water and the Cruel Huntsman's SM-69 on the walkway of a hunting cabin."
+      ru: "В болотах Pelican Valley можно бесплатно взять два уникальных ствола. Swamp Bait Akulus лежит в разрушенной хижине у воды, а Cruel Huntsman's SM-69 на мостках у охотничьей хижины."
+      en: "You can pick up two unique guns for free in the Pelican Valley swamps. The Swamp Bait Akulus lies in a ruined cabin by the water, the Cruel Huntsman's SM-69 on the walkway of a hunting cabin."
     status: verified
     confidence: medium
     spoiler: 2
@@ -332,8 +332,8 @@ claims:
 
   - id: unique-marabunta-hobo
     statement:
-      ru: "Marabunta Grande Hobo бесплатно лежит на складе за ломбардом в Hamlet."
-      en: "The Marabunta Grande Hobo lies free in the warehouse behind the Hamlet pawn shop."
+      ru: "Marabunta Grande Hobo можно взять бесплатно: он лежит на складе за ломбардом в Hamlet."
+      en: "You can get the Marabunta Grande Hobo for free: it lies in the warehouse behind the Hamlet pawn shop."
     status: verified
     confidence: medium
     spoiler: 2
@@ -363,16 +363,16 @@ claims:
         note: "Все четыре"
     variants:
       - statement:
-          ru: "Дробовик на кровати в номере мотеля назван Gutterball Moreland 850."
-          en: "The shotgun on the bed in the motel room is named the Gutterball Moreland 850."
+          ru: "Дробовик Gutterball Moreland 850 лежит на кровати в номере мотеля."
+          en: "The Gutterball Moreland 850 is the shotgun on the bed in the motel room."
         sources:
           - source: beebom-ch2-missables
             note: "Дробовик на кровати назван Gutterball Moreland 850"
 
   - id: unique-couch-potato-mustang
     statement:
-      ru: "Couch Potato Mustang .357 бесплатный: у трейлера на Tanglewood Lane в Port Gellhorn нужно спустить диван с дерева и сесть на него."
-      en: "The Couch Potato Mustang .357 is free: by a trailer on Tanglewood Lane in Port Gellhorn, get the couch down from a tree and sit on it."
+      ru: "Couch Potato Mustang .357 достаётся бесплатно. У трейлера на Tanglewood Lane в Port Gellhorn спустите диван с дерева и сядьте на него."
+      en: "The Couch Potato Mustang .357 is free. By a trailer on Tanglewood Lane in Port Gellhorn, get the couch down from a tree and sit on it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -387,8 +387,8 @@ claims:
 
   - id: unique-shop-variants-prices
     statement:
-      ru: "Backdoor Hobo стоит $2 502 в Zenon's Pawn Shop в La Perle, а Iron & Oak WCR-1 стоит $1 260 в Iron & Oak в Vice City."
-      en: "The Backdoor Hobo costs $2,502 at Zenon's Pawn Shop in La Perle, and the Iron & Oak WCR-1 costs $1,260 at Iron & Oak in Vice City."
+      ru: "Backdoor Hobo продают за $2 502 в Zenon's Pawn Shop в La Perle, а Iron & Oak WCR-1 за $1 260 в Iron & Oak в Vice City."
+      en: "You can buy the Backdoor Hobo for $2,502 at Zenon's Pawn Shop in La Perle and the Iron & Oak WCR-1 for $1,260 at Iron & Oak in Vice City."
     status: verified
     confidence: medium
     spoiler: 2
@@ -487,8 +487,8 @@ claims:
 
   - id: unique-grx-556
     statement:
-      ru: "GRX 556 добывают на точке банды Leonida Carrier Warehouse в Balsero."
-      en: "The GRX 556 is looted at the Leonida Carrier Warehouse gang site in Balsero."
+      ru: "GRX 556 можно забрать на точке банды Leonida Carrier Warehouse в Balsero."
+      en: "You can loot the GRX 556 at the Leonida Carrier Warehouse gang site in Balsero."
     status: verified
     confidence: medium
     spoiler: 1
@@ -503,8 +503,8 @@ claims:
 
   - id: unique-duval-signature-es9
     statement:
-      ru: "Duval Signature ES9 входит в Ultimate Edition: пистолет забирают из шкафчика с оружием."
-      en: "The Duval Signature ES9 comes with the Ultimate Edition and is taken from a weapon locker."
+      ru: "Пистолет Duval Signature ES9 дают с Ultimate Edition. Заберите его из шкафчика с оружием."
+      en: "The Duval Signature ES9 pistol comes with the Ultimate Edition. Take it from a weapon locker."
     status: verified
     confidence: medium
     spoiler: 0
@@ -683,8 +683,8 @@ claims:
 
   - id: unique-killtelligence-sm69
     statement:
-      ru: "Killtelligence SM-69 Брет отдаёт Джейсону в начале охотничьих заданий, в главе 2."
-      en: "Bret hands Jason the Killtelligence SM-69 when the hunting jobs start, in Chapter 2."
+      ru: "Killtelligence SM-69 Брет отдаст Джейсону в главе 2, когда начнутся охотничьи задания."
+      en: "Bret gives Jason the Killtelligence SM-69 in Chapter 2, when the hunting jobs start."
     status: disputed
     confidence: low
     spoiler: 2
@@ -697,7 +697,7 @@ claims:
         note: "Даёт Брет в начале охоты, глава 2"
     variants:
       - statement:
-          ru: "Killtelligence SM-69 выдаётся наградой за охотничье задание Брета на оленя на Mount Kalaga, после главы 3."
+          ru: "Killtelligence SM-69 дают в награду за охоту на оленя на Mount Kalaga: это задание Брета после главы 3."
           en: "The Killtelligence SM-69 is the reward for Bret's deer-hunting job on Mount Kalaga, after Chapter 3."
         sources:
           - source: screenrant-unique-weapons

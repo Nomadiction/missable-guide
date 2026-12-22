@@ -11,8 +11,8 @@ chapter: chapter-3
 claims:
   - id: ch3-start-end
     statement:
-      ru: "Глава 3 открывается миссией Welcome to Vice City и кончается ограблением The Cartel Heist."
-      en: "Chapter 3 opens with Welcome to Vice City and ends with The Cartel Heist."
+      ru: "Глава 3 начинается миссией Welcome to Vice City и заканчивается ограблением The Cartel Heist."
+      en: "Chapter 3 starts with Welcome to Vice City and ends with The Cartel Heist."
     status: verified
     confidence: medium
     spoiler: 2
@@ -29,8 +29,8 @@ claims:
 
   - id: ch3-mission-count
     statement:
-      ru: "В главе 3 26 обязательных сюжетных миссий. Story Recap показывает ещё Kitty Litter Labs и Spin on This, всего 28, и эти две можно отложить."
-      en: "Chapter 3 has 26 required story missions. The Story Recap also lists Kitty Litter Labs and Spin on This, 28 in total, and those two can wait."
+      ru: "Обязательных сюжетных миссий в главе 3 всего 26. В Story Recap их 28: там есть ещё Kitty Litter Labs и Spin on This, но эти две можно отложить."
+      en: "Chapter 3 has 26 required story missions. The Story Recap shows 28 because it also lists Kitty Litter Labs and Spin on This, but those two can wait."
     status: verified
     confidence: low
     spoiler: 2
@@ -49,8 +49,8 @@ claims:
 
   - id: ch3-heist-closes-missables
     statement:
-      ru: "The Cartel Heist закрывает большую часть того, что в главе 3 можно пропустить."
-      en: "The Cartel Heist closes most of what can be missed in Chapter 3."
+      ru: "После The Cartel Heist уже не сделать большую часть того, что можно упустить в главе 3."
+      en: "The Cartel Heist closes off most of what you can miss in Chapter 3."
     status: verified
     confidence: medium
     spoiler: 2
@@ -69,8 +69,8 @@ claims:
 
   - id: ch3-bayside-items-lost
     statement:
-      ru: "Вещи в квартире Бубы в Bayside пропадают вместе с квартирой: ноутбук Ванессы и два журнала, в ванной и в гостиной."
-      en: "The items in Boobie's Bayside apartment go with the apartment: Vanessa's laptop and two magazines, in the bathroom and the living room."
+      ru: "Вместе с квартирой Буби в Bayside вы потеряете вещи, которые в ней лежат: ноутбук Ванессы и два журнала, в ванной и в гостиной."
+      en: "When you lose Boobie's Bayside apartment, you also lose the items in it: Vanessa's laptop and two magazines, in the bathroom and the living room."
     status: verified
     confidence: medium
     spoiler: 2
@@ -86,8 +86,8 @@ claims:
 
   - id: ch3-bayside-loss-moment
     statement:
-      ru: "Квартира и вещи пропадают, когда начинается Ocean Beach: сразу после ограбления, если выбрать Go Now, или позже, если выбрать Hang Out."
-      en: "The apartment and its items are lost when Ocean Beach starts: right after the heist with Go Now, or later with Hang Out."
+      ru: "Квартира Буби в Bayside и вещи в ней пропадут, когда начнётся Ocean Beach. Если выбрать Go Now, это случится сразу после ограбления, если Hang Out, то позже."
+      en: "Boobie's Bayside apartment and the items in it are gone when Ocean Beach starts. With Go Now that is right after the heist, with Hang Out it is later."
     status: verified
     confidence: low
     spoiler: 2
@@ -105,8 +105,8 @@ claims:
 
   - id: ch3-vanessa-laptop-growler
     statement:
-      ru: "Ноутбук Ванессы открывает розовый Pfister Growler и бесплатный гараж на Del Rio Boulevard. Машина регистрируется бесплатно и остаётся после переезда."
-      en: "Vanessa's laptop unlocks a pink Pfister Growler and a free garage on Del Rio Boulevard. The car registers for free and stays after you move."
+      ru: "Ноутбук Ванессы открывает розовый Pfister Growler и бесплатный гараж на Del Rio Boulevard. Регистрация машины бесплатная, и после переезда она останется у вас."
+      en: "Vanessa's laptop unlocks a pink Pfister Growler and a free garage on Del Rio Boulevard. The car registers for free, and you keep it after you move."
     status: verified
     confidence: medium
     spoiler: 2
@@ -121,8 +121,8 @@ claims:
 
   - id: ch3-monty-pistol
     statement:
-      ru: "Пистолет Монти забирается только во время The Missing Link: после первого врага вернуться в комнату с фотографиями."
-      en: "Monty's pistol can only be taken during The Missing Link: after the first enemy, go back to the room with the photos."
+      ru: "Пистолет Монти можно взять только во время The Missing Link: после первого врага вернитесь в комнату с фотографиями."
+      en: "You can only take Monty's pistol during The Missing Link: after the first enemy, go back to the room with the photos."
     status: verified
     confidence: medium
     spoiler: 2
@@ -138,8 +138,8 @@ claims:
 
   - id: ch3-safe-word-kalinga
     statement:
-      ru: "В тренировке взлома сейфа в Safe Word лежат Kalinga .50 и $1 500, забрать их надо до конца тренировки."
-      en: "The safe-cracking practice in Safe Word holds a Kalinga .50 and $1,500, take them before the practice ends."
+      ru: "В Safe Word на тренировке взлома сейфа лежат Kalinga .50 и $1 500. Заберите их до конца тренировки."
+      en: "The safe-cracking practice in Safe Word holds a Kalinga .50 and $1,500. Take them before the practice ends."
     status: verified
     confidence: medium
     spoiler: 2
@@ -155,8 +155,8 @@ claims:
 
   - id: ch3-bricked-up-bag
     statement:
-      ru: "В Bricked Up красная сумка Бубы в первой комнате даёт $3 500 и бонус Professional, взять её надо до выхода из комнаты."
-      en: "In Bricked Up, Boobie's red bag in the first room gives $3,500 and a Professional bonus, grab it before leaving the room."
+      ru: "В Bricked Up возьмите красную сумку Буби, пока не вышли из первой комнаты: она даёт $3 500 и бонус Professional."
+      en: "In Bricked Up, grab Boobie's red bag before you leave the first room: it gives $3,500 and a Professional bonus."
     status: verified
     confidence: medium
     spoiler: 2
@@ -172,7 +172,7 @@ claims:
 
   - id: ch3-race-against-yago
     statement:
-      ru: "Гонка Race Against Yago за Джейсона пропадает, если долго тянуть. Победа даёт $3 800 и открывает Brother to Brother."
+      ru: "Гонка Race Against Yago за Джейсона пропадёт, если долго тянуть. За победу дают $3 800, и открывается Brother to Brother."
       en: "Jason's Race Against Yago disappears if you wait too long. Winning pays $3,800 and unlocks Brother to Brother."
     status: verified
     confidence: medium
@@ -191,8 +191,8 @@ claims:
 
   - id: ch3-halifax-finish-in-chapter
     statement:
-      ru: "Линию Галифакса (Dubious Provenance) надо закончить в главе 3. Если отказать ему со статуэткой и не ответить на звонок, задание исчезает в конце главы вместе с частями 2 и 3."
-      en: "Halifax's line (Dubious Provenance) has to be finished in Chapter 3. If you refuse him the statuette and skip his call, the job vanishes at the end of the chapter with parts 2 and 3."
+      ru: "Закончите линию Галифакса (Dubious Provenance) в главе 3. Если отказать ему со статуэткой и не ответить на звонок, в конце главы задание исчезнет вместе с частями 2 и 3."
+      en: "Finish Halifax's line (Dubious Provenance) in Chapter 3. If you refuse him the statuette and skip his call, the job vanishes at the end of the chapter along with parts 2 and 3."
     status: verified
     confidence: medium
     spoiler: 2
@@ -210,8 +210,8 @@ claims:
 
   - id: ch3-bb1-only-missables
     statement:
-      ru: "С концом главы 3 пропадают и машины у входа в Y Hotel: после переезда в отель их уже не забрать."
-      en: "The cars outside the Y Hotel also vanish with the end of Chapter 3: once you move into the hotel, they can no longer be taken."
+      ru: "Машины у входа в Y Hotel заберите до конца главы 3: после переезда в отель их уже не взять."
+      en: "Take the cars outside the Y Hotel before Chapter 3 ends: once you move into the hotel, you can't get them anymore."
     status: verified
     confidence: medium
     spoiler: 2
@@ -231,8 +231,8 @@ claims:
 
   - id: ch3-dubious-provenance-rewards
     statement:
-      ru: "Dubious Provenance даёт часы Crowex Octane, около $2 500 наличными и украшениями, Vapid '32 Hustler и бронзовую статуэтку. Часы получает только тот, кто отдаёт Галифаксу статуэтку."
-      en: "Dubious Provenance gives a Crowex Octane watch, about $2,500 in cash and jewellery, a Vapid '32 Hustler and a bronze statuette. Only those who hand Halifax the statuette get the watch."
+      ru: "За Dubious Provenance дают часы Crowex Octane, около $2 500 наличными и украшениями, Vapid '32 Hustler и бронзовую статуэтку. Часы вы получите, только если отдадите статуэтку Галифаксу."
+      en: "Dubious Provenance gives a Crowex Octane watch, about $2,500 in cash and jewelry, a Vapid '32 Hustler and a bronze statuette. You only get the watch if you hand Halifax the statuette."
     status: verified
     confidence: medium
     spoiler: 2
@@ -249,8 +249,8 @@ claims:
 
   - id: ch3-halifax-kill-or-spare
     statement:
-      ru: "Убить или отпустить Галифакса: на сюжет не влияет, выстрел сдвигает Criminal Profile к жестокости и вызывает полицию."
-      en: "Killing or sparing Halifax does not change the story, shooting him pushes the Criminal Profile towards violence and calls the police."
+      ru: "Убить Галифакса или отпустить, для сюжета не важно. Но выстрел сдвинет Criminal Profile к жестокости и вызовет полицию."
+      en: "Killing or sparing Halifax doesn't change the story. But shooting him pushes your Criminal Profile towards violence and brings the police."
     status: verified
     confidence: medium
     spoiler: 2
@@ -267,8 +267,8 @@ claims:
 
   - id: ch3-trust-halifax
     statement:
-      ru: "Если поверить Галифаксу в мотеле, откроется часть 3."
-      en: "Trusting Halifax at the motel unlocks part 3."
+      ru: "Если поверить Галифаксу в мотеле, откроется часть 3 его линии."
+      en: "Trust Halifax at the motel and part 3 of his line unlocks."
     status: verified
     confidence: low
     spoiler: 2
@@ -285,8 +285,8 @@ claims:
 
   - id: ch3-dealers-choice
     statement:
-      ru: "Cut или Pure в Dealer's Choice на сюжет не влияет. При Cut покупатели замечают разбавленный товар: либо продать за полцены, либо драка."
-      en: "Cut or Pure in Dealer's Choice does not change the story. With Cut the buyers notice: sell at half price or fight."
+      ru: "Cut или Pure в Dealer's Choice на сюжет не влияет. Если выбрать Cut, покупатели заметят, что товар разбавлен: придётся продать за полцены или драться."
+      en: "Choosing Cut or Pure in Dealer's Choice doesn't change the story. With Cut, the buyers notice the product is diluted: you sell at half price or fight."
     status: verified
     confidence: low
     spoiler: 2
@@ -305,8 +305,8 @@ claims:
 
   - id: ch3-cartel-heist-payout
     statement:
-      ru: "The Cartel Heist платит героям $150 000 за чистое ограбление. Хранилище на $10 000 000 это общая добыча банды, а не доля героев."
-      en: "The Cartel Heist pays the couple $150,000 for a clean job. The $10,000,000 vault is the crew's take, not the couple's share."
+      ru: "За чистое ограбление The Cartel Heist героям платят $150 000. Хранилище на $10 000 000 достаётся всей банде, это не доля героев."
+      en: "The Cartel Heist pays the couple $150,000 for a clean job. The $10,000,000 vault is the whole crew's take, not the couple's share."
     status: verified
     confidence: low
     spoiler: 2
@@ -323,8 +323,8 @@ claims:
 
   - id: ch3-bayside-safehouse
     statement:
-      ru: "Убежище главы 3: квартира Бубы в Bayside Apartments в North Vice City, её даёт Dre'Quan."
-      en: "The Chapter 3 safehouse is Boobie's flat in Bayside Apartments, North Vice City, handed over by Dre'Quan."
+      ru: "Убежище в главе 3 вам даст Дре'Куан: это квартира Буби в Bayside Apartments в North Vice City."
+      en: "In Chapter 3 Dre'Quan gives you a safehouse: Boobie's flat in Bayside Apartments, North Vice City."
     status: verified
     confidence: medium
     spoiler: 2
@@ -339,8 +339,8 @@ claims:
 
   - id: ch3-jewelry-jobs
     statement:
-      ru: "После Boobie Time появляется скупщик Yasmani и три ювелирных ограбления, после первой сдачи добычи выдаётся Snap Gun."
-      en: "After Boobie Time the fence Yasmani offers three jewellery jobs, and the first handover gives you the Snap Gun."
+      ru: "После Boobie Time появится скупщик Ясмани с тремя ювелирными ограблениями. Когда первый раз сдадите добычу, получите Snap Gun."
+      en: "After Boobie Time, the fence Yasmani offers three jewelry jobs. Hand over your first loot and you get the Snap Gun."
     status: verified
     confidence: medium
     spoiler: 2
@@ -355,8 +355,8 @@ claims:
 
   - id: ch3-randys-wish-list
     statement:
-      ru: "Randy's Wish List и клонер ключей открываются миссией Clonin' Keys, Makin' Gs после Crosstown Traffic."
-      en: "Randy's Wish List and the Key Cloner unlock with Clonin' Keys, Makin' Gs after Crosstown Traffic."
+      ru: "Randy's Wish List и клонер ключей откроются с миссией Clonin' Keys, Makin' Gs после Crosstown Traffic."
+      en: "Randy's Wish List and the Key Cloner unlock with the mission Clonin' Keys, Makin' Gs after Crosstown Traffic."
     status: verified
     confidence: medium
     spoiler: 2
@@ -406,8 +406,8 @@ claims:
 
   - id: ch3-nicole-survives
     statement:
-      ru: "Николь в The Cartel Heist выживает только при чистом ограблении, при громком уходе её смерть заскриптована."
-      en: "Nicole survives The Cartel Heist only on a clean run, on a loud exit her death is scripted."
+      ru: "Николь в The Cartel Heist выживет, только если ограбление пройдёт чисто. При громком уходе она погибает по сценарию, спасти её нельзя."
+      en: "Nicole survives The Cartel Heist only if the job stays clean. If you leave loud, her death is scripted and you can't save her."
     status: verified
     confidence: medium
     spoiler: 2
@@ -424,7 +424,7 @@ claims:
 
   - id: ch3-nicole-condition
     statement:
-      ru: "Чтобы Николь выжила, надо собрать все 10 пачек до таймера и тревоги, а потом донести три сумки до машины."
+      ru: "Чтобы Николь выжила, соберите все 10 пачек, пока не вышло время и не сработала тревога, а потом донесите три сумки до машины."
       en: "To keep Nicole alive, collect all 10 stacks before the timer runs out and the alarm sounds, then carry the three bags to the getaway vehicle."
     status: verified
     confidence: medium
@@ -450,8 +450,8 @@ claims:
 
   - id: ch3-heist-prep
     statement:
-      ru: "Подготовка влияет на ограбление: от сохранённого груза в Company Property зависит число зарядов, каждый заряд на вышке в Hidden Charges добавляет времени. Raul не позвонит, пока подготовка не закрыта."
-      en: "Preparation shapes the heist: cargo saved in Company Property sets the number of charges, each tower charge in Hidden Charges adds time. Raul will not call until the prep is done."
+      ru: "Подготовка влияет на ограбление. От груза, сохранённого в Company Property, зависит число зарядов, а каждый заряд на вышке в Hidden Charges добавляет времени. Пока подготовка не закончена, Рауль не позвонит."
+      en: "Preparation shapes the heist. The cargo you save in Company Property sets the number of charges, and each tower charge in Hidden Charges adds time. Raul won't call until the prep is done."
     status: verified
     confidence: medium
     spoiler: 2
@@ -466,8 +466,8 @@ claims:
 
   - id: ch3-go-now-hang-out
     statement:
-      ru: "В конце ограбления есть выбор Go Now и Hang Out: Go Now сразу начинает главу 4 в Ocean Beach, Hang Out оставляет свободную игру."
-      en: "At the end of the heist you choose Go Now or Hang Out: Go Now starts Chapter 4 in Ocean Beach at once, Hang Out keeps free roam."
+      ru: "В конце ограбления вы выбираете Go Now или Hang Out. Go Now сразу начинает главу 4 в Ocean Beach, а Hang Out оставляет вас в свободной игре."
+      en: "At the end of the heist you choose Go Now or Hang Out. Go Now starts Chapter 4 in Ocean Beach at once, Hang Out keeps you in free roam."
     status: verified
     confidence: medium
     spoiler: 2
@@ -485,8 +485,8 @@ claims:
 
   - id: ch3-missing-persons-bug
     statement:
-      ru: "Дело Missing Persons в Kelly County может оставить Джейсона недоступным: после встречи на складе игра переключает на Люсию, Джейсон серый в колесе, а у Люсии нет сюжетной миссии. Помогает ручное сохранение до встречи в Port Gellhorn."
-      en: "The Missing Persons case in Kelly County can lock Jason out: after the warehouse meeting the game switches to Lucia, Jason is greyed out and Lucia has no story mission. A manual save before the Port Gellhorn meeting helps."
+      ru: "Дело Missing Persons в Kelly County может оставить вас без Джейсона. После встречи на складе игра переключает на Люсию, Джейсон в колесе серый, а у Люсии нет сюжетной миссии. Помогает ручное сохранение до встречи в Port Gellhorn."
+      en: "The Missing Persons case in Kelly County can lock you out of Jason. After the warehouse meeting the game switches to Lucia, Jason is greyed out in the wheel and Lucia has no story mission. A manual save before the Port Gellhorn meeting helps."
     status: verified
     confidence: medium
     spoiler: 2
@@ -503,8 +503,8 @@ claims:
 
   - id: ch3-patch-switch-fix
     statement:
-      ru: "По заметкам Rockstar, патч 930.087.001 от 30 ноября чинит переключение героев после миссии Missing Tourists в главе 3. Дело Missing Persons в заметках не названо, и тот ли это баг, не подтверждено."
-      en: "According to Rockstar's notes, patch 930.087.001 of 30 November fixes character switching after the Missing Tourists mission in Chapter 3. The Missing Persons case is not named in the notes, and whether it is the same bug is unconfirmed."
+      ru: "По заметкам Rockstar, патч 930.087.001 от 30 ноября чинит переключение героев после миссии Missing Tourists в главе 3. Дело Missing Persons в них не названо, и тот ли это баг, не подтверждено."
+      en: "According to Rockstar's notes, patch 930.087.001 of 30 November fixes character switching after the Missing Tourists mission in Chapter 3. They don't name the Missing Persons case, and whether it's the same bug is unconfirmed."
     status: verified
     confidence: medium
     spoiler: 2

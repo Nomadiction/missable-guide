@@ -2,8 +2,8 @@
   topic: vehicles
   priority: 1
   advice:
-    ru: "Если под звёздами появился значок машины, уйдите от погони и перекрасьтесь в Pay 'n' Spray или смените машину."
-    en: "If a car icon shows under the stars, lose the chase and respray at Pay 'n' Spray, or switch cars."
+    ru: "Если под звёздами появился значок машины, уйдите от погони и перекрасьте машину в Pay 'n' Spray или пересядьте в другую."
+    en: "If a car icon shows under the stars, lose the chase and respray the car at Pay 'n' Spray, or switch to another one."
   based_on: [vehicles-car-heat-respray, vehicles-pns-not-while-seen]
 
 - id: tip-vehicles-sell-intact
@@ -12,8 +12,8 @@
   chapter_min: 3
   priority: 2
   advice:
-    ru: "Продавайте угнанные машины целыми: за состояние платят больше, а цену заранее покажет WAiNK."
-    en: "Sell stolen cars intact: condition pays more, and WAiNK shows the price first."
+    ru: "Продавайте угнанные машины целыми: за них дадут больше, а цену заранее покажет WAiNK."
+    en: "Sell stolen cars undamaged: you get more for them, and WAiNK shows the price first."
   based_on: [vehicles-condition-price, vehicles-toros-bonus]
 
 - id: tip-vehicles-early-cars

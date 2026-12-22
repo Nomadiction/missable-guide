@@ -4,12 +4,14 @@
   advice:
     ru: "Краденое выгоднее везти скупщику самому: Нико из Vape & Smoke Shop заберёт его из гаража, но заплатит меньше."
     en: "Drive stolen goods to a fence yourself when you can: Nico from Vape & Smoke Shop collects them from the garage but pays less."
+  spoiler: 2
+  chapter_min: 3
   based_on: [char-nico-pickup]
 
 - id: tip-char-progress-meet
   topic: characters-contacts
   priority: 3
   advice:
-    ru: "Пустая строка в Progress > Contacts значит, что встречи ещё не было: номер в телефоне её не открывает, а для 100% считаются задания этих людей, а не сами записи."
-    en: "An empty Progress > Contacts entry means you have not met that person yet: a phone number does not open it, and 100% counts their jobs, not the entries."
+    ru: "Пустая строка в Progress > Contacts значит, что вы ещё не встретили этого человека: номер в телефоне её не открывает. Для 100% считаются задания этих людей, а не сами записи."
+    en: "An empty Progress > Contacts entry means you haven't met that person yet: a phone number doesn't open it. For 100% their jobs count, not the entries."
   based_on: [char-progress-contacts, char-progress-not-100]

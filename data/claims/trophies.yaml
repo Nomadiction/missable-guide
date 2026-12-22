@@ -90,16 +90,16 @@ claims:
         note: "Maximum Withdrawal серебро"
     variants:
       - statement:
-          ru: "Серебряных 5 и бронзовых 47: Maximum Withdrawal бронзовый."
-          en: "There are 5 silver and 47 bronze: Maximum Withdrawal is bronze."
+          ru: "Серебряных трофеев 5, бронзовых 47: Maximum Withdrawal бронзовый."
+          en: "There are 5 silver trophies and 47 bronze: Maximum Withdrawal is bronze."
         sources:
           - source: pushsquare-trophy
             note: "1, 2, 5, 47"
 
   - id: trophies-platinum
     statement:
-      ru: "Платину Vice Got a Price! дают за остальные 54 трофея, все они из одиночной игры."
-      en: "The platinum, Vice Got a Price!, is for the other 54 trophies, all from single player."
+      ru: "Платину Vice Got a Price! дают за остальные 54 трофея. Все они из одиночной игры."
+      en: "You get the platinum, Vice Got a Price!, for the other 54 trophies. All of them are from single player."
     status: verified
     confidence: medium
     spoiler: 2
@@ -116,8 +116,8 @@ claims:
 
   - id: trophies-hidden-count
     statement:
-      ru: "Скрытых трофеев 27."
-      en: "There are 27 hidden trophies."
+      ru: "В игре 27 скрытых трофеев."
+      en: "The game has 27 hidden trophies."
     status: disputed
     confidence: low
     spoiler: 2
@@ -129,8 +129,8 @@ claims:
         note: "27 скрытых, Personal Best открытый"
     variants:
       - statement:
-          ru: "Скрытых трофеев 28: Personal Best тоже скрыт."
-          en: "There are 28 hidden trophies: Personal Best is hidden too."
+          ru: "В игре 28 скрытых трофеев: Personal Best тоже скрыт."
+          en: "The game has 28 hidden trophies: Personal Best is hidden too."
         sources:
           - source: meowdb-trophies
             note: "28 скрытых"
@@ -141,8 +141,8 @@ claims:
 
   - id: trophies-story-chapters
     statement:
-      ru: "Пять скрытых бронзовых трофеев идут с главами: Just Like Paradise за миссию Gone Fishing, Paradise Lost за конец главы 1, Tits Ass Drug Money за конец главы 2, Vice City, Baby! за конец главы 3 и Top Of The World, Ma за конец главы 4."
-      en: "Five hidden bronze trophies come with the chapters: Just Like Paradise for the mission Gone Fishing, Paradise Lost for finishing Chapter 1, Tits Ass Drug Money for Chapter 2, Vice City, Baby! for Chapter 3 and Top Of The World, Ma for Chapter 4."
+      ru: "Пять скрытых бронзовых трофеев дают по ходу глав: Just Like Paradise за миссию Gone Fishing, Paradise Lost за конец главы 1, Tits Ass Drug Money за конец главы 2, Vice City, Baby! за конец главы 3 и Top Of The World, Ma за конец главы 4."
+      en: "You get five hidden bronze trophies as you go through the chapters: Just Like Paradise for the mission Gone Fishing, Paradise Lost for finishing Chapter 1, Tits Ass Drug Money for Chapter 2, Vice City, Baby! for Chapter 3 and Top Of The World, Ma for Chapter 4."
     status: verified
     confidence: medium
     spoiler: 2
@@ -162,8 +162,8 @@ claims:
 
   - id: trophies-chapter-timing
     statement:
-      ru: "Трофей за конец главы приходит, когда начинается следующая глава, а не на последней миссии: Paradise Lost после первой миссии главы 2."
-      en: "A finish-chapter trophy pops once the next chapter starts, not on the last mission: Paradise Lost after the first Chapter 2 mission."
+      ru: "Трофей за конец главы приходит не на последней миссии, а когда начнётся следующая глава: Paradise Lost дают после первой миссии главы 2."
+      en: "A finish-chapter trophy doesn't pop on the last mission but once the next chapter starts: you get Paradise Lost after the first Chapter 2 mission."
     status: verified
     confidence: medium
     spoiler: 2
@@ -178,8 +178,8 @@ claims:
 
   - id: trophies-story-missions
     statement:
-      ru: "Шесть скрытых бронзовых трофеев за сюжетные миссии: Trust (Breakfast Run, глава 2), Break the Bank (The Cartel Heist, глава 3), Family Matters (Child's Play, глава 4), DWNFALL (Headliners, глава 4), Hi-Jacked (VCIA Takedown, глава 4) и Snow Storm (Operation Savage Glory, глава 5)."
-      en: "Six hidden bronze trophies come with story missions: Trust (Breakfast Run, Chapter 2), Break the Bank (The Cartel Heist, Chapter 3), Family Matters (Child's Play, Chapter 4), DWNFALL (Headliners, Chapter 4), Hi-Jacked (VCIA Takedown, Chapter 4) and Snow Storm (Operation Savage Glory, Chapter 5)."
+      ru: "Шесть скрытых бронзовых трофеев дают за сюжетные миссии. Глава 2: Trust за Breakfast Run. Глава 3: Break the Bank за The Cartel Heist. Глава 4: Family Matters за Child's Play, DWNFALL за Headliners и Hi-Jacked за VCIA Takedown. Глава 5: Snow Storm за Operation Savage Glory."
+      en: "You get six hidden bronze trophies for story missions. Chapter 2: Trust for Breakfast Run. Chapter 3: Break the Bank for The Cartel Heist. Chapter 4: Family Matters for Child's Play, DWNFALL for Headliners and Hi-Jacked for VCIA Takedown. Chapter 5: Snow Storm for Operation Savage Glory."
     status: verified
     confidence: medium
     spoiler: 2
@@ -199,8 +199,8 @@ claims:
 
   - id: trophies-none-missable
     statement:
-      ru: "Ни один трофей нельзя пропустить насовсем, включая Positive Mental Attitude."
-      en: "No trophy can be missed for good, Positive Mental Attitude included."
+      ru: "Ни один трофей нельзя упустить насовсем, в том числе Positive Mental Attitude."
+      en: "You can't miss any trophy for good, and that includes Positive Mental Attitude."
     status: verified
     confidence: medium
     spoiler: 2
@@ -217,8 +217,8 @@ claims:
 
   - id: trophies-difficulty
     statement:
-      ru: "Выбора сложности в игре нет, а помощь (Accessible Combat, Reduced Vehicle Damage) на трофеи не влияет."
-      en: "The game has no difficulty setting, and assists (Accessible Combat, Reduced Vehicle Damage) do not affect trophies."
+      ru: "Сложность в игре не выбирают, а помощь (Accessible Combat, Reduced Vehicle Damage) трофеям не мешает."
+      en: "The game has no difficulty setting, and assists (Accessible Combat, Reduced Vehicle Damage) don't affect trophies."
     status: verified
     confidence: medium
     spoiler: 2
@@ -235,8 +235,8 @@ claims:
 
   - id: trophies-platinum-hours
     statement:
-      ru: "Платина занимает около 200 часов, один сюжет от 60 до 80."
-      en: "The platinum takes about 200 hours, the story alone 60 to 80."
+      ru: "На платину уходит около 200 часов, на один только сюжет от 60 до 80."
+      en: "The platinum takes about 200 hours, and the story alone takes 60 to 80."
     status: verified
     confidence: medium
     spoiler: 2
@@ -251,8 +251,8 @@ claims:
 
   - id: trophy-master-of-none-types
     statement:
-      ru: "Для Master of None засчитываются девять занятий: рыбалка, охота, гольф, тир, бильярд, баскетбол, видеоигры, гонки и трюки, каждое хватит сделать один раз."
-      en: "Master of None counts nine activities: fishing, hunting, golf, shooting range, pool, basketball, video games, racing and stunts, each done once."
+      ru: "Для Master of None хватит по одному разу сделать девять занятий: рыбалка, охота, гольф, тир, бильярд, баскетбол, видеоигры, гонки и трюки."
+      en: "For Master of None, do each of nine activities once: fishing, hunting, golf, shooting range, pool, basketball, video games, racing and stunts."
     status: verified
     confidence: medium
     spoiler: 2
@@ -269,8 +269,8 @@ claims:
 
   - id: trophy-lone-rider
     statement:
-      ru: "The Lone Rider (бронза, скрытый) за последнюю миссию Билли, Hometown Heroes. Цепочка из пяти заданий начинается после Coffee Break в Thrillbilly Mudclub, округ Kelly."
-      en: "The Lone Rider (bronze, hidden) is for Billy's last mission, Hometown Heroes. The five-job chain starts after Coffee Break at the Thrillbilly Mudclub in Kelly County."
+      ru: "The Lone Rider (бронза, скрытый) дают за Hometown Heroes, последнюю миссию Билли. Его цепочка из пяти заданий начинается после Coffee Break в Thrillbilly Mud Club, округ Kelly."
+      en: "You get The Lone Rider (bronze, hidden) for Hometown Heroes, Billy's last mission. His five-job chain starts after Coffee Break at the Thrillbilly Mud Club in Kelly County."
     status: verified
     confidence: medium
     spoiler: 2
@@ -288,8 +288,8 @@ claims:
 
   - id: trophy-road-to-rehabilitation
     statement:
-      ru: "Road to Rehabilitation (бронза, скрытый): пять миссий Энди по порядку за Люсию, цепочка открывается в главе 3."
-      en: "Road to Rehabilitation (bronze, hidden): Andy's five missions in order as Lucia; the chain opens in Chapter 3."
+      ru: "Road to Rehabilitation (бронза, скрытый) дают за пять миссий Энди: проходите их по порядку за Люсию. Цепочка открывается в главе 3."
+      en: "You get Road to Rehabilitation (bronze, hidden) for Andy's five missions, played in order as Lucia. The chain opens in Chapter 3."
     status: verified
     confidence: medium
     spoiler: 2
@@ -305,8 +305,8 @@ claims:
 
   - id: trophy-spin-on-this
     statement:
-      ru: "Spin On This! (бронза, скрытый) только за Джейсона: последнее задание цепочки Тайрона уничтожает лаборатории наполнителя для кошачьих туалетов, оно открывается после миссии Here, Kitty Kitty в главе 3."
-      en: "Spin On This! (bronze, hidden) is Jason-only: the last job of Tyrone's chain destroys kitty-litter labs and opens after the Chapter 3 mission Here, Kitty Kitty."
+      ru: "Spin On This! (бронза, скрытый) можно получить только за Джейсона. Его дают за последнее задание цепочки Тайрона, где вы уничтожаете лаборатории наполнителя для кошачьих туалетов. Оно открывается после миссии Here, Kitty Kitty в главе 3."
+      en: "You can get Spin On This! (bronze, hidden) only as Jason. It comes with the last job of Tyrone's chain, where you destroy kitty-litter labs. The job opens after the Chapter 3 mission Here, Kitty Kitty."
     status: verified
     confidence: medium
     spoiler: 2
@@ -322,8 +322,8 @@ claims:
 
   - id: trophy-one-last-thing
     statement:
-      ru: "One Last Thing (бронза) за 50 из 80 испытаний, прогресс в Progress > Challenges."
-      en: "One Last Thing (bronze) is for 50 of the 80 challenges, tracked in Progress > Challenges."
+      ru: "One Last Thing (бронза) дают за 50 из 80 испытаний. Прогресс смотрите в Progress > Challenges."
+      en: "You get One Last Thing (bronze) for 50 of the 80 challenges. Track them in Progress > Challenges."
     status: verified
     confidence: medium
     spoiler: 2
@@ -340,8 +340,8 @@ claims:
 
   - id: trophy-gunslinger
     statement:
-      ru: "Gunslinger (бронза) за пять противников за одно включение боевого Focus; удобнее всего в Illegal Operations."
-      en: "Gunslinger (bronze) is for five enemies in one use of Combat Focus; Illegal Operations are the easiest place."
+      ru: "Gunslinger (бронза) дают за пятерых противников за одно включение боевого Focus. Удобнее всего это сделать в Illegal Operations."
+      en: "You get Gunslinger (bronze) for five enemies in one use of Combat Focus. Illegal Operations are the easiest place for it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -358,8 +358,8 @@ claims:
 
   - id: trophy-catch-me-if-you-can
     statement:
-      ru: "Catch Me If You Can (бронза, скрытый): угнать пассажирский самолёт с гейта аэропорта VCIA и улететь на нём."
-      en: "Catch Me If You Can (bronze, hidden): steal a passenger plane at a VCIA gate and fly away in it."
+      ru: "Чтобы получить Catch Me If You Can (бронза, скрытый), угоните пассажирский самолёт с гейта аэропорта VCIA и улетите на нём."
+      en: "To get Catch Me If You Can (bronze, hidden), steal a passenger plane at a VCIA gate and fly away in it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -376,8 +376,8 @@ claims:
 
   - id: trophy-challenging-tank
     statement:
-      ru: "Challenging Tank (бронза, скрытый): угнать танк на авиабазе Mile Zero в округе Mariana и выстрелить из его оружия. Танк из чит-кода не подходит, коды отключают трофеи."
-      en: "Challenging Tank (bronze, hidden): steal a tank at Mile Zero Air Station in Mariana County and fire its weapons. A cheat-code tank does not work, as cheats disable trophies."
+      ru: "Чтобы получить Challenging Tank (бронза, скрытый), угоните танк на авиабазе Mile Zero в округе Mariana и выстрелите из его оружия. Танк из чит-кода не подойдёт: коды отключают трофеи."
+      en: "To get Challenging Tank (bronze, hidden), steal a tank at Mile Zero Air Station in Mariana County and fire its weapons. A cheat-code tank won't work, because cheats disable trophies."
     status: verified
     confidence: medium
     spoiler: 2
@@ -394,8 +394,8 @@ claims:
 
   - id: trophy-sneakthief
     statement:
-      ru: "Sneakthief (бронза): ограбить ювелирный незаметно. Нужен Snap Gun из заданий Ясмани по ювелирным в главе 3: вскрыть сейф и убрать запись камер и сигнализацию."
-      en: "Sneakthief (bronze): rob a jewelry store undetected. It needs the Snap Gun from Yasmani's Chapter 3 jewelry jobs: crack the safe and deal with the camera footage and the alarm."
+      ru: "Чтобы получить Sneakthief (бронза), ограбьте ювелирный незаметно: вскройте сейф и уберите запись камер и сигнализацию. Для этого нужен Snap Gun из заданий Ясмани по ювелирным в главе 3."
+      en: "To get Sneakthief (bronze), rob a jewelry store undetected: crack the safe and deal with the camera footage and the alarm. You need the Snap Gun from Yasmani's Chapter 3 jewelry jobs."
     status: verified
     confidence: medium
     spoiler: 2
@@ -413,8 +413,8 @@ claims:
 
   - id: trophy-classic-blitz
     statement:
-      ru: "A Classic Blitz Play (бронза): ограбить инкассаторскую машину и уйти. Они ездят только по Vice City, ограбление в миссии Билли и чужие налёты не засчитываются."
-      en: "A Classic Blitz Play (bronze): rob an armored truck and get away. They drive only in Vice City; Billy's mission robbery and other robbers' raids do not count."
+      ru: "Чтобы получить A Classic Blitz Play (бронза), ограбьте инкассаторскую машину и уйдите. Такие машины ездят только по Vice City. Ограбление в миссии Билли и чужие налёты не засчитываются."
+      en: "To get A Classic Blitz Play (bronze), rob an armored truck and get away. These trucks drive only in Vice City. The robbery in Billy's mission and other robbers' raids don't count."
     status: verified
     confidence: medium
     spoiler: 2
@@ -431,8 +431,8 @@ claims:
 
   - id: trophy-goodtime-state
     statement:
-      ru: "The Goodtime State (бронза): снять туман со всей карты Leonida; быстрее всего облететь тёмные места на самолёте."
-      en: "The Goodtime State (bronze): clear the fog over the whole Leonida map; flying over the dark areas is fastest."
+      ru: "Чтобы получить The Goodtime State (бронза), снимите туман со всей карты Leonida. Быстрее всего облететь тёмные места на самолёте."
+      en: "To get The Goodtime State (bronze), clear the fog from the whole Leonida map. The fastest way is to fly over the dark areas in a plane."
     status: verified
     confidence: medium
     spoiler: 2
@@ -449,8 +449,8 @@ claims:
 
   - id: trophy-pest-control
     statement:
-      ru: "Pest Control (бронза): ограбить по одной Illegal Operation у каждой из девяти банд, прогресс в Progress > Gangs."
-      en: "Pest Control (bronze): rob one Illegal Operation of each of the nine gangs, tracked in Progress > Gangs."
+      ru: "Чтобы получить Pest Control (бронза), ограбьте по одной Illegal Operation у каждой из девяти банд. Прогресс смотрите в Progress > Gangs."
+      en: "To get Pest Control (bronze), rob one Illegal Operation of each of the nine gangs. Track them in Progress > Gangs."
     status: verified
     confidence: medium
     spoiler: 2
@@ -468,8 +468,8 @@ claims:
 
   - id: trophy-in-the-beginning
     statement:
-      ru: "In The Beginning... (бронза, скрытый): купить и выпить коктейль в баре на крыше отеля Ocean View в Ocean Beach."
-      en: "In The Beginning... (bronze, hidden): buy and drink a cocktail at the Ocean View hotel rooftop bar in Ocean Beach."
+      ru: "Чтобы получить In The Beginning... (бронза, скрытый), купите и выпейте коктейль в баре на крыше отеля Ocean View в Ocean Beach."
+      en: "To get In The Beginning... (bronze, hidden), buy and drink a cocktail at the rooftop bar of the Ocean View hotel in Ocean Beach."
     status: verified
     confidence: medium
     spoiler: 2
@@ -484,8 +484,8 @@ claims:
 
   - id: trophy-capital-offense
     statement:
-      ru: "Capital Offense (бронза, скрытый): выехать на синем Bravado Banshee сквозь витрину салона Sunrise Premium Autos на El Joven Boulevard в Southside. Машину открывает Key Cloner из миссии Рэнди в главе 3; Banshee с улицы не засчитывается."
-      en: "Capital Offense (bronze, hidden): drive the blue Bravado Banshee out through the window of the Sunrise Premium Autos showroom on El Joven Boulevard in Southside. The Key Cloner from Randy's Chapter 3 mission opens the car; a street Banshee does not count."
+      ru: "Чтобы получить Capital Offense (бронза, скрытый), выезжайте на синем Bravado Banshee сквозь витрину салона Sunrise Premium Autos на El Joven Boulevard в Southside. Машину открывает Key Cloner из миссии Рэнди в главе 3. Banshee с улицы не засчитывается."
+      en: "To get Capital Offense (bronze, hidden), drive the blue Bravado Banshee out through the window of the Sunrise Premium Autos showroom on El Joven Boulevard in Southside. The Key Cloner from Randy's Chapter 3 mission opens the car. A Banshee off the street doesn't count."
     status: verified
     confidence: medium
     spoiler: 2
@@ -503,8 +503,8 @@ claims:
 
   - id: trophy-lets-go-bowling
     statement:
-      ru: "Let's Go Bowling (бронза, скрытый): украсть все три главные ценности в Kingpin Bowling в Port Gellhorn (операция Kolt & Associates) и уйти от полиции."
-      en: "Let's Go Bowling (bronze, hidden): steal all three key valuables at Kingpin Bowling in Port Gellhorn (the Kolt & Associates operation) and escape the police."
+      ru: "Чтобы получить Let's Go Bowling (бронза, скрытый), украдите все три главные ценности в Kingpin Bowling в Port Gellhorn (операция Kolt & Associates) и уйдите от полиции."
+      en: "To get Let's Go Bowling (bronze, hidden), steal all three key valuables at Kingpin Bowling in Port Gellhorn (the Kolt & Associates operation) and lose the police."
     status: verified
     confidence: medium
     spoiler: 2
@@ -524,8 +524,8 @@ claims:
 
   - id: trophy-personal-best
     statement:
-      ru: "Personal Best (бронза): прокачать силу до 4 из 4 и Джейсону, и Люсии; быстрее тренироваться вдвоём в спортклубе."
-      en: "Personal Best (bronze): max Strength (4 of 4) for both Jason and Lucia; working out together at a gym is fastest."
+      ru: "Чтобы получить Personal Best (бронза), прокачайте силу до 4 из 4 и Джейсону, и Люсии. Быстрее тренироваться вдвоём в спортклубе."
+      en: "To get Personal Best (bronze), max out Strength (4 of 4) for both Jason and Lucia. Working out together at a gym is fastest."
     status: verified
     confidence: medium
     spoiler: 2
@@ -540,8 +540,8 @@ claims:
 
   - id: trophy-actions-speak-louder
     statement:
-      ru: "Actions Speak Louder (бронза, скрытый) за 500 действий, которые меняют Criminal Profile; приходит сам по ходу игры."
-      en: "Actions Speak Louder (bronze, hidden) is for 500 actions that change the Criminal Profile; it comes with normal play."
+      ru: "Actions Speak Louder (бронза, скрытый) дают за 500 действий, которые меняют Criminal Profile. Он придёт сам по ходу игры."
+      en: "You get Actions Speak Louder (bronze, hidden) for 500 actions that change your Criminal Profile. It comes with normal play."
     status: verified
     confidence: medium
     spoiler: 2
@@ -558,8 +558,8 @@ claims:
 
   - id: trophy-truth-is-out-there
     statement:
-      ru: "The Truth Is Out There (бронза, скрытый): с главы 2 около 2 часов ночи на дороге у мотеля Starlet в округе Kelly найти машину с мигающими фарами, помочь женщине, которую высадит НЛО, и вернуться к её машине. Событие бывает не каждую ночь."
-      en: "The Truth Is Out There (bronze, hidden): from Chapter 2, at about 2 AM on the road near the Starlet Motel in Kelly County, find a car with flashing lights, help the woman the UFO drops and return to her car. It does not happen every night."
+      ru: "Чтобы получить The Truth Is Out There (бронза, скрытый), с главы 2 приезжайте около 2 часов ночи на дорогу у мотеля Starlet в округе Kelly. Найдите машину с мигающими фарами, помогите женщине, которую высадит НЛО, и вернитесь к её машине. Событие бывает не каждую ночь."
+      en: "To get The Truth Is Out There (bronze, hidden), go to the road near the Starlet Motel in Kelly County at about 2 AM, from Chapter 2 on. Find a car with flashing lights, help the woman the UFO drops and return to her car. It doesn't happen every night."
     status: verified
     confidence: medium
     spoiler: 2
@@ -577,8 +577,8 @@ claims:
 
   - id: trophy-ten-pin
     statement:
-      ru: "Ten Pin (бронза, скрытый): сбить с мотоцикла 10 прохожих за 60 секунд; проще всего в людном Ocean Beach."
-      en: "Ten Pin (bronze, hidden): knock 10 pedestrians off a moving bike within 60 seconds; busy Ocean Beach is easiest."
+      ru: "Чтобы получить Ten Pin (бронза, скрытый), сбейте с мотоцикла 10 прохожих за 60 секунд. Проще всего это сделать в людном Ocean Beach."
+      en: "To get Ten Pin (bronze, hidden), knock 10 pedestrians off a moving bike within 60 seconds. Busy Ocean Beach is the easiest place."
     status: verified
     confidence: medium
     spoiler: 2
@@ -593,8 +593,8 @@ claims:
 
   - id: trophy-dime-on-the-dollar
     statement:
-      ru: "Dime on the Dollar (бронза): отмыть $250 000 меченых купюр через скупщиков за все ограбления. Dye Pack Jammer открывается в главе 3, больше всех платит Ясмани."
-      en: "Dime on the Dollar (bronze): launder $250,000 in marked bills through fences across all robberies. The Dye Pack Jammer opens in Chapter 3, and Yasmani pays the most."
+      ru: "Чтобы получить Dime on the Dollar (бронза), отмойте через скупщиков $250 000 меченых купюр, в сумме за все ограбления. Dye Pack Jammer открывается в главе 3, а больше всех платит Ясмани."
+      en: "To get Dime on the Dollar (bronze), launder $250,000 in marked bills through fences, counted across all robberies. The Dye Pack Jammer opens in Chapter 3, and Yasmani pays the most."
     status: verified
     confidence: medium
     spoiler: 2
@@ -614,8 +614,8 @@ claims:
 
   - id: trophy-treat-yo-self
     statement:
-      ru: "Treat Yo Self (бронза): потратить в сумме $100 000 в магазинах; считаются оружие, тюнинг, одежда, салоны и тату."
-      en: "Treat Yo Self (bronze): spend $100,000 in total at shops; guns, car mods, clothes, salons and tattoos all count."
+      ru: "Чтобы получить Treat Yo Self (бронза), потратьте в магазинах $100 000 в сумме. Считаются оружие, тюнинг, одежда, салоны и тату."
+      en: "To get Treat Yo Self (bronze), spend $100,000 in total at shops. Guns, car mods, clothes, salons and tattoos all count."
     status: verified
     confidence: medium
     spoiler: 2

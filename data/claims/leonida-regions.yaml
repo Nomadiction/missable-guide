@@ -30,8 +30,8 @@ claims:
 
   - id: regions-inside-counties
     statement:
-      ru: "Шесть названий из анонсов (Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga) это места внутри округов, а не округа; округа Ambrosia нет."
-      en: "The six names from the reveals (Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga) are places inside counties, not counties; there is no Ambrosia County."
+      ru: "В анонсах называли Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia и Mount Kalaga. Эти шесть названий не округа, а места внутри округов, и округа Ambrosia нет."
+      en: "The reveals named Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga. These six are not counties but places inside counties, and there is no Ambrosia County."
     status: verified
     confidence: medium
     spoiler: 0
@@ -68,8 +68,8 @@ claims:
 
   - id: county-vice-beach
     statement:
-      ru: "Vice Beach тоже лежит в округе Vice-Dale."
-      en: "Vice Beach is also in Vice-Dale County."
+      ru: "Vice Beach лежит в округе Vice-Dale."
+      en: "Vice Beach is in Vice-Dale County."
     status: verified
     confidence: medium
     spoiler: 0
@@ -180,8 +180,8 @@ claims:
 
   - id: leonard-places
     statement:
-      ru: "В округе Leonard нет ни одного из шести названий из анонсов, главные места там Waning Sands и Lake Leonida."
-      en: "Leonard County holds none of the six names from the reveals; its main places are Waning Sands and Lake Leonida."
+      ru: "В округе Leonard нет ни одного из шести мест, которые называли в анонсах. Главные места там Waning Sands и Lake Leonida."
+      en: "Leonard County has none of the six places named in the reveals. Its main places are Waning Sands and Lake Leonida."
     status: verified
     confidence: medium
     spoiler: 0
@@ -222,8 +222,8 @@ claims:
 
   - id: keys-southernmost
     statement:
-      ru: "Keys это самая южная часть штата, цепь островов кончается на юго-западе у Southwind и авиабазы Mile Zero."
-      en: "The Keys are the southernmost part of the state, and the island chain ends in the south-west at Southwind and Mile Zero Air Station."
+      ru: "Острова Keys лежат на самом юге штата. Цепь островов заканчивается на юго-западе, у Southwind и авиабазы Mile Zero."
+      en: "The Keys are the southernmost part of the state. The island chain ends in the south-west, at Southwind and Mile Zero Air Station."
     status: verified
     confidence: medium
     spoiler: 0
@@ -292,8 +292,8 @@ claims:
 
   - id: mariana-southwest
     statement:
-      ru: "Mariana занимает юго-запад материка (Grassrivers, Watson Bay, Capri у западного края) и острова Keys."
-      en: "Mariana covers the south-west of the mainland (Grassrivers, Watson Bay, Capri on the western edge) and the Keys."
+      ru: "Округ Mariana занимает юго-запад материка и острова Keys. На материке в него входят Grassrivers, Watson Bay и Capri у западного края."
+      en: "Mariana County covers the south-west of the mainland and the Keys. On the mainland it includes Grassrivers, Watson Bay and, on the western edge, Capri."
     status: verified
     confidence: medium
     spoiler: 0
@@ -308,8 +308,8 @@ claims:
 
   - id: leonard-borders-vice-dale
     statement:
-      ru: "Leonard граничит с Vice-Dale с севера, вокруг Lake Leonida."
-      en: "Leonard borders Vice-Dale to the north, around Lake Leonida."
+      ru: "Округ Leonard примыкает к Vice-Dale с севера, в районе Lake Leonida."
+      en: "Leonard County borders Vice-Dale from the north, around Lake Leonida."
     status: verified
     confidence: medium
     spoiler: 0
@@ -342,8 +342,8 @@ claims:
 
   - id: keys-bridges
     statement:
-      ru: "Острова Keys связаны автомобильными мостами: у Key Lento мосты East и West вдоль Sunbelt Hwy и мост на Corsair Key, до Southwind ведут два длинных моста."
-      en: "The Keys are linked by road bridges: Key Lento has the East and West bridges along Sunbelt Hwy and a bridge to Corsair Key, and two long bridges lead on to Southwind."
+      ru: "Острова Keys связаны автомобильными мостами. У Key Lento это мосты East и West вдоль Sunbelt Hwy и мост на Corsair Key, а до Southwind ведут два длинных моста."
+      en: "You can drive between the Keys over bridges. Key Lento has the East and West bridges along Sunbelt Hwy and a bridge to Corsair Key, and two long bridges lead on to Southwind."
     status: verified
     confidence: medium
     spoiler: 0
@@ -358,8 +358,8 @@ claims:
 
   - id: map-fog-no-lock
     statement:
-      ru: "Сюжет не закрывает ни одного региона: карта сначала под туманом и открывается по мере поездок, свободная игра начинается в главе 1."
-      en: "The story locks no region: the map starts under fog and clears as you travel, and free roam begins in Chapter 1."
+      ru: "Сюжет не закрывает от вас ни одного региона. Карта сначала под туманом и открывается, пока вы ездите, а свободная игра начинается в главе 1."
+      en: "The story doesn't lock you out of any region. The map starts under fog and clears as you travel, and free roam begins in Chapter 1."
     status: verified
     confidence: medium
     spoiler: 0
@@ -376,8 +376,8 @@ claims:
 
   - id: official-poster-map
     statement:
-      ru: "К релизу Rockstar выложила бесплатную печатную карту Leonida с подписями округов и районов; это постер, а не карта из игры."
-      en: "At launch Rockstar posted a free printable Leonida map that labels counties and districts; it is a poster, not the in-game map."
+      ru: "К релизу Rockstar выложила бесплатную карту Leonida для печати, на ней подписаны округа и районы. Это постер, а не карта из игры."
+      en: "At launch Rockstar posted a free printable map of Leonida with counties and districts labelled. It's a poster, not the in-game map."
     status: verified
     confidence: medium
     spoiler: 0

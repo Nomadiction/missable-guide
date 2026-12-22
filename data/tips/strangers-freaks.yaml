@@ -2,7 +2,7 @@
   topic: strangers-freaks
   priority: 1
   advice:
-    ru: "Выполните обе просьбы Ширли до Tourist Trap: ром навсегда поднимает Focus, а потом их не вернуть."
+    ru: "Выполните обе просьбы Ширли до Tourist Trap: потом их не вернуть."
     en: "Do both of Shirley's requests before Tourist Trap: they never come back."
   based_on: [sf-shirley]
 
@@ -12,8 +12,8 @@
   chapter_min: 4
   priority: 1
   advice:
-    ru: "Отвечайте на звонок Шейны после Lawyer Up и знакомьтесь с Эдди Акостой на Pool Day сразу: оба задания пропадают навсегда."
-    en: "Take Shayna's call after Lawyer Up and meet Eddie Acosta during Pool Day right away: both jobs disappear for good."
+    ru: "Сразу отвечайте на звонок Шейны после Lawyer Up и знакомьтесь с Эдди Акостой на Pool Day: оба задания можно упустить навсегда."
+    en: "Take Shayna's call after Lawyer Up and meet Eddie Acosta during Pool Day right away: you can miss both jobs for good."
   based_on: [sf-shayna, sf-eddie-acosta]
 
 - id: tip-sf-dacitycoin

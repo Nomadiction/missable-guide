@@ -2,8 +2,8 @@
   topic: street-crime
   priority: 1
   advice:
-    ru: "Перед угоном сканируйте машину в WAiNK: если доступ Key cloner, без этого инструмента её не завести, а обычную Slim Jim откроет тихо, без сигнализации."
-    en: "Scan a car with WAiNK before stealing it: if access says Key cloner, it will not start without that tool, while an ordinary car opens quietly with the Slim Jim, no alarm."
+    ru: "Перед угоном просканируйте машину в WAiNK. Если указан доступ Key cloner, без этого инструмента её не завести. Обычную машину тихо, без сигнализации, откроет Slim Jim."
+    en: "Scan a car in WAiNK before you steal it. If access says Key cloner, it won't start without that tool. An ordinary car opens quietly with the Slim Jim, no alarm."
   based_on: [crime-keyless, crime-slim-jim-quiet, crime-smash-alarm]
 
 - id: tip-crime-advanced-tracker-speed
@@ -11,8 +11,8 @@
   spoiler: 1   # утверждения совета стоят на уровне 1, выше темы
   priority: 2
   advice:
-    ru: "На машине с продвинутым трекером не стойте и не ползите в пробке: полоска заполняется на малой скорости, а чинить машину безопасно у заправки напротив Рэнди."
-    en: "In a car with an advanced tracker, do not stop or crawl in traffic: the bar fills at low speed, and the safe place to repair it is the gas station across from Randy's."
+    ru: "На машине с продвинутым трекером не стойте и не ползите в пробке: на малой скорости заполняется полоска. Чинить такую машину безопасно на заправке напротив салона Рэнди."
+    en: "In a car with an advanced tracker, don't stop or crawl in traffic: the bar fills at low speed. The safe place to repair it is the gas station across from Randy's showroom."
   based_on: [crime-advanced-tracker-bar, crime-advanced-tracker-randy]
 
 - id: tip-crime-parked-car

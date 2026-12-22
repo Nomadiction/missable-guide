@@ -11,8 +11,8 @@ chapter: chapter-1
 claims:
   - id: ch1-money-lost
     statement:
-      ru: "При переходе в главу 2 пропадают наличные, тайник под полом в доме Джейсона и основной счёт BuckMe."
-      en: "On the move to Chapter 2 you lose your pocket cash, the floorboard stash in Jason's house and your BuckMe checking balance."
+      ru: "С переходом в главу 2 вы потеряете наличные, тайник под полом в доме Джейсона и всё, что лежит на текущем счёте BuckMe."
+      en: "When you move on to Chapter 2, you lose the cash on you, the stash under the floor in Jason's house and everything in your BuckMe Checking account."
     status: verified
     confidence: medium
     spoiler: 2
@@ -32,8 +32,8 @@ claims:
 
   - id: ch1-family-savings-survives
     statement:
-      ru: "Счёт Family Savings переносится в главу 2. Деньги с него нельзя снять, но и потерять нельзя."
-      en: "Family Savings carries over to Chapter 2. Money in it can never be withdrawn and can never be lost."
+      ru: "Деньги на счёте Family Savings перейдут в главу 2. Снять их нельзя, но и потерять тоже."
+      en: "Money in Family Savings carries over to Chapter 2. You can never withdraw it, but you can never lose it either."
     status: verified
     confidence: medium
     spoiler: 2
@@ -51,8 +51,8 @@ claims:
 
   - id: ch1-point-of-no-return
     statement:
-      ru: "Точка невозврата главы 1: старт миссии Tourist Trap. После неё свободной игры до главы 2 нет."
-      en: "The Chapter 1 point of no return is starting the mission Tourist Trap. There is no free roam after it until Chapter 2."
+      ru: "Точка невозврата главы 1: начало миссии Tourist Trap. После неё свободной игры не будет до главы 2."
+      en: "The Chapter 1 point of no return is the start of the mission Tourist Trap. After that you get no free roam until Chapter 2."
     status: verified
     confidence: medium
     spoiler: 2
@@ -89,8 +89,8 @@ claims:
 
   - id: ch1-vehicle-lost
     statement:
-      ru: "Машина Джейсона пропадает в конце главы 1 вместе с оплаченным тюнингом."
-      en: "Jason's car is lost at the end of Chapter 1, along with any upgrades you paid for."
+      ru: "В конце главы 1 вы потеряете машину Джейсона вместе с оплаченным тюнингом."
+      en: "At the end of Chapter 1 you lose Jason's car, along with any upgrades you paid for."
     status: verified
     confidence: medium
     spoiler: 2
@@ -108,8 +108,8 @@ claims:
 
   - id: ch1-purchased-weapons-kept
     statement:
-      ru: "Купленное оружие остаётся: в главе 2 его забирают из оружейного шкафчика."
-      en: "Weapons you bought are kept: in Chapter 2 you pick them up from a weapon locker."
+      ru: "Оружие, купленное в главе 1, останется у вас: в главе 2 заберите его из оружейного шкафчика."
+      en: "You keep the weapons you bought in Chapter 1: pick them up from a weapon locker in Chapter 2."
     status: verified
     confidence: medium
     spoiler: 2
@@ -141,8 +141,8 @@ claims:
 
   - id: rainy-day-fund-amount
     statement:
-      ru: "В сгоревшем доме Джейсона остаётся отдельный Rainy Day Fund: ровно $5 000 в ящике под полом, сколько бы ни лежало в тайнике."
-      en: "Jason's burned house still holds a separate Rainy Day Fund: exactly $5,000 in the lockbox under the floor, whatever you had stashed."
+      ru: "В сгоревшем доме Джейсона остаётся Rainy Day Fund: ровно $5 000 в ящике под полом. Это отдельные деньги, и сумма не зависит от того, сколько вы держали в тайнике."
+      en: "Jason's burned house still holds the Rainy Day Fund: exactly $5,000 in the lockbox under the floor. It's separate money, and the amount doesn't depend on what you had stashed."
     status: verified
     confidence: medium
     spoiler: 2
@@ -160,8 +160,8 @@ claims:
 
   - id: buckme-interest-exists
     statement:
-      ru: "BuckMe начисляет проценты на балансы."
-      en: "BuckMe pays interest on account balances."
+      ru: "BuckMe начисляет проценты на деньги на счетах."
+      en: "BuckMe pays interest on the money in your accounts."
     status: verified
     confidence: high
     spoiler: 0
@@ -176,8 +176,8 @@ claims:
 
   - id: ch1-clothes
     statement:
-      ru: "Одежда, купленная в главе 1, пропадает вместе с домом."
-      en: "Clothes bought in Chapter 1 are lost with the house."
+      ru: "Одежда, купленная в главе 1, пропадёт вместе с домом Джейсона."
+      en: "Clothes bought in Chapter 1 are lost along with Jason's house."
     status: disputed
     confidence: low
     spoiler: 2
@@ -200,8 +200,8 @@ claims:
         note: "Одежда сгорает с домом"
     variants:
       - statement:
-          ru: "Одежда остаётся в гардеробе и доступна в главе 2."
-          en: "Clothes stay in the wardrobe and are available in Chapter 2."
+          ru: "Одежда из главы 1 остаётся в гардеробе, и в главе 2 её можно надеть."
+          en: "Clothes from Chapter 1 stay in the wardrobe, and you can wear them in Chapter 2."
         sources:
           - source: grindcoast-end-ch1
             note: "Со ссылкой на Game Rant и TheGamer: одежда остаётся"
@@ -214,16 +214,16 @@ claims:
           - source: thegamer-ch1-ponr
             note: "Одежда не теряется"
       - statement:
-          ru: "Одежда не пропадает."
-          en: "Clothing is not lost."
+          ru: "Одежда из главы 1 не пропадает."
+          en: "Clothes from Chapter 1 are not lost."
         sources:
           - source: movieweb-ch1
             note: "Не пропадает"
 
   - id: rainy-day-fund-timing
     statement:
-      ru: "Rainy Day Fund можно забрать уже в главе 2, если не попасться полиции у дома. Полиция уходит в главе 3 после миссии Meet the Heders."
-      en: "The Rainy Day Fund can be taken in Chapter 2 if you avoid the police at the house. The police leave in Chapter 3 after Meet the Heders."
+      ru: "Rainy Day Fund можно забрать уже в главе 2, если не попасться полиции у дома Джейсона. В главе 3, после миссии Meet the Heders, полиция оттуда уйдёт."
+      en: "You can take the Rainy Day Fund as early as Chapter 2 if you avoid the police at Jason's house. In Chapter 3, after Meet the Heders, the police leave."
     status: verified
     confidence: low
     spoiler: 2
@@ -301,8 +301,8 @@ claims:
 
   - id: family-savings-first-interest
     statement:
-      ru: "За первую цель в $5 000 BuckMe начисляет $2 000 процентов на Family Savings. До патча 2026-11-30 начисление процентов могло блокироваться."
-      en: "Reaching the first $5,000 goal makes BuckMe pay $2,000 interest into Family Savings. Before the 2026-11-30 patch, interest payments could be blocked."
+      ru: "За первую цель в $5 000 BuckMe начислит на Family Savings $2 000 процентов. До патча от 30 ноября 2026 года выплата процентов могла блокироваться."
+      en: "When you reach the first $5,000 goal, BuckMe pays $2,000 interest into Family Savings. Before the 30 November 2026 patch, interest payments could be blocked."
     status: verified
     confidence: low
     spoiler: 1
@@ -325,8 +325,8 @@ claims:
 
   - id: checking-limit-ch1
     statement:
-      ru: "Лимит основного счёта BuckMe в главе 1: $15 000."
-      en: "The BuckMe checking limit in Chapter 1 is $15,000."
+      ru: "В главе 1 на текущем счёте BuckMe помещается не больше $15 000."
+      en: "In Chapter 1 your BuckMe Checking account holds no more than $15,000."
     status: verified   # сильного источника нет: проходит по правилу трёх независимых, два из них уровня C
     confidence: low
     spoiler: 1
@@ -346,8 +346,8 @@ claims:
 
   - id: recalibration-cash-lost
     statement:
-      ru: "Наличные пропадают с началом Tourist Trap, следующей после Recalibration: положите их в банк до неё."
-      en: "Pocket cash is lost once Tourist Trap starts, the mission after Recalibration: bank it before then."
+      ru: "Наличные пропадут, когда начнётся Tourist Trap, следующая миссия после Recalibration."
+      en: "You lose your cash once Tourist Trap starts, the mission after Recalibration."
     status: disputed
     confidence: low
     spoiler: 2
@@ -379,8 +379,8 @@ claims:
 
   - id: ch1-lost-drugs-donnie-vs-brian
     statement:
-      ru: "За наркотики из Find the Lost Drugs Донни платит $3 400, а Брайан за ту же партию $2 720."
-      en: "For the Find the Lost Drugs haul Donnie pays $3,400, Brian $2,720 for the same load."
+      ru: "Наркотики из Find the Lost Drugs выгоднее продать Донни: он платит $3 400, а Брайан за ту же партию $2 720."
+      en: "You get more for the drugs from Find the Lost Drugs if you sell to Donnie: he pays $3,400, while Brian pays $2,720 for the same load."
     status: verified
     confidence: medium
     spoiler: 1
@@ -395,8 +395,8 @@ claims:
 
   - id: ch1-necklace-price
     statement:
-      ru: "Ожерелье для Люсии стоит $475 в The Siren's Chest и поднимает отношения."
-      en: "Lucia's necklace costs $475 at The Siren's Chest and raises the relationship."
+      ru: "Ожерелье для Люсии продаётся в The Siren's Chest за $475. Оно улучшает отношения."
+      en: "You can buy Lucia's necklace at The Siren's Chest for $475. It improves the relationship."
     status: verified
     confidence: medium
     spoiler: 1
@@ -411,8 +411,8 @@ claims:
 
   - id: ch1-hamlet-warehouse-loot
     statement:
-      ru: "На складе у Hamlet банда уже мертва, а внутри наличные, наркотики и бейсбольная карточка, за которую ломбард даёт около $6 000."
-      en: "At a warehouse near Hamlet the gang is already dead, and inside are cash, drugs and a baseball card a pawn shop buys for about $6,000."
+      ru: "На складе у Hamlet банда уже мертва. Внутри лежат наличные, наркотики и бейсбольная карточка: в ломбарде за неё дают около $6 000."
+      en: "At a warehouse near Hamlet the gang is already dead. Inside are cash, drugs and a baseball card that a pawn shop buys for about $6,000."
     status: verified
     confidence: medium
     spoiler: 1
@@ -428,8 +428,8 @@ claims:
 
   - id: ch1-stilt-house-stash
     statement:
-      ru: "В самом северном доме на сваях к северо-востоку от Corsair Key лежат наличные и наркотики, а ещё деньги под незакреплённой доской пола."
-      en: "The northernmost stilt house northeast of Corsair Key has cash and drugs, plus more money under a loose floorboard."
+      ru: "Обыщите самый северный дом на сваях к северо-востоку от Corsair Key: там лежат наличные и наркотики, а под незакреплённой доской пола спрятаны ещё деньги."
+      en: "Search the northernmost stilt house northeast of Corsair Key: it has cash and drugs, plus more money hidden under a loose floorboard."
     status: verified
     confidence: medium
     spoiler: 1
@@ -445,8 +445,8 @@ claims:
 
   - id: ch1-manatee-motel-tiger
     statement:
-      ru: "В обшарпанном мотеле к юго-западу от Hamlet сначала надо справиться с тигром, а уже потом забирать наличные."
-      en: "At the run-down motel southwest of Hamlet you deal with a tiger first, then take the cash."
+      ru: "В обшарпанном мотеле к юго-западу от Hamlet лежат наличные, но сначала придётся справиться с тигром."
+      en: "There's cash in the run-down motel southwest of Hamlet, but you have to deal with a tiger first."
     status: verified
     confidence: medium
     spoiler: 1
@@ -462,8 +462,8 @@ claims:
 
   - id: ch1-three-sheets-safe
     statement:
-      ru: "За магазином Three Sheets Liquor стоит точка банды с охраной, в задней комнате сейф с наличными."
-      en: "Behind Three Sheets Liquor is a guarded gang site with a cash safe in the back room."
+      ru: "За магазином Three Sheets Liquor есть точка банды. Её охраняют, а в задней комнате стоит сейф с наличными."
+      en: "There's a gang site behind Three Sheets Liquor. It's guarded, and the back room has a safe with cash."
     status: verified
     confidence: medium
     spoiler: 1
@@ -481,8 +481,8 @@ claims:
 
   - id: ch1-crab-outpost-loot
     statement:
-      ru: "На заброшенной исследовательской станции в Gullet Marsh, юго-западнее подписи Pelican Valley на карте и к северу от Keys, лежат около $1 100 в сейфе, сумка меченых купюр, Crabshack VF5 и гидроцикл. Плыть туда лучше на лодке: в болоте аллигаторы."
-      en: "The abandoned research outpost in Gullet Marsh, south-west of the Pelican Valley map label and north of the Keys, holds about $1,100 in the safe, a stash bag of marked bills, the Crabshack VF5 and a jet ski. Go by boat: the swamp has alligators."
+      ru: "На заброшенной исследовательской станции в Gullet Marsh лежат около $1 100 в сейфе и сумка меченых купюр, стоят Crabshack VF5 и гидроцикл. Она юго-западнее подписи Pelican Valley на карте, к северу от Keys. Плыть лучше на лодке: в болоте аллигаторы."
+      en: "The abandoned research outpost in Gullet Marsh has about $1,100 in the safe, a bag of marked bills, the Crabshack VF5 and a jet ski. It's south-west of the Pelican Valley map label, north of the Keys. Go by boat: the swamp has alligators."
     status: verified
     confidence: medium
     spoiler: 1
@@ -497,8 +497,8 @@ claims:
 
   - id: ch1-crab-outpost-codes
     statement:
-      ru: "Коды станции в Gullet Marsh: пароль компьютера CLEAVES вырезан на полу спальни, сейф открывает 0072 (удвоенный номер удачного образца 0036), дверь лодочного сарая 0212."
-      en: "Codes at the Gullet Marsh outpost: the computer password CLEAVES is carved into the bedroom floor, the safe opens with 0072 (double the successful specimen number, 0036), and the boathouse door is 0212."
+      ru: "Коды станции в Gullet Marsh: компьютер CLEAVES, сейф 0072, дверь лодочного сарая 0212. Пароль компьютера вырезан на полу спальни, а код сейфа получится, если удвоить номер удачного образца, 0036."
+      en: "Codes for the Gullet Marsh outpost: computer CLEAVES, safe 0072, boathouse door 0212. The computer password is carved into the bedroom floor, and the safe code is the successful specimen number, 0036, doubled."
     status: verified
     confidence: medium
     spoiler: 1
@@ -513,8 +513,8 @@ claims:
 
   - id: ch1-brian-fence-only-ch1
     statement:
-      ru: "Склад Брайана закрывается навсегда с концом главы 1."
-      en: "Brian's Lockup closes for good when Chapter 1 ends."
+      ru: "Склад Брайана работает только в главе 1: в её конце он закроется навсегда."
+      en: "Brian's Lockup is open only in Chapter 1: when the chapter ends, it closes for good."
     status: verified
     confidence: medium
     spoiler: 1
@@ -530,8 +530,8 @@ claims:
 
   - id: ch1-parrot-vent-stash
     statement:
-      ru: "За Three Sheets Liquor в Key Lento красный попугай указывает на генератор, а в вентиляции рядом лежит больше $1 000. Сейф в самом магазине это отдельная добыча."
-      en: "Behind Three Sheets Liquor in Key Lento the red parrot points to a generator, and the vent next to it holds over $1,000. The safe inside the store is separate loot."
+      ru: "За Three Sheets Liquor в Key Lento красный попугай показывает на генератор. Рядом в вентиляции лежит больше $1 000. Это не считая сейфа в самом магазине."
+      en: "Behind Three Sheets Liquor in Key Lento a red parrot points to a generator. The vent next to it holds over $1,000. That's separate from the safe inside the store."
     status: verified
     confidence: medium
     spoiler: 1
@@ -546,8 +546,8 @@ claims:
 
   - id: ch1-buckme-fleeca
     statement:
-      ru: "Buck Me начинается в отделении Fleeca в Key Lento, а приветственные $100 обучение предлагает сразу перевести в Family Savings."
-      en: "Buck Me starts at the Fleeca branch in Key Lento, and the tutorial has you move the $100 welcome bonus straight into Family Savings."
+      ru: "Миссия Buck Me начинается в отделении Fleeca в Key Lento. Обучение сразу предлагает перевести приветственные $100 в Family Savings."
+      en: "The Buck Me mission starts at the Fleeca branch in Key Lento. The tutorial has you move the $100 welcome bonus straight into Family Savings."
     status: verified
     confidence: medium
     spoiler: 1

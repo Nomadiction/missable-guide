@@ -2,6 +2,6 @@
   topic: phone-apps
   priority: 3
   advice:
-    ru: "Пропуск поездки стоит $100 при любой длине, поэтому платите за него на дальних маршрутах, а короткие проезжайте."
-    en: "The ride skip costs $100 at any distance, so pay for it on long trips and ride out the short ones."
+    ru: "Пропуск поездки стоит $100 при любом расстоянии: платите за него на дальних маршрутах, а короткие проезжайте."
+    en: "Skipping a ride costs $100 at any distance, so pay for it on long trips and sit through the short ones."
   based_on: [skip-flat-100]

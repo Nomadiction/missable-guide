@@ -2,14 +2,14 @@
   topic: map-navigation
   priority: 2
   advice:
-    ru: "Ищете магазин: откройте карту, крестовина вправо, нужный раздел Index. Места, где вы ещё не были, там не появятся."
-    en: "Looking for a shop: open the map, D-pad right, pick the Index section. Places you have not visited will not be listed."
+    ru: "Ищете магазин? Откройте карту, нажмите крестовину вправо и выберите нужный раздел Index. Мест, где вы ещё не были, там не будет."
+    en: "Looking for a shop? Open the map, press D-pad right and pick the section you need in the Index. Places you haven't visited won't be listed."
   based_on: [map-index-dpad-right, map-index-discovered-only]
 
 - id: tip-map-quick-route
   topic: map-navigation
   priority: 3
   advice:
-    ru: "Маршрут без карты: удерживайте крестовину вниз и нажмите R3 на ближайшей записи."
-    en: "A route without the map: hold D-pad down and press R3 on a nearby entry."
+    ru: "Маршрут можно проложить и без карты: удерживайте крестовину вниз и нажмите R3 на записи из списка ближайших мест."
+    en: "You can set a route without the map: hold D-pad down and press R3 on an entry in the list of nearby places."
   based_on: [quick-nav-hold-down]

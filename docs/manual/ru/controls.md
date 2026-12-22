@@ -18,7 +18,7 @@
 | Колесо оружия и снаряжения | удерживать L1 |
 | Оглянуться | удерживать R3 |
 | Переключить радио | ← |
-| Меню партнёра | удерживать → |
+| Меню напарника | удерживать → |
 | Быстрая навигация | удерживать ↓ |
 
 Источники: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Output Lag, GTA 6 Controls](https://outputlag.com/guides/gta-6-controls/).

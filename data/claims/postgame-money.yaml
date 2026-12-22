@@ -61,8 +61,8 @@ sections:
 claims:
   - id: postgame-bank-jobs-count
     statement:
-      ru: "Ограблений банков 22: 14 маленьких отделений и 8 крупных банков с хранилищем."
-      en: "There are 22 bank jobs: 14 small branches and 8 large banks with a vault."
+      ru: "Всего можно ограбить 22 банка: 14 маленьких отделений и 8 крупных банков с хранилищем."
+      en: "You can rob 22 banks in all: 14 small branches and 8 large banks with a vault."
     status: verified
     confidence: medium
     spoiler: 2
@@ -81,8 +81,8 @@ claims:
 
   - id: postgame-vault-locations
     statement:
-      ru: "Хранилища: четыре в Ocean Beach (два Lombank, Fleeca и Shorefront), два в Downtown (Lombank и Fleeca), Fleeca в Tequesta и Fleeca у аэропорта VCIA."
-      en: "Vaults: four in Ocean Beach (two Lombank, a Fleeca and a Shorefront), two in Downtown (Lombank and Fleeca), a Fleeca in Tequesta and a Fleeca by VCIA airport."
+      ru: "Банки с хранилищами: четыре в Ocean Beach (два Lombank, Fleeca и Shorefront), два в Downtown (Lombank и Fleeca), Fleeca в Tequesta и Fleeca у аэропорта VCIA."
+      en: "Banks with vaults: four in Ocean Beach (two Lombank, a Fleeca and a Shorefront), two in Downtown (Lombank and Fleeca), a Fleeca in Tequesta and a Fleeca by VCIA airport."
     status: verified
     confidence: medium
     spoiler: 2
@@ -99,8 +99,8 @@ claims:
 
   - id: postgame-vault-unlock
     statement:
-      ru: "Хранилища открывает необязательная миссия That's Where the Money Is… в конце главы 4: её запускает цель Wait at the Cafe после VCIA Takedown."
-      en: "Vaults open with the optional mission That's Where the Money Is… at the end of Chapter 4, started from the Wait at the Cafe goal after VCIA Takedown."
+      ru: "Хранилища открывает необязательная миссия That's Where the Money Is… в конце главы 4. Чтобы её начать, после VCIA Takedown выполните цель Wait at the Cafe."
+      en: "The optional mission That's Where the Money Is… at the end of Chapter 4 opens the vaults. To start it, do the Wait at the Cafe goal after VCIA Takedown."
     status: verified
     confidence: medium
     spoiler: 2
@@ -121,8 +121,8 @@ claims:
 
   - id: postgame-vault-unlock-alternative
     statement:
-      ru: "Без сюжета в хранилища не попасть: нужна пройденная миссия That's Where the Money Is… в конце главы 4 и наводка Ясмани за $10 000."
-      en: "You cannot reach the vaults early: you need the end-of-Chapter-4 mission That's Where the Money Is… and Yasmani's $10,000 tip."
+      ru: "Попасть в хранилища раньше времени нельзя: сначала пройдите That's Where the Money Is… в конце главы 4 и купите у Ясмани наводку за $10 000."
+      en: "You can't get into the vaults early: first finish That's Where the Money Is… at the end of Chapter 4 and buy Yasmani's $10,000 tip."
     status: verified
     confidence: low
     spoiler: 2
@@ -139,8 +139,8 @@ claims:
 
   - id: postgame-vault-method
     statement:
-      ru: "Дверь хранилища не вскрыть ни дрелью, ни взрывчаткой: нужно издалека проследить за инкассаторским фургоном и войти, пока охранник открыл хранилище для доставки."
-      en: "A vault door cannot be drilled or blown: tail the armored van from a distance and get in while the guard opens the vault for the delivery."
+      ru: "Дверь хранилища не вскрыть ни дрелью, ни взрывчаткой. Издалека проследите за инкассаторским фургоном и войдите, пока охранник держит хранилище открытым для доставки."
+      en: "You can't drill or blow up a vault door. Tail the armored van from a distance and get in while the guard has the vault open for the delivery."
     status: verified
     confidence: medium
     spoiler: 2
@@ -159,8 +159,8 @@ claims:
 
   - id: postgame-yasmani-tip
     statement:
-      ru: "Наводка Ясмани на маршрут фургона стоит $10 000."
-      en: "Yasmani's tip on the van route costs $10,000."
+      ru: "За $10 000 Ясмани даст наводку на маршрут инкассаторского фургона."
+      en: "For $10,000 Yasmani gives you a tip on the armored van's route."
     status: verified
     confidence: medium
     spoiler: 2
@@ -179,8 +179,8 @@ claims:
 
   - id: postgame-dye-pack-jammer
     statement:
-      ru: "Без Dye Pack Jammer меченые купюры не продать, его даёт миссия Credit Check в главе 3."
-      en: "Without the Dye Pack Jammer marked bills cannot be sold, and Credit Check in Chapter 3 gives it."
+      ru: "Без Dye Pack Jammer меченые купюры не продать. Его дают в миссии Credit Check в главе 3."
+      en: "You can't sell marked bills without the Dye Pack Jammer. You get it in the Credit Check mission in Chapter 3."
     status: disputed
     confidence: low
     spoiler: 2
@@ -196,8 +196,8 @@ claims:
         note: "То же"
     variants:
       - statement:
-          ru: "Сумку меченых купюр со станции в Gullet Marsh можно сдать скупщику уже в главе 1, например на склад Брайана."
-          en: "The bag of marked bills from the Gullet Marsh outpost can be sold to a fence in Chapter 1, for example at Brian's Lockup."
+          ru: "Сумку меченых купюр со станции в Gullet Marsh можно продать скупщику уже в главе 1, например на складе Брайана."
+          en: "You can sell the bag of marked bills from the Gullet Marsh outpost to a fence as early as Chapter 1, for example at Brian's Lockup."
         sources:
           - source: playerone-giant-crab
             note: "Сумку меченых купюр советуют нести скупщику, в главе 1 это склад Брайана"
@@ -206,8 +206,8 @@ claims:
 
   - id: postgame-vault-both-heroes
     statement:
-      ru: "В хранилище стоит идти обоими героями: добычи хватает на четыре сумки."
-      en: "Take both protagonists into a vault: the loot fills four bags."
+      ru: "Берите в хранилище обоих героев: добычи хватает на четыре сумки."
+      en: "Take both Jason and Lucia into a vault: there's enough loot for four bags."
     status: verified
     confidence: medium
     spoiler: 2
@@ -222,8 +222,8 @@ claims:
 
   - id: postgame-vault-wanted
     statement:
-      ru: "Ограбление хранилища даёт 4 звезды розыска."
-      en: "A vault robbery brings a 4-star wanted level."
+      ru: "За ограбление хранилища дают 4 звезды розыска."
+      en: "Robbing a vault gives you 4 wanted stars."
     status: verified
     confidence: medium
     spoiler: 2
@@ -242,8 +242,8 @@ claims:
 
   - id: postgame-vault-map-sum
     statement:
-      ru: "Сумма на карте показывает возможную добычу всего банка вместе с кассами и сейфами, а не гарантированную выплату."
-      en: "The amount on the map is the possible take of the whole bank, tills and safes included, not a guaranteed payout."
+      ru: "Сумма у банка на карте не гарантирована. Это возможная добыча со всего банка, вместе с кассами и сейфами."
+      en: "The amount the map shows for a bank isn't guaranteed. It's the possible take from the whole bank, tills and safes included."
     status: verified
     confidence: medium
     spoiler: 2
@@ -275,7 +275,7 @@ claims:
   - id: postgame-vaults-after-credits
     statement:
       ru: "После титров хранилища можно грабить снова."
-      en: "Vaults can be robbed again after the credits."
+      en: "You can rob the vaults again after the credits."
     status: verified
     confidence: medium
     spoiler: 2
@@ -290,8 +290,8 @@ claims:
 
   - id: postgame-vault-trophy
     statement:
-      ru: "Трофей Maximum Withdrawal (серебро) дают за 5 ограбленных хранилищ."
-      en: "The Maximum Withdrawal trophy (silver) is for robbing 5 vaults."
+      ru: "Чтобы получить серебряный трофей Maximum Withdrawal, ограбьте 5 хранилищ."
+      en: "Rob 5 vaults to get the silver Maximum Withdrawal trophy."
     status: disputed
     confidence: low
     spoiler: 2
@@ -313,16 +313,16 @@ claims:
         note: "Maximum Withdrawal серебро"
     variants:
       - statement:
-          ru: "Maximum Withdrawal бронзовый."
-          en: "Maximum Withdrawal is bronze."
+          ru: "Трофей Maximum Withdrawal бронзовый."
+          en: "The Maximum Withdrawal trophy is bronze."
         sources:
           - source: pushsquare-trophy
             note: "Бронза в списке"
 
   - id: postgame-randy-rewards
     statement:
-      ru: "За весь список Рэнди миссия Delivery Day даёт $25 000, Pegassi Tempesta Рауля с тюнингом, гараж Domestic Timbers и трофей Supply & Demand."
-      en: "For the whole of Randy's list, Delivery Day gives $25,000, Raul's tuned Pegassi Tempesta, the Domestic Timbers garage and the Supply & Demand trophy."
+      ru: "Когда вы закроете весь список Рэнди, миссия Delivery Day принесёт $25 000, Pegassi Tempesta Рауля с тюнингом, гараж Domestic Timbers и трофей Supply & Demand."
+      en: "Once you complete Randy's whole list, the Delivery Day mission gives you $25,000, Raul's tuned Pegassi Tempesta, the Domestic Timbers garage and the Supply & Demand trophy."
     status: verified
     confidence: medium
     spoiler: 2
@@ -339,8 +339,8 @@ claims:
 
   - id: postgame-randy-prices
     statement:
-      ru: "Без бонуса за состояние Рэнди платит, например, $20 200 за Piccia Furia и Gallivanter Baller ST-D, $17 150 за Pegassi Vitello и $3 150 за Bravado Banshee."
-      en: "Without the condition bonus Randy pays, for example, $20,200 for the Piccia Furia and Gallivanter Baller ST-D, $17,150 for the Pegassi Vitello and $3,150 for the Bravado Banshee."
+      ru: "Рэнди платит, например, $20 200 за Piccia Furia и столько же за Gallivanter Baller ST-D, $17 150 за Pegassi Vitello и $3 150 за Bravado Banshee. Бонус за состояние сюда не входит."
+      en: "Randy pays, for example, $20,200 for the Piccia Furia and the same for the Gallivanter Baller ST-D, $17,150 for the Pegassi Vitello and $3,150 for the Bravado Banshee. The condition bonus is extra."
     status: verified
     confidence: medium
     spoiler: 2
@@ -355,8 +355,8 @@ claims:
 
   - id: postgame-randy-condition-bonus
     statement:
-      ru: "За идеальное состояние Рэнди доплачивает до $10 000."
-      en: "Randy pays up to $10,000 extra for perfect condition."
+      ru: "За машину в идеальном состоянии Рэнди доплачивает до $10 000."
+      en: "Randy pays up to $10,000 extra for a car in perfect condition."
     status: verified
     confidence: low
     spoiler: 2
@@ -373,8 +373,8 @@ claims:
 
   - id: postgame-tempesta-registration
     statement:
-      ru: "Tempesta Рауля достаётся бесплатно, но регистрация стоит $11 600, машину можно и продать."
-      en: "Raul's Tempesta is given to you for free, but registering it costs $11,600; you can also sell it."
+      ru: "Tempesta Рауля достанется вам бесплатно, но регистрация стоит $11 600. Машину можно и продать."
+      en: "You get Raul's Tempesta for free, but registering it costs $11,600. You can also sell it."
     status: verified
     confidence: low
     spoiler: 2
@@ -391,8 +391,8 @@ claims:
 
   - id: postgame-dale-mamba
     statement:
-      ru: "Миссия ¡Dale Mamba! приносит $12 110."
-      en: "The ¡Dale Mamba! mission pays $12,110."
+      ru: "За миссию ¡Dale Mamba! дают $12 110."
+      en: "You get $12,110 for the ¡Dale Mamba! mission."
     status: verified
     confidence: medium
     spoiler: 2
@@ -425,8 +425,8 @@ claims:
 
   - id: postgame-gang-hideouts
     statement:
-      ru: "Логова банд после зачистки на время пустеют, потом банда возвращается вместе с деньгами и наркотиками."
-      en: "Gang hideouts stay empty for a while after clearing, then the gang returns with cash and drugs."
+      ru: "После зачистки логово банды на время пустеет. Потом банда возвращается, а с ней деньги и наркотики."
+      en: "Once cleared, a gang hideout stays empty for a while. Then the gang comes back, along with cash and drugs."
     status: verified
     confidence: medium
     spoiler: 2
@@ -459,8 +459,8 @@ claims:
 
   - id: postgame-unique-loot-once
     statement:
-      ru: "Особые ценности логов (машины, именное оружие, часы, карточки) второй раз не появляются."
-      en: "Special hideout loot (cars, named weapons, watches, cards) does not come back."
+      ru: "Особая добыча из логов банд (машины, именное оружие, часы, карточки) второй раз не появляется."
+      en: "Special loot from gang hideouts (cars, named weapons, watches, cards) doesn't come back."
     status: disputed
     confidence: low
     spoiler: 2
@@ -476,8 +476,8 @@ claims:
         note: "Ценности не возвращаются"
     variants:
       - statement:
-          ru: "Особая добыча возвращается вместе с бандой, если её не зарегистрировали и не продали."
-          en: "Special loot comes back with the gang unless it was registered or sold."
+          ru: "Особая добыча вернётся вместе с бандой, если вы её не зарегистрировали и не продали."
+          en: "Special loot comes back with the gang unless you registered or sold it."
         sources:
           - source: gamesradar-illegal-ops
             note: "Возвращается"
@@ -518,8 +518,8 @@ claims:
 
   - id: postgame-checking-ceiling
     statement:
-      ru: "Потолок текущего счёта $2 000 000, выше он не поднимается."
-      en: "The checking account tops out at $2,000,000."
+      ru: "Больше $2 000 000 на текущем счёте не поместится: выше лимит не поднимается."
+      en: "Checking never holds more than $2,000,000: the limit doesn't go any higher."
     status: verified
     confidence: medium
     spoiler: 2
@@ -538,8 +538,8 @@ claims:
 
   - id: postgame-pending-payouts
     statement:
-      ru: "Выплаты, которые не влезли в полный текущий счёт, ждут и зачисляются, когда появится место."
-      en: "Payouts that do not fit a full checking account wait and land once there is room."
+      ru: "Если выплата не влезла в полный текущий счёт, она подождёт и придёт, когда появится место."
+      en: "If a payout doesn't fit into a full Checking account, it waits and arrives once there's room."
     status: verified
     confidence: medium
     spoiler: 2
@@ -556,8 +556,8 @@ claims:
 
   - id: postgame-limit-raised-by
     statement:
-      ru: "Лимит текущего счёта поднимают сюжетные миссии: Rockstar пишет, что лимиты растут по ходу сюжета."
-      en: "Story missions raise the checking limit: Rockstar says limits grow as the story progresses."
+      ru: "Лимит текущего счёта поднимают сюжетные миссии. Rockstar пишет, что лимиты растут по ходу сюжета."
+      en: "Story missions raise the Checking limit. Rockstar says limits grow as the story progresses."
     status: disputed
     confidence: low
     spoiler: 2
@@ -581,8 +581,8 @@ claims:
         note: "Лимит растёт по сюжету"
     variants:
       - statement:
-          ru: "Лимит поднимают цели Family Savings."
-          en: "Family Savings goals raise the limit."
+          ru: "Лимит текущего счёта поднимают цели Family Savings."
+          en: "Family Savings goals raise the Checking limit."
         sources:
           - source: gtaboom-buckme
             note: "Цели"
@@ -595,8 +595,8 @@ claims:
 
   - id: postgame-money-cheat
     statement:
-      ru: "После сюжета открывается чит на $250 000, но любой чит отключает трофеи и сохранение до конца сессии, так что эти деньги в сохранение не попадут."
-      en: "A $250,000 cheat opens after the story, but any cheat disables trophies and saving for the session, so the money never reaches your save."
+      ru: "После сюжета открывается чит на $250 000. Но любой чит отключает трофеи и сохранение до конца сессии, так что эти деньги в сохранение не попадут."
+      en: "A $250,000 cheat opens after the story. But any cheat turns off trophies and saving for the session, so the money never reaches your save."
     status: verified
     confidence: medium
     spoiler: 2
@@ -615,8 +615,8 @@ claims:
 
   - id: postgame-patch-money-fixes
     statement:
-      ru: "По заметкам Rockstar, запись от 30 ноября чинит заблокированные выплаты процентов BuckMe и магазины, которые после ограбления закрывались слишком надолго или не закрывались вовсе."
-      en: "According to Rockstar's notes, the 30 November entry fixes blocked BuckMe interest payouts and stores that stayed closed too long after a robbery or never closed."
+      ru: "По заметкам Rockstar от 30 ноября исправлены заблокированные выплаты процентов BuckMe. Ещё исправлены магазины, которые после ограбления закрывались слишком надолго или не закрывались вовсе."
+      en: "According to Rockstar's 30 November notes, blocked BuckMe interest payouts are fixed. So are stores that stayed closed too long after a robbery or never closed."
     status: verified
     confidence: high
     spoiler: 2

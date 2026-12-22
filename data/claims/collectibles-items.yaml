@@ -96,8 +96,8 @@ claims:
 
   - id: cards-set-sizes
     statement:
-      ru: "В Backyard Wrestling 12 карт, в Delights Dancers 18, в Club de Futbol 30, в Jack of Hearts Dancers, Nine1Nine Dancers и трёх наборах комиксов по 36, в остальных по 24."
-      en: "Backyard Wrestling has 12 cards, Delights Dancers 18, Club de Futbol 30, Jack of Hearts Dancers, Nine1Nine Dancers and the three comic sets 36 each, and the other sets 24 each."
+      ru: "По 36 карт в наборах Jack of Hearts Dancers, Nine1Nine Dancers и трёх наборах комиксов. В Club de Futbol 30 карт, в Delights Dancers 18, в Backyard Wrestling 12, в остальных наборах по 24."
+      en: "Jack of Hearts Dancers, Nine1Nine Dancers and the three comic card sets have 36 cards each. Club de Futbol has 30, Delights Dancers 18, Backyard Wrestling 12, and the other sets 24 each."
     status: verified
     confidence: low
     spoiler: 1
@@ -116,8 +116,8 @@ claims:
 
   - id: cards-value
     statement:
-      ru: "Деньги карта даёт только при продаже: обычная стоит около $20, редкие цветные и металлические варианты тысячи."
-      en: "A card is worth money only when sold: a standard one fetches about $20, rare colour and metal variants thousands."
+      ru: "Коллекционная карта приносит деньги, только если её продать. Обычная стоит около $20, а за редкие цветные и металлические варианты дают тысячи."
+      en: "A collectible card brings money only if you sell it. A standard one fetches about $20, while rare colour and metal variants go for thousands."
     status: verified
     confidence: medium
     spoiler: 1
@@ -150,8 +150,8 @@ claims:
 
   - id: cards-collection-box
     statement:
-      ru: "Непроданные карты лежат в коллекционной коробке в убежище."
-      en: "Unsold cards are kept in a collection box at the safehouse."
+      ru: "Карты, которые вы не продали, лежат в коллекционной коробке в убежище."
+      en: "Cards you haven't sold are kept in a collection box at the safehouse."
     status: verified
     confidence: medium
     spoiler: 1
@@ -166,8 +166,8 @@ claims:
 
   - id: cards-focus-hint
     statement:
-      ru: "Режим Focus подсвечивает карты рядом, а у карты в зоне досягаемости появляется жёлтый значок."
-      en: "Focus mode highlights nearby cards, and a yellow card icon shows when one is within reach."
+      ru: "Включите Focus, и коллекционные карты рядом подсветятся. Когда до карты можно дотянуться, появится жёлтый значок."
+      en: "Turn on Focus to highlight nearby collectible cards. When one is within reach, a yellow card icon appears."
     status: verified
     confidence: low
     spoiler: 1
@@ -182,8 +182,8 @@ claims:
 
   - id: cards-random-containers
     statement:
-      ru: "Жёлтые контейнеры на карте мира дают случайные карты, обычные карты лежат на постоянных местах."
-      en: "Yellow containers around the map give random cards, while standard cards sit at fixed spots."
+      ru: "Обычные коллекционные карты лежат на постоянных местах. Случайные карты дают жёлтые контейнеры на карте мира."
+      en: "Standard collectible cards sit at fixed spots. Random cards come from the yellow containers around the map."
     status: verified
     confidence: low
     spoiler: 1
@@ -198,8 +198,8 @@ claims:
 
   - id: cards-delights-choice
     statement:
-      ru: "Одна карта Delights Dancers появляется в главе 3, только если в миссии главы 2 Afternoon Delight помочь Фрэнки и танцовщицам."
-      en: "One Delights Dancers card appears in Chapter 3 only if you help Frankie and the dancers in the Chapter 2 mission Afternoon Delight."
+      ru: "Помогите Фрэнки и танцовщицам в миссии главы 2 Afternoon Delight: только тогда в главе 3 появится одна из карт Delights Dancers."
+      en: "Help Frankie and the dancers in the Chapter 2 mission Afternoon Delight: only then does one of the Delights Dancers cards appear in Chapter 3."
     status: verified
     confidence: medium
     spoiler: 2
@@ -215,8 +215,8 @@ claims:
 
   - id: kenton-set-names
     statement:
-      ru: "Наборов Кентона семь, в них 41 сокровище: Nuestra Señora de la Noche (7), Ética Laxa (5), Urca de Cinco Torres (6), Lujuriosa (6), Urca de Santa Sierra (6), Belpoint Strait (5) и Bobcat Dive Site (6)."
-      en: "Kenton has seven sets with 41 treasures: Nuestra Señora de la Noche (7), Ética Laxa (5), Urca de Cinco Torres (6), Lujuriosa (6), Urca de Santa Sierra (6), Belpoint Strait (5) and Bobcat Dive Site (6)."
+      ru: "Сокровищ Кентона 41, они разбиты на семь наборов: Nuestra Señora de la Noche (7), Ética Laxa (5), Urca de Cinco Torres (6), Lujuriosa (6), Urca de Santa Sierra (6), Belpoint Strait (5) и Bobcat Dive Site (6)."
+      en: "Kenton's 41 treasures are split into seven sets: Nuestra Señora de la Noche (7), Ética Laxa (5), Urca de Cinco Torres (6), Lujuriosa (6), Urca de Santa Sierra (6), Belpoint Strait (5) and Bobcat Dive Site (6)."
     status: verified
     confidence: low
     spoiler: 1
@@ -235,8 +235,8 @@ claims:
 
   - id: kenton-opens
     statement:
-      ru: "Поиск сокровищ открывается после миссии главы 1 Island Dreams у лавки Кентона в Key Lento, места погружений отмечены на карте фиолетовыми сундуками."
-      en: "Treasure diving opens after the Chapter 1 mission Island Dreams at Kenton's shop in Key Lento, and the dive sites show on the map as purple chests."
+      ru: "Поиск сокровищ открывается у лавки Кентона в Key Lento после миссии главы 1 Island Dreams. Места погружений отмечены на карте фиолетовыми сундуками."
+      en: "Treasure diving opens at Kenton's shop in Key Lento after the Chapter 1 mission Island Dreams. The dive sites show on the map as purple chests."
     status: verified
     confidence: medium
     spoiler: 1
@@ -253,8 +253,8 @@ claims:
 
   - id: kenton-last-sites
     statement:
-      ru: "Последние два места, Belpoint Strait и Bobcat Dive Site, открываются в главе 3 после миссии Кентона Maritime Dispute."
-      en: "The last two sites, Belpoint Strait and Bobcat Dive Site, open in Chapter 3 after Kenton's mission Maritime Dispute."
+      ru: "Последние два места, Belpoint Strait и Bobcat Dive Site, открываются в главе 3 после миссии Кентона Maritime Disputes."
+      en: "The last two sites, Belpoint Strait and Bobcat Dive Site, open in Chapter 3 after Kenton's mission Maritime Disputes."
     status: disputed
     confidence: low
     spoiler: 2
@@ -269,8 +269,8 @@ claims:
         note: "Bobcat после Maritime Disputes"
     variants:
       - statement:
-          ru: "Belpoint Strait и Bobcat Dive Site открываются после сюжетной миссии главы 3 Meet the Heders, а сдать находки Кентону можно после Maritime Disputes."
-          en: "Belpoint Strait and Bobcat Dive Site open after the Chapter 3 story mission Meet the Heders, and the finds can be handed to Kenton after Maritime Disputes."
+          ru: "Belpoint Strait и Bobcat Dive Site открываются после сюжетной миссии главы 3 Meet the Heders. Сдать находки Кентону можно после Maritime Disputes."
+          en: "Belpoint Strait and Bobcat Dive Site open after the Chapter 3 story mission Meet the Heders. You can hand the finds to Kenton after Maritime Disputes."
         sources:
           - source: gtaboom-belpoint
             note: "Belpoint после Meet the Heders"
@@ -279,8 +279,8 @@ claims:
 
   - id: kenton-gear
     statement:
-      ru: "Для погружений нужны акваланг, металлоискатель и лодка: на лодке Кентона акваланг есть."
-      en: "The dives need scuba gear, the metal detector and a boat, and Kenton's boat carries scuba gear."
+      ru: "Чтобы нырять за сокровищами Кентона, нужны акваланг, металлоискатель и лодка. На лодке Кентона акваланг уже есть."
+      en: "To dive for Kenton's treasures you need scuba gear, the metal detector and a boat. Kenton's boat already carries scuba gear."
     status: verified
     confidence: medium
     spoiler: 1
@@ -297,8 +297,8 @@ claims:
 
   - id: kenton-detector
     statement:
-      ru: "Под водой металлоискатель меняет свет с красного на зелёный и пищит чаще по мере приближения к сокровищу."
-      en: "Underwater the metal detector light turns from red to green and beeps faster as you get closer to a treasure."
+      ru: "Под водой следите за металлоискателем: чем ближе сокровище, тем чаще он пищит, а свет меняется с красного на зелёный."
+      en: "Watch the metal detector underwater: as you get closer to a treasure, it beeps faster and its light turns from red to green."
     status: verified
     confidence: medium
     spoiler: 1
@@ -349,8 +349,8 @@ claims:
 
   - id: kenton-trophy
     statement:
-      ru: "Трофей This Was No Boat Accident (бронза) дают за последнюю миссию Кентона."
-      en: "This Was No Boat Accident (bronze) is for Kenton's final mission."
+      ru: "За последнюю миссию Кентона дают бронзовый трофей This Was No Boat Accident."
+      en: "You get the bronze trophy This Was No Boat Accident for Kenton's final mission."
     status: verified
     confidence: medium
     spoiler: 1
@@ -365,8 +365,8 @@ claims:
 
   - id: kenton-not-missable
     statement:
-      ru: "Цепочку Кентона не упустить: после главы 1 он пропадает, но в конце главы 2 или в главе 3 звонит снова, и всё можно закончить после финала."
-      en: "Kenton's questline cannot be missed: he leaves after Chapter 1, calls again in late Chapter 2 or Chapter 3, and everything can be finished after the finale."
+      ru: "Цепочку Кентона нельзя упустить. После главы 1 он пропадает, но в конце главы 2 или в главе 3 позвонит снова, а закончить всё можно и после финала."
+      en: "You can't miss Kenton's questline. He leaves after Chapter 1 but calls again in late Chapter 2 or Chapter 3, and you can finish everything after the finale."
     status: verified
     confidence: medium
     spoiler: 1
@@ -399,8 +399,8 @@ claims:
 
   - id: underwater-kenton-overlap
     statement:
-      ru: "Шесть мест Кентона засчитываются как подводные находки, Belpoint Strait и Bobcat Dive Site нет. Для находки хватает доплыть до места, для набора нужны все сокровища."
-      en: "Six Kenton sites count as underwater discoveries, Belpoint Strait and Bobcat Dive Site do not. A discovery needs only a visit, a set needs every treasure."
+      ru: "Шесть мест Кентона засчитываются как подводные находки, а Belpoint Strait и Bobcat Dive Site нет. Для находки достаточно доплыть до места, для набора нужны все сокровища."
+      en: "Six Kenton sites count as underwater discoveries, but Belpoint Strait and Bobcat Dive Site don't. For a discovery you only need to reach the site, for a set you need every treasure."
     status: verified
     confidence: medium
     spoiler: 1
@@ -417,8 +417,8 @@ claims:
 
   - id: underwater-beyond-kenton
     statement:
-      ru: "Кроме мест Кентона, в 33 находки входят пять станций BURG, туши животных, скульптуры и другие точки на дне."
-      en: "Besides Kenton's sites, the 33 discoveries include five BURG stations, animal carcasses, sculptures and other seabed spots."
+      ru: "В 33 подводные находки входят не только места Кентона, но и пять станций BURG, туши животных, скульптуры и другие точки на дне."
+      en: "The 33 underwater discoveries include not only Kenton's sites but also five BURG stations, animal carcasses, sculptures and other seabed spots."
     status: verified
     confidence: low
     spoiler: 1
@@ -433,8 +433,8 @@ claims:
 
   - id: underwater-progress
     statement:
-      ru: "Подводные находки считаются в Progress > Collections > Exploration, на карте их можно отфильтровать."
-      en: "Underwater discoveries are counted under Progress > Collections > Exploration and can be filtered on the map."
+      ru: "Подводные находки считаются в Progress > Collections > Exploration. На карте для них есть фильтр."
+      en: "Underwater discoveries are counted under Progress > Collections > Exploration. The map has a filter for them."
     status: verified
     confidence: medium
     spoiler: 1
@@ -449,8 +449,8 @@ claims:
 
   - id: underwater-no-own-reward
     statement:
-      ru: "Отдельной награды за все 33 находки источники не называют: деньги приносят только сокровища, дублоны и осколки метеорита, которые покупает Кентон."
-      en: "Sources name no reward for all 33 discoveries: money comes only from the treasures, doubloons and meteorite fragments Kenton buys."
+      ru: "Отдельной награды за все 33 подводные находки источники не называют. Деньги приносят только сокровища, дублоны и осколки метеорита: их покупает Кентон."
+      en: "Sources name no separate reward for all 33 underwater discoveries. Money comes only from treasures, doubloons and meteorite fragments, which Kenton buys."
     status: verified
     confidence: low
     spoiler: 1
@@ -469,8 +469,8 @@ claims:
 
   - id: magazines-two-lists
     statement:
-      ru: "Строка 100% на 30 журналов и книг считает два списка: 27 журналов, книг и комиксов и отдельный список Book Swaps."
-      en: "The 100% row of 30 magazines and books counts two lists: 27 magazines, books and comics, and a separate Book Swaps list."
+      ru: "Для 100% нужно 30 журналов и книг, и собраны они из двух списков: 27 журналов, книг и комиксов и отдельный список Book Swaps."
+      en: "The 30 magazines and books for 100% come from two lists: 27 magazines, books and comics, and a separate Book Swaps list."
     status: verified
     confidence: medium
     spoiler: 1
@@ -485,8 +485,8 @@ claims:
 
   - id: magazines-read-once
     statement:
-      ru: "Каждое издание достаточно прочитать один раз, и у большинства есть копии в других местах."
-      en: "Each title needs to be read only once, and most have copies elsewhere."
+      ru: "Каждый журнал или книгу достаточно прочитать один раз, и у большинства есть копии в других местах."
+      en: "You only need to read each magazine or book once, and most have copies elsewhere."
     status: verified
     confidence: medium
     spoiler: 1
@@ -503,8 +503,8 @@ claims:
 
   - id: magazines-lost-locations
     statement:
-      ru: "Копии части изданий пропадают вместе с местами сюжета: дом Джейсона в конце главы 1, мотель Starlet в конце главы 2, квартира главы 3 после ограбления картеля. На 100% это не влияет."
-      en: "Copies of some titles go with story locations: Jason's house at the end of Chapter 1, the Starlet Motel at the end of Chapter 2 and the Chapter 3 apartment after the cartel heist. This does not affect 100%."
+      ru: "Копии некоторых журналов и книг пропадают вместе с местами сюжета: домом Джейсона в конце главы 1, мотелем Starlet в конце главы 2 и квартирой главы 3 после ограбления картеля. На 100% это не влияет."
+      en: "Copies of some magazines and books disappear with story locations: Jason's house at the end of Chapter 1, the Starlet Motel at the end of Chapter 2 and the Chapter 3 apartment after the cartel heist. This doesn't affect 100%."
     status: verified
     confidence: medium
     spoiler: 2
@@ -526,8 +526,8 @@ claims:
 
   - id: magazines-progress
     statement:
-      ru: "Прогресс по журналам виден в Progress > Collections > Exploration > Magazines, Books & Comics, но какие уже прочитаны, игра не показывает."
-      en: "Magazine progress is under Progress > Collections > Exploration > Magazines, Books & Comics, but the game does not show which ones are read."
+      ru: "Прогресс по журналам виден в Progress > Collections > Exploration > Magazines, Books & Comics. Какие именно вы уже прочитали, игра не показывает."
+      en: "Magazine progress is under Progress > Collections > Exploration > Magazines, Books & Comics. The game doesn't show which ones you have read."
     status: verified
     confidence: medium
     spoiler: 1
@@ -542,8 +542,8 @@ claims:
 
   - id: magazines-lore
     statement:
-      ru: "Чтение даёт в основном историю мира, а журнал Off the Hook в лодочном сарае Джейсона отмечает на карте места рыбалки."
-      en: "Reading gives mostly lore, while the Off the Hook magazine in Jason's boathouse marks fishing spots on the map."
+      ru: "В журналах и книгах в основном истории о мире игры, а журнал Off the Hook отмечает на карте места рыбалки."
+      en: "Magazines and books are mostly lore, but the magazine Off the Hook marks fishing spots on your map."
     status: verified
     confidence: low
     spoiler: 1
@@ -558,8 +558,8 @@ claims:
 
   - id: flamingo-beak
     statement:
-      ru: "Фламинго с кокаином отличается чёрно-белым клювом."
-      en: "A cocaine flamingo has a black-and-white beak."
+      ru: "Фламинго с кокаином можно узнать по чёрно-белому клюву."
+      en: "You can tell a cocaine flamingo by its black-and-white beak."
     status: verified
     confidence: medium
     spoiler: 1
@@ -574,8 +574,8 @@ claims:
 
   - id: flamingo-decoys
     statement:
-      ru: "Фламинго с чёрно-жёлтым клювом не считаются и не разбиваются."
-      en: "Flamingos with a black-and-yellow beak do not count and cannot be broken."
+      ru: "Фламинго с чёрно-жёлтым клювом пропускайте: они не считаются и не разбиваются."
+      en: "Skip flamingos with a black-and-yellow beak: they don't count and can't be broken."
     status: verified
     confidence: low
     spoiler: 1
@@ -592,8 +592,8 @@ claims:
 
   - id: flamingo-break
     statement:
-      ru: "Фламинго засчитан, когда разбит выстрелом. Пакет кокаина внутри можно продать, но для счёта это не нужно."
-      en: "A flamingo counts once it is shot and broken. The cocaine package inside can be sold, but that is not needed for the count."
+      ru: "Чтобы фламинго засчитался, разбейте его выстрелом. Пакет кокаина внутри можно продать, но для счёта это не нужно."
+      en: "Shoot and break a flamingo to make it count. You can sell the cocaine package inside, but the count doesn't need it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -608,8 +608,8 @@ claims:
 
   - id: flamingo-progress
     statement:
-      ru: "Счёт фламинго виден в Progress > Collections > Exploration > Cocaine Flamingos, строка появляется после первого найденного."
-      en: "The flamingo count is under Progress > Collections > Exploration > Cocaine Flamingos, and the entry appears after the first find."
+      ru: "Счёт фламинго виден в Progress > Collections > Exploration > Cocaine Flamingos. Строка появится после первого найденного."
+      en: "The flamingo count is under Progress > Collections > Exploration > Cocaine Flamingos. The entry appears after your first find."
     status: verified
     confidence: medium
     spoiler: 1
@@ -638,8 +638,8 @@ claims:
 
   - id: styles-watches
     statement:
-      ru: "Кроме 45 журнальных стилей, в 79 стилей входят 34 дорогих часов."
-      en: "Besides the 45 magazine styles, the 79 styles include 34 luxury watches."
+      ru: "В 79 стилей входят не только 45 журнальных, но и дорогие часы, их 34."
+      en: "The 79 styles are not only the 45 from magazines: 34 luxury watches count too."
     status: verified
     confidence: medium
     spoiler: 1
@@ -656,8 +656,8 @@ claims:
 
   - id: styles-scan
     statement:
-      ru: "Журнал со стилем не подбирают, а сканируют в WAiNK: зажать вверх на крестовине, навести, R1. Хватает одного скана."
-      en: "A style magazine is not picked up but scanned with WAiNK: hold D-pad up, aim, press R1. One scan is enough."
+      ru: "Журнал со стилем не подбирают, а сканируют в WAiNK: зажмите вверх на крестовине, наведите камеру и нажмите R1. Хватит одного скана."
+      en: "You don't pick up a style magazine, you scan it with WAiNK: hold D-pad up, aim and press R1. One scan is enough."
     status: verified
     confidence: medium
     spoiler: 1
@@ -674,8 +674,8 @@ claims:
 
   - id: styles-apply
     statement:
-      ru: "Скан только открывает стиль: причёску и макияж выбирают в парикмахерской, татуировку в тату-салоне."
-      en: "A scan only unlocks a style: hair and makeup are applied at a salon, tattoos at a tattoo parlour."
+      ru: "Скан журнала только открывает стиль. Причёску и макияж сделают в парикмахерской, татуировку в тату-салоне."
+      en: "Scanning a magazine only unlocks the style. Get hair and makeup done at a salon, tattoos at a tattoo parlour."
     status: verified
     confidence: medium
     spoiler: 1
@@ -692,8 +692,8 @@ claims:
 
   - id: watches-where
     statement:
-      ru: "Часы находят в мире, чаще всего в укрытиях банд, носят через гардероб убежища, раздел Accessories."
-      en: "Watches are found in the world, most often in gang hideouts, and are worn from the safehouse wardrobe under Accessories."
+      ru: "Дорогие часы находят в мире, чаще всего в укрытиях банд. Чтобы их надеть, откройте раздел Accessories в гардеробе убежища."
+      en: "You find luxury watches out in the world, most often in gang hideouts. To wear them, open Accessories in the safehouse wardrobe."
     status: verified
     confidence: medium
     spoiler: 1
@@ -710,8 +710,8 @@ claims:
 
   - id: watches-not-sellable
     statement:
-      ru: "Часы не продаются, кроме двух, которые для Ясмани крадут по заданию."
-      en: "Watches cannot be sold, except the two that Yasmani's jobs ask you to steal."
+      ru: "Дорогие часы продать нельзя, кроме двух, которые вы крадёте для Ясмани по заданию."
+      en: "You can't sell luxury watches, except the two that Yasmani's jobs ask you to steal."
     status: verified
     confidence: low
     spoiler: 1
@@ -726,8 +726,8 @@ claims:
 
   - id: watches-missable
     statement:
-      ru: "Часть часов можно упустить: одни зависят от выбора в разговоре или предложения Галифакса в главе 3, другие от времени суток и случайных встреч. На 100% это не влияет."
-      en: "Some watches can be missed: some depend on a dialogue choice or Halifax's offer in Chapter 3, others on time of day and random encounters. This does not affect 100%."
+      ru: "Часть дорогих часов можно упустить, но на 100% это не влияет. Одни зависят от выбора в разговоре или предложения Галифакса в главе 3, другие от времени суток и случайных встреч."
+      en: "You can miss some luxury watches, but it doesn't affect 100%. Some depend on a dialogue choice or Halifax's offer in Chapter 3, others on time of day and random encounters."
     status: verified
     confidence: medium
     spoiler: 1
@@ -744,8 +744,8 @@ claims:
 
   - id: styles-progress
     statement:
-      ru: "Прогресс по стилям виден в Progress > Collections > Exploration > Discovered Styles, со счётчиком на каждую категорию."
-      en: "Style progress is under Progress > Collections > Exploration > Discovered Styles, with a counter per category."
+      ru: "Прогресс по стилям виден в Progress > Collections > Exploration > Discovered Styles, у каждой категории свой счётчик."
+      en: "Style progress is under Progress > Collections > Exploration > Discovered Styles, and each category has its own counter."
     status: verified
     confidence: medium
     spoiler: 1

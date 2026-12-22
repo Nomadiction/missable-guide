@@ -80,8 +80,8 @@ sections:
 claims:
   - id: health-regen-partial
     statement:
-      ru: "Здоровье само восстанавливается только частично, пока не получаешь урон; остальное добирают Zombix, еда и сон."
-      en: "Health refills on its own only partly while you avoid damage; Zombix, food and sleep cover the rest."
+      ru: "Здоровье само восстанавливается только частично, пока вы не получаете урон. Остальное добирайте с помощью Zombix, еды и сна."
+      en: "Your health refills on its own only partly while you avoid damage. Use Zombix, food and sleep for the rest."
     status: verified
     confidence: medium
     spoiler: 1
@@ -98,8 +98,8 @@ claims:
 
   - id: sleep-restores-health
     statement:
-      ru: "Сон в кровати своего убежища восстанавливает здоровье."
-      en: "Sleeping in your safehouse bed restores health."
+      ru: "Чтобы восстановить здоровье, поспите в кровати своего убежища."
+      en: "To restore health, sleep in your safehouse bed."
     status: verified
     confidence: medium
     spoiler: 1
@@ -116,8 +116,8 @@ claims:
 
   - id: food-heart-icon
     statement:
-      ru: "Здоровье лечат только еда и напитки со значком сердца, и они могут на время поднять шкалу выше обычного максимума."
-      en: "Only food and drink with a heart icon restore health, and they can stretch the bar past its normal maximum for a while."
+      ru: "Из еды и напитков здоровье восстанавливают только те, что со значком сердца. Они могут на время поднять шкалу выше обычного максимума."
+      en: "Food and drink restore health only if they have a heart icon. They can stretch the bar past its normal maximum for a while."
     status: verified
     confidence: medium
     spoiler: 1
@@ -150,7 +150,7 @@ claims:
 
   - id: buffs-end-on-death
     statement:
-      ru: "Усиления от еды и напитков держатся до смерти или до новой сессии."
+      ru: "Усиления от еды и напитков держатся, пока вы не умрёте или не начнёте новую сессию."
       en: "Food and drink buffs last until you die or start a new session."
     status: verified
     confidence: medium
@@ -166,8 +166,8 @@ claims:
 
   - id: safehouse-free-food
     statement:
-      ru: "В своём убежище еда и напитки из холодильника и шкафов бесплатны."
-      en: "In your own safehouse, food and drinks from the fridge and cupboards are free."
+      ru: "В своём убежище можно бесплатно брать еду и напитки из холодильника и шкафов."
+      en: "In your own safehouse you can take food and drinks from the fridge and cupboards for free."
     status: verified
     confidence: medium
     spoiler: 1
@@ -184,8 +184,8 @@ claims:
 
   - id: zombix-full-heal-found
     statement:
-      ru: "Zombix восстанавливает здоровье полностью. Кроме магазинов его находят по Leonida: в аптечках, больницах и машинах скорой помощи."
-      en: "Zombix restores health fully. Besides shops it is found around Leonida: in first aid kits, hospitals and ambulances."
+      ru: "Zombix полностью восстанавливает здоровье. Его можно не только купить в магазине, но и найти по Leonida: в аптечках, больницах и машинах скорой помощи."
+      en: "Zombix restores your health fully. You can buy it in shops or find it around Leonida: in first aid kits, hospitals and ambulances."
     status: verified
     confidence: medium
     spoiler: 1
@@ -202,8 +202,8 @@ claims:
 
   - id: zombix-carry-five
     statement:
-      ru: "У каждого героя с собой до пяти бутылок Zombix."
-      en: "Each character carries up to five Zombix bottles."
+      ru: "Каждый герой может носить с собой до пяти бутылок Zombix."
+      en: "Each character can carry up to five Zombix bottles."
     status: verified
     confidence: medium
     spoiler: 1
@@ -218,8 +218,8 @@ claims:
 
   - id: zombix-takes-a-second
     statement:
-      ru: "Zombix принимают, сначала уйдя с линии огня: на открытом месте урон продолжает идти."
-      en: "Take Zombix after breaking line of sight: out in the open you keep taking damage."
+      ru: "Прежде чем принять Zombix, уйдите с линии огня: на открытом месте вы продолжите получать урон."
+      en: "Break line of sight before you take Zombix: out in the open you keep taking damage."
     status: verified
     confidence: medium
     spoiler: 1
@@ -234,8 +234,8 @@ claims:
 
   - id: adrenaline-effect
     statement:
-      ru: "Adrenaline на короткое время восполняет здоровье и снижает получаемый урон; его берут из колеса снаряжения, удерживая L1."
-      en: "Adrenaline briefly tops up health and reduces damage taken; it is used from the loadout wheel with L1 held."
+      ru: "Adrenaline на короткое время восполняет здоровье и снижает урон по вам. Берут его из колеса снаряжения, удерживая L1."
+      en: "Adrenaline briefly tops up your health and reduces the damage you take. Use it from the loadout wheel while holding L1."
     status: verified
     confidence: medium
     spoiler: 1
@@ -252,8 +252,8 @@ claims:
 
   - id: adrenaline-limit-not-sold
     statement:
-      ru: "Adrenaline не больше трёх на героя, и в магазинах его не продают."
-      en: "Adrenaline is capped at three per character and is not sold in shops."
+      ru: "Каждый герой может носить не больше трёх Adrenaline. В магазинах его не продают."
+      en: "Each character can carry at most three Adrenaline. Shops don't sell it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -270,8 +270,8 @@ claims:
 
   - id: adrenaline-hospitals
     statement:
-      ru: "Adrenaline находят в Vice City Hospital в Rockridge и в стоящих машинах скорой, которые можно вскрыть."
-      en: "Adrenaline is found in Vice City Hospital in Rockridge and in parked ambulances you can break into."
+      ru: "Adrenaline ищите в Vice City Hospital в Rockridge и в припаркованных машинах скорой, которые можно вскрыть."
+      en: "Look for Adrenaline in Vice City Hospital in Rockridge and in parked ambulances you can break into."
     status: verified
     confidence: medium
     spoiler: 1
@@ -288,8 +288,8 @@ claims:
 
   - id: first-aid-kits
     statement:
-      ru: "Аптечки лечат сразу, и с собой их не взять."
-      en: "First aid kits heal at once and cannot be carried."
+      ru: "Аптечки лечат сразу, но взять их с собой нельзя."
+      en: "First aid kits heal you at once, but you can't take them with you."
     status: verified
     confidence: medium
     spoiler: 1
@@ -304,8 +304,8 @@ claims:
 
   - id: armor-single-type
     statement:
-      ru: "Бронежилет один тип, без лёгкой и тяжёлой версии; фасоны и цвета отличаются только видом."
-      en: "There is one type of body armor, no light or heavy tiers; styles and colours differ only in looks."
+      ru: "Бронежилет в игре одного типа, лёгкой и тяжёлой версии нет. Фасоны и цвета отличаются только видом."
+      en: "There is only one type of body armor, with no light or heavy version. Styles and colours differ only in looks."
     status: verified
     confidence: medium
     spoiler: 1
@@ -320,8 +320,8 @@ claims:
 
   - id: armor-price-by-style
     statement:
-      ru: "Цена жилета зависит от фасона и цвета, начиная с $250."
-      en: "The vest price depends on design and colour, from $250."
+      ru: "Цена бронежилета зависит от фасона и цвета и начинается с $250."
+      en: "The price of body armor depends on its design and colour and starts at $250."
     status: disputed
     confidence: low
     spoiler: 1
@@ -333,16 +333,16 @@ claims:
         note: "От $250, зависит от дизайна"
     variants:
       - statement:
-          ru: "Все фасоны стоят одинаково."
-          en: "Every style costs the same."
+          ru: "Все фасоны бронежилета стоят одинаково."
+          en: "Every body armor style costs the same."
         sources:
           - source: insider-armor
             note: "Защита и цена одинаковы"
 
   - id: armor-equip-steps
     statement:
-      ru: "Надеть жилет: удерживать L1, R1 на вкладку Items, нижний левый слот, крест включает и снимает. Надетый жилет показан синей полосой над здоровьем."
-      en: "To put armor on: hold L1, R1 to the Items tab, the bottom-left slot, Cross toggles it. Worn armor shows as a blue bar above health."
+      ru: "Чтобы надеть бронежилет, удерживайте L1, кнопкой R1 перейдите на вкладку Items и выберите нижний левый слот. Крест надевает и снимает жилет. Надетый жилет виден синей полосой над здоровьем."
+      en: "To put on body armor, hold L1, press R1 to reach the Items tab and pick the bottom-left slot. Cross puts it on and takes it off. Worn armor shows as a blue bar above health."
     status: verified
     confidence: medium
     spoiler: 1
@@ -361,8 +361,8 @@ claims:
 
   - id: armor-parachute-slot
     statement:
-      ru: "Жилет и парашют делят один слот; если есть оба, R2 переключает их."
-      en: "The vest and the parachute share one slot; with both owned, R2 cycles them."
+      ru: "Бронежилет и парашют делят один слот. Если у вас есть оба, переключайте их кнопкой R2."
+      en: "Body armor and the parachute share one slot. If you have both, switch between them with R2."
     status: verified
     confidence: medium
     spoiler: 1
@@ -379,8 +379,8 @@ claims:
 
   - id: armor-spare-swap
     statement:
-      ru: "Разбитый жилет меняют на запасной из колеса, если жилетов два и больше."
-      en: "A broken vest is swapped for a spare from the wheel when you own two or more."
+      ru: "Если у вас два бронежилета или больше, разбитый меняют на запасной прямо из колеса."
+      en: "If you own two or more vests, you swap a broken one for a spare from the wheel."
     status: disputed
     confidence: low
     spoiler: 1
@@ -392,16 +392,16 @@ claims:
         note: "При двух и больше жилетах разбитый меняется прямо из колеса, о багажнике ничего"
     variants:
       - statement:
-          ru: "Если жилет разбит, запасной берут из багажника своей машины, там помещается до трёх жилетов."
-          en: "When the vest breaks, a spare is taken from your vehicle's trunk, which holds up to three vests."
+          ru: "Если бронежилет разбит, запасной берите из багажника своей машины: туда помещается до трёх жилетов."
+          en: "When your vest breaks, take a spare from your vehicle's trunk: it holds up to three."
         sources:
           - source: thegamer-body-armor
             note: "Запасной жилет берут из багажника, там до трёх; о запасном при себе ничего"
 
   - id: melee-stamina
     statement:
-      ru: "Каждое действие в рукопашной тратит выносливость; когда она кончается, удары слабеют."
-      en: "Every melee action uses stamina; when it runs out, attacks get weaker."
+      ru: "Каждое действие в рукопашной тратит выносливость. Когда она кончится, удары станут слабее."
+      en: "Every move in melee uses stamina. When it runs out, your attacks get weaker."
     status: verified
     confidence: medium
     spoiler: 1
@@ -416,8 +416,8 @@ claims:
 
   - id: grapple-follow-up
     statement:
-      ru: "В захвате (удерживать R2) квадрат даёт добивающий удар, удержание квадрата ставит противника в уязвимое положение; крест вовремя даёт контратаку."
-      en: "In a grapple (hold R2), Square lands a follow-up, holding Square forces the opponent open; a timed Cross counters."
+      ru: "Захватив противника (удерживайте R2), нажмите квадрат для добивающего удара. Если квадрат удерживать, противник раскроется. Крест, нажатый вовремя, даёт контратаку."
+      en: "Once you have an opponent in a grapple (hold R2), press Square for a follow-up hit or hold Square to force them open. A well-timed Cross counters."
     status: verified
     confidence: medium
     spoiler: 1
@@ -432,8 +432,8 @@ claims:
 
   - id: wrestling-moves
     statement:
-      ru: "Приём в захвате зависит от положения относительно противника и направления левого стика."
-      en: "The grapple move depends on your position relative to the opponent and on the left stick direction."
+      ru: "Какой приём выйдет в захвате, зависит от того, где вы стоите относительно противника и куда наклонён левый стик."
+      en: "Which grapple move you get depends on where you stand relative to the opponent and where you tilt the left stick."
     status: verified
     confidence: medium
     spoiler: 1
@@ -448,8 +448,8 @@ claims:
 
   - id: throw-lethal
     statement:
-      ru: "Утонувший противник засчитывается как убийство, поэтому в прохождении без убийств противников в воду не бросают."
-      en: "An enemy who drowns counts as a kill, so a no-kill run keeps enemies out of the water."
+      ru: "Если противник утонет, игра засчитает убийство. Поэтому в прохождении без убийств не бросайте врагов в воду."
+      en: "If an enemy drowns, it counts as a kill. On a no-kill run, keep enemies out of the water."
     status: verified
     confidence: low
     spoiler: 1
@@ -464,8 +464,8 @@ claims:
 
   - id: stealth-takedown
     statement:
-      ru: "Тихий приём: присесть (круг), подойти сзади, удерживать R2 и жать квадрат; L2 при взгляде на врага подзывает его свистом."
-      en: "Stealth takedown: crouch (Circle), come up behind, hold R2 and tap Square; L2 while looking at an enemy whistles him over."
+      ru: "Чтобы провести тихий приём, присядьте (круг), подойдите к врагу сзади, удерживайте R2 и жмите квадрат. L2 при взгляде на врага подзывает его свистом."
+      en: "For a stealth takedown, crouch (Circle), come up behind the enemy, hold R2 and tap Square. L2 while looking at an enemy whistles him over."
     status: verified
     confidence: medium
     spoiler: 1
@@ -482,8 +482,8 @@ claims:
 
   - id: hit-markers
     statement:
-      ru: "Красный маркер попадания значит, что цель убита, жёлтый, что ранена и выбыла из боя."
-      en: "A red hit marker means the target is dead, a yellow one injured and out of the fight."
+      ru: "Красный маркер попадания значит, что цель убита. Жёлтый значит, что цель ранена и выбыла из боя."
+      en: "A red hit marker means the target is dead. A yellow one means the target is injured and out of the fight."
     status: verified
     confidence: medium
     spoiler: 1
@@ -514,8 +514,8 @@ claims:
 
   - id: accessible-combat
     statement:
-      ru: "Уровней сложности нет. В Settings > Gameplay есть переключатель Accessible Combat: у врагов меньше здоровья, а урон по герою ниже."
-      en: "There are no difficulty levels. Settings > Gameplay has an Accessible Combat toggle: enemies have less health and you take less damage."
+      ru: "Уровней сложности в игре нет, зато в Settings > Gameplay можно включить Accessible Combat. Тогда у врагов меньше здоровья, а вы получаете меньше урона."
+      en: "The game has no difficulty levels, but you can turn on Accessible Combat in Settings > Gameplay. Enemies then have less health and you take less damage."
     status: verified
     confidence: medium
     spoiler: 1
@@ -532,8 +532,8 @@ claims:
 
   - id: accessible-combat-anytime
     statement:
-      ru: "Accessible Combat включается и выключается в любой момент, игра предупреждает, что баланс заметно меняется."
-      en: "Accessible Combat can be toggled at any time; the game warns that balance changes noticeably."
+      ru: "Accessible Combat можно включить и выключить в любой момент. Игра предупредит, что баланс заметно меняется."
+      en: "You can turn Accessible Combat on and off at any time. The game warns you that balance changes noticeably."
     status: verified
     confidence: medium
     spoiler: 1
@@ -548,8 +548,8 @@ claims:
 
   - id: aim-assist-options
     statement:
-      ru: "Кроме типа захвата цели в настройках есть сила Aim Assist, Shooting Assist для близких целей и Drive-By Assist для стрельбы из машины."
-      en: "Besides the lock-on type, settings have Aim Assist strength, Shooting Assist for close targets and Drive-By Assist for shooting from a car."
+      ru: "Помощь в прицеливании настраивается не только типом захвата цели. Есть сила Aim Assist, Shooting Assist для близких целей и Drive-By Assist для стрельбы из машины."
+      en: "The lock-on type isn't the only aiming help in the settings. There is also Aim Assist strength, Shooting Assist for close targets and Drive-By Assist for shooting from a car."
     status: verified
     confidence: medium
     spoiler: 1
@@ -566,8 +566,8 @@ claims:
 
   - id: death-respawn-nearby
     statement:
-      ru: "После смерти герой появляется рядом с местом гибели, а не у больницы."
-      en: "After death you respawn near where you died, not at a hospital."
+      ru: "После смерти вы появитесь рядом с местом гибели, а не у больницы."
+      en: "After you die, you respawn near where it happened, not at a hospital."
     status: verified
     confidence: low
     spoiler: 1
@@ -582,8 +582,8 @@ claims:
 
   - id: death-in-car-impound
     statement:
-      ru: "Смерть в своей зарегистрированной машине отправляет её на штрафстоянку, а сумки с добычей из багажника могут пропасть или оказаться в полицейской машине у стоянки."
-      en: "Dying in your own registered vehicle sends it to the impound, and loot bags in its trunk may be lost or locked in a police car near the lot."
+      ru: "Если умереть в своей зарегистрированной машине, она попадёт на штрафстоянку. Сумки с добычей из багажника могут пропасть или оказаться в полицейской машине у стоянки."
+      en: "If you die in your own registered vehicle, it goes to the impound lot. Loot bags in its trunk may be lost or locked in a police car near the lot."
     status: verified
     confidence: medium
     spoiler: 1
@@ -614,8 +614,8 @@ claims:
 
   - id: boost-circles-of-hell
     statement:
-      ru: "С главы 2 ночью гараж с красным светом на севере Port Gellhorn запускает Circles of Hell. Победа над Сатаной навсегда поднимает максимум здоровья и даёт дробовик Hellspawn Comshot 12, кофту и тату."
-      en: "From Chapter 2, at night, a red-lit garage in north Port Gellhorn starts Circles of Hell. Beating Satan permanently raises max health and gives the Hellspawn Comshot 12 shotgun, a top and tattoos."
+      ru: "С главы 2 ночью зайдите в гараж с красным светом на севере Port Gellhorn: там начинается Circles of Hell. Победа над Сатаной навсегда поднимет максимум здоровья и даст дробовик Hellspawn Comshot 12, кофту и тату."
+      en: "From Chapter 2, go at night to the red-lit garage in north Port Gellhorn: that's where Circles of Hell starts. Beating Satan permanently raises your max health and gives you the Hellspawn Comshot 12 shotgun, a top and tattoos."
     status: verified
     confidence: medium
     spoiler: 1
@@ -649,21 +649,21 @@ claims:
         note: "С полуночи до 4 утра"
     variants:
       - statement:
-          ru: "С 22:00 до 4 утра."
-          en: "From 10 PM to 4 AM."
+          ru: "Circles of Hell доступна с 22:00 до 4 утра."
+          en: "Circles of Hell is available from 10 PM to 4 AM."
         sources:
           - source: vice-stat-boosts
             note: "С 22 до 4"
       - statement:
-          ru: "Гараж открыт с полуночи до 5 утра, если прийти одному."
-          en: "The garage is open from midnight to 5 AM if you come alone."
+          ru: "Гараж Circles of Hell открыт с полуночи до 5 утра, если прийти одному."
+          en: "The Circles of Hell garage is open from midnight to 5 AM if you come alone."
         sources:
           - source: pcgames-satan
             note: "С полуночи до 5 утра"
 
   - id: boost-goes-to-finisher
     statement:
-      ru: "Постоянное усиление получает тот герой, который закончил задание."
+      ru: "Постоянное усиление достаётся тому герою, который закончил задание."
       en: "A permanent boost goes to the character who finished the task."
     status: verified
     confidence: medium
@@ -679,8 +679,8 @@ claims:
 
   - id: boost-alien-rescue
     statement:
-      ru: "Спасение пришельца с главы 2 поздно ночью у мотеля Starlet навсегда поднимает здоровье, выносливость и Focus."
-      en: "The alien rescue, from Chapter 2 late at night near the Starlet Motel, permanently raises health, stamina and Focus."
+      ru: "Спасите пришельца, и здоровье, выносливость и Focus поднимутся навсегда. Ищите его с главы 2 поздно ночью у мотеля Starlet."
+      en: "Rescue the alien to permanently raise health, stamina and Focus. Look for it from Chapter 2, late at night near the Starlet Motel."
     status: verified
     confidence: medium
     spoiler: 1
@@ -699,8 +699,8 @@ claims:
 
   - id: boost-mushroom-course
     statement:
-      ru: "Полоса препятствий из ящика ??? в контейнере на стройке у озера Tallaloko севернее Millport навсегда поднимает выносливость."
-      en: "The obstacle course from a ??? box in a container at the Lake Tallaloko work site north of Millport permanently raises stamina."
+      ru: "Полоса препятствий из ящика ??? навсегда поднимает выносливость. Ящик стоит в контейнере на стройке у озера Tallaloko, севернее Millport."
+      en: "The obstacle course from a ??? box permanently raises stamina. The box is in a container at the Lake Tallaloko work site, north of Millport."
     status: verified
     confidence: medium
     spoiler: 1
@@ -719,8 +719,8 @@ claims:
 
   - id: boost-strawberry
     statement:
-      ru: "Мутировавшая клубника Кайла Маккитрика (плакат у мотеля Starlet, глава 2; выбрать Eat после второго задания) навсегда поднимает выносливость."
-      en: "Kyle McKittrick's mutated strawberry (poster at the Starlet Motel, Chapter 2; choose Eat after his second job) permanently raises stamina."
+      ru: "Мутировавшая клубника Кайла Маккитрика навсегда поднимает выносливость. Начните с плаката у мотеля Starlet в главе 2, а после второго задания выберите Eat."
+      en: "Kyle McKittrick's mutated strawberry permanently raises stamina. Start from the poster at the Starlet Motel in Chapter 2, and choose Eat after his second job."
     status: verified
     confidence: medium
     spoiler: 1
@@ -737,8 +737,8 @@ claims:
 
   - id: boost-brainwashing
     statement:
-      ru: "Комната промывки мозгов на тайной базе IAA после цепочки с бункером президента Руссо навсегда поднимает Focus и даёт пистолет Brainwasher 1922."
-      en: "The brainwashing room at the IAA black site after the President Russo bunker chain permanently raises Focus and gives the Brainwasher 1922 pistol."
+      ru: "Комната промывки мозгов на тайной базе IAA навсегда поднимает Focus и даёт пистолет Brainwasher 1922. Она доступна после цепочки с бункером президента Руссо."
+      en: "The brainwashing room at the IAA black site permanently raises Focus and gives you the Brainwasher 1922 pistol. It comes after the President Russo bunker chain."
     status: verified
     confidence: medium
     spoiler: 1
@@ -757,8 +757,8 @@ claims:
 
   - id: boost-experimental-drug
     statement:
-      ru: "Экспериментальный препарат в лаборатории Mill Station Radar Base в Grassrivers навсегда поднимает максимум здоровья."
-      en: "The Experimental Drug in the Mill Station Radar Base lab in the Grassrivers permanently raises max health."
+      ru: "Экспериментальный препарат навсегда поднимает максимум здоровья. Ищите его в лаборатории Mill Station Radar Base в Grassrivers."
+      en: "The Experimental Drug permanently raises your max health. Look for it in the Mill Station Radar Base lab in the Grassrivers."
     status: verified
     confidence: medium
     spoiler: 1
@@ -786,14 +786,14 @@ claims:
         note: "$250"
     variants:
       - statement:
-          ru: "Ставка $500."
-          en: "The stake is $500."
+          ru: "Ставка в пари на стрельбу по игуанам $500."
+          en: "The stake in the iguana shooting wager is $500."
         sources:
           - source: insider-stat-boosts
             note: "$500"
       - statement:
-          ru: "Ставка $100, при победе возвращается $200."
-          en: "The wager is $100, and a win pays back $200."
+          ru: "Ставка в пари на стрельбу по игуанам $100, при победе вы получите обратно $200."
+          en: "The iguana shooting wager is $100, and a win pays back $200."
         sources:
           - source: gamesgg-iguana
             note: "Ставка $100, выигрыш $200"

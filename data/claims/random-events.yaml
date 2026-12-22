@@ -10,8 +10,8 @@ order: 30
 claims:
   - id: re-no-map-icon
     statement:
-      ru: "У случайных событий нет значка на карте и экрана задания: их находят по звуку (крики, сирены, выстрелы) или видят на дороге, а Focus показывает, откуда звук."
-      en: "Random events have no map icon or mission prompt: you find them by sound (shouting, sirens, gunfire) or by sight, and Focus points to the source."
+      ru: "У случайных событий нет ни значка на карте, ни экрана задания. Ищите их на слух, по крикам, сиренам и выстрелам, или высматривайте на дороге. Focus покажет, откуда звук."
+      en: "Random events have no map icon and no mission prompt. Listen for shouting, sirens and gunfire, or spot them by sight. Focus shows you where a sound comes from."
     status: verified
     confidence: medium
     spoiler: 1
@@ -44,8 +44,8 @@ claims:
 
   - id: re-repeat-rules
     statement:
-      ru: "По словам Rockstar, событие, пройденное до конца, больше не появляется."
-      en: "Per Rockstar, an event you complete never spawns again."
+      ru: "По словам Rockstar, случайное событие, которое вы прошли до конца, больше не появится."
+      en: "According to Rockstar, a random event you complete never appears again."
     status: verified
     confidence: medium
     spoiler: 1
@@ -76,8 +76,8 @@ claims:
 
   - id: re-plane-crash-yacht
     statement:
-      ru: "В болотах лежит разбившийся самолёт с кокаином и запиской пилота; записка ведёт к яхте Undaunted, где тоже есть кокаин, и метки на карте нет ни у того, ни у другого."
-      en: "A crashed plane in the swamps holds cocaine and a pilot's note that leads to the yacht Undaunted with more cocaine, with no map marker for either."
+      ru: "В болотах лежит разбившийся самолёт, в нём кокаин и записка пилота. Записка ведёт к яхте Undaunted, где тоже есть кокаин. На карте не отмечены ни самолёт, ни яхта."
+      en: "There is a crashed plane in the swamps with cocaine and a pilot's note inside. The note leads to the yacht Undaunted, which has more cocaine. Neither the plane nor the yacht is marked on the map."
     status: verified
     confidence: medium
     spoiler: 1
@@ -112,8 +112,8 @@ claims:
 
   - id: re-kinds
     statement:
-      ru: "Встречи бывают разными: просьбы о помощи, преступления на улице, ловушки, животные, мистика, и во многих можно выбрать, помочь человеку или помешать."
-      en: "Encounters range from people asking for help and street crimes to traps, animals and the paranormal, and many let you choose to help or hinder."
+      ru: "Случайные встречи бывают разными: просьбы о помощи, преступления на улице, ловушки, животные, мистика. Во многих вы решаете, помочь человеку или помешать."
+      en: "Random encounters vary: people asking for help, street crimes, traps, animals, the paranormal. In many of them you choose whether to help or hinder."
     status: verified
     confidence: medium
     spoiler: 1
@@ -130,8 +130,8 @@ claims:
 
   - id: re-time-of-day
     statement:
-      ru: "Многие события привязаны ко времени суток: часть идёт только ночью или в узкое окно, например с 2 до 4 часов."
-      en: "Many events depend on the time of day: some run only at night or in a narrow window such as 2 to 4 AM."
+      ru: "Многие случайные события зависят от времени суток: часть идёт только ночью или в узкое окно, например с 2 до 4 часов ночи."
+      en: "Many random events depend on the time of day: some run only at night or in a narrow window, such as 2 to 4 AM."
     status: verified
     confidence: medium
     spoiler: 1
@@ -148,8 +148,8 @@ claims:
 
   - id: re-chapter-gated
     statement:
-      ru: "Часть событий появляется только с определённой главы или после сюжетной миссии, чаще всего с главы 2 или 3."
-      en: "Some events appear only from a given chapter or after a story mission, most often Chapter 2 or 3."
+      ru: "Часть случайных событий появляется только с определённой главы или после сюжетной миссии, чаще всего с главы 2 или 3."
+      en: "Some random events appear only from a certain chapter or after a story mission, most often from Chapter 2 or 3."
     status: verified
     confidence: medium
     spoiler: 1
@@ -184,8 +184,8 @@ claims:
 
   - id: re-criminal-passenger
     statement:
-      ru: "В Vice City к Джейсону в машину может сесть вооружённый незнакомец: он велит проехать на красный и везёт к банде, а если разобраться с бандой на месте, откроется склад с деньгами."
-      en: "In Vice City an armed stranger may get into Jason's car, make him run a red light and lead him to a gang; clear the gang on arrival to open a warehouse with cash."
+      ru: "В Vice City к Джейсону в машину может сесть вооружённый незнакомец. Он велит проехать на красный и приведёт вас к банде. Разберитесь с ней на месте, и откроется склад с деньгами."
+      en: "In Vice City an armed stranger may get into Jason's car. He makes you run a red light and leads you to a gang. Deal with the gang on the spot, and a warehouse with cash opens."
     status: verified
     confidence: medium
     spoiler: 1
@@ -200,8 +200,8 @@ claims:
 
   - id: re-burned-man
     statement:
-      ru: "В Vice City грузовик Sahara таранит машину на перекрёстке; если вытащить водителя, он просит стать лжесвидетелем, а деньги приходят через BuckMe спустя несколько игровых дней."
-      en: "In Vice City a Sahara truck rams a car at an intersection; pull the driver out and he asks you to be a false witness, with the money arriving via BuckMe days later."
+      ru: "В Vice City грузовик Sahara таранит машину на перекрёстке. Вытащите водителя, и он попросит вас стать лжесвидетелем. Деньги придут через BuckMe спустя несколько игровых дней."
+      en: "In Vice City a Sahara truck rams a car at an intersection. Pull the driver out, and he asks you to be a false witness. The money arrives via BuckMe a few in-game days later."
     status: verified
     confidence: medium
     spoiler: 1
@@ -218,8 +218,8 @@ claims:
 
   - id: re-burned-man-payout
     statement:
-      ru: "Взятка даёт около $10 000-12000, а с шантажом выходит $18 750."
-      en: "The bribe pays about $10,000-12,000, and blackmail brings it to $18,750."
+      ru: "После аварии с грузовиком Sahara взятка приносит около $10 000-12 000, а с шантажом выходит $18 750."
+      en: "After the Sahara truck crash the bribe pays about $10,000-12,000, and with blackmail you get $18,750."
     status: disputed
     confidence: low
     spoiler: 1
@@ -233,16 +233,16 @@ claims:
         note: "$12000 и $18750"
     variants:
       - statement:
-          ru: "С повторной выплатой выходит до $37 500."
-          en: "With a second payment it reaches up to $37,500."
+          ru: "С повторной выплатой за аварию с грузовиком Sahara выходит до $37 500."
+          en: "With a second payment, the Sahara truck crash brings you up to $37,500."
         sources:
           - source: gtarocks-random-events
             note: "До $37500"
 
   - id: re-sahara-courier
     statement:
-      ru: "С главы 3 курьер Sahara у разбитого грузовика может попросить развезти три посылки: за это $438 через BuckMe, прибавка Focus и плюс к профилю."
-      en: "From Chapter 3 a Sahara courier by a wrecked truck may ask you to deliver three packages, for $438 via BuckMe, a Focus boost and a positive profile mark."
+      ru: "С главы 3 курьер Sahara у разбитого грузовика может попросить вас развезти три посылки. За это дают $438 через BuckMe, прибавку Focus и плюс к профилю."
+      en: "From Chapter 3 a Sahara courier by a wrecked truck may ask you to deliver three packages. You get $438 via BuckMe, a Focus boost and a plus for your profile."
     status: disputed
     confidence: low
     spoiler: 1
@@ -264,8 +264,8 @@ claims:
 
   - id: re-dumpster-lawyer
     statement:
-      ru: "В переулках Vice City из мусорных баков вылезает адвокат, часто во время погони, просит таблетки Zombix и в обмен даёт совет; встречается не один раз."
-      en: "In Vice City alleys a lawyer pops out of dumpsters, often during a police chase, asks for Zombix pills and gives advice in return; you meet him more than once."
+      ru: "В переулках Vice City из мусорных баков вылезает адвокат, часто прямо во время погони. Он просит таблетки Zombix и в обмен даёт совет. Вы встретите его не один раз."
+      en: "In Vice City alleys a lawyer pops out of dumpsters, often in the middle of a police chase. He asks for Zombix pills and gives you advice in return. You'll meet him more than once."
     status: verified
     confidence: medium
     spoiler: 1
@@ -282,8 +282,8 @@ claims:
 
   - id: re-dumpster-k17
     statement:
-      ru: "На последней из трёх встреч адвокат за часть наркотиков отдаёт пистолет Dumpster K17 MCD, а сами встречи идут в любом порядке."
-      en: "At the last of three meetings, the lawyer gives you the Dumpster K17 MCD pistol for a share of your narcotics; the meetings can happen in any order."
+      ru: "С адвокатом из мусорного бака три встречи, и идут они в любом порядке. На последней он отдаст пистолет Dumpster K17 MCD за часть ваших наркотиков."
+      en: "There are three meetings with the dumpster lawyer, and they can happen in any order. At the last one he gives you the Dumpster K17 MCD pistol for a share of your narcotics."
     status: verified
     confidence: medium
     spoiler: 1
@@ -316,8 +316,8 @@ claims:
 
   - id: re-profile-help-crime
     statement:
-      ru: "Помощь прохожему идёт в плюс к профилю, даже когда сама помощь преступна, например помочь угнать машину."
-      en: "Helping a stranger counts as positive even when the help is a crime, such as helping steal a car."
+      ru: "Помощь прохожему идёт в плюс к профилю, даже если вы помогаете совершить преступление, например угнать машину."
+      en: "Helping a stranger is good for your profile even when you help with a crime, such as stealing a car."
     status: disputed
     confidence: low
     spoiler: 1
@@ -329,16 +329,16 @@ claims:
         note: "Люсия помогла угнать машину и получила плюс к профилю"
     variants:
       - statement:
-          ru: "Помощь преступникам в случайных событиях сдвигает профиль в сторону Hardened, то есть в минус."
-          en: "Assisting criminals in random events pushes your profile toward Hardened, the negative side."
+          ru: "Если помогать преступникам в случайных событиях, профиль сдвигается в сторону Hardened, то есть в минус."
+          en: "If you help criminals in random events, your profile moves toward Hardened, the negative side."
         sources:
           - source: gtawiki-criminal-profile
             note: "Помощь преступникам в их делах числится среди действий Hardened"
 
   - id: re-hunter-laird
     statement:
-      ru: "На грунтовке в болотах можно найти раненного по ошибке охотника в костюме оленя; если отвезти его в больницу, в награду будет снайперская винтовка Hunter's Laird 350 и прибавка Focus."
-      en: "On a swamp dirt road you may find a hunter in a deer costume shot by mistake; drive him to hospital for the Hunter's Laird 350 sniper rifle and a Focus boost."
+      ru: "На грунтовке в болотах можно найти охотника в костюме оленя, которого ранили по ошибке. Отвезите его в больницу: в награду дадут снайперскую винтовку Hunter's Laird 350 и прибавку Focus."
+      en: "On a dirt road in the swamps you may find a hunter in a deer costume who was shot by mistake. Drive him to hospital, and you get the Hunter's Laird 350 sniper rifle and a Focus boost."
     status: verified
     confidence: low
     spoiler: 1
@@ -355,8 +355,8 @@ claims:
 
   - id: re-manhunt-couch
     statement:
-      ru: "В Vice City женщина просит помочь погрузить диван в пикап, после чего героя усыпляют, и он просыпается на острове Hyde Island, где на него охотятся; так можно попасть обоими героями, а можно сразу приплыть на остров."
-      en: "In Vice City a woman asks for help loading a couch into a pickup, then the hero is knocked out and wakes on Hyde Island for a manhunt; both heroes can trigger it, or simply sail to the island."
+      ru: "В Vice City женщина просит помочь погрузить диван в пикап. После этого вас усыпят, и вы очнётесь на острове Hyde Island, где на вас охотятся. Попасть туда так может любой из героев, а можно и сразу приплыть на остров."
+      en: "In Vice City a woman asks you to help load a couch into a pickup. Then you're knocked out and wake up on Hyde Island, where you are being hunted. Either character can get there this way, or you can simply sail to the island."
     status: verified
     confidence: medium
     spoiler: 1
@@ -373,8 +373,8 @@ claims:
 
   - id: re-manhunt-reward
     statement:
-      ru: "За Manhunt дают всего $30 000 и снайперскую винтовку Island Poacher FF-50, которую надо снять с тела Охотника самому."
-      en: "Manhunt pays $30,000 in total plus the Island Poacher FF-50 sniper rifle, which you must take from the Hunter's body yourself."
+      ru: "За Manhunt дают в сумме $30 000 и снайперскую винтовку Island Poacher FF-50. Винтовку надо самому снять с тела Охотника."
+      en: "Manhunt gives you $30,000 in total and the Island Poacher FF-50 sniper rifle. You have to take the rifle from the Hunter's body yourself."
     status: verified
     confidence: medium
     spoiler: 1
@@ -391,8 +391,8 @@ claims:
 
   - id: re-lucky-dog
     statement:
-      ru: "Если минут пять плавать в открытом море вдали от лодок и островов, героя спасает пёс на гидроцикле, везёт на свой остров и выкапывает тайник примерно на $1 200; от сюжета это не зависит, трофея нет."
-      en: "Swim in open sea for about five minutes away from boats and islands and a dog on a jet ski rescues you, takes you to his island and digs up a stash of about $1,200; story progress does not matter and there is no trophy."
+      ru: "Поплавайте минут пять в открытом море вдали от лодок и островов, и вас спасёт пёс на гидроцикле. Он отвезёт вас на свой остров и выкопает тайник примерно на $1 200. От сюжета это не зависит, трофея за это нет."
+      en: "Swim in the open sea for about five minutes, away from boats and islands, and a dog on a jet ski rescues you. He takes you to his island and digs up a stash of about $1,200. Story progress doesn't matter, and there is no trophy for it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -423,8 +423,8 @@ claims:
 
   - id: re-naked-gene-watch
     statement:
-      ru: "В районе Ocean Beach в Vice City голый мужчина по имени Gene просит отвезти его домой; по дороге за машиной гонятся, а у дома нужно выгородить его перед женой: тогда он отдаёт часы Haute Grandeur, а если сказать правду, часов не будет."
-      en: "Around Ocean Beach in Vice City a naked man named Gene asks for a ride home; you are chased on the way, and at the house you must cover for him to his wife: then he gives you a Haute Grandeur watch, while telling the truth gets nothing."
+      ru: "В районе Ocean Beach в Vice City голый мужчина по имени Gene просит отвезти его домой, и по дороге за вами гонятся. У дома выгородите его перед женой, и он отдаст часы Haute Grandeur. Если сказать правду, часов не будет."
+      en: "Around Ocean Beach in Vice City a naked man named Gene asks for a ride home, and you're chased on the way. At the house, cover for him to his wife, and he gives you a Haute Grandeur watch. If you tell the truth, you don't get the watch."
     status: verified
     confidence: medium
     spoiler: 2
@@ -440,8 +440,8 @@ claims:
 
   - id: re-marbelle-hotel-safe
     statement:
-      ru: "В заброшенном отеле Marbelle на NW 8th Street в южном Crosstown заходят сзади с фонарём и на втором этаже за открытой дверью справа переживают мистическую встречу; наверху записка с кодом 955214, а сейф внизу даёт часы Crowex Ambassador 'Breakfast' и наличные."
-      en: "In the abandoned Marbelle Hotel on NW 8th Street, southern Crosstown, enter from the back with a flashlight and survive a supernatural encounter behind the open door on the right upstairs; a note above gives code 955214, and the safe downstairs holds a Crowex Ambassador 'Breakfast' watch and cash."
+      ru: "В заброшенный отель Marbelle на NW 8th Street в южном Crosstown заходите сзади и с фонарём. На втором этаже за открытой дверью справа надо пережить мистическую встречу. Наверху лежит записка с кодом 955214, а в сейфе внизу часы Crowex Ambassador 'Breakfast' и наличные."
+      en: "Enter the abandoned Marbelle Hotel on NW 8th Street in southern Crosstown from the back, with a flashlight. Upstairs, behind the open door on the right, you have to survive a supernatural encounter. A note above gives the code 955214, and the safe downstairs holds a Crowex Ambassador 'Breakfast' watch and cash."
     status: verified
     confidence: medium
     spoiler: 2
@@ -457,8 +457,8 @@ claims:
 
   - id: re-vr-gamer-house-safe
     statement:
-      ru: "В доме у пристани Key Lento Marina жильцы меняются; если внутри игрок в VR-шлеме, в доме есть сейф с часами B&G Ark Royal Quantum, а при других жильцах нужно уйти и вернуться или загрузить сохранение."
-      en: "In a house by Key Lento Marina the occupants vary; if a VR gamer is inside, the house has a safe with a B&G Ark Royal Quantum watch; otherwise leave and return or reload a save."
+      ru: "В доме у пристани Key Lento Marina жильцы меняются. Если внутри игрок в VR-шлеме, в доме есть сейф с часами B&G Ark Royal Quantum. Если там кто-то другой, уйдите и вернитесь или загрузите сохранение."
+      en: "The people in the house by Key Lento Marina change. If you find a VR gamer inside, the house has a safe with a B&G Ark Royal Quantum watch. If it's someone else, leave and come back or reload a save."
     status: verified
     confidence: medium
     spoiler: 2
@@ -474,8 +474,8 @@ claims:
 
   - id: re-tootsie-cow
     statement:
-      ru: "В случайной встрече на ферме фермер просит поймать сбежавшую корову Tootsie: за погрузку в прицеп он платит $1 000, а если корову отпустить, денег не будет."
-      en: "In a random encounter at a farm the farmer asks you to catch his runaway cow Tootsie: loading her into the trailer pays $1,000, and setting her free pays nothing."
+      ru: "На ферме вам может случайно встретиться фермер, у которого сбежала корова Tootsie. Поймайте её и погрузите в прицеп, и он заплатит $1 000. Если корову отпустить, денег не будет."
+      en: "At a farm you may run into a farmer whose cow Tootsie has run away. Catch her and load her into the trailer, and he pays $1,000. If you set her free, you get nothing."
     status: verified
     confidence: medium
     spoiler: 0
@@ -490,8 +490,8 @@ claims:
 
   - id: re-manhunt-hunter-knife
     statement:
-      ru: "Кроме винтовки, с тела Охотника на Hyde Island снимается его нож, Hunter's Knife."
-      en: "Besides the rifle, the Hunter's Knife can be looted from the Hunter's body on Hyde Island."
+      ru: "С тела Охотника на Hyde Island можно снять не только винтовку, но и его нож, Hunter's Knife."
+      en: "Besides the rifle, you can take the Hunter's Knife from the Hunter's body on Hyde Island."
     status: verified
     confidence: medium
     spoiler: 1
@@ -508,8 +508,8 @@ claims:
 
   - id: re-manhunt-death
     statement:
-      ru: "Если погибнуть на Hyde Island, герой приходит в себя на большой земле, и за новой попыткой надо снова плыть на остров."
-      en: "Die on Hyde Island and you wake up on the mainland, and must sail back to the island to try again."
+      ru: "Если вы погибнете на Hyde Island, то очнётесь на большой земле. Чтобы попробовать ещё раз, придётся снова плыть на остров."
+      en: "If you die on Hyde Island, you wake up on the mainland. To try again, you have to sail back to the island."
     status: verified
     confidence: medium
     spoiler: 1

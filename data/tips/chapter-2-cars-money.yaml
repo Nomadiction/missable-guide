@@ -2,8 +2,8 @@
   topic: chapter-2-cars-money
   priority: 1
   advice:
-    ru: "Первую регистрацию у Мозеса потратьте на машину, которую хотите оставить: она бесплатная, а следующие платные."
-    en: "Spend your first registration with Moses on a car you want to keep: it is free, and the later ones are not."
+    ru: "Первой зарегистрируйте у Мозеса машину, которую хотите оставить: это бесплатно, а за следующие придётся платить."
+    en: "Make your first registration with Moses a car you want to keep: it's free, and you pay for the later ones."
   based_on: [registration-unlocks-ch2, first-registration-free]
 
 - id: tip-ch2-scan-before-stealing
@@ -18,24 +18,24 @@
   topic: chapter-2-cars-money
   priority: 3
   advice:
-    ru: "Daily Driver пройдите пораньше: миссия даёт бесплатный гараж и открывает покупку остальных восьми."
-    en: "Do Daily Driver early: it gives a free garage and opens the other eight for purchase."
+    ru: "Пройдите Daily Driver пораньше: за неё дают бесплатный гараж, и после неё можно покупать остальные восемь."
+    en: "Do Daily Driver early: it gives you a free garage and lets you buy the other eight."
   based_on: [daily-driver-free-garage, garages-for-sale-eight]
 
 - id: tip-ch2-garage-budget
   topic: chapter-2-cars-money
   priority: 4
   advice:
-    ru: "На самый дешёвый гараж закладывайте $5 000: источники расходятся, и это верхняя из двух названных цен."
-    en: "Budget $5,000 for the cheapest garage: sources disagree, and this is the higher of the two prices given."
+    ru: "На самый дешёвый гараж закладывайте $5 000. Дешевле он обойдётся только со скидкой 20% за цель Family Savings в $100 000."
+    en: "Budget $5,000 for the cheapest garage. It costs less only with the 20% discount for the $100,000 Family Savings goal."
   based_on: [garage-prices]
 
 - id: tip-ch2-save-15000
   topic: chapter-2-cars-money
   priority: 5
   advice:
-    ru: "Копите $15 000 с начала главы: без них финал не откроется, а гаражи и регистрация оплачиваются из тех же денег."
-    en: "Save toward $15,000 from the start of the chapter: the finale will not open without it, and garages and registration are paid from the same money."
+    ru: "Копите $15 000 с самого начала главы 2: без них финал не откроется, а за гаражи и регистрацию вы платите из тех же денег."
+    en: "Start saving the $15,000 at the beginning of Chapter 2: the finale won't open without it, and garages and registration come out of the same money."
   based_on: [prepare-for-vice-city-15000, first-registration-free, garages-for-sale-eight]
 
 - id: tip-ch2-save-before-checking-out
@@ -50,14 +50,14 @@
   topic: chapter-2-cars-money
   priority: 7
   advice:
-    ru: "Тратить всё перед переездом не нужно: в отличие от конца главы 1, деньги переходят в главу 3."
-    en: "There is no need to spend everything before the move: unlike the end of Chapter 1, money carries over to Chapter 3."
+    ru: "Перед главой 3 не нужно тратить всё: в отличие от конца главы 1, деньги останутся у вас."
+    en: "You don't need to spend everything before Chapter 3: unlike at the end of Chapter 1, you keep your money."
   based_on: [ch2-money-kept, ch1-money-lost]
 
 - id: tip-ch2-bank-the-15000
   topic: chapter-2-cars-money
   priority: 8
   advice:
-    ru: "Держите $15 000 на счёте BuckMe, а не в кармане."
-    en: "Keep the $15,000 in your BuckMe account, not in your pocket."
+    ru: "Держите $15 000 для финала главы 2 на счёте BuckMe, а не в кармане."
+    en: "Keep the $15,000 for the Chapter 2 finale in your BuckMe account, not in your pocket."
   based_on: [prepare-for-vice-city-banked]

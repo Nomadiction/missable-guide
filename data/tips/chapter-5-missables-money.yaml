@@ -2,8 +2,8 @@
   topic: chapter-5-missables-money
   priority: 1
   advice:
-    ru: "До Sunset решите, сколько оставить на текущем счёте: в начале главы 5 он заморожен, а гонорар Эйба $150 000 идёт с него же."
-    en: "Before Sunset decide how much to keep in checking: it is frozen at the start of Chapter 5, and Abe's $150,000 fee comes out of it."
+    ru: "До Sunset решите, сколько оставить на текущем счёте: в начале главы 5 он заморожен, а гонорар Эйба $150 000 спишут с него же."
+    en: "Before Sunset, decide how much to keep in checking: it's frozen at the start of Chapter 5, and Abe's $150,000 fee comes out of it."
   based_on: [ch5-checking-frozen, ch5-abe-fee-150k]
 
 - id: tip-ch5-help-mattia
@@ -11,5 +11,5 @@
   priority: 2
   advice:
     ru: "В VC Baby довезите Маттиа до больницы быстрее четырёх минут: профиль получит бонус."
-    en: "In VC Baby get Mattia to the hospital in under four minutes: your profile gets a bonus."
+    en: "In VC Baby, get Mattia to the hospital in under four minutes: your profile gets a bonus."
   based_on: [ch5-vc-baby-mattia]

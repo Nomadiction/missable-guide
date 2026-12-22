@@ -2,8 +2,8 @@
   topic: chapter-4-missables-money
   priority: 1
   advice:
-    ru: "Пройдите Bad Driver! для Андреа до начала Power Play: потом она пропадёт навсегда. Пощадите Фелипе, если нужна машина, а не $20 000."
-    en: "Finish Andrea's Bad Driver! before starting Power Play: it is lost after that. Spare Felipe if you want the car rather than $20,000."
+    ru: "Пройдите Bad Driver! для Андреа до начала Power Play: потом она пропадёт навсегда. Пощадите Фелипе, если вам нужна машина, а не $20 000."
+    en: "Finish Andrea's Bad Driver! before you start Power Play: after that it's gone for good. Spare Felipe if you want the car rather than $20,000."
   based_on: [ch4-bad-driver, ch4-felipe-choice]
 
 - id: tip-ch4-grab-lmg6
@@ -18,14 +18,14 @@
   topic: chapter-4-missables-money
   priority: 2
   advice:
-    ru: "Не откладывайте звонок Шайны у Люсии: миссия с песочными часами пропадает, если её игнорировать."
-    en: "Do not put off Shayna's call as Lucia: the hourglass mission vanishes if ignored."
+    ru: "Не откладывайте звонок Шайны, когда играете за Люсию: миссия с песочными часами пропадёт, если её игнорировать."
+    en: "Don't put off Shayna's call when you play as Lucia: the hourglass mission vanishes if you ignore it."
   based_on: [ch4-free-call]
 
 - id: tip-ch4-spare-omar
   topic: chapter-4-missables-money
   priority: 3
   advice:
-    ru: "Омара в VCIA Takedown выгоднее пощадить: деньги те же, а профиль Джейсона получает бонус."
-    en: "Sparing Omar in VCIA Takedown pays off: same money, and Jason's profile gets a bonus."
+    ru: "Омара в VCIA Takedown выгоднее пощадить: деньги те же, а профиль Джейсона получит бонус."
+    en: "Sparing Omar in VCIA Takedown pays off: the money is the same, and Jason's profile gets a bonus."
   based_on: [ch4-vcia-payout, ch4-omar-choice]

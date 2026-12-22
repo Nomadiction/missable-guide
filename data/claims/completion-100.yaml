@@ -70,8 +70,8 @@ sections:
 claims:
   - id: completion-after-finale
     statement:
-      ru: "Чеклист 100% виден только после финала (Progress > Stats > 100% Completion), а прогресс до финала засчитывается задним числом."
-      en: "The 100% checklist shows only after the finale (Progress > Stats > 100% Completion), and earlier progress counts retroactively."
+      ru: "Чеклист 100% появится только после финала: Progress > Stats > 100% Completion. Всё, что вы сделали раньше, засчитается задним числом."
+      en: "The 100% checklist appears only after the finale, under Progress > Stats > 100% Completion. Everything you did earlier counts retroactively."
     status: verified
     confidence: medium
     spoiler: 1
@@ -106,8 +106,8 @@ claims:
 
   - id: completion-story-tasks
     statement:
-      ru: "Story & Tasks: сюжет, 100 необязательных заданий, 39 операций банд, 22 ограбления банков, 7 Payday Loan, 34 smash 'n' grab, 50 stick-up, сбыт $100 000 наркотиков, $100 000 украшений, $250 000 меченых купюр, $200 000 машин и 8 хранилищ."
-      en: "Story & Tasks: the story, 100 optional tasks, 39 gang operations, 22 bank jobs, 7 Payday Loan jobs, 34 smash 'n' grabs, 50 stick-ups, fencing $100,000 of narcotics, $100,000 of jewelry, $250,000 of marked bills and $200,000 of vehicles, and 8 vaults."
+      ru: "Для группы Story & Tasks в чеклисте 100% нужны сюжет, 100 необязательных заданий, 39 операций банд, 22 ограбления банков, 7 Payday Loan, 34 smash 'n' grab, 50 stick-up и 8 хранилищ. Ещё надо сбыть наркотики на $100 000, украшения на $100 000, меченые купюры на $250 000 и машины на $200 000."
+      en: "The Story & Tasks group of the 100% checklist needs the story, 100 optional tasks, 39 gang operations, 22 bank jobs, 7 Payday Loan jobs, 34 smash 'n' grabs, 50 stick-ups and 8 vaults. You also have to fence $100,000 of narcotics, $100,000 of jewelry, $250,000 of marked bills and $200,000 of vehicles."
     status: verified
     confidence: medium
     spoiler: 1
@@ -126,8 +126,8 @@ claims:
 
   - id: completion-exploration
     statement:
-      ru: "Exploration & Activities: 5 наборов Кентона, 15 наборов карт, 100 точек WAiNK, 33 подводные находки, 30 журналов и книг, 15 медитаций, 100 фламинго, 2 плейлиста, 70 стилей, 30 гонок, 10 золотых гоночных испытаний, 42 золота в тире, 4 видеоигры, 5 соперников в бильярде, 2 мини-гольфа, 90 бросков в кольцо, 42 гонки дронов, 300 трюков, 70 испытаний и 15 колод мишеней Брета."
-      en: "Exploration & Activities: 5 Kenton sets, 15 card sets, 100 WAiNK spots, 33 underwater discoveries, 30 magazines and books, 15 meditations, 100 flamingos, 2 playlists, 70 styles, 30 races, 10 race challenge golds, 42 shooting range golds, 4 video games, 5 pool opponents, 2 mini golf, 90 hoops, 42 drone time trials, 300 stunts, 70 challenges and 15 of Bret's target decks."
+      ru: "Для группы Exploration & Activities в чеклисте 100% нужно вот что. Находки и коллекции: 5 наборов Кентона, 15 наборов карт, 100 точек WAiNK, 33 подводные находки, 30 журналов и книг, 15 медитаций, 100 фламинго, 2 плейлиста и 70 стилей. Активности: 30 гонок, 10 золотых гоночных испытаний, 42 золота в тире, 4 видеоигры, 5 соперников в бильярде, 2 мини-гольфа, 90 бросков в кольцо, 42 гонки дронов, 300 трюков, 70 испытаний и 15 колод мишеней Брета."
+      en: "Here is what the Exploration & Activities group of the 100% checklist needs. Finds and collections: 5 Kenton sets, 15 card sets, 100 WAiNK spots, 33 underwater discoveries, 30 magazines and books, 15 meditations, 100 flamingos, 2 playlists and 70 styles. Activities: 30 races, 10 race challenge golds, 42 shooting range golds, 4 video games, 5 pool opponents, 2 mini golf, 90 hoops, 42 drone time trials, 300 stunts, 70 challenges and 15 of Bret's target decks."
     status: verified
     confidence: medium
     spoiler: 1
@@ -142,8 +142,8 @@ claims:
 
   - id: completion-discovery
     statement:
-      ru: "Discovery: 200 моделей машин, 50 видов обычного оружия и 100 видов животных."
-      en: "Discovery: 200 vehicle models, 50 standard weapons and 100 animals."
+      ru: "Для группы Discovery в чеклисте 100% нужны 200 моделей машин, 50 видов обычного оружия и 100 видов животных."
+      en: "The Discovery group of the 100% checklist needs 200 vehicle models, 50 standard weapons and 100 animals."
     status: verified
     confidence: medium
     spoiler: 1
@@ -182,8 +182,8 @@ claims:
 
   - id: completion-nothing-missable
     statement:
-      ru: "Для 100% ничего не пропускается навсегда, так как большинство строк требует только часть."
-      en: "Nothing is permanently missable for 100%, as most rows need only part of the total."
+      ru: "Навсегда лишиться 100% нельзя: в большинстве строк нужна только часть от общего числа."
+      en: "You can't lock yourself out of 100%: most rows need only part of the total."
     status: verified
     confidence: medium
     spoiler: 1
@@ -204,8 +204,8 @@ claims:
 
   - id: completion-trophy
     statement:
-      ru: "За 100% дают трофей A Long Road (золото)."
-      en: "100% earns the A Long Road trophy (gold)."
+      ru: "За 100% дают золотой трофей A Long Road."
+      en: "You get the gold trophy A Long Road for 100%."
     status: verified
     confidence: medium
     spoiler: 1
@@ -224,8 +224,8 @@ claims:
 
   - id: completion-no-ingame-reward
     statement:
-      ru: "Внутриигровой награды за 100% источники не называют, описан только трофей."
-      en: "Sources name no in-game reward for 100%, only the trophy."
+      ru: "О награде в самой игре за 100% источники не пишут, известен только трофей."
+      en: "Sources mention no in-game reward for 100%, only the trophy."
     status: verified
     confidence: low
     spoiler: 1
@@ -240,8 +240,8 @@ claims:
 
   - id: completion-story-mission-count
     statement:
-      ru: "Сюжетных миссий 93: по главам 22, 13, 26, 25 и 7. В главе 2 источники насчитывают от 11 до 13, отсюда встречается и 91."
-      en: "There are 93 story missions: 22, 13, 26, 25 and 7 by chapter. Sources count 11 to 13 for Chapter 2, which is where 91 comes from."
+      ru: "В сюжете 93 миссии: 22 в главе 1, 13 в главе 2, 26 в главе 3, 25 в главе 4 и 7 в главе 5. В главе 2 источники насчитывают от 11 до 13, поэтому встречается и число 91."
+      en: "The story has 93 missions: 22 in Chapter 1, 13 in Chapter 2, 26 in Chapter 3, 25 in Chapter 4 and 7 in Chapter 5. Sources count 11 to 13 for Chapter 2, which is why you may also see 91."
     status: verified
     confidence: low
     spoiler: 1
@@ -260,8 +260,8 @@ claims:
 
   - id: completion-hours
     statement:
-      ru: "100% занимает 100 до 120 часов вместе с сюжетом."
-      en: "100% takes 100 to 120 hours including the story."
+      ru: "На 100% уходит от 100 до 120 часов вместе с сюжетом."
+      en: "100% takes 100 to 120 hours, story included."
     status: disputed
     confidence: low
     spoiler: 1
@@ -273,20 +273,20 @@ claims:
         note: "Без основания"
     variants:
       - statement:
-          ru: "Больше 150 часов."
-          en: "Over 150 hours."
+          ru: "На 100% уходит больше 150 часов."
+          en: "100% takes over 150 hours."
         sources:
           - source: gamesradar-how-long
             note: "Оценка автора"
       - statement:
-          ru: "180 до 200 часов."
-          en: "180 to 200 hours."
+          ru: "На 100% уходит от 180 до 200 часов."
+          en: "100% takes 180 to 200 hours."
         sources:
           - source: thegamer-how-long
             note: "Экстраполяция: 80 часов и 62% к титрам"
       - statement:
-          ru: "Около 200 часов до платины."
-          en: "About 200 hours to platinum."
+          ru: "На платину уходит около 200 часов."
+          en: "The platinum takes about 200 hours."
         sources:
           - source: keengamer-trophy-guide
             note: "60 до 80 часов сюжет и около 100 на 100%"
@@ -297,8 +297,8 @@ claims:
 
   - id: collect-cards
     statement:
-      ru: "Карт 480 в 18 наборах, для 100% нужно 15 наборов."
-      en: "There are 480 cards in 18 sets, and 100% needs 15 sets."
+      ru: "Всего в игре 480 карт в 18 наборах. Для 100% хватит 15 наборов."
+      en: "There are 480 cards in 18 sets. You need 15 sets for 100%."
     status: verified
     confidence: medium
     spoiler: 1
@@ -315,8 +315,8 @@ claims:
 
   - id: collect-cards-pawn
     statement:
-      ru: "Карты продаются в ломбарде примерно от $20 до $1 000 и больше, а проданная карта остаётся в коллекции."
-      en: "Cards sell at the pawn shop for roughly $20 to $1,000 and more, and a sold card stays in the collection."
+      ru: "Карты можно продавать в ломбарде: дают примерно от $20 до $1 000 и больше. Проданная карта всё равно остаётся в коллекции."
+      en: "You can sell cards at the pawn shop for roughly $20 to $1,000 and more. A sold card still stays in your collection."
     status: verified
     confidence: medium
     spoiler: 1
@@ -331,8 +331,8 @@ claims:
 
   - id: collect-cards-missable
     statement:
-      ru: "После главы 2 часть карт набора Delight Dancers становится недоступной, на 100% это не влияет."
-      en: "After Chapter 2 some Delight Dancers cards become unavailable, which does not affect 100%."
+      ru: "После главы 2 часть карт набора Delights Dancers уже не достать, но на 100% это не влияет."
+      en: "After Chapter 2 you can no longer get some of the Delights Dancers cards, but that doesn't affect 100%."
     status: verified
     confidence: medium
     spoiler: 1
@@ -347,8 +347,8 @@ claims:
 
   - id: collect-cards-trophy
     statement:
-      ru: "Трофей Don't Touch My Deck (серебро) дают за 3 полных набора карт."
-      en: "Don't Touch My Deck (silver) is for 3 complete card sets."
+      ru: "Соберите 3 полных набора карт, и получите трофей Don't Touch My Deck (серебро)."
+      en: "Complete 3 card sets to get the Don't Touch My Deck trophy (silver)."
     status: verified
     confidence: low
     spoiler: 1
@@ -375,8 +375,8 @@ claims:
 
   - id: collect-kenton
     statement:
-      ru: "Наборов сокровищ Кентона 7, для 100% нужно 5."
-      en: "There are 7 Kenton treasure sets, and 100% needs 5."
+      ru: "Всего 7 наборов сокровищ Кентона, для 100% хватит 5."
+      en: "There are 7 Kenton treasure sets, and you need 5 of them for 100%."
     status: verified
     confidence: medium
     spoiler: 1
@@ -393,8 +393,8 @@ claims:
 
   - id: collect-underwater
     statement:
-      ru: "Подводных находок 33, для 100% нужны все."
-      en: "There are 33 underwater discoveries, and 100% needs all of them."
+      ru: "Всего 33 подводные находки, и для 100% нужны все."
+      en: "There are 33 underwater discoveries, and you need all of them for 100%."
     status: verified
     confidence: medium
     spoiler: 1
@@ -411,8 +411,8 @@ claims:
 
   - id: collect-flamingos
     statement:
-      ru: "Фламинго с кокаином 125, для 100% нужно 100."
-      en: "There are 125 cocaine flamingos, and 100% needs 100."
+      ru: "Всего 125 фламинго с кокаином, для 100% хватит 100."
+      en: "There are 125 cocaine flamingos, and you need 100 of them for 100%."
     status: verified
     confidence: medium
     spoiler: 1
@@ -429,8 +429,8 @@ claims:
 
   - id: collect-wainK
     statement:
-      ru: "Для 100% и трофея You WAiNKer! (серебро) нужно отметить в WAiNK 100 точек."
-      en: "100% and the You WAiNKer! trophy (silver) need 100 WAiNK spots."
+      ru: "Отметьте в WAiNK 100 точек: столько нужно и для 100%, и для трофея You WAiNKer! (серебро)."
+      en: "Log 100 spots in WAiNK: that's what you need both for 100% and for the You WAiNKer! trophy (silver)."
     status: verified
     confidence: medium
     spoiler: 1
@@ -473,8 +473,8 @@ claims:
 
   - id: collect-meditations
     statement:
-      ru: "Медитаций 18, для 100% нужно 15, трофей Positive Mental Attitude (бронза) дают за все 18."
-      en: "There are 18 meditations, 100% needs 15, and Positive Mental Attitude (bronze) is for all 18."
+      ru: "Всего 18 медитаций, для 100% хватит 15. Трофей Positive Mental Attitude (бронза) дают за все 18."
+      en: "There are 18 meditations, and you need 15 for 100%. The Positive Mental Attitude trophy (bronze) takes all 18."
     status: verified
     confidence: low
     spoiler: 1
@@ -503,8 +503,8 @@ claims:
 
   - id: collect-styles
     statement:
-      ru: "Стилей 79, для 100% нужно 70."
-      en: "There are 79 styles, and 100% needs 70."
+      ru: "Всего 79 стилей, для 100% хватит 70."
+      en: "There are 79 styles, and you need 70 of them for 100%."
     status: verified
     confidence: medium
     spoiler: 1
@@ -537,8 +537,8 @@ claims:
 
   - id: strangers-after-finale
     statement:
-      ru: "Большинство цепочек Strangers & Freaks доступны и после финала."
-      en: "Most Strangers & Freaks chains stay available after the finale."
+      ru: "Большинство цепочек Strangers & Freaks можно пройти и после финала."
+      en: "You can still play most Strangers & Freaks chains after the finale."
     status: verified
     confidence: medium
     spoiler: 1
@@ -555,8 +555,8 @@ claims:
 
   - id: strangers-trophy
     statement:
-      ru: "Трофей Strangers & Freaks (серебро) дают за 8 цепочек, цепочки Билли и Энди в счёт не идут."
-      en: "The Strangers & Freaks trophy (silver) is for 8 chains, and Billy's and Andy's chains do not count."
+      ru: "Трофей Strangers & Freaks (серебро) дают за 8 цепочек. Цепочки Билли и Энди в счёт не идут."
+      en: "The Strangers & Freaks trophy (silver) takes 8 chains. Billy's and Andy's chains don't count."
     status: verified
     confidence: medium
     spoiler: 1
@@ -577,8 +577,8 @@ claims:
 
   - id: strangers-trophy-moses
     statement:
-      ru: "Цепочки Мозеса, Ясмани и Эдди Акосты в трофей Strangers & Freaks не идут."
-      en: "Moses', Yasmani's and Eddie Acosta's chains do not count toward Strangers & Freaks."
+      ru: "Цепочки Мозеса, Ясмани и Эдди Акосты не идут в счёт трофея Strangers & Freaks."
+      en: "Moses', Yasmani's and Eddie Acosta's chains don't count toward the Strangers & Freaks trophy."
     status: disputed
     confidence: low
     spoiler: 1
@@ -596,16 +596,16 @@ claims:
         note: "Мозес, Ясмани и Эдди не в счёт, правка 2026-12-13"
     variants:
       - statement:
-          ru: "Эти цепочки идут в трофей."
-          en: "These chains count toward the trophy."
+          ru: "Цепочки Мозеса, Ясмани и Эдди Акосты идут в счёт трофея."
+          en: "Moses', Yasmani's and Eddie Acosta's chains count toward the trophy."
         sources:
           - source: fextralife-strangers
             note: "Идут"
 
   - id: missable-shirley
     statement:
-      ru: "Поручения Ширли в главе 1 (Get Shirley's Rum, Steal the Scooter) пропускаются навсегда."
-      en: "Shirley's errands in Chapter 1 (Get Shirley's Rum, Steal the Scooter) are permanently missable."
+      ru: "Поручения Ширли в главе 1, Get Shirley's Rum и Steal the Scooter, можно упустить навсегда."
+      en: "Shirley's errands in Chapter 1, Get Shirley's Rum and Steal the Scooter, can be missed for good."
     status: verified
     confidence: medium
     spoiler: 1
@@ -622,8 +622,8 @@ claims:
 
   - id: missable-yago-race
     statement:
-      ru: "Гонка с Яго ограничена по времени и пропускается навсегда."
-      en: "The race with Yago is time-limited and permanently missable."
+      ru: "Гонка с Яго ограничена по времени, и её можно упустить навсегда."
+      en: "The race with Yago is time-limited, and you can miss it for good."
     status: verified
     confidence: medium
     spoiler: 1
@@ -638,8 +638,8 @@ claims:
 
   - id: missable-shayna-call
     statement:
-      ru: "Звонок Шейны в главе 4 после Lawyer Up пропускается навсегда."
-      en: "Shayna's call in Chapter 4 after Lawyer Up is permanently missable."
+      ru: "Звонок Шейны в главе 4, после Lawyer Up, можно упустить навсегда."
+      en: "Shayna's call in Chapter 4, after Lawyer Up, can be missed for good."
     status: verified
     confidence: medium
     spoiler: 2
@@ -655,8 +655,8 @@ claims:
 
   - id: trophies-total
     statement:
-      ru: "Трофеев 55, все в одиночной игре."
-      en: "There are 55 trophies, all offline."
+      ru: "В игре 55 трофеев, и все они из одиночной игры."
+      en: "The game has 55 trophies, and all of them are offline."
     status: verified
     confidence: medium
     spoiler: 1
@@ -675,8 +675,8 @@ claims:
 
   - id: trophies-activities
     statement:
-      ru: "Трофеи за активности: Cunning Stunts за 250 трюков, The Shootist за золото во всех 42 заданиях тира, Top Fun за гонку дронов во всех 14 точках, Whip It Good за 100 машин, Little Boxes за все 8 гаражей, On the Spot за 10 машин через Scooter Bros."
-      en: "Activity trophies: Cunning Stunts for 250 stunts, The Shootist for gold in all 42 range challenges, Top Fun for drone races at all 14 spots, Whip It Good for 100 cars, Little Boxes for all 8 garages, On the Spot for 10 cars through Scooter Bros."
+      ru: "Трофеи за активности: Cunning Stunts за 250 трюков, The Shootist за все 42 золотые медали в тирах, Top Fun за гонку дронов во всех 14 точках, Whip It Good за 100 машин, Little Boxes за все 8 гаражей, On the Spot за 10 машин через Scooter Bros."
+      en: "Activity trophies: Cunning Stunts for 250 stunts, The Shootist for all 42 gold medals at the ranges, Top Fun for drone races at all 14 spots, Whip It Good for 100 cars, Little Boxes for all 8 garages, On the Spot for 10 cars through Scooter Bros."
     status: verified
     confidence: medium
     spoiler: 1
@@ -709,8 +709,8 @@ claims:
 
   - id: completion-patch-fixes
     statement:
-      ru: "По заметкам Rockstar, запись от 30 ноября чинит счётчики меню Progress, регистрацию трюковых прыжков, мишени тира, прицеливание в бильярде и мини-гольфе, игры JoySystem, застревание необязательных миссий и кислород в акваланге."
-      en: "According to Rockstar's notes, the 30 November entry fixes Progress menu counters, stunt jump registration, shooting range targets, aiming in pool and mini golf, JoySystem games, stuck optional missions and scuba oxygen."
+      ru: "По заметкам Rockstar, в записи от 30 ноября исправлены счётчики меню Progress, регистрация трюковых прыжков, мишени тира, прицеливание в бильярде и мини-гольфе, игры JoySystem, застревание необязательных миссий и кислород в акваланге."
+      en: "According to Rockstar's notes, the 30 November entry fixes the Progress menu counters, stunt jump registration, shooting range targets, aiming in pool and mini golf, JoySystem games, stuck optional missions and scuba oxygen."
     status: verified
     confidence: high
     spoiler: 1

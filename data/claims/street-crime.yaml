@@ -10,8 +10,8 @@ order: 30
 claims:
   - id: crime-ch1-smash-only
     statement:
-      ru: "В главе 1 запертую припаркованную машину можно открыть только разбив стекло: Slim Jim появляется в главе 2, а Key Cloner в главе 3."
-      en: "In Chapter 1 the only way into a locked parked car is to smash the window: the Slim Jim comes in Chapter 2 and the Key Cloner in Chapter 3."
+      ru: "В главе 1 запертую припаркованную машину можно открыть только одним способом: разбить стекло. Slim Jim появится в главе 2, а Key Cloner в главе 3."
+      en: "In Chapter 1 the only way into a locked parked car is to smash the window. You get the Slim Jim in Chapter 2 and the Key Cloner in Chapter 3."
     status: verified
     confidence: medium
     spoiler: 0
@@ -26,8 +26,8 @@ claims:
 
   - id: crime-door-triangle
     statement:
-      ru: "Угон начинается у водительской двери с треугольника: игра предлагает те действия, которые подходят этой машине, например Slim Jim или Clone Key."
-      en: "Stealing a car starts at the driver's door with Triangle: the game offers the actions that suit that car, such as Slim Jim or Clone Key."
+      ru: "Чтобы угнать машину, нажмите треугольник у водительской двери. Игра предложит то, что подходит этой машине, например Slim Jim или Clone Key."
+      en: "To steal a car, press Triangle at the driver's door. The game offers what suits that car, such as Slim Jim or Clone Key."
     status: verified
     confidence: medium
     spoiler: 0
@@ -44,8 +44,8 @@ claims:
 
   - id: crime-smash-button
     statement:
-      ru: "Разбить стекло можно из того же меню у двери: треугольник открывает выбор между Smash Window и Slim Jim."
-      en: "Smashing the window is in the same door menu: Triangle brings up the choice between Smash Window and Slim Jim."
+      ru: "Чтобы разбить стекло машины, нажмите у двери треугольник: появится выбор между Smash Window и Slim Jim."
+      en: "To smash a car window, press Triangle at the door: you get a choice between Smash Window and Slim Jim."
     status: disputed
     confidence: low
     spoiler: 0
@@ -59,16 +59,16 @@ claims:
         note: "Два варианта у двери"
     variants:
       - statement:
-          ru: "Стекло разбивается отдельной кнопкой, квадратом."
-          en: "The window is smashed with a separate button, Square."
+          ru: "Стекло машины разбивают отдельной кнопкой, квадратом."
+          en: "You smash a car window with a separate button, Square."
         sources:
           - source: keengamer-steal-any-car
             note: "Квадрат разбивает стекло"
 
   - id: crime-smash-alarm
     statement:
-      ru: "Разбить стекло быстрее всего, но шумно: если в машине есть сигнализация, она срабатывает, и на звук обращают внимание прохожие, а за ними и полиция."
-      en: "Smashing the window is fastest but loud: if the car has an alarm it goes off, and the noise draws passers-by and then the police."
+      ru: "Разбить стекло машины быстрее всего, но это шумно. Если есть сигнализация, она сработает, и на звук обратят внимание прохожие, а за ними и полиция."
+      en: "Smashing a car window is the fastest way in, but it's loud. If there's an alarm, it goes off, and the noise draws passers-by and then the police."
     status: verified
     confidence: medium
     spoiler: 0
@@ -85,8 +85,8 @@ claims:
 
   - id: crime-slim-jim-quiet
     statement:
-      ru: "Slim Jim открывает замок без битого стекла и без сигнализации, поэтому угон обычной машины проходит тихо."
-      en: "The Slim Jim opens the lock with no broken glass and no alarm, so an ordinary car can be stolen quietly."
+      ru: "Slim Jim открывает замок, не разбивая стекло и не включая сигнализацию, поэтому обычную машину с ним можно угнать тихо."
+      en: "The Slim Jim opens the lock without breaking glass or setting off an alarm, so you can steal an ordinary car quietly."
     status: verified
     confidence: medium
     spoiler: 0
@@ -105,8 +105,8 @@ claims:
 
   - id: crime-slim-jim-minigame
     statement:
-      ru: "В мини-игре Slim Jim правый стик ведут к шкале на экране и держат там, пока шкала не заполнится розовым; после этого дверь открыта."
-      en: "In the Slim Jim minigame you steer the right stick to the on-screen gauge and hold it there until the gauge fills pink; then the door opens."
+      ru: "В мини-игре Slim Jim ведите правый стик к шкале на экране и держите там, пока шкала не заполнится розовым. После этого дверь откроется."
+      en: "In the Slim Jim minigame, move the right stick to the on-screen gauge and hold it there until the gauge fills pink. Then the door opens."
     status: verified
     confidence: medium
     spoiler: 0
@@ -121,8 +121,8 @@ claims:
 
   - id: crime-hotwire
     statement:
-      ru: "Старую машину после взлома ещё надо завести без ключа: оба стика ведут так, чтобы метки совпали и обе полуокружности заполнились."
-      en: "An older car still needs hotwiring after you break in: move both sticks so the markers line up and both half-circles fill."
+      ru: "Старую машину мало взломать, её ещё надо завести без ключа. Ведите оба стика так, чтобы метки совпали и обе полуокружности заполнились."
+      en: "Breaking into an older car isn't enough: you still have to hotwire it. Move both sticks so the markers line up and both half-circles fill."
     status: verified
     confidence: medium
     spoiler: 0
@@ -137,8 +137,8 @@ claims:
 
   - id: crime-keyless
     statement:
-      ru: "Машины с бесключевым доступом не открываются через Slim Jim и не заводятся без ключа: в скане WAiNK у них стоит доступ Key cloner, и завести их можно только им."
-      en: "Keyless cars cannot be opened with the Slim Jim or hotwired: their WAiNK scan shows access Key cloner, and only that tool starts them."
+      ru: "Машину с бесключевым доступом не открыть через Slim Jim и не завести без ключа: её заводит только Key Cloner. В скане WAiNK у таких машин указан доступ Key cloner."
+      en: "You can't open a keyless car with the Slim Jim or hotwire it: only the Key Cloner starts it. In a WAiNK scan these cars show access Key cloner."
     status: verified
     confidence: medium
     spoiler: 0
@@ -157,8 +157,8 @@ claims:
 
   - id: crime-key-cloner-use
     statement:
-      ru: "Key Cloner работает так: у водительской двери нажать треугольник, выбрать Clone Key и вести правый стик, пока полоска не заполнится; машина откроется и заведётся."
-      en: "Using the Key Cloner: press Triangle at the driver's door, pick Clone Key and work the right stick until the bar fills; the car unlocks and starts."
+      ru: "Чтобы угнать машину через Key Cloner, нажмите у водительской двери треугольник и выберите Clone Key. Ведите правый стик, пока полоска не заполнится: машина откроется и заведётся."
+      en: "To steal a car with the Key Cloner, press Triangle at the driver's door and pick Clone Key. Work the right stick until the bar fills: the car unlocks and starts."
     status: verified
     confidence: medium
     spoiler: 0
@@ -175,8 +175,8 @@ claims:
 
   - id: crime-key-cloner-trackers
     statement:
-      ru: "Key Cloner трекер не снимает: у дорогих машин с бесключевым доступом часто стоит стандартный или продвинутый трекер, и его надо проверить сканом WAiNK до угона."
-      en: "The Key Cloner does not remove trackers: expensive keyless cars often carry a standard or advanced tracker, so check with a WAiNK scan before stealing."
+      ru: "Key Cloner не снимает трекер. На дорогих машинах с бесключевым доступом часто стоит стандартный или продвинутый, поэтому до угона просканируйте машину в WAiNK."
+      en: "The Key Cloner doesn't remove trackers. Expensive keyless cars often carry a standard or advanced one, so scan the car in WAiNK before you steal it."
     status: verified
     confidence: medium
     spoiler: 0
@@ -223,8 +223,8 @@ claims:
 
   - id: crime-carjack
     statement:
-      ru: "Если в машине кто-то есть, треугольник у двери выбрасывает водителя: герой разбивает стекло и вытаскивает водителя и пассажиров."
-      en: "If someone is inside, Triangle at the door turns it into a carjacking: the hero smashes the window and drags out the driver and passengers."
+      ru: "Если в машине кто-то есть, нажмите у двери треугольник: герой разобьёт стекло и вытащит водителя и пассажиров."
+      en: "If someone is inside the car, press Triangle at the door: your character smashes the window and drags out the driver and passengers."
     status: verified
     confidence: medium
     spoiler: 0
@@ -241,8 +241,8 @@ claims:
 
   - id: crime-carjack-resist
     statement:
-      ru: "Водитель и пассажиры могут сопротивляться, а некоторые вооружены, поэтому пустую припаркованную машину угнать обычно проще."
-      en: "Drivers and passengers can fight back and some are armed, so a parked empty car is usually easier to take."
+      ru: "Водитель и пассажиры могут сопротивляться, а некоторые вооружены. Пустую припаркованную машину угнать обычно проще."
+      en: "Drivers and passengers can fight back, and some are armed. An empty parked car is usually easier to steal."
     status: verified
     confidence: medium
     spoiler: 0
@@ -285,8 +285,8 @@ claims:
 
   - id: crime-tracker-levels
     statement:
-      ru: "Трекер бывает трёх уровней: нет, стандартный, продвинутый; чем дороже машина, тем вероятнее трекер, а продвинутый встречается у самых редких."
-      en: "Trackers come in three levels: none, standard and advanced; the pricier the car, the likelier a tracker, and advanced ones sit on the rarest cars."
+      ru: "Машина может быть без трекера, со стандартным или с продвинутым. Чем она дороже, тем вероятнее трекер, а продвинутые стоят на самых редких машинах."
+      en: "A car can have no tracker, a standard one or an advanced one. The pricier the car, the likelier a tracker, and advanced ones sit on the rarest cars."
     status: verified
     confidence: medium
     spoiler: 0
@@ -303,8 +303,8 @@ claims:
 
   - id: crime-standard-tracker-quiet
     statement:
-      ru: "Стандартный трекер не сообщает полиции, где машина: он только запрещает тюнинг до регистрации, так что ездить на такой машине можно спокойно."
-      en: "A standard tracker does not tell the police where the car is: it only blocks tuning until registration, so you can drive it without worry."
+      ru: "На машине со стандартным трекером можно ездить спокойно: полиции он не сообщает, где вы. Он только не даёт тюнинговать машину до регистрации."
+      en: "You can drive a car with a standard tracker without worry: it doesn't tell the police where you are. It only blocks tuning until you register the car."
     status: verified
     confidence: medium
     spoiler: 0
@@ -323,8 +323,8 @@ claims:
 
   - id: crime-advanced-tracker-bar
     statement:
-      ru: "С продвинутым трекером над миникартой горит красный значок; пока машина едет медленно или стоит, заполняется полоска, и когда она полная, полиция получает место, а разгон обрывает её."
-      en: "With an advanced tracker a red icon shows above the minimap; while you drive slowly or stop a bar fills, and when it is full the police get your location, while speeding up cuts it off."
+      ru: "С продвинутым трекером над миникартой горит красный значок. Пока вы едете медленно или стоите, заполняется полоска: когда она полная, полиция узнаёт, где вы. Чтобы её сбить, разгонитесь."
+      en: "With an advanced tracker a red icon shows above the minimap. While you drive slowly or stand still, a bar fills: once it's full, the police get your location. Speed up to cut it off."
     status: verified
     confidence: medium
     spoiler: 0
@@ -341,8 +341,8 @@ claims:
 
   - id: crime-advanced-tracker-randy
     statement:
-      ru: "Возле автосалона Рэнди продвинутый трекер не работает, значок становится серым, поэтому разбитую машину можно спокойно починить на заправке напротив."
-      en: "Near Randy's showroom the advanced tracker stops working and its icon turns grey, so a damaged car can be repaired at the gas station across the road."
+      ru: "Возле автосалона Рэнди продвинутый трекер не работает, и его значок становится серым. Разбитую машину можно спокойно починить на заправке напротив."
+      en: "Near Randy's showroom the advanced tracker doesn't work, and its icon turns grey. You can safely repair a damaged car at the gas station across the road."
     status: verified
     confidence: medium
     spoiler: 1
@@ -357,8 +357,8 @@ claims:
 
   - id: crime-moses-distance
     statement:
-      ru: "В миссии Moses (глава 2) Мозес не берёт машину, угнанную слишком близко от его мастерской, поэтому угонять надо подальше."
-      en: "In the Chapter 2 mission Moses, Moses refuses a car stolen too close to his workshop, so steal one farther away."
+      ru: "В миссии Moses (глава 2) угоняйте машину подальше от мастерской Мозеса: угнанную слишком близко он не возьмёт."
+      en: "In the Chapter 2 mission Moses, steal a car well away from Moses' workshop: he won't take one stolen too close to it."
     status: verified
     confidence: low
     spoiler: 2
@@ -416,8 +416,8 @@ claims:
 
   - id: crime-burglary-dark-blue
     statement:
-      ru: "Влезть можно только в дома, которые на карте закрашены темнее (у них есть вход), в бледные не попасть; Focus у дома подсвечивает дверь, через которую можно войти."
-      en: "Only houses shaded darker on the map (the ones with a way in) can be broken into, pale ones have no way in; Focus outside highlights the door you can use."
+      ru: "Влезть можно только в дома, которые на карте закрашены темнее: у них есть вход, у бледных его нет. Чтобы найти нужную дверь, включите у дома Focus."
+      en: "You can break only into houses shaded darker on the map: they have a way in, pale ones don't. Use Focus outside to find the door you can use."
     status: verified
     confidence: medium
     spoiler: 0
@@ -438,8 +438,8 @@ claims:
 
   - id: crime-burglary-anytime
     statement:
-      ru: "Грабить дома можно с главы 1, как только открывается свободная игра."
-      en: "House burglaries are open from Chapter 1, as soon as free roam opens."
+      ru: "Грабить дома можно с главы 1, как только откроется свободная игра."
+      en: "You can break into houses from Chapter 1, as soon as free roam opens."
     status: verified
     confidence: medium
     spoiler: 0
@@ -458,8 +458,8 @@ claims:
 
   - id: crime-burglary-entry
     statement:
-      ru: "Запертую дверь дома либо выбивают (Break Open), это шумно и включает сигнализацию, либо вскрывают Snap Gun, тихо."
-      en: "A locked house door is either forced (Break Open), which is loud and trips any alarm, or picked with the Snap Gun, quietly."
+      ru: "Запертую дверь дома можно выбить (Break Open) или вскрыть через Snap Gun. Выбивать шумно, и сигнализация, если она есть, сработает, а Snap Gun работает тихо."
+      en: "You can force a locked house door (Break Open) or pick it with the Snap Gun. Forcing it is loud and trips any alarm, while the Snap Gun is quiet."
     status: verified
     confidence: medium
     spoiler: 0
@@ -478,8 +478,8 @@ claims:
 
   - id: crime-burglary-loot
     statement:
-      ru: "В домах лежат наличные, оружие и патроны, бывают сейфы, а в некоторых домах спрятаны коллекционные карточки."
-      en: "Homes hold cash, guns and ammo, sometimes a safe, and some hide collectible cards."
+      ru: "В домах можно найти наличные, оружие и патроны, иногда сейф. В некоторых спрятаны коллекционные карточки."
+      en: "In houses you can find cash, guns and ammo, sometimes a safe. Some hide collectible cards."
     status: verified
     confidence: medium
     spoiler: 0
@@ -500,8 +500,8 @@ claims:
 
   - id: crime-burglary-wanted
     statement:
-      ru: "Взлом дома может дать розыск: жилец или сигнализация вызывают полицию, и она подъезжает, пока герой собирает добычу, так что задерживаться внутри не стоит."
-      en: "A burglary can bring a wanted level: a resident or an alarm calls the police, who close in while you loot, so do not linger inside."
+      ru: "За взлом дома можно получить розыск: жилец или сигнализация вызовут полицию, и она подъедет, пока вы собираете добычу. Не задерживайтесь внутри."
+      en: "Breaking into a house can get you a wanted level: a resident or an alarm calls the police, who close in while you loot. Don't linger inside."
     status: verified
     confidence: medium
     spoiler: 0
@@ -518,8 +518,8 @@ claims:
 
   - id: crime-burglary-residents
     statement:
-      ru: "В доме может оказаться хозяин."
-      en: "A resident may be at home."
+      ru: "Когда вы влезете в дом, хозяин может оказаться внутри, иногда с оружием."
+      en: "When you break into a house, a resident may be at home, sometimes armed."
     status: verified
     confidence: low
     spoiler: 0
@@ -536,8 +536,8 @@ claims:
 
   - id: crime-gun-nut-house
     statement:
-      ru: "В доме на юго-востоке Key Lento уже в главе 1 лежит бесплатная снайперская винтовка Gun Nut SMS-01, но хозяин дома вооружён и нападает."
-      en: "A house in southeast Key Lento holds a free Gun Nut SMS-01 sniper rifle from Chapter 1, but its owner is armed and attacks."
+      ru: "В доме на юго-востоке Key Lento уже в главе 1 можно взять бесплатную снайперскую винтовку Gun Nut SMS-01. Но хозяин дома вооружён и нападёт на вас."
+      en: "In a house in southeast Key Lento you can get a free Gun Nut SMS-01 sniper rifle from Chapter 1. But the owner is armed and attacks you."
     status: verified
     confidence: medium
     spoiler: 1
@@ -554,8 +554,8 @@ claims:
 
   - id: crime-snap-gun-minigame
     statement:
-      ru: "Snap Gun у двери: треугольник, Use Snap Gun, левым стиком найти нужную точку и часто жать R2, пока замок не откроется."
-      en: "Snap Gun at a door: Triangle, Use Snap Gun, find the sweet spot with the left stick and tap R2 quickly until the lock opens."
+      ru: "Чтобы вскрыть дверь через Snap Gun, нажмите треугольник и выберите Use Snap Gun. Левым стиком найдите нужную точку и часто жмите R2, пока замок не откроется."
+      en: "To open a door with the Snap Gun, press Triangle and choose Use Snap Gun. Find the sweet spot with the left stick and tap R2 quickly until the lock opens."
     status: verified
     confidence: low
     spoiler: 0
@@ -570,8 +570,8 @@ claims:
 
   - id: crime-snap-gun-limits
     statement:
-      ru: "Snap Gun глушит только сигнализацию двери, которую вскрывает: свидетели всё равно могут вызвать полицию, а камеры он не отключает."
-      en: "The Snap Gun silences only the alarm on the door it opens: witnesses can still call the police, and it does not switch off cameras."
+      ru: "Snap Gun глушит только сигнализацию той двери, которую вскрывает. Свидетели всё равно могут вызвать полицию, и камеры он не отключает."
+      en: "The Snap Gun silences only the alarm on the door it opens. Witnesses can still call the police, and it doesn't switch off cameras."
     status: verified
     confidence: medium
     spoiler: 0

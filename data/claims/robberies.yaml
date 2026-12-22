@@ -33,7 +33,7 @@ sections:
   - id: jewellers
     title:
       ru: "Ювелирные и ломбарды"
-      en: "Jewellers and pawn shops"
+      en: "Jewelry stores and pawn shops"
     claims:
       - smash-n-grab
       - smash-unlock
@@ -90,8 +90,8 @@ sections:
 claims:
   - id: stickup-threaten
     statement:
-      ru: "Ограбление магазина: прицелиться в продавца (L2), нажать квадрат и держать его на прицеле, пока он выгребает кассу."
-      en: "A store hold-up: aim at the clerk (L2), press Square and keep the gun on them while they empty the register."
+      ru: "Чтобы ограбить магазин, прицельтесь в продавца (L2) и нажмите квадрат. Держите его на прицеле, пока он выгребает кассу."
+      en: "To rob a store, aim at the clerk (L2) and press Square. Keep the gun on them while they empty the register."
     status: verified
     confidence: medium
     spoiler: 2
@@ -108,8 +108,8 @@ claims:
 
   - id: stickups-for-100
     statement:
-      ru: "Для 100% нужно 50 разных ограблений магазинов (Stick Ups), они собраны на карте во вкладке Robberies."
-      en: "100% needs 50 different Stick Ups, listed on the map under Robberies."
+      ru: "Для 100% ограбьте 50 разных магазинов (Stick Ups). На карте они собраны во вкладке Robberies."
+      en: "For 100% you need 50 different store robberies (Stick Ups). The map lists them under Robberies."
     status: verified
     confidence: medium
     spoiler: 2
@@ -143,8 +143,8 @@ claims:
         note: "91"
     variants:
       - statement:
-          ru: "Ограблений магазинов до 63."
-          en: "There are up to 63 Stick Ups."
+          ru: "На карте до 63 ограблений магазинов."
+          en: "There are up to 63 Stick Ups on the map."
         sources:
           - source: meowdb-robberies
             note: "До 63"
@@ -171,8 +171,8 @@ claims:
 
   - id: store-closes-after
     statement:
-      ru: "Ограбленный магазин закрывается и показывает на карте \"Currently closed\", а потом открывается снова; срок не указан."
-      en: "A robbed store closes and shows \"Currently closed\" on the map, then reopens later; no timer is given."
+      ru: "Ограбленный магазин закроется, и на карте у него появится \"Currently closed\". Потом он откроется снова, но срок не указан."
+      en: "A robbed store closes and shows \"Currently closed\" on the map. It reopens later, but no timer is given."
     status: verified
     confidence: medium
     spoiler: 2
@@ -189,8 +189,8 @@ claims:
 
   - id: restock-smaller-take
     statement:
-      ru: "Если ограбить магазин снова до пополнения кассы, добыча будет меньше."
-      en: "Robbing a store again before it restocks gives a smaller take."
+      ru: "Если ограбить тот же магазин, пока касса не пополнилась, добыча будет меньше."
+      en: "If you rob the same store again before it restocks, you get less."
     status: verified
     confidence: medium
     spoiler: 2
@@ -205,8 +205,8 @@ claims:
 
   - id: map-card-take
     statement:
-      ru: "Карточка цели на карте показывает охрану (Low, Medium, High) и примерную добычу; это оценка, а не выплата."
-      en: "A target's map card shows Security (Low, Medium, High) and an estimated take; it is an estimate, not a payout."
+      ru: "Карточка цели на карте показывает, какая там охрана (Low, Medium, High) и сколько примерно можно взять. Это оценка, а не точная выплата."
+      en: "A target's map card shows its Security (Low, Medium, High) and roughly how much you can take. It's an estimate, not the actual payout."
     status: verified
     confidence: medium
     spoiler: 2
@@ -223,8 +223,8 @@ claims:
 
   - id: safe-code-focus
     statement:
-      ru: "У запертого сейфа два варианта: ввести код или заложить взрывчатку; Focus подсвечивает сотрудника, который знает код."
-      en: "A locked safe offers Enter Code or Plant Explosive; Focus highlights the staff member who knows the code."
+      ru: "Запертый сейф можно открыть кодом или взрывчаткой. Чтобы найти сотрудника, который знает код, включите Focus."
+      en: "You can open a locked safe with a code (Enter Code) or an explosive (Plant Explosive). Use Focus to find the staff member who knows the code."
     status: verified
     confidence: medium
     spoiler: 2
@@ -241,8 +241,8 @@ claims:
 
   - id: safe-codes-random
     statement:
-      ru: "Коды сейфов в магазинах и ломбардах случайны для каждого сохранения, а в заданиях Ясмани коды постоянные."
-      en: "Safe codes in stores and pawn shops are random per save, while safes in Yasmani's jobs have fixed codes."
+      ru: "В магазинах и ломбардах коды сейфов случайные, в каждом сохранении свои. В заданиях Ясмани коды постоянные."
+      en: "Safe codes in stores and pawn shops are random and differ in every save. In Yasmani's jobs the codes are fixed."
     status: verified
     confidence: low
     spoiler: 2
@@ -261,8 +261,8 @@ claims:
 
   - id: smash-n-grab
     statement:
-      ru: "В ювелирных и ломбардах витрины поднимают тревогу; если сначала отключить пульт охраны в подсобке, до полиции будет больше времени."
-      en: "In jewellery and pawn shops the cases set off the alarm; disarming the security panel in the back office first buys time before the police arrive."
+      ru: "Если разбить витрину в ювелирном или ломбарде, сработает тревога. Сначала отключите пульт охраны в подсобке: до приезда полиции будет больше времени."
+      en: "Smashing a case in a jewelry or pawn shop sets off the alarm. Disarm the security panel in the back office first, and you get more time before the police arrive."
     status: verified
     confidence: medium
     spoiler: 2
@@ -281,8 +281,8 @@ claims:
 
   - id: smash-unlock
     statement:
-      ru: "Ломбарды открываются для налётов после Coffee Break (глава 2), ювелирные после заданий Ясмани (глава 3)."
-      en: "Pawn shop smash-and-grabs open after Coffee Break (Chapter 2), jewellery stores after Yasmani's jobs (Chapter 3)."
+      ru: "Грабить витрины в ломбардах можно после Coffee Break (глава 2), в ювелирных после заданий Ясмани (глава 3)."
+      en: "You can smash and grab in pawn shops after Coffee Break (Chapter 2), in jewelry stores after Yasmani's jobs (Chapter 3)."
     status: verified
     confidence: medium
     spoiler: 2
@@ -297,8 +297,8 @@ claims:
 
   - id: completion-robbery-rows
     statement:
-      ru: "Для 100% кроме банков нужны 8 хранилищ, 34 налёта на витрины, 50 ограблений магазинов и продажа скупщикам: $100 000 наркотиков, $100 000 украшений, $250 000 меченых денег."
-      en: "Besides banks, 100% needs 8 vaults, 34 smash-and-grabs, 50 Stick Ups and fencing $100,000 of narcotics, $100,000 of jewellery and $250,000 of marked bills."
+      ru: "Для 100%, кроме банков, нужны 8 хранилищ, 34 налёта на витрины и 50 ограблений магазинов. Ещё продайте скупщикам наркотиков на $100 000, украшений на $100 000 и меченых купюр на $250 000."
+      en: "Besides banks, 100% needs 8 vaults, 34 smash-and-grabs and 50 Stick Ups. You also have to sell fences $100,000 of narcotics, $100,000 of jewelry and $250,000 of marked bills."
     status: verified
     confidence: medium
     spoiler: 2
@@ -315,8 +315,8 @@ claims:
 
   - id: snap-gun
     statement:
-      ru: "Задания Ясмани с ювелирными (глава 3) дают Snap Gun: он открывает задние двери без тревоги."
-      en: "Yasmani's jewellery jobs (Chapter 3) give the Snap Gun, which opens back doors without the alarm."
+      ru: "За задания Ясмани с ювелирными (глава 3) вы получите Snap Gun. Он открывает задние двери без тревоги."
+      en: "Yasmani's jewelry jobs (Chapter 3) get you the Snap Gun. It opens back doors without setting off the alarm."
     status: verified
     confidence: medium
     spoiler: 2
@@ -333,8 +333,8 @@ claims:
 
   - id: fence-goods-types
     statement:
-      ru: "Скупщики берут три вида товара: наркотики, украшения и меченые деньги, и цену по каждому видно при наведении на значок."
-      en: "Fences buy three kinds of goods: narcotics, jewellery and marked bills, and hovering over their icon shows the rate for each."
+      ru: "Скупщики берут три вида товара: наркотики, украшения и меченые купюры. Наведите курсор на значок скупщика, и увидите цену по каждому."
+      en: "Fences buy three kinds of goods: narcotics, jewelry and marked bills. Hover over a fence's icon to see the rate for each."
     status: verified
     confidence: medium
     spoiler: 2
@@ -351,8 +351,8 @@ claims:
 
   - id: fences-seven
     statement:
-      ru: "Скупщиков семь: пять для товара и двое для машин (Мозес и Рэнди)."
-      en: "There are seven fences: five for goods and two for cars (Moses and Randy)."
+      ru: "Скупщиков в игре семь: пять берут товар, а двое, Мозес и Рэнди, машины."
+      en: "There are seven fences: five buy goods, and two, Moses and Randy, buy cars."
     status: verified
     confidence: medium
     spoiler: 2
@@ -369,8 +369,8 @@ claims:
 
   - id: fence-rates
     statement:
-      ru: "Ставки (наркотики, украшения, меченые деньги): Брайан в главе 1 всё очень низко, Данк с главы 2 низко, низко, очень низко, Тайрон в главе 3 высоко, средне, средне, Ясмани в главе 3 средне, высоко, высоко."
-      en: "Rates (narcotics, jewellery, marked bills): Brian in Chapter 1 very low on all, Dunk from Chapter 2 low, low, very low, Tyrone in Chapter 3 high, medium, medium, Yasmani in Chapter 3 medium, high, high."
+      ru: "Скупщик Тайрон (глава 3) дорого платит за наркотики, средне за украшения и меченые купюры. Ясмани (глава 3) наоборот: дорого за украшения и меченые купюры, средне за наркотики. Данк (с главы 2) платит мало за наркотики и украшения, очень мало за меченые купюры. Брайан (глава 1) за всё платит очень мало."
+      en: "The fence Tyrone (Chapter 3) pays high for narcotics, medium for jewelry and marked bills. Yasmani (Chapter 3) is the reverse: high for jewelry and marked bills, medium for narcotics. Dunk (from Chapter 2) pays low for narcotics and jewelry, very low for marked bills. Brian (Chapter 1) pays very low for everything."
     status: verified
     confidence: medium
     spoiler: 2
@@ -387,8 +387,8 @@ claims:
 
   - id: fence-payment
     statement:
-      ru: "В начале игры деньги за товар приходят в почтовый ящик у дома Джейсона, позже на банковский счёт."
-      en: "Early on, fence money arrives in the mailbox outside Jason's house, later in the bank account."
+      ru: "В начале игры деньги от скупщика приходят в почтовый ящик у дома Джейсона, позже на банковский счёт."
+      en: "Early on, money from a fence arrives in the mailbox outside Jason's house, later in your bank account."
     status: disputed
     confidence: low
     spoiler: 2
@@ -414,8 +414,8 @@ claims:
 
   - id: partner-fence
     statement:
-      ru: "Если вы вдвоём и сумка в багажнике, напарник может сам уехать и продать товар скупщику."
-      en: "When the pair is together and the bag is in the trunk, the partner can drive off and sell it to a fence."
+      ru: "Если вы вдвоём и сумка с добычей лежит в багажнике, напарник может сам уехать и продать её скупщику."
+      en: "If you're together and the loot bag is in the trunk, your partner can drive off and sell it to a fence."
     status: verified
     confidence: medium
     spoiler: 2
@@ -432,8 +432,8 @@ claims:
 
   - id: marked-bills-jammer
     statement:
-      ru: "Меченые деньги бесполезны до глушилки красящих пакетов из миссии Credit Check (глава 3): без неё пакет взрывается и деньги пропадают."
-      en: "Marked bills are worthless before the Dye Pack Jammer from Credit Check (Chapter 3): without it the dye pack bursts and the money is lost."
+      ru: "Меченые купюры бесполезны, пока у вас нет глушилки красящих пакетов из миссии Credit Check (глава 3). Без неё пакет взорвётся, и деньги пропадут."
+      en: "Marked bills are worthless until you have the Dye Pack Jammer from Credit Check (Chapter 3). Without it the dye pack bursts and you lose the money."
     status: verified
     confidence: medium
     spoiler: 2
@@ -452,8 +452,8 @@ claims:
 
   - id: mugging
     statement:
-      ru: "Прохожего можно ограбить: прицелиться и нажать треугольник; он может сопротивляться, а попытка может дать одну звезду."
-      en: "A pedestrian can be robbed: aim and press Triangle; they may resist, and the attempt can bring one star."
+      ru: "Чтобы ограбить прохожего, прицельтесь и нажмите треугольник. Он может сопротивляться, а вы можете получить одну звезду."
+      en: "To rob a pedestrian, aim and press Triangle. They may resist, and you may get one star."
     status: verified
     confidence: medium
     spoiler: 2
@@ -470,8 +470,8 @@ claims:
 
   - id: atm-winch
     statement:
-      ru: "Уличный банкомат вырывают машиной с лебёдкой, и нужна глушилка; после трёх ювелирных заданий Ясмани даёт наводки на банкоматы."
-      en: "A street ATM is pulled out with a winched vehicle and needs the jammer; after the three jewellery jobs Yasmani gives ATM tips."
+      ru: "Чтобы вырвать уличный банкомат, нужны машина с лебёдкой и глушилка. После трёх ювелирных заданий Ясмани даёт наводки на банкоматы."
+      en: "To pull out a street ATM you need a vehicle with a winch and the jammer. After the three jewelry jobs Yasmani gives you ATM tips."
     status: verified
     confidence: medium
     spoiler: 2
@@ -488,8 +488,8 @@ claims:
 
   - id: threats-free-profile
     statement:
-      ru: "Угрозы при ограблении Criminal Profile не портят, портит лишнее насилие."
-      en: "Threats during a robbery do not hurt the Criminal Profile; needless violence does."
+      ru: "Угрожать при ограблении можно: Criminal Profile от этого не портится. Портит его лишнее насилие."
+      en: "You can make threats during a robbery: they don't hurt your Criminal Profile. Needless violence does."
     status: verified
     confidence: medium
     spoiler: 2
@@ -506,8 +506,8 @@ claims:
 
   - id: illegal-ops-40
     statement:
-      ru: "Нелегальных точек банд 40, одна только в Ultimate Edition, поэтому для 100% нужно 39."
-      en: "There are 40 gang illegal operations, one is Ultimate Edition only, so 100% needs 39."
+      ru: "Всего точек банд (Illegal Operations) 40, но одна есть только в Ultimate Edition, поэтому для 100% нужно 39."
+      en: "There are 40 illegal gang operations, but one is only in the Ultimate Edition, so 100% needs 39."
     status: verified
     confidence: medium
     spoiler: 2
@@ -524,8 +524,8 @@ claims:
 
   - id: gang-op-key-valuables
     statement:
-      ru: "Точка банды засчитывается, только когда забраны все ценности из списка: сейфы, особое оружие, машины, часы."
-      en: "A gang operation counts only once all its Key Valuables are taken: safes, variant weapons, vehicles, watches."
+      ru: "Чтобы точка банды засчиталась, заберите все ценности из её списка: сейфы, особое оружие, машины, часы."
+      en: "For a gang operation to count, take all its Key Valuables: safes, variant weapons, vehicles, watches."
     status: verified
     confidence: medium
     spoiler: 2
@@ -542,8 +542,8 @@ claims:
 
   - id: gang-op-disbanded
     statement:
-      ru: "После налёта точка помечается \"Gang temporarily disbanded\", а позже банда возвращается с обычной добычей."
-      en: "After a hit the operation shows \"Gang temporarily disbanded\", and later the gang returns with ordinary loot."
+      ru: "После налёта у точки банды появится пометка \"Gang temporarily disbanded\". Позже банда вернётся, но уже с обычной добычей."
+      en: "After you hit a gang operation, it shows \"Gang temporarily disbanded\". Later the gang comes back, but with ordinary loot."
     status: verified
     confidence: medium
     spoiler: 2
@@ -560,8 +560,8 @@ claims:
 
   - id: gang-ops-gradual
     statement:
-      ru: "Точки банд открываются постепенно по сюжету: первые, Kolt & Associates и Kingfishers, в главе 2."
-      en: "Gang operations open gradually with the story: the first, Kolt & Associates and Kingfishers, in Chapter 2."
+      ru: "Точки банд открываются постепенно, по ходу сюжета. Первые, Kolt & Associates и Kingfishers, появляются в главе 2."
+      en: "Gang operations open gradually as the story moves on. The first, Kolt & Associates and Kingfishers, appear in Chapter 2."
     status: disputed
     confidence: low
     spoiler: 2
@@ -577,16 +577,16 @@ claims:
         note: "По главам"
     variants:
       - statement:
-          ru: "Первая точка банды вне сюжета, Kingfishers: Fishing Shacks к северо-западу от Key Lento, открыта уже в главе 1: там почти $2 000 и уникальное оружие."
-          en: "The first gang operation outside the story, Kingfishers: Fishing Shacks northwest of Key Lento, is open in Chapter 1: close to $2,000 and a unique weapon."
+          ru: "Первая точка банды вне сюжета открыта уже в главе 1. Это Kingfishers: Fishing Shacks к северо-западу от Key Lento, там почти $2 000 и уникальное оружие."
+          en: "The first gang operation outside the story is already open in Chapter 1. It's Kingfishers: Fishing Shacks northwest of Key Lento, with close to $2,000 and a unique weapon."
         sources:
           - source: redbull-money-fast
             note: "Fishing Shacks в таблице как глава 1, первая операция вне сюжета"
 
   - id: bank-small-drawer-safe
     statement:
-      ru: "Малый банк засчитывается, только когда обчищены и касса, и сейф."
-      en: "A small bank counts only once both the cash drawer and the safe are looted."
+      ru: "Малый банк засчитают, только если обчистить и кассу, и сейф."
+      en: "A small bank counts only if you empty both the cash drawer and the safe."
     status: verified
     confidence: medium
     spoiler: 2
@@ -601,8 +601,8 @@ claims:
 
   - id: banks-open-credit-check
     statement:
-      ru: "Малые банки и Payday Loans открываются с миссией Credit Check в главе 3, где Карим даёт глушилку."
-      en: "Small banks and Payday Loans open with Credit Check in Chapter 3, where Karim gives the jammer."
+      ru: "Грабить малые банки и Payday Loans можно с миссии Credit Check в главе 3: в ней Карим даёт глушилку Dye Pack Jammer."
+      en: "You can rob small banks and Payday Loans starting with the Credit Check mission in Chapter 3, where Karim gives you the Dye Pack Jammer."
     status: verified
     confidence: medium
     spoiler: 2
@@ -621,8 +621,8 @@ claims:
 
   - id: vaults-unlock
     statement:
-      ru: "Хранилища открываются после задания Ясмани That's Where the Money Is…, оно доступно после VCIA Takedown в главе 4."
-      en: "Vaults open after Yasmani's That's Where the Money Is…, available after VCIA Takedown in Chapter 4."
+      ru: "Чтобы открыть хранилища, пройдите в главе 4 задание Ясмани That's Where the Money Is… Оно доступно после VCIA Takedown."
+      en: "To open the vaults, do Yasmani's job That's Where the Money Is… in Chapter 4. It's available after VCIA Takedown."
     status: verified
     confidence: medium
     spoiler: 2
@@ -639,8 +639,8 @@ claims:
 
   - id: vault-tail-van
     statement:
-      ru: "Хранилище своим оборудованием не открыть: нужно издалека проследить за инкассатором, охранник сам открывает дверь, и пока она открыта, заходишь."
-      en: "You cannot open a vault yourself: tail the security van from a distance, the guard opens the door, and you get in while it is open."
+      ru: "Своим оборудованием хранилище не открыть. Издалека проследите за инкассаторским фургоном. Охранник сам откроет дверь: заходите, пока она открыта."
+      en: "You can't open a vault with your own tools. Tail the security van from a distance: the guard opens the door, and you go in while it's open."
     status: verified
     confidence: medium
     spoiler: 2
@@ -657,8 +657,8 @@ claims:
 
   - id: vault-deposit-boxes
     statement:
-      ru: "В стенах хранилища ячейки: их простреливают или взрывают, внутри случайные деньги или украшения."
-      en: "Vault walls have deposit boxes: shoot or blow them open for random cash or jewellery."
+      ru: "В стенах хранилища есть ячейки. Прострелите или взорвите их: внутри случайные деньги или украшения."
+      en: "Vault walls have deposit boxes. Shoot them or blow them open: inside is random cash or jewelry."
     status: verified
     confidence: medium
     spoiler: 2
@@ -675,8 +675,8 @@ claims:
 
   - id: van-tip-price
     statement:
-      ru: "Ясмани продаёт наводку на инкассатора за $10 000."
-      en: "Yasmani sells a security van tip for $10,000."
+      ru: "Наводку на инкассаторский фургон можно купить у Ясмани за $10 000."
+      en: "You can buy a security van tip from Yasmani for $10,000."
     status: verified
     confidence: medium
     spoiler: 2
@@ -693,8 +693,8 @@ claims:
 
   - id: vault-payout
     statement:
-      ru: "Добыча хранилища зависит от банка: по карточке на карте от $65 000 в Fleeca Tequesta до $205 000 в Lombank Downtown, обычно около $100 000."
-      en: "A vault's take depends on the bank: its map card ranges from $65,000 at Fleeca Tequesta to $205,000 at Lombank Downtown, usually around $100,000."
+      ru: "Добыча в хранилище зависит от банка. Карточки банков на карте показывают от $65 000 в Fleeca Tequesta до $205 000 в Lombank Downtown. Обычно это около $100 000."
+      en: "How much a vault holds depends on the bank. Map cards show from $65,000 at Fleeca Tequesta to $205,000 at Lombank Downtown. It's usually around $100,000."
     status: disputed
     confidence: low
     spoiler: 2
@@ -722,8 +722,8 @@ claims:
 
   - id: payday-loans-seven
     statement:
-      ru: "Payday Loans семь, каждое засчитывается, когда обчищены касса и сейф в подсобке."
-      en: "There are seven Payday Loans jobs; each counts once the counter and the back-room safe are looted."
+      ru: "Точек Payday Loans семь. Каждую засчитают, когда вы обчистите кассу и сейф в подсобке."
+      en: "There are seven Payday Loans stores. Each counts once you empty the counter and the back-room safe."
     status: verified
     confidence: medium
     spoiler: 2
@@ -740,8 +740,8 @@ claims:
 
   - id: yasmani-payday-tip
     statement:
-      ru: "Наводка Ясмани на Payday Loans в Rockridge и Southside примерно удваивает добычу: деньги лежат в маленьком сейфе на высокой полке."
-      en: "Yasmani's Payday Loans tip for Rockridge and Southside roughly doubles the take: the cash is in a small safe on a tall shelf."
+      ru: "Наводка Ясмани на Payday Loans в Rockridge и Southside увеличивает добычу примерно вдвое. Деньги лежат в маленьком сейфе на высокой полке."
+      en: "Yasmani's tip on the Payday Loans in Rockridge and Southside roughly doubles your take. The cash is in a small safe on a tall shelf."
     status: verified
     confidence: low
     spoiler: 2
@@ -756,8 +756,8 @@ claims:
 
   - id: bad-luck-trophy
     statement:
-      ru: "Трофей Bad Luck, I Guess: ограбить Payday Loans в Little Cuba Люсией без Джейсона и уйти от полиции пешком, после Credit Check."
-      en: "The Bad Luck, I Guess trophy: rob the Little Cuba Payday Loans as Lucia without Jason and lose the police on foot, after Credit Check."
+      ru: "Чтобы получить трофей Bad Luck, I Guess, после Credit Check ограбьте Payday Loans в Little Cuba за Люсию без Джейсона и уйдите от полиции пешком."
+      en: "To get the Bad Luck, I Guess trophy, rob the Little Cuba Payday Loans after Credit Check as Lucia, without Jason, and lose the police on foot."
     status: verified
     confidence: medium
     spoiler: 2
@@ -774,8 +774,8 @@ claims:
 
   - id: armored-truck-street
     statement:
-      ru: "Инкассаторы ездят между банками с хранилищами в Downtown и Ocean Beach, и машину можно ограбить прямо на улице, взорвав задние двери."
-      en: "Armoured trucks drive between the vault banks in Downtown and Ocean Beach, and one can be robbed on the street by blowing the rear doors."
+      ru: "Инкассаторские фургоны ездят между банками с хранилищами в Downtown и Ocean Beach. Такой фургон можно ограбить прямо на улице: взорвите задние двери."
+      en: "Armored trucks drive between the vault banks in Downtown and Ocean Beach. You can rob one right on the street: blow up the rear doors."
     status: verified
     confidence: medium
     spoiler: 2
@@ -790,7 +790,7 @@ claims:
 
   - id: yasmani-marked-bills
     statement:
-      ru: "Лучшую цену за меченые деньги даёт Ясмани."
+      ru: "Лучшую цену за меченые купюры даёт Ясмани."
       en: "Yasmani pays the best rate for marked bills."
     status: verified
     confidence: medium

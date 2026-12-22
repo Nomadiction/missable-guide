@@ -2,8 +2,8 @@
   topic: money-basics
   priority: 2
   advice:
-    ru: "Поглядывайте на наличные в колесе оружия: когда сумма растёт, ищите банкомат через ATM Finder в BuckMe и кладите деньги на счёт."
-    en: "Keep an eye on your cash in the weapon wheel: when it grows, find an ATM with ATM Finder in BuckMe and deposit it."
+    ru: "Поглядывайте на наличные в колесе оружия. Когда сумма вырастет, найдите банкомат через ATM Finder в BuckMe и положите деньги на счёт."
+    en: "Keep an eye on your cash in the weapon wheel. When it grows, find an ATM with ATM Finder in BuckMe and deposit it."
   based_on: [money-hud-wheel, money-atm-finder, money-atm-deposit]
 
 - id: tip-money-deposit-task
@@ -11,6 +11,6 @@
   spoiler: 1   # утверждения совета стоят на уровне 1, выше темы
   priority: 3
   advice:
-    ru: "Задание Deposit Cash Into BuckMe закройте в первом же банкомате: метки у него нет, и найти его можно только в списке заданий."
-    en: "Clear Deposit Cash Into BuckMe at the first ATM you pass: it has no marker and shows only in the quest list."
+    ru: "Выполните Deposit Cash Into BuckMe в первом же банкомате: метки у задания нет, и найти его можно только в списке заданий."
+    en: "Do Deposit Cash Into BuckMe at the first ATM you pass: it has no marker and shows only in the quest list."
   based_on: [money-deposit-mission]

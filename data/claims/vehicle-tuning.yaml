@@ -28,8 +28,8 @@ claims:
 
   - id: modshops-ultimate-from-ch1
     statement:
-      ru: "Rideout Customs и One-Eyed Willie's Auto Shop работают только в Ultimate Edition и открыты с главы 1."
-      en: "Rideout Customs and One-Eyed Willie's Auto Shop are Ultimate Edition only and open from Chapter 1."
+      ru: "Мастерские Rideout Customs и One-Eyed Willie's Auto Shop есть только в Ultimate Edition, открыты они с главы 1."
+      en: "The Rideout Customs and One-Eyed Willie's Auto Shop mod shops are only in the Ultimate Edition and are open from Chapter 1."
     status: verified
     confidence: medium
     spoiler: 1
@@ -46,8 +46,8 @@ claims:
 
   - id: modshops-specialist-blue-wrench
     statement:
-      ru: "Общие доработки делает любая мастерская, а полный набор для класса машины есть только у профильной, на карте она отмечена синим гаечным ключом."
-      en: "Any mod shop does general upgrades, but the full catalogue for a car's class is only at its specialist shop, marked on the map with a blue wrench."
+      ru: "Общие доработки сделают в любой мастерской, а полный набор для класса машины есть только у профильной. На карте она отмечена синим гаечным ключом."
+      en: "Any mod shop does general upgrades, but only the specialist shop has the full catalogue for a car's class. Look for a blue wrench on the map."
     status: verified
     confidence: medium
     spoiler: 1
@@ -64,8 +64,8 @@ claims:
 
   - id: modshops-repair-first
     statement:
-      ru: "Прежде чем ставить детали, мастерская требует починить машину."
-      en: "A mod shop makes you repair the car before fitting any parts."
+      ru: "Сначала почините машину: на битую мастерская детали не поставит."
+      en: "Repair your car first: a mod shop won't fit parts to a damaged one."
     status: verified
     confidence: medium
     spoiler: 1
@@ -82,8 +82,8 @@ claims:
 
   - id: modshops-tracker-register-first
     statement:
-      ru: "Машину с трекером мастерская не тюнингует, пока её не зарегистрируют."
-      en: "Mod shops will not modify a car with a tracker until it is registered."
+      ru: "Машину с трекером сначала зарегистрируйте: без этого мастерская не станет её тюнинговать."
+      en: "If a car has a tracker, register it first: mod shops won't modify it until you do."
     status: verified
     confidence: medium
     spoiler: 1
@@ -100,8 +100,8 @@ claims:
 
   - id: modshops-bank-account
     statement:
-      ru: "Часть дорогих доработок оплачивается только с банковского счёта, наличными их не купить."
-      en: "Some pricier mod shop purchases can only be paid from the bank account, not with cash."
+      ru: "Часть дорогих доработок в мастерской можно оплатить только с банковского счёта, наличные не подойдут."
+      en: "Some pricier mod shop upgrades can only be paid from your bank account, cash won't do."
     status: verified
     confidence: medium
     spoiler: 1
@@ -118,8 +118,8 @@ claims:
 
   - id: modshops-stat-preview
     statement:
-      ru: "Меню мастерской заранее показывает, как деталь меняет скорость, разгон, управляемость на асфальте и бездорожье и прочность."
-      en: "The mod shop menu previews how a part changes speed, acceleration, asphalt and off-road handling and strength."
+      ru: "Ещё до покупки меню мастерской показывает, как деталь изменит скорость, разгон, прочность и управляемость на асфальте и бездорожье."
+      en: "Before you buy a part, the mod shop menu shows how it will change speed, acceleration, strength and handling on asphalt and off-road."
     status: verified
     confidence: medium
     spoiler: 1
@@ -134,8 +134,8 @@ claims:
 
   - id: probuilds-tiers
     statement:
-      ru: "В Pro Builds готовые комплекты идут уровнями Standard, Advanced и Elite; для Ganado Джейсона Retro Build Standard стоит $1 535, Advanced $2 730, а цена Elite зависит от машины."
-      en: "Pro Builds sells full kits in Standard, Advanced and Elite tiers; for Jason's Ganado the Retro Build Standard costs $1,535 and Advanced $2,730, while the Elite price depends on the car."
+      ru: "В Pro Builds продают готовые комплекты трёх уровней: Standard, Advanced и Elite. Для Ganado Джейсона Retro Build Standard стоит $1 535, Advanced $2 730. Цена Elite зависит от машины."
+      en: "Pro Builds sells full kits in three tiers: Standard, Advanced and Elite. For Jason's Ganado the Retro Build Standard costs $1,535 and Advanced $2,730. The Elite price depends on the car."
     status: verified
     confidence: medium
     spoiler: 1
@@ -152,8 +152,8 @@ claims:
 
   - id: probuilds-retro-ultimate
     statement:
-      ru: "В Ultimate Edition для Ganado Джейсона есть бесплатный Retro Build: Pro Builds, Full Kits, пункт Retro Build - Ultimate Edition, ставится в любой мастерской с главы 1."
-      en: "The Ultimate Edition adds a free Retro Build for Jason's Ganado under Pro Builds, Full Kits, Retro Build - Ultimate Edition, at any mod shop from Chapter 1."
+      ru: "В Ultimate Edition для Ganado Джейсона есть бесплатный Retro Build. Его ставят в любой мастерской с главы 1: Pro Builds, Full Kits, пункт Retro Build - Ultimate Edition."
+      en: "The Ultimate Edition has a free Retro Build for Jason's Ganado. You can fit it at any mod shop from Chapter 1 under Pro Builds, Full Kits, Retro Build - Ultimate Edition."
     status: verified
     confidence: medium
     spoiler: 1
@@ -170,8 +170,8 @@ claims:
 
   - id: modshops-interior
     statement:
-      ru: "В разделе Interior меняют отделку салона, обивку и цвет строчки, есть рукоятки КПП и рули."
-      en: "The Interior section changes trim, upholstery and stitching colour, and offers shifter heads and steering wheels."
+      ru: "В разделе Interior можно поменять отделку салона, обивку, цвет строчки, рукоятку КПП и руль."
+      en: "In the Interior section you can change the trim, upholstery, stitching colour, shifter head and steering wheel."
     status: verified
     confidence: medium
     spoiler: 1
@@ -188,8 +188,8 @@ claims:
 
   - id: modshops-underglow
     statement:
-      ru: "Подсветка днища есть в разделе Cosmetics мастерской."
-      en: "Underglow is in the Cosmetics section of a mod shop."
+      ru: "Подсветку днища ищите в мастерской, в разделе Cosmetics."
+      en: "Look for underglow at a mod shop, in the Cosmetics section."
     status: verified
     confidence: medium
     spoiler: 1
@@ -204,8 +204,8 @@ claims:
 
   - id: drift-setup
     statement:
-      ru: "Drift Setup продаётся в Vice Auto Customs в меню Wheel Setup за $5 000, колёса после него поворачивают на больший угол."
-      en: "Drift Setup is sold at Vice Auto Customs in the Wheel Setup menu for $5,000 and lets the wheels turn further."
+      ru: "Drift Setup ставят в Vice Auto Customs за $5 000, он в меню Wheel Setup. С ним колёса поворачиваются на больший угол."
+      en: "You can get Drift Setup at Vice Auto Customs for $5,000 in the Wheel Setup menu. It lets the wheels turn further."
     status: disputed
     confidence: low
     spoiler: 1
@@ -229,8 +229,8 @@ claims:
 
   - id: pns-respray-colours-price
     statement:
-      ru: "Перекраска в Pay 'n' Spray предлагает пять простых цветов (красный, зелёный, серый, чёрный, синий) без текущего, а цена зависит от машины, примерно $100-400."
-      en: "A Pay 'n' Spray respray offers five plain colours (red, green, grey, black, blue), not the current one, at a price that depends on the car, about $100-400."
+      ru: "В Pay 'n' Spray машину перекрасят в один из пяти простых цветов: красный, зелёный, серый, чёрный или синий. Выбрать можно любой, кроме текущего. Цена зависит от машины, примерно $100-400."
+      en: "Pay 'n' Spray resprays your car in one of five plain colours: red, green, grey, black or blue. You can pick any except the current one. The price depends on the car, about $100-400."
     status: verified
     confidence: low
     spoiler: 1
@@ -247,8 +247,8 @@ claims:
 
   - id: pns-repair-before-respray
     statement:
-      ru: "В Pay 'n' Spray перекраска закрыта, пока машину не починили."
-      en: "At Pay 'n' Spray the respray stays locked until the car is repaired."
+      ru: "Битую машину в Pay 'n' Spray не перекрасят: сначала её надо починить."
+      en: "Pay 'n' Spray won't respray a damaged car: you have to repair it first."
     status: verified
     confidence: low
     spoiler: 1
@@ -281,8 +281,8 @@ claims:
 
   - id: modding-challenges
     statement:
-      ru: "Три испытания Shopping связаны с мастерскими: Vehicle Modder (5 модификаций), Custom Ride (больше $20 000 за один визит) и Serious Modder (больше $125 000 всего)."
-      en: "Three Shopping challenges involve mod shops: Vehicle Modder (5 mods), Custom Ride (over $20,000 in one visit) and Serious Modder (over $125,000 in total)."
+      ru: "В мастерских проходят три испытания Shopping: Vehicle Modder (5 модификаций), Custom Ride (потратить больше $20 000 за один визит) и Serious Modder (больше $125 000 всего)."
+      en: "Three Shopping challenges are done at mod shops: Vehicle Modder (5 mods), Custom Ride (spend over $20,000 in one visit) and Serious Modder (over $125,000 in total)."
     status: verified
     confidence: medium
     spoiler: 1
@@ -299,8 +299,8 @@ claims:
 
   - id: engine-transmission-stages
     statement:
-      ru: "Двигатель улучшается стадиями, в меню есть Stage 4, а коробка уровнями, есть Level 3."
-      en: "The engine upgrades in stages, with Stage 4 on the menu, and the transmission in levels, with Level 3."
+      ru: "Двигатель и коробку передач улучшают поэтапно: у двигателя в меню есть Stage 4, у коробки Level 3."
+      en: "You upgrade the engine and the transmission step by step: the menu has Stage 4 for the engine and Level 3 for the transmission."
     status: verified
     confidence: medium
     spoiler: 1
@@ -358,8 +358,8 @@ claims:
 
   - id: no-armour-upgrade
     statement:
-      ru: "В мастерской обычную машину не сделать пуленепробиваемой: такую защиту дают только особые машины с родными защищёнными деталями."
-      en: "A mod shop cannot make an ordinary car bulletproof; that protection comes only from special cars with factory protected parts."
+      ru: "Обычную машину в мастерской пуленепробиваемой не сделать. Такая защита есть только у особых машин, где защищённые детали стоят с завода."
+      en: "A mod shop can't make an ordinary car bulletproof. Only special cars with factory protected parts have that protection."
     status: verified
     confidence: medium
     spoiler: 1
@@ -376,8 +376,8 @@ claims:
 
   - id: winch-offroad
     statement:
-      ru: "Лебёдку ставят в мастерской (Bodywork > Towing) на часть пикапов и внедорожников."
-      en: "A winch can be fitted at a mod shop (Bodywork > Towing) on some pickups and off-roaders."
+      ru: "На часть пикапов и внедорожников в мастерской можно поставить лебёдку: Bodywork > Towing."
+      en: "You can fit a winch to some pickups and off-roaders at a mod shop: Bodywork > Towing."
     status: verified
     confidence: low
     spoiler: 1
@@ -412,8 +412,8 @@ claims:
 
   - id: joey-coastal
     statement:
-      ru: "Coastal Auto Care держит механик Джоуи: двигатель (Full Engine) он чинит бесплатно, а по звонку чинит машину или подгоняет её."
-      en: "Coastal Auto Care is run by the mechanic Joey; he repairs the engine (Full Engine) for free, and if you call he repairs or delivers the car."
+      ru: "Мастерскую Coastal Auto Care держит механик Джоуи. Двигатель (Full Engine) он чинит бесплатно, а если ему позвонить, починит машину или пригонит её."
+      en: "The mechanic Joey runs Coastal Auto Care. He repairs the engine (Full Engine) for free, and if you call him, he repairs your car or brings it to you."
     status: verified
     confidence: medium
     spoiler: 1
@@ -464,8 +464,8 @@ claims:
 
   - id: ganado-upgrades-lost
     statement:
-      ru: "Вложения в Ganado из главы 1 не теряются насовсем: машина пропадает в конце главы 1, а после финала стоит в гараже McClane в Hamlet с тем же тюнингом."
-      en: "Money spent on the Chapter 1 Ganado is not lost for good: the car is gone at the end of Chapter 1 and waits in the McClane Garage in Hamlet after the finale with its mods."
+      ru: "Деньги, вложенные в Ganado в главе 1, насовсем не пропадут. В конце главы машина исчезнет, а после финала будет стоять в гараже McClane в Hamlet с тем же тюнингом."
+      en: "The money you put into the Ganado in Chapter 1 isn't lost for good. The car is gone at the end of the chapter, but after the finale it waits in the McClane Garage in Hamlet with the same mods."
     status: verified
     confidence: medium
     spoiler: 2

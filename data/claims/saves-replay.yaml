@@ -10,8 +10,8 @@ order: 10
 claims:
   - id: save-autosave-when
     statement:
-      ru: "Автосохранение срабатывает после сюжетных миссий и крупных побочных заданий, а внутри миссии и после мелких дел в свободной игре его нет, поэтому прогресс между миссиями держится только на ручном сохранении."
-      en: "The autosave fires after story missions and larger side missions, never mid-mission or after small free-roam tasks, so progress between missions survives only through a manual save."
+      ru: "Автосохранение срабатывает после сюжетных миссий и крупных побочных заданий. Внутри миссии и после мелких дел в свободной игре его нет, поэтому прогресс между миссиями сохраняйте вручную."
+      en: "The autosave fires after story missions and larger side missions. It never fires mid-mission or after small free-roam tasks, so save your progress between missions manually."
     status: verified
     confidence: medium
     spoiler: 0
@@ -30,8 +30,8 @@ claims:
 
   - id: save-autosave-wasted-busted
     statement:
-      ru: "Автосохранение перезаписывается и после смерти или ареста героя."
-      en: "The autosave is also overwritten when the hero dies or is arrested."
+      ru: "Автосохранение перезаписывается и после смерти или ареста."
+      en: "The autosave is also overwritten when you die or get arrested."
     status: verified
     confidence: medium
     spoiler: 0
@@ -49,7 +49,7 @@ claims:
   - id: save-autosave-purchases
     statement:
       ru: "Автосохранение срабатывает и после крупных покупок в магазинах и заведениях."
-      en: "The autosave also fires after major purchases at stores and businesses."
+      en: "The autosave also fires after big purchases at stores and businesses."
     status: verified
     confidence: medium
     spoiler: 0
@@ -64,8 +64,8 @@ claims:
 
   - id: save-autosave-icon
     statement:
-      ru: "Пока игра сохраняется, на экране крутится круглый значок; выключать консоль или закрывать игру в это время нельзя, иначе запись может испортиться."
-      en: "While the game saves, a spinning round icon shows on screen; do not turn off the console or close the game until it is gone, or the save may be corrupted."
+      ru: "Пока игра сохраняется, на экране крутится круглый значок. Не выключайте консоль и не закрывайте игру, пока он не пропадёт, иначе сохранение может испортиться."
+      en: "While the game saves, a round icon spins on the screen. Don't turn off the console or close the game until it's gone, or the save may get corrupted."
     status: verified
     confidence: medium
     spoiler: 0
@@ -96,8 +96,8 @@ claims:
 
   - id: save-autosave-patch-fix
     statement:
-      ru: "Обновление 01.002.002 от 2026-11-23 исправило автосохранение, которое срабатывало неправильно, а заметки к 930.087.001 от 2026-12-08 ещё раз улучшили его работу."
-      en: "Update 01.002.002 of 2026-11-23 fixed the autosave not working correctly, and the 930.087.001 notes of 2026-12-08 improved it again."
+      ru: "Обновление 01.002.002 от 23 ноября 2026 года исправило автосохранение, которое срабатывало неправильно. По заметкам к 930.087.001 от 8 декабря 2026 года, его работу улучшили ещё раз."
+      en: "Update 01.002.002 of 23 November 2026 fixed the autosave not working correctly. According to the 930.087.001 notes of 8 December 2026, it was improved again."
     status: verified
     confidence: high
     spoiler: 0
@@ -116,8 +116,8 @@ claims:
 
   - id: save-menu-path
     statement:
-      ru: "Ручное сохранение: кнопка Options, вкладка Game, пункт Save Game, затем пустой слот или старая запись поверх; загрузка там же, в пункте Load Game."
-      en: "Manual save: press Options, open the Game tab, choose Save Game and pick an empty slot or overwrite one; loading is in the same tab under Load Game."
+      ru: "Чтобы сохраниться вручную, нажмите Options, откройте вкладку Game, выберите Save Game и укажите пустой слот или перезапишите старый. Загрузить игру можно на той же вкладке, в пункте Load Game."
+      en: "To save manually, press Options, open the Game tab, choose Save Game and pick an empty slot or an old save to overwrite. To load, use Load Game on the same tab."
     status: verified
     confidence: medium
     spoiler: 0
@@ -136,8 +136,8 @@ claims:
 
   - id: save-game-tab-no-quit
     statement:
-      ru: "Во вкладке Game три пункта: Save Game, Load Game и New Game. Выхода из игры в меню нет, поэтому перед закрытием через PS5 надо сохраниться вручную."
-      en: "The Game tab has three entries: Save Game, Load Game and New Game. There is no quit option, so save manually before closing the game from the PS5 menu."
+      ru: "Сохранитесь вручную, прежде чем закрывать игру через PS5: пункта выхода в меню нет. На вкладке Game только Save Game, Load Game и New Game."
+      en: "Save manually before you close the game from the PS5 menu: the game has no quit option. The Game tab only has Save Game, Load Game and New Game."
     status: verified
     confidence: medium
     spoiler: 0
@@ -152,8 +152,8 @@ claims:
 
   - id: save-blocked-situations
     statement:
-      ru: "Пункт Save Game серый во время миссии, в бою, пока героя ищет полиция, и в падении, например при прыжке с моста."
-      en: "Save Game is greyed out during a mission, in combat, while the police are after you and while falling, for example off a bridge."
+      ru: "Пункт Save Game серый во время миссии, в бою, пока вас ищет полиция и пока вы падаете, например с моста."
+      en: "Save Game is greyed out during a mission, in combat, while the police are after you and while you're falling, for example off a bridge."
     status: verified
     confidence: medium
     spoiler: 0
@@ -172,8 +172,8 @@ claims:
 
   - id: save-prologue-locked
     statement:
-      ru: "В прологе ручное сохранение закрыто, работает только автосохранение; ручное открывается, когда Джейсон после первой работы на Брайана приходит в свой дом у пристани."
-      en: "Manual saving is locked through the prologue, only the autosave works; it unlocks when Jason reaches his marina house after the first job for Brian."
+      ru: "В прологе сохраниться вручную нельзя, работает только автосохранение. Ручное откроется, когда Джейсон после первой работы на Брайана придёт в свой дом у пристани."
+      en: "You can't save manually in the prologue, only the autosave works. Manual saving unlocks when Jason reaches his marina house after the first job for Brian."
     status: verified
     confidence: medium
     spoiler: 1
@@ -190,8 +190,8 @@ claims:
 
   - id: save-slot-total
     statement:
-      ru: "Слотов всего 16: 15 ручных и отдельный слот автосохранения, который виден в списке Load Game."
-      en: "There are 16 slots in total: 15 manual ones plus a separate autosave slot that shows in the Load Game list."
+      ru: "Слотов всего 16: 15 ручных и отдельный слот автосохранения, он виден в списке Load Game."
+      en: "There are 16 slots in total: 15 manual ones and a separate autosave slot, which shows in the Load Game list."
     status: disputed
     confidence: low
     spoiler: 0
@@ -217,8 +217,8 @@ claims:
 
   - id: save-cloud-ps-plus
     statement:
-      ru: "На PS5 сохранения попадают в облако только с подпиской PlayStation Plus."
-      en: "On PS5, saves go to cloud storage only with a PlayStation Plus subscription."
+      ru: "Чтобы сохранения на PS5 попадали в облако, нужна подписка PlayStation Plus."
+      en: "You need a PlayStation Plus subscription for your PS5 saves to go to the cloud."
     status: verified
     confidence: medium
     spoiler: 0
@@ -233,8 +233,8 @@ claims:
 
   - id: save-quit-midmission
     statement:
-      ru: "Если выключить игру посреди миссии, она отменяется: после загрузки герой в свободной игре, а миссию придётся начать с начала."
-      en: "Closing the game mid-mission cancels it: after loading you are in free roam and the mission restarts from the beginning."
+      ru: "Если закрыть игру посреди миссии, миссия отменится. После загрузки вы окажетесь в свободной игре, и миссию придётся начать с начала."
+      en: "If you close the game mid-mission, the mission is cancelled. After loading you're in free roam and have to start it from the beginning."
     status: verified
     confidence: medium
     spoiler: 0
@@ -249,8 +249,8 @@ claims:
 
   - id: save-load-overwrites-autosave
     statement:
-      ru: "Если загрузить старое ручное сохранение и играть дальше, следующее автосохранение затрёт более новый прогресс, поэтому текущую игру стоит сначала записать в свободный слот."
-      en: "Load an older manual save and keep playing, and the next autosave overwrites your newer progress, so save the current run to a spare slot first."
+      ru: "Прежде чем загрузить старое ручное сохранение, запишите текущую игру в свободный слот. Если играть со старого дальше, следующее автосохранение затрёт более новый прогресс."
+      en: "Before you load an older manual save, save your current game to a spare slot. If you keep playing from the old one, the next autosave overwrites your newer progress."
     status: verified
     confidence: medium
     spoiler: 0
@@ -269,8 +269,8 @@ claims:
 
   - id: save-load-spawn-point
     statement:
-      ru: "После загрузки герой появляется не там, где сохранился, а в одной из точек появления; в главе 1 это чаще всего дом Джейсона в Key Lento."
-      en: "After loading, the hero appears not where you saved but at one of the spawn points; in Chapter 1 that is usually Jason's house in Key Lento."
+      ru: "После загрузки вы появитесь не там, где сохранились, а в одной из точек появления. В главе 1 это чаще всего дом Джейсона в Key Lento."
+      en: "After loading, you don't appear where you saved but at one of the spawn points. In Chapter 1 that is usually Jason's house in Key Lento."
     status: verified
     confidence: medium
     spoiler: 1
@@ -285,8 +285,8 @@ claims:
 
   - id: save-load-unregistered-lost
     statement:
-      ru: "При загрузке пропадает то, что не убрано на хранение: незарегистрированная машина исчезает вместе с грузом в багажнике."
-      en: "Loading drops whatever was not stored: an unregistered car disappears together with what is in its trunk."
+      ru: "При загрузке пропадёт всё, что вы не убрали на хранение. Незарегистрированная машина исчезнет вместе с грузом в багажнике."
+      en: "When you load a save, you lose whatever you didn't store. An unregistered car disappears together with what's in its trunk."
     status: verified
     confidence: medium
     spoiler: 0
@@ -315,8 +315,8 @@ claims:
 
   - id: save-fail-screen-buttons
     statement:
-      ru: "После провала или смерти в миссии (экран FAILED или WASTED) справа внизу три действия: Cross повторяет с контрольной точки, Square пропускает участок, Triangle начинает миссию заново."
-      en: "After failing or dying in a mission (FAILED or WASTED screen), the bottom right offers three actions: Cross retries from the checkpoint, Square skips the section, Triangle restarts the mission."
+      ru: "После провала или смерти в миссии (экран FAILED или WASTED) справа внизу будут три действия: Cross повторит с контрольной точки, Square пропустит участок, Triangle начнёт миссию заново."
+      en: "After you fail or die in a mission (FAILED or WASTED screen), the bottom right shows three actions: Cross retries from the checkpoint, Square skips the section, Triangle restarts the mission."
     status: verified
     confidence: medium
     spoiler: 0
@@ -331,8 +331,8 @@ claims:
 
   - id: save-skip-checkpoint
     statement:
-      ru: "Skip Checkpoint есть только на экране провала, в меню паузы его нет: он переносит к следующей контрольной точке, которая бывает ещё до трудного места, а всю миссию пропустить нельзя."
-      en: "Skip Checkpoint exists only on the fail screen, not in the pause menu: it moves you to the next checkpoint, which may still be before the hard part, and a whole mission cannot be skipped."
+      ru: "Skip Checkpoint есть только на экране провала, в меню паузы его нет. Он переносит к следующей контрольной точке, а она бывает ещё до трудного места. Всю миссию пропустить нельзя."
+      en: "Skip Checkpoint is only on the fail screen, not in the pause menu. It moves you to the next checkpoint, which may still be before the hard part. You can't skip a whole mission."
     status: verified
     confidence: medium
     spoiler: 0
@@ -347,8 +347,8 @@ claims:
 
   - id: save-pause-mission-panel
     statement:
-      ru: "Во время миссии в меню паузы справа есть панель миссии: Retry Checkpoint, Restart Mission и, не во всех миссиях, Quit Mission, который возвращает в свободную игру."
-      en: "During a mission, the pause menu has a mission panel on the right: Retry Checkpoint, Restart Mission and, not in every mission, Quit Mission, which returns you to free roam."
+      ru: "Во время миссии в меню паузы справа есть Retry Checkpoint и Restart Mission. В некоторых миссиях там же будет Quit Mission, он вернёт вас в свободную игру."
+      en: "During a mission, the pause menu has Retry Checkpoint and Restart Mission on the right. Some missions also have Quit Mission there, which returns you to free roam."
     status: verified
     confidence: medium
     spoiler: 0
@@ -365,8 +365,8 @@ claims:
 
   - id: save-retry-vs-restart
     statement:
-      ru: "Retry Checkpoint возвращает к началу текущего участка с его целями и репликами, а Restart Mission к первому участку миссии."
-      en: "Retry Checkpoint returns you to the start of the current section with its objectives and dialogue, while Restart Mission goes back to the first section."
+      ru: "Retry Checkpoint вернёт вас к началу текущего участка с его целями и репликами, а Restart Mission к первому участку миссии."
+      en: "Retry Checkpoint takes you back to the start of the current section with its objectives and dialogue, Restart Mission to the first section of the mission."
     status: verified
     confidence: medium
     spoiler: 0
@@ -395,8 +395,8 @@ claims:
 
   - id: save-no-medals
     statement:
-      ru: "Медалей и оценок за миссии, как золото в GTA V, в игре нет: миссию проходят как угодно, дополнительных целей нет."
-      en: "Missions have no medals or ratings like GTA V's gold: you play them any way you like, with no bonus objectives."
+      ru: "За миссии не дают медалей и оценок, как золото в GTA V. Проходите их как угодно: дополнительных целей нет."
+      en: "Missions have no medals or ratings like GTA V's gold. Play them any way you like: there are no bonus objectives."
     status: verified
     confidence: medium
     spoiler: 0
@@ -415,8 +415,8 @@ claims:
 
   - id: save-no-new-game-plus
     statement:
-      ru: "Режима New Game Plus нет: пройти сюжет ещё раз можно только с новой игры, без накопленного."
-      en: "There is no New Game Plus: the only way to play the story again is a new game, without your progress."
+      ru: "Режима New Game Plus нет. Чтобы пройти сюжет ещё раз, придётся начать новую игру, без накопленного."
+      en: "There is no New Game Plus. To play the story again you have to start a new game, without your progress."
     status: verified
     confidence: medium
     spoiler: 0
@@ -435,8 +435,8 @@ claims:
 
   - id: save-no-chapter-select
     statement:
-      ru: "После титров список миссий или выбор главы не открывается."
-      en: "Finishing the story unlocks no mission list or chapter select."
+      ru: "После титров не откроется ни список миссий, ни выбор главы."
+      en: "Finishing the story unlocks neither a mission list nor a chapter select."
     status: verified
     confidence: medium
     spoiler: 0
@@ -451,8 +451,8 @@ claims:
 
   - id: save-repeatable-content
     statement:
-      ru: "Вместо миссий повторяются занятия: гонки, трюки, бильярд и другие мини-игры, а ещё ограбления магазинов и банков."
-      en: "Instead of missions, activities repeat: races, stunts, pool and other minigames, plus store and bank robberies."
+      ru: "Миссии не повторить, зато можно повторять занятия: гонки, трюки, бильярд и другие мини-игры, а ещё ограбления магазинов и банков."
+      en: "You can't repeat missions, but you can repeat activities: races, stunts, pool and other minigames, plus store and bank robberies."
     status: verified
     confidence: medium
     spoiler: 0
@@ -469,8 +469,8 @@ claims:
 
   - id: save-replay-rockstar-reason
     statement:
-      ru: "По словам Скотта Бутчарда из Rockstar, повтор миссий рассматривали в начале разработки, но сейчас его нет, так как он обесценивал выборы игрока и спорил с сюжетом."
-      en: "Per Rockstar's Scott Butchard, mission replay was considered early in development but is not currently supported because it diminished the player's choices and clashed with the story."
+      ru: "По словам Скотта Бутчарда из Rockstar, повтор миссий рассматривали в начале разработки. Сейчас его нет, так как он обесценивал выборы игрока и спорил с сюжетом."
+      en: "According to Rockstar's Scott Butchard, mission replay was considered early in development. It isn't currently supported because it diminished the player's choices and clashed with the story."
     status: verified
     confidence: medium
     spoiler: 0
@@ -485,8 +485,8 @@ claims:
 
   - id: save-simplified-minigames
     statement:
-      ru: "Настройка Simplified Mini Games (Settings, вкладка Gameplay) упрощает угон с отмычкой, вскрытие сейфов, тренировки и броски в кольцо: меньше зависит от тайминга и нажатия курков, что помогает и в эпизодах миссий."
-      en: "The Simplified Mini Games setting (Settings, Gameplay tab) eases hotwiring, safecracking, workouts and shooting hoops, with less reliance on timing and trigger control, which also helps in mission sequences."
+      ru: "Включите Simplified Mini Games (Settings, вкладка Gameplay), чтобы проще было угонять машины отмычкой, вскрывать сейфы, тренироваться и бросать мяч в кольцо. Тайминг и нажатие курков там менее важны, это помогает и в эпизодах миссий."
+      en: "Turn on Simplified Mini Games (Settings, Gameplay tab) to make hotwiring, safecracking, workouts and shooting hoops easier. They rely less on timing and trigger control, which also helps in mission sequences."
     status: verified
     confidence: medium
     spoiler: 0

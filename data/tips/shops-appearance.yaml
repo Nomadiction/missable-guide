@@ -2,6 +2,6 @@
   topic: shops-appearance
   priority: 3
   advice:
-    ru: "Если при розыске нет машины с нарядами, зайдите в магазин одежды и заберите одноразовый наряд, пригрозив продавцу."
-    en: "If you are wanted and have no car with outfits, step into a clothing store and take a throwaway outfit by threatening the staff."
+    ru: "Если вас разыскивают, а машины с нарядами нет, зайдите в магазин одежды, пригрозите продавцу и заберите одноразовый наряд."
+    en: "If you're wanted and have no car with outfits, go into a clothing store, threaten the staff and take a throwaway outfit."
   based_on: [throwaway-outfit]
