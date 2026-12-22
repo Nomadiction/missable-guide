@@ -63,6 +63,13 @@ jobs:
     name: Mini App
     needs: data
     runs-on: ubuntu-latest
+    # Stops a stuck download, which could otherwise hold the job for 6 hours. A usual run takes about 6 minutes.
+    timeout-minutes: 20
+    # Has the browsers inside, as installing them stalled on a slow Ubuntu mirror. Same version as @playwright/test.
+    container:
+      image: mcr.microsoft.com/playwright:v1.66.0-resolute
+      # 1001 is the runner's user, who owns the checkout. Playwright's Docker guide asks for the host's shared memory.
+      options: --user 1001 --ipc=host
     defaults:
       run:
         working-directory: project
@@ -80,12 +87,9 @@ jobs:
       - run: npm ci
       # Type check, lint, format, unit tests and the production build.
       - run: npm run check
-      # WebKit too, the engine of Telegram on iOS: about a minute and 60 MB more per run (owner's choice, 2026-12-12).
-      - run: npx playwright install --with-deps chromium webkit
-        # Usually about a minute; a slow Ubuntu mirror can take 13 and still finish, anything longer is stopped.
-        timeout-minutes: 15
       - run: npm run e2e
         env:
+          # WebKit too, the engine of Telegram on iOS (owner's choice, 2026-12-12).
           E2E_WEBKIT: '1'
       - if: failure()
         uses: actions/upload-artifact@v5
