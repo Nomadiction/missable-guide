@@ -3,7 +3,9 @@ import './leafletOverrides.css';
 import L from 'leaflet';
 import { useEffect, useEffectEvent, useRef } from 'react';
 
+import { ICON_PATHS, ICON_VIEW_BOX } from '../kit/constants/icons';
 import { useHoldTelegramVerticalSwipes } from '../telegram/useHoldTelegramVerticalSwipes';
+import { GROUP_SIZE_PX, MARKER_SIZE_PX } from './constants/markers';
 import {
   DRAWN_HEIGHT_M,
   DRAWN_WIDTH_M,
@@ -13,14 +15,17 @@ import {
   MAX_ZOOM,
   MIN_NATIVE_ZOOM,
   METRES_PER_PIXEL_AT_LEVEL_ZERO,
+  PAN_ROOM_SOUTH_M,
   MIN_ZOOM,
   POINT_ZOOM,
   STATE_BOUNDS_M,
   TILE_URL_TEMPLATE,
   ZOOM_SNAP,
 } from './constants/tileGrid';
+import { findGroupZoom } from './findGroupZoom';
+import { groupNearPoints, type PointGroup } from './groupNearPoints';
 import { shouldRefit } from './shouldRefit';
-import type { LeafletTileMapProps, TileMapPoint, TileMapSpot } from './tileMapTypes';
+import type { LeafletTileMapProps, TileMapSpot } from './tileMapTypes';
 
 // Game metres to level-0 pixels: x grows east, y grows north while screen rows grow down.
 const GRID_CRS: L.CRS = L.Util.extend({}, L.CRS.Simple, {
@@ -36,26 +41,60 @@ const DRAWN_BOUNDS = L.latLngBounds(
   [GRID_HALF_SIZE_M - DRAWN_HEIGHT_M, -GRID_HALF_SIZE_M],
   [GRID_HALF_SIZE_M, DRAWN_WIDTH_M - GRID_HALF_SIZE_M],
 );
+const PAN_BOUNDS = L.latLngBounds(
+  [DRAWN_BOUNDS.getSouth() - PAN_ROOM_SOUTH_M, DRAWN_BOUNDS.getWest()],
+  DRAWN_BOUNDS.getNorthEast(),
+);
 const STATE_BOUNDS = L.latLngBounds(
   [STATE_BOUNDS_M.south, STATE_BOUNDS_M.west],
   [STATE_BOUNDS_M.north, STATE_BOUNDS_M.east],
 );
 // Room kept around fitted points, in pixels, so a marker never sits on the edge.
 const FIT_PADDING_PX = 32;
-// Edge of a marker in pixels; its look is in leafletOverrides.css.
-const MARKER_SIZE_PX = 28;
 
 // The only module that knows Leaflet: the screen gives points in game metres and gets ids back.
-export default function LeafletTileMap({ points, frame, pickedId, onPick, onClearPick, onFail }: LeafletTileMapProps) {
+export default function LeafletTileMap({
+  points,
+  frame,
+  pickedIds,
+  onPick,
+  onClearPick,
+  onFail,
+  overlayRef,
+}: LeafletTileMapProps) {
   const elementRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<L.Map | null>(null);
   const markersRef = useRef<L.LayerGroup | null>(null);
   // Whether the current map has had its first fit; a new map, as in a StrictMode remount, starts unfitted.
   const hasFittedRef = useRef(false);
   // Leaflet keeps the listeners it was given, so they read the screen's latest handlers through these.
-  const pickPoint = useEffectEvent(onPick);
+  const pickPoints = useEffectEvent(onPick);
   const failTiles = useEffectEvent(onFail);
   const clearPick = useEffectEvent(onClearPick);
+  // Points join and part as the zoom changes, so the markers are drawn again after every zoom.
+  const drawMarkers = useEffectEvent(() => {
+    const map = mapRef.current;
+    const markers = markersRef.current;
+    if (!map || !markers) {
+      return;
+    }
+    markers.clearLayers();
+    for (const group of groupNearPoints(points, map.getZoom())) {
+      const isPicked = group.points.some(({ id }) => pickedIds.includes(id));
+      const marker = buildMarker(group, isPicked);
+      marker.on('click', () => {
+        const zoom = findOpeningZoom(map, group);
+        if (zoom === null) {
+          pickPoints(group.points.map(({ id }) => id));
+          return;
+        }
+        // The cards of the last pick would lie over the points that come into view.
+        clearPick();
+        map.setView(boundPoints(group.points).getCenter(), zoom);
+      });
+      marker.addTo(markers);
+    }
+  });
   useHoldTelegramVerticalSwipes();
 
   useEffect(() => {
@@ -68,6 +107,7 @@ export default function LeafletTileMap({ points, frame, pickedId, onPick, onClea
     mapRef.current = map;
     hasFittedRef.current = false;
     markersRef.current = L.layerGroup().addTo(map);
+    map.on('zoomend', () => drawMarkers());
     return () => {
       map.remove();
       mapRef.current = null;
@@ -82,26 +122,36 @@ export default function LeafletTileMap({ points, frame, pickedId, onPick, onClea
       return;
     }
     if (!hasFittedRef.current) {
-      // A level without a drawn point still opens on its own place, framed by the spots of its other points.
-      fitSpots(map, points.length > 0 ? points : frame);
+      // A level without a drawn point still opens on its own place, framed by the spots of its other points. The first
+      // view jumps there, since Leaflet drops the taps made while it moves.
+      fitSpots(map, points.length > 0 ? points : frame, { animate: false });
       hasFittedRef.current = true;
     } else if (shouldRefit(map.getBounds(), points.map(toLatLng))) {
-      fitSpots(map, points);
+      fitSpots(map, points, readPanMotion());
     }
     // The view may move when the set of points changes, never when a point is picked.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pointKey]);
 
+  useEffect(() => drawMarkers(), [points, pickedIds]);
+
+  const pickedKey = pickedIds.join(' ');
   useEffect(() => {
-    const markers = markersRef.current;
-    if (!markers) {
+    const map = mapRef.current;
+    const picked = points.find(({ id }) => pickedIds.includes(id));
+    if (!map || !picked) {
       return;
     }
-    markers.clearLayers();
-    for (const point of points) {
-      buildMarker(point, point.id === pickedId, (id) => pickPoint(id)).addTo(markers);
-    }
-  }, [points, pickedId]);
+    const mapHeight = map.getSize().y;
+    const coveredHeight = mapHeight - (overlayRef.current?.offsetTop ?? mapHeight);
+    map.panInside(toLatLng(picked), {
+      paddingTopLeft: [GROUP_SIZE_PX, GROUP_SIZE_PX],
+      paddingBottomRight: [GROUP_SIZE_PX, GROUP_SIZE_PX + coveredHeight],
+      ...readPanMotion(),
+    });
+    // Moves once per pick, so a player who drags the map away afterwards is not pulled back.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pickedKey]);
 
   return <div ref={elementRef} className="tile-map-canvas" />;
 }
@@ -112,7 +162,7 @@ function createMap(element: HTMLElement, onFail: () => void): L.Map {
     minZoom: MIN_ZOOM,
     maxZoom: MAX_ZOOM,
     zoomSnap: ZOOM_SNAP,
-    maxBounds: DRAWN_BOUNDS,
+    maxBounds: PAN_BOUNDS,
     maxBoundsViscosity: 1,
     attributionControl: false,
     keyboard: false,
@@ -143,8 +193,18 @@ function leaveTabOrder(element: HTMLElement): void {
 // Leaflet animates zoom, tiles, markers and the glide after a drag on its own, so a player who asked the system for
 // less motion gets those turned off here as the tokens turn off the app's own.
 function readLeafletMotion(): Partial<L.MapOptions> {
-  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  return still ? { zoomAnimation: false, fadeAnimation: false, markerZoomAnimation: false, inertia: false } : {};
+  return prefersReducedMotion()
+    ? { zoomAnimation: false, fadeAnimation: false, markerZoomAnimation: false, inertia: false }
+    : {};
+}
+
+// A move of the view has no switch among the map's own options, so each move is told to jump.
+function readPanMotion(): L.PanOptions {
+  return prefersReducedMotion() ? { animate: false } : {};
+}
+
+function prefersReducedMotion(): boolean {
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
 function watchTileFailures(tiles: L.TileLayer, onFail: () => void): void {
@@ -161,24 +221,50 @@ function watchTileFailures(tiles: L.TileLayer, onFail: () => void): void {
   });
 }
 
-function fitSpots(map: L.Map, spots: TileMapSpot[]): void {
+function fitSpots(map: L.Map, spots: TileMapSpot[], motion: L.PanOptions): void {
   if (spots.length === 0) {
-    map.fitBounds(STATE_BOUNDS);
+    map.fitBounds(STATE_BOUNDS, motion);
     return;
   }
-  const bounds = L.latLngBounds(spots.map(toLatLng));
-  map.fitBounds(bounds, { padding: [FIT_PADDING_PX, FIT_PADDING_PX], maxZoom: POINT_ZOOM });
+  map.fitBounds(boundPoints(spots), {
+    padding: [FIT_PADDING_PX, FIT_PADDING_PX],
+    maxZoom: POINT_ZOOM,
+    ...motion,
+  });
 }
 
-function buildMarker(point: TileMapPoint, isPicked: boolean, onPick: (id: string) => void): L.Marker {
+function boundPoints(spots: TileMapSpot[]): L.LatLngBounds {
+  return L.latLngBounds(spots.map(toLatLng));
+}
+
+// Zoom a tap on the marker moves to, or null when the tap shows cards: of a lone point, or of points no zoom parts.
+function findOpeningZoom(map: L.Map, { points }: PointGroup): number | null {
+  if (points.length === 1) {
+    return null;
+  }
+  const padding = L.point(2 * FIT_PADDING_PX, 2 * FIT_PADDING_PX);
+  return findGroupZoom(points, map.getZoom(), map.getBoundsZoom(boundPoints(points), false, padding));
+}
+
+function buildMarker(group: PointGroup, isPicked: boolean): L.Marker {
+  const size = group.points.length > 1 ? GROUP_SIZE_PX : MARKER_SIZE_PX;
   const icon = L.divIcon({
     className: 'tile-map-marker',
-    html: `<span class="tile-map-dot" data-tone="${point.tone}"${isPicked ? ' data-picked' : ''}></span>`,
-    iconSize: [MARKER_SIZE_PX, MARKER_SIZE_PX],
+    html: buildMarkerMarkup(group, isPicked),
+    iconSize: [size, size],
   });
-  const marker = L.marker(toLatLng(point), { icon, keyboard: false, zIndexOffset: isPicked ? 1000 : 0 });
-  marker.on('click', () => onPick(point.id));
-  return marker;
+  return L.marker(toLatLng(group), { icon, keyboard: false, zIndexOffset: isPicked ? 1000 : 0 });
+}
+
+// Leaflet takes markup, so the kit's Icon component cannot draw here.
+function buildMarkerMarkup({ points }: PointGroup, isPicked: boolean): string {
+  const picked = isPicked ? ' data-picked' : '';
+  const [point] = points;
+  if (points.length > 1 || !point) {
+    return `<span class="tile-map-group"${picked}>${points.length}</span>`;
+  }
+  const icon = `<svg class="kit-icon" viewBox="${ICON_VIEW_BOX}"><path d="${ICON_PATHS[point.icon]}"/></svg>`;
+  return `<span class="tile-map-dot" data-tone="${point.tone}"${picked}>${icon}</span>`;
 }
 
 function toLatLng(spot: TileMapSpot): L.LatLng {

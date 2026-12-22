@@ -8,9 +8,9 @@ import { selectDrawnPoints } from './selectDrawnPoints';
 const PIER_CARD = pickById(MAIN_FILE.locations, 'pier-card');
 
 describe('selectDrawnPoints', () => {
-  it('draws a shown point with a spot in the colour of its layer', () => {
+  it('draws a shown point with a spot with the icon and colour of its layer', () => {
     expect(selectDrawnPoints([PIER_CARD], CHAPTER_TWO)).toEqual([
-      { id: 'pier-card', x: -1200.5, y: 840, tone: 'violet' },
+      { id: 'pier-card', x: -1200.5, y: 840, icon: 'collectible', tone: 'violet' },
     ]);
   });
 
@@ -19,7 +19,10 @@ describe('selectDrawnPoints', () => {
     expect(selectDrawnPoints([pickById(MAIN_FILE.locations, 'dock-car'), later], CHAPTER_TWO)).toEqual([]);
   });
 
-  it('draws a point of a layer this build has no colour for in gray', () => {
-    expect(selectDrawnPoints([{ ...PIER_CARD, layer: 'helipad' }], CHAPTER_TWO)[0]?.tone).toBe('gray');
+  it('draws a point of a layer this build does not know as a gray map icon', () => {
+    expect(selectDrawnPoints([{ ...PIER_CARD, layer: 'helipad' }], CHAPTER_TWO)[0]).toMatchObject({
+      icon: 'map',
+      tone: 'gray',
+    });
   });
 });

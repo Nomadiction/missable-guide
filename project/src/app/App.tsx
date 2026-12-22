@@ -1,5 +1,7 @@
 import { QueryClientProvider, type QueryClient } from '@tanstack/react-query';
-import { RouterProvider, type DataRouter } from 'react-router';
+import type { DataRouter } from 'react-router';
+// The DOM build of the provider: only it can draw an address at once, which the search field relies on.
+import { RouterProvider } from 'react-router/dom';
 
 import { BookmarksProvider } from '../libs/bookmarks/BookmarksProvider';
 import { ProgressProvider } from '../libs/progress/ProgressProvider';

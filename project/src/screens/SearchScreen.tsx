@@ -1,4 +1,4 @@
-import { useDeferredValue, useState } from 'react';
+import { memo, useDeferredValue, useState } from 'react';
 import { NavigationType, useLocation, useNavigationType, useSearchParams } from 'react-router';
 
 import type { BundleManifest, MainFile } from '../libs/bundle/bundleTypes';
@@ -48,7 +48,8 @@ export function SearchScreen() {
   const shownQuery = useDeferredValue(query);
   const changeQuery = (value: string) => {
     setQuery(value);
-    setSearchParams(value ? { [SEARCH_PARAMS.query]: value } : {}, { replace: true });
+    // Drawn at once: a link drawn with the older address takes a tap for a repeat and replaces the entry.
+    setSearchParams(value ? { [SEARCH_PARAMS.query]: value } : {}, { replace: true, flushSync: true });
   };
   return (
     <>
@@ -67,7 +68,8 @@ interface SearchResultsProps {
   query: string;
 }
 
-function SearchResults({ data, manifest, query }: SearchResultsProps) {
+// Memoized, so a key press that has not reached the results yet does not search the whole guide again.
+const SearchResults = memo(function SearchResults({ data, manifest, query }: SearchResultsProps) {
   const strings = useStrings();
   const settings = useChosenSettings();
   const progress = useProgress();
@@ -166,4 +168,4 @@ function SearchResults({ data, manifest, query }: SearchResultsProps) {
       )}
     </>
   );
-}
+});

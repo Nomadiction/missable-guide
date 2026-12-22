@@ -9,7 +9,8 @@ test('search finds topics and facts and keeps the query in the address', async (
   await page.getByLabel('Что найти').fill('медитац');
   await expect(page).toHaveURL(/q=/);
   await expect(page.getByRole('region', { name: 'Факты' }).getByRole('article').first()).toBeVisible();
-  await page.screenshot({ path: 'e2e/screenshots/05-search.png', fullPage: true });
+  // One screen of it: the whole list of found facts outgrows the picture size WebKit can save.
+  await page.screenshot({ path: 'e2e/screenshots/05-search.png' });
 
   await page.getByLabel('Что найти').fill('ыыыыы');
   await expect(page.getByText('По запросу "ыыыыы" ничего нет.')).toBeVisible();
@@ -54,4 +55,25 @@ test('the header link to search from a filled search opens it empty', async ({ p
   await expect(field).toHaveValue('');
   await page.goBack();
   await expect(field).toHaveValue('деньги');
+});
+
+test('the header link empties the field even when tapped before the typed word is drawn', async ({ page }) => {
+  await page.goto('./#/welcome');
+  await page.getByRole('button', { name: 'Начать' }).click();
+  await page.getByRole('link', { name: 'Поиск' }).click();
+  const field = page.getByLabel('Что найти');
+  await expect(field).toBeVisible();
+  // Typed and tapped inside one task, so the page gets no turn to draw between them, as on a slow phone.
+  await field.evaluate(async (input: HTMLInputElement) => {
+    input.focus();
+    document.execCommand('insertText', false, 'карта');
+    // The router writes the address in microtasks, which run before any real tap.
+    for (let turn = 0; turn < 50; turn += 1) {
+      await Promise.resolve();
+    }
+    document.querySelector<HTMLAnchorElement>('header a[href="#/search"]')?.click();
+  });
+  await expect(field).toHaveValue('');
+  await page.goBack();
+  await expect(field).toHaveValue('карта');
 });

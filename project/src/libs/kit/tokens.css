@@ -44,6 +44,8 @@
   --color-hero-tint: color-mix(in srgb, var(--color-accent) 18%, var(--color-surface));
   /* The open sea of the gtadb tiles, shown behind them while they load and past their edge. */
   --color-map-sea: #2f90b0;
+  /* A marker that stands for several points: darker than any layer's colour. */
+  --color-marker-group: #1f2a37;
   /* Under a marker laid over the map, so it stands off the tiles in both themes. */
   --shadow-marker: 0 1px 4px rgb(0 0 0 / 40%);
 
@@ -73,8 +75,11 @@
   --target-chip: 2rem;
 
   /* Icons: drawn at the text size of a row, and the plate around a section icon. */
-  /* A legend dot sits on a line of small text, so it is a little smaller than the letters are tall. */
-  --legend-dot-size: 0.75rem;
+  /* A legend dot is the height of its line of small text, the least its icon stays readable at. */
+  --legend-dot-size: 1.25rem;
+  --legend-dot-glyph: 0.875rem;
+  /* The icon inside a marker on the map. */
+  --marker-glyph: 0.9375rem;
   --icon-size: 1.375rem;
   --icon-tile-size: 1.875rem;
   --icon-tile-glyph: 1.125rem;

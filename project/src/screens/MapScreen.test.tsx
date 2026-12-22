@@ -1,4 +1,4 @@
-import { act, fireEvent, screen, waitFor, within } from '@testing-library/react';
+import { act, cleanup, fireEvent, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { FakeResizeObserver } from '../test/FakeResizeObserver';
@@ -56,8 +56,42 @@ describe('map', () => {
     expect(
       within(screen.getByRole('list', { name: 'Выбранная точка' })).getByText('Карта у пирса'),
     ).toBeInTheDocument();
+    expect(screen.queryByText('Выбранная точка')).not.toBeInTheDocument();
     fireEvent.click(screen.getByRole('button', { name: 'sea', hidden: true }));
     expect(screen.queryByRole('list', { name: 'Выбранная точка' })).not.toBeInTheDocument();
+  });
+
+  it('lets go of a picked point that a filter hides, so its card does not come back by itself', async () => {
+    stubTiles.load = true;
+    const { user } = renderAppAt('/map', CHAPTER_TWO);
+    fireEvent.click(await screen.findByRole('button', { name: /^pier-card/, hidden: true }));
+    await user.click(screen.getByRole('radio', { name: 'Машины' }));
+    expect(screen.queryByRole('list', { name: 'Выбранная точка' })).not.toBeInTheDocument();
+    await user.click(screen.getByRole('radio', { name: 'Все точки' }));
+    expect(await screen.findByRole('button', { name: /^pier-card/, hidden: true })).toBeInTheDocument();
+    expect(screen.queryByRole('list', { name: 'Выбранная точка' })).not.toBeInTheDocument();
+  });
+
+  it('lays the cards of every point of a tapped spot over the map', async () => {
+    stubTiles.load = true;
+    renderAppAt('/map', { ...CHAPTER_TWO, chapter: 3 });
+    fireEvent.click(await screen.findByRole('button', { name: 'group', hidden: true }));
+    const cards = within(screen.getByRole('list', { name: 'В этом месте 2 точки' }));
+    expect(cards.getByText('Карта у пирса')).toBeInTheDocument();
+    expect(cards.getByText('Машина третьей главы')).toBeInTheDocument();
+    // The panel scrolls, so the keyboard reaches it by its name, and its title says how many cards there are.
+    expect(screen.getByRole('region', { name: 'В этом месте 2 точки' })).toHaveAttribute('tabindex', '0');
+    expect(screen.getByText('В этом месте 2 точки')).toBeInTheDocument();
+  });
+
+  it('explains the numbered marker only when points can share one', async () => {
+    stubTiles.load = true;
+    renderAppAt('/map', { ...CHAPTER_TWO, chapter: 3 });
+    expect(await screen.findByText(/^Кружок с числом/)).toBeInTheDocument();
+    cleanup();
+    renderAppAt('/map', CHAPTER_TWO);
+    await screen.findByRole('list', { name: 'Значки точек', hidden: true });
+    expect(screen.queryByText(/^Кружок с числом/)).not.toBeInTheDocument();
   });
 
   it('draws and counts only the points inside the level on screen', async () => {
@@ -74,10 +108,10 @@ describe('map', () => {
     expect(screen.queryByText(/Схема своя и условная/)).not.toBeInTheDocument();
   });
 
-  it('names the colour of every drawn layer under the map', async () => {
+  it('names the icon of every drawn layer under the map', async () => {
     stubTiles.load = true;
     renderAppAt('/map', CHAPTER_TWO);
-    const legend = await screen.findByRole('list', { name: 'Цвета точек', hidden: true });
+    const legend = await screen.findByRole('list', { name: 'Значки точек', hidden: true });
     expect(
       within(legend)
         .getAllByRole('listitem', { hidden: true })

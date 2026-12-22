@@ -24,5 +24,6 @@ test('controls, game settings and cheat codes open from the controls group', asy
   await expect(howTo.first()).toContainText('крестовин');
   // Direct items only: a disputed code carries its own list of marks.
   await expect(page.getByRole('list', { name: 'Коды' }).locator(':scope > li')).toHaveCount(61);
-  await page.screenshot({ path: 'e2e/screenshots/09-cheats.png', fullPage: true });
+  // One screen of it: the whole list of codes comes close to the picture size WebKit can save.
+  await page.screenshot({ path: 'e2e/screenshots/09-cheats.png' });
 });

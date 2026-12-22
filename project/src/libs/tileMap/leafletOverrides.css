@@ -11,19 +11,40 @@
   background: none;
 }
 
-.tile-map-dot {
-  display: block;
+.tile-map-dot,
+.tile-map-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   box-sizing: border-box;
   width: 100%;
   height: 100%;
   border: var(--border-marker) solid var(--color-on-tile);
   border-radius: 50%;
-  background: var(--tone-fill, var(--color-tile-gray));
+  color: var(--color-on-tile);
   box-shadow: var(--shadow-marker);
 }
 
-/* The picked point grows, and only by transform, so the press costs no layout. */
-.tile-map-dot[data-picked] {
+.tile-map-dot {
+  background: var(--tone-fill, var(--color-tile-gray));
+}
+
+.tile-map-dot .kit-icon {
+  width: var(--marker-glyph);
+  height: var(--marker-glyph);
+  stroke-width: var(--icon-tile-stroke);
+}
+
+/* Several points too close to draw apart: a number on a colour no layer has. */
+.tile-map-group {
+  background: var(--color-marker-group);
+  font-size: var(--font-size-small);
+  font-weight: 700;
+}
+
+/* The picked marker grows, and only by transform, so the press costs no layout. */
+.tile-map-dot[data-picked],
+.tile-map-group[data-picked] {
   transform: scale(1.35);
 }
 

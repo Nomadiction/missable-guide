@@ -16,12 +16,13 @@ describe('tile map', () => {
         points={[]}
         frame={[]}
         legend={null}
-        pickedId={null}
+        pickedIds={[]}
         onPick={vi.fn()}
         onClearPick={vi.fn()}
         onFail={onFail}
         caption="Карта"
         overlay={null}
+        overlayTitle=""
       />,
     );
     await waitFor(() => expect(onFail).toHaveBeenCalled());

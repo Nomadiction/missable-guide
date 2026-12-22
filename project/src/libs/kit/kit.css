@@ -387,13 +387,23 @@ p {
   gap: var(--space-tight);
 }
 
-/* The same colour table as the markers, so a dot here matches a dot on the map. */
+/* The same colour table and icons as the markers, so a dot here matches a dot on the map. */
 .kit-legend-dot {
+  display: inline-flex;
   flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
   width: var(--legend-dot-size);
   height: var(--legend-dot-size);
   border-radius: 50%;
   background: var(--tone-fill, var(--color-tile-gray));
+  color: var(--color-on-tile);
+}
+
+.kit-legend-dot .kit-icon {
+  width: var(--legend-dot-glyph);
+  height: var(--legend-dot-glyph);
+  stroke-width: var(--icon-tile-stroke);
 }
 
 .kit-badge-list {

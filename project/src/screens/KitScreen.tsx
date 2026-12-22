@@ -64,6 +64,7 @@ const COLOUR_TOKENS = [
   '--color-on-scrim',
   '--color-picture-base',
   '--color-map-sea',
+  '--color-marker-group',
   '--color-hero-tint',
   '--color-on-tile',
   '--color-tile-blue',
@@ -100,6 +101,8 @@ const SCALE_TOKENS = [
   '--target-list-link',
   '--target-chip',
   '--legend-dot-size',
+  '--legend-dot-glyph',
+  '--marker-glyph',
   '--icon-size',
   '--icon-tile-size',
   '--icon-tile-glyph',
@@ -226,15 +229,13 @@ export function KitScreen() {
         </RecordActions>
       </Section>
       <Section title="Legend list">
-        <HintText>
-          What each marker colour means, under a picture of coloured markers. Layers of one colour share a line.
-        </HintText>
+        <HintText>What each marker icon means, under a picture of markers: one line for each layer on it.</HintText>
         <LegendList
-          label="Marker colours"
+          label="Marker icons"
           entries={[
-            { tone: 'violet', label: 'Collectibles' },
-            { tone: 'blue', label: 'Vehicles' },
-            { tone: 'gray', label: 'Landmarks, stashes' },
+            { icon: 'collectible', tone: 'violet', label: 'Collectibles' },
+            { icon: 'vehicles', tone: 'blue', label: 'Vehicles' },
+            { icon: 'landmark', tone: 'gray', label: 'Landmarks' },
           ]}
         />
       </Section>

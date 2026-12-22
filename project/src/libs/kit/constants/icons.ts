@@ -1,3 +1,4 @@
+export const ICON_VIEW_BOX = '0 0 24 24';
 // Own outline drawings on a 24 px grid, stroked in the text colour, so no icon set of another product is shipped.
 export const ICON_PATHS = {
   search: 'M11 4a7 7 0 1 0 0 14a7 7 0 1 0 0-14zM16.5 16.5L21 21',
@@ -20,6 +21,11 @@ export const ICON_PATHS = {
   garage: 'M3 10l9-6 9 6v10H3zM7 20v-7h10v7M7 16h10',
   sources: 'M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7',
   patches: 'M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4',
+  activity: 'M12 4a8 8 0 1 0 0 16a8 8 0 1 0 0-16zM12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6z',
+  collectible: 'M7 4h10l4 6-9 10-9-10zM3 10h18',
+  landmark: 'M12 3l8 5H4zM6 11v6M12 11v6M18 11v6M4 20h16',
+  shop: 'M5 8h14l-1 12H6zM9 8V7a3 3 0 0 1 6 0v1',
+  stash: 'M4 10l2-5h12l2 5v9H4zM4 10h16M12 10v4',
   about: 'M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18zM12 11v6M12 7.5h.01',
 } as const;
 

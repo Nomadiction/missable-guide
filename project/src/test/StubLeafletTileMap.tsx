@@ -9,7 +9,7 @@ export const stubTiles = { load: false };
 export default function StubLeafletTileMap({
   points,
   frame,
-  pickedId,
+  pickedIds,
   onPick,
   onClearPick,
   onFail,
@@ -22,10 +22,18 @@ export default function StubLeafletTileMap({
   return (
     <div>
       {points.map((point) => (
-        <button key={point.id} type="button" aria-pressed={point.id === pickedId} onClick={() => onPick(point.id)}>
+        <button
+          key={point.id}
+          type="button"
+          aria-pressed={pickedIds.includes(point.id)}
+          onClick={() => onPick([point.id])}
+        >
           {`${point.id} ${point.tone} ${point.x},${point.y}`}
         </button>
       ))}
+      <button type="button" onClick={() => onPick(points.map(({ id }) => id))}>
+        group
+      </button>
       <button type="button" onClick={onClearPick}>
         sea
       </button>

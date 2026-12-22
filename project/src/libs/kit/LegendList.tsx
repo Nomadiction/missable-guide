@@ -1,6 +1,8 @@
-import type { IconTileTone } from './constants/icons';
+import type { IconName, IconTileTone } from './constants/icons';
+import { Icon } from './Icon';
 
 export interface LegendEntry {
+  icon: IconName;
   tone: IconTileTone;
   label: string;
 }
@@ -10,14 +12,16 @@ export interface LegendListProps {
   entries: LegendEntry[];
 }
 
-// What each marker colour means, under a picture of coloured markers. It reads as a plain list, so a screen reader
-// hears the names even though the picture itself is hidden.
+// What each marker icon means, under a picture of markers. A plain list with a name, whether or not
+// the picture above it is hidden from a screen reader.
 export function LegendList({ label, entries }: LegendListProps) {
   return (
     <ul className="kit-legend" aria-label={label}>
       {entries.map((entry) => (
-        <li key={entry.tone} className="kit-legend-entry">
-          <span className="kit-legend-dot" data-tone={entry.tone} aria-hidden="true" />
+        <li key={entry.label} className="kit-legend-entry">
+          <span className="kit-legend-dot" data-tone={entry.tone} aria-hidden="true">
+            <Icon name={entry.icon} />
+          </span>
           {entry.label}
         </li>
       ))}

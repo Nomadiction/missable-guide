@@ -43,6 +43,14 @@ function formatCountEn(count: number, one: string, other: string): string {
   return `${count} ${EN_PLURAL.select(count) === 'one' ? one : other}`;
 }
 
+function countPointsRu(count: number): string {
+  return formatCountRu(count, 'точка', 'точки', 'точек');
+}
+
+function countPointsEn(count: number): string {
+  return formatCountEn(count, 'marker', 'markers');
+}
+
 // Read as UTC, so the shown day never shifts with the time zone; a Russian date ends in "г.", closing its sentence.
 const RU_DAY = new Intl.DateTimeFormat('ru', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const EN_DAY = new Intl.DateTimeFormat('en', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -244,7 +252,7 @@ const RU = {
   layerOnMap: (layer: string) => `${LAYER_NAMES_RU[layer] ?? layer} на карте`,
   mapPlacesTitle: 'Места',
   mapPointsTitle: 'Точки здесь',
-  pointCount: (count: number) => formatCountRu(count, 'точка', 'точки', 'точек'),
+  pointCount: countPointsRu,
   approximatePlace: 'Место приблизительное',
   lockedPoint: (number: number) => `Точка откроется с главы ${number}.`,
   lockedPlace: (number: number) => `Место откроется с главы ${number}.`,
@@ -253,8 +261,9 @@ const RU = {
   schemeWiderHint: 'Схема шире экрана, её можно листать вбок.',
   mapTilesCaption: (attribution: string, drawn: number, total: number) =>
     `Карта: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. Точек на карте: ${drawn} из ${total}. Их место взято у ориентиров gtadb.org (${attribution}) и приблизительное. Точки без точного места есть только в списках ниже.`,
-  mapPickedTitle: 'Выбранная точка',
-  mapLegendTitle: 'Цвета точек',
+  mapPickedTitle: (count: number): string => (count === 1 ? 'Выбранная точка' : `В этом месте ${countPointsRu(count)}`),
+  mapLegendTitle: 'Значки точек',
+  mapGroupHint: 'Кружок с числом: рядом несколько точек. Нажмите на него, чтобы их увидеть.',
   rockstarFrameCredit: 'Официальный кадр, © Rockstar Games.',
   mapSchemeFailed: 'Не удалось загрузить схему. Места ниже доступны и без неё.',
   loadingMap: 'Загружаем схему',
@@ -670,7 +679,7 @@ const EN: Strings = {
   layerOnMap: (layer: string) => `${LAYER_NAMES_EN[layer] ?? layer} on the map`,
   mapPlacesTitle: 'Places',
   mapPointsTitle: 'Markers here',
-  pointCount: (count: number) => formatCountEn(count, 'marker', 'markers'),
+  pointCount: countPointsEn,
   approximatePlace: 'Approximate spot',
   lockedPoint: (number: number) => `This marker unlocks in chapter ${number}.`,
   lockedPlace: (number: number) => `This place unlocks in chapter ${number}.`,
@@ -679,8 +688,9 @@ const EN: Strings = {
   schemeWiderHint: 'The scheme is wider than the screen; scroll it sideways.',
   mapTilesCaption: (attribution: string, drawn: number, total: number) =>
     `Map: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. Markers on the map: ${drawn} of ${total}. Their spots come from gtadb.org landmarks (${attribution}) and are approximate. Markers without an exact spot are only in the lists below.`,
-  mapPickedTitle: 'Picked marker',
-  mapLegendTitle: 'Marker colours',
+  mapPickedTitle: (count: number): string => (count === 1 ? 'Picked marker' : `${countPointsEn(count)} in this spot`),
+  mapLegendTitle: 'Marker icons',
+  mapGroupHint: 'A circle with a number stands for several markers close together. Tap it to see them.',
   rockstarFrameCredit: 'Official screenshot, © Rockstar Games.',
   mapSchemeFailed: 'The map did not load. The places below work without it.',
   loadingMap: 'Loading the map',
