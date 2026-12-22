@@ -112,6 +112,12 @@ p {
   background: var(--color-surface);
 }
 
+/* A hint right under a list reads as the list's own footnote, so it keeps a gap and lines up with the words. */
+.kit-row-list + .kit-text-hint {
+  margin-top: var(--space-item);
+  padding-inline: var(--space-item);
+}
+
 .kit-row-list > li {
   position: relative;
 }
@@ -755,6 +761,46 @@ p {
   align-items: center;
   justify-content: space-between;
   gap: var(--space-item);
+}
+
+.kit-progress-line {
+  display: grid;
+  flex-grow: 1;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: var(--space-tight) var(--space-item);
+  min-width: 0;
+  color: var(--color-text);
+}
+
+.kit-progress-line-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.kit-progress-line-value {
+  color: var(--color-hint);
+  font-variant-numeric: tabular-nums;
+}
+
+.kit-progress-bar {
+  grid-column: 1 / -1;
+  overflow: hidden;
+  height: var(--progress-bar-height);
+  border-radius: var(--radius-chip);
+  background: var(--color-progress-track);
+}
+
+/* As wide as the track and pushed left by what is missing, so the round end keeps its shape while it moves. */
+.kit-progress-bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-accent);
+  transition: transform var(--motion-screen) var(--motion-ease);
+}
+
+.kit-progress-bar[data-done] > .kit-progress-bar-fill {
+  background: var(--color-tile-green);
 }
 
 .kit-key-combo {

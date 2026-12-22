@@ -6,20 +6,22 @@ import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
 import { ErrorState } from '../libs/kit/ErrorState';
 import { HintText } from '../libs/kit/HintText';
-import { PairRow } from '../libs/kit/PairRow';
+import { ProgressLine } from '../libs/kit/ProgressLine';
 import { RowList } from '../libs/kit/RowList';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { ScreenHero } from '../libs/kit/ScreenHero';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
 import { ScreenSkeleton } from '../libs/kit/ScreenSkeleton';
+import { TextRow } from '../libs/kit/TextRow';
 import { ProgressSaveNotice } from '../libs/progress/ProgressSaveNotice';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
 import { buildPath } from '../libs/routing/buildPath';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { CollectionCard } from '../modules/progress/components/CollectionCard';
-import { countTowardHundred } from '../modules/progress/helpers/countTowardHundred';
+import { calcHundredPercent } from '../modules/progress/helpers/calcHundredPercent';
+import { selectHundredRows, type HundredRow } from '../modules/progress/helpers/selectHundredRows';
 import { selectProgressCollections } from '../modules/progress/helpers/selectProgressCollections';
 
 export function ProgressScreen() {
@@ -51,23 +53,23 @@ function ProgressContent({ data, manifest }: { data: MainFile; manifest: BundleM
     return <ErrorState message={strings.progressReadFailed} retryLabel={strings.retry} onRetry={progress.retry} />;
   }
   const { categories, lockedCategories, closedSetIds } = selectProgressCollections(data, settings);
-  const forHundred = categories.filter(({ category }) => category.required_for_100 !== undefined);
+  const hundredRows = selectHundredRows(categories, progress.counts);
   return (
     <>
-      <BookmarksLink data={data} />
       <ProgressSaveNotice />
-      {forHundred.length > 0 && (
-        <Section title={strings.hundredTitle}>
-          <RowList label={strings.hundredTitle}>
-            {forHundred.map(({ category, sets }) => (
-              <PairRow
-                key={category.id}
-                start={category.title}
-                end={strings.collectedOf(
-                  countTowardHundred(category, sets, progress.counts),
-                  category.required_for_100 ?? 0,
-                )}
-              />
+      {hundredRows.length > 0 && <HundredTotal rows={hundredRows} />}
+      <BookmarksLink data={data} />
+      {hundredRows.length > 0 && (
+        <Section title={strings.hundredRowsTitle}>
+          <RowList label={strings.hundredRowsTitle}>
+            {hundredRows.map(({ category, unit, have, target }) => (
+              <TextRow key={category.id}>
+                <ProgressLine
+                  title={category.title}
+                  value={unit === 'sets' ? strings.fullSetsOf(have, target) : strings.collectedOf(have, target)}
+                  share={have / target}
+                />
+              </TextRow>
             ))}
           </RowList>
         </Section>
@@ -87,6 +89,22 @@ function ProgressContent({ data, manifest }: { data: MainFile; manifest: BundleM
         <HintText key={category.id}>{strings.lockedCollection(category.chapter_min)}</HintText>
       ))}
     </>
+  );
+}
+
+// The hint under the bar says what is not counted here, so the number is not taken for the percentage in the game.
+function HundredTotal({ rows }: { rows: HundredRow[] }) {
+  const strings = useStrings();
+  const percent = calcHundredPercent(rows);
+  return (
+    <Section title={strings.hundredTotalTitle}>
+      <RowList label={strings.hundredTotalTitle}>
+        <TextRow>
+          <ProgressLine title={strings.collectedTerm} value={strings.percent(percent)} share={percent / 100} />
+        </TextRow>
+      </RowList>
+      <HintText>{strings.hundredTotalHint}</HintText>
+    </Section>
   );
 }
 

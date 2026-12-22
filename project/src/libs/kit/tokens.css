@@ -28,6 +28,8 @@
   /* A tap darkens or lightens a row by the text colour, so the press reads in any theme. */
   --color-pressed: color-mix(in srgb, var(--color-text) 8%, transparent);
   --color-on-tile: #ffffff;
+  /* The empty part of a progress bar: the value in words stands beside it, so it may stay faint. */
+  --color-progress-track: color-mix(in srgb, var(--color-text) 12%, transparent);
   --color-tile-blue: #2f7bf5;
   --color-tile-green: #26924d;
   --color-tile-violet: #7a5af5;
@@ -93,6 +95,7 @@
   /* Width of the reading column on a tablet or desktop. A phone uses its whole width. */
   --layout-max-width: 40rem;
 
+  --progress-bar-height: 0.375rem;
   --border-accent: 0.25rem;
   --radius-control: 0.625rem;
   --radius-card: 0.875rem;

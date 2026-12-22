@@ -39,8 +39,9 @@ export function CollectionCard({ category, sets, closedSetIds, counts, pointCoun
   if (category.required_sets !== undefined) {
     items.push({
       term: strings.fullSetsTerm,
-      value: strings.collectedOf(countFullSets(sets, counts), category.required_sets),
+      value: strings.collectedOf(countFullSets(sets, counts), sets.length),
     });
+    items.push({ term: strings.neededFor100Term, value: strings.setCount(category.required_sets) });
   }
   if (category.required_for_100 !== undefined) {
     items.push({ term: strings.neededFor100Term, value: String(category.required_for_100) });

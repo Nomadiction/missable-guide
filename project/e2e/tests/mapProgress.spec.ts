@@ -139,16 +139,27 @@ test.describe('without the tiles', () => {
   });
 });
 
+// How much of a row's bar is painted, from 0 to 1: the fill slides, so its right edge is what the player sees.
+async function measureFilledShare(row: Locator): Promise<number> {
+  const track = await row.locator('.kit-progress-bar').boundingBox();
+  const fill = await row.locator('.kit-progress-bar-fill').boundingBox();
+  return track && fill ? (fill.x + fill.width - track.x) / track.width : -1;
+}
+
 test('progress keeps a mark after the app is opened again', async ({ page }) => {
   await page.goto('./#/welcome');
   await page.getByRole('button', { name: 'Начать' }).click();
   await page.getByRole('navigation', { name: 'Разделы' }).getByRole('link', { name: 'Прогресс' }).click();
-  const hundred = page.getByRole('list', { name: 'Для 100%' });
+  const hundred = page.getByRole('list', { name: 'По коллекциям' });
   await expect(hundred.getByRole('listitem').first()).toBeVisible();
   const meditations = page.getByRole('region', { name: 'Медитации' });
   await meditations.getByRole('button', { name: /^\+1 к счётчику/ }).click();
   await expect(meditations.getByRole('spinbutton')).toHaveValue('1');
-  await page.screenshot({ path: 'e2e/screenshots/12-progress.png', fullPage: true });
+  await expect(page.getByRole('region', { name: 'Коллекции для 100%' })).toContainText('1%');
+  const row = hundred.getByRole('listitem').filter({ hasText: 'Медитации' });
+  await expect(row).toContainText('1 из 15');
+  await expect.poll(() => measureFilledShare(row)).toBeCloseTo(1 / 15, 2);
+  await page.screenshot({ path: 'e2e/screenshots/12-progress.png' });
   await page.reload();
   await expect(page.getByRole('region', { name: 'Медитации' }).getByRole('spinbutton')).toHaveValue('1');
 });

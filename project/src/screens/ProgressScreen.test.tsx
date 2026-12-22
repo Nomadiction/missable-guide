@@ -44,8 +44,8 @@ describe('progress', () => {
     };
     const storage = buildStorage(JSON.stringify({ 'pink-birds': 9 }));
     renderAppAt('/progress', CHAPTER_TWO, storage);
-    const hundred = await screen.findByRole('list', { name: 'Для 100%' });
-    await waitFor(() => expect(within(hundred).getByRole('listitem')).toHaveTextContent('9 из 100'));
+    const hundred = await screen.findByRole('list', { name: 'По коллекциям' });
+    await waitFor(() => expect(hundred).toHaveTextContent('Фламинго9 из 100'));
     await waitFor(async () =>
       expect(JSON.parse((await storage.getItem(PROGRESS_KEY)) ?? '{}')).toEqual({ flamingos: 9 }),
     );
@@ -53,17 +53,22 @@ describe('progress', () => {
 
   it('shows what counts for 100% and every category with its sets, menu path and reward', async () => {
     renderAppAt('/progress', CHAPTER_TWO, buildStorage(JSON.stringify({ flamingos: 7 })));
-    const hundred = await screen.findByRole('list', { name: 'Для 100%' });
+    const hundred = await screen.findByRole('list', { name: 'По коллекциям' });
     expect(
       within(hundred)
         .getAllByRole('listitem')
         .map((row) => row.textContent),
-    ).toEqual(['Фламинго7 из 100']);
+    ).toEqual(['КартыНаборы: 0 из 2', 'Фламинго7 из 100']);
+    // Cards 0 of 2 sets and flamingos 7 of 100 weigh the same, so the total is 3.5, rounded down.
+    const total = screen.getByRole('region', { name: 'Коллекции для 100%' });
+    expect(total).toHaveTextContent('Собрано3%');
+    expect(total).toHaveTextContent('Здесь только коллекции со счётчиком.');
     const cards = screen.getByRole('region', { name: 'Карты' });
     expect(within(cards).getByRole('list', { name: 'Пометки' })).toHaveTextContent('Можно упустить');
     expect(readFields(cards)).toEqual([
       'Собрано: 0 из 48',
-      'Полных наборов: 0 из 2',
+      'Полных наборов: 0 из 3',
+      'Нужно для 100%: 2 набора',
       'Где в меню: Progress > Collections > Карты',
       'Награда: Трофей',
     ]);
@@ -89,7 +94,7 @@ describe('progress', () => {
 
   it('stops the 100% row at the target and keeps a later collection without its name', async () => {
     renderAppAt('/progress', CHAPTER_TWO, buildStorage(JSON.stringify({ flamingos: 120 })));
-    const hundred = await screen.findByRole('list', { name: 'Для 100%' });
+    const hundred = await screen.findByRole('list', { name: 'По коллекциям' });
     expect(hundred).toHaveTextContent('Фламинго100 из 100');
     expect(screen.getByText('Ещё одна коллекция откроется с главы 3.')).toBeInTheDocument();
     expect(screen.queryByText('Фрески третьей главы')).not.toBeInTheDocument();
@@ -109,11 +114,15 @@ describe('progress', () => {
     const cards = await screen.findByRole('region', { name: 'Карты' });
     await user.click(within(cards).getByRole('button', { name: '+1 к счётчику "Красный набор"' }));
     expect(readFields(cards)[0]).toBe('Собрано: 1 из 48');
+    const total = screen.getByRole('region', { name: 'Коллекции для 100%' });
+    expect(total).toHaveTextContent('Собрано0%');
     expect(tapFeedback).toHaveBeenCalledTimes(1);
     const blue = within(cards).getByRole('spinbutton', { name: 'Синий набор' });
     await user.clear(blue);
     await user.type(blue, '24{Enter}');
-    expect(readFields(cards).slice(0, 2)).toEqual(['Собрано: 25 из 48', 'Полных наборов: 1 из 2']);
+    expect(readFields(cards).slice(0, 2)).toEqual(['Собрано: 25 из 48', 'Полных наборов: 1 из 3']);
+    expect(screen.getByRole('list', { name: 'По коллекциям' })).toHaveTextContent('Наборы: 1 из 2');
+    expect(total).toHaveTextContent('Собрано25%');
     await waitFor(() =>
       expect(JSON.parse(storage.values.get(PROGRESS_KEY) ?? '{}')).toEqual({ 'cards-red': 1, 'cards-blue': 24 }),
     );
@@ -148,7 +157,7 @@ describe('progress', () => {
     expect(screen.queryByRole('region', { name: 'Карты' })).not.toBeInTheDocument();
     readFails = false;
     await user.click(retry);
-    const hundred = await screen.findByRole('list', { name: 'Для 100%' });
+    const hundred = await screen.findByRole('list', { name: 'По коллекциям' });
     expect(hundred).toHaveTextContent('Фламинго7 из 100');
   });
 

@@ -28,6 +28,7 @@ import { LiveRegion } from '../libs/kit/LiveRegion';
 import { Notice } from '../libs/kit/Notice';
 import { PagerLinks } from '../libs/kit/PagerLinks';
 import { PairRow } from '../libs/kit/PairRow';
+import { ProgressLine } from '../libs/kit/ProgressLine';
 import { RevealNotice } from '../libs/kit/RevealNotice';
 import { RowList } from '../libs/kit/RowList';
 import { SchemeFigure } from '../libs/kit/SchemeFigure';
@@ -63,6 +64,7 @@ const COLOUR_TOKENS = [
   '--color-scrim',
   '--color-on-scrim',
   '--color-picture-base',
+  '--color-progress-track',
   '--color-map-sea',
   '--color-marker-group',
   '--color-hero-tint',
@@ -103,6 +105,7 @@ const SCALE_TOKENS = [
   '--legend-dot-size',
   '--legend-dot-glyph',
   '--marker-glyph',
+  '--progress-bar-height',
   '--icon-size',
   '--icon-tile-size',
   '--icon-tile-glyph',
@@ -393,6 +396,20 @@ export function KitScreen() {
             <p>{strings.cheatUnlock('After the story ends.')}</p>
           </Card>
         </CardList>
+      </Section>
+      <Section title="Progress">
+        <HintText>A bar repeats the words beside it. It turns green once the target is reached.</HintText>
+        <RowList label="Example progress">
+          <TextRow>
+            <ProgressLine title={strings.collectedTerm} value={strings.percent(42)} share={0.42} />
+          </TextRow>
+          <TextRow>
+            <ProgressLine title="Example collection" value={strings.collectedOf(0, 24)} share={0} />
+          </TextRow>
+          <TextRow>
+            <ProgressLine title="Example finished collection" value={strings.fullSetsOf(5, 5)} share={1} />
+          </TextRow>
+        </RowList>
       </Section>
       <Section title="Lists of text">
         <HintText>
