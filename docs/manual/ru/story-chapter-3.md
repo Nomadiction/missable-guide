@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
 
 ## Факты
 
@@ -38,5 +38,5 @@
 
 Источники расходятся, поэтому показаны все варианты.
 
-- Вариант 1: В конце The Missing Link Монти можно опустить на землю или бросить аллигатору. Миссия закончится в обоих случаях, но за убийство Монти вы лишитесь бонуса Professional. Источники: [VGC, GTA 6 Missing Link](https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/).
-- Вариант 2: Если убить Монти до конца допроса, вы не получите коды хранилища, а после допроса штрафа нет. Если пощадить, его застрелит Андреа. Professional дают за законченный допрос при любом исходе. Источники: [Dexerto.fr, GTA 6 Monty](https://www.dexerto.fr/gta/faut-il-tuer-ou-epargner-monty-gta-6-1665854/).
+- Вариант 1: В конце The Missing Link сначала дайте Раулю закончить допрос: если убить Монти раньше, вы не узнаете часть сведений для ограбления. Дальше выбор ничего не меняет: если пощадить Монти, его застрелит Андреа. Источники: [KeenGamer, GTA 6 All Story Mission Choices and Consequences](https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/), [TechWiser, GTA 6 Should You Kill Monty](https://techwiser.com/gta-6-should-you-kill-monty/), [Dexerto.fr, GTA 6 Monty](https://www.dexerto.fr/gta/faut-il-tuer-ou-epargner-monty-gta-6-1665854/).
+- Вариант 2: Монти можно опустить на землю или бросить аллигатору, но за убийство вы в любом случае лишитесь бонуса Professional. Источники: [VGC, GTA 6 Missing Link](https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/).

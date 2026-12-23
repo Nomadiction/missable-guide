@@ -17,12 +17,12 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-kenton
         note: "Семь, пять у Key Lento"
       - source: pushsquare-underwater
-        note: "Пять крушений, два без корабля"
+        note: "Считает восемь мест вместе с Ocio; наборов без него семь"
       - source: playerone-underwater
         note: "Пять крушений, два открытых"
       - source: powerpyx-kenton
@@ -31,13 +31,13 @@ claims:
   - id: kenton-site-noche
     statement:
       ru: "Nuestra Señora de la Noche ищите у южной оконечности Key Lento, юго-восточнее неё, в круге поиска ближе к острову. Понадобятся лодка и акваланг."
-      en: "Look for Nuestra Señora de la Noche off the southern tip of Key Lento, south-east of it, in the search circle nearer the island. You need a boat and scuba gear."
-    status: disputed
-    confidence: low
+      en: "Look for Nuestra Señora de la Noche off the southern tip of Key Lento, southeast of it, in the search circle nearer the island. You need a boat and scuba gear."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-kenton
         note: "Юго-восточнее южной оконечности"
@@ -47,13 +47,8 @@ claims:
         note: "Южнее Key Lento"
       - source: gtaboom-diving-1
         note: "Ближний к острову круг"
-    variants:
-      - statement:
-          ru: "Nuestra Señora de la Noche лежит восточнее Key Lento."
-          en: "Nuestra Señora de la Noche lies east of Key Lento."
-        sources:
-          - source: gamerant-noche
-            note: "Восточнее Key Lento"
+      - source: gamerant-noche
+        note: "Примерно: восточнее Key Lento"
 
   - id: kenton-site-etica-laxa
     statement:
@@ -80,7 +75,7 @@ claims:
   - id: kenton-site-cinco-torres
     statement:
       ru: "Urca de Cinco Torres лежит у юго-восточного берега Key Lento среди мелких зелёных островков, сразу восточнее островка в форме крючка. Рядом лежит и Lujuriosa."
-      en: "Urca de Cinco Torres lies off Key Lento's south-east coast among small green islets, just east of the hook-shaped one. Lujuriosa is close by."
+      en: "Urca de Cinco Torres lies off Key Lento's southeast coast among small green islets, just east of the hook-shaped one. Lujuriosa is close by."
     status: verified
     confidence: medium
     spoiler: 1
@@ -102,7 +97,7 @@ claims:
   - id: kenton-site-lujuriosa
     statement:
       ru: "Nuestra Señora Lujuriosa лежит рядом с Cinco Torres, в той же группе островков у юго-востока Key Lento. Ищите её юго-западнее островка в форме крючка."
-      en: "Nuestra Señora Lujuriosa lies next to Cinco Torres, in the same islet group off south-east Key Lento. Look south-west of the hook-shaped islet."
+      en: "Nuestra Señora Lujuriosa lies next to Cinco Torres, in the same islet group off southeast Key Lento. Look southwest of the hook-shaped islet."
     status: verified
     confidence: medium
     spoiler: 1
@@ -218,7 +213,7 @@ claims:
   - id: peewees-billboard-vice-dale
     statement:
       ru: "Билборд Peewees в Vice-Dale стоит в Balsero, на северо-западном краю Vice City. Ищите его с южной стороны съезда с US-35 на US-10, северо-западнее Randy's Leonida Auto World."
-      en: "The Vice-Dale Peewees billboard is in Balsero, on Vice City's north-west edge. Look on the south side of the US-35 ramp onto US-10, north-west of Randy's Leonida Auto World."
+      en: "The Vice-Dale Peewees billboard is in Balsero, on Vice City's northwest edge. Look on the south side of the US-35 ramp onto US-10, northwest of Randy's Leonida Auto World."
     status: verified
     confidence: medium
     spoiler: 1
@@ -238,7 +233,7 @@ claims:
   - id: peewees-billboard-leonard
     statement:
       ru: "Билборд Peewees в Leonard стоит у восточного берега Lake Leonida, на восточной обочине SR-27, у северо-западного угла Mount Hailes Club. Одни гайды называют это место Waning Sands, другие North Leonard County."
-      en: "The Leonard Peewees billboard is by Lake Leonida's east shore, on the east side of SR-27, near the north-west corner of Mount Hailes Club. Some guides call the area Waning Sands, others North Leonard County."
+      en: "The Leonard Peewees billboard is by Lake Leonida's east shore, on the east side of SR-27, near the northwest corner of Mount Hailes Club. Some guides call the area Waning Sands, others North Leonard County."
     status: verified
     confidence: medium
     spoiler: 1
@@ -258,7 +253,7 @@ claims:
   - id: peewees-billboard-lummox
     statement:
       ru: "Билборд Peewees в Lummox стоит на западной обочине US-628, у западного края Mount Kalaga National Park. Это восточнее или юго-восточнее Grayson."
-      en: "The Lummox Peewees billboard stands on the west side of US-628, at the western edge of Mount Kalaga National Park. That is east or south-east of Grayson."
+      en: "The Lummox Peewees billboard stands on the west side of US-628, at the western edge of Mount Kalaga National Park. That is east or southeast of Grayson."
     status: verified
     confidence: medium
     spoiler: 1
@@ -309,19 +304,25 @@ claims:
 
   - id: kenton-scuba-at-shop
     statement:
-      ru: "Акваланг можно взять у лавки Кентона Island Dreams в Key Lento: на причале и на лодке Кентона, которая там стоит."
-      en: "You can get scuba gear at Kenton's Island Dreams shop in Key Lento: on the dock and on Kenton's boat moored there."
+      ru: "После миссии Island Dreams акваланг можно взять у лавки Кентона Island Dreams в Key Lento: на причале и на лодке Кентона, которая там стоит."
+      en: "After the Island Dreams mission you can get scuba gear at Kenton's Island Dreams shop in Key Lento: on the dock and on Kenton's boat moored there."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-kenton
         note: "Комплект на корме лодки и на причале"
       - source: pushsquare-underwater
         note: "Island Dreams или лодка Кентона"
+      - source: playerone-underwater
+        note: "В Island Dreams или на лодке Кентона Huntress"
+      - source: insidergaming-scuba
+        note: "Лодка Кентона в Key Lento"
+      - source: gameriv-scuba
+        note: "После главы 1 на лодке Кентона"
 
   - id: peewees-puzzle-belville
     statement:
@@ -374,16 +375,83 @@ claims:
 
   - id: kenton-site-ocio
     statement:
-      ru: "Крушение Nuestra Señora del Ocio из миссии Island Dreams лежит восточнее Key Lento: от лавки Кентона на северо-восток, за небольшим островком у берега."
-      en: "The Nuestra Señora del Ocio wreck from Island Dreams lies east of Key Lento: north-east of Kenton's shop, beyond a small offshore islet."
-    status: unverified
-    confidence: low
+      ru: "Крушение Nuestra Señora del Ocio из миссии Island Dreams лежит восточнее Key Lento."
+      en: "The Nuestra Señora del Ocio wreck from Island Dreams lies east of Key Lento."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
+      - source: keengamer-kenton
+        note: "Крушение из Island Dreams восточнее Key Lento"
       - source: slashgear-treasure
         note: "Крушение Ocio за островом к северо-востоку от лавки Кентона, к востоку от Key Lento. SlashGear в данных уровня D, как и другой его источник"
       - source: gtaboom-diving-1
         note: "Ocio к северо-востоку от жёлтой лавки Island Dreams Boat Charters, за островком у берега; страница засчитана по обновлению 2026-11-24"
+
+  - id: burg-facility-1-safe
+    statement:
+      ru: "В подводной станции BURG Facility 1 к западу от Mile Zero Air Station есть сейф с метеоритом. Код 80085."
+      en: "The underwater BURG Facility 1, west of Mile Zero Air Station, has a safe with a meteorite. The code is 80085."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "80085"
+      - source: itemlevel-underwater
+        note: "80085, метеорит внутри"
+
+  - id: gabriella-ship-safe
+    statement:
+      ru: "Сейф на затонувшем грузовом судне Gabriella из миссии Maritime Disputes открывается кодом 0521. Он стоит в задней комнате мостика."
+      en: "The safe on the sunken cargo ship Gabriella from the mission Maritime Disputes opens with 0521. It is in the back room of the bridge."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "0521, мостик"
+      - source: meowdb-safe-codes
+        note: "0521"
+
+  - id: underwater-mostly-mariana
+    statement:
+      ru: "Подводные находки начинайте искать у островов Keys: 29 из 33 лежат в Mariana County."
+      en: "Start looking for underwater discoveries around the Keys: 29 of the 33 are in Mariana County."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: powerpyx-underwater
+        note: "Округ у каждой находки"
+      - source: theclick-underwater
+        note: "29 в Mariana"
+
+  - id: underwater-four-outside-mariana
+    statement:
+      ru: "Четыре подводные находки лежат вне Mariana County: BURG Facility 3 и Selfie Circle в Kelly County, BURG Facility 2 в Leonard County и Kraken Sculpture в Vice-Dale County."
+      en: "Four underwater discoveries are outside Mariana County: BURG Facility 3 and Selfie Circle in Kelly County, BURG Facility 2 in Leonard County and the Kraken Sculpture in Vice-Dale County."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: powerpyx-underwater
+        note: "Те же четыре"
+      - source: theclick-underwater
+        note: "Те же четыре"

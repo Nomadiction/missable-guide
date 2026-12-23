@@ -186,7 +186,7 @@ claims:
   - id: story-ch1-house-burns
     statement:
       ru: "В конце главы 1 дом Джейсона в Key Lento сгорает."
-      en: "At the end of Chapter 1 Jason's house in Key Lento burns down."
+      en: "At the end of Chapter 1, Jason's house in Key Lento burns down."
     status: verified
     confidence: medium
     spoiler: 2
@@ -238,18 +238,25 @@ claims:
     statement:
       ru: "Джейсон забирает Люсию из тюрьмы Hamlet Correctional и везёт в бар Rusty Anchor в Key Lento."
       en: "Jason picks Lucia up from Hamlet Correctional and takes her to the Rusty Anchor bar in Key Lento."
-    status: verified
-    confidence: medium
+    status: disputed
+    confidence: low
     spoiler: 2
     chapter_min: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
       - source: beebom-coming-home
         note: "Тюрьма Hamlet Correctional, потом Rusty Anchor в Key Lento"
       - source: allthings-prison
         note: "Hamlet Correctional, потом Rusty Anchor в Key Lento; миссию называет Pick Up Lucia, а не Coming Home"
+    variants:
+      - statement:
+          ru: "Джейсон забирает Люсию из тюрьмы Leonida State Prison в округе Kelly."
+          en: "Jason picks Lucia up from Leonida State Prison in Kelly County."
+        sources:
+          - source: beebom-locations
+            note: "Leonida State Prison, Kelly County"
 
   - id: story-dubious-provenance-capri
     statement:
@@ -307,3 +314,22 @@ claims:
         note: "Бар на крыше Effluvia в районе Ocean Beach"
       - source: gtaboom-meet-the-heders
         note: "Бар Effluvia на крыше на восточной стороне Vice City, подъём на лифте"
+
+  - id: story-starting-from-zero-route
+    statement:
+      ru: "Миссия Starting From Zero идёт через весь Vice City: из Southside на Aqua Stadium, потом на склад Big House Storage в Crosstown и в отель."
+      en: "The mission Starting From Zero crosses all of Vice City: from Southside to Aqua Stadium, then to Big House Storage in Crosstown and a hotel."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: powerpyx-starting-from-zero
+        note: "Весь маршрут"
+      - source: vgc-starting-from-zero
+        note: "Весь маршрут"
+      - source: gtawiki-starting-from-zero
+        note: "Стадион, склад, отель"

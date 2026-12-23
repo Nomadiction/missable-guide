@@ -12,4 +12,4 @@
   advice:
     ru: "Перед продажей наведите курсор на скупщика: цена зависит от вида товара. За украшения и меченые купюры больше всех платит Ясмани."
     en: "Hover over a fence before you sell: the rate depends on the goods. Yasmani pays the most for jewelry and marked bills."
-  based_on: [fence-goods-types, fence-rates, yasmani-marked-bills]
+  based_on: [fence-goods-types, fence-rates]

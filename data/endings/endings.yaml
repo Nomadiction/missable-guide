@@ -26,8 +26,7 @@
     claim: ending-best-profile
   outcome:
     ru: Джейсон берёт вину на себя и садится, через два года Люсия выкупает его, и семья живёт вместе с Томасом.
-    en: Jason takes the blame and goes to prison, two years later Lucia buys his release, and the family lives together with
-      Thomas.
+    en: "Jason takes the blame and goes to prison. Two years later Lucia buys his release, and the family lives together with Tomás."
   spoiler: 3
   chapter_min: 5
 - id: ending-swamp
@@ -39,7 +38,7 @@
   - finale-protective-custody-choice
   requirements:
   - ru: В Protective Custody дождаться подсказки Take Deal и принять сделку.
-    en: In Protective Custody wait for the Take Deal prompt and accept.
+    en: In Protective Custody, wait for the Take Deal prompt and accept.
     claim: finale-protective-custody-choice
   outcome:
     ru: Мендес убивает обоих героев в болоте.

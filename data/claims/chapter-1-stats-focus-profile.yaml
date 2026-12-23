@@ -11,27 +11,31 @@ chapter: chapter-1
 claims:
   - id: stats-three-per-character
     statement:
-      ru: "У Джейсона и Люсии по три стата, и у каждого героя они свои. Strength поднимает запас здоровья, Cardio запас выносливости, а с Focus дольше длится замедление Combat Focus."
-      en: "Jason and Lucia each have three stats of their own. Strength raises max health, Cardio raises max stamina, and Focus makes the Combat Focus slow-down last longer."
+      ru: "У Джейсона и Люсии по три стата, у каждого героя они свои, и в каждом по четыре уровня. Strength поднимает запас здоровья, Cardio запас выносливости, а с Focus дольше длится замедление Combat Focus."
+      en: "Jason and Lucia each have three stats of their own, with four levels in each. Strength raises max health, Cardio raises max stamina, and Focus makes the Combat Focus slow motion last longer."
     status: verified
     confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     owner_hypothesis: H6
     sources:
       - source: screenrant-stats
         note: "Назначение трёх статов, у каждого героя свои"
       - source: redbull-daily-routine
-        note: "Те же три стата, герои качаются отдельно и стартуют с разных значений"
+        note: "Те же три стата, четыре уровня, герои качаются отдельно и стартуют с разных значений"
       - source: powerpyx-stats
         note: "Те же три стата и что даёт Focus"
+      - source: beebom-stats
+        note: "Четыре уровня"
+      - source: insidergaming-fitness
+        note: "Strength, Cardio, Focus"
 
   - id: stat-training-methods
     statement:
       ru: "Strength растёт от силовых тренировок, Cardio от бега, велосипеда и плавания, Focus от тиров, гольфа, бильярда, баскетбола, рыбалки и медитации."
-      en: "Strength grows from weight training, Cardio from running, cycling and swimming, Focus from shooting ranges, golf, pool, basketball, fishing and meditation."
+      en: "Strength grows from weight training, Cardio from running, cycling and swimming, and Focus from shooting ranges, golf, pool, basketball, fishing and meditation."
     status: verified
     confidence: medium
     spoiler: 0
@@ -229,16 +233,16 @@ claims:
         note: "Профиль решает, что пополняет шкалу"
     variants:
       - statement:
-          ru: "Такие действия навсегда поднимают сам стат Focus."
-          en: "Such actions permanently raise the Focus stat itself."
+          ru: "Действия в бою, за которые дают бонус к Focus, навсегда поднимают сам стат Focus."
+          en: "Combat actions that earn a Focus bonus permanently raise the Focus stat itself."
         sources:
           - source: powerpyx-stats
             note: "Выстрелы в голову на Psycho названы способом поднять стат"
           - source: allthings-focus
             note: "Бой по профилю описан как способ прокачки Focus"
       - statement:
-          ru: "Каждое засчитанное действие добавляет 1% к следующему уровню Focus."
-          en: "Each counted action adds 1% toward the next Focus level."
+          ru: "Каждое действие в бою, за которое дают бонус к Focus, добавляет 1% к следующему уровню Focus."
+          en: "Each combat action that earns a Focus bonus adds 1% toward the next Focus level."
         sources:
           - source: gamesgg-focus
             note: "1% к уровню"
@@ -320,7 +324,7 @@ claims:
   - id: irredeemable-permanent
     statement:
       ru: "Уровень Irredeemable в этом сохранении уже не исправить, поможет только загрузка более раннего. Остальные четыре уровня поправить можно."
-      en: "You can't fix Irredeemable on that save, only loading an earlier one helps. You can recover from the other four levels."
+      en: "Once you reach Irredeemable, you can't undo it in that save: only loading an earlier one helps. You can recover from the other four levels."
     status: verified
     confidence: medium
     spoiler: 1
@@ -460,7 +464,7 @@ claims:
   - id: irredeemable-how-reached
     statement:
       ru: "До Irredeemable доходят, если и дальше устраивать бойню уже на уровне Psycho. Одного поступка, который сразу ставит Irredeemable, нет."
-      en: "You reach Irredeemable by carrying on with the killing when you're already at Psycho. No single action puts you there at once."
+      en: "You reach Irredeemable if you keep killing when you're already at Psycho. No single action puts you there at once."
     status: verified
     confidence: medium
     spoiler: 0
@@ -478,7 +482,7 @@ claims:
   - id: dolores-feeding-focus
     statement:
       ru: "Кормите змею Dolores в доме Джейсона на Key Lento: Джейсон получит прибавку Focus."
-      en: "Feed Dolores the snake at Jason's Key Lento house and Jason gets a Focus boost."
+      en: "Feed Dolores, the snake at Jason's Key Lento house, and Jason gets a Focus boost."
     status: verified
     confidence: medium
     spoiler: 1

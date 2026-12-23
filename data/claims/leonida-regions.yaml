@@ -223,7 +223,7 @@ claims:
   - id: keys-southernmost
     statement:
       ru: "Острова Keys лежат на самом юге штата. Цепь островов заканчивается на юго-западе, у Southwind и авиабазы Mile Zero."
-      en: "The Keys are the southernmost part of the state. The island chain ends in the south-west, at Southwind and Mile Zero Air Station."
+      en: "The Keys are the southernmost part of the state. The island chain ends in the southwest, at Southwind and Mile Zero Air Station."
     status: verified
     confidence: medium
     spoiler: 0
@@ -259,7 +259,7 @@ claims:
   - id: vice-dale-southeast
     statement:
       ru: "Vice-Dale лежит на юго-востоке штата, на атлантическом берегу."
-      en: "Vice-Dale lies in the south-east of the state, on the Atlantic coast."
+      en: "Vice-Dale lies in the southeast of the state, on the Atlantic coast."
     status: verified
     confidence: medium
     spoiler: 0
@@ -293,7 +293,7 @@ claims:
   - id: mariana-southwest
     statement:
       ru: "Округ Mariana занимает юго-запад материка и острова Keys. На материке в него входят Grassrivers, Watson Bay и Capri у западного края."
-      en: "Mariana County covers the south-west of the mainland and the Keys. On the mainland it includes Grassrivers, Watson Bay and, on the western edge, Capri."
+      en: "Mariana County covers the southwest of the mainland and the Keys. On the mainland it includes Grassrivers, Watson Bay and, on the western edge, Capri."
     status: verified
     confidence: medium
     spoiler: 0
@@ -309,7 +309,7 @@ claims:
   - id: leonard-borders-vice-dale
     statement:
       ru: "Округ Leonard примыкает к Vice-Dale с севера, в районе Lake Leonida."
-      en: "Leonard County borders Vice-Dale from the north, around Lake Leonida."
+      en: "Leonard County lies north of Vice-Dale and borders it around Lake Leonida."
     status: verified
     confidence: medium
     spoiler: 0
@@ -325,7 +325,7 @@ claims:
   - id: watson-bay-outside-vc
     statement:
       ru: "Watson Bay не район Vice City, а отдельный городок на юго-западе, в округе Mariana."
-      en: "Watson Bay is not a Vice City district but a separate town in the south-west, in Mariana County."
+      en: "Watson Bay is not a Vice City district but a separate town in the southwest, in Mariana County."
     status: verified
     confidence: medium
     spoiler: 0
@@ -377,7 +377,7 @@ claims:
   - id: official-poster-map
     statement:
       ru: "К релизу Rockstar выложила бесплатную карту Leonida для печати, на ней подписаны округа и районы. Это постер, а не карта из игры."
-      en: "At launch Rockstar posted a free printable map of Leonida with counties and districts labelled. It's a poster, not the in-game map."
+      en: "At launch Rockstar posted a free printable map of Leonida with counties and districts labeled. It's a poster, not the in-game map."
     status: verified
     confidence: medium
     spoiler: 0

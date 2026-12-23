@@ -12,7 +12,7 @@
   advice:
     ru: "До конца главы 1 потратьте остаток денег на оружие и татуировки: они останутся, а наличные, текущий счёт и тайник пропадут."
     en: "Spend the rest of your money on weapons and tattoos before Chapter 1 ends: you keep those, while your cash, Checking and the stash are lost."
-  based_on: [ch1-money-lost, ch1-purchased-weapons-kept, ch1-tattoos-kept]
+  based_on: [ch1-money-lost, ch1-unique-weapons-kept, ch1-tattoos-kept]
 
 - id: tip-ch1-no-car-upgrades
   topic: chapter-1-money
@@ -45,5 +45,5 @@
   priority: 6
   advice:
     ru: "До миссии Recalibration переведите в Family Savings, сколько получится, в главе 1 это до $5 000: в конце главы пропадут и наличные, и текущий счёт BuckMe."
-    en: "Before the mission Recalibration, move what you can into Family Savings, up to $5,000 in Chapter 1: at the end of the chapter you lose both your cash and your BuckMe checking account."
+    en: "Before the mission Recalibration, move what you can into Family Savings, up to $5,000 in Chapter 1: at the end of the chapter you lose both your cash and your BuckMe Checking account."
   based_on: [recalibration-cash-lost, ch1-money-lost, ch1-family-savings-survives, family-savings-ch1-cap]

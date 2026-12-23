@@ -16,11 +16,10 @@ sections:
       - sf-trophy
       - sf-trophy-counts
       - sf-trophy-excluded
-      - sf-trophy-moses
       - sf-trophy-others
       - sf-shayna-no-trophy
+      - sf-no-paws-trophy
       - sf-yago-race-trophy
-      - sf-tyrone-no-trophy
       - sf-randy-no-trophy
       - sf-dodos-trophy
   - id: chapter-1
@@ -33,6 +32,10 @@ sections:
       - sf-kirk-rewards
       - sf-shirley
       - sf-kenton-not-missable
+      - sf-kirk-order
+      - sf-kirk-effigies
+      - sf-kirk-finale-place
+      - sf-kirk-first-pay
   - id: chapter-2
     title:
       ru: "С главы 2"
@@ -45,6 +48,21 @@ sections:
       - sf-moses-sultan
       - sf-bret
       - sf-billy
+      - sf-billy-order
+      - sf-billy-sanchez-kept
+      - sf-kyle-order
+      - sf-kyle-farm-pay
+      - sf-kyle-chemicals-choice
+      - sf-kyle-hug-focus
+      - sf-alvan-trophy-room
+      - sf-alvan-three-spots
+      - sf-alvan-alone-loot
+      - sf-moses-yosemite-futo
+      - sf-moses-hellion-bandito
+      - sf-moses-vamos-code
+      - sf-moses-nightblade
+      - sf-bret-unlock
+      - sf-alvan-relationship
   - id: chapter-3
     title:
       ru: "С главы 3"
@@ -71,6 +89,26 @@ sections:
       - sf-no-paws-route
       - sf-no-paws-reward
       - sf-no-paws-missable
+      - sf-billy-mall-rats
+      - sf-billy-impaler
+      - sf-billy-hometown-heroes
+      - sf-papa-order
+      - sf-papa-same-hero
+      - sf-papa-quit-both
+      - sf-papa-whale-start
+      - sf-papa-only-cash
+      - sf-yago-order
+      - sf-yago-bumper
+      - sf-yago-finale-fate
+      - sf-yago-elegy-fee
+      - sf-andy-puff-start
+      - sf-randy-order
+      - sf-randy-coquette-place
+      - sf-tyrone-spin-start
+      - sf-tyrone-gold-w10
+      - sf-tyrone-tips
+      - sf-yasmani-jewelry-pay
+      - sf-yasmani-gold-blammer
   - id: chapter-4
     title:
       ru: "С главы 4"
@@ -92,6 +130,9 @@ sections:
       - sf-shayna-route
       - sf-shayna-raph
       - sf-shayna-loot
+      - sf-pete-mission-names
+      - sf-randy-mamba-place
+      - sf-randy-thrax-place
   - id: other
     title:
       ru: "Остальное"
@@ -106,12 +147,19 @@ sections:
       - sf-dodos-reward
       - sf-dodos-chapter
       - sf-ch5-none
+      - sf-merle-sure-poster
+      - sf-freddie-first-entry
+      - sf-freddie-second-entry
+      - sf-freddie-bunny-pjs
+      - sf-dodos-wait-text
+      - sf-dodos-finale-start
+      - sf-scarlet-sun
 
 claims:
   - id: sf-kirk-start
     statement:
       ru: "Цепочка Кирка (Skunk Ape) из трёх заданий начинается в главе 1 с листовки. Ищите её в баре Skeeter's в Hamlet или в Rusty Anchor на севере Key Lento. Финал открывается только с главы 2."
-      en: "Kirk's Skunk Ape chain of three jobs starts in Chapter 1 with a flyer. Look for it at Skeeter's bar in Hamlet or at the Rusty Anchor in north Key Lento. The finale opens only from Chapter 2."
+      en: "Kirk's Skunk Ape chain of three jobs starts in Chapter 1 with a flyer. Look for it at Skeeter's bar in Hamlet or at the Rusty Anchor in north Key Lento. The finale isn't available until Chapter 2."
     status: verified
     confidence: medium
     spoiler: 1
@@ -148,14 +196,14 @@ claims:
 
   - id: sf-kirk-rewards
     statement:
-      ru: "За первое задание Кирк платит $1 000. В финале он при любом выборе даёт винтовку Mister Mangrove Laird 350, а деньги зависят от решения. Если договориться с Кирком и потом усыпить Mr. Mangrove, дадут $10 000, если усыпить сразу, $5 000. Если выстрелить в Кирка или ни в кого не стрелять, денег не будет."
-      en: "Kirk pays $1,000 for the first job. In the finale he gives you the Mister Mangrove Laird 350 rifle whatever you choose, but the money depends on your choice. Make a deal with Kirk and then sedate Mr. Mangrove for $10,000, or sedate him straight away for $5,000. Shooting Kirk or nobody pays nothing."
+      ru: "В финале своей цепочки Кирк при любом выборе даёт винтовку Mister Mangrove Laird 350, а деньги зависят от решения. Если договориться с Кирком и потом усыпить Mr. Mangrove, дадут $10 000, если усыпить сразу, $5 000. Если выстрелить в Кирка или ни в кого не стрелять, денег не будет."
+      en: "In the finale of his chain Kirk gives you the Mister Mangrove Laird 350 rifle whatever you choose, but the money depends on your choice. Make a deal with Kirk and then sedate Mr. Mangrove for $10,000, or sedate him right away for $5,000. If you shoot Kirk or don't shoot anyone, you get no money."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: vgc-skunk-ape
         note: "Выборы"
@@ -169,7 +217,7 @@ claims:
   - id: sf-kyle
     statement:
       ru: "Цепочка Кайла Маккиттрика из трёх заданий открывается в главе 2 листовкой Pilot Wanted у ресепшена Starlet Motel в Port Gellhorn. Играть можно за обоих героев."
-      en: "Kyle McKittrick's three-job chain opens in Chapter 2 with the Pilot Wanted flyer at the Starlet Motel reception in Port Gellhorn. You can play it as either character."
+      en: "Kyle McKittrick's three-job chain unlocks in Chapter 2 with the Pilot Wanted flyer at the Starlet Motel reception in Port Gellhorn. You can play it as either character."
     status: verified
     confidence: medium
     spoiler: 2
@@ -205,27 +253,27 @@ claims:
 
   - id: sf-alvan
     statement:
-      ru: "Цепочка Алвана из двух заданий открывается в главе 2 плакатом Missing Persons в Port Gellhorn. Денег за неё не дают, но если прийти в финал одному, вырастут отношения."
-      en: "Alvan's two-job chain opens in Chapter 2 with a Missing Persons poster in Port Gellhorn. It pays no money, but going to the finale alone raises the relationship."
+      ru: "Цепочка Алвана из двух заданий открывается в главе 2 плакатом Missing Persons в Port Gellhorn. Денег за неё не дают."
+      en: "Alvan's two-job chain unlocks in Chapter 2 with a Missing Persons poster in Port Gellhorn. It pays no money."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: pushsquare-alvan
         note: "Плакат и финал"
       - source: keengamer-missing-persons-alvan
         note: "То же"
       - source: conquestcapped-sf
-        note: "Отношения"
+        note: "Без денег"
 
   - id: sf-moses
     statement:
       ru: "Цепочка Мозеса из двух заданий открывается в главе 2 после Daily Driver. Первое задание проходите за Люсию."
-      en: "Moses' two-job chain opens in Chapter 2 after Daily Driver. You play the first job as Lucia."
+      en: "Moses' two-job chain unlocks in Chapter 2 after Daily Driver. You play the first job as Lucia."
     status: verified
     confidence: medium
     spoiler: 2
@@ -274,27 +322,31 @@ claims:
 
   - id: sf-billy
     statement:
-      ru: "Цепочка Билли из пяти заданий начинается в главе 2 через Уаймана у Starlet Motel и ведёт в Thrillbilly Mud Club на севере Kelly County. Заканчивается она в главе 3."
-      en: "Billy's five-job chain starts in Chapter 2 through Wyman at the Starlet Motel and leads to the Thrillbilly Mud Club in north Kelly County. It ends in Chapter 3."
+      ru: "Цепочка Билли из пяти заданий открывается в главе 2 после Coffee Break. Начинается она в Thrillbilly Mud Club в Kelly County, про который рассказывает Уайман. Заканчивается в главе 3."
+      en: "Billy's five-job chain unlocks in Chapter 2 after Coffee Break. It starts at the Thrillbilly Mud Club in Kelly County, which Wyman tells you about. It ends in Chapter 3."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: gamespot-missable-missions
         note: "Открытие"
       - source: gamerant-strangers-freaks
-        note: "То же"
+        note: "После Coffee Break"
       - source: gtabase-strangers
-        note: "То же"
+        note: "Открытие"
+      - source: thegamer-trophy-guide
+        note: "Mudclub, Kelly County"
+      - source: gtawiki-sf-vi
+        note: "Начало в клубе, про него говорит Уайман"
 
   - id: sf-yago
     statement:
       ru: "Цепочка Яго доступна только за Джейсона и открывается в главе 3 после Dealer's Choice. Вас ждут гонки Hit 'n' Run в Salton, а в конце вы получите машину Яго, Elegy."
-      en: "Yago's chain is for Jason only and opens in Chapter 3 after Dealer's Choice. You get Hit 'n' Run races in Salton, and Yago's Elegy becomes yours at the end."
+      en: "Yago's chain is for Jason only and unlocks in Chapter 3 after Dealer's Choice. You get Hit 'n' Run races in Salton, and Yago's Elegy becomes yours at the end."
     status: verified
     confidence: medium
     spoiler: 2
@@ -351,7 +403,7 @@ claims:
   - id: sf-andy
     statement:
       ru: "Цепочка Энди (Cellerica) из пяти заданий доступна только за Люсию. Она открывается в главе 3 после Mami Knows Best и Car Service, в доме в Belville."
-      en: "Andy's Cellerica chain of five jobs is for Lucia only. It opens in Chapter 3 after Mami Knows Best and Car Service, at a house in Belville."
+      en: "Andy's Cellerica chain of five jobs is for Lucia only. It unlocks in Chapter 3 after Mami Knows Best and Car Service, at a house in Belville."
     status: verified
     confidence: medium
     spoiler: 2
@@ -386,27 +438,31 @@ claims:
 
   - id: sf-papa-audacity
     statement:
-      ru: "Цепочка Papa Audacity из шести заданий открывается в главе 3 плакатом. Ищите его в лобби дома в Bayside или в сквере на юге Ocean Beach."
-      en: "Papa Audacity's six-job chain opens in Chapter 3 with a poster. Look for it in a Bayside apartment lobby or in the square in south Ocean Beach."
+      ru: "Цепочка Papa Audacity из шести заданий открывается в главе 3 плакатом. Он висит на доске объявлений у выхода из лобби дома в Bayside, где ваша квартира главы 3. Первое задание начинается в парке на юге Ocean Beach."
+      en: "Papa Audacity's six-job chain unlocks in Chapter 3 with a poster. It's on the bulletin board by the lobby exit of the Bayside building where your Chapter 3 apartment is. The first job starts in the park in south Ocean Beach."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-papa-audacity
-        note: "Плакат"
+        note: "Доска в лобби у выхода"
       - source: gamespot-missable-missions
-        note: "То же"
+        note: "Плакат"
       - source: conquestcapped-sf
-        note: "То же"
+        note: "Плакат"
+      - source: pushsquare-papa
+        note: "Доска у выхода, листовка ставит метку"
+      - source: powerpyx-papa
+        note: "Плакат в лобби, старт в парке"
 
   - id: sf-dacitycoin
     statement:
       ru: "Выгоднее всего продать 5000 DacityCoin на вершине трамплина: дадут около $25 250. В лифте выйдет около $22 350, а после прыжка монета обнулится."
-      en: "Sell the 5,000 DacityCoin at the top of the ramp for the best price, about $25,250. In the lift you get about $22,350, and after the jump the coin drops to zero."
+      en: "Sell the 5,000 DacityCoin at the top of the ramp for the best price, about $25,250. In the elevator you get about $22,350, and after the jump the coin drops to zero."
     status: verified
     confidence: medium
     spoiler: 1
@@ -422,7 +478,7 @@ claims:
   - id: sf-randy
     statement:
       ru: "Цепочка Рэнди открывается в главе 3 после Clonin' Keys, Makin' Gs."
-      en: "Randy's chain opens in Chapter 3 after Clonin' Keys, Makin' Gs."
+      en: "Randy's chain unlocks in Chapter 3 after Clonin' Keys, Makin' Gs."
     status: verified
     confidence: medium
     spoiler: 2
@@ -440,15 +496,15 @@ claims:
 
   - id: sf-tyrone
     statement:
-      ru: "Цепочка Тайрона из двух заданий проходит в главе 3. Трофей Spin On This! дают за её финал."
-      en: "Tyrone's two-job chain runs in Chapter 3. You get the Spin On This! trophy for its finale."
+      ru: "Цепочка Тайрона из двух заданий проходит в главе 3. За её финал дают отдельный трофей Spin On This!, а в счёт трофея Strangers & Freaks она не идёт."
+      en: "Tyrone's two-job chain runs in Chapter 3. Its finale has its own trophy, Spin On This!, and the chain doesn't count toward Strangers & Freaks."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: gamerant-strangers-freaks
         note: "Глава 3"
@@ -456,18 +512,24 @@ claims:
         note: "Трофей"
       - source: gtabase-strangers
         note: "Глава и трофей"
+      - source: powerpyx-sf-list
+        note: "В Strangers & Freaks не идёт"
+      - source: gtawiki-sf-vi
+        note: "В Strangers & Freaks не идёт"
+      - source: fextralife-strangers
+        note: "В Strangers & Freaks не идёт"
 
   - id: sf-pilot-pete
     statement:
-      ru: "Цепочка пилота Пита доступна только за Джейсона. Она начинается в главе 4 со звонка вскоре после Pool Day, на аэродроме Sundown Private Airfield в Leonard County."
-      en: "Pilot Pete's chain is for Jason only. It starts in Chapter 4 with a call soon after Pool Day, at Sundown Private Airfield in Leonard County."
-    status: verified
-    confidence: medium
+      ru: "Цепочка пилота Пита доступна только за Джейсона, на аэродроме Sundown Private Airfield в Leonard County. Она начинается в главе 4 со звонка вскоре после Pool Day."
+      en: "Pilot Pete's chain is for Jason only, at Sundown Private Airfield in Leonard County. It starts in Chapter 4 with a call soon after Pool Day."
+    status: disputed
+    confidence: low
     spoiler: 2
     chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: gamerant-strangers-freaks
         note: "Звонок"
@@ -475,6 +537,17 @@ claims:
         note: "То же"
       - source: conquestcapped-sf
         note: "То же"
+    variants:
+      - statement:
+          ru: "Пилот Пит звонит Джейсону ещё в конце главы 3."
+          en: "Pilot Pete calls Jason as early as the end of Chapter 3."
+        sources:
+          - source: pushsquare-pete-torch
+            note: "Ближе к концу главы 3"
+          - source: vandal-pete
+            note: "Глава 3"
+          - source: beebom-sf-list
+            note: "Глава 3"
 
   - id: sf-eddie-acosta
     statement:
@@ -494,54 +567,47 @@ claims:
 
   - id: sf-shayna
     statement:
-      ru: "Звонок Шейны приходит только Люсии, после сюжетной миссии Lawyer Up. Он ограничен по времени: когда оно истечёт, звонок уже не вернётся."
-      en: "Shayna's call is for Lucia only and comes after the story mission Lawyer Up. It's timed: once it expires, it doesn't come back."
+      ru: "Звонок Шейны приходит только Люсии, когда она едет рядом с Hamlet. Он ограничен по времени: если пропустить, не вернётся."
+      en: "Only Lucia gets Shayna's call, when she drives near Hamlet. It's timed: miss it and it won't come back."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: vgc-shayna
-        note: "Окно"
+        note: "Рядом с Hamlet, пропускается"
       - source: gamerant-strangers-freaks
         note: "Пропускается"
+      - source: keengamer-shayna
+        note: "Только Люсия"
+      - source: ppe-shayna
+        note: "По дороге в Hamlet"
 
   - id: sf-shayna-chapter
     statement:
-      ru: "Звонок Шейны приходит в главе 4, после миссии Lawyer Up."
-      en: "Shayna's call comes in Chapter 4, after the mission Lawyer Up."
-    status: disputed
+      ru: "Звонок Шейны возможен с конца главы 3 и в главе 4."
+      en: "Shayna's call can come from late Chapter 3 into Chapter 4."
+    status: verified
     confidence: medium
     spoiler: 2
-    chapter_min: 4
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-22
     sources:
-      - source: gamerant-strangers-freaks
-        note: "Глава 4"
-      - source: keengamer-walkthrough
-        note: "То же"
-      - source: powerpyx-shayna-char
-        note: "Глава 4, перед Power Play"
+      - source: ppe-shayna
+        note: "Под конец главы 3, по дороге в Hamlet"
+      - source: powerpyx-shayna-walk
+        note: "Главы 3 и 4, после South Leonida Real Estate"
       - source: vgc-shayna
-        note: "После Lawyer Up"
-      - source: vgc-lawyer-up
-        note: "Lawyer Up в главе 4"
-    variants:
-      - statement:
-          ru: "Звонок Шейны приходит в главе 3."
-          en: "Shayna's call comes in Chapter 3."
-        sources:
-          - source: conquestcapped-sf
-            note: "Глава 3"
-          - source: gtabase-strangers
-            note: "То же"
-          - source: ppe-shayna
-            note: "Под конец главы 3, по дороге в Hamlet"
+        note: "Глава 4, после Lawyer Up"
+      - source: keengamer-shayna
+        note: "Глава 4, после Lawyer Up"
+      - source: gtawiki-sf-vi
+        note: "В разделе главы 3"
 
   - id: sf-shirley
     statement:
@@ -579,14 +645,14 @@ claims:
 
   - id: sf-dr-merle
     statement:
-      ru: "Задание доктора Мерла начинается с плаката STOP! DON'T FLUSH в туалете на Corsair Key. Отсканируйте QR через WAiNK, ответьте TRUTH и приезжайте на встречу в Frank's Waffles в Tequesta. В награду у героя, которым вы играли, навсегда вырастет максимальная выносливость."
-      en: "Dr. Merle's job starts with the STOP! DON'T FLUSH poster in a toilet on Corsair Key. Scan the QR with WAiNK, answer TRUTH and go to the meeting at Frank's Waffles in Tequesta. The reward is a permanent max stamina boost for the character you played as."
+      ru: "Задание доктора Мерла The Final Flush начинается с плаката STOP! DON'T FLUSH в туалете на Corsair Key. Отсканируйте QR через WAiNK, ответьте TRUTH и приезжайте на встречу в Frank's Waffles в Tequesta. В награду у героя, которым вы играли, навсегда вырастет максимальная выносливость."
+      en: "Dr. Merle's job, The Final Flush, starts with the STOP! DON'T FLUSH poster in a restroom on Corsair Key. Scan the QR code with WAiNK, answer TRUTH and go to the meeting at Frank's Waffles in Tequesta. The reward is a permanent max stamina boost for the character you played as."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: vgc-final-flush
         note: "Плакат и награда"
@@ -594,11 +660,13 @@ claims:
         note: "То же"
       - source: gamerant-strangers-freaks
         note: "То же"
+      - source: niadb-stat-boosts
+        note: "Corsair Key, Frank's Waffles"
 
   - id: sf-freddie
     statement:
-      ru: "Фредди живёт на северном берегу Lake Leonida. Сначала проникните на базу, и через 2 или 3 игровых дня придёт сообщение. После задания в погоде навсегда появятся ураганы, а Benefactor Dubsta Фредди можно забрать."
-      en: "Freddie lives on the north shore of Lake Leonida. Break into the base first, and a message comes 2 or 3 game days later. After the job hurricanes join the weather for good, and you can take Freddie's Benefactor Dubsta."
+      ru: "Фредди живёт на северном берегу Lake Leonida. Сначала проникните на его базу, и через 2 или 3 игровых дня придёт сообщение. После задания в погоде навсегда появятся ураганы, а Benefactor Dubsta Фредди можно забрать."
+      en: "Freddie lives on the north shore of Lake Leonida. Break into his compound first, and a message comes 2 or 3 in-game days later. After the job, hurricanes join the weather for good, and you can take Freddie's Benefactor Dubsta."
     status: verified
     confidence: medium
     spoiler: 1
@@ -615,45 +683,53 @@ claims:
 
   - id: sf-freddie-money
     statement:
-      ru: "Если уйти от Фредди, он заплатит около $6 250. Если остаться, вам достанется его Benefactor Dubsta, а Люсии ещё и пижама. Платят ли тем, кто остался, источники расходятся."
-      en: "If you leave Freddie, he pays about $6,250. If you stay, you get his Benefactor Dubsta, plus pyjamas for Lucia. Sources disagree on whether staying also pays cash."
+      ru: "Если остаться у Фредди, вы получите $10 000 и его Benefactor Dubsta. Регистрация машины стоит $6 250."
+      en: "If you stay with Freddie, you get $10,000 and his Benefactor Dubsta. Registering the car costs $6,250."
     status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
-      - source: gfinity-freddie
-        note: "Около $6000"
-      - source: vgc-freddie
-        note: "$6250 за уход, Dubsta за то, чтобы остаться"
-      - source: thegamer-hurricane
-        note: "Чуть больше $6000"
-      - source: beebom-hurricane
-        note: "$6250, пижама Люсии"
+      - source: pushsquare-freddie
+        note: "$10000 и Dubsta, её регистрация $6250"
+      - source: powerpyx-freddie
+        note: "$10000 при любом выборе"
+      - source: screenrant-freddie
+        note: "До $10000"
+      - source: gtawiki-freddie
+        note: "За то, чтобы остаться, платят"
     variants:
       - statement:
-          ru: "Если остаться, Фредди тоже платит: до $10 000 или $7 500 вместе с Dubsta."
-          en: "If you stay, Freddie pays cash too: up to $10,000, or $7,500 plus the Dubsta."
+          ru: "Если уйти от Фредди, он заплатит около $6 250. Если остаться, денег не будет, только Dubsta, а Люсии ещё и пижама."
+          en: "If you leave Freddie, he pays about $6,250. If you stay, there is no cash, only the Dubsta, plus pajamas for Lucia."
         sources:
-          - source: screenrant-freddie
-            note: "До $10000"
+          - source: gfinity-freddie
+            note: "Около $6000"
+          - source: vgc-freddie
+            note: "$6250 за уход, Dubsta за то, чтобы остаться"
+          - source: thegamer-hurricane
+            note: "Чуть больше $6000"
+          - source: beebom-hurricane
+            note: "$6250, пижама Люсии"
+      - statement:
+          ru: "Если остаться, Фредди заплатит $7 500 и отдаст Dubsta."
+          en: "If you stay, Freddie pays $7,500 and gives you the Dubsta."
+        sources:
           - source: gamerant-hurricane
             note: "$7500 и Dubsta"
-          - source: gtawiki-freddie
-            note: "За то, чтобы остаться, платят"
       - statement:
-          ru: "Фредди платит $10 000 при любом выборе, останетесь вы или уйдёте."
-          en: "Freddie pays $10,000 whichever you choose, stay or leave."
+          ru: "Если остаться, Фредди заплатит $5 000."
+          en: "If you stay, Freddie pays $5,000."
         sources:
-          - source: powerpyx-freddie
-            note: "$10000 при любом выборе"
+          - source: vandal-freddie
+            note: "$5 000"
 
   - id: sf-dodos-rising
     statement:
       ru: "Цепочка Dodos Rising из четырёх заданий начинается с протеста на дороге к югу от аэропорта VCIA."
-      en: "The Dodos Rising chain of four jobs starts with a protest on the road south of VCIA airport."
+      en: "The Dodos Rising chain of four jobs starts with a protest on the road south of VCIA."
     status: verified
     confidence: medium
     spoiler: 1
@@ -668,19 +744,29 @@ claims:
 
   - id: sf-trophy
     statement:
-      ru: "Трофей Strangers & Freaks (серебро) дают за 8 цепочек, но игра не показывает, какие из них идут в счёт."
-      en: "The Strangers & Freaks trophy (silver) takes 8 chains, but the game doesn't show which ones count."
+      ru: "Трофей Strangers & Freaks (серебро) дают за 8 цепочек, а в счёт идут девять, так что одну можно пропустить. Какие именно, игра не показывает. Цепочки Билли и Энди не засчитываются."
+      en: "The Strangers & Freaks trophy (silver) takes eight chains. Nine count toward it, so you can skip one. The game doesn't show which ones count. Billy's and Andy's chains don't count."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-trophy-guide
         note: "Серебро, 8"
       - source: gtawiki-sf-trophy
         note: "Описание из игры"
+      - source: pushsquare-trophy
+        note: "8 цепочек"
+      - source: gamesradar-trophy-list
+        note: "8 цепочек"
+      - source: gamerant-strangers-freaks
+        note: "Билли и Энди не идут"
+      - source: fextralife-strangers
+        note: "Билли и Энди не идут"
+      - source: keengamer-sf-list
+        note: "Восемь цепочек, Dodos Rising запасная девятая"
 
   - id: sf-trophy-counts
     statement:
@@ -706,42 +792,32 @@ claims:
 
   - id: sf-trophy-excluded
     statement:
-      ru: "Цепочки Ясмани и Эдди Акосты не идут в счёт трофея Strangers & Freaks."
-      en: "Yasmani's and Eddie Acosta's chains don't count toward the Strangers & Freaks trophy."
+      ru: "Цепочки Мозеса, Ясмани и Эдди Акосты не идут в счёт трофея Strangers & Freaks."
+      en: "Moses', Yasmani's and Eddie Acosta's chains don't count toward the Strangers & Freaks trophy."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: gamerant-strangers-freaks
         note: "Не идут"
       - source: gtabase-strangers
-        note: "То же"
+        note: "Ясмани и Эдди не идут"
       - source: sixlore-sf
-        note: "То же"
-
-  - id: sf-trophy-moses
-    statement:
-      ru: "Цепочка Мозеса не идёт в счёт трофея Strangers & Freaks."
-      en: "Moses' chain doesn't count toward the Strangers & Freaks trophy."
-    status: verified
-    confidence: medium
-    spoiler: 2
-    chapter_min: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
-    sources:
-      - source: gamerant-strangers-freaks
-        note: "Не идёт"
+        note: "Ясмани и Эдди не идут"
       - source: gtawiki-sf-vi
-        note: "Не нужны для трофея"
+        note: "Все три не нужны, правка 2026-12-20"
+      - source: powerpyx-trophy
+        note: "Все три не идут"
+      - source: alcasthq-strangers
+        note: "Все три не идут"
       - source: gameshorizon-sf-trophy
         note: "Восемь цепочек без Мозеса"
-      - source: powerpyx-trophy
-        note: "Мозес в трофей не идёт"
+      - source: keengamer-sf-list
+        note: "Восемь названы, этих трёх нет"
+
 
   - id: sf-trophy-others
     statement:
@@ -766,7 +842,7 @@ claims:
   - id: sf-patch-optional-missions
     statement:
       ru: "По заметкам Rockstar, в записи от 30 ноября исправлены застревание прогресса необязательных миссий и переключение героя после Missing Tourists в главе 3. Ни одна цепочка Strangers & Freaks там не названа."
-      en: "According to Rockstar's notes, the 30 November entry fixes stuck optional mission progress and character switching after Missing Tourists in Chapter 3. It names no Strangers & Freaks chain."
+      en: "According to Rockstar's notes, the November 30 entry fixes stuck optional mission progress and character switching after Missing Tourists in Chapter 3. It names no Strangers & Freaks chain."
     status: verified
     confidence: high
     spoiler: 1
@@ -833,14 +909,14 @@ claims:
 
   - id: sf-pete-backseat-pilot
     statement:
-      ru: "Задание Backseat Pilot дают на Wild Hog Airfield в округе Kelly. Сделайте семь сбросов за два игровых часа, потом верните самолёт в ангар."
-      en: "You get Backseat Pilot at Wild Hog Airfield in Kelly County. Make seven drops within two in-game hours, then return the plane to the hangar."
-    status: verified
-    confidence: medium
+      ru: "В Backseat Pilot, которое Пит даёт на Wild Hog Airfield в округе Kelly, сделайте семь сбросов за два игровых часа, потом верните самолёт в ангар."
+      en: "In Backseat Pilot, which Pete gives you at Wild Hog Airfield in Kelly County, make seven drops within two in-game hours, then return the plane to the hangar."
+    status: disputed
+    confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: finalboss-pete
         note: "Wild Hog, семь, два часа"
@@ -850,11 +926,20 @@ claims:
         note: "Kelly County, 7 точек, 2 часа"
       - source: gtaboom-backseat-pilot
         note: "Wild Hog, вернуть в ангар"
+    variants:
+      - statement:
+          ru: "Семь сбросов в Backseat Pilot, задании Пита, надо закончить до полуночи, иначе заплатят меньше."
+          en: "Finish the seven drops in Pete's job Backseat Pilot before midnight, or you get paid less."
+        sources:
+          - source: pushsquare-pete-backseat
+            note: "Срок до полуночи"
+          - source: vandal-pete
+            note: "До полуночи дают бонус"
 
   - id: sf-pete-deliveries-unlock
     statement:
       ru: "После Backseat Pilot Пит позвонит, и сразу откроются две доставки, Southpoint Airfield и Avery Allen & Co. Их можно пройти в любом порядке. Deliver Packages идёт последней и закрывает цепочку."
-      en: "After Backseat Pilot Pete calls, and two runs open together, Southpoint Airfield and Avery Allen & Co. You can do them in any order. Deliver Packages comes last and closes the chain."
+      en: "After Backseat Pilot, Pete calls, and two runs open together, Southpoint Airfield and Avery Allen & Co. You can do them in any order. Deliver Packages comes last and closes the chain."
     status: verified
     confidence: medium
     spoiler: 2
@@ -870,7 +955,7 @@ claims:
   - id: sf-pete-deadlines
     statement:
       ru: "В каждой из трёх поздних доставок Пита семь посылок и свой срок: Southpoint до 20:00, Avery Allen & Co. до 14:00, Deliver Packages до 08:00. $20 000 платят, только если успеть со всеми семью."
-      en: "Each of Pete's three later runs has seven packages and a deadline: Southpoint by 20:00, Avery Allen & Co. by 14:00, Deliver Packages by 08:00. You get the $20,000 only if all seven arrive in time."
+      en: "Each of Pete's three later runs has seven packages and a deadline: Southpoint by 8 PM, Avery Allen & Co. by 2 PM, Deliver Packages by 8 AM. You get the $20,000 only if all seven arrive in time."
     status: verified
     confidence: medium
     spoiler: 2
@@ -886,7 +971,7 @@ claims:
   - id: sf-eddie-party-trigger
     statement:
       ru: "Во время Pool Day Эдди сам подойдёт к вам у бара, а через несколько игровых дней пригласит на вечеринку в Heathcliff Heights. Идти можно за Джейсона или за Люсию, но только в одиночку."
-      en: "During Pool Day Eddie comes up to you at the bar on his own, and a few game days later he invites you to a party at Heathcliff Heights. You can go as Jason or Lucia, but only alone."
+      en: "During Pool Day, Eddie comes up to you at the bar on his own, and a few in-game days later he invites you to a party at Heathcliff Heights. You can go as Jason or Lucia, but only alone."
     status: verified
     confidence: medium
     spoiler: 2
@@ -902,13 +987,13 @@ claims:
   - id: sf-eddie-demand
     statement:
       ru: "На крыше Эдди требует вложить $50 000 в его криптовалюту. Если заплатить, вы получите только картинку NFT. С крыши уходят на мотоцикле по солнечным панелям."
-      en: "On the roof Eddie demands that you invest $50,000 in his crypto. If you pay, all you get is an NFT image. You leave the roof on a bike over the solar panels."
+      en: "On the roof Eddie demands that you invest $50,000 in his crypto. If you pay, all you get is an NFT image. You leave the roof on a motorcycle over the solar panels."
     status: disputed
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-eddie
         note: "$50000, NFT, панели"
@@ -920,6 +1005,8 @@ claims:
           en: "Eddie demands $20,000."
         sources:
           - source: ppe-eddie
+            note: "$20000"
+          - source: xboxplay-eddie
             note: "$20000"
 
   - id: sf-eddie-no-followup
@@ -1165,24 +1252,6 @@ claims:
           - source: gtawiki-sf-vi
             note: "Race Against Yago: No"
 
-  - id: sf-tyrone-no-trophy
-    statement:
-      ru: "Цепочка Тайрона не идёт в счёт трофея Strangers & Freaks, у неё есть свой: Spin On This!"
-      en: "Tyrone's chain doesn't count toward the Strangers & Freaks trophy. It has its own: Spin On This!"
-    status: verified
-    confidence: medium
-    spoiler: 2
-    chapter_min: 3
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: powerpyx-sf-list
-        note: "Не идёт"
-      - source: gtawiki-sf-vi
-        note: "Не идёт"
-      - source: fextralife-strangers
-        note: "Не идёт"
 
   - id: sf-randy-no-trophy
     statement:
@@ -1206,7 +1275,7 @@ claims:
   - id: sf-no-paws-start
     statement:
       ru: "С главы 3 ночью, с 21:00 до 04:00, на Miramar Drive в Crosstown может появиться Чейз в оранжевом костюме лиса, которого окружила полиция. Встреча случайная, метки у неё нет, подойдёт любой герой."
-      en: "From Chapter 3, at night between 21:00 and 04:00, you may find Chase on Miramar Drive in Crosstown, in an orange fox costume and cornered by police. The encounter is random and unmarked, and either character can take it."
+      en: "From Chapter 3, at night between 9 PM and 4 AM, you may find Chase on Miramar Drive in Crosstown, in an orange fox costume and cornered by police. The encounter is random and unmarked, and either character can take it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -1290,20 +1359,22 @@ claims:
     statement:
       ru: "No Paws Clause в трофей Strangers & Freaks не идёт."
       en: "No Paws Clause does not count toward the Strangers & Freaks trophy."
-    status: unverified
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: gamerant-strangers-freaks
         note: "Не идёт"
+      - source: keengamer-sf-list
+        note: "В список зачётных не входит"
 
   - id: sf-dodos-order
     statement:
       ru: "Dodos Rising начинается у протеста к югу от аэропорта VCIA или у Oceanarium на Catalan Key. Bring Out the Chimp и Sisters of the Sea проходите в любом порядке, за ними идёт Twin Flames, потом Dodo, Rise!"
-      en: "Dodos Rising starts at the protest south of VCIA or at the Oceanarium on Catalan Key. Do Bring Out the Chimp and Sisters of the Sea in any order, then comes Twin Flames, then Dodo, Rise!"
+      en: "Dodos Rising starts at the protest south of VCIA or at the Oceanarium on Catalan Key. Do Bring Out the Chimp and Sisters of the Sea in any order. After them comes Twin Flames, and then Dodo, Rise!"
     status: verified
     confidence: medium
     spoiler: 2
@@ -1371,7 +1442,7 @@ claims:
   - id: sf-ch5-none
     statement:
       ru: "В главе 5 новые цепочки Strangers & Freaks не открываются."
-      en: "No new Strangers & Freaks chains open in Chapter 5."
+      en: "No new Strangers & Freaks chains unlock in Chapter 5."
     status: verified
     confidence: medium
     spoiler: 2
@@ -1385,3 +1456,897 @@ claims:
         note: "Раздела главы 5 нет"
       - source: gtawiki-sf-vi
         note: "Записей главы 5 нет"
+
+  - id: sf-billy-order
+    statement:
+      ru: "Пять заданий Билли идут так: Thrillbillies; Twist Wrist, Smash, Grab; Mall Rats; The Impaler; Hometown Heroes."
+      en: "Billy's five jobs go in this order: Thrillbillies; Twist Wrist, Smash, Grab; Mall Rats; The Impaler; Hometown Heroes."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-sf-list
+        note: "Все пять по порядку"
+      - source: vandal-billy
+        note: "Тот же порядок"
+
+  - id: sf-billy-sanchez-kept
+    statement:
+      ru: "Twist Wrist, Smash, Grab начинается в Port Gellhorn, когда Билли пришлёт сообщение. Мотоцикл Sanchez после задания остаётся вам."
+      en: "Twist Wrist, Smash, Grab starts in Port Gellhorn once Billy texts you. You keep the Sanchez dirt bike after the job."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vandal-billy
+        note: "Мотоцикл остаётся"
+      - source: vgc-twist-wrist
+        note: "Мотоцикл остаётся"
+      - source: pushsquare-twist-wrist
+        note: "Начинается после сообщения"
+
+  - id: sf-billy-mall-rats
+    statement:
+      ru: "Mall Rats, третье задание Билли, открывается в главе 3 его сообщением. Вы грабите ювелирный в торговом центре в Ocean Beach на мотоциклах и получаете $12 000."
+      en: "Mall Rats, Billy's third job, opens in Chapter 3 with his text. You rob a mall jewelry store in Ocean Beach on dirt bikes and get $12,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-mall-rats
+        note: "Глава 3, $12 000"
+      - source: vandal-billy
+        note: "Глава 3, один герой, $12 000"
+      - source: gtaboom-mall-rats
+        note: "$12 000"
+
+  - id: sf-billy-impaler
+    statement:
+      ru: "В задании Билли The Impaler вы угоняете полицейский Impaler со штрафстоянки участка в Ambrosia. Попасть туда можно через крышу, забравшись по клетке с газовыми баллонами. Денег не дадут, зато откроется Hometown Heroes."
+      en: "In Billy's job The Impaler you steal a police Impaler from the impound lot of the Ambrosia police station. Get in over the roof, climbing the gas cylinder cage. It pays nothing, but it unlocks Hometown Heroes."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vandal-billy
+        note: "Стоянка, крыша, клетка, без награды"
+      - source: gtaboom-impaler
+        note: "Тот же путь"
+      - source: gtawiki-impaler
+        note: "Открывает Hometown Heroes"
+
+  - id: sf-billy-hometown-heroes
+    statement:
+      ru: "Hometown Heroes, последнее задание Билли, открывается после The Impaler, когда он напишет. Вы тараните гоночные машины, грабите сейф и отбиваетесь. Заплатят $10 000."
+      en: "Hometown Heroes, Billy's last job, opens after The Impaler once he texts you. You ram race cars, rob a safe and fight your way out. It pays $10,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vandal-billy
+        note: "$10 000"
+      - source: gtaboom-hometown-heroes
+        note: "$10 000"
+
+  - id: sf-kyle-order
+    statement:
+      ru: "Три задания Кайла: Check Out McKittrick Farm, Collect Chemicals for Kyle и Buddy?. Каждое следующее начинается с его сообщения через какое-то время после предыдущего."
+      en: "Kyle's three jobs are Check Out McKittrick Farm, Collect Chemicals for Kyle and Buddy?. Each next one starts with his text some time after the last."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-kyle-chemicals
+        note: "Через несколько игровых дней"
+      - source: vandal-kyle
+        note: "Через какое-то время"
+      - source: keengamer-sf-list
+        note: "Названия"
+
+  - id: sf-kyle-farm-pay
+    statement:
+      ru: "В Check Out McKittrick Farm, первом задании Кайла, вы опрыскиваете с кукурузника три отмеченных участка поля. Кайл платит $400."
+      en: "In Check Out McKittrick Farm, Kyle's first job, you fly a crop duster and spray three marked parts of the field. Kyle pays $400."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-mckittrick-farm
+        note: "Три участка, $400"
+      - source: vandal-kyle
+        note: "$400"
+
+  - id: sf-kyle-chemicals-choice
+    statement:
+      ru: "В Collect Chemicals for Kyle фургон с химикатами можно купить или угнать. Кайл платит только $1 000, поэтому выгоднее угнать."
+      en: "In Collect Chemicals for Kyle you can buy the van of chemicals or steal it. Kyle pays only $1,000, so stealing it is the better deal."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vandal-kyle
+        note: "Цена фургона выше награды $1 000"
+      - source: pushsquare-kyle-chemicals
+        note: "Советуют угнать, $1 000"
+
+  - id: sf-kyle-hug-focus
+    statement:
+      ru: "Если в Buddy? пощадить Кайла и согласиться на объятия, вы потеряете часть здоровья, но прокачаете Focus. Второго шанса не будет."
+      en: "If you spare Kyle in Buddy? and accept his hug, you lose some health but get a Focus upgrade. You won't get a second chance."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vandal-kyle
+        note: "Минус до 20% здоровья, плюс к Focus"
+      - source: gtawiki-buddy
+        note: "Урон и прибавка Focus"
+
+  - id: sf-alvan-trophy-room
+    statement:
+      ru: "Улики для цепочки Алвана лежат в заброшенном складе напротив мастерской Мозеса в Port Gellhorn. Пролезьте через дыру в боковой стене и сфотографируйте три набора улик."
+      en: "The clues for Alvan's chain are in an abandoned warehouse across from Moses' shop in Port Gellhorn. Crawl in through the gap in the side wall and photograph the three sets of evidence."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-missing-persons
+        note: "Склад напротив мастерской"
+      - source: pushsquare-missing-tourists
+        note: "Лаз в стене"
+      - source: vandal-alvan
+        note: "Дыра сбоку, три снимка"
+
+  - id: sf-alvan-three-spots
+    statement:
+      ru: "Трёх пропавших туристов из цепочки Алвана ищите в багажнике розовой машины на свалке у Pay 'n' Spray, под полом трейлера у водонапорной башни на севере и в затопленной машине к западу от Port Gellhorn, у Wild Hog Point."
+      en: "Look for the three missing tourists of Alvan's chain in the trunk of a pink car at the junkyard by the Pay 'n' Spray, under the floor of a trailer by the water tower in the north, and in a sunken car west of Port Gellhorn, near Wild Hog Point."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-missing-persons
+        note: "Те же три места"
+      - source: beebom-missing-persons
+        note: "Те же три места"
+      - source: pushsquare-missing-tourists
+        note: "Те же три места"
+
+  - id: sf-alvan-alone-loot
+    statement:
+      ru: "На финал цепочки Алвана, Missing Person, идите в одиночку: тогда вы попадёте в заброшенную шахту, где лежат Island Poacher FF-50, Mahi Nipper .38 и Mason and Keen Longshot. Вдвоём задание закончится на складе, и шахты не будет."
+      en: "Go to Missing Person, the finale of Alvan's chain, alone: then you reach the abandoned mine with the Island Poacher FF-50, Mahi Nipper .38 and Mason and Keen Longshot. As a pair, the job ends in the warehouse and you never see the mine."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-missing-persons
+        note: "Шахта и оружие, если прийти одному"
+      - source: beebom-missing-persons
+        note: "То же"
+      - source: pushsquare-alvan
+        note: "В одиночку задание длиннее"
+
+  - id: sf-moses-yosemite-futo
+    statement:
+      ru: "Из машин для Мозеса Declasse Yosemite 1500 стоит на Bastion Street в Port Gellhorn на крюке эвакуатора, а Karin Futo спрятан в складе на южном краю Draper Island."
+      en: "Of the cars Moses wants, the Declasse Yosemite 1500 is on Bastion Street in Port Gellhorn, hooked to a tow truck, and the Karin Futo is in a warehouse at the southern tip of Draper Island."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-moses-dropoffs
+        note: "Оба места"
+      - source: keengamer-moses-dropoffs
+        note: "Оба места"
+      - source: gtaboom-moses-thefts
+        note: "Оба места"
+
+  - id: sf-moses-hellion-bandito
+    statement:
+      ru: "Из машин для Мозеса Annis Hellion стоит у бунгало на Orchard Avenue, к югу от его мастерской: там надо отвлечь собаку. BF Bandito ездит на северо-востоке Buckskin Swamp."
+      en: "Of the cars Moses wants, the Annis Hellion is outside a bungalow on Orchard Avenue, south of his shop: distract the dog there. The BF Bandito drives around the northeast of Buckskin Swamp."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-moses-dropoffs
+        note: "Оба места"
+      - source: keengamer-moses-dropoffs
+        note: "Оба места"
+      - source: vandal-moses
+        note: "Собака, Bandito в движении"
+
+  - id: sf-moses-vamos-code
+    statement:
+      ru: "Declasse Vamos для Мозеса заперт в гараже на Rockledge Road рядом с Grayson. Код от двери: 2727."
+      en: "Moses' Declasse Vamos is locked in a garage on Rockledge Road near Grayson. The door code is 2727."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-moses-dropoffs
+        note: "2727"
+      - source: keengamer-moses-dropoffs
+        note: "2727"
+      - source: vandal-moses
+        note: "2727"
+
+  - id: sf-moses-nightblade
+    statement:
+      ru: "Western Nightblade для Мозеса стоит в клубе байкеров Final Chapter на Birch Street в Ambrosia, на первом этаже."
+      en: "Moses' Western Nightblade is on the ground floor of the Final Chapter biker club on Birch Street in Ambrosia."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-moses-dropoffs
+        note: "Первый этаж клуба"
+      - source: keengamer-moses-dropoffs
+        note: "Клуб байкеров"
+      - source: gtaboom-moses-thefts
+        note: "Первый этаж"
+
+  - id: sf-bret-unlock
+    statement:
+      ru: "Брет пишет Джейсону после миссии Coffee Break."
+      en: "Bret texts Jason after the mission Coffee Break."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "После Coffee Break"
+      - source: gtawiki-strangers-freaks
+        note: "После Coffee Break"
+    variants:
+      - statement:
+          ru: "Брет пишет Джейсону сразу после Breakfast Run."
+          en: "Bret texts Jason right after Breakfast Run."
+        sources:
+          - source: pushsquare-bret
+            note: "После Breakfast Run"
+
+  - id: sf-kirk-order
+    statement:
+      ru: "Три задания Кирка: Search for the Skunk Ape, Search for Tree Effigies и Help Kirk Find Mr. Mangrove."
+      en: "Kirk's three jobs are Search for the Skunk Ape, Search for Tree Effigies and Help Kirk Find Mr. Mangrove."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-kirk-effigies
+        note: "Второе задание"
+      - source: pushsquare-kirk-mangrove
+        note: "Третье задание"
+      - source: gamerant-strangers-freaks
+        note: "Все три"
+
+  - id: sf-kirk-effigies
+    statement:
+      ru: "Во втором задании Кирка найдите три чучела: это деревья, из которых растёт тело. Зона поиска отмечена в Gullet Marsh, а Focus их подсвечивает. Денег за это не дают."
+      en: "For Kirk's second job, find three effigies: trees with a body growing out of them. The search area is marked in Gullet Marsh, and Focus highlights them. The job pays nothing."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-kirk-effigies
+        note: "Gullet Marsh, три, без награды"
+      - source: vandal-kirk
+        note: "Три, Focus подсвечивает, без награды"
+
+  - id: sf-kirk-finale-place
+    statement:
+      ru: "О финале Кирк напишет через несколько игровых дней после чучел. Приезжайте к озеру Cottonmouth Lake ночью."
+      en: "Kirk texts you about the finale a few game days after the effigies. Go to Cottonmouth Lake at night."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-kirk-mangrove
+        note: "Через несколько дней, ночью, у Cottonmouth Lake"
+      - source: vandal-kirk
+        note: "То же"
+      - source: gtawiki-strangers-freaks
+        note: "Ночью, Cottonmouth Lake"
+
+  - id: sf-papa-order
+    statement:
+      ru: "Шесть заданий Papa Audacity идут так: The Unknown Stuntman; Trial by Tire; Quit Your Job, Sell Your House; AudaCity Stunts; Catching a Whale; The Audacity."
+      en: "Papa Audacity's six jobs go in this order: The Unknown Stuntman; Trial by Tire; Quit Your Job, Sell Your House; AudaCity Stunts; Catching a Whale; The Audacity."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-papa-audacity
+        note: "Все шесть"
+      - source: gamepro-dacitycoin
+        note: "Все шесть"
+
+  - id: sf-papa-same-hero
+    statement:
+      ru: "Подумайте, кем проходить The Unknown Stuntman, первое задание Papa Audacity: второе, Trial by Tire в La Perle, доступно только этому герою."
+      en: "Think about who does The Unknown Stuntman, Papa Audacity's first job: only that character can do the second one, Trial by Tire in La Perle."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-papa-tire
+        note: "Только тот же герой"
+      - source: gamepro-dacitycoin
+        note: "Только тот же герой"
+      - source: keengamer-papa-audacity
+        note: "Только тот же герой"
+
+  - id: sf-papa-quit-both
+    statement:
+      ru: "Quit Your Job, Sell Your House для Papa Audacity начинается у Peacock Bay Condominiums. Прийти должны и Джейсон, и Люсия."
+      en: "Papa Audacity's Quit Your Job, Sell Your House starts at the Peacock Bay Condominiums. Both Jason and Lucia have to come."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-papa-quit
+        note: "Нужны оба"
+      - source: keengamer-papa-audacity
+        note: "Место, оба героя"
+      - source: gamepro-dacitycoin
+        note: "Место, оба героя"
+
+  - id: sf-papa-whale-start
+    statement:
+      ru: "Catching a Whale, пятое задание Papa Audacity, начинается на аэродроме Sundown Private Airfield в Leonard County после всех семи трюков. Денег за него не дают."
+      en: "Catching a Whale, Papa Audacity's fifth job, starts at Sundown Private Airfield in Leonard County after all seven stunts. It pays no cash."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-papa-whale
+        note: "Без награды"
+      - source: keengamer-papa-audacity
+        note: "Место, после семи трюков"
+      - source: vandal-papa-audacity
+        note: "Только монеты"
+
+  - id: sf-papa-only-cash
+    statement:
+      ru: "Из заданий Papa Audacity деньги приносит только последнее, The Audacity, и то с продажи DacityCoin. Вечеринка проходит в Neo Paloma Apartments в Tequesta, приглашение придёт сообщением."
+      en: "Of Papa Audacity's jobs only the last one, The Audacity, brings cash, and it comes from selling DacityCoin. The party is at the Neo Paloma Apartments in Tequesta, and the invitation comes by text."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-papa-finale
+        note: "Место, деньги с продажи монет"
+      - source: keengamer-papa-audacity
+        note: "Место, продать можно только здесь"
+
+  - id: sf-yago-order
+    statement:
+      ru: "Задания Яго идут так: Join a Street Race, Bumper to Bumper, Race Against Yago, Brother to Brother. Между ними проходит по несколько игровых дней."
+      en: "Yago's jobs go like this: Join a Street Race, Bumper to Bumper, Race Against Yago, Brother to Brother. There are a few game days between them."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-yago
+        note: "Все четыре"
+      - source: pushsquare-yago-race
+        note: "Порядок, паузы"
+      - source: vandal-yago
+        note: "Тот же порядок"
+
+  - id: sf-yago-bumper
+    statement:
+      ru: "Bumper to Bumper, второе задание Яго, начинается у ресторана в Little Cuba, только за Джейсона. Детали для машины вам ничего не стоят, а Яго платит $500. Если метка закрыта, вернитесь в другое время дня."
+      en: "Bumper to Bumper, Yago's second job, starts at a restaurant in Little Cuba, as Jason only. The car parts cost you nothing, and Yago pays $500. If the marker is locked, come back at another time of day."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-yago
+        note: "$500, детали за счёт Яго, закрытая метка"
+      - source: pushsquare-yago-bumper
+        note: "Little Cuba, Джейсон, $500"
+      - source: vandal-yago
+        note: "Детали бесплатно, $500"
+
+  - id: sf-yago-finale-fate
+    statement:
+      ru: "Brother to Brother, финал цепочки Яго, начинается у задней двери ресторана в Little Cuba. Чем закончится история Яго, от вашего выбора не зависит."
+      en: "Brother to Brother, the finale of Yago's chain, starts at the restaurant's back door in Little Cuba. How Yago's story ends doesn't depend on your choice."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-yago-brother
+        note: "Итог один при любом выборе"
+      - source: keengamer-yago
+        note: "Итог один при любом выборе"
+
+  - id: sf-yago-elegy-fee
+    statement:
+      ru: "Зарегистрировать Elegy, машину Яго из финала его цепочки, стоит $4 250."
+      en: "Registering the Elegy, Yago's car from the end of his chain, costs $4,250."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-yago
+        note: "$4 250"
+      - source: gtaboom-brother
+        note: "$4 250"
+
+  - id: sf-pete-mission-names
+    statement:
+      ru: "У последних трёх заданий пилота Пита есть и сюжетные названия: рейс из Southpoint это Hostile Takeover, рейс от Avery Allen & Co. это Stormy Weather, а Deliver Packages это Over and Out."
+      en: "Pilot Pete's last three jobs also have story names: the Southpoint run is Hostile Takeover, the Avery Allen & Co. run is Stormy Weather, and Deliver Packages is Over and Out."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-sf-list
+        note: "Все три пары"
+      - source: pushsquare-pete-over
+        note: "Over and Out после двух других"
+      - source: gtawiki-strangers-freaks
+        note: "Названия"
+
+  - id: sf-merle-sure-poster
+    statement:
+      ru: "Если плакат STOP! DON'T FLUSH доктора Мерла не попадается, загляните в туалеты кемпинга у Watson Bay в Mariana County: там он висит всегда."
+      en: "If you can't find Dr. Merle's STOP! DON'T FLUSH poster, check the toilets at the campground by Watson Bay in Mariana County: there's always one there."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-dr-merle
+        note: "Висит всегда, к востоку от Watson Bay"
+      - source: vandal-dr-merle
+        note: "Туалеты к северо-востоку от Watson Bay"
+      - source: gamerant-strangers-freaks
+        note: "Кемпинг у Watson Bay"
+
+  - id: sf-freddie-first-entry
+    statement:
+      ru: "Чтобы попасть на базу Фредди в первый раз, найдите двор с оранжевым контейнером и отодвиньте его бульдозером. Под ним вход в туннель."
+      en: "To get into Freddie's compound the first time, find the yard with the orange container and push it aside with the bulldozer. The way into the tunnel is underneath."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-freddie
+        note: "Контейнер, бульдозер, туннель"
+      - source: vandal-freddie
+        note: "То же"
+
+  - id: sf-freddie-second-entry
+    statement:
+      ru: "В Retest Freddie's Defenses туннель на базу Фредди уже не поможет: придётся перебраться через электрический забор. Мины по пути к бункеру видно в Focus."
+      en: "In Retest Freddie's Defenses the tunnel into Freddie's compound won't help anymore: you have to get over the electric fence. Focus shows the mines on the way to the bunker."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-freddie
+        note: "Туннель закрыт, забор, мины в Focus"
+      - source: vandal-freddie
+        note: "Через забор, мины мощнее"
+
+  - id: sf-freddie-bunny-pjs
+    statement:
+      ru: "Если хотите пижаму Bunny PJs, проходите задание Фредди за Люсию и останьтесь с ним на время урагана. Джейсону она не достанется."
+      en: "If you want the Bunny PJs, do Freddie's job as Lucia and stay with him during the hurricane. Jason can't get them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-freddie
+        note: "Только Люсия, можно упустить"
+      - source: beebom-sf-list
+        note: "Пижама зависит от выбора"
+      - source: vandal-freddie
+        note: "Пижама в награду, играли за Люсию"
+
+  - id: sf-andy-puff-start
+    statement:
+      ru: "Puff Puff Pass, финал цепочки Энди, начинается на складе в Belville, куда вы пригнали фургон в Read the Label. Дождитесь сообщения от Сесилии."
+      en: "Puff Puff Pass, the finale of Andy's chain, starts at the Belville warehouse where you left the van in Read the Label. Wait for Cecilia's text."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-andy-puff
+        note: "Склад в Belville, после сообщения"
+      - source: vandal-andy
+        note: "Тот же склад, метка Сесилии"
+
+  - id: sf-dodos-wait-text
+    statement:
+      ru: "После разговора с протестующими Dodos Rising задание Bring Out the Chimp начнётся не сразу. Уезжайте, дождитесь сообщения и отправляйтесь к новой метке."
+      en: "Talking to the Dodos Rising protesters doesn't start Bring Out the Chimp right away. Leave, wait for a text and go to the new marker."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-dodos
+        note: "Ждать сообщения"
+      - source: vandal-dodos
+        note: "Ждать сообщения"
+
+  - id: sf-dodos-finale-start
+    statement:
+      ru: "Dodo, Rise!, финал цепочки Dodos Rising, начинается в Emerald Springs. Сообщение о нём придёт через какое-то время после Twin Flames."
+      en: "Dodo, Rise!, the finale of the Dodos Rising chain, starts in Emerald Springs. The message about it comes some time after Twin Flames."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-dodos
+        note: "Emerald Springs, после сообщения"
+      - source: vandal-dodos
+        note: "То же"
+
+  - id: sf-randy-order
+    statement:
+      ru: "В цепочке Рэнди шесть частей: Randy's Wish List, Steal the Coquette D10, ¡Dale Mamba!, Mansion Thrax, Delivery Day и Collect the Tempesta."
+      en: "Randy's chain has six parts: Randy's Wish List, Steal the Coquette D10, ¡Dale Mamba!, Mansion Thrax, Delivery Day and Collect the Tempesta."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vandal-randy
+        note: "Все шесть"
+      - source: keengamer-sf-list
+        note: "Все шесть"
+
+  - id: sf-randy-coquette-place
+    statement:
+      ru: "Coquette D10 для Рэнди стоит на охраняемой территории на острове Waxman Island."
+      en: "Randy's Coquette D10 is in a guarded compound on Waxman Island."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-randy-list
+        note: "Waxman Island"
+      - source: vandal-randy
+        note: "Waxman Island, охрана"
+      - source: gtawiki-strangers-freaks
+        note: "Waxman Island"
+
+  - id: sf-randy-mamba-place
+    statement:
+      ru: "¡Dale Mamba! откроется, когда вы пригоните Рэнди несколько машин из списка. Mamba GT стоит у особняка с охраной в Leaf Links."
+      en: "¡Dale Mamba! opens once you've brought Randy several cars from his list. The Mamba GT is at a guarded mansion in Leaf Links."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-randy-list
+        note: "После нескольких машин, Leaf Links"
+      - source: vandal-randy
+        note: "Охрана, глава 4"
+      - source: keengamer-randy-wish-list
+        note: "Leaf Links"
+
+  - id: sf-randy-thrax-place
+    statement:
+      ru: "Последней машиной для Рэнди будет Truffade Thrax. Она стоит в Dalton Island Club, а на остров можно попасть только по воде."
+      en: "The Truffade Thrax is the last car for Randy. It's at the Dalton Island Club, and you can only reach the island by water."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vandal-randy
+        note: "Последняя машина, паром с Waxman Island"
+      - source: pushsquare-randy-list
+        note: "После всех остальных, Dalton Island Club"
+
+  - id: sf-tyrone-spin-start
+    statement:
+      ru: "Spin On This, финал цепочки Тайрона, начинается в закусочной рядом с Grayson в Lummox County, только за Джейсона. Заплатят $10 000."
+      en: "Spin On This, the finale of Tyrone's chain, starts at a diner near Grayson in Lummox County, as Jason only. It pays $10,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-spin-on-this
+        note: "Закусочная, Джейсон, $10 000"
+      - source: vandal-tyrone
+        note: "Lummox County, Джейсон, $10 000"
+
+  - id: sf-tyrone-gold-w10
+    statement:
+      ru: "Через какое-то время после Spin On This Тайрон напишет Джейсону. Приезжайте к нему в квартиру в La Perle и заберите уникальный золотой W-10."
+      en: "Some time after Spin On This, Tyrone texts Jason. Go to his apartment in La Perle and pick up the unique gold W-10."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-spin-on-this
+        note: "Золотой W-10 в квартире"
+      - source: vandal-tyrone
+        note: "Вариант W-10 после сообщения"
+      - source: theclick-tyrone-gift
+        note: "La Perle, на кухне"
+
+  - id: sf-tyrone-tips
+    statement:
+      ru: "После заданий Тайрона его люди начинают подсказывать, что можно ограбить."
+      en: "After Tyrone's jobs his people start giving you tips on places to rob."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vandal-tyrone
+        note: "Подсказки от Дука"
+      - source: gtawiki-strangers-freaks
+        note: "Tyrone's Robbery Tips"
+
+  - id: sf-yasmani-jewelry-pay
+    statement:
+      ru: "За три заказанных украшения в Jewelry Jobs Ясмани платит $20 000 на всё. Остальное, что вы вынесете из этих магазинов, можно продать отдельно."
+      en: "Yasmani pays $20,000 in total for the three pieces he orders in the Jewelry Jobs. Anything else you take from those stores is yours to sell."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-jewelry-jobs
+        note: "$20 000 за три"
+      - source: gtaboom-payouts
+        note: "$20 000 и лишние украшения"
+
+  - id: sf-yasmani-gold-blammer
+    statement:
+      ru: "В Steal the Gold Blammer обыщите четыре места в Rockridge: Vice City Gun & Pawn, La Madre Cafeteria, Dorado Pawn и Emilio's Auto Center. Цепочка лежит в случайном из них. Ясмани платит за неё $15 000."
+      en: "For Steal the Gold Blammer, search four Rockridge places: Vice City Gun & Pawn, La Madre Cafeteria, Dorado Pawn and Emilio's Auto Center. The necklace is in a random one. Yasmani pays $15,000 for it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: gamerant-gold-blammer
+        note: "Четыре места, случайное, $15 000"
+      - source: gtaboom-gold-blammer
+        note: "Те же места, $15 000"
+
+  - id: sf-scarlet-sun
+    statement:
+      ru: "В Grayson у дороги Скарлет читает ауру. После первого сеанса дождитесь её сообщения и вернитесь: это и есть задание Scarlet Sun. Награды за него нет."
+      en: "In Grayson, Scarlet reads auras at a roadside stall. After the first reading, wait for her text and come back: that's the Scarlet Sun side job. There's no reward for it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Главная дорога Grayson, согласиться на сеанс"
+      - source: gtaboom-scarlet-sun
+        note: "Второй сеанс после сообщения"
+      - source: gtawiki-strangers-freaks
+        note: "Награды нет"
+
+  - id: sf-kirk-first-pay
+    statement:
+      ru: "За Search for the Skunk Ape, первое задание, Кирк платит $1 000."
+      en: "Kirk pays $1,000 for Search for the Skunk Ape, his first job."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-skunk-ape
+        note: "$1 000"
+      - source: keengamer-skunk-ape
+        note: "$1 000"
+    variants:
+      - statement:
+          ru: "За Search for the Skunk Ape, первое задание, Кирк платит $500."
+          en: "Kirk pays $500 for Search for the Skunk Ape, his first job."
+        sources:
+          - source: pushsquare-kirk-skunk-ape
+            note: "$500"
+          - source: vandal-kirk
+            note: "$500"
+
+  - id: sf-alvan-relationship
+    statement:
+      ru: "Если прийти в финал цепочки Алвана одному, отношения Джейсона и Люсии вырастут."
+      en: "If you go to the finale of Alvan's chain alone, Jason and Lucia's relationship improves."
+    status: verified
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: conquestcapped-sf
+        note: "Растут, если прийти одному"
+      - source: pushsquare-alvan
+        note: "То же"
+      - source: vandal-alvan
+        note: "То же"

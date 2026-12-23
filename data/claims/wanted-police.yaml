@@ -33,7 +33,6 @@ sections:
       - wanted-face-icon
       - wanted-mask-after
       - wanted-weapon-icon
-      - wanted-split-up
       - wanted-split-up-star
       - wanted-cctv
   - id: escape
@@ -44,7 +43,6 @@ sections:
       - wanted-six-stars-no-escape
       - wanted-police-via-focus
       - wanted-escape-order
-      - wanted-no-lowering-cheat
       - wanted-six-stars-disguise
       - wanted-dont-kill-cops
   - id: arrest
@@ -70,7 +68,6 @@ sections:
       - surrender-violent
       - surrender-profile-unchanged
       - surrender-break-free
-      - profiles-separate
   - id: trophies-fixes
     title:
       ru: "Трофеи и обновления"
@@ -185,36 +182,23 @@ claims:
 
   - id: wanted-flashing-color
     statement:
-      ru: "Когда полиция потеряла вас и ищет, звёзды становятся серыми."
-      en: "When the police lose you and start searching, the stars turn grey."
-    status: disputed
-    confidence: low
+      ru: "Когда полиция теряет вас из виду, звёзды мигают (белым или серым, источники расходятся). Красные звёзды значат, что вы оторвались, но ещё в зоне поиска."
+      en: "When the police lose sight of you, the stars flash (sources disagree on white or gray). Red stars mean you got away but are still in the search zone."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
       - source: pushsquare-wanted
-        note: "Серые"
+        note: "Мигают серым"
       - source: gamerant-wanted-colors
-        note: "То же"
-      - source: gamesradar-wanted-heat
-        note: "Серые, ищут; белые, видят"
-    variants:
-      - statement:
-          ru: "Звёзды мигают белым."
-          en: "The stars flash white."
-        sources:
-          - source: redbull-wanted-system
-            note: "Белые, английская страница Red Bull пишет серые"
-          - source: stealthygaming-wanted
-            note: "Мигающие белые звёзды"
-      - statement:
-          ru: "Пока вас ищут, звёзды сплошные красные."
-          en: "While they search for you, the stars are solid red."
-        sources:
-          - source: gtawiki-wanted-vi
-            note: "Сплошные красные звёзды, пока герой в зоне поиска; раньше писал белые"
+        note: "Мигают белым, потом серым, красные в зоне поиска"
+      - source: redbull-wanted-system
+        note: "Мигают белым"
+      - source: gtawiki-wanted-vi
+        note: "Красные, пока герой в зоне поиска"
 
   - id: wanted-red-stars
     statement:
@@ -277,7 +261,7 @@ claims:
   - id: wanted-forces
     statement:
       ru: "За 1 звезду приедет пара полицейских. С 3 звёзд добавятся вертолёт, собаки и блокпосты, с 4 звёзд SWAT и истребители."
-      en: "At 1 star a couple of officers show up. From 3 stars you also get a helicopter, dogs and roadblocks, from 4 stars SWAT and fighter jets."
+      en: "At 1 star a couple of officers show up. From 3 stars you also get a helicopter, dogs and roadblocks, and from 4 stars SWAT and fighter jets."
     status: verified
     confidence: medium
     spoiler: 1
@@ -331,7 +315,7 @@ claims:
   - id: wanted-escape-order
     statement:
       ru: "Чтобы уйти от полиции, сначала скройтесь из виду, потом выйдите из красной зоны и не возвращайтесь. Если в зоне вы снова нарушите закон или вас узнают по приметам, прежний уровень вернётся."
-      en: "To lose the police, break line of sight first, then leave the red zone and stay out. If you commit another crime there or get recognised by your description, the old level comes back."
+      en: "To lose the police, break line of sight first, then leave the red zone and stay out. If you commit another crime there or get recognized by your description, the old level comes back."
     status: verified
     confidence: medium
     spoiler: 1
@@ -408,7 +392,7 @@ claims:
     variants:
       - statement:
           ru: "Шляпу, очки или маску можно надеть в любой момент, и значок пропадёт."
-          en: "You can put on a hat, glasses or a mask at any time, and the icon goes away."
+          en: "You can put on a hat, glasses or a mask at any time, and the face icon goes away."
         sources:
           - source: pushsquare-wanted
             note: "В любой момент"
@@ -420,7 +404,7 @@ claims:
   - id: wanted-weapon-icon
     statement:
       ru: "Чтобы пистолет не был виден, достаточно убрать его в кобуру. Длинное оружие видно, даже если его убрать: положите его в багажник или выбросьте."
-      en: "A pistol can simply go in its holster. A long gun shows even when put away, so leave it in the trunk or drop it."
+      en: "To hide a pistol, just holster it. A long gun shows even when put away, so leave it in the trunk or drop it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -435,39 +419,20 @@ claims:
       - source: redbull-wanted-system
         note: "То же"
 
-  - id: wanted-split-up
-    statement:
-      ru: "Если Джейсон и Люсия разойдутся, значок напарника пропадёт."
-      en: "If Jason and Lucia split up, the partner icon goes away."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: keengamer-lose-cops
-        note: "Напарник"
-      - source: redbull-wanted-system
-        note: "То же"
-      - source: pushsquare-wanted
-        note: "То же"
-      - source: screenrant-escape-cops
-        note: "То же"
 
   - id: wanted-split-up-star
     statement:
-      ru: "Если разойтись, значок узнанной пары пропадёт. Если розыск вырос именно из-за него, может уйти и звезда."
-      en: "Splitting up clears the recognised-couple icon. If that is what raised the level, a star can go away too."
+      ru: "Если Джейсон и Люсия разойдутся, значок узнанной пары пропадёт. Если розыск вырос именно из-за него, может уйти и звезда."
+      en: "If Jason and Lucia split up, the recognized-couple icon goes away. If that is what raised the level, a star can go away too."
     status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: redbull-wanted-system
-        note: "Первый источник"
+        note: "Значок пары пропадает"
       - source: gtawiki-wanted-vi
         note: "Может снять звезду"
       - source: gtaboom-lose-cops
@@ -478,6 +443,10 @@ claims:
         note: "То же"
       - source: gamesradar-wanted-heat
         note: "Снимает значок Accomplice"
+      - source: keengamer-lose-cops
+        note: "Значок напарника пропадает"
+      - source: pushsquare-wanted
+        note: "Значок напарника пропадает"
 
   - id: wanted-cctv
     statement:
@@ -511,21 +480,6 @@ claims:
       - source: pushsquare-wanted
         note: "Только этот источник"
 
-  - id: wanted-no-lowering-cheat
-    statement:
-      ru: "Чит-кода, который снижает розыск, нет."
-      en: "No cheat code lowers the wanted level."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: redbull-wanted-heat
-        note: "Нет"
-      - source: pushsquare-wanted
-        note: "То же"
 
   - id: wanted-six-stars-disguise
     statement:
@@ -546,7 +500,7 @@ claims:
   - id: wanted-dont-kill-cops
     statement:
       ru: "Не стреляйте в полицейских и не убивайте их: розыск вырастет. Лучше бейте по колёсам или прижимайте полицейских огнём."
-      en: "Don't shoot or kill police: the wanted level goes up. Aim for the tires or pin the officers down with fire instead."
+      en: "Don't shoot or kill police: the wanted level goes up. Aim for the tires or pin the officers down with gunfire instead."
     status: verified
     confidence: medium
     spoiler: 1
@@ -582,13 +536,13 @@ claims:
   - id: arrest-cash-lost
     statement:
       ru: "При аресте или смерти вы теряете все наличные при себе, а с текущего счёта BuckMe уходит небольшой сбор."
-      en: "If you are arrested or die, you lose all the cash on you, and a small fee comes out of your BuckMe checking account."
+      en: "If you are arrested or die, you lose all the cash on you, and a small fee comes out of your BuckMe Checking account."
     status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: gamerant-arrested
         note: "Все наличные и сбор BuckMe"
@@ -613,17 +567,17 @@ claims:
 
   - id: arrest-fee-amount
     statement:
-      ru: "Сбор за арест или смерть бывает разным: в известных примерах от $25 до $3 739."
-      en: "The fee for an arrest or death varies: known examples run from $25 to $3,739."
+      ru: "Сбор за арест или смерть растёт вместе с балансом BuckMe: в известных примерах от $25 до $3 739."
+      en: "The fee for an arrest or death grows with your BuckMe balance: known examples run from $25 to $3,739."
     status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
       - source: allthings-arrested
-        note: "Примеры сборов"
+        note: "$37 при $4975, $3739 при $498600"
       - source: meowdb-buckme
         note: "То же"
       - source: meowdb-wanted-level
@@ -632,9 +586,11 @@ claims:
         note: "Не фиксирован, $25 и $78"
       - source: gtaboom-die
         note: "Небольшой"
+      - source: gtawiki-busted
+        note: "Зависит от баланса"
     variants:
       - statement:
-          ru: "Сбор не больше $843, и берут его начиная с главы 2."
+          ru: "Сбор за арест или смерть не больше $843, и берут его начиная с главы 2."
           en: "The fee is at most $843, and it starts in Chapter 2."
         sources:
           - source: gamerant-die-or-surrender
@@ -683,7 +639,7 @@ claims:
   - id: arrest-impound-conditions
     statement:
       ru: "Если полиция узнала вашу личную машину, её могут увезти на штрафстоянку: и когда вы её бросили, и когда вас арестовали в ней."
-      en: "If the police recognised your personal car, it can end up in the impound lot, both when you abandon it and when you are arrested in it."
+      en: "If the police recognized your personal car, it can end up in the impound lot, both when you abandon it and when you are arrested in it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -719,7 +675,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: gamespot-arrested
         note: "Убежище"
@@ -727,11 +683,13 @@ claims:
         note: "То же"
     variants:
       - statement:
-          ru: "Вы появитесь рядом с местом ареста."
+          ru: "После ареста вы появитесь рядом с тем местом, где вас взяли."
           en: "You respawn near the arrest spot."
         sources:
           - source: gamesgg-die-arrested
             note: "Рядом с местом"
+          - source: allthings-arrested
+            note: "Шесть примеров рядом с местом ареста"
       - statement:
           ru: "Вы появитесь рядом с местом ареста, а не у полицейского участка."
           en: "You respawn near where you were busted, not at a police station."
@@ -778,6 +736,7 @@ claims:
           - source: allthings-surrender
             note: "Сдача на трёх звёздах в миссии"
 
+
   - id: surrender-psycho
     statement:
       ru: "С профилем Psycho или Irredeemable сдаться нельзя: полиция сразу открывает огонь."
@@ -798,14 +757,14 @@ claims:
 
   - id: surrender-violent
     statement:
-      ru: "С профилем Violent сдаться ещё можно, а начиная с Psycho уже нет."
-      en: "With a Violent profile you can still surrender, but from Psycho up you can't."
+      ru: "С профилем Violent полиции ещё можно сдаться, запрет начинается с Psycho."
+      en: "With a Violent profile you can still surrender to the police: the ban starts at Psycho."
     status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
       - source: redbull-profile
         note: "При Professional, Hardened и Violent сдаться можно, с Psycho и Irredeemable нельзя"
@@ -848,21 +807,6 @@ claims:
       - source: gamesgg-die-arrested
         note: "То же"
 
-  - id: profiles-separate
-    statement:
-      ru: "У Джейсона свой Criminal Profile, у Люсии свой."
-      en: "Jason and Lucia each have their own Criminal Profile."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: redbull-profile
-        note: "Раздельные"
-      - source: svg-profile
-        note: "То же"
 
   - id: wanted-store-robbery-stars
     statement:
@@ -926,7 +870,7 @@ claims:
   - id: wanted-patch-fixes
     statement:
       ru: "По заметкам Rockstar от 30 ноября исправлены ошибки с розыском без свидетелей, ростом и спадом уровня, сигнализацией штрафстоянки и уничтожением камер. Запись от 8 декабря исправляет неверно начисленный розыск."
-      en: "According to Rockstar's 30 November notes, wanted levels without witnesses, wrong rises and drops, the impound alarm and destroying cameras are fixed. The 8 December entry fixes wanted levels applied incorrectly."
+      en: "According to Rockstar's November 30 notes, bugs with wanted levels given without witnesses, levels rising and dropping incorrectly, the impound lot alarm and destroying cameras are fixed. The December 8 entry fixes wanted levels applied incorrectly."
     status: verified
     confidence: high
     spoiler: 1

@@ -20,17 +20,14 @@ sections:
       - vehicles-motorbikes-register
       - vehicles-aircraft-not-owned
       - vehicles-bonus-garages
-      - vehicles-buckme-gold-garage-discount
       - gtaplus-elegy
   - id: police
     title:
-      ru: "Полиция и эвакуация"
-      en: "Police and impound"
+      ru: "Полиция"
+      en: "Police"
     claims:
-      - vehicles-advanced-tracker-slow
       - vehicles-car-heat-respray
       - vehicles-pns-not-while-seen
-      - vehicles-impound
   - id: steal-sell
     title:
       ru: "Угон и продажа"
@@ -44,6 +41,8 @@ sections:
       - vehicles-condition-price
       - vehicles-sell-registered
       - vehicles-toros-bonus
+      - moses-watkins-place
+      - randy-place
   - id: tuning
     title:
       ru: "Тюнинг"
@@ -63,7 +62,6 @@ sections:
       - vehicles-gas-station-repair
       - vehicles-gas-station-repair-extent
       - vehicles-scooter-bros
-      - vehicles-scooter-premium-daily
       - vehicles-scooter-premium-price
       - vehicles-scooter-repair
       - vehicles-boats-fuel
@@ -149,7 +147,7 @@ claims:
   - id: vehicles-advanced-tracker-unlock
     statement:
       ru: "В главе 4 машины с продвинутым трекером начнёт регистрировать Pay 'n' Spray. Для этого доставьте '64 Declasse Mamba GT в миссии ¡Dale Mamba! и дождитесь звонка Рэнди."
-      en: "In Chapter 4 Pay 'n' Spray starts registering cars with advanced trackers. First deliver the '64 Declasse Mamba GT in ¡Dale Mamba! and wait for Randy's call."
+      en: "In Chapter 4, Pay 'n' Spray starts registering cars with advanced trackers. First deliver the '64 Declasse Mamba GT in ¡Dale Mamba! and wait for Randy's call."
     status: verified
     confidence: medium
     spoiler: 1
@@ -168,25 +166,6 @@ claims:
       - source: vice-advanced-tracker
         note: "После Mamba GT и звонка Рэнди"
 
-  - id: vehicles-advanced-tracker-slow
-    statement:
-      ru: "Не сбавляйте скорость в машине с продвинутым трекером: если ехать слишком медленно, он вызовет полицию."
-      en: "Keep your speed up in a car with an advanced tracker: if you drive too slowly, it calls the police."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: thegamer-randy-list
-        note: "Медленная езда"
-      - source: vice-toros
-        note: "То же"
-      - source: pcgamer-toros
-        note: "То же"
-      - source: gamerant-fastest-car
-        note: "То же"
 
   - id: vehicles-car-heat-respray
     statement:
@@ -224,23 +203,6 @@ claims:
       - source: pushsquare-wanted
         note: "То же"
 
-  - id: vehicles-impound
-    statement:
-      ru: "Если вас арестуют или убьют за рулём своей машины, её увезут на штрафстоянку. Угнанную машину не эвакуируют, она просто пропадёт."
-      en: "If you are arrested or killed in your own car, it goes to the impound lot. A stolen car isn't towed, it just vanishes."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: gamesradar-personal-vehicles
-        note: "Штрафстоянка"
-      - source: beebom-impound
-        note: "То же"
-      - source: pushsquare-wanted
-        note: "То же"
 
   - id: vehicles-slim-jim
     statement:
@@ -262,14 +224,14 @@ claims:
 
   - id: vehicles-buyers-moses-randy
     statement:
-      ru: "Угнанные машины покупают Мозес и Рэнди. Мозес берёт их с главы 2, но только без трекера, а Рэнди с главы 3 берёт дорогие."
-      en: "Moses and Randy buy stolen cars. Moses takes them from Chapter 2, but only without a tracker, and Randy takes expensive ones from Chapter 3."
+      ru: "Угнанные машины покупают Мозес и Рэнди: Мозес с главы 2, а Рэнди с главы 3 берёт дорогие."
+      en: "Moses and Randy buy stolen cars: Moses from Chapter 2, and Randy takes expensive ones from Chapter 3."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: gtabase-sell-cars
         note: "Покупатели по главам"
@@ -323,7 +285,7 @@ claims:
     statement:
       ru: "У Мозеса есть дневной бюджет на машины, а после каждой продажи он берёт паузу."
       en: "Moses has a daily budget for cars and takes a break after each sale."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
@@ -340,13 +302,6 @@ claims:
         note: "Дневной бюджет, сообщения игры"
       - source: gtabites-moses
         note: "Бюджет и пауза после продажи"
-    variants:
-      - statement:
-          ru: "У Мозеса лимита на продажу нет."
-          en: "Moses has no sale limit."
-        sources:
-          - source: vice-money-fast
-            note: "Без лимита"
 
   - id: vehicles-condition-price
     statement:
@@ -402,7 +357,7 @@ claims:
   - id: vehicles-mod-shops-14
     statement:
       ru: "В игре 14 мастерских, и у каждой своя специализация. 12 из них есть в любой версии, ещё 2 только в Ultimate Edition."
-      en: "The game has 14 mod shops, each with its own specialty. 12 of them are in every edition, the other 2 only in the Ultimate Edition."
+      en: "The game has 14 mod shops, each with its own specialty. Twelve of them are in every edition, and the other two are only in the Ultimate Edition."
     status: verified
     confidence: medium
     spoiler: 1
@@ -417,19 +372,21 @@ claims:
 
   - id: vehicles-first-mod-shop
     statement:
-      ru: "Первая мастерская, Coastal Auto Care, открывается в главе 1 с миссией Just a Scratch. Чинят и перекрашивают там бесплатно."
-      en: "The first mod shop, Coastal Auto Care, opens in Chapter 1 with the Just a Scratch mission. Repairs and resprays there are free."
+      ru: "Первая мастерская, Coastal Auto Care, открывается в главе 1 с миссией Just a Scratch. В этой миссии двигатель чинят бесплатно."
+      en: "The first mod shop, Coastal Auto Care, opens in Chapter 1 with the Just a Scratch mission. During that mission the engine repair is free."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-mod-shops
-        note: "Coastal Auto Care"
+        note: "Coastal Auto Care, Full Engine бесплатно в миссии"
       - source: gamesradar-sell-cars
         note: "Just a Scratch"
+      - source: egamers-just-a-scratch
+        note: "Ремонт в миссии бесплатный"
 
   - id: vehicles-tuning-sections
     statement:
@@ -486,7 +443,7 @@ claims:
   - id: vehicles-types
     statement:
       ru: "В игре есть машины, мотоциклы, велосипеды, лодки и гидроциклы, самолёты и вертолёты."
-      en: "The game has cars, motorbikes, bicycles, boats and jet skis, planes and helicopters."
+      en: "The game has cars, motorcycles, bicycles, boats and jet skis, planes and helicopters."
     status: verified
     confidence: medium
     spoiler: 1
@@ -506,7 +463,7 @@ claims:
   - id: vehicles-motorbikes-register
     statement:
       ru: "Мотоциклы регистрируют так же, как машины, и в гараже они занимают такие же места."
-      en: "You register motorbikes the same way as cars, and they take up the same garage slots."
+      en: "You register motorcycles the same way as cars, and they take up the same garage slots."
     status: verified
     confidence: medium
     spoiler: 1
@@ -560,7 +517,7 @@ claims:
   - id: vehicles-thrax-fastest
     statement:
       ru: "Самой быстрой машиной называют Truffade Thrax. Её вариант Andrew Node's Thrax стоит в гараже особняка на Starfish Island, регистрация обойдётся в $70 000."
-      en: "The Truffade Thrax is named the fastest car. Its Andrew Node's Thrax variant sits in a mansion garage on Starfish Island and costs $70,000 to register."
+      en: "The Truffade Thrax is said to be the fastest car. A variant of it, Andrew Node's Thrax, sits in a mansion garage on Starfish Island and costs $70,000 to register."
     status: verified
     confidence: medium
     spoiler: 1
@@ -664,7 +621,7 @@ claims:
   - id: vehicles-fuel
     statement:
       ru: "Машинам нужно топливо: обычные заправляйте на АЗС, электромобили заряжайте на станциях. Уровень появится над миникартой, если нажать ↓."
-      en: "Cars need fuel: fill up regular ones at gas stations and charge electric ones at charging stations. Press ↓ to see the level above the minimap."
+      en: "Cars need fuel: fill up regular ones at gas stations and charge electric ones at charging stations. Press D-pad down to see the level above the minimap."
     status: verified
     confidence: medium
     spoiler: 1
@@ -699,12 +656,12 @@ claims:
     statement:
       ru: "На АЗС машину не починят до 100%, и критические поломки там не исправят."
       en: "A gas station won't repair a car to 100% or fix critical damage."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: gamesradar-repair
         note: "Не до 100%"
@@ -714,25 +671,20 @@ claims:
         note: "Двигатель полностью не чинят"
       - source: keengamer-car-damage
         note: "Мелкий ремонт, двигатель нет"
-    variants:
-      - statement:
-          ru: "На АЗС машину чинят полностью."
-          en: "Gas stations repair the car fully."
-        sources:
-          - source: pcgamer-refuel-repair
-            note: "Просто чинят"
+      - source: pcgamer-refuel-repair
+        note: "Чинят, насколько полно, не пишет"
 
   - id: vehicles-scooter-bros
     statement:
-      ru: "Приложение Scooter Bros открывается в главе 2 после миссии Moses. За плату оно пригонит вашу машину, восстановит её или заберёт со штрафстоянки."
-      en: "The Scooter Bros app opens in Chapter 2 after the Moses mission. For a fee it delivers your car, restores it or fetches it from the impound lot."
+      ru: "Приложение Scooter Bros открывается в главе 2 после миссии Moses. За плату оно пригонит вашу машину, а текущую отгонит на хранение. Ещё оно восстановит машину или заберёт её со штрафстоянки."
+      en: "The Scooter Bros app unlocks in Chapter 2 after the Moses mission. For a fee it delivers your car and takes your current one back to storage. It also restores a car or fetches it from the impound lot."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: thegamer-scooter-bros
         note: "Открытие"
@@ -744,36 +696,23 @@ claims:
         note: "Услуги"
       - source: gamerant-swap-plates
         note: "То же"
+      - source: meowdb-garages
+        note: "Доставка и возврат на хранение"
 
-  - id: vehicles-scooter-premium-daily
-    statement:
-      ru: "За Premium в Scooter Bros платят один раз, и он даёт 3 бесплатные услуги в день."
-      en: "You pay for Scooter Bros Premium once and get 3 free services a day."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: thegamer-scooter-bros
-        note: "3 в день"
-      - source: gamerant-scooter-premium
-        note: "То же"
 
   - id: vehicles-scooter-premium-price
     statement:
-      ru: "Premium в Scooter Bros стоит $12 500."
-      en: "Scooter Bros Premium costs $12,500."
+      ru: "Premium в Scooter Bros стоит $12 500. Платят за него один раз, и он даёт 3 бесплатные услуги в день."
+      en: "Scooter Bros Premium costs $12,500. You pay once and get 3 free services a day."
     status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
       - source: thegamer-scooter-bros
-        note: "$12500"
+        note: "$12500, 3 в день"
       - source: gtabase-repair-free
         note: "$12500"
       - source: meowdb-owning-cars
@@ -784,35 +723,37 @@ claims:
         note: "$12500 разово"
       - source: keengamer-impound
         note: "Разовая покупка за $12500"
+      - source: gamerant-scooter-premium
+        note: "3 в день"
 
   - id: vehicles-scooter-repair
     statement:
-      ru: "Scooter Bros чинит машины за плату. Бесплатные услуги Premium в проверке GTABase ремонт не покрыли."
-      en: "Scooter Bros repairs cars for a fee. In GTABase's test, Premium's free services did not cover a repair."
+      ru: "Scooter Bros чинит машины за плату. Premium даёт бесплатные кредиты на доставку и ремонт: 3 в день, с GTA+ 5."
+      en: "Scooter Bros repairs cars for a fee. Premium gives daily credits that cover delivery and repair: 3 a day, or 5 with GTA+."
     status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
-      - source: gtabase-repair-free
-        note: "Ремонт за $925 при Premium"
+      - source: gamerant-spend-money
+        note: "Кредиты на доставку и ремонт, 3 в день, 5 с GTA+"
+      - source: space4games-scooter
+        note: "Ремонт $480 и $350, с Premium списал один кредит"
+      - source: gametyrant-scooter-premium
+        note: "Premium включает бесплатный ремонт"
       - source: gfinity-repair
         note: "Чинит за плату"
-      - source: allthings-scooter-bros
-        note: "В приложении Repair с ценой"
     variants:
       - statement:
-          ru: "В бесплатные услуги Premium входит и ремонт."
-          en: "Premium's free services include repairs."
+          ru: "Ремонт в Scooter Bros платный и с Premium: в проверке GTABase он стоил $925."
+          en: "Scooter Bros charges for repairs even with Premium: in GTABase's test one cost $925."
         sources:
-          - source: gamerant-spend-money
-            note: "Ремонт в Premium"
-          - source: gametyrant-scooter-premium
-            note: "Premium включает бесплатный ремонт"
+          - source: gtabase-repair-free
+            note: "Ремонт за $925 при Premium"
       - statement:
-          ru: "Scooter Bros только доставляет машины, но не чинит их."
+          ru: "Scooter Bros только доставляет машины и не чинит их."
           en: "Scooter Bros only delivers cars and doesn't repair them."
         sources:
           - source: gamesradar-repair
@@ -837,7 +778,7 @@ claims:
   - id: vehicles-bonus-garages
     statement:
       ru: "Бонусные гаражи: Shore Court был бонусом за предзаказ, Paradise входит в Ultimate Edition, а Crosstown открывает GTA+. Paradise стоит на северо-восточной окраине Watson Bay у Grassrivers."
-      en: "Bonus garages: Shore Court was a pre-order bonus, Paradise is part of the Ultimate Edition, and Crosstown comes with GTA+. Paradise is on the north-eastern edge of Watson Bay near Grassrivers."
+      en: "Bonus garages: Shore Court was a pre-order bonus, Paradise is part of the Ultimate Edition, and Crosstown comes with GTA+. Paradise is on the northeastern edge of Watson Bay near Grassrivers."
     status: verified
     confidence: medium
     spoiler: 1
@@ -854,26 +795,11 @@ claims:
       - source: allthings-dominator-buggy
         note: "Paradise у северо-восточного угла Watson Bay, в районе Grassrivers"
 
-  - id: vehicles-buckme-gold-garage-discount
-    statement:
-      ru: "С уровнем BuckMe Gold гаражи стоят на 20% дешевле."
-      en: "With BuckMe Gold, garages cost 20% less."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: gamerant-garages
-        note: "Скидка 20%"
-      - source: theclick-buckme-gold
-        note: "То же"
 
   - id: vehicles-patch-fixes
     statement:
       ru: "По заметкам Rockstar, патч 930.087.001 исправил ошибки: героя выбрасывало из машины в Pay 'n' Spray, сами Pay 'n' Spray были недоступны, сигнализация штрафстоянки молчала, машины проваливались под землю, а в Joey's Mod Shop можно было застрять."
-      en: "According to Rockstar's notes, patch 930.087.001 fixed these bugs: getting thrown out of the car in Pay 'n' Spray, unavailable Pay 'n' Spray, a silent impound alarm, cars falling through the ground, and getting stuck in Joey's Mod Shop."
+      en: "According to Rockstar's notes, patch 930.087.001 fixed these bugs: getting thrown out of the car in Pay 'n' Spray, Pay 'n' Spray being unavailable, a silent impound alarm, cars falling through the ground, and getting stuck in Joey's Mod Shop."
     status: verified
     confidence: high
     spoiler: 1
@@ -904,3 +830,41 @@ claims:
         note: "Остаётся навсегда, если забрана при подписке"
       - source: gamerant-gtaplus-story
         note: "Забранное остаётся после отмены"
+
+  - id: moses-watkins-place
+    statement:
+      ru: "Мозес работает в мастерской Watkins Auto Parts в Port Gellhorn, на углу US-9 и Cavalry Street. Там же можно перекрасить, починить и зарегистрировать машину."
+      en: "Moses works at Watkins Auto Parts in Port Gellhorn, on the corner of US-9 and Cavalry Street. You can also respray, repair and register a car there."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: gtawiki-watkins
+        note: "Угол US-9 и Cavalry Street, услуги"
+      - source: redbull-fences
+        note: "Мозес в Port Gellhorn"
+      - source: beebom-fences
+        note: "Мозес в Port Gellhorn"
+
+  - id: randy-place
+    statement:
+      ru: "Рэнди с главы 3 покупает дорогие угнанные машины в автосалоне Leonida Auto World в Balsero. Его список Randy's Wish List открывается после миссии Clonin' Keys, Makin' Gs."
+      en: "From Chapter 3, Randy buys expensive stolen cars at Leonida Auto World in Balsero. His Wish List unlocks after the mission Clonin' Keys, Makin' Gs."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: redbull-fences
+        note: "Balsero, глава 3"
+      - source: beebom-fences
+        note: "После Clonin' Keys"
+      - source: gtadb-landmarks
+        note: "Leonida Auto World, Balsero"

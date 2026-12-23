@@ -297,15 +297,6 @@
   licence: all rights reserved
   accessed_at: 2026-12-11
 
-- id: altchar-toros
-  name: "AltChar, Grand Theft Auto 6: How to Find the Pegassi Toros"
-  url: https://www.altchar.com/guides/grand-theft-auto-6-how-to-find-the-pegassi-toros-aFLPc4p7txmC
-  tier: D
-  kind: guide
-  origin: altchar
-  licence: all rights reserved
-  accessed_at: 2026-12-11
-
 - id: powerpyx-garages
   name: "PowerPyx, GTA 6 All Garage Locations"
   url: https://powerpyx.com/gta-6-all-garage-locations
@@ -330,15 +321,6 @@
   tier: D
   kind: guide
   origin: xboxplay
-  licence: all rights reserved
-  accessed_at: 2026-12-11
-
-- id: ofzen-impound
-  name: "Of Zen and Computing, How to Get Impounded Car Back in GTA 6"
-  url: https://www.ofzenandcomputing.com/how-to-get-impounded-car-back-gta-6-impound-locations-fee/
-  tier: D
-  kind: guide
-  origin: beebom
   licence: all rights reserved
   accessed_at: 2026-12-11
 
@@ -684,14 +666,6 @@
   licence: all rights reserved
   accessed_at: 2026-12-11
 
-- id: beebom-just-a-scratch
-  name: "Beebom, GTA 6 Just a Scratch mission"
-  url: https://beebom.com/gta-6-just-a-scratch-mission/
-  tier: B
-  kind: editorial
-  origin: beebom
-  licence: all rights reserved
-  accessed_at: 2026-12-11
 
 - id: meowdb-joey
   name: "NiaDB, Joey"

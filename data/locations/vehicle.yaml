@@ -134,7 +134,7 @@
   region: grassrivers
   landmark_hint:
     ru: Paradise Garage на северо-восточной окраине Watson Bay, у Grassrivers.
-    en: Paradise Garage on the north-eastern edge of Watson Bay, near Grassrivers.
+    en: Paradise Garage on the northeastern edge of Watson Bay, near Grassrivers.
   coord_source: gtadb-anchor
   anchor: L1495
   x: -3989.4
@@ -168,8 +168,8 @@
   vehicle: jason-ganado
   region: hamlet
   landmark_hint:
-    ru: Гараж McClane в East Hamlet у Palmetto Avenue, рядом с оружейным магазином, после сюжета.
-    en: The McClane garage in East Hamlet off Palmetto Avenue, next to the gun store, after the story.
+    ru: Гараж McClane на востоке Hamlet у Palmetto Avenue, рядом с оружейным магазином, после сюжета.
+    en: The McClane garage in eastern Hamlet off Palmetto Avenue, next to the gun store, after the story.
   coord_source: gtadb-anchor
   anchor: L6113
   x: -2375.9

@@ -48,6 +48,7 @@ sections:
       - tattoo-bank-only
       - tattoo-removal
       - grillz-prices
+      - tattoo-shop-places-rest
   - id: body
     title:
       ru: "Тело и еда"
@@ -59,6 +60,8 @@ sections:
       - hunger-recovery
       - gyms-membership
       - zombix-heal
+      - gyms-mainland-places
+      - gyms-vice-beach-places
   - id: shops
     title:
       ru: "Магазины"
@@ -249,7 +252,7 @@ claims:
   - id: found-accessories-save
     statement:
       ru: "Найденные шляпы, очки и другие аксессуары убирайте в гардероб, иначе они пропадут."
-      en: "Store the hats, glasses and other accessories you find in the wardrobe, or you lose them."
+      en: "When you find a hat, glasses or another accessory, put it in the wardrobe, or you'll lose it."
     status: verified
     confidence: low
     spoiler: 1
@@ -396,7 +399,7 @@ claims:
   - id: styles-gtaplus-discount
     statement:
       ru: "С GTA+ в части магазинов, у парикмахеров и в тату-салонах скидка около 10%. Например, стиль из журнала стоит $157 вместо $175."
-      en: "With GTA+ you get about 10% off at some stores, hairdressers and tattoo parlours. A magazine style, for example, costs $157 instead of $175."
+      en: "With GTA+ you get about 10% off at some stores, hairdressers and tattoo parlors. A magazine style, for example, costs $157 instead of $175."
     status: verified
     confidence: low
     spoiler: 1
@@ -414,7 +417,7 @@ claims:
   - id: tattoo-shop-places
     statement:
       ru: "Где искать тату-салоны: Twa Ponya в La Perle, Inkomplete в Rockridge, Hyper Ink в Little Cuba, Dominion Ink в Downtown, Blood Sugar в Ambrosia."
-      en: "Where to find tattoo parlours: Twa Ponya in La Perle, Inkomplete in Rockridge, Hyper Ink in Little Cuba, Dominion Ink in Downtown, Blood Sugar in Ambrosia."
+      en: "Where to find tattoo parlors: Twa Ponya in La Perle, Inkomplete in Rockridge, Hyper Ink in Little Cuba, Dominion Ink in Downtown, Blood Sugar in Ambrosia."
     status: verified
     confidence: medium
     spoiler: 1
@@ -430,7 +433,7 @@ claims:
   - id: tattoo-shop-count
     statement:
       ru: "В игре 11 тату-салонов, у каждого свой стиль. Electric Fang в Stockyard есть только в Ultimate Edition."
-      en: "The game has 11 tattoo parlours, each with its own style. Electric Fang in Stockyard is Ultimate Edition only."
+      en: "The game has 11 tattoo parlors, each with its own style. Electric Fang in Stockyard is Ultimate Edition only."
     status: verified
     confidence: medium
     spoiler: 1
@@ -466,7 +469,7 @@ claims:
   - id: tattoo-zones-levels
     statement:
       ru: "Многие татуировки бывают контурными, с тенью и цветными. Каждый следующий вид дороже."
-      en: "Many tattoos come as outline, shaded and coloured versions. Each one costs more than the last."
+      en: "Many tattoos come as outline, shaded and colored versions. Each one costs more than the last."
     status: verified
     confidence: low
     spoiler: 1
@@ -506,7 +509,7 @@ claims:
   - id: tattoo-removal
     statement:
       ru: "Свести татуировку в салоне стоит $250."
-      en: "Having a tattoo removed at a parlour costs $250."
+      en: "Having a tattoo removed at a parlor costs $250."
     status: verified
     confidence: low
     spoiler: 1
@@ -524,7 +527,7 @@ claims:
   - id: grillz-prices
     statement:
       ru: "В части тату-салонов продают пирсинг от $50 и грилзы от $1 260 до $22 000."
-      en: "Some tattoo parlours sell piercings from $50 and grillz from $1,260 to $22,000."
+      en: "Some tattoo parlors sell piercings from $50 and grillz from $1,260 to $22,000."
     status: verified
     confidence: medium
     spoiler: 1
@@ -556,7 +559,7 @@ claims:
   - id: body-gain-weight
     statement:
       ru: "Чтобы набрать вес, переедайте, например фастфудом, и ложитесь спать без тренировок. Вес изменится после сна."
-      en: "To gain weight, overeat, fast food for example, and go to sleep without working out. The change comes after you sleep."
+      en: "To gain weight, overeat, for example on fast food, and go to sleep without working out. The change comes after you sleep."
     status: verified
     confidence: medium
     spoiler: 1
@@ -624,7 +627,7 @@ claims:
   - id: zombix-heal
     statement:
       ru: "Чтобы восстановить здоровье, выпейте Zombix: L1 и квадрат. Его продают в магазинах, например за $15."
-      en: "To restore health, drink Zombix with L1 and Square. Shops sell it, for example at $15."
+      en: "To restore health, take Zombix with L1 and Square. Shops sell it, for example for $15."
     status: verified
     confidence: medium
     spoiler: 1
@@ -641,16 +644,68 @@ claims:
 
   - id: pawn-buys
     statement:
-      ru: "Ломбард покупает коллекционные карты, метеориты и дублоны. Проданная карта остаётся в коллекции."
-      en: "Pawn shops buy collectible cards, meteorites and doubloons. A card you sell stays in your collection."
+      ru: "Ломбард покупает коллекционные карты, метеориты и дублоны."
+      en: "Pawn shops buy collectible cards, meteorites and doubloons."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: redbull-card-sets
-        note: "Карты, коллекция сохраняется"
+        note: "Карты"
       - source: meowdb-collectibles
         note: "Меню ломбарда"
+
+  - id: gyms-mainland-places
+    statement:
+      ru: "Спортзалы в материковой части Vice City: Grand Majestic Gym ($250) и зал Vice Seven Condominiums ($450) в Tequesta, Zenith ($750) в Downtown и Dynamix Fitness ($600) в Bayside. Абонемент оплачивается один раз."
+      en: "Gyms in mainland Vice City: Grand Majestic Gym ($250) and the Vice Seven Condominiums Gym ($450) in Tequesta, Zenith ($750) in Downtown and Dynamix Fitness ($600) in Bayside. You pay for membership once."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: gamerant-gyms
+        note: "Места и цены"
+      - source: powerpyx-gyms
+        note: "Те же цены"
+      - source: gtadb-landmarks
+        note: "Названия и районы"
+
+  - id: gyms-vice-beach-places
+    statement:
+      ru: "Бесплатный спортзал один, Muscle Sands на пляже в Ocean Beach. Там же Venus Fitness ($600), а в Washington Beach стоят Ajax Gym ($1 800) и открытый зал у Aichi Condominiums ($950)."
+      en: "The only free gym is Muscle Sands on the beach in Ocean Beach. Venus Fitness ($600) is there too, while Ajax Gym ($1,800) and the outdoor gym at Aichi Condominiums ($950) are in Washington Beach."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: gamerant-gyms
+        note: "Места и цены"
+      - source: powerpyx-gyms
+        note: "Те же цены"
+      - source: gtadb-landmarks
+        note: "Названия и районы"
+
+  - id: tattoo-shop-places-rest
+    statement:
+      ru: "Ещё пять тату-салонов: The Inked Mermaid в Key Lento, Layin' Ink в Hamlet, Cross My Heart в Crosstown, Black Spot в Ocean Beach и Freedom Tattoo в Port Gellhorn."
+      en: "Five more tattoo parlors: The Inked Mermaid in Key Lento, Layin' Ink in Hamlet, Cross My Heart in Crosstown, Black Spot in Ocean Beach and Freedom Tattoo in Port Gellhorn."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: gamerant-tattoo-shops
+        note: "Пять салонов и районы"
+      - source: keengamer-tattoo-shops
+        note: "То же"

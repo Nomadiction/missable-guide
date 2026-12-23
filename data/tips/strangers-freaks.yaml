@@ -12,8 +12,8 @@
   chapter_min: 4
   priority: 1
   advice:
-    ru: "Сразу отвечайте на звонок Шейны после Lawyer Up и знакомьтесь с Эдди Акостой на Pool Day: оба задания можно упустить навсегда."
-    en: "Take Shayna's call after Lawyer Up and meet Eddie Acosta during Pool Day right away: you can miss both jobs for good."
+    ru: "Сразу отвечайте на звонок Шейны рядом с Hamlet и знакомьтесь с Эдди Акостой на Pool Day: оба задания можно упустить навсегда."
+    en: "Take Shayna's call near Hamlet and meet Eddie Acosta during Pool Day right away: you can miss both jobs for good."
   based_on: [sf-shayna, sf-eddie-acosta]
 
 - id: tip-sf-dacitycoin

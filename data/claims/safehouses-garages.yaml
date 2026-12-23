@@ -66,11 +66,11 @@ sections:
       ru: "Доставка и штрафстоянка"
       en: "Delivery and impound"
     claims:
-      - scooter-bros-delivery
       - scooter-bros-premium
       - registered-car-recover
       - impound-how
       - impound-lots-count
+      - impound-lots-four-places
 
 claims:
   - id: safehouses-five-no-buying
@@ -180,7 +180,7 @@ claims:
   - id: house-repairs-count
     statement:
       ru: "У дома Джейсона четыре ремонта, хотя на карте отмечено пять задач. Стена и её покраска в один из трёх цветов идут отдельными строками, но делаются вместе."
-      en: "Jason's house has four repairs, though the map shows five tasks. The wall and its paint job (one of three colours) are listed separately but done together."
+      en: "Jason's house has four repairs, though the map shows five tasks. The wall and its paint job (one of three colors) are listed separately but done together."
     status: verified
     confidence: medium
     spoiler: 2
@@ -294,7 +294,7 @@ claims:
   - id: y-hotel-call-car
     statement:
       ru: "В Y Hotel вам подадут машину: позвоните с телефона в номере или обратитесь к служащему у входа."
-      en: "At the Y Hotel you can have your car brought round: use the phone in the room or ask the staff at the entrance."
+      en: "At the Y Hotel you can have your car brought around: use the phone in the room or ask the staff at the entrance."
     status: verified
     confidence: medium
     spoiler: 2
@@ -476,7 +476,7 @@ claims:
     statement:
       ru: "Душ в убежище даёт прибавку к Focus."
       en: "Take a shower at a safehouse to get a Focus boost."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 2
     platforms: [ps5]
@@ -491,13 +491,6 @@ claims:
         note: "Focus; выносливость даёт сон"
       - source: ofzen-stats
         note: "Небольшая прибавка Focus"
-    variants:
-      - statement:
-          ru: "Душ в убежище даёт прибавку к выносливости."
-          en: "A shower at a safehouse gives you a stamina boost."
-        sources:
-          - source: gamesradar-ch1-house
-            note: "Выносливость"
 
   - id: rydeme-home
     statement:
@@ -517,20 +510,22 @@ claims:
 
   - id: garages-unlock-gradually
     statement:
-      ru: "Купить сразу все восемь гаражей не выйдет: часть появляется в приложении по ходу сюжета."
-      en: "You can't buy all eight garages at once: some appear in the app as the story goes on."
+      ru: "После Daily Driver можно купить семь гаражей из восьми. Восьмой, Store n' Bolt, появится в главе 3."
+      en: "After Daily Driver, you can buy seven of the eight garages. The eighth, Store n' Bolt, appears in Chapter 3."
     status: disputed
     confidence: low
     spoiler: 2
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: vgc-property
         note: "Открываются по ходу сюжета"
       - source: meowdb-garages
         note: "В начале главы 2 в списке семь"
+      - source: powerpyx-garages
+        note: "Store n' Bolt после Dubious Provenance"
     variants:
       - statement:
           ru: "Все восемь гаражей можно купить сразу после Daily Driver."
@@ -540,8 +535,6 @@ claims:
             note: "Все сразу"
           - source: keengamer-garages
             note: "Все восемь после Daily Driver"
-          - source: powerpyx-garages
-            note: "Все гаражи в приложении сразу"
 
   - id: garage-price-list
     statement:
@@ -576,12 +569,14 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: meowdb-garages
         note: "Видно в игре: $34000 вместо $42500"
       - source: keengamer-garages
         note: "Mitchell за $4000 с Gold"
+      - source: gamerant-garages
+        note: "Скидка 20%"
 
   - id: garage-locations
     statement:
@@ -605,8 +600,8 @@ claims:
     statement:
       ru: "Bonita Court стоит на Washington Island."
       en: "Bonita Court is on Washington Island."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
@@ -622,13 +617,6 @@ claims:
         note: "Washington Island, Vice Beach"
       - source: xboxplay-garages
         note: "В центре Washington Island"
-    variants:
-      - statement:
-          ru: "Bonita Court стоит в Washington Beach."
-          en: "Bonita Court is in Washington Beach."
-        sources:
-          - source: meowdb-garages
-            note: "Washington Beach"
 
   - id: garage-little-boxes
     statement:
@@ -689,7 +677,7 @@ claims:
   - id: garage-southside-storage
     statement:
       ru: "Гараж с Cheetah от 1010 называется Southside Storage. Он открывается кодом 1010 и вмещает одну машину."
-      en: "The garage with the 1010 Cheetah is called Southside Storage. It opens with code 1010 and fits one car."
+      en: "The garage with the Cheetah by the artist 1010 is called Southside Storage. It opens with code 1010 and fits one car."
     status: verified
     confidence: medium
     spoiler: 2
@@ -777,23 +765,6 @@ claims:
       - source: meowdb-garages
         note: "Шкаф в части гаражей"
 
-  - id: scooter-bros-delivery
-    statement:
-      ru: "За плату приложение Scooter Bros привезёт любую вашу машину, а текущую отгонит на хранение."
-      en: "For a fee the Scooter Bros app delivers any car you own and takes your current one back to storage."
-    status: verified
-    confidence: medium
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: gamesradar-personal-vehicles
-        note: "Доставка и возврат"
-      - source: meowdb-garages
-        note: "То же"
-      - source: keengamer-garages
-        note: "Забрать через приложение"
 
   - id: scooter-bros-premium
     statement:
@@ -832,7 +803,7 @@ claims:
       - source: gamesradar-personal-vehicles
         note: "Возврат через Scooter Bros"
       - source: gtabase-personal-vehicles
-        note: "Звонок Джои"
+        note: "Звонок Джоуи"
       - source: meowdb-owning-cars
         note: "Видно в игре"
 
@@ -845,7 +816,7 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-impound
         note: "Причины и два способа"
@@ -853,31 +824,28 @@ claims:
         note: "Штрафстоянка"
       - source: altchar-impound
         note: "То же"
+      - source: beebom-impound
+        note: "Штрафстоянка"
+      - source: pushsquare-wanted
+        note: "Штрафстоянка"
 
   - id: impound-lots-count
     statement:
-      ru: "Штрафстоянок 11, они в пяти округах."
-      en: "There are 11 impound lots across five counties."
-    status: disputed
-    confidence: low
+      ru: "Полицейских штрафстоянок 11, они в пяти округах."
+      en: "There are 11 police impound lots across five counties."
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-impound
-        note: "Первый источник"
+        note: "Названы все 11"
       - source: libertycity-impound
-        note: "11 стоянок в пяти округах"
-    variants:
-      - statement:
-          ru: "Штрафстоянок четыре: Key Lento, Hamlet, Port Gellhorn и Vice City Parking Department."
-          en: "There are four impound lots: Key Lento, Hamlet, Port Gellhorn and the Vice City Parking Department."
-        sources:
-          - source: beebom-impound
-            note: "Перечислены четыре стоянки"
-          - source: ofzen-impound
-            note: "Та же четвёрка"
+        note: "11 полицейских стоянок и ещё три метки без названия"
+      - source: beebom-impound
+        note: "Называет четыре, об общем числе не пишет"
 
   - id: unregistered-parked-stays
     statement:
@@ -912,3 +880,21 @@ claims:
         note: "Плюс 10%"
       - source: meowdb-garages
         note: "То же"
+
+  - id: impound-lots-four-places
+    statement:
+      ru: "Штрафстоянки стоят рядом с полицейскими участками. В Key Lento она напротив банка Fleeca, в Hamlet на Penny Bun Street, в Port Gellhorn на Butternut Road на юге города, а в Ocean Beach у полицейского управления Vice Beach."
+      en: "Impound lots are next to police stations. The Key Lento lot is across from Fleeca bank, Hamlet's is on Penny Bun Street, Port Gellhorn's is on Butternut Road in the south, and Ocean Beach's is by the Vice Beach police department."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-impound
+        note: "Key Lento и Port Gellhorn подробно"
+      - source: beebom-impound
+        note: "Все четыре"
+      - source: libertycity-impound
+        note: "Все четыре города"

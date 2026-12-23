@@ -3,5 +3,5 @@
   priority: 1
   advice:
     ru: "Испытания по гольфу проходите в King Gator или Frontier: большой гольф и Dino Golf для них не засчитываются."
-    en: "Do the golf challenges at King Gator or Frontier: full golf and Dino Golf don't count for them."
+    en: "Do the golf challenges at King Gator or Frontier: the full golf courses and Dino Golf don't count for them."
   based_on: [golf-challenges-paid, golf-courses]

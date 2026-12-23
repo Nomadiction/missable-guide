@@ -21,9 +21,10 @@ sections:
       - postgame-yasmani-tip
       - postgame-dye-pack-jammer
       - postgame-vault-both-heroes
+      - vault-deposit-boxes
       - postgame-vault-wanted
       - postgame-vault-map-sum
-      - postgame-yasmani-fence
+      - vault-payout
       - postgame-vaults-after-credits
       - postgame-vault-trophy
   - id: randy
@@ -34,17 +35,8 @@ sections:
       - postgame-randy-rewards
       - postgame-randy-prices
       - postgame-randy-condition-bonus
-      - postgame-tempesta-registration
       - postgame-dale-mamba
-  - id: hideouts
-    title:
-      ru: "Магазины и банды"
-      en: "Stores and gangs"
-    claims:
-      - postgame-stores-reopen
-      - postgame-gang-hideouts
-      - postgame-hideouts-count
-      - postgame-unique-loot-once
+      - postgame-randy-delivery-sum
   - id: account
     title:
       ru: "Счёт и прочее"
@@ -52,7 +44,6 @@ sections:
     claims:
       - postgame-no-businesses
       - postgame-checking-tiers
-      - postgame-checking-ceiling
       - postgame-pending-payouts
       - postgame-limit-raised-by
       - postgame-money-cheat
@@ -106,18 +97,22 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: gamesradar-vaults
         note: "Миссия"
       - source: keengamer-bank-robbery
-        note: "То же"
+        note: "Миссия"
       - source: pcgamer-vaults
-        note: "То же"
+        note: "Миссия"
       - source: gtawiki-bank-jobs
-        note: "То же"
+        note: "Миссия"
       - source: dexerto-money-fast
-        note: "То же"
+        note: "Миссия"
+      - source: powerpyx-tail-van
+        note: "Ждать в кафе"
+      - source: gamerant-bank-vaults
+        note: "После задания"
 
   - id: postgame-vault-unlock-alternative
     statement:
@@ -146,16 +141,20 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: pcgamer-vaults
         note: "Фургон"
       - source: gamesradar-vaults
-        note: "То же"
+        note: "Без своих инструментов"
       - source: keengamer-bank-robbery
-        note: "То же"
+        note: "Фургон"
       - source: gtawiki-bank-jobs
-        note: "То же"
+        note: "Фургон"
+      - source: gamerant-bank-vaults
+        note: "Инкассатор"
+      - source: powerpyx-tail-van
+        note: "Держать дистанцию"
 
   - id: postgame-yasmani-tip
     statement:
@@ -166,7 +165,7 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-bank-robbery
         note: "$10000"
@@ -176,6 +175,10 @@ claims:
         note: "То же"
       - source: gtawiki-bank-jobs
         note: "То же"
+      - source: powerpyx-tail-van
+        note: "$10000"
+      - source: meowdb-robberies
+        note: "Buy Tip ($10,000)"
 
   - id: postgame-dye-pack-jammer
     statement:
@@ -186,14 +189,18 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
-      - source: keengamer-bank-robbery
-        note: "Jammer"
       - source: gtawiki-bank-jobs
-        note: "То же"
+        note: "Без Jammer не продать"
       - source: redbull-money-fast
-        note: "То же"
+        note: "Без Jammer не продать"
+      - source: keengamer-fence-guide
+        note: "Скупщики не берут без глушилки, хотя Брайан и Донни названы среди покупателей"
+      - source: vgc-bad-luck
+        note: "До Credit Check купюры бесполезны"
+      - source: beatcopgame-marked-money
+        note: "До Credit Check сумку не продать"
     variants:
       - statement:
           ru: "Сумку меченых купюр со станции в Gullet Marsh можно продать скупщику уже в главе 1, например на складе Брайана."
@@ -243,7 +250,7 @@ claims:
   - id: postgame-vault-map-sum
     statement:
       ru: "Сумма у банка на карте не гарантирована. Это возможная добыча со всего банка, вместе с кассами и сейфами."
-      en: "The amount the map shows for a bank isn't guaranteed. It's the possible take from the whole bank, tills and safes included."
+      en: "The amount the map shows for a bank isn't guaranteed. It's the possible take from the whole bank, cash drawers and safes included."
     status: verified
     confidence: medium
     spoiler: 2
@@ -256,21 +263,6 @@ claims:
       - source: keengamer-bank-robbery
         note: "То же"
 
-  - id: postgame-yasmani-fence
-    statement:
-      ru: "Больше всех за меченые купюры платит Ясмани в Little Cuba."
-      en: "Yasmani in Little Cuba pays the most for marked bills."
-    status: verified
-    confidence: medium
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: keengamer-bank-robbery
-        note: "Скупщик"
-      - source: gtawiki-bank-jobs
-        note: "То же"
 
   - id: postgame-vaults-after-credits
     statement:
@@ -290,14 +282,14 @@ claims:
 
   - id: postgame-vault-trophy
     statement:
-      ru: "Чтобы получить серебряный трофей Maximum Withdrawal, ограбьте 5 хранилищ."
-      en: "Rob 5 vaults to get the silver Maximum Withdrawal trophy."
-    status: disputed
-    confidence: low
+      ru: "Чтобы получить трофей Maximum Withdrawal, ограбьте 5 хранилищ."
+      en: "Rob 5 vaults to get the Maximum Withdrawal trophy."
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-bank-robbery
         note: "Трофей"
@@ -305,30 +297,21 @@ claims:
         note: "То же"
       - source: gamesradar-trophy-list
         note: "Серебро"
-      - source: meowdb-trophies
-        note: "Серебро"
-      - source: gtawiki-trophies-list
-        note: "Серебро"
       - source: powerpyx-trophy
         note: "Maximum Withdrawal серебро"
-    variants:
-      - statement:
-          ru: "Трофей Maximum Withdrawal бронзовый."
-          en: "The Maximum Withdrawal trophy is bronze."
-        sources:
-          - source: pushsquare-trophy
-            note: "Бронза в списке"
+      - source: pushsquare-trophy
+        note: "5 хранилищ"
 
   - id: postgame-randy-rewards
     statement:
-      ru: "Когда вы закроете весь список Рэнди, миссия Delivery Day принесёт $25 000, Pegassi Tempesta Рауля с тюнингом, гараж Domestic Timbers и трофей Supply & Demand."
-      en: "Once you complete Randy's whole list, the Delivery Day mission gives you $25,000, Raul's tuned Pegassi Tempesta, the Domestic Timbers garage and the Supply & Demand trophy."
+      ru: "Когда вы закроете весь список Рэнди, миссия Delivery Day принесёт деньги, Pegassi Tempesta Рауля с тюнингом, гараж Domestic Timbers и трофей Supply & Demand."
+      en: "Finish Randy's whole list and the mission Delivery Day brings cash, Raul's tuned Pegassi Tempesta, the Domestic Timbers garage and the Supply & Demand trophy."
     status: verified
     confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: pushsquare-randy-list
         note: "Награды"
@@ -371,23 +354,6 @@ claims:
       - source: gtaboss-randy
         note: "Бонус зависит от машины"
 
-  - id: postgame-tempesta-registration
-    statement:
-      ru: "Tempesta Рауля достанется вам бесплатно, но регистрация стоит $11 600. Машину можно и продать."
-      en: "You get Raul's Tempesta for free, but registering it costs $11,600. You can also sell it."
-    status: verified
-    confidence: low
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: keengamer-randy-wish-list
-        note: "Машина бесплатно"
-      - source: playerone-randy-list
-        note: "$11600"
-      - source: powerpyx-collect-tempesta
-        note: "Регистрация $11600 или продажа"
 
   - id: postgame-dale-mamba
     statement:
@@ -405,82 +371,9 @@ claims:
       - source: keengamer-randy-wish-list
         note: "Цена Mamba в таблице"
 
-  - id: postgame-stores-reopen
-    statement:
-      ru: "Ограбленный магазин закрывается вместе с соседними, а через какое-то время открывается снова."
-      en: "A robbed store closes along with nearby ones and reopens after a while."
-    status: verified
-    confidence: medium
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: rockstar-tu-930-087-001
-        note: "Исправление закрытия магазинов от 30 ноября"
-      - source: insidergaming-robberies
-        note: "Закрытие и открытие"
-      - source: gamesgg-robberies
-        note: "То же"
 
-  - id: postgame-gang-hideouts
-    statement:
-      ru: "После зачистки логово банды на время пустеет. Потом банда возвращается, а с ней деньги и наркотики."
-      en: "Once cleared, a gang hideout stays empty for a while. Then the gang comes back, along with cash and drugs."
-    status: verified
-    confidence: medium
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: insidergaming-robberies
-        note: "Возврат банды"
-      - source: gamesgg-robberies
-        note: "То же"
-      - source: redbull-money-fast
-        note: "То же"
 
-  - id: postgame-hideouts-count
-    statement:
-      ru: "Логов банд всего 39."
-      en: "There are 39 gang hideouts."
-    status: verified
-    confidence: medium
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: dexerto-money-fast
-        note: "39"
-      - source: redbull-money-fast
-        note: "То же"
 
-  - id: postgame-unique-loot-once
-    statement:
-      ru: "Особая добыча из логов банд (машины, именное оружие, часы, карточки) второй раз не появляется."
-      en: "Special loot from gang hideouts (cars, named weapons, watches, cards) doesn't come back."
-    status: disputed
-    confidence: low
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: insidergaming-robberies
-        note: "Только гайд-сайты"
-      - source: gamesgg-robberies
-        note: "То же"
-      - source: insidergaming-robberies
-        note: "Ценности не возвращаются"
-    variants:
-      - statement:
-          ru: "Особая добыча вернётся вместе с бандой, если вы её не зарегистрировали и не продали."
-          en: "Special loot comes back with the gang unless you registered or sold it."
-        sources:
-          - source: gamesradar-illegal-ops
-            note: "Возвращается"
 
   - id: postgame-no-businesses
     statement:
@@ -500,41 +393,24 @@ claims:
 
   - id: postgame-checking-tiers
     statement:
-      ru: "Лимит текущего счёта растёт по сюжету: $15 000 после Buck Me в главе 1, $100 000 после Coffee Break в главе 2, $500 000 после Credit Check в главе 3 и $2 000 000 в начале главы 4."
-      en: "The checking limit grows with the story: $15,000 after Buck Me in Chapter 1, $100,000 after Coffee Break in Chapter 2, $500,000 after Credit Check in Chapter 3 and $2,000,000 at the start of Chapter 4."
+      ru: "Лимит текущего счёта растёт по сюжету: $15 000 после Buck Me в главе 1, $100 000 после Coffee Break в главе 2, $500 000 после Credit Check в главе 3 и $2 000 000 в начале главы 4. Выше он не поднимается."
+      en: "The Checking limit grows with the story: $15,000 after Buck Me in Chapter 1, $100,000 after Coffee Break in Chapter 2, $500,000 after Credit Check in Chapter 3 and $2,000,000 at the start of Chapter 4. It never goes higher."
     status: verified
     confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: vice-bank-limit
-        note: "Ступени"
+        note: "Ступени и потолок"
       - source: keengamer-buckme-guide
-        note: "То же"
+        note: "Ступени и потолок"
       - source: gamesradar-family-savings
         note: "Растёт по сюжету"
-
-  - id: postgame-checking-ceiling
-    statement:
-      ru: "Больше $2 000 000 на текущем счёте не поместится: выше лимит не поднимается."
-      en: "Checking never holds more than $2,000,000: the limit doesn't go any higher."
-    status: verified
-    confidence: medium
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: vice-bank-limit
-        note: "Потолок"
-      - source: keengamer-buckme-guide
-        note: "То же"
       - source: gtaboom-buckme
-        note: "То же"
-      - source: gamesgg-family-savings
-        note: "То же"
+        note: "Потолок $2000000"
+
 
   - id: postgame-pending-payouts
     statement:
@@ -596,7 +472,7 @@ claims:
   - id: postgame-money-cheat
     statement:
       ru: "После сюжета открывается чит на $250 000. Но любой чит отключает трофеи и сохранение до конца сессии, так что эти деньги в сохранение не попадут."
-      en: "A $250,000 cheat opens after the story. But any cheat turns off trophies and saving for the session, so the money never reaches your save."
+      en: "A $250,000 cheat unlocks after the story. But any cheat turns off trophies and saving for the session, so the money never reaches your save."
     status: verified
     confidence: medium
     spoiler: 2
@@ -616,7 +492,7 @@ claims:
   - id: postgame-patch-money-fixes
     statement:
       ru: "По заметкам Rockstar от 30 ноября исправлены заблокированные выплаты процентов BuckMe. Ещё исправлены магазины, которые после ограбления закрывались слишком надолго или не закрывались вовсе."
-      en: "According to Rockstar's 30 November notes, blocked BuckMe interest payouts are fixed. So are stores that stayed closed too long after a robbery or never closed."
+      en: "According to Rockstar's November 30 notes, blocked BuckMe interest payouts are fixed. So are stores that stayed closed too long after a robbery or never closed."
     status: verified
     confidence: high
     spoiler: 2
@@ -626,3 +502,71 @@ claims:
     sources:
       - source: rockstar-tu-930-087-001
         note: "Запись от 30 ноября"
+
+  - id: vault-deposit-boxes
+    statement:
+      ru: "В стенах хранилища есть ячейки. Прострелите или взорвите их: внутри случайные деньги или украшения."
+      en: "Vault walls have deposit boxes. Shoot them or blow them open: inside is random cash or jewelry."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-10
+    sources:
+      - source: gamesradar-vaults
+        note: "Ячейки"
+      - source: gamerant-bank-vaults
+        note: "То же"
+      - source: gamerant-bank-stealth
+        note: "То же"
+
+  - id: vault-payout
+    statement:
+      ru: "Добыча в хранилище зависит от банка: от $65 000 до $110 000 в Fleeca Tequesta и от $135 000 до $205 000 в Lombank Downtown и в одном из Lombank в Ocean Beach."
+      en: "How much a vault holds depends on the bank: $65,000 to $110,000 at Fleeca Tequesta, and $135,000 to $205,000 at Lombank Downtown and one of the Ocean Beach Lombanks."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: meowdb-bank-vaults
+        note: "От $65000 до $205000"
+      - source: gamesradar-vaults
+        note: "От $60000"
+      - source: keengamer-bank-robbery
+        note: "Таблица по восьми банкам"
+      - source: rankedboost-robberies
+        note: "Lombank Downtown $135-205 тысяч"
+    variants:
+      - statement:
+          ru: "Хранилище приносит не меньше $100 000."
+          en: "A vault brings at least $100,000."
+        sources:
+          - source: gamerant-bank-vaults
+            note: "Не меньше $100000"
+
+  - id: postgame-randy-delivery-sum
+    statement:
+      ru: "Delivery Day, финал списка Рэнди, приносит $25 000."
+      en: "Delivery Day, the finale of Randy's list, pays $25,000."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: pushsquare-randy-list
+        note: "$25 000"
+      - source: keengamer-randy-wish-list
+        note: "$25 000"
+    variants:
+      - statement:
+          ru: "Delivery Day, финал списка Рэнди, приносит $40 000."
+          en: "Delivery Day, the finale of Randy's list, pays $40,000."
+        sources:
+          - source: vandal-randy
+            note: "$40 000"

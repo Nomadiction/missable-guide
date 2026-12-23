@@ -11,5 +11,5 @@
   priority: 2
   advice:
     ru: "Условия кодов засчитываются и до финала. Тренируйтесь, берите медали в тирах и собирайте находки по ходу сюжета, чтобы к финалу эти условия уже были выполнены."
-    en: "Code conditions count before the ending too. Work out, win range medals and make discoveries during the story to have those conditions met by the ending."
+    en: "Progress toward unlocking cheat codes counts before the ending too. Work out, win range medals and make discoveries during the story, so those conditions are met by the ending."
   based_on: [cheats-unlock-after-story, cheat-unlock-conditions]

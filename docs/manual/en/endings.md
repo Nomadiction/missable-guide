@@ -6,11 +6,11 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 3.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-11.
+Checked on patch: 930.087.001. Date checked: 2026-12-22.
 
 ## Best ending (disputed)
 
-Jason takes the blame and goes to prison, two years later Lucia buys his release, and the family lives together with Thomas.
+Jason takes the blame and goes to prison. Two years later Lucia buys his release, and the family lives together with Tomás.
 
 Requirements:
 
@@ -27,7 +27,7 @@ Mendez kills both protagonists in the swamp.
 
 Requirements:
 
-- In Protective Custody wait for the Take Deal prompt and accept.
+- In Protective Custody, wait for the Take Deal prompt and accept.
 
 Sources: [SVG, How Many Endings GTA 6 Has](https://www.svg.com/2325206/gta-6-how-many-endings/), [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/), [Game Rant, All Endings and Requirements](https://gamerant.com/gta-6-all-endings-requirements/), [gta.wiki, Endings in GTA VI](https://gta.wiki/wiki/Endings_in_GTA_VI), [PowerPyx, GTA 6 All Endings Guide](https://www.powerpyx.com/?p=379716), [gta.wiki, Protective Custody (правка 2328377)](https://gta.wiki/?diff=2328377), [GTA BOOM, Protective Custody Walkthrough](https://gtaboom.com/gta-6-protective-custody-walkthrough-88a7).
 

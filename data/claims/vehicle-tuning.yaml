@@ -47,7 +47,7 @@ claims:
   - id: modshops-specialist-blue-wrench
     statement:
       ru: "Общие доработки сделают в любой мастерской, а полный набор для класса машины есть только у профильной. На карте она отмечена синим гаечным ключом."
-      en: "Any mod shop does general upgrades, but only the specialist shop has the full catalogue for a car's class. Look for a blue wrench on the map."
+      en: "Any mod shop does general upgrades, but only the specialist shop has the full catalog for a car's class. Look for a blue wrench on the map."
     status: verified
     confidence: medium
     spoiler: 1
@@ -101,7 +101,7 @@ claims:
   - id: modshops-bank-account
     statement:
       ru: "Часть дорогих доработок в мастерской можно оплатить только с банковского счёта, наличные не подойдут."
-      en: "Some pricier mod shop upgrades can only be paid from your bank account, cash won't do."
+      en: "You can pay for some pricier mod shop upgrades only from your bank account: cash won't work."
     status: verified
     confidence: medium
     spoiler: 1
@@ -171,7 +171,7 @@ claims:
   - id: modshops-interior
     statement:
       ru: "В разделе Interior можно поменять отделку салона, обивку, цвет строчки, рукоятку КПП и руль."
-      en: "In the Interior section you can change the trim, upholstery, stitching colour, shifter head and steering wheel."
+      en: "In the Interior section you can change the trim, upholstery, stitching color, shifter head and steering wheel."
     status: verified
     confidence: medium
     spoiler: 1
@@ -230,7 +230,7 @@ claims:
   - id: pns-respray-colours-price
     statement:
       ru: "В Pay 'n' Spray машину перекрасят в один из пяти простых цветов: красный, зелёный, серый, чёрный или синий. Выбрать можно любой, кроме текущего. Цена зависит от машины, примерно $100-400."
-      en: "Pay 'n' Spray resprays your car in one of five plain colours: red, green, grey, black or blue. You can pick any except the current one. The price depends on the car, about $100-400."
+      en: "Pay 'n' Spray resprays your car in one of five plain colors: red, green, gray, black or blue. You can pick any except the current one. The price depends on the car, about $100 to $400."
     status: verified
     confidence: low
     spoiler: 1
@@ -396,39 +396,55 @@ claims:
 
   - id: race-unlock-parts
     statement:
-      ru: "Часть деталей открывается гонками: например, диски Police Issue Steelie за победы во всех гонках Mud Club."
-      en: "Some parts unlock through racing, for example Police Issue Steelie rims for winning every Mud Club race."
-    status: unverified
-    confidence: low
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: meowdb-mod-shops
-        note: "Все гонки Mud Club"
-      - source: spawningpoint-customisation
-        note: "Детали за гонки"
-
-  - id: joey-coastal
-    statement:
-      ru: "Мастерскую Coastal Auto Care держит механик Джоуи. Двигатель (Full Engine) он чинит бесплатно, а если ему позвонить, починит машину или пригонит её."
-      en: "The mechanic Joey runs Coastal Auto Care. He repairs the engine (Full Engine) for free, and if you call him, he repairs your car or brings it to you."
+      ru: "Часть деталей открывается гонками: победы в Mud Club дают внедорожные диски, а место в тройке во всех девяти гонках Hit 'n' Run VC открывает неоновую подсветку."
+      en: "Some parts unlock through racing: wins at the Mud Club unlock off-road rims, and a top-three finish in all nine Hit 'n' Run VC races unlocks neon underglow."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
-      - source: gamerant-fix-car-free
-        note: "Джоуи, Coastal, звонок"
-      - source: beebom-just-a-scratch
-        note: "Джоуи владеет Coastal Auto Care"
+      - source: keengamer-customization
+        note: "Неон за место в тройке во всех девяти Hit 'n' Run VC"
+      - source: spawningpoint-customisation
+        note: "Диски и шины за Mud Club"
+      - source: meowdb-mod-shops
+        note: "Диски за все гонки Mud Club"
+
+  - id: joey-coastal
+    statement:
+      ru: "Мастерскую Coastal Auto Care держит механик Джоуи. В миссии Just a Scratch он бесплатно чинит двигатель (Full Engine)."
+      en: "The mechanic Joey runs Coastal Auto Care. In Just a Scratch, he repairs the engine (Full Engine) for free."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: meowdb-joey
+        note: "Механик Coastal Auto Care"
+      - source: keengamer-mod-shops
+        note: "Full Engine бесплатно в миссии"
+      - source: egamers-just-a-scratch
+        note: "Ремонт в миссии бесплатный"
+
+  - id: joey-call-repair
+    statement:
+      ru: "Если позвонить Джоуи, он бесплатно починит Ganado Джейсона и пригонит его."
+      en: "If you call Joey, he repairs Jason's Ganado for free and brings it to you."
+    status: unverified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
       - source: meowdb-joey
         note: "Звонок для ремонта и доставки"
-      - source: keengamer-mod-shops
-        note: "Full Engine бесплатно"
+      - source: clutchpoints-repair
+        note: "Джоуи можно вызвать по телефону"
 
   - id: standout-registration
     statement:
@@ -465,7 +481,7 @@ claims:
   - id: ganado-upgrades-lost
     statement:
       ru: "Деньги, вложенные в Ganado в главе 1, насовсем не пропадут. В конце главы машина исчезнет, а после финала будет стоять в гараже McClane в Hamlet с тем же тюнингом."
-      en: "The money you put into the Ganado in Chapter 1 isn't lost for good. The car is gone at the end of the chapter, but after the finale it waits in the McClane Garage in Hamlet with the same mods."
+      en: "The money you put into the Ganado in Chapter 1 isn't lost for good. The car is gone at the end of the chapter, but after the finale it waits in the McClane garage in Hamlet with the same mods."
     status: verified
     confidence: medium
     spoiler: 2
@@ -481,3 +497,39 @@ claims:
         note: "После сюжета, ранний тюнинг сохранён"
       - source: gamertweak-jason-car
         note: "После сюжета вернётся с тюнингом"
+
+  - id: mod-shops-vice-city
+    statement:
+      ru: "Мастерские в Vice City: Two Wheel Fury Motorsport в Southside, Euroform Automotive в Little Cuba, Vice Auto Customs и Lowballers Customs в Balsero, Vice Vinyl и Stockyard Speedshop в Stockyard. Rideout Customs в Crosstown есть только в Ultimate Edition."
+      en: "Mod shops in Vice City: Two Wheel Fury Motorsport in Southside, Euroform Automotive in Little Cuba, Vice Auto Customs and Lowballers Customs in Balsero, Vice Vinyl and Stockyard Speedshop in Stockyard. Rideout Customs in Crosstown needs the Ultimate Edition."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-mod-shops
+        note: "Районы"
+      - source: gamingbolt-mod-shops
+        note: "Части города"
+      - source: gtadb-landmarks
+        note: "Названия и районы"
+
+  - id: mod-shops-outside-vice-city
+    statement:
+      ru: "За пределами Vice City мастерские такие: Coastal Auto Care в Key Lento, Capri Classic в Capri, Ledford Motorcycle Workshop в Grayson, а в Port Gellhorn сразу три, Whisler Motorsport, Dirt Merchants и Wasteland Off-Road. One-Eyed Willie's Auto Shop на севере Lake Leonida есть только в Ultimate Edition."
+      en: "Mod shops outside Vice City: Coastal Auto Care in Key Lento, Capri Classic in Capri, Ledford Motorcycle Workshop in Grayson, and three in Port Gellhorn, Whisler Motorsport, Dirt Merchants and Wasteland Off-Road. One-Eyed Willie's Auto Shop by northern Lake Leonida needs the Ultimate Edition."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-mod-shops
+        note: "Города и места"
+      - source: gamingbolt-mod-shops
+        note: "Города и места"
+      - source: gtadb-landmarks
+        note: "Названия и места"

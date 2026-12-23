@@ -9,9 +9,9 @@
 - id: tip-completion-missables
   topic: completion-100
   spoiler: 2
-  chapter_min: 4
+  chapter_min: 3
   priority: 1
   advice:
-    ru: "Поручения Ширли в главе 1, гонку с Яго и звонок Шейны в главе 4 потом не вернуть, поэтому беритесь за них сразу."
-    en: "Shirley's errands in Chapter 1, the Yago race and Shayna's call in Chapter 4 don't come back, so do them right away."
+    ru: "Поручения Ширли в главе 1, гонку с Яго и звонок Шейны потом не вернуть, поэтому беритесь за них сразу."
+    en: "Shirley's errands in Chapter 1, the Yago race and Shayna's call don't come back, so do them right away."
   based_on: [missable-shirley, missable-yago-race, missable-shayna-call]

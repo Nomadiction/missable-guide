@@ -30,7 +30,7 @@ claims:
   - id: ch3-mission-count
     statement:
       ru: "Обязательных сюжетных миссий в главе 3 всего 26. В Story Recap их 28: там есть ещё Kitty Litter Labs и Spin on This, но эти две можно отложить."
-      en: "Chapter 3 has 26 required story missions. The Story Recap shows 28 because it also lists Kitty Litter Labs and Spin on This, but those two can wait."
+      en: "Chapter 3 has 26 required story missions. The Story Recap shows 28 because it also lists Kitty Litter Labs and Spin On This, but those two can wait."
     status: verified
     confidence: low
     spoiler: 2
@@ -106,7 +106,7 @@ claims:
   - id: ch3-vanessa-laptop-growler
     statement:
       ru: "Ноутбук Ванессы открывает розовый Pfister Growler и бесплатный гараж на Del Rio Boulevard. Регистрация машины бесплатная, и после переезда она останется у вас."
-      en: "Vanessa's laptop unlocks a pink Pfister Growler and a free garage on Del Rio Boulevard. The car registers for free, and you keep it after you move."
+      en: "Vanessa's laptop unlocks a pink Pfister Growler and a free garage on Del Rio Boulevard. Registering the car is free, and you keep it after you move."
     status: verified
     confidence: medium
     spoiler: 2
@@ -250,7 +250,7 @@ claims:
   - id: ch3-halifax-kill-or-spare
     statement:
       ru: "Убить Галифакса или отпустить, для сюжета не важно. Но выстрел сдвинет Criminal Profile к жестокости и вызовет полицию."
-      en: "Killing or sparing Halifax doesn't change the story. But shooting him pushes your Criminal Profile towards violence and brings the police."
+      en: "Killing or sparing Halifax doesn't change the story. But shooting him pushes your Criminal Profile toward violence and brings the police."
     status: verified
     confidence: medium
     spoiler: 2
@@ -324,7 +324,7 @@ claims:
   - id: ch3-bayside-safehouse
     statement:
       ru: "Убежище в главе 3 вам даст Дре'Куан: это квартира Буби в Bayside Apartments в North Vice City."
-      en: "In Chapter 3 Dre'Quan gives you a safehouse: Boobie's flat in Bayside Apartments, North Vice City."
+      en: "In Chapter 3 Dre'Quan gives you a safehouse: Boobie's apartment in Bayside Apartments, North Vice City."
     status: verified
     confidence: medium
     spoiler: 2
@@ -372,7 +372,7 @@ claims:
   - id: ch3-randy-car-count
     statement:
       ru: "В списке Рэнди 20 машин, а с двумя дополнительными заказами (Mamba GT и Truffade Thrax) 22."
-      en: "Randy's list has 20 cars, and with the two extra orders (Mamba GT and Truffade Thrax) 22."
+      en: "Randy's list has 20 cars, or 22 with the two extra orders (Mamba GT and Truffade Thrax)."
     status: disputed
     confidence: low
     spoiler: 2
@@ -392,14 +392,14 @@ claims:
         note: "В трекере сначала 16, потом приходят ещё 6: итого 22, без двух заказов 20"
     variants:
       - statement:
-          ru: "В списке 18 машин."
-          en: "The list has 18 cars."
+          ru: "В списке Рэнди 18 машин."
+          en: "Randy's list has 18 cars."
         sources:
           - source: playerone-money-guide
             note: "18"
       - statement:
-          ru: "В списке 19 машин, сдать нужно 18."
-          en: "The list has 19 cars, 18 must be delivered."
+          ru: "В списке Рэнди 19 машин, сдать нужно 18."
+          en: "Randy's list has 19 cars, and you must deliver 18 of them."
         sources:
           - source: thegamer-randy-list
             note: "19"
@@ -486,7 +486,7 @@ claims:
   - id: ch3-missing-persons-bug
     statement:
       ru: "Дело Missing Persons в Kelly County может оставить вас без Джейсона. После встречи на складе игра переключает на Люсию, Джейсон в колесе серый, а у Люсии нет сюжетной миссии. Помогает ручное сохранение до встречи в Port Gellhorn."
-      en: "The Missing Persons case in Kelly County can lock you out of Jason. After the warehouse meeting the game switches to Lucia, Jason is greyed out in the wheel and Lucia has no story mission. A manual save before the Port Gellhorn meeting helps."
+      en: "The Missing Persons case in Kelly County can lock you out of Jason. After the warehouse meeting the game switches to Lucia, Jason is grayed out in the wheel and Lucia has no story mission. A manual save before the Port Gellhorn meeting helps."
     status: verified
     confidence: medium
     spoiler: 2
@@ -504,7 +504,7 @@ claims:
   - id: ch3-patch-switch-fix
     statement:
       ru: "По заметкам Rockstar, патч 930.087.001 от 30 ноября чинит переключение героев после миссии Missing Tourists в главе 3. Дело Missing Persons в них не названо, и тот ли это баг, не подтверждено."
-      en: "According to Rockstar's notes, patch 930.087.001 of 30 November fixes character switching after the Missing Tourists mission in Chapter 3. They don't name the Missing Persons case, and whether it's the same bug is unconfirmed."
+      en: "According to Rockstar's notes, patch 930.087.001 of November 30 fixes character switching after the Missing Tourists mission in Chapter 3. They don't name the Missing Persons case, and whether it's the same bug is unconfirmed."
     status: verified
     confidence: medium
     spoiler: 2
@@ -522,7 +522,7 @@ claims:
   - id: ch3-patch-heist-bags-fix
     statement:
       ru: "По заметкам Rockstar, запись патча от 8 декабря чинит The Cartel Heist: после смерти на миссии из фургона пропадали сумки со взрывчаткой."
-      en: "According to Rockstar's notes, the 8 December patch entry fixes The Cartel Heist: explosive bags went missing from the van after dying on the mission."
+      en: "According to Rockstar's notes, the December 8 patch entry fixes The Cartel Heist: bags of explosives went missing from the van after you died on the mission."
     status: verified
     confidence: high
     spoiler: 2

@@ -106,22 +106,6 @@ claims:
       - source: gtabase-money-safe
         note: "Личные машины теряются"
 
-  - id: ch1-purchased-weapons-kept
-    statement:
-      ru: "Оружие, купленное в главе 1, останется у вас: в главе 2 заберите его из оружейного шкафчика."
-      en: "You keep the weapons you bought in Chapter 1: pick them up from a weapon locker in Chapter 2."
-    status: verified
-    confidence: medium
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-09
-    owner_hypothesis: H1
-    sources:
-      - source: keengamer-ch2-lost-money
-        note: "Купленное оружие переходит в главу 2"
-      - source: rarethief-ch1-money
-        note: "Купленное оружие забирается из шкафчика"
 
   - id: ch1-tattoos-kept
     statement:
@@ -254,7 +238,7 @@ claims:
   - id: family-savings-ladder
     statement:
       ru: "Цели Family Savings идут так: $5 000, $10 000, $100 000, $500 000, $1 000 000, $2 000 000."
-      en: "Family Savings goals run $5,000, $10,000, $100,000, $500,000, $1,000,000, $2,000,000."
+      en: "The Family Savings goals are $5,000, $10,000, $100,000, $500,000, $1,000,000 and $2,000,000."
     status: disputed
     confidence: low
     spoiler: 1
@@ -282,7 +266,7 @@ claims:
     variants:
       - statement:
           ru: "После $5 000 следующая цель сразу $100 000, потом $500 000, $1 000 000 и $2 000 000."
-          en: "After $5,000 the next goal is $100,000 straight away, then $500,000, $1,000,000 and $2,000,000."
+          en: "After $5,000, the next Family Savings goal is $100,000 right away, then $500,000, $1,000,000 and $2,000,000."
         sources:
           - source: meowdb-buckme
             note: "Одна цель за раз: $5000, затем $100000"
@@ -302,7 +286,7 @@ claims:
   - id: family-savings-first-interest
     statement:
       ru: "За первую цель в $5 000 BuckMe начислит на Family Savings $2 000 процентов. До патча от 30 ноября 2026 года выплата процентов могла блокироваться."
-      en: "When you reach the first $5,000 goal, BuckMe pays $2,000 interest into Family Savings. Before the 30 November 2026 patch, interest payments could be blocked."
+      en: "When you reach the first $5,000 goal, BuckMe pays $2,000 in interest into Family Savings. Before the November 30, 2026, patch, interest payments could be blocked."
     status: verified
     confidence: low
     spoiler: 1
@@ -347,7 +331,7 @@ claims:
   - id: recalibration-cash-lost
     statement:
       ru: "Наличные пропадут, когда начнётся Tourist Trap, следующая миссия после Recalibration."
-      en: "You lose your cash once Tourist Trap starts, the mission after Recalibration."
+      en: "You lose your cash once Tourist Trap, the mission after Recalibration, starts."
     status: disputed
     confidence: low
     spoiler: 2
@@ -370,7 +354,7 @@ claims:
     variants:
       - statement:
           ru: "Наличные пропадают уже в миссии Recalibration."
-          en: "Pocket cash is already lost in Recalibration."
+          en: "You lose your pocket cash as early as the mission Recalibration."
         sources:
           - source: gtabase-money-safe
             note: "Recalibration"
@@ -482,7 +466,7 @@ claims:
   - id: ch1-crab-outpost-loot
     statement:
       ru: "На заброшенной исследовательской станции в Gullet Marsh лежат около $1 100 в сейфе и сумка меченых купюр, стоят Crabshack VF5 и гидроцикл. Она юго-западнее подписи Pelican Valley на карте, к северу от Keys. Плыть лучше на лодке: в болоте аллигаторы."
-      en: "The abandoned research outpost in Gullet Marsh has about $1,100 in the safe, a bag of marked bills, the Crabshack VF5 and a jet ski. It's south-west of the Pelican Valley map label, north of the Keys. Go by boat: the swamp has alligators."
+      en: "The abandoned research outpost in Gullet Marsh has about $1,100 in the safe, a bag of marked bills, the Crabshack VF5 and a jet ski. It's southwest of the Pelican Valley map label, north of the Keys. Go by boat: the swamp has alligators."
     status: verified
     confidence: medium
     spoiler: 1

@@ -44,8 +44,8 @@
   topic: chapter-1-missables
   priority: 6
   advice:
-    ru: "Соберите журналы, книги и комиксы в доме Джейсона до Tourist Trap: потом дом вы потеряете."
-    en: "Collect the magazines, books and comics in Jason's house before Tourist Trap: after that you lose the house."
+    ru: "Журналы и книги в доме Джейсона удобнее прочитать до Tourist Trap: потом дом вы потеряете, и копии придётся искать в других местах."
+    en: "It's easier to read the magazines and books in Jason's house before Tourist Trap: after that you lose the house and have to find copies elsewhere."
   based_on: [ch1-house-collectibles, ch1-point-of-no-return]
 
 - id: tip-ch1-ring-the-bell

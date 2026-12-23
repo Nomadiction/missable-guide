@@ -51,7 +51,7 @@
   claims: [controls-default-general]
   scheme: default
   context: general
-  action: {ru: "Колесо оружия и снаряжения", en: "Weapon wheel"}
+  action: {ru: "Колесо оружия и снаряжения", en: "Weapon and gear wheel"}
   input: "hold:L1"
 
 - id: ctrl-default-look-behind
@@ -303,7 +303,7 @@
   claims: [controls-default-aiming]
   scheme: default
   context: aiming
-  action: {ru: "Быстрый бросок взрывчатки", en: "Quick throw"}
+  action: {ru: "Быстрый бросок взрывчатки", en: "Quick explosive throw"}
   input: "hold:R1"
 
 - id: ctrl-default-holster
@@ -501,7 +501,7 @@
   claims: [controls-default-bike]
   scheme: default
   context: bicycle
-  action: {ru: "Банни-хоп", en: "Bunnyhop"}
+  action: {ru: "Банни-хоп", en: "Bunny hop"}
   input: "circle"
 
 - id: ctrl-default-bell

@@ -251,7 +251,6 @@
   spoiler: 0
   chapter_min: 0
   claims:
-  - vc-decor-district
   - decor-north-of-stockyard
   kind: district
   parent: vice-city
@@ -366,7 +365,6 @@
   claims:
   - vice-beach-parts
   - ocean-beach-south
-  - vc-neighbors-beach
   kind: district
   parent: vice-beach
   neighbors:
@@ -381,7 +379,6 @@
   claims:
   - vice-beach-parts
   - ocean-beach-south
-  - vc-neighbors-beach
   kind: district
   parent: vice-beach
   neighbors:

@@ -5,7 +5,7 @@
   priority: 1
   advice:
     ru: "Не забудьте забрать в миссиях уникальное оружие. В Don Gone возьмите Donnie's H&L .38 из багажника, а в The Missing Link заберите Monty's 1922 до выхода со склада."
-    en: "Don't leave missions without their unique guns. In Don Gone take Donnie's H&L .38 from the trunk, and in The Missing Link take Monty's 1922 before you leave the warehouse."
+    en: "Don't leave missions without their unique guns. In Don Gone, take Donnie's H&L .38 from the trunk, and in The Missing Link take Monty's 1922 before you leave the warehouse."
   based_on: [unique-donnie-revolver, unique-monty-missable]
 
 - id: tip-weapons-free-nipper

@@ -17,7 +17,7 @@
   path: ["Settings", "Gameplay", "Movement", "Movement Speed"]
   default: "Walk"
   recommended: "Jog"
-  reason: {ru: "Полный наклон стика двигает героя бодро без кнопки бега, лёгкий наклон по-прежнему даёт шаг.", en: "A full stick push moves briskly without the run button, a light tilt still walks."}
+  reason: {ru: "Полный наклон стика двигает героя бодро без кнопки бега, лёгкий наклон по-прежнему даёт шаг.", en: "Pushing the stick all the way moves you briskly without the run button, and a light tilt still makes you walk."}
   audience: all
 
 - id: set-nitrous

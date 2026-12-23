@@ -50,7 +50,7 @@ claims:
   - id: sc2-heroes
     statement:
       ru: "За Люсию вы играете в Ambulance Chaser, Girls' Trip, Moses, Daily Driver и Slam Dunk, за обоих героев в Breakfast Run, Coffee Break и Afternoon Delight. После Coffee Break между героями можно переключаться свободно."
-      en: "You play as Lucia in Ambulance Chaser, Girls' Trip, Moses, Daily Driver and Slam Dunk, and as both heroes in Breakfast Run, Coffee Break and Afternoon Delight. After Coffee Break you can switch between the heroes freely."
+      en: "You play as Lucia in Ambulance Chaser, Girls' Trip, Moses, Daily Driver and Slam Dunk, and as both characters in Breakfast Run, Coffee Break and Afternoon Delight. After Coffee Break, you can switch between them freely."
     status: verified
     confidence: medium
     spoiler: 2
@@ -118,7 +118,7 @@ claims:
   - id: ch2-ambulance-chaser
     statement:
       ru: "В Ambulance Chaser наркоманы угоняют скорую из сарая у мотеля. Догоните её за Люсию на квадроцикле, а потом сожгите канистрой или взорвите выстрелом."
-      en: "In Ambulance Chaser addicts steal the ambulance from a barn near the motel. Chase it as Lucia on a quad bike, then burn it with a gas can or blow it up with a shot."
+      en: "In Ambulance Chaser, addicts steal the ambulance from a barn near the motel. Chase it as Lucia on a quad bike, then burn it with a gas can or blow it up with a shot."
     status: verified
     confidence: medium
     spoiler: 2
@@ -134,7 +134,7 @@ claims:
   - id: ch2-just-moved-in-groceries
     statement:
       ru: "В Just Moved In соберите за Люсию восемь товаров в магазине напротив мотеля. За полный набор отношения с Джейсоном вырастут."
-      en: "In Just Moved In gather eight items as Lucia at the store across from the motel. Getting all of them raises her relationship with Jason."
+      en: "In Just Moved In, gather eight items as Lucia at the store across from the motel. Getting all of them raises her relationship with Jason."
     status: verified
     confidence: medium
     spoiler: 2
@@ -150,7 +150,7 @@ claims:
   - id: ch2-girls-trip-dunk
     statement:
       ru: "В Girls' Trip таблетки Вики оказываются пустышкой, и Люсия ищет Данка. Путь ведёт от его трейлера на лодочную верфь, а оттуда на автомойку: там нападают Kolts и начинается погоня."
-      en: "In Girls' Trip Vicki's pills turn out to be fakes, and Lucia goes looking for Dunk. The trail runs from his trailer to the boatyard and on to the car wash, where the Kolts attack and a chase starts."
+      en: "In Girls' Trip, Vicki's pills turn out to be fake, and Lucia goes looking for Dunk. The trail runs from his trailer to the boatyard and on to the car wash, where the Kolts attack and a chase starts."
     status: verified
     confidence: medium
     spoiler: 2
@@ -182,7 +182,7 @@ claims:
   - id: ch2-slam-dunk-docks
     statement:
       ru: "В Slam Dunk подождите у мусорных баков: время само перейдёт на день. С доков Kolts уезжайте задним ходом: вперёд почти верная смерть."
-      en: "In Slam Dunk wait by the dumpsters: time skips to the afternoon on its own. Leave the Kolts docks in reverse, since driving forward is almost certain death."
+      en: "In Slam Dunk, wait by the dumpsters: time skips to the afternoon on its own. Leave the Kolts' docks in reverse, since driving forward is almost certain death."
     status: verified
     confidence: medium
     spoiler: 2
@@ -198,7 +198,7 @@ claims:
   - id: ch2-slam-dunk-fence
     statement:
       ru: "В Slam Dunk Kolts убивают доктора Билла, а Данк после этой миссии становится скупщиком."
-      en: "In Slam Dunk the Kolts kill Doctor Bill, and after the mission Dunk becomes a fence."
+      en: "In Slam Dunk, the Kolts kill Doctor Bill, and after the mission Dunk becomes a fence."
     status: verified
     confidence: medium
     spoiler: 2
@@ -213,8 +213,8 @@ claims:
 
   - id: ch2-breakfast-run-start-timer
     statement:
-      ru: "Breakfast Run открывается примерно через половину игровых суток после Slam Dunk, когда позвонит Джейсон. В ограблениях этой миссии на кассу и посетителей даётся по 60 секунд."
-      en: "Breakfast Run opens about half an in-game day after Slam Dunk, when Jason calls. The robberies in this mission give you 60 seconds for the till and the customers."
+      ru: "Breakfast Run открывается примерно через половину игровых суток после Slam Dunk, когда позвонит Джейсон. В каждом ограблении этой миссии на кассу и посетителей у вас 60 секунд."
+      en: "Breakfast Run opens about half an in-game day after Slam Dunk, when Jason calls. In each robbery of this mission you have 60 seconds for the register and the customers."
     status: verified
     confidence: medium
     spoiler: 2
@@ -232,7 +232,7 @@ claims:
   - id: ch2-coffee-break-jobs
     statement:
       ru: "В Coffee Break купите Люсии кофе из автомата на кухне мотеля. После этого откроются четыре задания, порядок любой: Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling и Impounded Vehicle."
-      en: "In Coffee Break buy Lucia a coffee from the machine in the motel kitchen. That opens four jobs you can do in any order: Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling and Impounded Vehicle."
+      en: "In Coffee Break, buy Lucia a coffee from the machine in the motel kitchen. That opens four jobs you can do in any order: Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling and Impounded Vehicle."
     status: verified
     confidence: medium
     spoiler: 2
@@ -284,7 +284,7 @@ claims:
   - id: ch2-checking-out-chase
     statement:
       ru: "В Checking Out Люсия догоняет машину Джейсона на мотоцикле. Прыгайте на машину по подсказке и не отставайте слишком сильно, иначе миссия провалится."
-      en: "In Checking Out Lucia chases Jason's car on a motorcycle. Jump onto the car on the prompt and don't fall too far behind, or the mission fails."
+      en: "In Checking Out, Lucia chases Jason's car on a motorcycle. Jump onto the car on the prompt and don't fall too far behind, or the mission fails."
     status: verified
     confidence: medium
     spoiler: 2
@@ -332,7 +332,7 @@ claims:
   - id: ch2-thrillbillies-race
     statement:
       ru: "В Thrillbillies купите обоим героям гоночную одежду у лотка Mud Club и возьмите мотоцикл напрокат за $250. Выигрывать гонку не обязательно."
-      en: "In Thrillbillies buy race clothes for both heroes at the Mud Club stall and rent a bike for $250. You don't have to win the race."
+      en: "In Thrillbillies, buy race clothes for both characters at the Mud Club stall and rent a bike for $250. You don't have to win the race."
     status: verified
     confidence: medium
     spoiler: 2
@@ -350,7 +350,7 @@ claims:
   - id: ch2-twist-wrist-van
     statement:
       ru: "В Twist Wrist, Smash, Grab Джейсон с людьми Билли догоняет на мотоциклах инкассаторский фургон. Подорвите его задние двери и уходите от полиции."
-      en: "In Twist Wrist, Smash, Grab Jason and Billy's crew chase an armoured van on dirt bikes. Blow its rear doors and escape the police."
+      en: "In Twist Wrist, Smash, Grab, Jason and Billy's crew chase an armored van on dirt bikes. Blow its rear doors and escape the police."
     status: verified
     confidence: medium
     spoiler: 2
@@ -382,7 +382,7 @@ claims:
   - id: ch2-checking-out-ambush
     statement:
       ru: "В начале Checking Out на мотель нападают вооружённые люди, и Джейсон с боем пробивается к Люсии в кафетерий."
-      en: "At the start of Checking Out armed men attack the motel, and Jason fights his way to Lucia in the cafeteria."
+      en: "At the start of Checking Out, armed men attack the motel, and Jason fights his way to Lucia in the cafeteria."
     status: verified
     confidence: medium
     spoiler: 2

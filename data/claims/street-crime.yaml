@@ -44,26 +44,21 @@ claims:
 
   - id: crime-smash-button
     statement:
-      ru: "Чтобы разбить стекло машины, нажмите у двери треугольник: появится выбор между Smash Window и Slim Jim."
-      en: "To smash a car window, press Triangle at the door: you get a choice between Smash Window and Slim Jim."
-    status: disputed
-    confidence: low
+      ru: "У запертой двери машины появляются две подсказки: квадрат разбивает стекло, треугольник открывает замок через Slim Jim, если он у вас есть."
+      en: "At a locked car door you get two prompts: Square smashes the window, Triangle uses the Slim Jim if you have one."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
-      - source: beebom-slim-jim
-        note: "Smash Window в меню"
+      - source: allthings-smash-window
+        note: "Квадрат Smash Window, треугольник Slim Jim"
+      - source: keengamer-steal-any-car
+        note: "Квадрат разбивает стекло"
       - source: beebom-steal-cars
-        note: "Два варианта у двери"
-    variants:
-      - statement:
-          ru: "Стекло машины разбивают отдельной кнопкой, квадратом."
-          en: "You smash a car window with a separate button, Square."
-        sources:
-          - source: keengamer-steal-any-car
-            note: "Квадрат разбивает стекло"
+        note: "Треугольник открывает варианты, Slim Jim на нём же"
 
   - id: crime-smash-alarm
     statement:
@@ -138,7 +133,7 @@ claims:
   - id: crime-keyless
     statement:
       ru: "Машину с бесключевым доступом не открыть через Slim Jim и не завести без ключа: её заводит только Key Cloner. В скане WAiNK у таких машин указан доступ Key cloner."
-      en: "You can't open a keyless car with the Slim Jim or hotwire it: only the Key Cloner starts it. In a WAiNK scan these cars show access Key cloner."
+      en: "You can't open a keyless car with the Slim Jim or hotwire it: only the Key Cloner starts it. A WAiNK scan lists the access type for these cars as Key cloner."
     status: verified
     confidence: medium
     spoiler: 0
@@ -210,7 +205,7 @@ claims:
   - id: crime-keyless-bike
     statement:
       ru: "Мотоцикл Western Dirt Rocket Zombie Bobber тоже бесключевой и с продвинутым трекером, поэтому без Key Cloner его не угнать."
-      en: "The Western Dirt Rocket Zombie Bobber motorbike is keyless too and has an advanced tracker, so it cannot be stolen without the Key Cloner."
+      en: "The Western Dirt Rocket Zombie Bobber motorcycle is keyless too and has an advanced tracker, so it cannot be stolen without the Key Cloner."
     status: unverified
     confidence: low
     spoiler: 0
@@ -258,7 +253,7 @@ claims:
   - id: crime-carjack-qte
     statement:
       ru: "Сопротивление при угоне решается короткой кнопочной сценой: если полоска опустеет или кончится выносливость, водитель затащит героя и собьёт с ног, а пассажир может оттолкнуть его."
-      en: "Resistance during a carjacking is a quick button prompt: if the bar empties or stamina runs out, the driver pulls the hero in and knocks him down, and a passenger can push him off."
+      en: "Resistance during a carjacking is a quick button prompt: if the bar empties or stamina runs out, the driver pulls your character in and knocks them down, and a passenger can push them off."
     status: unverified
     confidence: low
     spoiler: 0
@@ -330,7 +325,7 @@ claims:
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-steal-any-car
         note: "Красный значок, полоска"
@@ -338,11 +333,17 @@ claims:
         note: "Пищит, разогнаться за секунды"
       - source: playerone-car-theft
         note: "Держать скорость"
+      - source: thegamer-randy-list
+        note: "Медленная езда"
+      - source: vice-toros
+        note: "Медленная езда"
+      - source: pcgamer-toros
+        note: "Медленная езда"
 
   - id: crime-advanced-tracker-randy
     statement:
       ru: "Возле автосалона Рэнди продвинутый трекер не работает, и его значок становится серым. Разбитую машину можно спокойно починить на заправке напротив."
-      en: "Near Randy's showroom the advanced tracker doesn't work, and its icon turns grey. You can safely repair a damaged car at the gas station across the road."
+      en: "Near Randy's showroom the advanced tracker doesn't work, and its icon turns gray. You can safely repair a damaged car at the gas station across the road."
     status: verified
     confidence: medium
     spoiler: 1
@@ -375,7 +376,7 @@ claims:
   - id: crime-mug-mask-tip
     statement:
       ru: "В справке (Help > MONEY > Earning Money > Muggings) советуют грабить прохожих в маске и снимать её, когда никто не видит: так полиции труднее узнать героя."
-      en: "The Help page (Help > MONEY > Earning Money > Muggings) suggests mugging in a mask and taking it off out of sight, so the police find it harder to recognise you."
+      en: "The Help page (Help > MONEY > Earning Money > Muggings) suggests mugging in a mask and taking it off out of sight, so the police find it harder to recognize you."
     status: unverified
     confidence: low
     spoiler: 0
@@ -403,7 +404,7 @@ claims:
   - id: crime-being-mugged
     statement:
       ru: "Героя тоже могут ограбить: незнакомец требует деньги, треугольник отдаёт сумму (GIVE MONEY), квадрат отказывает (DECLINE)."
-      en: "The hero can be mugged too: a stranger demands money, Triangle hands it over (GIVE MONEY), Square refuses (DECLINE)."
+      en: "You can be mugged too: a stranger demands money, Triangle hands it over (GIVE MONEY), Square refuses (DECLINE)."
     status: unverified
     confidence: low
     spoiler: 0
@@ -417,7 +418,7 @@ claims:
   - id: crime-burglary-dark-blue
     statement:
       ru: "Влезть можно только в дома, которые на карте закрашены темнее: у них есть вход, у бледных его нет. Чтобы найти нужную дверь, включите у дома Focus."
-      en: "You can break only into houses shaded darker on the map: they have a way in, pale ones don't. Use Focus outside to find the door you can use."
+      en: "You can break only into houses shaded darker on the map: they have a way in, and pale ones don't. Use Focus outside to find the door you can use."
     status: verified
     confidence: medium
     spoiler: 0
@@ -583,4 +584,3 @@ claims:
         note: "Ограничения Snap Gun"
       - source: screenrant-snap-gun
         note: "Только сигнализация двери, свидетели и камеры"
-

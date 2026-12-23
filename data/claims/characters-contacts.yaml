@@ -64,7 +64,7 @@ claims:
 
   - id: char-voice-contacts
     statement:
-      ru: "Кто кого озвучивает по титрам Rockstar: Рауль - Manny Perez, Кентон - Machel Montano, Мозес - Aaron Morton, Джои - Michael S. King, Тайрон - Taylor Novak, Ясмани - Hiram Delgado, Рэнди - Serge Didenko."
+      ru: "Кто кого озвучивает по титрам Rockstar: Рауль - Manny Perez, Кентон - Machel Montano, Мозес - Aaron Morton, Джоуи - Michael S. King, Тайрон - Taylor Novak, Ясмани - Hiram Delgado, Рэнди - Serge Didenko."
       en: "Per Rockstar's credits, Raul is voiced by Manny Perez, Kenton by Machel Montano, Moses by Aaron Morton, Joey by Michael S. King, Tyrone by Taylor Novak, Yasmani by Hiram Delgado and Randy by Serge Didenko."
     status: verified
     confidence: medium
@@ -81,7 +81,7 @@ claims:
   - id: char-brian
     statement:
       ru: "Брайан Хедер, пожилой контрабандист с пристанью в Key Lento, даёт Джейсону дом за помощь в делах. Знакомятся с ним в Gone Fishing, первой миссии Джейсона, на причале после посадки гидроплана."
-      en: "Brian Heder, an ageing smuggler with a marina in Key Lento, gives Jason a house in exchange for work. You meet him in Jason's first mission, Gone Fishing, on the dock after the seaplane lands."
+      en: "Brian Heder, an aging smuggler with a marina in Key Lento, gives Jason a house in exchange for work. You meet him in Jason's first mission, Gone Fishing, on the dock after the seaplane lands."
     status: verified
     confidence: medium
     spoiler: 1
@@ -148,14 +148,14 @@ claims:
 
   - id: char-joey
     statement:
-      ru: "Джои, механик из Coastal Auto Care в Key Lento, появляется в главе 1 в миссии Just a Scratch. После неё он остаётся в контактах."
+      ru: "Джоуи, механик из Coastal Auto Care в Key Lento, появляется в главе 1 в миссии Just a Scratch. После неё он остаётся в контактах."
       en: "Joey, the mechanic at Coastal Auto Care in Key Lento, appears in the Chapter 1 mission Just a Scratch. After it he stays in your contacts."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-joey-char
         note: "Just a Scratch, потом контакт"
@@ -340,7 +340,7 @@ claims:
   - id: char-lorena-money
     statement:
       ru: "Лорена, тётя Люсии, растит её сына Томаса. В главе 3 ей можно отправлять деньги через BuckMe в необязательных заданиях."
-      en: "Lucia's aunt Lorena is raising Lucia's son Tomás. In Chapter 3 optional tasks let you send Lorena money through BuckMe."
+      en: "Lucia's aunt Lorena is raising Lucia's son Tomás. In Chapter 3, optional tasks let you send Lorena money through BuckMe."
     status: verified
     confidence: medium
     spoiler: 2
@@ -356,7 +356,7 @@ claims:
   - id: char-lorena-transfers
     statement:
       ru: "Лорене можно перевести деньги дважды: Send Money to Lorena и Send More Money to Lorena, второй перевод на $5 000. После первого она присылает фото Томми. После второго просит больше не слать, так как банк заинтересовался, откуда деньги."
-      en: "You can send Lorena money twice: Send Money to Lorena and Send More Money to Lorena, the second for $5,000. After the first transfer she sends photos of Tommy. After the second she asks you to stop, as her bank asked where the money came from."
+      en: "You can send Lorena money twice: Send Money to Lorena and Send More Money to Lorena, the second for $5,000. After the first transfer she sends photos of Tomás. After the second she asks you to stop, as her bank asked where the money came from."
     status: verified
     confidence: medium
     spoiler: 2
@@ -372,7 +372,7 @@ claims:
   - id: char-progress-contacts
     statement:
       ru: "В карточке Progress > Contacts 10 человек: Bret Vogel, Brian Heder, Donnie Carter, Dunk Porter, Kenton Rees, Moses Watkins, Pete Wozniak, Randy Kozlov, Tyrone Russo, Yasmani Cabrera. Запись открывается только после встречи с человеком, одного номера в телефоне мало."
-      en: "The Progress > Contacts card has 10 people: Bret Vogel, Brian Heder, Donnie Carter, Dunk Porter, Kenton Rees, Moses Watkins, Pete Wozniak, Randy Kozlov, Tyrone Russo, Yasmani Cabrera. An entry opens only after you meet the person, a phone number alone is not enough."
+      en: "The Progress > Contacts card has 10 people: Bret Vogel, Brian Heder, Donnie Carter, Dunk Porter, Kenton Rees, Moses Watkins, Pete Wozniak, Randy Kozlov, Tyrone Russo and Yasmani Cabrera. An entry opens only after you meet the person: a phone number alone is not enough."
     status: verified
     confidence: medium
     spoiler: 1
@@ -416,4 +416,3 @@ claims:
         note: "Кнопки карточки контакта"
       - source: keengamer-phone-contacts
         note: "Call, Open WhatUp у контактов с адресом или просьбой"
-

@@ -42,6 +42,7 @@ sections:
       en: "Underwater finds"
     claims:
       - underwater-kenton-overlap
+      - flamingo-no-map
       - underwater-beyond-kenton
       - underwater-progress
       - underwater-no-own-reward
@@ -117,7 +118,7 @@ claims:
   - id: cards-value
     statement:
       ru: "Коллекционная карта приносит деньги, только если её продать. Обычная стоит около $20, а за редкие цветные и металлические варианты дают тысячи."
-      en: "A collectible card brings money only if you sell it. A standard one fetches about $20, while rare colour and metal variants go for thousands."
+      en: "A collectible card brings money only if you sell it. A standard one fetches about $20, while rare color and metal variants go for thousands."
     status: verified
     confidence: medium
     spoiler: 1
@@ -399,35 +400,35 @@ claims:
 
   - id: underwater-kenton-overlap
     statement:
-      ru: "Шесть мест Кентона засчитываются как подводные находки, а Belpoint Strait и Bobcat Dive Site нет. Для находки достаточно доплыть до места, для набора нужны все сокровища."
-      en: "Six Kenton sites count as underwater discoveries, but Belpoint Strait and Bobcat Dive Site don't. For a discovery you only need to reach the site, for a set you need every treasure."
+      ru: "В 33 подводные находки входят пять кораблей из наборов Кентона и крушение Nuestra Señora del Ocio из миссии Island Dreams, у которого набора нет. Belpoint Strait и Bobcat Dive Site не засчитываются. Для находки достаточно доплыть до места, для набора нужны все сокровища."
+      en: "The 33 underwater discoveries include the five wrecks from Kenton's sets and the Nuestra Señora del Ocio wreck from Island Dreams, which has no set. Belpoint Strait and Bobcat Dive Site don't count. For a discovery you only need to reach the site, but for a set you need every treasure."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: pushsquare-underwater
-        note: "Шесть в счёт"
+        note: "Шесть в счёт вместе с Ocio, Belpoint и Bobcat нет"
       - source: keengamer-kenton
-        note: "Bobcat не в счёт"
-      - source: powerpyx-kenton
-        note: "Хватает посетить"
+        note: "Пять кораблей и Ocio в счёт, Bobcat нет"
+      - source: powerpyx-underwater
+        note: "В списке 33 есть все шесть кораблей, Belpoint и Bobcat нет"
 
   - id: underwater-beyond-kenton
     statement:
       ru: "В 33 подводные находки входят не только места Кентона, но и пять станций BURG, туши животных, скульптуры и другие точки на дне."
       en: "The 33 underwater discoveries include not only Kenton's sites but also five BURG stations, animal carcasses, sculptures and other seabed spots."
     status: verified
-    confidence: low
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-underwater
-        note: "Только этот источник считает станции"
+        note: "Пять станций BURG, туши, скульптура и другие точки"
       - source: pushsquare-underwater
         note: "BURG 1-5, туши, две скульптуры"
 
@@ -624,17 +625,19 @@ claims:
 
   - id: flamingo-no-map
     statement:
-      ru: "Найденные фламинго на карте не отмечаются, а списка мест в меню нет."
-      en: "Found flamingos are not marked on the map, and the menu has no list of spots."
-    status: unverified
-    confidence: low
+      ru: "В меню виден только счёт найденных фламинго, а какие именно вы уже взяли, игра не показывает. Поэтому отмечайте их сами."
+      en: "The menu shows only how many flamingos you've found, not which ones. So keep track of them yourself."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-flamingos
-        note: "Только этот источник"
+        note: "Списка найденных нет"
+      - source: vandal-flamingos
+        note: "В меню только счёт, какие уже найдены, не видно"
 
   - id: styles-watches
     statement:
@@ -675,7 +678,7 @@ claims:
   - id: styles-apply
     statement:
       ru: "Скан журнала только открывает стиль. Причёску и макияж сделают в парикмахерской, татуировку в тату-салоне."
-      en: "Scanning a magazine only unlocks the style. Get hair and makeup done at a salon, tattoos at a tattoo parlour."
+      en: "Scanning a magazine only unlocks the style. Get hair and makeup done at a salon, tattoos at a tattoo parlor."
     status: verified
     confidence: medium
     spoiler: 1

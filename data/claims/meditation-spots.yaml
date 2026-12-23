@@ -112,31 +112,28 @@ claims:
 
   - id: meditation-swamp-boat
     statement:
-      ru: "Чтобы добраться до места медитации Swamp, нужна лодка: в болоте аллигаторы."
-      en: "You need a boat to reach the Swamp meditation spot: there are alligators in the swamp."
-    status: disputed
-    confidence: low
+      ru: "До места медитации Swamp проще всего добраться на лодке, лучше на аэроботе: в болоте аллигаторы."
+      en: "The easiest way to the Swamp meditation spot is by boat, ideally an airboat: there are alligators in the swamp."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: vgc-meditation
-        note: "Лодка из-за аллигаторов"
+        note: "Советует лодку из-за аллигаторов"
+      - source: keengamer-meditation
+        note: "Быстрее всего на аэроботе"
       - source: gamerant-meditation
         note: "Нужна лодка"
-    variants:
-      - statement:
-          ru: "Лодка не нужна: большую часть пути к Swamp можно проехать, а остальное пройти вброд или проплыть."
-          en: "You don't need a boat: drive most of the way to Swamp, then wade or swim."
-        sources:
-          - source: gamesradar-meditation
-            note: "Без лодки"
+      - source: gamesradar-meditation
+        note: "Можно и без лодки: на машине, потом вброд"
 
   - id: meditation-worn-stone
     statement:
       ru: "Место медитации Worn Stone на берегу Emerald River в Camp Moonflower (округ Kelly), северо-западнее Swamp. Ищите расписанный деревянный настил у цветного фургона."
-      en: "The Worn Stone meditation spot is on the Emerald River bank at Camp Moonflower (Kelly County), north-west of Swamp. Look for a painted wooden floor by a colourful van."
+      en: "The Worn Stone meditation spot is on the Emerald River bank at Camp Moonflower (Kelly County), northwest of Swamp. Look for a painted wooden floor by a colorful van."
     status: verified
     confidence: medium
     spoiler: 1
@@ -160,7 +157,7 @@ claims:
   - id: meditation-red-rocks
     statement:
       ru: "Место медитации Red Rocks в Manifest Canyon, северо-восточнее Port Gellhorn. Оно на скалистом холме к югу от дороги, не доезжая железнодорожного моста, где рельсы пересекают шоссе."
-      en: "The Red Rocks meditation spot is in Manifest Canyon, north-east of Port Gellhorn. It's on a rocky hill south of the road, just short of the rail bridge where the tracks cross the highway."
+      en: "The Red Rocks meditation spot is in Manifest Canyon, northeast of Port Gellhorn. It's on a rocky hill south of the road, just short of the rail bridge where the tracks cross the highway."
     status: verified
     confidence: medium
     spoiler: 1
@@ -183,8 +180,8 @@ claims:
     statement:
       ru: "Manifest Canyon лежит в округе Kelly."
       en: "Manifest Canyon is in Kelly County."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
@@ -200,13 +197,6 @@ claims:
         note: "Округ Kelly"
       - source: keengamer-meditation
         note: "Kelly, северо-восток от Port Gellhorn"
-    variants:
-      - statement:
-          ru: "Manifest Canyon лежит в отдельной местности севернее Kelly."
-          en: "Manifest Canyon lies in a separate area north of Kelly."
-        sources:
-          - source: beebom-meditation
-            note: "Manifest County, north of Kelly"
 
   - id: meditation-water-wheel
     statement:
@@ -235,7 +225,7 @@ claims:
   - id: meditation-jutting-cliff
     statement:
       ru: "Место медитации Jutting Cliff в парке Mount Kalaga (округ Lummox), чуть северо-восточнее магазина Rusty Willis Jr. Hunting Supplies. Оно на краю обрыва у вышки, над шахтой и шоссе."
-      en: "The Jutting Cliff meditation spot is in Mount Kalaga park (Lummox County), a little north-east of Rusty Willis Jr. Hunting Supplies. It's on a cliff edge by a tower, over a mine and a highway."
+      en: "The Jutting Cliff meditation spot is in Mount Kalaga park (Lummox County), a little northeast of Rusty Willis Jr. Hunting Supplies. It's on a cliff edge by a tower, over a mine and a highway."
     status: verified
     confidence: medium
     spoiler: 1
@@ -259,7 +249,7 @@ claims:
   - id: meditation-waterfall
     statement:
       ru: "Место медитации Waterfall в округе Lummox, у северо-восточного края Kalaga Reservoir, северо-западнее Tallaloko. Ищите каменную площадку в реке рядом с водопадом, южнее железной дороги."
-      en: "The Waterfall meditation spot is in Lummox County, at the north-east end of Kalaga Reservoir, north-west of Tallaloko. Look for a rocky platform in the river by a waterfall, south of the railway."
+      en: "The Waterfall meditation spot is in Lummox County, at the northeast end of Kalaga Reservoir, northwest of Tallaloko. Look for a rocky platform in the river by a waterfall, south of the railway."
     status: verified
     confidence: medium
     spoiler: 1
@@ -315,7 +305,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: vgc-meditation
         note: "Оба вместе"
@@ -327,6 +317,10 @@ claims:
         note: "Оба сразу"
       - source: fextralife-meditation
         note: "Уведомление, засчитывается одна"
+      - source: keengamer-meditation
+        note: "Последняя"
+      - source: beebom-meditation
+        note: "Последняя"
 
   - id: meditation-ascent-landmark
     statement:
@@ -453,7 +447,7 @@ claims:
   - id: meditation-session
     statement:
       ru: "Медитация длится несколько минут, дыхание в ней чередуется с сосредоточением. Дыхание: держите оба курка, пока шкала не заполнится, потом отпустите. Сосредоточение: обоими стиками верните две точки в центр. Если выйти раньше, медитация не засчитается."
-      en: "A meditation lasts several minutes and alternates breathing and focus. Breathing: hold both triggers until the meter fills, then release. Focus: use both sticks to recentre two dots. If you leave early, it doesn't count."
+      en: "A meditation lasts several minutes and alternates breathing and focus. Breathing: hold both triggers until the meter fills, then release. Focus: use both sticks to recenter two dots. If you leave early, it doesn't count."
     status: verified
     confidence: medium
     spoiler: 1

@@ -10,20 +10,24 @@ order: 30
 claims:
   - id: story-ganado-return
     statement:
-      ru: "После сюжета пикап Джейсона Vapid '70 Ganado ждёт в гараже McClane в East Hamlet, у Palmetto Avenue рядом с оружейным магазином. Сам гараж даёт отдельное место под машину."
-      en: "After the story, Jason's Vapid '70 Ganado pickup waits in the McClane garage in East Hamlet, off Palmetto Avenue next to the gun store. The garage itself gives you an extra slot."
+      ru: "После сюжета пикап Джейсона Vapid '70 Ganado ждёт в гараже McClane на востоке Hamlet, у Palmetto Avenue рядом с оружейным магазином Big Shots. Сам гараж даёт отдельное место под машину."
+      en: "After the story, Jason's Vapid '70 Ganado pickup waits in the McClane garage in eastern Hamlet, off Palmetto Avenue next to the Big Shots gun store. The garage itself gives you an extra slot."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 5
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: vice-ganado
         note: "Место"
       - source: gtabase-jasons-truck
-        note: "То же"
+        note: "Место"
+      - source: keengamer-jason-car
+        note: "Восток Hamlet, рядом с Big Shots"
+      - source: svg-ganado
+        note: "За Big Shots на Palmetto Avenue"
 
   - id: story-ganado-tuning
     statement:
@@ -64,42 +68,25 @@ claims:
 
   - id: story-toros-after-move
     statement:
-      ru: "Когда в главе 5 вы переедете в Pegassi Residences, Toros, которая там стоит, угнать уже не получится. Останется вторая, на набережной Vice Beach."
-      en: "Once you move into Pegassi Residences in Chapter 5, you can no longer steal the Toros parked there. A second one remains on the Vice Beach waterfront."
-    status: disputed
-    confidence: low
+      ru: "Кроме Toros у Pegassi Residences, другие попадаются на набережной Vice Beach, на островах Starfish и Casanova, на севере Capri и в автосалоне в Southside."
+      en: "Besides the Toros at Pegassi Residences, others turn up along the Vice Beach strip, on Starfish and Casanova Islands, in north Capri and in the Southside showroom."
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: vice-toros
         note: "Вторая на набережной"
-      - source: insidergaming-toros
-        note: "Toros у Pegassi Residences"
-    variants:
-      - statement:
-          ru: "Вторая Toros стоит в шестиугольном автосалоне на северо-востоке Southside."
-          en: "The second Toros stands in the hexagonal showroom in northeast Southside."
-        sources:
-          - source: powerpyx-randy-list
-            note: "Салон в Southside"
-          - source: keengamer-randy-wish-list
-            note: "То же"
-      - statement:
-          ru: "Другие Toros стоят на юге Casanova Island, на Starfish Island и, возможно, в автосалоне Southside."
-          en: "Other Toros cars are parked in south Casanova Island, on Starfish Island and possibly in the Southside showroom."
-        sources:
-          - source: gamesradar-toros
-            note: "Список мест"
-      - statement:
-          ru: "Обычная Toros стоит у домов в богатом жилом районе на севере Капри."
-          en: "A regular Toros is parked at houses in the upscale residential area of north Capri."
-        sources:
-          - source: allthings-toros
-            note: "Подъезды домов на севере Капри"
-          - source: altchar-toros
-            note: "Жилой район Капри"
+      - source: gamesradar-toros
+        note: "Список мест"
+      - source: powerpyx-randy-list
+        note: "Салон в Southside"
+      - source: keengamer-randy-wish-list
+        note: "То же"
+      - source: allthings-toros
+        note: "Подъезды домов на севере Капри"
 
   - id: story-maverick-pegassi
     statement:
@@ -178,39 +165,28 @@ claims:
 
   - id: story-growler-registration
     statement:
-      ru: "Growler зарегистрируется сам и бесплатно, когда вы откроете гараж Ванессы."
-      en: "The Growler registers itself for free when you open Vanessa's garage."
-    status: disputed
-    confidence: low
+      ru: "Growler регистрируется сам и бесплатно, когда вы забираете его из гаража Ванессы."
+      en: "The Growler registers itself for free when you take it from Vanessa's garage."
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
-      - source: playerone-laptop-puzzle
-        note: "Регистрация при выезде"
-      - source: finalboss-growler
-        note: "Сообщение при открытии ворот"
       - source: beebom-growler
         note: "Открыл гараж, машина твоя"
-    variants:
-      - statement:
-          ru: "Проверьте, есть ли Growler в My Vehicles. Если нет, зарегистрируйте его у Мозеса."
-          en: "Check whether the Growler is in My Vehicles. If not, register it with Moses."
-        sources:
-          - source: gtaboom-pink-growler
-            note: "Проверить, иначе Мозес"
-      - statement:
-          ru: "Growler зарегистрируется сам и бесплатно, когда вы сядете за руль в гараже."
-          en: "The Growler registers itself for free when you get behind the wheel in the garage."
-        sources:
-          - source: keengamer-la-perle-garage
-            note: "Бесплатно, после посадки в машину"
+      - source: finalboss-growler
+        note: "Сообщение при открытии ворот"
+      - source: playerone-laptop-puzzle
+        note: "Регистрация при выезде"
+      - source: keengamer-la-perle-garage
+        note: "Бесплатно, сообщение после посадки в машину"
 
   - id: story-cheetah-murals
     statement:
       ru: "Чтобы получить Cheetah '95 от художника 1010, дождитесь поста в Snapmatic: он появится в главе 3 после Dealer's Choice. Потом сфотографируйте пять муралов 1010. Вместе с машиной откроется гараж на одно место."
-      en: "To get the 1010 custom '95 Cheetah, wait for the Snapmatic post that appears in Chapter 3 after Dealer's Choice. Then photograph five 1010 murals. A one-car garage comes with the car."
+      en: "To get the custom '95 Cheetah by the artist 1010, wait for the Snapmatic post that appears in Chapter 3 after Dealer's Choice. Then photograph five 1010 murals. A one-car garage comes with the car."
     status: verified
     confidence: medium
     spoiler: 2
@@ -227,7 +203,7 @@ claims:
   - id: story-cheetah-register
     statement:
       ru: "Чтобы Cheetah от художника 1010 осталась у вас навсегда, её надо зарегистрировать."
-      en: "To keep the 1010 custom Cheetah for good, you have to register it."
+      en: "To keep the custom Cheetah by the artist 1010 for good, you have to register it."
     status: verified
     confidence: low
     spoiler: 2
@@ -242,14 +218,14 @@ claims:
 
   - id: story-tempesta
     statement:
-      ru: "Pegassi Tempesta, которую в главе 3 угоняли для Рауля, Рэнди подарит вам в главе 4 после своего четвёртого задания, Delivery Day. Машина ждёт в гараже Domestic Timbers в Balsero."
-      en: "In Chapter 4, after his fourth job, Delivery Day, Randy gives you the Pegassi Tempesta that was stolen for Raul in Chapter 3. It waits in the Domestic Timbers garage in Balsero."
+      ru: "Pegassi Tempesta, которую в главе 3 угоняли для Рауля, Рэнди подарит вам в главе 4 после своего задания Delivery Day. Машина ждёт в гараже Domestic Timbers в Balsero."
+      en: "In Chapter 4, after his job Delivery Day, Randy gives you the Pegassi Tempesta that was stolen for Raul in Chapter 3. It waits in the Domestic Timbers garage in Balsero."
     status: verified
     confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-tempesta
         note: "После Delivery Day, Domestic Timbers"
@@ -267,7 +243,7 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-randy-wish-list
         note: "Бесплатно сама"
@@ -275,6 +251,8 @@ claims:
         note: "$11600"
       - source: playerone-randy-list
         note: "$11600"
+      - source: powerpyx-collect-tempesta
+        note: "Регистрация $11600 или продажа"
 
   - id: story-moses-sultan
     statement:
@@ -295,7 +273,7 @@ claims:
   - id: story-dominator-buggy
     statement:
       ru: "Dominator Buggy '67 Уаймана открывается в главе 2 после Thrillbillies. Он стоит в Paradise Garage на северо-восточной окраине Watson Bay у Grassrivers."
-      en: "Wyman's '67 Dominator Buggy unlocks in Chapter 2 after Thrillbillies. It waits in Paradise Garage on the north-eastern edge of Watson Bay near Grassrivers."
+      en: "Wyman's '67 Dominator Buggy unlocks in Chapter 2 after Thrillbillies. It waits in Paradise Garage on the northeastern edge of Watson Bay near Grassrivers."
     status: verified
     confidence: medium
     spoiler: 2
@@ -378,7 +356,7 @@ claims:
   - id: story-enduro-lost
     statement:
       ru: "Мотоцикл Dinka Enduro из Ultimate Edition пропадёт в конце главы 1. После сюжета возвращается пикап Ganado, а о возврате Enduro гайды не пишут."
-      en: "The Dinka Enduro motorbike from the Ultimate Edition is lost at the end of Chapter 1. The Ganado pickup comes back after the story, but guides say nothing about getting the Enduro back."
+      en: "The Dinka Enduro motorcycle from the Ultimate Edition is lost at the end of Chapter 1. The Ganado pickup comes back after the story, but guides say nothing about getting the Enduro back."
     status: verified
     confidence: low
     spoiler: 2
@@ -396,7 +374,7 @@ claims:
   - id: story-wyman-classic-cars
     statement:
       ru: "Только в Ultimate Edition: заберите Dominator Buggy в главе 2, и Уайман напишет вам. Откроется Find Cars for Wyman, там пять машин: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car и '72 Deviant. Для первых четырёх сканируйте обломки в WAiNK, для Deviant это не нужно. Каждую машину Уайман собирает за плату через BuckMe."
-      en: "Ultimate Edition only: collect the Dominator Buggy in Chapter 2 and Wyman texts you. That opens Find Cars for Wyman with five cars: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car and '72 Deviant. Scan wrecks in WAiNK for the first four; the Deviant needs no scans. Wyman builds each car for a fee via BuckMe."
+      en: "Ultimate Edition only: collect the Dominator Buggy in Chapter 2 and Wyman texts you. That opens Find Cars for Wyman with five cars: '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car and '72 Deviant. Scan wrecks in WAiNK for the first four, but the Deviant needs no scans. Wyman builds each car for a fee via BuckMe."
     status: verified
     confidence: medium
     spoiler: 2
@@ -447,7 +425,7 @@ claims:
   - id: story-company-cars-choice
     statement:
       ru: "В Company Cars Джейсон и Люсия выбирают из одних и тех же пяти машин: Pfister Comet S2, Pfister '88 Comet, Canis Kamacho, Gallivanter Baller ST-D и Grotti Carbonizzare."
-      en: "In Company Cars Jason and Lucia each pick from the same five cars: Pfister Comet S2, Pfister '88 Comet, Canis Kamacho, Gallivanter Baller ST-D and Grotti Carbonizzare."
+      en: "In Company Cars, Jason and Lucia each pick from the same five cars: Pfister Comet S2, Pfister '88 Comet, Canis Kamacho, Gallivanter Baller ST-D and Grotti Carbonizzare."
     status: verified
     confidence: medium
     spoiler: 2

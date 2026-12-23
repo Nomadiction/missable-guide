@@ -120,3 +120,219 @@
   name: Camp Moonflower, Emerald Springs
   x: -4115.0
   y: 1876.6
+- id: L348
+  name: Watkins Auto Parts
+  x: -6442.4
+  y: 3272.0
+- id: L3956
+  name: "Dunk's Trailer"
+  x: -6434.7
+  y: 3690.3
+- id: L3743
+  name: Leonida Auto World
+  x: -2626.0
+  y: 838.2
+- id: L903
+  name: Barrage Gun Supply
+  x: -6410.6
+  y: -6345.5
+- id: L2406
+  name: "Guns Aplenty!"
+  x: -4835.9
+  y: -3388.8
+- id: L6069
+  name: Richardson Hunting Supplies
+  x: -5563.5
+  y: -1445.8
+- id: L2874
+  name: Woodhatch Gunsmith
+  x: -6759.7
+  y: -94.4
+- id: L2873
+  name: Big Shots
+  x: -2345.8
+  y: -3398.0
+- id: L6397
+  name: Hamlet Traders
+  x: -2574.4
+  y: -3052.7
+- id: L1074
+  name: "Phil's Ammu-Nation"
+  x: -1838.8
+  y: -2476.6
+- id: L5814
+  name: "Tequesta Guns & Ammo"
+  x: -1175.9
+  y: -1198.8
+- id: L2395
+  name: Jackson Firearms
+  x: -1724.1
+  y: 428.6
+- id: L2747
+  name: "Vice City Gun & Pawn"
+  x: -1252.1
+  y: 641.9
+- id: L2393
+  name: Black Eagle
+  x: -2595.1
+  y: 1357.4
+- id: L2397
+  name: "Zenon's Pawn Shop"
+  x: -1119.1
+  y: 1320.3
+- id: L1661
+  name: "Iron & Oak"
+  x: -270.1
+  y: 1831.6
+- id: L298
+  name: "Pawn & Gun"
+  x: -6345.0
+  y: 3366.5
+- id: L2413
+  name: Gellhorn Outfitters
+  x: -6748.3
+  y: 4035.4
+- id: L2412
+  name: "Biff's Gun Supply"
+  x: -3297.4
+  y: 4240.6
+- id: L3492
+  name: Coastal Auto Care
+  x: -3091.1
+  y: -6615.9
+- id: L1616
+  name: Capri Classic
+  x: -6633.5
+  y: -136.5
+- id: L1608
+  name: Two Wheel Fury Motorsport
+  x: -2071.5
+  y: -2109.7
+- id: L1369
+  name: Euroform Automotive
+  x: -1164.0
+  y: -119.0
+- id: L2394
+  name: Vice Auto Customs
+  x: -1612.9
+  y: 404.3
+- id: L2396
+  name: Lowballers Customs
+  x: -2243.9
+  y: 287.8
+- id: L2375
+  name: Rideout Customs
+  x: -870.0
+  y: 972.5
+- id: L1781
+  name: Vice Vinyl
+  x: -381.0
+  y: 1669.1
+- id: L2402
+  name: Stockyard Speedshop
+  x: -241.5
+  y: 1953.8
+- id: L282
+  name: Whisler Motorsport
+  x: -6433.3
+  y: 2596.1
+- id: L3308
+  name: Dirt Merchant
+  x: -6406.4
+  y: 2780.8
+- id: L960
+  name: Wasteland Off-Road
+  x: -6296.9
+  y: 4225.3
+- id: L2858
+  name: Grand Majestic Gym
+  x: -1038.1
+  y: -1265.7
+- id: L2859
+  name: Vice Seven Condominiums Gym
+  x: -1015.7
+  y: -999.7
+- id: L2860
+  name: Zenith
+  x: -816.3
+  y: -568.4
+- id: L3322
+  name: Dynamix Fitness
+  x: -363.1
+  y: 1503.6
+- id: L6254
+  name: Venus Fitness
+  x: 1600.9
+  y: 370.6
+- id: L1015
+  name: Muscle Sands
+  x: 2021.7
+  y: 388.1
+- id: L6255
+  name: Y Hotel Fitness Club
+  x: 1892.9
+  y: 1597.2
+- id: L1869
+  name: Ajax Gym
+  x: 1412.1
+  y: 1765.8
+- id: L6256
+  name: Aichi Condominiums Outdoor Gym
+  x: 1467.5
+  y: 2636.0
+- id: L5248
+  name: Police Impound
+  x: -2687.9
+  y: -3588.1
+- id: L3785
+  name: King Gator Adventure Golf
+  x: -3879.0
+  y: 707.5
+- id: L823
+  name: Frontier Adventure Golf
+  x: -279.0
+  y: 3736.7
+- id: L533
+  name: Leaf Links
+  x: 577.8
+  y: 2486.7
+- id: L1552
+  name: Mount Hailes
+  x: -1117.5
+  y: 5284.5
+- id: L3422
+  name: St. Lucia Lighthouse
+  x: 664.3
+  y: 6332.5
+- id: L354
+  name: Mile Zero Air Station
+  x: -6956.5
+  y: -6402.9
+- id: L943
+  name: Brooks Boatworks
+  x: -6559.7
+  y: 4334.6
+- id: L6105
+  name: "Layin' Ink"
+  x: -2555.0
+  y: -3446.7
+- id: L1687
+  name: Cross My Heart
+  x: -742.3
+  y: 937.2
+- id: L2871
+  name: Black Spot
+  x: 1792.8
+  y: 971.5
+- id: L964
+  name: Freedom Tattoo
+  x: -6390.0
+  y: 3632.8
+- id: L2392
+  name: Griffin Shooting Range
+  x: -2322.6
+  y: 1247.6
+- id: L6750
+  name: Tattoo HyperInk
+  x: -1360.3
+  y: 407.3

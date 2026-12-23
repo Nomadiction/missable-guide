@@ -86,7 +86,7 @@ claims:
   - id: sc1-heroes
     statement:
       ru: "За Джейсона вы играете в Hey Arnold!, Island Dreams, Feng Shui и Swamped, за Люсию в Prologue и Home Sweet Home. В Day Release играете за обоих."
-      en: "You play as Jason in Hey Arnold!, Island Dreams, Feng Shui and Swamped, and as Lucia in Prologue and Home Sweet Home. In Day Release you play as both."
+      en: "You play as Jason in Hey Arnold!, Island Dreams, Feng Shui and Swamped, and as Lucia in Prologue and Home Sweet Home. In Day Release, you play as both."
     status: verified
     confidence: medium
     spoiler: 2
@@ -102,7 +102,7 @@ claims:
   - id: sc1-coming-home-hero
     statement:
       ru: "В Coming Home вы играете за Джейсона: он едет за Люсией."
-      en: "In Coming Home you play as Jason, who goes to pick up Lucia."
+      en: "In Coming Home, you play as Jason, who goes to pick up Lucia."
     status: verified
     confidence: medium
     spoiler: 2
@@ -122,7 +122,7 @@ claims:
   - id: sc1-down-to-earth-hero
     statement:
       ru: "В Down to Earth вы играете за Джейсона, Люсия едет с ним."
-      en: "In Down to Earth you play as Jason, with Lucia along."
+      en: "In Down to Earth, you play as Jason, with Lucia along."
     status: verified
     confidence: medium
     spoiler: 2
@@ -160,7 +160,7 @@ claims:
   - id: ch1-prologue-arrest-anyway
     statement:
       ru: "В Prologue Люсию арестуют, даже если вы уйдёте от погони: сюжет в обоих случаях идёт одинаково."
-      en: "In Prologue Lucia is arrested even if you escape the chase: the story plays out the same either way."
+      en: "In Prologue, Lucia is arrested even if you escape the chase: the story plays out the same either way."
     status: verified
     confidence: medium
     spoiler: 2
@@ -192,7 +192,7 @@ claims:
   - id: ch1-gone-fishing-trailer-cash
     statement:
       ru: "В Gone Fishing, когда будете уходить из лагеря Kingfishers, можно забрать деньги из трейлера. Это не обязательно, но позже их уже не взять."
-      en: "As you leave the Kingfisher camp in Gone Fishing, you can grab cash from a trailer. It's optional, but there is no later chance."
+      en: "As you leave the Kingfishers camp in Gone Fishing, you can grab cash from a trailer. It's optional, but you won't get another chance."
     status: verified
     confidence: medium
     spoiler: 2
@@ -242,7 +242,7 @@ claims:
   - id: ch1-lab-fees-giver
     statement:
       ru: "Lab Fees даёт Брайан после Gone Fishing. Джейсон забирает для него арендную плату в лавке, за которой прячется кислотная лаборатория."
-      en: "Brian gives Lab Fees after Gone Fishing. Jason collects rent for him from a shop that fronts an acid lab."
+      en: "Brian gives Lab Fees after Gone Fishing. Jason collects rent for him from a shop that's a front for an acid lab."
     status: verified
     confidence: medium
     spoiler: 2
@@ -260,7 +260,7 @@ claims:
   - id: ch1-lab-fees-codes
     statement:
       ru: "В Lab Fees код задней комнаты 0420: его говорит продавец, он же записан в блокноте. Код склада Брайана 7700."
-      en: "In Lab Fees the back room code is 0420: the clerk tells you, and it is also in a notepad. Brian's lock-up code is 7700."
+      en: "In Lab Fees, the back room code is 0420: the clerk tells you, and it is also in a notepad. Brian's Lockup code is 7700."
     status: verified
     confidence: medium
     spoiler: 2
@@ -278,7 +278,7 @@ claims:
   - id: ch1-lab-fees-clerk
     statement:
       ru: "В Lab Fees с продавцом можно говорить спокойно, а можно угрожать. Вместо денег он в обоих случаях отдаст кислоту."
-      en: "In Lab Fees you can talk calmly to the clerk or threaten him. Either way he hands over acid instead of cash."
+      en: "In Lab Fees, you can talk calmly to the clerk or threaten him. Either way he hands over acid instead of cash."
     status: verified
     confidence: medium
     spoiler: 2
@@ -296,7 +296,7 @@ claims:
   - id: ch1-lab-fees-lockup-fence
     statement:
       ru: "После Lab Fees склад Брайана работает как скупщик: там можно продать наркотики и краденое."
-      en: "After Lab Fees Brian's lock-up works as a fence: you can sell drugs and stolen goods there."
+      en: "After Lab Fees, Brian's Lockup works as a fence: you can sell drugs and stolen goods there."
     status: verified
     confidence: medium
     spoiler: 2
@@ -328,7 +328,7 @@ claims:
   - id: ch1-unwanted-attention-route
     statement:
       ru: "В Unwanted Attention снимите машину с эвакуатора на штрафстоянке Hamlet, перекрасьте её в Pay 'n' Spray и отдайте Брайану. Потом переоденьтесь, чтобы сбросить розыск. Разбивать машину нельзя."
-      en: "In Unwanted Attention take a car off a tow truck at the Hamlet impound lot, respray it at Pay 'n' Spray and deliver it to Brian. Then change clothes to lose the wanted level. Don't wreck the car."
+      en: "In Unwanted Attention, take a car off a tow truck at the Hamlet impound lot, respray it at Pay 'n' Spray and deliver it to Brian. Then change clothes to lose the wanted level. Don't wreck the car."
     status: verified
     confidence: medium
     spoiler: 2
@@ -344,7 +344,7 @@ claims:
   - id: ch1-pipework-mandy
     statement:
       ru: "В Pipework Мэнди флиртует с Джейсоном, пока он чинит раковину. Он ей отказывает, и от вас исход не зависит."
-      en: "In Pipework Mandy flirts with Jason while he fixes her sink. He turns her down, and nothing you do changes that."
+      en: "In Pipework, Mandy flirts with Jason while he fixes her sink. He turns her down, and nothing you do changes that."
     status: verified
     confidence: medium
     spoiler: 2
@@ -378,7 +378,7 @@ claims:
   - id: ch1-coming-home-dance
     statement:
       ru: "В Coming Home потанцуйте с Люсией в Rusty Anchor: это поднимет отношения. Кокаин Донни можно принять или отклонить, это ни на что не влияет."
-      en: "In Coming Home dance with Lucia at the Rusty Anchor: it raises the relationship. You can accept or refuse Donnie's cocaine, it changes nothing."
+      en: "In Coming Home, dance with Lucia at the Rusty Anchor: it raises the relationship. You can accept or refuse Donnie's cocaine: it changes nothing."
     status: verified
     confidence: medium
     spoiler: 2
@@ -410,7 +410,7 @@ claims:
   - id: ch1-buck-me-bank
     statement:
       ru: "В Buck Me Джейсон и Люсия идут в банк в Key Lento. Управляющий отказывает им в обычном счёте и отправляет в приложение BuckMe."
-      en: "In Buck Me Jason and Lucia go to a bank in Key Lento. The manager refuses them a normal account and points them to the BuckMe app."
+      en: "In Buck Me, Jason and Lucia go to a bank in Key Lento. The manager refuses them a normal account and points them to the BuckMe app."
     status: verified
     confidence: medium
     spoiler: 2
@@ -426,7 +426,7 @@ claims:
   - id: ch1-down-to-earth-washer
     statement:
       ru: "В конце Down to Earth к дому едет надзиратель Люсии. Спрячьте наркотики в стиральную машину под домом, и только потом говорите с ним."
-      en: "At the end of Down to Earth Lucia's parole officer is on his way to the house. Hide the drugs in the washing machine under the house before you talk to him."
+      en: "At the end of Down to Earth, Lucia's parole officer is on his way to the house. Hide the drugs in the washing machine under the house before you talk to him."
     status: verified
     confidence: medium
     spoiler: 2
@@ -442,7 +442,7 @@ claims:
   - id: ch1-clear-skies-donnie
     statement:
       ru: "Clear Skies открывается после Down to Earth. Джейсон сопровождает низко летящий самолёт пилота Пита, потом спасает Донни от байкеров Final Chapter. Если Донни погибнет в ангаре, миссия провалится."
-      en: "Clear Skies opens after Down to Earth. Jason escorts Pilot Pete's low-flying plane, then rescues Donnie from the Final Chapter bikers. If Donnie dies in the hangar, the mission fails."
+      en: "Clear Skies unlocks after Down to Earth. Jason escorts Pilot Pete's low-flying plane, then rescues Donnie from the Final Chapter bikers. If Donnie dies in the hangar, the mission fails."
     status: verified
     confidence: medium
     spoiler: 2
@@ -459,7 +459,7 @@ claims:
 
   - id: ch1-clear-skies-afternoon
     statement:
-      ru: "Чтобы начать Clear Skies, подойдите к гидроплану днём: в другое время миссия не стартует."
+      ru: "Чтобы начать Clear Skies, подойдите к гидроплану после полудня: в другое время миссия не стартует."
       en: "To start Clear Skies, go to the seaplane in the afternoon: the mission won't start at any other time."
     status: verified
     confidence: medium
@@ -494,7 +494,7 @@ claims:
   - id: ch1-day-release-jetski
     statement:
       ru: "В Day Release прокатитесь на гидроцикле вдвоём с Джейсоном: это поднимет отношения. Сколько бутылок шампанского вы собьёте, не важно, от этого меняется только реплика."
-      en: "In Day Release ride the jetski together with Jason: it raises the relationship. How many champagne bottles you hit doesn't matter, it only changes a line."
+      en: "In Day Release, ride the jet ski together with Jason: it raises the relationship. How many champagne bottles you hit doesn't matter: it only changes a line of dialogue."
     status: verified
     confidence: medium
     spoiler: 2
@@ -531,7 +531,7 @@ claims:
   - id: ch1-swamped-donnie
     statement:
       ru: "Swamped даёт Брайан в задней комнате своей пристани. В лагере Kingfishers Джейсон находит тело Донни, а Лори берут в заложники. Джейсон отбивает её с вертолёта и аэроглиссера."
-      en: "Brian gives Swamped in the back room of his marina. At the Kingfisher camp Jason finds Donnie's body, and Lori is taken hostage. Jason gets her back from a helicopter and an airboat."
+      en: "Brian gives Swamped in the back room of his marina. At the Kingfishers camp Jason finds Donnie's body, and Lori is taken hostage. Jason gets her back from a helicopter and an airboat."
     status: verified
     confidence: medium
     spoiler: 2
@@ -581,7 +581,7 @@ claims:
   - id: ch1-recalibration
     statement:
       ru: "Recalibration открывается после Don Gone, когда позвонит Люсия. Купите пиво, порыбачьте с Кэлом с его лодки, пожарьте улов на причале и идите за Люсией."
-      en: "Recalibration opens after Don Gone, when Lucia calls. Buy a six-pack, fish with Cal from his boat, grill the catch on the dock and follow Lucia."
+      en: "Recalibration unlocks after Don Gone, when Lucia calls. Buy a six-pack, fish with Cal from his boat, grill the catch on the dock and follow Lucia."
     status: verified
     confidence: medium
     spoiler: 2
@@ -597,7 +597,7 @@ claims:
   - id: ch1-tourist-trap-jason-down
     statement:
       ru: "В Tourist Trap Джейсона ранят в засаде у Visitor Center, и дальше вы играете за Люсию. Отбейтесь и дотащите Джейсона до лодки."
-      en: "In Tourist Trap Jason is shot in an ambush at the Visitor Center, and you switch to Lucia. Fight your way out and get Jason to the boat."
+      en: "In Tourist Trap, Jason is shot in an ambush at the Visitor Center, and you switch to Lucia. Fight your way out and get Jason to the boat."
     status: verified
     confidence: medium
     spoiler: 2
@@ -627,7 +627,7 @@ claims:
   - id: ch1-home-sweet-home-escape
     statement:
       ru: "В Home Sweet Home Люсия уходит из горящего дома. Если её не заметят, её заберёт Энди. Если заметит полиция, придётся отрываться на угнанной машине. Оба пути ведут к Discharge Time."
-      en: "In Home Sweet Home Lucia gets out of a burning house. If nobody sees her, Andy picks her up. If the police spot her, you have to lose them in a stolen car. Both ways lead to Discharge Time."
+      en: "In Home Sweet Home, Lucia gets out of a burning house. If nobody sees her, Andy picks her up. If the police spot her, you have to lose them in a stolen car. Both ways lead to Discharge Time."
     status: verified
     confidence: medium
     spoiler: 2
@@ -643,7 +643,7 @@ claims:
   - id: ch1-discharge-time
     statement:
       ru: "Discharge Time идёт сразу после Home Sweet Home и закрывает главу 1. В больнице Vice City Люсия поднимается к Джейсону на второй этаж и вывозит его в кресле под огнём."
-      en: "Discharge Time comes right after Home Sweet Home and closes Chapter 1. In the Vice City hospital Lucia goes up to Jason on the second floor and wheels him out under fire."
+      en: "Discharge Time comes right after Home Sweet Home and ends Chapter 1. At Vice City Hospital, Lucia goes up to Jason on the second floor and wheels him out under fire."
     status: verified
     confidence: medium
     spoiler: 2
@@ -659,7 +659,7 @@ claims:
   - id: ch1-lucia-clothes-bag-fix
     statement:
       ru: "Обновление от 30 ноября 2026 года исправило ошибку, из-за которой Джейсон иногда терял пакет с одеждой Люсии."
-      en: "The 30 November 2026 update fixed a bug where Jason sometimes lost the bag with Lucia's clothes."
+      en: "The November 30, 2026, update fixed a bug where Jason sometimes lost the bag with Lucia's clothes."
     status: verified
     confidence: high
     spoiler: 2

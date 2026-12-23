@@ -15,7 +15,11 @@
   district: balsero
   landmark_hint:
     ru: "Balsero; шесть заданий, пропуск $5 у служащего."
-    en: "Balsero; six challenges, a $5 waiver from the attendant."
+    en: "Balsero; six challenges, a $5 waiver pass from the clerk."
+  coord_source: gtadb-anchor
+  anchor: L2392
+  x: -2322.6
+  y: 1247.6
 
 - id: activity-rodgers-ranch-range
   title:
@@ -67,3 +71,245 @@
     ru: "Гараж с красным светом на севере Port Gellhorn, только ночью."
     en: "A garage with a red light in the north of Port Gellhorn, at night only."
   available_from: chapter-2
+
+- id: activity-grand-majestic
+  title:
+    ru: "Grand Majestic Gym"
+    en: "Grand Majestic Gym"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - gyms-mainland-places
+  layer: activity
+  region: vice-city
+  district: tequesta
+  landmark_hint:
+    ru: "Спортзал на юге Tequesta, южнее Vice Seven Condominiums. Взнос $250."
+    en: "Gym in south Tequesta, below Vice Seven Condominiums. The fee is $250."
+  coord_source: gtadb-anchor
+  anchor: L2858
+  x: -1038.1
+  y: -1265.7
+
+- id: activity-vice-seven
+  title:
+    ru: "Vice Seven Condominiums Gym"
+    en: "Vice Seven Condominiums Gym"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - gyms-mainland-places
+  layer: activity
+  region: vice-city
+  district: tequesta
+  landmark_hint:
+    ru: "Спортзал чуть севернее Grand Majestic Gym. Взнос $450."
+    en: "Gym a little north of Grand Majestic Gym. The fee is $450."
+  coord_source: gtadb-anchor
+  anchor: L2859
+  x: -1015.7
+  y: -999.7
+
+- id: activity-zenith
+  title:
+    ru: "Спортзал Zenith"
+    en: "Zenith gym"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - gyms-mainland-places
+  layer: activity
+  region: vice-city
+  district: downtown
+  landmark_hint:
+    ru: "Южный край Downtown, через реку от Vice Seven Condominiums. Взнос $750."
+    en: "South edge of Downtown, across the river from Vice Seven Condominiums. The fee is $750."
+  coord_source: gtadb-anchor
+  anchor: L2860
+  x: -816.3
+  y: -568.4
+
+- id: activity-dynamix
+  title:
+    ru: "Dynamix Fitness"
+    en: "Dynamix Fitness"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - gyms-mainland-places
+  layer: activity
+  region: vice-city
+  district: bayside
+  landmark_hint:
+    ru: "Спортзал чуть севернее Bayside Apartments. Взнос $600."
+    en: "Gym just north of Bayside Apartments. The fee is $600."
+  coord_source: gtadb-anchor
+  anchor: L3322
+  x: -363.1
+  y: 1503.6
+
+- id: activity-venus
+  title:
+    ru: "Venus Fitness"
+    en: "Venus Fitness"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - gyms-vice-beach-places
+  layer: activity
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Спортзал на Indigo Street, середина Ocean Beach. Взнос $600."
+    en: "Gym on Indigo Street, in the middle of Ocean Beach. The fee is $600."
+  coord_source: gtadb-anchor
+  anchor: L6254
+  x: 1600.9
+  y: 370.6
+
+- id: activity-muscle-sands
+  title:
+    ru: "Muscle Sands"
+    en: "Muscle Sands"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - gyms-vice-beach-places
+  layer: activity
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Бесплатный спортзал на песке, к востоку от Venus Fitness."
+    en: "Free gym on the sand, east of Venus Fitness."
+  coord_source: gtadb-anchor
+  anchor: L1015
+  x: 2021.7
+  y: 388.1
+
+- id: activity-y-hotel-gym
+  title:
+    ru: "Y Hotel Fitness Club"
+    en: "Y Hotel Fitness Club"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - y-hotel-gym
+  layer: activity
+  region: vice-beach
+  landmark_hint:
+    ru: "Спортзал внутри Y Hotel. Взнос $1 200."
+    en: "Gym inside the Y Hotel. The fee is $1,200."
+  coord_source: gtadb-anchor
+  anchor: L6255
+  x: 1892.9
+  y: 1597.2
+
+- id: activity-ajax
+  title:
+    ru: "Ajax Gym"
+    en: "Ajax Gym"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - gyms-vice-beach-places
+  layer: activity
+  region: vice-beach
+  district: washington-beach
+  landmark_hint:
+    ru: "Спортзал в здании Lawton Theater на SW 4th Street, у воды. Взнос $1 800."
+    en: "Gym in the Lawton Theater on SW 4th Street, by the water. The fee is $1,800."
+  coord_source: gtadb-anchor
+  anchor: L1869
+  x: 1412.1
+  y: 1765.8
+
+- id: activity-aichi
+  title:
+    ru: "Aichi Condominiums Outdoor Gym"
+    en: "Aichi Condominiums Outdoor Gym"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - gyms-vice-beach-places
+  layer: activity
+  region: vice-beach
+  district: washington-beach
+  landmark_hint:
+    ru: "Открытый спортзал на Northside Avenue, у северного конца пляжа. Взнос $950."
+    en: "Outdoor gym on Northside Avenue, near the north end of the beach. The fee is $950."
+  coord_source: gtadb-anchor
+  anchor: L6256
+  x: 1467.5
+  y: 2636.0
+
+- id: activity-king-gator
+  title:
+    ru: "King Gator Adventure Golf"
+    en: "King Gator Adventure Golf"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - golf-mini-places
+  layer: activity
+  region: buckskin
+  landmark_hint:
+    ru: "Мини-гольф на южном краю болота, к северо-западу от Vice City."
+    en: "Mini golf on the south edge of the swamp, northwest of Vice City."
+  coord_source: gtadb-anchor
+  anchor: L3785
+  x: -3879.0
+  y: 707.5
+
+- id: activity-frontier-golf
+  title:
+    ru: "Frontier Adventure Golf"
+    en: "Frontier Adventure Golf"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - golf-mini-places
+  layer: activity
+  region: waning-sands
+  landmark_hint:
+    ru: "Мини-гольф на юге Waning Sands, рядом с торговым центром и гоночной трассой."
+    en: "Mini golf in south Waning Sands, near the outlet mall and the race track."
+  coord_source: gtadb-anchor
+  anchor: L823
+  x: -279.0
+  y: 3736.7
+
+- id: activity-leaf-links
+  title:
+    ru: "Leaf Links"
+    en: "Leaf Links"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - golf-full-places-guards
+  layer: activity
+  region: vice-beach
+  landmark_hint:
+    ru: "Поле для гольфа под охраной на острове к северу от Washington Beach."
+    en: "Guarded golf course on an island north of Washington Beach."
+  coord_source: gtadb-anchor
+  anchor: L533
+  x: 577.8
+  y: 2486.7
+
+- id: activity-mount-hailes
+  title:
+    ru: "Mount Hailes"
+    en: "Mount Hailes"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - golf-full-places-guards
+  layer: activity
+  region: waning-sands
+  landmark_hint:
+    ru: "Поле для гольфа под охраной к востоку от Lake Leonida, у трассы для мотокросса."
+    en: "Guarded golf course east of Lake Leonida, near the motocross track."
+  coord_source: gtadb-anchor
+  anchor: L1552
+  x: -1117.5
+  y: 5284.5

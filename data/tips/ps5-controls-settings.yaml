@@ -3,7 +3,7 @@
   priority: 1
   advice:
     ru: "Если руки привыкли к GTA V, переключите Control Scheme на Classic: бег вернётся на крест, а прыжок уйдёт на квадрат."
-    en: "If your hands are used to GTA V, switch Control Scheme to Classic: run goes back to Cross and jump moves to Square."
+    en: "If you're used to GTA V, switch Control Scheme to Classic: run goes back to Cross and jump moves to Square."
   based_on: [control-schemes-three, controls-classic-on-foot]
 
 - id: tip-nitrous-press

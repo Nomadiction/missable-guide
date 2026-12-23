@@ -21,6 +21,9 @@ sections:
       - gang-ops-progress-gangs
       - gang-ops-take-range
       - robbery-map-tabs
+      - fence-dunk-place
+      - fence-tyrone-yasmani-places
+      - gang-op-kingpin-orca-watch
   - id: payday
     title:
       ru: "Payday Loans"
@@ -66,6 +69,28 @@ sections:
       - optional-tasks-labs
       - optional-tasks-expire
       - optional-tasks-start
+  - id: codes
+    title:
+      ru: "Коды сейфов и дверей"
+      en: "Safe and door codes"
+    claims:
+      - safe-brooks-boatworks
+      - safe-kolt-wall-map
+      - safe-kingpin-bowling
+      - safe-la-cascara
+      - safe-sunrise-rv-park
+      - safe-nova-auto
+      - safe-farm-fix
+      - safe-thirsty-wolf
+      - safe-janjaks-garage
+      - safe-sneaker-trade
+      - safe-casa-guardia
+      - safe-saber-shipping
+      - safe-leonida-carrier
+      - safe-black-eagle
+      - safe-watson-bay-house
+      - safe-cottonmouth-trailer
+      - safe-emerald-springs-house
 
 claims:
   - id: gang-ops-per-gang
@@ -180,30 +205,23 @@ claims:
 
   - id: gang-ops-take-range
     statement:
-      ru: "Карточка точки банды показывает примерную добычу: у самых бедных от $1 600 до $1 700, у самой богатой, La Cascara Motel, от $27 600 до $46 100. В разных сохранениях оценки разные."
-      en: "A gang operation's card shows an estimated take: about $1,600 to $1,700 at the poorest sites, $27,600 to $46,100 at the richest, La Cascara Motel. Estimates vary between saves."
-    status: disputed
-    confidence: low
+      ru: "Карточка точки банды показывает примерную добычу, и в разных сохранениях она разная. У самых бедных точек в известных примерах от $1 000 до $3 500, у самой богатой, La Cascara Motel, от $14 600 до $47 200."
+      en: "A gang operation's card shows an estimated take, and it differs between saves. In known examples the poorest sites show about $1,000 to $3,500, and the richest, La Cascara Motel, $14,600 to $47,200."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: insidergaming-illegal-ops
         note: "Суммы, La Cascara, могут меняться"
-    variants:
-      - statement:
-          ru: "Самая богатая точка банды, La Cascara Motel, по оценке даёт до $32 100."
-          en: "The richest gang operation, La Cascara Motel, is estimated at up to $32,100."
-        sources:
-          - source: meowdb-gangs
-            note: "До $32100, разные сохранения"
-      - statement:
-          ru: "Самая богатая точка банды, мотель La Cascara, по оценке даёт от $21 600 до $47 200, а самые бедные от $2 500 до $3 500."
-          en: "The richest gang operation, La Cascara Motel, is estimated at $21,600 to $47,200, and the poorest at $2,500 to $3,500."
-        sources:
-          - source: xboxplay-illegal-ops
-            note: "Оценки по карточкам точек"
+      - source: meowdb-gangs
+        note: "До $32100, разные сохранения"
+      - source: xboxplay-illegal-ops
+        note: "Оценки по карточкам точек"
+      - source: keengamer-illegal-ops
+        note: "Exotic Animals Front: $900-1100"
 
   - id: gang-ops-police-heat
     statement:
@@ -239,15 +257,15 @@ claims:
 
   - id: payday-marked-bills
     statement:
-      ru: "В Payday Loans вы получаете меченые купюры. Скупщик возьмёт их, только если у вас есть глушилка Dye Pack Jammer из миссии Credit Check."
-      en: "Payday Loans loot comes in marked bills. A fence takes them only if you have the Dye Pack Jammer from the Credit Check mission."
+      ru: "В Payday Loans вы получаете меченые купюры. Идите туда после Credit Check: в этой миссии дают глушилку Dye Pack Jammer."
+      en: "Payday Loans pay out in marked bills. Go after Credit Check, the mission that gives you the Dye Pack Jammer."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-payday
         note: "Меченые, нужна глушилка"
@@ -255,6 +273,10 @@ claims:
         note: "Меченые, через скупщика"
       - source: gtawiki-payday
         note: "Только с глушилкой"
+      - source: vgc-bad-luck
+        note: "Меченые, нужен Credit Check"
+      - source: gamerant-little-cuba
+        note: "До главы 3 провал"
 
   - id: robbery-map-tabs
     statement:
@@ -279,7 +301,7 @@ claims:
   - id: yasmani-payday-job
     statement:
       ru: "Необязательную миссию Payday Loans Jobs даёт Ясмани в Little Cuba, в главе 3 после Jewelry Jobs и Credit Check. Купите наводку за $1 000 и ограбьте две отмеченные Payday Loans. Потом откроются наводки на инкассаторов."
-      en: "Payday Loans Jobs is Yasmani's optional mission in Little Cuba, in Chapter 3 after the Jewelry Jobs and Credit Check. Buy the tip for $1,000 and rob two marked Payday Loans stores. That opens the security van tips."
+      en: "Payday Loans Jobs is Yasmani's optional mission in Little Cuba, in Chapter 3 after the Jewelry Jobs and Credit Check. Buy the tip for $1,000 and rob two marked Payday Loans stores. That opens the armored van tips."
     status: verified
     confidence: medium
     spoiler: 2
@@ -454,7 +476,7 @@ claims:
     statement:
       ru: "Лабораторий Kitty Litter на карте 20."
       en: "There are 20 Kitty Litter labs on the map."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
@@ -469,13 +491,6 @@ claims:
         note: "20"
       - source: keengamer-litter-labs
         note: "Перечислены 20 лабораторий"
-    variants:
-      - statement:
-          ru: "Лабораторий Kitty Litter 14."
-          en: "There are 14 Kitty Litter labs."
-        sources:
-          - source: powerpyx-kitty-labs
-            note: "14 точек"
 
   - id: kitty-labs-finale-15
     statement:
@@ -577,7 +592,7 @@ claims:
   - id: optional-tasks-labs
     statement:
       ru: "Каждая уничтоженная лаборатория Тайрона засчитывается как необязательное задание."
-      en: "Each destroyed Tyrone lab counts as an optional task."
+      en: "Each Kitty Litter lab you destroy for Tyrone counts as an optional task."
     status: disputed
     confidence: low
     spoiler: 1
@@ -590,7 +605,7 @@ claims:
     variants:
       - statement:
           ru: "Лаборатории Тайрона в 100% не входят."
-          en: "Tyrone's labs do not count toward 100%."
+          en: "The Kitty Litter labs you destroy for Tyrone do not count toward 100%."
         sources:
           - source: finalboss-kitty-labs
             note: "В чеклист 100% не входят"
@@ -642,3 +657,332 @@ claims:
     sources:
       - source: allthings-progress-cards
         note: "12 карточек по порядку"
+
+  - id: safe-brooks-boatworks
+    statement:
+      ru: "Сейф в офисе Brooks Boatworks в Port Gellhorn открывается кодом 6823. Код можно ввести сразу, искать его не нужно."
+      en: "The office safe at Brooks Boatworks in Port Gellhorn opens with 6823. You can enter the code right away, without finding it first."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-brooks-safe
+        note: "6823, работает сразу"
+      - source: keengamer-port-gellhorn-robberies
+        note: "6823"
+      - source: meowdb-safe-codes
+        note: "6823"
+
+  - id: safe-kolt-wall-map
+    statement:
+      ru: "На карте на стене в Brooks Boatworks записаны сразу три кода от сейфов: от самой верфи, Kingpin Bowling и La Cascara Motel."
+      en: "A wall map at Brooks Boatworks shows three safe codes at once: for the boatworks, Kingpin Bowling and La Cascara Motel."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-brooks-safe
+        note: "Все три кода в одном офисе"
+      - source: keengamer-safe-codes
+        note: "Карта на стене"
+      - source: beebom-la-cascara-safe
+        note: "Код на карте на стене"
+
+  - id: safe-kingpin-bowling
+    statement:
+      ru: "Сейф Kingpin Bowling в Port Gellhorn стоит в маленьком офисе в северо-восточном углу. Код 0300, ноль в начале обязателен."
+      en: "The Kingpin Bowling safe in Port Gellhorn is in the small northeast office. The code is 0300, and the leading zero is needed."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-kingpin-bowling
+        note: "0300, северо-восточный офис"
+      - source: vgc-safe-codes
+        note: "0300"
+      - source: meowdb-safe-codes
+        note: "0300"
+
+  - id: safe-la-cascara
+    statement:
+      ru: "Сейф в La Cascara Motel в Port Gellhorn стоит на верхнем этаже. Код 6969. Здание охраняют бандиты."
+      en: "The La Cascara Motel safe in Port Gellhorn is on the top floor. The code is 6969. Gang members guard the building."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-la-cascara-safe
+        note: "6969, верхний этаж"
+      - source: beebom-la-cascara-safe
+        note: "6969"
+      - source: meowdb-safe-codes
+        note: "6969"
+
+  - id: gang-op-kingpin-orca-watch
+    statement:
+      ru: "Часы Crowex Octane \"Orca\" в Kingpin Bowling в Port Gellhorn лежат на столике в углу юго-восточной комнаты."
+      en: "The Crowex Octane \"Orca\" watch at Kingpin Bowling in Port Gellhorn is on a small corner table in the southeast room."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-kingpin-bowling
+        note: "Столик в юго-восточной комнате"
+      - source: gamesgg-kingpin-bowling
+        note: "Та же комната"
+
+  - id: safe-sunrise-rv-park
+    statement:
+      ru: "Сейф в Sunrise RV Park, точке банды Kingfishers в Pelican Valley, открывается кодом 6769."
+      en: "The safe at Sunrise RV Park, the Kingfishers site in Pelican Valley, opens with 6769."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "6769"
+      - source: meowdb-safe-codes
+        note: "6769"
+
+  - id: safe-nova-auto
+    statement:
+      ru: "Сейф на свалке Nova Auto Junkyard в Hamlet открывается кодом 7777. Он в офисе гаража."
+      en: "The safe at Nova Auto Junkyard in Hamlet opens with 7777. It is in the garage office."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "7777"
+      - source: meowdb-safe-codes
+        note: "7777"
+
+  - id: safe-farm-fix
+    statement:
+      ru: "Сейф в лаборатории Farm Fix к северу от Belville открывается кодом 2121. Он в офисе наверху."
+      en: "The safe at the Farm Fix lab north of Belville opens with 2121. It is in the upstairs office."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "2121"
+      - source: meowdb-safe-codes
+        note: "2121"
+
+  - id: safe-thirsty-wolf
+    statement:
+      ru: "Сейф в Thirsty Wolf, логове байкеров Final Chapter к востоку от Ambrosia, открывается кодом 1982."
+      en: "The safe at Thirsty Wolf, the Final Chapter biker hideout east of Ambrosia, opens with 1982."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "1982"
+      - source: meowdb-safe-codes
+        note: "1982"
+
+  - id: safe-janjaks-garage
+    statement:
+      ru: "Сейф в Janjak's Garage в La Perle открывается кодом 4444. Он в комнате рядом с офисом."
+      en: "The safe at Janjak's Garage in La Perle opens with 4444. It is in the room next to the office."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "4444"
+      - source: meowdb-safe-codes
+        note: "4444"
+
+  - id: safe-sneaker-trade
+    statement:
+      ru: "К точке банды Illegal Sneaker Trade в La Perle подходит код 4124. Это квартира наверху, через переулок от магазина Drip Drops."
+      en: "The code for the Illegal Sneaker Trade site in La Perle is 4124. It is an upstairs apartment across the alley from the Drip Drops store."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "4124"
+      - source: meowdb-safe-codes
+        note: "4124"
+
+  - id: safe-casa-guardia
+    statement:
+      ru: "Сейф в Casa Guardia, логове Guardia Brothers в Little Cuba, открывается кодом 1965."
+      en: "The safe at Casa Guardia, the Guardia Brothers hideout in Little Cuba, opens with 1965."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "1965"
+      - source: meowdb-safe-codes
+        note: "1965"
+
+  - id: safe-saber-shipping
+    statement:
+      ru: "У Saber Shipping две точки с разными кодами от сейфов: 1122 в Saber Shipping Facility в Balsero и 8046 в Saber Shipping Yard в Little Cuba."
+      en: "Saber Shipping has two sites with different safe codes: 1122 at the Saber Shipping Facility in Balsero and 8046 at the Saber Shipping Yard in Little Cuba."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "1122 и 8046"
+      - source: meowdb-safe-codes
+        note: "1122 и 8046"
+
+  - id: safe-leonida-carrier
+    statement:
+      ru: "Сейф в заднем офисе Leonida Carrier Warehouse в Balsero открывается кодом 9256."
+      en: "The back office safe at the Leonida Carrier Warehouse in Balsero opens with 9256."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "9256"
+      - source: meowdb-safe-codes
+        note: "9256"
+
+  - id: safe-black-eagle
+    statement:
+      ru: "На складе Black Eagle Warehouse в Balsero нужны два кода: 789987 от двери офиса и 031462 от сейфа."
+      en: "Black Eagle Warehouse in Balsero needs two codes: 789987 for the office door and 031462 for the safe."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "789987 и 031462"
+      - source: meowdb-safe-codes
+        note: "789987 и 031462"
+
+  - id: safe-watson-bay-house
+    statement:
+      ru: "В доме Watson Bay Safehouse есть сейф под микроволновкой в кухне наверху. Код 1819."
+      en: "The Watson Bay Safehouse has a safe under the microwave in the upstairs kitchen. The code is 1819."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "1819"
+      - source: meowdb-safe-codes
+        note: "1819"
+
+  - id: safe-cottonmouth-trailer
+    statement:
+      ru: "В заброшенном трейлере к юго-западу от Cottonmouth Lake в Grassrivers сейф стоит под микроволновкой. Код 44017."
+      en: "An abandoned trailer southwest of Cottonmouth Lake in the Grassrivers has a safe under the microwave. The code is 44017."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "44017"
+      - source: meowdb-safe-codes
+        note: "44017"
+
+  - id: safe-emerald-springs-house
+    statement:
+      ru: "В заброшенном доме в Emerald Springs есть сейф с кодом 23554. Внутрь попадают через дыру в крыше."
+      en: "The deserted house in Emerald Springs has a safe with the code 23554. Get in through the opening in the roof."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-safe-codes
+        note: "23554"
+      - source: meowdb-safe-codes
+        note: "23554"
+
+  - id: fence-dunk-place
+    statement:
+      ru: "Скупщик Данк сидит в своём трейлере в Port Gellhorn. Он работает с главы 2."
+      en: "The fence Dunk works from his trailer in Port Gellhorn, starting in Chapter 2."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: redbull-fences
+        note: "Места и главы"
+      - source: beebom-fences
+        note: "Места и главы"
+
+  - id: fence-tyrone-yasmani-places
+    statement:
+      ru: "С главы 3 краденое берут ещё двое: Тайрон в квартире в La Perle и Ясмани в своей лавке в Little Cuba."
+      en: "From Chapter 3 two more fences take stolen goods: Tyrone in an apartment in La Perle and Yasmani at his shop in Little Cuba."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: redbull-fences
+        note: "Места и главы"
+      - source: beebom-fences
+        note: "Места и главы"

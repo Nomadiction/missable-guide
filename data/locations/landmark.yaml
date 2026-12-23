@@ -70,8 +70,105 @@
   district: tequesta
   landmark_hint:
     ru: "Tequesta, банк из The Cartel Heist."
-    en: "Tequesta, the bank of The Cartel Heist."
+    en: "Tequesta, the bank in The Cartel Heist."
   coord_source: gtadb-anchor
   anchor: L3211
   x: -963.4
   y: -1244.7
+
+- id: landmark-impound-key-lento
+  title:
+    ru: "Штрафстоянка Key Lento"
+    en: "Key Lento impound lot"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - impound-lots-four-places
+  layer: landmark
+  region: leonida-keys
+  landmark_hint:
+    ru: "Центр Key Lento, у полицейского участка, напротив банка Fleeca."
+    en: "Central Key Lento, by the police station, across from Fleeca bank."
+
+- id: landmark-impound-hamlet
+  title:
+    ru: "Штрафстоянка Hamlet"
+    en: "Hamlet impound lot"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - impound-lots-four-places
+  layer: landmark
+  region: hamlet
+  landmark_hint:
+    ru: "Penny Bun Street, у полицейского участка."
+    en: "Penny Bun Street, by the police station."
+  coord_source: gtadb-anchor
+  anchor: L5248
+  x: -2687.9
+  y: -3588.1
+
+- id: landmark-impound-gellhorn
+  title:
+    ru: "Штрафстоянка Port Gellhorn"
+    en: "Port Gellhorn impound lot"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - impound-lots-four-places
+  layer: landmark
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Butternut Road на юге города, у полицейского участка."
+    en: "Butternut Road in the south of town, by the police station."
+
+- id: landmark-impound-ocean-beach
+  title:
+    ru: "Штрафстоянка Ocean Beach"
+    en: "Ocean Beach impound lot"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - impound-lots-four-places
+  layer: landmark
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "У полицейского управления, напротив Harrison Harbor Rooftop Bar."
+    en: "By the police department, opposite the Harrison Harbor Rooftop Bar."
+
+- id: landmark-ghost-lighthouse
+  title:
+    ru: "Маяк с призраками"
+    en: "Ghost lighthouse"
+  spoiler: 0
+  chapter_min: 1
+  claims:
+  - re-ghost-ship-cursed-knife
+  layer: landmark
+  region: waning-sands
+  landmark_hint:
+    ru: "Северный край острова Little Hardin Island, добираться на лодке."
+    en: "Northern tip of Little Hardin Island, you need a boat."
+  coord_source: gtadb-anchor
+  anchor: L3422
+  x: 664.3
+  y: 6332.5
+
+- id: landmark-mile-zero
+  title:
+    ru: "Авиабаза Mile Zero"
+    en: "Mile Zero Air Station"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mile-zero-jet-from-ch1
+  layer: landmark
+  region: leonida-keys
+  landmark_hint:
+    ru: "Военная база сразу к западу от Sherwin Boatworks."
+    en: "Military base just west of Sherwin Boatworks."
+  coord_source: gtadb-anchor
+  anchor: L354
+  x: -6956.5
+  y: -6402.9

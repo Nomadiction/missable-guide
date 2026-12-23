@@ -18,3 +18,53 @@
   anchor: L266
   x: -2351.5
   y: -5530.0
+
+- id: stash-turnt-nipper
+  title:
+    ru: "Turnt Nipper .38"
+    en: "Turnt Nipper .38"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - unique-turnt-nipper
+  layer: stash
+  region: bobcat-key
+  landmark_hint:
+    ru: "Сосна на берегу у края острова, на ней висит параплан."
+    en: "A pine on the shore at the tip of the key, with a paraglider in it."
+
+- id: stash-scrapper-vf5c
+  title:
+    ru: "Scrapper VF5C"
+    en: "Scrapper VF5C"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - unique-scrapper-vf5c
+  layer: stash
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Верхний этаж мотеля La Cascara."
+    en: "Upper floor of the La Cascara Motel."
+  coord_source: gtadb-anchor
+  anchor: L806
+  x: -6866.5
+  y: 3958.5
+
+- id: stash-clunker-556
+  title:
+    ru: "Clunker 556"
+    en: "Clunker 556"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - unique-clunker-556
+  layer: stash
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Кейс в лодочной мастерской Brooks Boatworks."
+    en: "A case at Brooks Boatworks."
+  coord_source: gtadb-anchor
+  anchor: L943
+  x: -6559.7
+  y: 4334.6

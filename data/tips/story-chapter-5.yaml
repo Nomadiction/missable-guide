@@ -3,7 +3,7 @@
   priority: 2
   advice:
     ru: "В Bird in the Hand не поднимайте шум до люка на крыше ангара: бонус Professional пропадает с первым выстрелом."
-    en: "In Bird in the Hand stay quiet until the hangar roof hatch: the Professional bonus is gone with the first shot."
+    en: "In Bird in the Hand, stay quiet until you reach the hatch on the hangar roof: the Professional bonus is gone with the first shot."
   based_on: [ch5-bird-professional]
 
 - id: tip-ch5-fee-last

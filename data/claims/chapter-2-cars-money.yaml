@@ -12,7 +12,7 @@ claims:
   - id: registration-unlocks-ch2
     statement:
       ru: "Регистрировать угнанные машины можно с главы 2: этим занимается механик Мозес в Port Gellhorn."
-      en: "You can register stolen cars from Chapter 2: the mechanic Moses in Port Gellhorn does it."
+      en: "Starting in Chapter 2, you can register stolen cars: the mechanic Moses in Port Gellhorn does it."
     status: verified
     confidence: medium
     spoiler: 1
@@ -66,12 +66,12 @@ claims:
     statement:
       ru: "Мозес берёт только машины без трекера. Чтобы узнать, есть ли трекер, просканируйте машину в приложении WAiNK."
       en: "Moses only takes cars with no tracker. To find out if a car has one, scan it in the WAiNK app."
-    status: verified
-    confidence: medium
+    status: disputed
+    confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-09
+    checked_at: 2026-12-22
     owner_hypothesis: H4
     sources:
       - source: keengamer-register
@@ -80,6 +80,13 @@ claims:
         note: "Мозес берёт машины без трекера, дорогие машины сначала сканировать в WAiNK"
       - source: outputlag-register
         note: "Скан показывает: трекера нет, стандартный или продвинутый"
+    variants:
+      - statement:
+          ru: "Мозес отказывается от машин с трекером только до главы 3."
+          en: "Moses refuses cars with a tracker only until Chapter 3."
+        sources:
+          - source: redbull-fences
+            note: "Отказ только до главы 3"
 
   - id: standard-tracker-pay-n-spray
     statement:
@@ -321,7 +328,7 @@ claims:
   - id: port-gellhorn-return
     statement:
       ru: "После главы 2 в Port Gellhorn можно вернуться: занятия там остаются."
-      en: "You can go back to Port Gellhorn after Chapter 2: its activities stay."
+      en: "You can go back to Port Gellhorn after Chapter 2: its activities are still there."
     status: verified
     confidence: medium
     spoiler: 2

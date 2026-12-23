@@ -116,7 +116,7 @@
   claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
   input: [down, up, right, down, left, left, up, up, down, left]
   name: "Max Ammo"
-  effect: {ru: "Заполняет патроны всего оружия.", en: "Fills the ammo of every weapon."}
+  effect: {ru: "Заполняет патроны всего оружия.", en: "Refills ammo for every weapon."}
   unlock_condition: {ru: "25 бронзовых медалей или выше в тирах.", en: "Win 25 bronze medals or better at shooting ranges."}
   disables_trophies: true
   disables_saves: true
@@ -149,7 +149,7 @@
   claims: [cheat-all-explosive-weapons-code, cheat-unlock-conditions, cheats-session-trophies-saves]
   input: [right, up, left, up, right, up, left, up, left]
   name: "All Explosive Weapons"
-  effect: {ru: "Всё взрывное оружие с полным запасом.", en: "Every explosive weapon with full ammo."}
+  effect: {ru: "Всё взрывное оружие с полным запасом.", en: "Gives you every explosive weapon with full ammo."}
   unlock_condition: {ru: "Бросить 100 гранат.", en: "Throw 100 grenades."}
   disables_trophies: true
   disables_saves: true
@@ -182,7 +182,7 @@
   claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
   input: [down, up, right, down, left, down, up, right, down, left]
   name: "Explosive Shotgun"
-  effect: {ru: "Дробовик Mason & Keen Shortstraw со взрывными патронами.", en: "A Mason & Keen Shortstraw with explosive shells."}
+  effect: {ru: "Дробовик Mason & Keen Shortstraw со взрывными патронами.", en: "Gives you a Mason & Keen Shortstraw shotgun with explosive shells."}
   unlock_condition: {ru: "Задеть взрывом 100 врагов.", en: "Hit 100 enemies with explosive damage."}
   disables_trophies: true
   disables_saves: true
@@ -457,7 +457,7 @@
   claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
   input: [left, up, right, down, left, left, up, down]
   name: "Spawn Western Zombie Bobber"
-  effect: {ru: "Появляется мотоцикл Zombie Bobber.", en: "Spawns a Zombie Bobber motorbike."}
+  effect: {ru: "Появляется мотоцикл Zombie Bobber.", en: "Spawns a Zombie Bobber motorcycle."}
   unlock_condition: {ru: "Все испытания Criminal.", en: "Complete all Criminal challenges."}
   disables_trophies: true
   disables_saves: true
@@ -545,7 +545,7 @@
   claims: [cheat-codes-late-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
   input: [down, down, up, right, right, up, left, left, right, up]
   name: "Yesteryear"
-  effect: {ru: "Чёрно-белый кинескопный телевизор.", en: "An old black and white CRT look."}
+  effect: {ru: "Чёрно-белый кинескопный телевизор.", en: "An old black-and-white CRT look."}
   unlock_condition: {ru: "Открыть Ridgeway.", en: "Discover the Ridgeway."}
   disables_trophies: true
   disables_saves: true
@@ -600,7 +600,7 @@
   claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
   input: [down, down, up, right, right, up, left, left, down, right]
   name: "Dollhouse"
-  effect: {ru: "Яркие цвета и узкий кадр.", en: "Vivid colours and a narrow frame."}
+  effect: {ru: "Яркие цвета и узкий кадр.", en: "Vivid colors and a narrow frame."}
   unlock_condition: {ru: "Провести 8 часов с напарником.", en: "Spend 8 hours with your partner."}
   disables_trophies: true
   disables_saves: true
@@ -644,7 +644,7 @@
   claims: [cheat-codes-early-lists, cheat-unlock-conditions, cheats-session-trophies-saves]
   input: [down, down, up, right, right, up, left, left, left, right]
   name: "Faded Glory"
-  effect: {ru: "Цветной кинескопный телевизор.", en: "An old colour CRT look."}
+  effect: {ru: "Цветной кинескопный телевизор.", en: "An old color CRT look."}
   unlock_condition: {ru: "Ограбить с напарником 50 магазинов.", en: "Rob 50 stores with your partner."}
   disables_trophies: true
   disables_saves: true

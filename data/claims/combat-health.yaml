@@ -76,6 +76,7 @@ sections:
       - boost-brainwashing
       - boost-experimental-drug
       - boost-iguana-wager
+      - boost-iguana-focus
 
 claims:
   - id: health-regen-partial
@@ -305,7 +306,7 @@ claims:
   - id: armor-single-type
     statement:
       ru: "Бронежилет в игре одного типа, лёгкой и тяжёлой версии нет. Фасоны и цвета отличаются только видом."
-      en: "There is only one type of body armor, with no light or heavy version. Styles and colours differ only in looks."
+      en: "There is only one type of body armor, with no light or heavy version. Styles and colors differ only in looks."
     status: verified
     confidence: medium
     spoiler: 1
@@ -320,17 +321,19 @@ claims:
 
   - id: armor-price-by-style
     statement:
-      ru: "Цена бронежилета зависит от фасона и цвета и начинается с $250."
-      en: "The price of body armor depends on its design and colour and starts at $250."
+      ru: "Бронежилет стоит около $250. Цена немного меняется в зависимости от цвета и магазина."
+      en: "Body armor costs about $250. The price changes a little with the color and the shop."
     status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: beebom-body-armor
         note: "От $250, зависит от дизайна"
+      - source: allthings-body-armor
+        note: "$225-275 по цвету и магазину"
     variants:
       - statement:
           ru: "Все фасоны бронежилета стоят одинаково."
@@ -379,24 +382,21 @@ claims:
 
   - id: armor-spare-swap
     statement:
-      ru: "Если у вас два бронежилета или больше, разбитый меняют на запасной прямо из колеса."
-      en: "If you own two or more vests, you swap a broken one for a spare from the wheel."
-    status: disputed
-    confidence: low
+      ru: "Разбитый бронежилет меняют на запасной из колеса или берут новый из багажника своей машины: туда входит до трёх."
+      en: "Swap a broken vest for a spare from the wheel, or take one from your vehicle's trunk: it holds up to three."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
       - source: beebom-body-armor
         note: "При двух и больше жилетах разбитый меняется прямо из колеса, о багажнике ничего"
-    variants:
-      - statement:
-          ru: "Если бронежилет разбит, запасной берите из багажника своей машины: туда помещается до трёх жилетов."
-          en: "When your vest breaks, take a spare from your vehicle's trunk: it holds up to three."
-        sources:
-          - source: thegamer-body-armor
-            note: "Запасной жилет берут из багажника, там до трёх; о запасном при себе ничего"
+      - source: thegamer-body-armor
+        note: "Запасной жилет берут из багажника, там до трёх; о запасном при себе ничего"
+      - source: allthings-body-armor
+        note: "Счётчик 0/3 у багажника"
 
   - id: melee-stamina
     statement:
@@ -417,7 +417,7 @@ claims:
   - id: grapple-follow-up
     statement:
       ru: "Захватив противника (удерживайте R2), нажмите квадрат для добивающего удара. Если квадрат удерживать, противник раскроется. Крест, нажатый вовремя, даёт контратаку."
-      en: "Once you have an opponent in a grapple (hold R2), press Square for a follow-up hit or hold Square to force them open. A well-timed Cross counters."
+      en: "Once you have an opponent in a grapple (hold R2), press Square for a follow-up hit or hold Square to break their guard. A well-timed Cross counters."
     status: verified
     confidence: medium
     spoiler: 1
@@ -465,7 +465,7 @@ claims:
   - id: stealth-takedown
     statement:
       ru: "Чтобы провести тихий приём, присядьте (круг), подойдите к врагу сзади, удерживайте R2 и жмите квадрат. L2 при взгляде на врага подзывает его свистом."
-      en: "For a stealth takedown, crouch (Circle), come up behind the enemy, hold R2 and tap Square. L2 while looking at an enemy whistles him over."
+      en: "For a stealth takedown, crouch (Circle), come up behind the enemy, hold R2 and tap Square. Press L2 while looking at an enemy to whistle him over."
     status: verified
     confidence: medium
     spoiler: 1
@@ -533,7 +533,7 @@ claims:
   - id: accessible-combat-anytime
     statement:
       ru: "Accessible Combat можно включить и выключить в любой момент. Игра предупредит, что баланс заметно меняется."
-      en: "You can turn Accessible Combat on and off at any time. The game warns you that balance changes noticeably."
+      en: "You can turn Accessible Combat on and off at any time. The game warns you that the balance changes noticeably."
     status: verified
     confidence: medium
     spoiler: 1
@@ -634,32 +634,25 @@ claims:
 
   - id: boost-circles-of-hell-hours
     statement:
-      ru: "Circles of Hell доступна с полуночи до 4 утра по игровому времени."
-      en: "Circles of Hell is available from midnight to 4 AM game time."
-    status: disputed
-    confidence: low
+      ru: "К гаражу Circles of Hell приходите в одиночку, с полуночи до 4 утра: на это время указывают все гайды, хотя некоторые называют и более широкое."
+      en: "Come to the Circles of Hell garage alone, between midnight and 4 AM: every guide agrees on these hours, though some give a wider window."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: vgc-hell-mission
         note: "С полуночи до 4"
       - source: gamerant-stat-boosts
         note: "С полуночи до 4 утра"
-    variants:
-      - statement:
-          ru: "Circles of Hell доступна с 22:00 до 4 утра."
-          en: "Circles of Hell is available from 10 PM to 4 AM."
-        sources:
-          - source: vice-stat-boosts
-            note: "С 22 до 4"
-      - statement:
-          ru: "Гараж Circles of Hell открыт с полуночи до 5 утра, если прийти одному."
-          en: "The Circles of Hell garage is open from midnight to 5 AM if you come alone."
-        sources:
-          - source: pcgames-satan
-            note: "С полуночи до 5 утра"
+      - source: vice-stat-boosts
+        note: "С 22 до 4, окно входит"
+      - source: beebom-circles-of-hell
+        note: "С 22 до 4, окно входит"
+      - source: pcgames-satan
+        note: "С полуночи до 5, если прийти в одиночку"
 
   - id: boost-goes-to-finisher
     statement:
@@ -758,7 +751,7 @@ claims:
   - id: boost-experimental-drug
     statement:
       ru: "Экспериментальный препарат навсегда поднимает максимум здоровья. Ищите его в лаборатории Mill Station Radar Base в Grassrivers."
-      en: "The Experimental Drug permanently raises your max health. Look for it in the Mill Station Radar Base lab in the Grassrivers."
+      en: "The Experimental Drug permanently raises your max health. Look for it in the Mill Station Radar Base lab in Grassrivers."
     status: verified
     confidence: medium
     spoiler: 1
@@ -773,29 +766,53 @@ claims:
 
   - id: boost-iguana-wager
     statement:
-      ru: "Пари на стрельбу по игуанам восточнее Port Gellhorn навсегда поднимает Focus, ставка $250."
-      en: "The iguana shooting wager east of Port Gellhorn permanently raises Focus; the stake is $250."
+      ru: "Ставка в пари на стрельбу по игуанам $100."
+      en: "The stake in the iguana shooting wager is $100."
     status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
-      - source: vice-stat-boosts
-        note: "$250"
+      - source: gamerant-iguana
+        note: "$100"
+      - source: beebom-iguana
+        note: "$100, можно ставить больше"
+      - source: gamesgg-iguana
+        note: "Ставка $100, выигрыш $200"
+      - source: igeeksblog-iguana
+        note: "Ставка $100, выигрыш $200"
     variants:
+      - statement:
+          ru: "Ставка в пари на стрельбу по игуанам $250."
+          en: "The stake in the iguana shooting wager is $250."
+        sources:
+          - source: vice-stat-boosts
+            note: "$250"
+          - source: screenrant-stats
+            note: "$250"
       - statement:
           ru: "Ставка в пари на стрельбу по игуанам $500."
           en: "The stake in the iguana shooting wager is $500."
         sources:
           - source: insider-stat-boosts
             note: "$500"
-      - statement:
-          ru: "Ставка в пари на стрельбу по игуанам $100, при победе вы получите обратно $200."
-          en: "The iguana shooting wager is $100, and a win pays back $200."
-        sources:
-          - source: gamesgg-iguana
-            note: "Ставка $100, выигрыш $200"
-          - source: igeeksblog-iguana
-            note: "Ставка $100, выигрыш $200"
+
+  - id: boost-iguana-focus
+    statement:
+      ru: "Выигрыш в пари на стрельбу по игуанам навсегда поднимает Focus."
+      en: "Winning the iguana shooting wager raises Focus permanently."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vice-stat-boosts
+        note: "$250"
+      - source: screenrant-stats
+        note: "Постоянная прибавка Focus"
+      - source: gamerant-stat-boosts
+        note: "Постоянная прибавка Focus"

@@ -84,62 +84,36 @@ claims:
   - id: sc4-order
     statement:
       ru: "Child's Play открывается после Fresh Evidence, Power Play после Child's Play, а Headliners после остальных миссий Дре'Куана. Порядок в списках разный, так как несколько миссий открываются одновременно."
-      en: "Child's Play opens after Fresh Evidence, Power Play after Child's Play, and Headliners after Dre'Quan's other missions. Lists disagree on the order because several missions open at once."
-    status: disputed
-    confidence: low
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: vgc-childs-play
-        note: "После Fresh Evidence"
-      - source: gamesgg-power-play
-        note: "Сначала Child's Play"
-      - source: gtaboom-power-play
-        note: "То же"
-      - source: vgc-headliners
-        note: "После остальных миссий Дре'Куана"
-      - source: fextralife-ch4
-        note: "Child's Play раньше"
-    variants:
-      - statement:
-          ru: "Power Play идёт раньше Child's Play, а Headliners сразу после Child's Play."
-          en: "Power Play comes before Child's Play, and Headliners right after Child's Play."
-        sources:
-          - source: keengamer-walkthrough
-            note: "Список"
-          - source: gamerant-mission-list
-            note: "То же"
-          - source: allthings-ch4-list
-            note: "То же"
-          - source: vgc-ch4-missions
-            note: "Список VGC"
-
-  - id: sc4-bad-driver
-    statement:
-      ru: "Необязательную миссию Bad Driver! (найти Фелипе) пройдите до Sunset: как только Sunset начнётся, она пропадёт."
-      en: "Do the optional mission Bad Driver! (find Felipe) before Sunset: it disappears once Sunset starts."
+      en: "Child's Play unlocks after Fresh Evidence, Power Play after Child's Play, and Headliners after Dre'Quan's other missions. Lists disagree on the order because several missions open at once."
     status: verified
     confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
-      - source: gamingbible-ponr
-        note: "До Sunset"
-      - source: gameriv-ponr
+      - source: vgc-childs-play
+        note: "После Fresh Evidence"
+      - source: vgc-headliners
+        note: "После остальных миссий Дре'Куана"
+      - source: gamesgg-power-play
+        note: "Сначала Child's Play"
+      - source: gtaboom-power-play
         note: "То же"
       - source: fextralife-ch4
-        note: "То же"
-      - source: gtabase-missions
-        note: "То же"
+        note: "Child's Play раньше"
+      - source: powerpyx-childs-play
+        note: "Нужна Fresh Evidence"
+      - source: powerpyx-power-play
+        note: "Нужна Child's Play"
+      - source: powerpyx-headliners
+        note: "Нужны остальные миссии главы до VCIA Takedown"
+
 
   - id: sc4-patch-missions
     statement:
       ru: "По заметкам Rockstar, записи от 30 ноября и 8 декабря чинят две миссии. Fully Catered стояла в списке дважды, и игра падала при её завершении. В Power Play не удавалось сфотографировать предметы и перевернуть доску."
-      en: "According to Rockstar's notes, the 30 November and 8 December entries fix two missions. Fully Catered was listed twice, and the game crashed on completing it. In Power Play you couldn't photograph the items or flip the board."
+      en: "According to Rockstar's notes, the November 30 and December 8 entries fix two missions. Fully Catered was listed twice, and the game crashed on completing it. In Power Play, you couldn't photograph the items or flip the board."
     status: verified
     confidence: high
     spoiler: 2
@@ -153,7 +127,7 @@ claims:
   - id: ch4-lawyer-up-unlock
     statement:
       ru: "Lawyer Up открывается после Pool Day, когда позвонит Валентина. Встреча проходит в офисе Lucretia Law Group. После миссии открывается Party Hard."
-      en: "Lawyer Up opens after Pool Day, when Valentina calls. The meeting is at the Lucretia Law Group office. The mission unlocks Party Hard."
+      en: "Lawyer Up unlocks after Pool Day, when Valentina calls. The meeting is at the Lucretia Law Group office. The mission unlocks Party Hard."
     status: verified
     confidence: medium
     spoiler: 3
@@ -169,7 +143,7 @@ claims:
   - id: ch4-party-hard
     statement:
       ru: "Party Hard открывается после Lawyer Up, Валентина ждёт в частном терминале аэропорта Vice City. После миссии открываются побочная Bad Driver! и Photo/Shoot."
-      en: "Party Hard opens after Lawyer Up, and Valentina waits at the private terminal of the Vice City airport. The mission unlocks Photo/Shoot and the side mission Bad Driver!"
+      en: "Party Hard unlocks after Lawyer Up, and Valentina waits at the private terminal of the Vice City airport. The mission unlocks Photo/Shoot and the side mission Bad Driver!"
     status: verified
     confidence: medium
     spoiler: 3
@@ -201,7 +175,7 @@ claims:
   - id: ch4-babysitting-unlock
     statement:
       ru: "Adventures in Babysitting открывается после Making Gainz, её даёт Андрес. Вы играете за Джейсона."
-      en: "Adventures in Babysitting opens after Making Gainz, and Andrés gives it. You play as Jason."
+      en: "Adventures in Babysitting unlocks after Making Gainz, and Andrés gives it. You play as Jason."
     status: verified
     confidence: medium
     spoiler: 3
@@ -217,7 +191,7 @@ claims:
   - id: ch4-fresh-evidence-unlock
     statement:
       ru: "Fresh Evidence открывается после Watch It и Adventures in Babysitting. Дре'Куан ждёт Джейсона в Jack of Hearts, а взламывать предстоит особняк Данте Фреша на Starfish Island."
-      en: "Fresh Evidence opens after Watch It and Adventures in Babysitting. Dre'Quan waits for Jason at the Jack of Hearts, and the place to break into is Dante Fresh's mansion on Starfish Island."
+      en: "Fresh Evidence unlocks after Watch It and Adventures in Babysitting. Dre'Quan waits for Jason at the Jack of Hearts, and the place to break into is Dante Fresh's mansion on Starfish Island."
     status: verified
     confidence: medium
     spoiler: 3
@@ -235,7 +209,7 @@ claims:
   - id: ch4-dirty-work-unlock
     statement:
       ru: "Dirty Work открывается после Too Much Baggage и Cash Injections. Её даёт Андреа в комнате планирования в Stockyard."
-      en: "Dirty Work opens after Too Much Baggage and Cash Injections. Andrea gives it in the Stockyard planning room."
+      en: "Dirty Work unlocks after Too Much Baggage and Cash Injections. Andrea gives it in the Stockyard planning room."
     status: verified
     confidence: medium
     spoiler: 3
@@ -251,13 +225,13 @@ claims:
   - id: ch4-cash-injections-stats
     statement:
       ru: "После Cash Injections у Люсии навсегда вырастают здоровье, выносливость и Focus."
-      en: "After Cash Injections Lucia's health, stamina and Focus go up permanently."
+      en: "After Cash Injections, Lucia's health, stamina and Focus go up permanently."
     status: disputed
     confidence: low
     spoiler: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: vgc-cash-injections
         note: "Постоянная прибавка трёх статов"
@@ -270,11 +244,13 @@ claims:
             note: "Награды нет, статов нет"
           - source: niadb-stat-boosts
             note: "Миссии нет в списке"
+          - source: shacknews-permanent-stats
+            note: "Восемь постоянных прибавок, этой миссии среди них нет"
 
   - id: ch4-childs-play-reward
     statement:
       ru: "Child's Play открывается после Fresh Evidence, её даёт Андрес у Megamundo HQ в Downtown. За миссию платят $30 000."
-      en: "Child's Play opens after Fresh Evidence, and Andrés gives it at Megamundo HQ in Downtown. It pays $30,000."
+      en: "Child's Play unlocks after Fresh Evidence, and Andrés gives it at Megamundo HQ in Downtown. It pays $30,000."
     status: verified
     confidence: medium
     spoiler: 3
@@ -306,7 +282,7 @@ claims:
   - id: ch4-power-play-reward
     statement:
       ru: "Power Play открывается после Child's Play: пару зовут помочь команде Корделла в Salton. За миссию платят $40 000."
-      en: "Power Play opens after Child's Play: the pair is asked to help Kordell's crew in Salton. The mission pays $40,000."
+      en: "Power Play unlocks after Child's Play: the pair is asked to help Kordell's crew in Salton. The mission pays $40,000."
     status: verified
     confidence: medium
     spoiler: 3
@@ -322,7 +298,7 @@ claims:
   - id: ch4-close-surveillance
     statement:
       ru: "Close Surveillance открывается после Power Play. Карим ждёт Джейсона у фургона на крыше парковки в Ocean Beach. Верните дрон в фургон, и профиль получит бонус Professional."
-      en: "Close Surveillance opens after Power Play. Karim waits for Jason by his van on the roof of an Ocean Beach parking garage. Return the drone to the van and your profile gets a Professional bonus."
+      en: "Close Surveillance unlocks after Power Play. Karim waits for Jason by his van on the roof of an Ocean Beach parking garage. Return the drone to the van and your profile gets a Professional bonus."
     status: verified
     confidence: medium
     spoiler: 3
@@ -339,31 +315,29 @@ claims:
 
   - id: ch4-team-building
     statement:
-      ru: "Team Building открывается после Close Surveillance и Delivery Method. В разговоре с Раулем Люсия выбивает паре долю 30% в ограблении аэропорта."
-      en: "Team Building opens after Close Surveillance and Delivery Method. In a talk with Raul, Lucia secures the pair a 30% share of the airport heist."
+      ru: "Team Building открывается после Close Surveillance и Delivery Method."
+      en: "Team Building unlocks after Close Surveillance and Delivery Method."
     status: disputed
     confidence: low
     spoiler: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: vgc-team-building
-        note: "После двух подготовок, 30%"
+        note: "После двух подготовок"
     variants:
       - statement:
-          ru: "Team Building открывается после Power Play. В баре Корделл встречается с Раулем, и разговор кончается угрозой. О доле ничего не сказано."
-          en: "Team Building opens after Power Play. In the bar Kordell meets Raul, and the talk ends with a threat. No share is mentioned."
+          ru: "Team Building открывается после Power Play."
+          en: "Team Building unlocks after Power Play."
         sources:
           - source: powerpyx-team-building
-            note: "После Power Play, без доли"
-          - source: gtawiki-team-building
-            note: "Сцена Корделла"
+            note: "После Power Play"
 
   - id: ch4-headliners-vip
     statement:
       ru: "В Headliners Джейсон рассаживает гостей за три VIP-стола. Деньги, которые предлагает гость, приходят сразу, а подписчики приносят доход за вечер. Если освободить для Sexyy Red стол разработчиков игр, их $50 000 останутся у вас."
-      en: "In Headliners Jason seats guests at three VIP tables. The money a guest offers comes at once, while followers bring in income during the night. If you free the game developers' table for Sexyy Red, you keep their $50,000."
+      en: "In Headliners, Jason seats guests at three VIP tables. The money a guest offers comes at once, while followers bring in income during the night. If you free the game developers' table for Sexyy Red, you keep their $50,000."
     status: verified
     confidence: medium
     spoiler: 3
@@ -395,7 +369,7 @@ claims:
   - id: ch4-vcia-unlock-headliners
     statement:
       ru: "VCIA Takedown откроется, только когда вы пройдёте все подготовки и Headliners."
-      en: "VCIA Takedown opens only when you have finished all the preps and Headliners."
+      en: "VCIA Takedown unlocks only when you have finished all the preps and Headliners."
     status: verified
     confidence: medium
     spoiler: 3
@@ -413,7 +387,7 @@ claims:
   - id: ch4-vcia-rooftop-timer
     statement:
       ru: "В VCIA Takedown у Джейсона на крыше аэропорта пять минут, чтобы добраться до сетевого терминала. Других таймеров в миссии нет."
-      en: "In VCIA Takedown Jason has five minutes on the airport roof to reach the network terminal. The mission has no other timers."
+      en: "In VCIA Takedown, Jason has five minutes on the airport roof to reach the network terminal. The mission has no other timers."
     status: verified
     confidence: medium
     spoiler: 3
@@ -429,7 +403,7 @@ claims:
   - id: ch4-sunset-raul
     statement:
       ru: "В Sunset замученный Рауль просит его добить. Можно выстрелить или отказаться: если откажетесь, выстрелит напарник. Рауль погибнет при любом выборе."
-      en: "In Sunset the tortured Raul asks you to put him out of his misery. You can shoot or refuse: if you refuse, your partner fires. Raul dies whatever you choose."
+      en: "In Sunset, the tortured Raul asks you to put him out of his misery. You can shoot or refuse: if you refuse, your partner fires. Raul dies whatever you choose."
     status: verified
     confidence: medium
     spoiler: 3

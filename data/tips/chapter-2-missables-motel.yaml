@@ -10,7 +10,7 @@
   topic: chapter-2-missables-motel
   priority: 2
   advice:
-    ru: "Прежде чем подойти к двери ванной в номере, закончите поручения Люсии и встречу с Вайманом, заберите дробовик с кровати и сохранитесь вручную в отдельный слот."
+    ru: "Прежде чем подойти к двери ванной в номере, закончите поручения Люсии и встречу с Уайманом, заберите дробовик с кровати и сохранитесь вручную в отдельный слот."
     en: "Before you go to the bathroom door in the room, finish Lucia's errands and the Wyman encounter, grab the shotgun from the bed and save manually to a separate slot."
   based_on: [checking-out-bathroom-door, lucia-errands-before-checking-out, wyman-encounter-ch2-only, motel-shotgun, save-anywhere-free-roam]
 

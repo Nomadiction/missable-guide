@@ -324,7 +324,7 @@ claims:
   - id: rel-effects
     statement:
       ru: "От уровня отношений зависят диалоги и то, как ведёт себя пара. Близкие сцены открываются на верхних уровнях."
-      en: "The relationship level changes dialogue and how the pair behaves. Intimate scenes open at the top levels."
+      en: "The relationship level changes dialogue and how the pair behaves. Intimate scenes unlock at the top levels."
     status: verified
     confidence: medium
     spoiler: 2
@@ -342,7 +342,7 @@ claims:
   - id: switch-unlock-coffee-break
     statement:
       ru: "Свободно менять героя можно с главы 2: смена открывается в миссии Coffee Break, сразу после Breakfast Run."
-      en: "You can switch characters freely from Chapter 2: switching opens in Coffee Break, right after Breakfast Run."
+      en: "You can switch characters freely from Chapter 2: switching unlocks in Coffee Break, right after Breakfast Run."
     status: verified
     confidence: medium
     spoiler: 2
@@ -384,7 +384,7 @@ claims:
   - id: switch-blocked
     statement:
       ru: "Сменить героя нельзя в миссиях для одного (метка J или L) и когда напарник занят (серый портрет). Часто смена недоступна и внутри убежища."
-      en: "You can't switch in one-character missions (J or L marker) or when your partner is busy (grey portrait). Switching is often blocked inside a safehouse too."
+      en: "You can't switch in one-character missions (J or L marker) or when your partner is busy (gray portrait). Switching is often blocked inside a safehouse too."
     status: verified
     confidence: medium
     spoiler: 2
@@ -542,7 +542,7 @@ claims:
   - id: weapons-shared-loadout
     statement:
       ru: "Купленное оружие открывается обоим героям, но набор и обвесы у каждого свои."
-      en: "A bought weapon unlocks for both, but each character keeps their own loadout and attachments."
+      en: "A weapon you buy unlocks for both characters, but each keeps their own loadout and attachments."
     status: verified
     confidence: low
     spoiler: 2
@@ -578,7 +578,7 @@ claims:
   - id: checking-per-character
     statement:
       ru: "Расчётный счёт BuckMe у каждого героя свой."
-      en: "Each character has their own BuckMe checking account."
+      en: "Each character has their own BuckMe Checking account."
     status: disputed
     confidence: low
     spoiler: 2
@@ -605,7 +605,7 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: redbull-abilities
         note: "Раздельно"
@@ -613,6 +613,10 @@ claims:
         note: "То же"
       - source: gtabase-play-as-lucia
         note: "То же"
+      - source: redbull-profile
+        note: "Criminal Profile раздельный"
+      - source: svg-profile
+        note: "Criminal Profile раздельный"
 
   - id: melee-styles
     statement:

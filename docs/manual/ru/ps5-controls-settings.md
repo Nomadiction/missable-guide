@@ -2,7 +2,7 @@
 
 Страница собрана скриптом из `data/`. Руками не править: правка делается в данных.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
 
 ## Советы
 
@@ -54,5 +54,5 @@
 
 Источники расходятся, поэтому показаны все варианты.
 
-- Вариант 1: Схема Classic меняет четыре действия пешком: бег, прыжок, ближний бой и приседание. Что меняется на других экранах, после релиза никто не подтвердил. Источники: [games.gg, GTA 6 Controls and Classic Scheme](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-controls-button-layout-classic-scheme/), [Gfinity, GTA 6: How to Switch to Classic Controls](https://www.gfinityesports.com/article/gta-6-how-to-switch-to-classic-controls), [Engadget, Change these settings if you want GTA 6 to feel like old GTA](https://www.engadget.com/2323542/change-these-settings-if-you-want-gta-6-to-feel-like-old-gta/).
-- Вариант 2: Схема Classic меняет и другие экраны: ближний бой, велосипед, плавание и фары. Источники: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/).
+- Вариант 1: Схема Classic меняет не только управление пешком. Пешком: бег на крест, прыжок на квадрат, приседание на L3, удар на круг. В машине: фары на квадрат, удар на круг. На велосипеде и в воде кнопки тоже другие. Источники: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [OutsiderGaming, GTA 6 controls](https://outsidergaming.com/gta-6-controls/), [Stealthy Gaming, GTA 6 Controls](https://stealthygaming.com/gta-6-controls/).
+- Вариант 2: Схема Classic меняет только четыре действия пешком: бег, прыжок, ближний бой и приседание. Источники: [games.gg, GTA 6 Controls and Classic Scheme](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-controls-button-layout-classic-scheme/), [Gfinity, GTA 6: How to Switch to Classic Controls](https://www.gfinityesports.com/article/gta-6-how-to-switch-to-classic-controls), [Engadget, Change these settings if you want GTA 6 to feel like old GTA](https://www.engadget.com/2323542/change-these-settings-if-you-want-gta-6-to-feel-like-old-gta/).

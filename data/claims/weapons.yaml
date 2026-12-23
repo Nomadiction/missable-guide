@@ -18,10 +18,11 @@ sections:
       - weapons-expanded-stores
       - weapons-launchers-expanded-only
       - weapons-stock-grows
-      - weapons-cash-limit
       - weapons-gear-up-discount
       - weapons-gear-up-clerk
       - weapons-standard-count
+      - weapons-standard-stores-vice-dale
+      - weapons-stores-outside-vice-dale
   - id: loadout
     title:
       ru: "Снаряжение"
@@ -42,7 +43,6 @@ sections:
       - weapons-picked-up-lost
       - weapons-owned-survive-arrest
       - weapons-trunk-survives
-      - weapons-pocket-cash-lost
   - id: choice
     title:
       ru: "Что купить"
@@ -112,8 +112,8 @@ claims:
 
   - id: weapons-expanded-stores
     statement:
-      ru: "Магазины Expanded: Big Shots (East Hamlet), Woodhatch (Capri), Phil's Ammu-Nation (Southside), Black Eagle (Balsero), Iron & Oak (Stockyard) и Prestige Firearms (North Ocean Beach)."
-      en: "Expanded stores: Big Shots (East Hamlet), Woodhatch (Capri), Phil's Ammu-Nation (Southside), Black Eagle (Balsero), Iron & Oak (Stockyard) and Prestige Firearms (North Ocean Beach)."
+      ru: "Магазины Expanded: Big Shots (восток Hamlet), Woodhatch (Capri), Phil's Ammu-Nation (Southside), Black Eagle (Balsero), Iron & Oak (Stockyard) и Prestige Firearms (North Ocean Beach)."
+      en: "Expanded stores: Big Shots (eastern Hamlet), Woodhatch (Capri), Phil's Ammu-Nation (Southside), Black Eagle (Balsero), Iron & Oak (Stockyard) and Prestige Firearms (North Ocean Beach)."
     status: verified
     confidence: medium
     spoiler: 1
@@ -162,28 +162,11 @@ claims:
       - source: beebom-best-weapons
         note: "То же"
 
-  - id: weapons-cash-limit
-    statement:
-      ru: "Наличными можно оплатить покупки до $1 000. За всё, что дороже, платят со счёта BuckMe, он открывается по сюжету главы 1."
-      en: "You can pay cash for purchases up to $1,000. Anything more goes through your BuckMe account, which opens during the Chapter 1 story."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: gamesradar-buckme
-        note: "Порог $1000"
-      - source: dexerto-duke-556
-        note: "Requires a bank account"
-      - source: keengamer-gun-stores
-        note: "Нужен банковский счёт"
 
   - id: weapons-gear-up-discount
     statement:
       ru: "В Gear Up дробовик Moreland 850 стоит $350 вместо обычных $700."
-      en: "In Gear Up the Moreland 850 shotgun costs $350 instead of the usual $700."
+      en: "In Gear Up, the Moreland 850 shotgun costs $350 instead of the usual $700."
     status: verified
     confidence: medium
     spoiler: 1
@@ -219,7 +202,7 @@ claims:
   - id: weapons-attachments
     statement:
       ru: "На оружие ставят рукоятки, магазины, прицелы, дульные насадки и глушители. Глушитель и фонарик можно снять прямо в меню снаряжения, всё остальное меняют только в Ammu-Nation."
-      en: "You can fit weapons with grips, magazines, scopes, muzzles and suppressors. The suppressor and flashlight toggle right in the loadout menu, everything else changes only at Ammu-Nation."
+      en: "You can fit weapons with grips, magazines, scopes, muzzles and suppressors. You can toggle the suppressor and flashlight right in the loadout menu, but everything else can only be changed at Ammu-Nation."
     status: verified
     confidence: medium
     spoiler: 1
@@ -346,14 +329,14 @@ claims:
 
   - id: weapons-owned-survive-arrest
     statement:
-      ru: "Купленное оружие после ареста не пропадёт: заберите его из шкафчика или багажника."
-      en: "You don't lose bought weapons when you are arrested: take them back from the locker or the trunk."
+      ru: "Купленное оружие не пропадёт ни после смерти, ни после ареста: заберите его из багажника своей машины или из шкафчика Ammu-Nation (Manage Weapons)."
+      en: "You don't lose bought weapons when you die or get arrested: take them back from your car's trunk or an Ammu-Nation locker (Manage Weapons)."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: gamerant-arrested
         note: "После ареста"
@@ -361,6 +344,12 @@ claims:
         note: "То же"
       - source: keengamer-trunk-storage
         note: "То же"
+      - source: gamerant-die-or-surrender
+        note: "Своё оружие возвращается"
+      - source: gtaboom-die
+        note: "Шкафчик или багажник"
+      - source: meowdb-buckme
+        note: "Багажник или шкафчик"
 
   - id: weapons-trunk-survives
     statement:
@@ -378,26 +367,11 @@ claims:
       - source: keengamer-trunk-storage
         note: "То же"
 
-  - id: weapons-pocket-cash-lost
-    statement:
-      ru: "Если вас убьют или арестуют, наличные в кармане пропадут. У каждого героя их может быть до $20 000."
-      en: "If you die or get arrested, you lose the cash in your pocket. Each protagonist can carry up to $20,000."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: gamesradar-buckme
-        note: "Лимит и потеря"
-      - source: gamerant-arrested
-        note: "Потеря при аресте"
 
   - id: weapons-duke-556
     statement:
       ru: "Автомат Duke 556 стоит $1 450, и для покупки нужен счёт BuckMe. Его называют самым сбалансированным автоматом по точности, цене и числу обвесов."
-      en: "The Duke 556 rifle costs $1,450, and you need a BuckMe account to buy it. It is called the most balanced rifle for accuracy, price and number of attachments."
+      en: "The Duke 556 rifle costs $1,450, and you need a BuckMe account to buy it. It is rated the most balanced rifle for accuracy, price and number of attachments."
     status: verified
     confidence: medium
     spoiler: 1
@@ -472,7 +446,7 @@ claims:
   - id: weapons-launchers-prices
     statement:
       ru: "Гранатомёт Hauners H-AT стоит $16 000, Deever Tech GLR40 стоит $15 500."
-      en: "The Hauners H-AT launcher costs $16,000, the Deever Tech GLR40 $15,500."
+      en: "The Hauners H-AT launcher costs $16,000 and the Deever Tech GLR40 $15,500."
     status: verified
     confidence: medium
     spoiler: 1
@@ -505,12 +479,12 @@ claims:
     statement:
       ru: "Обычного огнестрельного оружия 53 модели. Часть из них продаётся только в Ammu-Nation с пометкой Expanded."
       en: "There are 53 standard firearms. Some are sold only at Ammu-Nation stores marked Expanded."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-weapons-list
         note: "53"
@@ -518,18 +492,13 @@ claims:
         note: "53 ствола"
       - source: allthings-weapon-count
         note: "53 ствола во вкладке GUNS"
-    variants:
-      - statement:
-          ru: "В продаже 34 модели обычного оружия."
-          en: "There are 34 standard weapons on sale."
-        sources:
-          - source: gamespot-best-guns
-            note: "34"
+      - source: gamespot-best-guns
+        note: "34 это стволы в продаже"
 
   - id: weapons-body-armor
     statement:
       ru: "Бронежилет в Ammu-Nation стоит от $250. Его нужно надеть вручную через снаряжение."
-      en: "Body armor costs from $250 at Ammu-Nation. You have to put it on manually from the loadout."
+      en: "Body armor starts at $250 at Ammu-Nation. You have to put it on manually from the loadout menu."
     status: verified
     confidence: medium
     spoiler: 1
@@ -549,7 +518,7 @@ claims:
   - id: weapons-armor-not-repaired
     statement:
       ru: "Израсходованный бронежилет не починить, нужен новый. Бесплатную броню ищите в багажниках полицейских машин."
-      en: "You can't repair a spent vest, you need a new one. Look for free armor in police car trunks."
+      en: "You can't repair a used-up vest: you need a new one. Look for free armor in police car trunks."
     status: verified
     confidence: low
     spoiler: 1
@@ -649,7 +618,7 @@ claims:
   - id: weapons-suppressor-police
     statement:
       ru: "С глушителем прохожим труднее заметить выстрелы. Но если о стрельбе сообщат, полиция всё равно приедет: глушитель даёт время, а не защиту от вызова."
-      en: "With a suppressor, bystanders are less likely to notice your shots. But if someone reports the gunfire, the police still come: a suppressor buys you time, it doesn't keep them away."
+      en: "With a suppressor, bystanders are less likely to notice your shots. But if someone reports the gunfire, the police still come: a suppressor buys you time but doesn't keep them away."
     status: verified
     confidence: low
     spoiler: 1
@@ -665,7 +634,7 @@ claims:
   - id: weapons-patch-nov-30-fixes
     statement:
       ru: "По заметкам Rockstar, запись патча от 30 ноября исправляет ошибки с оружием: своё оружие не бралось в миссию, оружие висело в воздухе или не экипировалось, его нельзя было передать напарнику, часть моделей нельзя было купить, а дальние выстрелы не наносили урон."
-      en: "According to Rockstar's notes, the 30 November patch entry fixes weapon bugs: you couldn't take custom weapons into missions, weapons floated or failed to equip, you couldn't hand a weapon to your partner, some models couldn't be bought, and long-range shots did no damage."
+      en: "According to Rockstar's notes, the November 30 patch entry fixes weapon bugs: you couldn't take custom weapons into missions, weapons floated or failed to equip, you couldn't hand a weapon to your partner, some models couldn't be bought, and long-range shots did no damage."
     status: verified
     confidence: high
     spoiler: 1
@@ -675,3 +644,39 @@ claims:
     sources:
       - source: rockstar-tu-930-087-001
         note: "Запись от 30 ноября; пересказы ComicBook, VGC и Game Informer идут от неё же"
+
+  - id: weapons-standard-stores-vice-dale
+    statement:
+      ru: "Обычные оружейные в Vice-Dale County: Tequesta Guns & Ammo в Tequesta, Jackson Firearms в Balsero, Vice City Gun & Pawn в Rockridge и Hamlet Traders в Hamlet. Выбор там меньше, чем в магазинах Expanded."
+      en: "Ordinary gun stores in Vice-Dale County: Tequesta Guns & Ammo in Tequesta, Jackson Firearms in Balsero, Vice City Gun & Pawn in Rockridge and Hamlet Traders in Hamlet. They have less choice than Expanded stores."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-gun-stores
+        note: "Районы, ассортимент"
+      - source: powerpyx-gun-stores
+        note: "Названия, округ, ассортимент"
+      - source: gtadb-landmarks
+        note: "Названия и районы"
+
+  - id: weapons-stores-outside-vice-dale
+    statement:
+      ru: "За пределами Vice-Dale County оружие продают Barrage Gun Supply в Southwind, Guns Aplenty! в Watson Bay, Richardson Hunting Supplies на US-82, Pawn & Gun в Port Gellhorn и Rusty Willis Jr. Hunting Supplies в Lummox County. Охотничьи из них два: Guns Aplenty! и Rusty Willis Jr."
+      en: "Outside Vice-Dale County, guns are sold at Barrage Gun Supply in Southwind, Guns Aplenty! in Watson Bay, Richardson Hunting Supplies on US-82, Pawn & Gun in Port Gellhorn and Rusty Willis Jr. Hunting Supplies in Lummox County. Two of them are Hunting stores: Guns Aplenty! and Rusty Willis Jr."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-gun-stores
+        note: "Места, тип"
+      - source: powerpyx-gun-stores
+        note: "Округ, тип"
+      - source: gtadb-landmarks
+        note: "Названия и места"

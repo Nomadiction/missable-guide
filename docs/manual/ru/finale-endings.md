@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 3.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
 
 ## Советы
 
@@ -49,7 +49,7 @@
 - Вариант 4: Ветка башни идёт после сделки с Мендесом при любых отношениях и профиле. Если остаться с ним в башне, дело кончится болотом. Если отбиться от засады, концовка будет Defend Jason или Stay Down. Источники: [ComicBook.com, Every Known Ending of GTA 6 Explained](https://comicbook.com/gaming/list/every-known-ending-of-gta-6-explained-how-to-unlock-each-of-them/).
 
 - Вариант 1: Для лучшей концовки обоим героям нужен профиль Professional. Источники: [PowerPyx, GTA 6 All Endings Guide](https://www.powerpyx.com/?p=379716), [Screen Rant, Swim For It or No Surrender](https://screenrant.com/gta-6-swim-for-it-no-surrender-ending-choice/), [Insider Gaming, All GTA 6 Endings Explained](https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/), [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/), [VICE, How to Lower Criminal Profile](https://www.vice.com/en/article/gta-6-how-to-lower-criminal-profile/), [SVG, Every Confirmed GTA 6 Ending Explained](https://www.svg.com/2334860/gta-6-endings-explained/).
-- Вариант 2: Для лучшей концовки хватает профиля Hardened или Professional. Источники: [Game Rant, All Endings and Requirements](https://gamerant.com/gta-6-all-endings-requirements/), [Gaming Bible, Chapter 5 All Endings Explained](https://www.gamingbible.com/news/gta-6-chapter-5-all-endings-explained-668193-20261204).
+- Вариант 2: Для лучшей концовки хватает профиля Hardened или Professional. Источники: [Game Rant, All Endings and Requirements](https://gamerant.com/gta-6-all-endings-requirements/), [Gaming Bible, Chapter 5 All Endings Explained](https://www.gamingbible.com/news/gta-6-chapter-5-all-endings-explained-668193-20261204), [KeenGamer, How to Get the Best Ending in GTA 6 (No Spoilers)](https://www.keengamer.com/articles/guides/how-to-get-the-best-ending-in-gta-6-no-spoilers-guide/).
 - Вариант 3: Для лучшей концовки хватает любого профиля ниже Psycho. Источники: [ComicBook.com, Every Known Ending of GTA 6 Explained](https://comicbook.com/gaming/list/every-known-ending-of-gta-6-explained-how-to-unlock-each-of-them/).
 
 - Вариант 1: Если пара рассталась и накоплено $500 000 или больше, Джейсон сбегает и оставляет сумку с деньгами. Источники: [Screen Rant, Complete Ending Guide](https://screenrant.com/gta-6-complete-ending-guide/), [Gaming Bible, Chapter 5 All Endings Explained](https://www.gamingbible.com/news/gta-6-chapter-5-all-endings-explained-668193-20261204), [Insider Gaming, All GTA 6 Endings Explained](https://insider-gaming.com/all-gta-6-endings-explained-how-to-get-best-ending/), [VGC, GTA 6 All Endings Explained](https://www.videogameschronicle.com/guide/gta-6-all-endings-explained-how-to-get-every-ending/), [SVG, Every Confirmed GTA 6 Ending Explained](https://www.svg.com/2334860/gta-6-endings-explained/).

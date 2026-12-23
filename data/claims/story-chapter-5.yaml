@@ -12,7 +12,7 @@ claims:
   - id: ch5-bird-start
     statement:
       ru: "Bird in the Hand начинается сразу после Starting From Zero. Пара просыпается в пентхаусе Джорджо: переоденьтесь в гардеробе и идите к нему в спортзал."
-      en: "Bird in the Hand starts right after Starting From Zero. The couple wakes in Giorgio's penthouse: change at the wardrobe and meet him in the gym."
+      en: "Bird in the Hand starts right after Starting From Zero. The couple wakes up in Giorgio's penthouse: change at the wardrobe and meet him in the gym."
     status: verified
     confidence: medium
     spoiler: 2
@@ -30,7 +30,7 @@ claims:
   - id: ch5-bird-hero-switch
     statement:
       ru: "В Bird in the Hand вы играете за героев по очереди. Люсия осматривает в бинокль базу береговой охраны, Джейсон летит к Кевину и пробирается на авиабазу. Потом Люсия открывает ворота ангара, а Джейсон сбивает истребители."
-      en: "In Bird in the Hand you play as the two heroes in turn. Lucia scouts the Coast Guard base through binoculars, Jason flies to Kevin and infiltrates the air base. Then Lucia opens the hangar doors, and Jason shoots down the jets."
+      en: "In Bird in the Hand, you play as the two characters in turn. Lucia scouts the Coast Guard base through binoculars, and Jason flies to Kevin and infiltrates the air base. Then Lucia opens the hangar doors, and Jason shoots down the jets."
     status: verified
     confidence: medium
     spoiler: 2
@@ -100,7 +100,7 @@ claims:
   - id: ch5-bird-jets
     statement:
       ru: "В конце Bird in the Hand Джейсон сбивает из ракетницы два истребителя. Держите прицел, пока метка не покраснеет, и стреляйте."
-      en: "At the end of Bird in the Hand Jason downs two fighter jets with a rocket launcher. Hold your aim until the marker turns red, then fire."
+      en: "At the end of Bird in the Hand, Jason downs two fighter jets with a rocket launcher. Hold your aim until the marker turns red, then fire."
     status: verified
     confidence: medium
     spoiler: 2
@@ -156,7 +156,7 @@ claims:
   - id: ch5-niko-cameo
     statement:
       ru: "Нико Беллик из GTA IV появляется только в роликах. В Taking Liberties он приходит к Джорджо от албанской мафии из-за пропавших партий. По имени его не называют, в титрах он The Hitman."
-      en: "Niko Bellic from GTA IV appears only in cutscenes. In Taking Liberties he confronts Giorgio for the Albanian mob over lost shipments. Nobody calls him by name, and the credits list him as The Hitman."
+      en: "Niko Bellic from GTA IV appears only in cutscenes. In Taking Liberties, he confronts Giorgio for the Albanian mob over lost shipments. Nobody calls him by name, and the credits list him as The Hitman."
     status: verified
     confidence: medium
     spoiler: 2
@@ -208,7 +208,7 @@ claims:
   - id: ch5-vc-baby-refuse
     statement:
       ru: "Если отказать Маттиа, VC Baby кончится почти сразу: он прыгнет с балкона, сломает ногу и всё равно попадёт в больницу."
-      en: "If you refuse Mattia, VC Baby ends almost at once: he jumps off the balcony, breaks his leg and ends up in hospital anyway."
+      en: "If you refuse Mattia, VC Baby ends almost at once: he jumps off the balcony, breaks his leg and ends up in the hospital anyway."
     status: verified
     confidence: medium
     spoiler: 2
@@ -244,7 +244,7 @@ claims:
   - id: ch5-vc-baby-keyfob
     statement:
       ru: "Чтобы помочь Маттиа в VC Baby, Люсия отвлекает Дардана: бросает его телефон в бассейн. Джейсон берёт с дивана брелок гаража и спускается на автомобильном лифте в гараж Джорджо. Машину там берите любую."
-      en: "To help Mattia in VC Baby, Lucia distracts Dardan by throwing his phone into the pool. Jason takes the garage key fob from the sofa and rides the car lift down to Giorgio's garage. Any car there will do."
+      en: "To help Mattia in VC Baby, Lucia distracts Dardan by throwing his phone into the pool. Jason takes the garage key fob from the sofa and rides the car elevator down to Giorgio's garage. Any car there will do."
     status: verified
     confidence: medium
     spoiler: 2
@@ -262,7 +262,7 @@ claims:
   - id: ch5-vc-baby-handshake
     statement:
       ru: "В больнице в миссии VC Baby Маттиа протягивает Джейсону руку. Пожать её или нет, решаете вы: последствий источники не называют."
-      en: "At the hospital in VC Baby Mattia offers Jason his hand. Shake it or not, it's up to you: sources name no consequence."
+      en: "At the hospital in VC Baby, Mattia offers Jason his hand. Shake it or not, it's up to you: sources name no consequence."
     status: verified
     confidence: medium
     spoiler: 2
@@ -296,7 +296,7 @@ claims:
   - id: ch5-doggie-bag-nonlethal
     statement:
       ru: "В Doggie Bag пистолет Люсии с глушителем стреляет несмертельными патронами: даже выстрел в голову только оглушит охранника."
-      en: "In Doggie Bag Lucia's silenced pistol fires non-lethal rounds: even a headshot only knocks a guard out."
+      en: "In Doggie Bag, Lucia's silenced pistol fires non-lethal rounds: even a headshot only knocks a guard out."
     status: verified
     confidence: medium
     spoiler: 2
@@ -312,7 +312,7 @@ claims:
   - id: ch5-doggie-bag-rocco
     statement:
       ru: "В Doggie Bag ищите Рокко у бассейна на верхней палубе лайнера. Дождитесь, пока он подойдёт, и дайте печенье со снотворным (подсказка Praise). Когда он уснёт, поднимите его и несите в зону посадки на юго-восточном краю лайнера."
-      en: "In Doggie Bag look for Rocco by the pool on the ship's top deck. Wait for him to come close and give him the drugged biscuit (the prompt reads Praise). Once he is asleep, pick him up and carry him to the landing zone at the south-east end of the ship."
+      en: "In Doggie Bag, look for Rocco by the pool on the ship's top deck. Wait for him to come close and give him a drugged biscuit (the prompt reads Praise). Once he is asleep, pick him up and carry him to the landing zone at the southeast end of the ship."
     status: verified
     confidence: medium
     spoiler: 2
@@ -330,7 +330,7 @@ claims:
   - id: ch5-savage-glory-unlock
     statement:
       ru: "Operation Savage Glory откроется, только когда пройдены и Doggie Bag, и VC Baby. Её даёт Винни в пентхаусе."
-      en: "Operation Savage Glory opens only after both Doggie Bag and VC Baby. Vinny gives it in the penthouse."
+      en: "Operation Savage Glory unlocks only after both Doggie Bag and VC Baby. Vinny gives it in the penthouse."
     status: verified
     confidence: medium
     spoiler: 2
@@ -348,7 +348,7 @@ claims:
   - id: ch5-savage-glory-split
     statement:
       ru: "В Savage Glory команды чередуются. Люсия с ORCA минирует мост, поднимает его и через тоннель проникает на базу береговой охраны. Джейсон с вертолёта зачищает грузовое судно и идёт за Рокко к контейнерам. В конце Люсия висит в грузовой сетке под вертолётом и отбивается от погони."
-      en: "Savage Glory alternates between two teams. Lucia and the ORCAs mine the bridge, raise it and enter the Coast Guard base through a tunnel. Jason clears the cargo ship from a helicopter and follows Rocco to the containers. At the end Lucia hangs in the cargo net under the helicopter and fights off pursuers."
+      en: "Operation Savage Glory alternates between two teams. Lucia and the ORCAs mine the bridge, raise it and enter the Coast Guard base through a tunnel. Jason clears the cargo ship from a helicopter and follows Rocco to the containers. At the end Lucia hangs in the cargo net under the helicopter and fights off pursuers."
     status: verified
     confidence: medium
     spoiler: 2
@@ -382,7 +382,7 @@ claims:
   - id: ch5-savage-glory-gear-back
     statement:
       ru: "После Savage Glory вам возвращают гардероб, оружие и снаряжение. Лифт пентхауса после неё ездит в гараж и на вертолётную площадку."
-      en: "After Savage Glory you get your wardrobe, weapons and gear back. The penthouse lift then goes to the garage and the helipad."
+      en: "After Operation Savage Glory, you get your wardrobe, weapons and gear back. The penthouse elevator then goes to the garage and the helipad."
     status: verified
     confidence: medium
     spoiler: 2
@@ -418,7 +418,7 @@ claims:
   - id: ch5-honest-abe-trigger
     statement:
       ru: "Honest Abe начинается, когда вы впервые после Savage Glory спускаетесь на лифте из пентхауса. Поезжайте в офис Эйба в Lucretia Law Group в Downtown. Там вас ждёт один ролик, без боя и выбора."
-      en: "Honest Abe starts the first time you take the penthouse lift down after Savage Glory. Drive to Abe's office at Lucretia Law Group in Downtown. There you watch one cutscene, with no fight and no choice."
+      en: "Honest Abe starts the first time you take the penthouse elevator down after Operation Savage Glory. Drive to Abe's office at Lucretia Law Group in Downtown. There you watch one cutscene, with no fight and no choice."
     status: verified
     confidence: medium
     spoiler: 2
@@ -492,7 +492,7 @@ claims:
   - id: ch5-pc-8ball
     statement:
       ru: "В начале Protective Custody Люсии предлагают забить восьмой шар от трёх бортов. Бить не обязательно: от удара меняются только реплики Джорджо."
-      en: "At the start of Protective Custody Lucia is offered a shot at the 8-ball off three cushions. It's optional and changes only Giorgio's lines."
+      en: "At the start of Protective Custody, Lucia is offered a shot at the 8-ball off three cushions. It's optional and changes only Giorgio's lines."
     status: verified
     confidence: medium
     spoiler: 3
@@ -510,7 +510,7 @@ claims:
   - id: ch5-pc-structure
     statement:
       ru: "В Protective Custody Джейсон оставляет передачу на скамейке в Panos Plaza, но Джорджо их сдаёт, и обоих арестовывают. Люсия уходит из засады на конвой и едет к участку. Джейсон с Фицроем пробивается из участка и отбивает штурм NOOSE. Потом оба бьются с отрядом Мендеса."
-      en: "In Protective Custody Jason makes the drop at a bench in Panos Plaza, but Giorgio betrays them and both are arrested. Lucia escapes an ambush on the transport and rides to the precinct. Jason and Fitzroy fight their way out of the precinct through a NOOSE assault. Then both fight Mendez's task force."
+      en: "In Protective Custody, Jason makes the drop at a bench in Panos Plaza, but Giorgio betrays them and both are arrested. Lucia escapes an ambush on the transport and rides to the precinct. Jason and Fitzroy fight their way out of the precinct through a NOOSE assault. Then both fight Mendez's task force."
     status: verified
     confidence: medium
     spoiler: 3
@@ -546,7 +546,7 @@ claims:
   - id: ch5-pc-mendez-fight
     statement:
       ru: "В Protective Custody Мендес бьёт из пулемёта на пикапе: прячьтесь, пока он стреляет, и отвечайте, когда замолчит. Оружие и припасы есть в багажниках машин NOOSE."
-      en: "In Protective Custody Mendez fires a mounted gun from his truck: hide while he shoots and fire back when he stops. There are weapons and supplies in the trunks of the NOOSE cars."
+      en: "In Protective Custody, Mendez fires a mounted gun from his truck: hide while he shoots and fire back when he stops. There are weapons and supplies in the trunks of the NOOSE cars."
     status: verified
     confidence: medium
     spoiler: 3
@@ -597,7 +597,7 @@ claims:
     variants:
       - statement:
           ru: "После сделки с Мендесом The End of the Road пропускается: он предаёт пару в отдельной концовке."
-          en: "After the deal with Mendez The End of the Road is skipped: he betrays the couple in a separate ending."
+          en: "After the deal with Mendez, The End of the Road is skipped: he betrays the couple in a separate ending."
         sources:
           - source: vgc-shoot-mendez
             note: "Миссия пропускается"
@@ -627,7 +627,7 @@ claims:
   - id: ch5-eotr-structure
     statement:
       ru: "В The End of the Road Люсия прикрывает с вертолёта, а Джейсон пробивается через пентхаус Джорджо к жёсткому диску. Потом Люсия уходит с падающего крана, и Джейсон вытаскивает её из-под завала в гараже. Оба уезжают от вертолёта: в прыжке стреляйте по его экипажу."
-      en: "In The End of the Road Lucia covers from a helicopter while Jason fights through Giorgio's penthouse to the hard drive. Then Lucia escapes a falling crane, and Jason pulls her from the rubble in the garage. Both drive off chased by a helicopter: shoot its crew during the jump."
+      en: "In The End of the Road, Lucia provides cover from a helicopter while Jason fights through Giorgio's penthouse to the hard drive. Then Lucia escapes from a falling crane, and Jason pulls her from the rubble in the garage. Both drive off chased by a helicopter: shoot its crew during the jump."
     status: verified
     confidence: medium
     spoiler: 3

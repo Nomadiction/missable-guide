@@ -6,7 +6,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 1.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-14.
+Checked on patch: 930.087.001. Date checked: 2026-12-22.
 
 | Code | Name | Effect | Available | Disables trophies | Disables saving |
 | --- | --- | --- | --- | --- | --- |
@@ -20,13 +20,13 @@ Checked on patch: 930.087.001. Date checked: 2026-12-14.
 | ↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓ | Body Armor | Adds body armor to your loadout. | Complete 100 workouts with either character. | yes | yes |
 | → ↓ ↓ → ↓ → → ↓ | Repair Vehicle | Fully repairs your current vehicle. | Win 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway. | yes | yes |
 | → ↓ ↓ → ↓ → → ← | Unlimited Nitrous | Nitrous and fuel never run out. | Complete 50 Stunt Jumps. | yes | yes |
-| ↓ ↑ → ↓ ← ← ↑ ↑ ↓ ← | Max Ammo | Fills the ammo of every weapon. | Win 25 bronze medals or better at shooting ranges. | yes | yes |
+| ↓ ↑ → ↓ ← ← ↑ ↑ ↓ ← | Max Ammo | Refills ammo for every weapon. | Win 25 bronze medals or better at shooting ranges. | yes | yes |
 | ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓ | Infinite Ammo | Ammo never runs out. | Win 25 silver medals or better at shooting ranges. | yes | yes |
 | ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑ | No Reload | Ammo never runs out and you never reload. | Win 25 gold medals at shooting ranges. | yes | yes |
-| → ↑ ← ↑ → ↑ ← ↑ ← | All Explosive Weapons | Every explosive weapon with full ammo. | Throw 100 grenades. | yes | yes |
+| → ↑ ← ↑ → ↑ ← ↑ ← | All Explosive Weapons | Gives you every explosive weapon with full ammo. | Throw 100 grenades. | yes | yes |
 | ↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓ | Incendiary Ammo | All ammo sets targets on fire. | Burn 100 enemies. | yes | yes |
 | ↓ ↑ ← ← → ↓ ↓ ↑ ← | Exploding Bottles | Bottles explode when hit. | Throw 100 Molotovs. | yes | yes |
-| ↓ ↑ → ↓ ← ↓ ↑ → ↓ ← | Explosive Shotgun | A Mason & Keen Shortstraw with explosive shells. | Hit 100 enemies with explosive damage. | yes | yes |
+| ↓ ↑ → ↓ ← ↓ ↑ → ↓ ← | Explosive Shotgun | Gives you a Mason & Keen Shortstraw shotgun with explosive shells. | Hit 100 enemies with explosive damage. | yes | yes |
 | → ↑ ← ↑ → ↑ ← ↑ ↑ | Hauners H-AT | Adds a Hauners H-AT to your loadout. | Blow up 100 vehicles. | yes | yes |
 | ↓ ↑ ← ← → ↓ ↓ ↑ ↓ (disputed) | Attack Force | Bullets and blows send targets flying. | After the story ends. | yes | yes |
 | ↓ ↑ ← ← → ↓ ↓ ↑ → | Exploding Balls | Sports balls explode on impact. | Hit 20 enemies with explosive damage. | yes | yes |
@@ -51,7 +51,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-14.
 | ← ↑ → ↓ ← ↑ ↑ → | Spawn Nagasaki Sea Sparrow | Spawns a Sea Sparrow helicopter. | Complete 5 Exploration challenges. | yes | yes |
 | ← ↑ → ↓ ← ↓ ↑ ↑ | Spawn Speeder 700 GT | Spawns a Speeder boat. | Complete 5 Combat challenges. | yes | yes |
 | ← ↑ → ↓ ← → ↑ ↑ | Spawn Truffade Thrax | Spawns a Thrax. | Complete all Shopping challenges. | yes | yes |
-| ← ↑ → ↓ ← ← ↑ ↓ | Spawn Western Zombie Bobber | Spawns a Zombie Bobber motorbike. | Complete all Criminal challenges. | yes | yes |
+| ← ↑ → ↓ ← ← ↑ ↓ | Spawn Western Zombie Bobber | Spawns a Zombie Bobber motorcycle. | Complete all Criminal challenges. | yes | yes |
 | ↓ → ↑ ↓ → ↑ ↑ | Move Time Forward | Moves the time of day forward. | Find 10 collectible watches. | yes | yes |
 | ↓ → ↑ ↓ → ↑ ← | Pause Time of Day | Freezes the time of day. | Find 20 collectible watches. | yes | yes |
 | ↓ → ↑ ↓ → ↑ → (disputed) | Cycle Weather | Cycles through the weather types. | After the story ends. | yes | yes |
@@ -59,16 +59,16 @@ Checked on patch: 930.087.001. Date checked: 2026-12-14.
 | ↓ ↓ ↑ → → ↑ ← ← ↑ → | Powdered Sugar | A white world with sparkles. | Scan all space debris with WAiNK. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← ↑ ↓ | Pinhole | A pinhole camera filter. | Clear 25 gang operations with your partner. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← ↑ ← | Neon Jungle | Neon highlights across the world. | Discover all 16 Girlypop vehicles. | yes | yes |
-| ↓ ↓ ↑ → → ↑ ← ← → ↑ | Yesteryear | An old black and white CRT look. | Discover the Ridgeway. | yes | yes |
+| ↓ ↓ ↑ → → ↑ ← ← → ↑ | Yesteryear | An old black-and-white CRT look. | Discover the Ridgeway. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← → → | Cataclysm | Murky smoke across the world. | Discover Martha's Vamos in the Progress menu. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← → ↓ | Videotape | An old videotape look. | Complete 50 activities with your partner. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← → ← | Dark Mirror | A black world turned upside down. | Make $500,000 selling vehicles. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← ↓ ↑ | Migraine | A blurred and distorted screen. | Survive 6 minutes at a 6-star wanted level. | yes | yes |
-| ↓ ↓ ↑ → → ↑ ← ← ↓ → | Dollhouse | Vivid colours and a narrow frame. | Spend 8 hours with your partner. | yes | yes |
+| ↓ ↓ ↑ → → ↑ ← ← ↓ → | Dollhouse | Vivid colors and a narrow frame. | Spend 8 hours with your partner. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← ↓ ↓ | Bubblegum | A purple and yellow world with sparkles. | Find all 24 Vice City Flamingos cards. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← ↓ ← | Fast Forward | Motion blur and fast clouds. | Complete 50 meditations. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← ← ↑ | Fisheye | A fisheye lens effect. | Catch 100 fish. | yes | yes |
-| ↓ ↓ ↑ → → ↑ ← ← ← → | Faded Glory | An old colour CRT look. | Rob 50 stores with your partner. | yes | yes |
+| ↓ ↓ ↑ → → ↑ ← ← ← → | Faded Glory | An old color CRT look. | Rob 50 stores with your partner. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← ← ↓ | Pixel Art | A pixelated screen. | Make $250,000 selling collectibles. | yes | yes |
 | ↓ ↓ ↑ → → ↑ ← ← ← ← | Hellscape | A red and orange world in heat haze. | Steal 100 police vehicles. | yes | yes |
 

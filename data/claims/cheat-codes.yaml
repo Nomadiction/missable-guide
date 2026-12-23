@@ -274,7 +274,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-14
+    checked_at: 2026-12-22
     sources:
       - source: vgc-cheats
         note: "Четыре за сюжет, остальным испытания"
@@ -285,12 +285,14 @@ claims:
     variants:
       - statement:
           ru: "У каждого из этих четырёх кодов тоже своё испытание. $250 000 дают за $250 000, вырученные за краденое, Unlimited Focus за 100 убийств в голову. Attack Force дают за 100 врагов, убитых или вырубленных в рукопашной, Cycle Weather за полностью открытую карту."
-          en: "Each of these four codes has its own challenge too. You get $250,000 for making $250,000 from fenced goods and Unlimited Focus for 100 headshot kills. Attack Force takes 100 enemies killed or knocked out in melee, Cycle Weather takes revealing the whole map."
+          en: "The four story codes each have their own challenge too. You get $250,000 for making $250,000 from fenced goods and Unlimited Focus for 100 headshot kills. Attack Force takes 100 enemies killed or knocked out in melee, and Cycle Weather takes revealing the whole map."
         sources:
           - source: insidergaming-cheats-list
             note: "Условие каждого из четырёх кодов в таблице"
           - source: gtaboom-cheats
             note: "Те же четыре условия"
+          - source: rarethief-end-money
+            note: "Код на $250000 пришёл за проданное на $250000"
 
   - id: cheats-tab-lists-locked
     statement:
@@ -369,7 +371,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-22
     sources:
       - source: beebom-cheats
         note: "Только поднимают"
@@ -377,11 +379,13 @@ claims:
         note: "Только Raise Heat и Raise Wanted"
       - source: gtaboom-cheats
         note: "Снижения нет"
+      - source: pushsquare-wanted
+        note: "Кода на снижение нет"
 
   - id: cheats-vehicle-by-category
     statement:
       ru: "Большинство кодов на машины открывается за испытания одной категории. За часть испытаний (например, пять) дают одну машину, за все испытания категории другую."
-      en: "Most vehicle codes unlock through one challenge category. Some of its challenges (five, say) get you one vehicle, all of them get you another."
+      en: "Most vehicle codes unlock through one challenge category. Some of its challenges (five, say) get you one vehicle, and all of them get you another."
     status: verified
     confidence: medium
     spoiler: 1

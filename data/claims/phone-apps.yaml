@@ -21,6 +21,7 @@ sections:
       - whatup-backstory
       - snapmatic-no-posting
       - snapmatic-interactions
+      - snapmatic-follow-comment
       - snapmatic-stash-posts
   - id: camera
     title:
@@ -56,7 +57,6 @@ sections:
       en: "Fitness and stats"
     claims:
       - fitness-app-sections
-      - stats-four-levels
       - focus-no-window
       - workout-white-line
       - fitness-couple
@@ -152,7 +152,7 @@ claims:
   - id: whatup-backstory
     statement:
       ru: "Загляните в старые переписки WhatUp: в них спрятана предыстория. Там Люсия и её инспектор, Джейсон и Брайан до начала игры."
-      en: "Look through the old WhatUp threads: they hide some backstory. You'll find Lucia and her parole officer there, and Jason and Brian before the game starts."
+      en: "Look through the old WhatUp threads: they hide some backstory. You'll find Lucia's chat with her parole officer there, and Jason's chat with Brian from before the game starts."
     status: verified
     confidence: medium
     spoiler: 1
@@ -167,32 +167,34 @@ claims:
 
   - id: snapmatic-no-posting
     statement:
-      ru: "Snapmatic можно только читать: Джейсон и Люсия свои фото туда не выкладывают."
-      en: "Snapmatic is read-only: Jason and Lucia cannot post their own photos."
+      ru: "Джейсон и Люсия не могут выкладывать свои фото в Snapmatic."
+      en: "Jason and Lucia cannot post their own photos on Snapmatic."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: beebom-phone-apps
         note: "Загружать нельзя"
       - source: gamesgg-phone-apps
-        note: "То же"
+        note: "Загружать нельзя"
       - source: gfinity-phone
-        note: "То же"
+        note: "Загружать нельзя"
+      - source: keengamer-snapmatic
+        note: "Публиковать нельзя"
 
   - id: snapmatic-interactions
     statement:
-      ru: "В Snapmatic можно листать ленту, открывать профили, читать комментарии и ставить лайки. Пост с лайком сохраняется. Можно ли подписываться и писать свои комментарии, не подтверждено."
-      en: "In Snapmatic you can scroll the feed, open profiles, read comments and like posts. Liking a post saves it. Following accounts and writing comments are not confirmed."
+      ru: "В Snapmatic можно листать ленту, открывать профили, читать комментарии и ставить лайки. Пост с лайком сохраняется."
+      en: "In Snapmatic you can scroll the feed, open profiles, read comments and like posts. Liking a post saves it."
     status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: gfinity-phone
         note: "Лайки, лайк может начать цепочку"
@@ -202,11 +204,40 @@ claims:
         note: "Комментарии только читать"
       - source: beebom-phone-apps
         note: "Лайки"
+      - source: keengamer-snapmatic
+        note: "Лайки, чтение комментариев"
+
+  - id: snapmatic-follow-comment
+    statement:
+      ru: "В Snapmatic можно подписываться на профили, а комментарии только читать."
+      en: "In Snapmatic you can follow accounts but only read comments."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-snapmatic
+        note: "Подписки есть, комментарии только читать"
+    variants:
+      - statement:
+          ru: "В Snapmatic можно и подписываться на профили, и писать комментарии."
+          en: "In Snapmatic you can both follow accounts and write comments."
+        sources:
+          - source: beebom-phone-apps
+            note: "Можно и подписываться, и комментировать"
+      - statement:
+          ru: "В Snapmatic подписаться на профиль нельзя, комментарии можно только читать."
+          en: "In Snapmatic you can't follow accounts and can only read comments."
+        sources:
+          - source: gamesgg-snapmatic
+            note: "Комментарии только читать, подписок нет"
 
   - id: snapmatic-stash-posts
     statement:
       ru: "Посты с оружием, деньгами или наркотиками во вкладке Explore в Snapmatic выдают тайники. Set Destination поставит метку, место можно ограбить, а добычу продать скупщику. Новые цели появляются раз в несколько миссий, обычно их охраняют."
-      en: "Snapmatic posts in Explore that show guns, cash or drugs give away stashes. Set Destination marks the place, you can rob it and sell the loot to a fence. New targets appear every few missions and are usually guarded."
+      en: "Snapmatic posts in Explore that show guns, cash or drugs give away stashes. Set Destination marks the place, and you can rob it and sell the loot to a fence. New targets appear every few missions and are usually guarded."
     status: verified
     confidence: low
     spoiler: 1
@@ -275,26 +306,21 @@ claims:
 
   - id: photo-studio-save
     statement:
-      ru: "Чтобы сохранить снимок в Photo Studio, удерживайте крест. Снимок попадёт в медиагалерею PS5, а не в галерею телефона."
-      en: "To save a shot in Photo Studio, hold Cross. It goes to the PS5 Media Gallery, not the phone gallery."
-    status: disputed
-    confidence: medium
+      ru: "Чтобы сохранить снимок в Photo Studio, нажмите крест (Save Photo), а если не сработало, удерживайте его. Снимок попадёт в медиагалерею PS5, а не в галерею телефона."
+      en: "To save a shot in Photo Studio, press Cross (Save Photo); if a tap doesn't work, hold it. The shot goes to the PS5 Media Gallery, not the phone gallery."
+    status: verified
+    confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: insidergaming-photo-studio
         note: "Медиагалерея PS5"
       - source: gamesgg-photo-studio
         note: "Не в галерее телефона"
-    variants:
-      - statement:
-          ru: "Снимки Photo Studio видны в галерее телефона, а в медиагалерею PS5 идут только системные скриншоты."
-          en: "Photo Studio shots show in the phone gallery; only system screenshots go to the PS5 Media Gallery."
-        sources:
-          - source: sportskeeda-photo-mode
-            note: "Галерея телефона"
+      - source: gamingst-photo-studio
+        note: "Медиагалерея PS5"
 
   - id: no-map-teleport
     statement:
@@ -566,21 +592,6 @@ claims:
       - source: gtabase-phone
         note: "То же"
 
-  - id: stats-four-levels
-    statement:
-      ru: "У силы, кардио и Focus по четыре уровня. Сила прибавляет здоровье, кардио выносливость, а Focus удлиняет замедление в бою."
-      en: "Strength, Cardio and Focus have four levels each. Strength raises your health, Cardio your stamina, and Focus makes slow motion in combat last longer."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: beebom-stats
-        note: "Четыре уровня"
-      - source: redbull-daily-routine
-        note: "То же"
 
   - id: focus-no-window
     statement:

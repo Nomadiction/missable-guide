@@ -71,8 +71,7 @@
   landmark_hint:
     ru: Camp Moonflower на берегу Emerald River, у цветного фургона, северо-западнее
       Swamp.
-    en: Camp Moonflower on the Emerald River bank, by a colourful van, north-west
-      of Swamp.
+    en: "Camp Moonflower on the Emerald River bank, by a colorful van, northwest of the Swamp meditation spot."
   coord_source: gtadb-anchor
   anchor: L6601
   x: -4115.0
@@ -126,8 +125,7 @@
   region: mount-kalaga
   landmark_hint:
     ru: Обрыв у вышки над шахтой, чуть северо-восточнее Rusty Willis Jr. Hunting Supplies.
-    en: Cliff edge by a tower over a mine, a little north-east of Rusty Willis Jr.
-      Hunting Supplies.
+    en: "Cliff edge by a tower over a mine, a little northeast of Rusty Willis Jr. Hunting Supplies."
   coord_source: gtadb-anchor
   anchor: L3818
   x: -3162.1
@@ -146,7 +144,7 @@
   region: mount-kalaga
   landmark_hint:
     ru: Каменная площадка в реке у водопада, северо-восточный край Kalaga Reservoir.
-    en: Rocky platform in the river by the waterfall, north-east end of Kalaga Reservoir.
+    en: Rocky platform in the river by the waterfall, northeast end of Kalaga Reservoir.
   coord_source: gtadb-anchor
   anchor: L5222
   x: -2300.2
@@ -198,7 +196,7 @@
   region: leonida-keys
   landmark_hint:
     ru: У южной оконечности Key Lento, юго-восточнее; один гайд пишет восточнее. Лодка и акваланг.
-    en: Off the southern tip of Key Lento, to the south-east; one guide says east. Boat and scuba gear.
+    en: Off the southern tip of Key Lento, to the southeast; one guide says east. You need a boat and scuba gear.
 
 - id: kenton-site-etica-laxa
   title:
@@ -228,7 +226,7 @@
   region: leonida-keys
   landmark_hint:
     ru: У юго-восточного берега Key Lento, среди зелёных островков, сразу восточнее островка-крючка.
-    en: Off Key Lento's south-east coast among green islets, just east of the hook-shaped islet.
+    en: Off Key Lento's southeast coast among green islets, just east of the hook-shaped islet.
 
 - id: kenton-site-lujuriosa
   title:
@@ -243,7 +241,7 @@
   region: leonida-keys
   landmark_hint:
     ru: Те же островки у юго-востока Key Lento, юго-западнее островка-крючка.
-    en: The same islets off south-east Key Lento, south-west of the hook-shaped islet.
+    en: The same islets off southeast Key Lento, southwest of the hook-shaped islet.
 
 - id: kenton-site-santa-sierra
   title:
@@ -319,7 +317,7 @@
   district: balsero
   landmark_hint:
     ru: Южная сторона съезда с US-35 на US-10, северо-западнее Randy's Leonida Auto World.
-    en: South side of the US-35 ramp onto US-10, north-west of Randy's Leonida Auto World.
+    en: South side of the US-35 ramp onto US-10, northwest of Randy's Leonida Auto World.
 
 - id: peewees-billboard-leonard
   title:
@@ -334,7 +332,7 @@
   region: waning-sands
   landmark_hint:
     ru: Восточная обочина SR-27 у восточного берега Lake Leonida, у северо-западного угла Mount Hailes Club.
-    en: East side of SR-27 by Lake Leonida's east shore, at the north-west corner of Mount Hailes Club.
+    en: East side of SR-27 by Lake Leonida's east shore, at the northwest corner of Mount Hailes Club.
 
 - id: peewees-billboard-lummox
   title:

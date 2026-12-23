@@ -4,12 +4,12 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 1.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-14.
+Checked on patch: 930.087.001. Date checked: 2026-12-22.
 
 ## Tips
 
 1. Save to a separate slot before you enter a code, and keep cheat sessions apart from your main playthrough: everything you do after a code is lost when you quit.
-2. Code conditions count before the ending too. Work out, win range medals and make discoveries during the story to have those conditions met by the ending.
+2. Progress toward unlocking cheat codes counts before the ending too. Work out, win range medals and make discoveries during the story, so those conditions are met by the ending.
 
 ## Facts
 
@@ -27,8 +27,8 @@ Checked on patch: 930.087.001. Date checked: 2026-12-14.
 - To open the Cheats tab, go to the pause menu, press L1 or R1 to reach Progress, then right to Cheats. Sources: [Beebom, GTA 6 Cheat Codes](https://beebom.com/gta-6-cheat-codes/), [GTA BOOM, GTA 6 Cheats](https://gtaboom.com/gta-6-cheats-9nd6). Confidence: medium.
 - The $250,000 code is not a toggle: every time you enter it, you get another $250,000. Sources: [Beebom, GTA 6 Cheat Codes](https://beebom.com/gta-6-cheat-codes/), [GTA BOOM, GTA 6 Cheats](https://gtaboom.com/gta-6-cheats-9nd6). Confidence: medium.
 - There is no invincibility code. The closest are Body Armor and No Fall Damage. Sources: [Beebom, GTA 6 Cheat Codes](https://beebom.com/gta-6-cheat-codes/), [Insider Gaming, All GTA 6 Cheats](https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/), [GTA BOOM, GTA 6 Cheats](https://gtaboom.com/gta-6-cheats-9nd6). Confidence: medium.
-- You can't clear a wanted level with a code: the wanted and Heat codes only raise it. Sources: [Beebom, GTA 6 Cheat Codes](https://beebom.com/gta-6-cheat-codes/), [Insider Gaming, All GTA 6 Cheats](https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/), [GTA BOOM, GTA 6 Cheats](https://gtaboom.com/gta-6-cheats-9nd6). Confidence: medium.
-- Most vehicle codes unlock through one challenge category. Some of its challenges (five, say) get you one vehicle, all of them get you another. Sources: [Game Rant, All GTA 6 Cheat Codes](https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/), [Red Bull, GTA 6 Cheat Codes](https://www.redbull.com/us-en/gta-6-cheat-codes), [Insider Gaming, All GTA 6 Cheats](https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/). Confidence: medium.
+- You can't clear a wanted level with a code: the wanted and Heat codes only raise it. Sources: [Beebom, GTA 6 Cheat Codes](https://beebom.com/gta-6-cheat-codes/), [Insider Gaming, All GTA 6 Cheats](https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/), [GTA BOOM, GTA 6 Cheats](https://gtaboom.com/gta-6-cheats-9nd6), [Push Square, Wanted Level and Heat Explained](https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained). Confidence: medium.
+- Most vehicle codes unlock through one challenge category. Some of its challenges (five, say) get you one vehicle, and all of them get you another. Sources: [Game Rant, All GTA 6 Cheat Codes](https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/), [Red Bull, GTA 6 Cheat Codes](https://www.redbull.com/us-en/gta-6-cheat-codes), [Insider Gaming, All GTA 6 Cheats](https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/). Confidence: medium.
 - Some vehicle codes unlock once you have found that vehicle and it's marked in the Progress menu. Sources: [Game Rant, All GTA 6 Cheat Codes](https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/), [Insider Gaming, All GTA 6 Cheats](https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/), [Beebom, GTA 6 Cheat Codes](https://beebom.com/gta-6-cheat-codes/). Confidence: medium.
 
 ## Disputed
@@ -39,4 +39,4 @@ Sources disagree, so every variant is shown.
 - Variant 2: The Rhino tank code ends with three presses up, the same as the Lapwing Mallard code. Sources: [Game Rant, All GTA 6 Cheat Codes](https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/), [PowerPyx, GTA 6 All Cheats](https://www.powerpyx.com/gta-6-all-cheats/).
 
 - Variant 1: Four codes unlock just for finishing the story: $250,000, Unlimited Focus, Attack Force and Cycle Weather. The rest also need their own condition met. Sources: [VGC, GTA 6 Cheats and How to Unlock Them](https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/), [Game Rant, All GTA 6 Cheat Codes](https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/), [The Loadout, GTA 6 Cheats: All 61 Codes and How to Unlock Them](https://theloadout.com/gta-6-cheats-all-61-codes-and-how-to-unlock-them).
-- Variant 2: Each of these four codes has its own challenge too. You get $250,000 for making $250,000 from fenced goods and Unlimited Focus for 100 headshot kills. Attack Force takes 100 enemies killed or knocked out in melee, Cycle Weather takes revealing the whole map. Sources: [Insider Gaming, All GTA 6 Cheats](https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/), [GTA BOOM, GTA 6 Cheats](https://gtaboom.com/gta-6-cheats-9nd6).
+- Variant 2: The four story codes each have their own challenge too. You get $250,000 for making $250,000 from fenced goods and Unlimited Focus for 100 headshot kills. Attack Force takes 100 enemies killed or knocked out in melee, and Cycle Weather takes revealing the whole map. Sources: [Insider Gaming, All GTA 6 Cheats](https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/), [GTA BOOM, GTA 6 Cheats](https://gtaboom.com/gta-6-cheats-9nd6), [Rare Thief, Do You Lose Your Money at the End of GTA VI?](https://rarethief.com/do-you-lose-your-money-at-the-end-of-gta-vi/).

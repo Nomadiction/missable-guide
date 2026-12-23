@@ -225,7 +225,7 @@ claims:
   - id: controls-default-vehicle
     statement:
       ru: "Машины, мотоциклы и лодки в схеме Default: R2 даёт газ, L2 тормозит и включает задний ход, крест отвечает за ручник, R1 стреляет, L3 включает сигнал и нитро. Треугольником вы выходите, квадратом бьёте дверью, удержанием круга пригибаетесь. Крестовина влево и вправо включает поворотники, удержание влево открывает меню машины."
-      en: "Cars, motorbikes and boats in the Default scheme: R2 accelerates, L2 brakes and reverses, Cross is the handbrake, R1 shoots, L3 is horn and nitrous. Triangle exits, Square hits with the door, hold Circle to duck. D-pad left and right are the turn signals, hold left for the vehicle menu."
+      en: "Cars, motorcycles and boats in the Default scheme: R2 accelerates, L2 brakes and reverses, Cross is the handbrake, R1 shoots, L3 is the horn and nitrous. Triangle exits, Square hits with the door, hold Circle to duck. D-pad left and right are the turn signals, hold left for the vehicle menu."
     status: verified
     confidence: medium
     spoiler: 0
@@ -249,7 +249,7 @@ claims:
   - id: control-default-headlights
     statement:
       ru: "Фары переключаются нажатием круга. Если круг удерживать, герой спрячется в машине."
-      en: "Press Circle to toggle the headlights. Hold it and you hide in the car."
+      en: "Press Circle to toggle the headlights. Hold it to duck down in the car."
     status: verified
     confidence: low
     spoiler: 0
@@ -484,28 +484,32 @@ claims:
 
   - id: controls-classic-other-screens
     statement:
-      ru: "Схема Classic меняет четыре действия пешком: бег, прыжок, ближний бой и приседание. Что меняется на других экранах, после релиза никто не подтвердил."
-      en: "The Classic scheme changes four on-foot actions: run, jump, melee and crouch. Changes on other screens haven't been confirmed since release."
+      ru: "Схема Classic меняет не только управление пешком. Пешком: бег на крест, прыжок на квадрат, приседание на L3, удар на круг. В машине: фары на квадрат, удар на круг. На велосипеде и в воде кнопки тоже другие."
+      en: "The Classic scheme changes more than on-foot controls. On foot: run on Cross, jump on Square, crouch on L3, melee on Circle. In a car: headlights on Square, melee on Circle. Bicycle and swimming buttons change too."
     status: disputed
     confidence: low
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
-      - source: gamesgg-controls
-        note: "Только четыре действия"
-      - source: gfinity-classic-controls
-        note: "Бег, прыжок, ближний бой, приседание"
-      - source: engadget-old-gta-settings
-        note: "Только пешком"
+      - source: beebom-controls
+        note: "Другие экраны тоже"
+      - source: outsidergaming-controls
+        note: "Таблица обеих схем по экранам"
+      - source: stealthygaming-controls
+        note: "Фары и ближний бой в машине"
     variants:
       - statement:
-          ru: "Схема Classic меняет и другие экраны: ближний бой, велосипед, плавание и фары."
-          en: "The Classic scheme also changes other screens: melee, bicycle, swimming and car headlights."
+          ru: "Схема Classic меняет только четыре действия пешком: бег, прыжок, ближний бой и приседание."
+          en: "The Classic scheme changes only four on-foot actions: run, jump, melee and crouch."
         sources:
-          - source: beebom-controls
-            note: "Другие экраны тоже"
+          - source: gamesgg-controls
+            note: "Только четыре действия"
+          - source: gfinity-classic-controls
+            note: "Бег, прыжок, ближний бой, приседание"
+          - source: engadget-old-gta-settings
+            note: "Только пешком"
 
   - id: controls-left-handed
     statement:

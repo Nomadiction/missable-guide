@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
 
 ## Советы
 
@@ -40,7 +40,7 @@
 - Джейсон и Люсия могут передавать оружие друг другу. Источники: [Rockstar Support, Title Update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s), [GamesRadar+, How to change between Jason and Lucia](https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/), [TheGamer, How To Unlock Character Switching In GTA 6](https://www.thegamer.com/gta-6-character-swapping-jason-lucia-switch-how-to-unlock-story-progression/). Уверенность: средняя.
 - Купленное оружие открывается обоим героям, но набор и обвесы у каждого свои. Источники: [GamesRadar+, How weapon ownership works in GTA 6](https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/), [Gfinity, How Do Shared Money, Bank Accounts & Inventories Work](https://www.gfinityesports.com/article/gta-6-how-do-shared-money-bank-accounts-inventories-work), [GTABase, Weapons Loadout Guide](https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide). Уверенность: низкая.
 - Наличные у каждого героя свои, до $20 000. При смерти или аресте они пропадают. Источники: [Gfinity, How Do Shared Money, Bank Accounts & Inventories Work](https://www.gfinityesports.com/article/gta-6-how-do-shared-money-bank-accounts-inventories-work), [meowdb, BuckMe](https://meowdb.com/gta6/buckme), [games.gg, GTA 6 Money System Explained](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-system-explained/). Уверенность: средняя.
-- Сила, кардио, Focus и Criminal Profile у каждого героя свои. Источники: [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [Game Rant, How to Unlock Lucia in GTA 6](https://gamerant.com/gta-6-play-as-lucia-switch-characters/), [GTABase, How to Play as Lucia in GTA 6](https://www.gtabase.com/gta-6/articles/how-to-play-as-lucia-in-gta-6). Уверенность: средняя.
+- Сила, кардио, Focus и Criminal Profile у каждого героя свои. Источники: [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [Game Rant, How to Unlock Lucia in GTA 6](https://gamerant.com/gta-6-play-as-lucia-switch-characters/), [GTABase, How to Play as Lucia in GTA 6](https://www.gtabase.com/gta-6/articles/how-to-play-as-lucia-in-gta-6), [Red Bull, Criminal Profile Levels Explained](https://www.redbull.com/int-en/gta-6-criminal-profile-levels-explained), [SVG, Criminal Profiles Explained](https://www.svg.com/2323470/gta-6-criminal-profiles-explained/). Уверенность: средняя.
 - Focus у обоих героев работает одинаково, а рукопашная разная: Люсия дерётся как кикбоксер, Джейсон как уличный боец. Источники: [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [Game Rant, How to Unlock Lucia in GTA 6](https://gamerant.com/gta-6-play-as-lucia-switch-characters/). Уверенность: средняя.
 
 ## Спорное

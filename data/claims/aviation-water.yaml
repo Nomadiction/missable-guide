@@ -10,14 +10,14 @@ order: 40
 claims:
   - id: flying-opens-after-gone-fishing
     statement:
-      ru: "Свободно летать можно уже в главе 1, сразу после миссии Gone Fishing. С этого же момента открыта и военная база с её самолётами."
-      en: "You can fly freely as early as Chapter 1, right after the Gone Fishing mission. The military base and its jets are open from then on too."
+      ru: "Свободно летать можно уже в главе 1, сразу после миссии Gone Fishing: угоните самолёт и взлетайте. С этого же момента открыта и военная база с её самолётами."
+      en: "You can fly freely as early as Chapter 1, right after the Gone Fishing mission: steal a plane and take off. The military base and its jets are open from then on too."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: beebom-jets
         note: "База после Gone Fishing"
@@ -25,26 +25,9 @@ claims:
         note: "Полёты после Gone Fishing"
       - source: keengamer-fighter-jet
         note: "После первой миссии главы 1"
-
-  - id: flying-no-licence
-    statement:
-      ru: "Уже в главе 1 можно угнать самолёт и сразу на нём взлететь."
-      en: "As early as Chapter 1 you can steal a plane and take off right away."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
-    sources:
-      - source: keengamer-fighter-jet
-        note: "Угнанный истребитель можно поднять сразу, даже в главе 1, без особых миссий"
       - source: beebom-plane-early
-        note: "Bottcher Duster можно взять в главе 1 и сразу взлететь"
-      - source: spawningpoint-aircraft
-        note: "Лицензии и школы нет"
-      - source: ofzen-plane-early
-        note: "Лицензия не нужна"
+        note: "Bottcher Duster в главе 1, взлёт сразу"
+
 
   - id: mile-zero-jet-from-ch1
     statement:
@@ -69,7 +52,7 @@ claims:
   - id: mile-zero-jet-wanted
     statement:
       ru: "За угон истребителя на Mile Zero сразу дают 5 звёзд. Если продолжать бой, станет 6."
-      en: "Stealing a fighter jet at Mile Zero gives you 5 stars at once. Keep fighting and it goes up to 6."
+      en: "Stealing a fighter jet at Mile Zero gives you 5 stars at once. Keep fighting and your wanted level goes up to 6."
     status: disputed
     confidence: low
     spoiler: 1
@@ -144,7 +127,7 @@ claims:
   - id: parachute-price
     statement:
       ru: "Парашют в Ammu-Nation стоит около $250-300."
-      en: "A parachute costs about $250-300 at Ammu-Nation."
+      en: "A parachute costs about $250 to $300 at Ammu-Nation."
     status: verified
     confidence: low
     spoiler: 1
@@ -231,8 +214,8 @@ claims:
 
   - id: scuba-oxygen-bug-fixed
     statement:
-      ru: "Патч от 2026-11-30 исправил ошибку с аквалангом: кислород кончался, хотя акваланг был на герое."
-      en: "The 2026-11-30 patch fixed a scuba bug: oxygen ran out even though you were wearing the gear."
+      ru: "Патч от 30 ноября исправил ошибку с аквалангом: кислород кончался, хотя акваланг был на герое."
+      en: "The November 30 patch fixed a scuba bug: oxygen ran out even though you were wearing the gear."
     status: verified
     confidence: high
     spoiler: 1
@@ -245,37 +228,24 @@ claims:
 
   - id: scuba-gear-vice-city-dock
     statement:
-      ru: "С главы 3 акваланг можно бесплатно взять на причале в Vice City."
-      en: "From Chapter 3 you can pick up scuba gear for free at a Vice City dock."
+      ru: "После миссии Island Dreams акваланг можно взять у лавки Кентона в Key Lento, а с главы 3 ещё и бесплатно на причале в Vice City."
+      en: "After the Island Dreams mission you can get scuba gear at Kenton's shop in Key Lento, and from Chapter 3 also for free at a Vice City dock."
     status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: insidergaming-scuba
         note: "Причал у моста на Rialto"
       - source: dtgre-scuba
         note: "Марина у квартиры главы 3"
-
-  - id: scuba-gear-jason-boat
-    statement:
-      ru: "После Island Dreams снаряжение для дайвинга можно взять на лодке Кентона."
-      en: "After Island Dreams you can pick up scuba gear on Kenton's boat."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
-    sources:
-      - source: insidergaming-scuba
-        note: "Лодка Кентона в Key Lento, дальше в тексте сам себе противоречит"
       - source: playerone-underwater
-        note: "Снаряжение берут в Island Dreams или на лодке Кентона Huntress"
+        note: "В Island Dreams или на лодке Кентона"
       - source: gameriv-scuba
-        note: "После главы 1 снаряжение на лодке Кентона у Island Dreams Boat Charters; лодка Джейсона пропадает"
+        note: "После главы 1 у лавки Кентона"
+
 
   - id: dodo-water-landing
     statement:
@@ -349,8 +319,8 @@ claims:
 
   - id: patch-water-air-fixes
     statement:
-      ru: "Патч от 2026-11-30 исправил ошибки на воде и в воздухе: герой падал с лодки во время рыбалки, NPC проваливались сквозь лодки, а самолёты неправильно вели себя после крушения."
-      en: "The 2026-11-30 patch fixed bugs on the water and in the air: you could fall off the boat while fishing, NPCs fell through boats, and planes misbehaved after a crash."
+      ru: "Патч от 30 ноября исправил ошибки на воде и в воздухе: герой падал с лодки во время рыбалки, NPC проваливались сквозь лодки, а самолёты неправильно вели себя после крушения."
+      en: "The November 30 patch fixed bugs on the water and in the air: you could fall off the boat while fishing, NPCs fell through boats, and planes misbehaved after a crash."
     status: verified
     confidence: high
     spoiler: 1
@@ -387,7 +357,7 @@ claims:
   - id: heli-vice-city-rooftops
     statement:
       ru: "В Vice City есть вертолётные площадки на крышах небоскрёбов: Maven Residences, Crimson Palms и отеля в Ocean Beach. По стене туда не лезьте, поднимайтесь изнутри здания."
-      en: "Some Vice City towers have rooftop helipads: Maven Residences, Crimson Palms and an Ocean Beach hotel. Don't climb the wall, go up from inside the building."
+      en: "Some Vice City towers have rooftop helipads: Maven Residences, Crimson Palms and an Ocean Beach hotel. Don't try to climb the outside walls: go up from inside the building."
     status: verified
     confidence: medium
     spoiler: 1
@@ -447,3 +417,67 @@ claims:
         note: "Охраняемый въезд, забор сбоку"
       - source: vice-helicopters
         note: "К востоку от Hamlet, охрана у въезда"
+
+  - id: duster-near-key-lento
+    statement:
+      ru: "На маленькой полосе недалеко от дома Джейсона в Key Lento стоит биплан Bottcher Duster. Его можно взять уже после миссии Gone Fishing. Если самолёта нет, загляните позже."
+      en: "A Bottcher Duster biplane stands on a small airstrip near Jason's house in Key Lento. You can take it after the mission Gone Fishing. If it isn't there, come back later."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: beebom-plane-early
+        note: "Duster у Boundary Road, 1,4 км от дома"
+      - source: gamesfuze-early-plane
+        note: "Появляется не всегда"
+
+  - id: plane-fuel-runs-out
+    statement:
+      ru: "Самолёты тратят топливо, и с пустым баком самолёт падает. Когда шкала пожелтеет, садитесь на ближайшую полосу и берите другой."
+      en: "Planes burn fuel, and with an empty tank the plane crashes. When the gauge turns yellow, land at the nearest airstrip and take another one."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: beebom-unfog
+        note: "Топливо, садиться при жёлтой шкале"
+      - source: gamesfuze-early-plane
+        note: "То же"
+
+  - id: base-jumps-where
+    statement:
+      ru: "Из 25 бейсджампов 22 находятся в Vice-Dale County, почти все в самом Vice City. Ещё один в Kelly County и два в Lummox County."
+      en: "Of the 25 BASE jumps, 22 are in Vice-Dale County, nearly all in Vice City itself. Kelly County has one and Lummox County has two."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: powerpyx-base-jumps
+        note: "22, 1 и 2"
+      - source: allthings-base-jumps
+        note: "21 в городе, остальные вне его"
+
+  - id: base-jump-par-not-needed
+    statement:
+      ru: "В бейсджампе нужно пролететь на парашюте через ряд контрольных точек. Укладываться в норматив времени для зачёта не обязательно."
+      en: "In a BASE jump you fly through a line of checkpoints with a parachute. You don't have to beat the par time for the jump to count."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: powerpyx-base-jumps
+        note: "Засчитают с любым временем"
+      - source: allthings-base-jumps
+        note: "Норматив считают отдельно"

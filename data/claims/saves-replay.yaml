@@ -97,7 +97,7 @@ claims:
   - id: save-autosave-patch-fix
     statement:
       ru: "Обновление 01.002.002 от 23 ноября 2026 года исправило автосохранение, которое срабатывало неправильно. По заметкам к 930.087.001 от 8 декабря 2026 года, его работу улучшили ещё раз."
-      en: "Update 01.002.002 of 23 November 2026 fixed the autosave not working correctly. According to the 930.087.001 notes of 8 December 2026, it was improved again."
+      en: "Update 01.002.002 of November 23, 2026, fixed the autosave not working correctly. According to the 930.087.001 notes of December 8, 2026, it was improved again."
     status: verified
     confidence: high
     spoiler: 0
@@ -153,7 +153,7 @@ claims:
   - id: save-blocked-situations
     statement:
       ru: "Пункт Save Game серый во время миссии, в бою, пока вас ищет полиция и пока вы падаете, например с моста."
-      en: "Save Game is greyed out during a mission, in combat, while the police are after you and while you're falling, for example off a bridge."
+      en: "Save Game is grayed out during a mission, in combat, while the police are after you and while you're falling, for example off a bridge."
     status: verified
     confidence: medium
     spoiler: 0
@@ -173,7 +173,7 @@ claims:
   - id: save-prologue-locked
     statement:
       ru: "В прологе сохраниться вручную нельзя, работает только автосохранение. Ручное откроется, когда Джейсон после первой работы на Брайана придёт в свой дом у пристани."
-      en: "You can't save manually in the prologue, only the autosave works. Manual saving unlocks when Jason reaches his marina house after the first job for Brian."
+      en: "You can't save manually in the prologue: only the autosave works. Manual saving unlocks when Jason reaches his marina house after the first job for Brian."
     status: verified
     confidence: medium
     spoiler: 1
@@ -192,8 +192,8 @@ claims:
     statement:
       ru: "Слотов всего 16: 15 ручных и отдельный слот автосохранения, он виден в списке Load Game."
       en: "There are 16 slots in total: 15 manual ones and a separate autosave slot, which shows in the Load Game list."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
@@ -207,13 +207,6 @@ claims:
         note: "15 ручных и автосохранение"
       - source: powerpyx-how-to-save
         note: "15 ручных, автосохранение одно"
-    variants:
-      - statement:
-          ru: "Слотов 15, и один из них занят автосохранением."
-          en: "There are 15 slots, one of them taken by the autosave."
-        sources:
-          - source: vgc-autosave
-            note: "15 слотов, один под автосохранение"
 
   - id: save-cloud-ps-plus
     statement:
@@ -234,7 +227,7 @@ claims:
   - id: save-quit-midmission
     statement:
       ru: "Если закрыть игру посреди миссии, миссия отменится. После загрузки вы окажетесь в свободной игре, и миссию придётся начать с начала."
-      en: "If you close the game mid-mission, the mission is cancelled. After loading you're in free roam and have to start it from the beginning."
+      en: "If you close the game mid-mission, the mission is canceled. After loading you're in free roam and have to start it from the beginning."
     status: verified
     confidence: medium
     spoiler: 0
@@ -366,7 +359,7 @@ claims:
   - id: save-retry-vs-restart
     statement:
       ru: "Retry Checkpoint вернёт вас к началу текущего участка с его целями и репликами, а Restart Mission к первому участку миссии."
-      en: "Retry Checkpoint takes you back to the start of the current section with its objectives and dialogue, Restart Mission to the first section of the mission."
+      en: "Retry Checkpoint takes you back to the start of the current section with its objectives and dialogue, and Restart Mission takes you to the first section of the mission."
     status: verified
     confidence: medium
     spoiler: 0
@@ -382,7 +375,7 @@ claims:
   - id: save-quit-not-everywhere
     statement:
       ru: "В Gone Fishing на панели нет Quit Mission, а в Down to Earth после провала Quit Mission появляется и на экране провала, на кнопке Circle."
-      en: "In Gone Fishing the panel has no Quit Mission, while in Down to Earth Quit Mission also appears on the fail screen, on Circle."
+      en: "In Gone Fishing, the panel has no Quit Mission, while in Down to Earth Quit Mission also appears on the fail screen, on Circle."
     status: unverified
     confidence: low
     spoiler: 1
@@ -486,7 +479,7 @@ claims:
   - id: save-simplified-minigames
     statement:
       ru: "Включите Simplified Mini Games (Settings, вкладка Gameplay), чтобы проще было угонять машины отмычкой, вскрывать сейфы, тренироваться и бросать мяч в кольцо. Тайминг и нажатие курков там менее важны, это помогает и в эпизодах миссий."
-      en: "Turn on Simplified Mini Games (Settings, Gameplay tab) to make hotwiring, safecracking, workouts and shooting hoops easier. They rely less on timing and trigger control, which also helps in mission sequences."
+      en: "Turn on Simplified Mini Games (Settings, Gameplay tab) to make picking car locks, safecracking, workouts and shooting hoops easier. They rely less on timing and trigger control, which also helps in mission sequences."
     status: verified
     confidence: medium
     spoiler: 0

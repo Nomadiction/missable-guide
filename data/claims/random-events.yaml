@@ -201,7 +201,7 @@ claims:
   - id: re-burned-man
     statement:
       ru: "В Vice City грузовик Sahara таранит машину на перекрёстке. Вытащите водителя, и он попросит вас стать лжесвидетелем. Деньги придут через BuckMe спустя несколько игровых дней."
-      en: "In Vice City a Sahara truck rams a car at an intersection. Pull the driver out, and he asks you to be a false witness. The money arrives via BuckMe a few in-game days later."
+      en: "In Vice City a Sahara truck rams a car at an intersection. Pull the driver out, and he asks you to give false testimony. The money arrives via BuckMe a few in-game days later."
     status: verified
     confidence: medium
     spoiler: 1
@@ -219,30 +219,25 @@ claims:
   - id: re-burned-man-payout
     statement:
       ru: "После аварии с грузовиком Sahara взятка приносит около $10 000-12 000, а с шантажом выходит $18 750."
-      en: "After the Sahara truck crash the bribe pays about $10,000-12,000, and with blackmail you get $18,750."
-    status: disputed
-    confidence: low
+      en: "After the Sahara truck crash the bribe pays about $10,000 to $12,000, and with blackmail you get $18,750."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: thegamer-burned-man
         note: "$10-12 тысяч, шантаж $18750"
       - source: gamerant-burned-man
         note: "$12000 и $18750"
-    variants:
-      - statement:
-          ru: "С повторной выплатой за аварию с грузовиком Sahara выходит до $37 500."
-          en: "With a second payment, the Sahara truck crash brings you up to $37,500."
-        sources:
-          - source: gtarocks-random-events
-            note: "До $37500"
+      - source: gtarocks-random-events
+        note: "До $37500, если придёт вторая такая же выплата"
 
   - id: re-sahara-courier
     statement:
       ru: "С главы 3 курьер Sahara у разбитого грузовика может попросить вас развезти три посылки. За это дают $438 через BuckMe, прибавку Focus и плюс к профилю."
-      en: "From Chapter 3 a Sahara courier by a wrecked truck may ask you to deliver three packages. You get $438 via BuckMe, a Focus boost and a plus for your profile."
+      en: "From Chapter 3 a Sahara courier by a wrecked truck may ask you to deliver three packages. You get $438 via BuckMe and a Focus boost, and your profile improves."
     status: disputed
     confidence: low
     spoiler: 1
@@ -323,14 +318,14 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
       - source: vice-profile
         note: "Люсия помогла угнать машину и получила плюс к профилю"
     variants:
       - statement:
-          ru: "Если помогать преступникам в случайных событиях, профиль сдвигается в сторону Hardened, то есть в минус."
-          en: "If you help criminals in random events, your profile moves toward Hardened, the negative side."
+          ru: "Если помогать преступникам в случайных событиях, профиль сдвинется к Hardened, второму после Professional. Для Professional это хуже, для остальных лучше."
+          en: "Helping criminals in random events moves your profile toward Hardened, the second-best one, right below Professional. That's a step down for a Professional and a step up for everyone else."
         sources:
           - source: gtawiki-criminal-profile
             note: "Помощь преступникам в их делах числится среди действий Hardened"
@@ -338,7 +333,7 @@ claims:
   - id: re-hunter-laird
     statement:
       ru: "На грунтовке в болотах можно найти охотника в костюме оленя, которого ранили по ошибке. Отвезите его в больницу: в награду дадут снайперскую винтовку Hunter's Laird 350 и прибавку Focus."
-      en: "On a dirt road in the swamps you may find a hunter in a deer costume who was shot by mistake. Drive him to hospital, and you get the Hunter's Laird 350 sniper rifle and a Focus boost."
+      en: "On a dirt road in the swamps you may find a hunter in a deer costume who was shot by mistake. Drive him to the hospital, and you get the Hunter's Laird 350 sniper rifle and a Focus boost."
     status: verified
     confidence: low
     spoiler: 1
@@ -411,20 +406,20 @@ claims:
     statement:
       ru: "Убитый олень на дороге бывает приманкой: если его сдвинуть, нападают двое из Kingfishers, а в их пикапе кокаин, деньги и дробовик."
       en: "A dead deer on the road can be bait: move it and two Kingfishers attack, and their truck holds cocaine, cash and a shotgun."
-    status: unverified
+    status: rejected
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: gtawiki-random-events-vi
-        note: "Kingfisher Ambush"
+        note: "На странице есть только засада Kingfishers с тремя грузовиками, оленя нет"
 
   - id: re-naked-gene-watch
     statement:
       ru: "В районе Ocean Beach в Vice City голый мужчина по имени Gene просит отвезти его домой, и по дороге за вами гонятся. У дома выгородите его перед женой, и он отдаст часы Haute Grandeur. Если сказать правду, часов не будет."
-      en: "Around Ocean Beach in Vice City a naked man named Gene asks for a ride home, and you're chased on the way. At the house, cover for him to his wife, and he gives you a Haute Grandeur watch. If you tell the truth, you don't get the watch."
+      en: "Around Ocean Beach in Vice City a naked man named Gene asks for a ride home, and you're chased on the way. At the house, cover for him with his wife, and he gives you a Haute Grandeur watch. If you tell the truth, you don't get the watch."
     status: verified
     confidence: medium
     spoiler: 2
@@ -441,7 +436,7 @@ claims:
   - id: re-marbelle-hotel-safe
     statement:
       ru: "В заброшенный отель Marbelle на NW 8th Street в южном Crosstown заходите сзади и с фонарём. На втором этаже за открытой дверью справа надо пережить мистическую встречу. Наверху лежит записка с кодом 955214, а в сейфе внизу часы Crowex Ambassador 'Breakfast' и наличные."
-      en: "Enter the abandoned Marbelle Hotel on NW 8th Street in southern Crosstown from the back, with a flashlight. Upstairs, behind the open door on the right, you have to survive a supernatural encounter. A note above gives the code 955214, and the safe downstairs holds a Crowex Ambassador 'Breakfast' watch and cash."
+      en: "Enter the abandoned Marbelle Hotel on NW 8th Street in southern Crosstown from the back, with a flashlight. Upstairs, behind the open door on the right, you have to survive a supernatural encounter. A note up there gives the code 955214, and the safe downstairs holds a Crowex Ambassador 'Breakfast' watch and cash."
     status: verified
     confidence: medium
     spoiler: 2
@@ -525,7 +520,7 @@ claims:
   - id: re-ghost-ship-cursed-knife
     statement:
       ru: "Ночью у маяка спорят два призрака. Дневник у камина в развалинах дома на островке северо-западнее маяка ведёт к затонувшей лодке к востоку от маяка, на дне в ней лежит Cursed Knife. Этот нож и есть награда за загадку."
-      en: "At night two ghosts argue at the lighthouse. A journal by the fireplace in a ruined house on an islet north-west of the lighthouse leads to a sunken boat east of the lighthouse, where the Cursed Knife lies on the seabed. The knife is the puzzle's reward."
+      en: "At night two ghosts argue at the lighthouse. A journal by the fireplace in a ruined house on an islet northwest of the lighthouse leads to a sunken boat east of the lighthouse, where the Cursed Knife lies on the seabed. The knife is the puzzle's reward."
     status: verified
     confidence: medium
     spoiler: 0
@@ -537,3 +532,160 @@ claims:
         note: "Призраки после 22:00, дневник на островке, лодка к востоку, награда только нож"
       - source: keengamer-ghost-ship
         note: "Два призрака, дневник у камина на островке, нож в лодке к востоку, другой награды нет"
+
+  - id: re-russo-start
+    statement:
+      ru: "Цепочка с бункерами президента Руссо начинается с Хосе Бермудеса у мемориала Friends of Freedom в Downtown. Спросите, что было на самом деле, и поезжайте в его квартиру на NW 4th Avenue в Little Cuba."
+      en: "The President Russo bunker chain starts with Jose Bermudez at the Friends of Freedom memorial in Downtown. Ask him what really happened, then go to his apartment on NW 4th Avenue in Little Cuba."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-russo-bunker
+        note: "Начало у мемориала, квартира"
+      - source: gtaboom-russo
+        note: "Мемориал, Хосе Бермудес"
+      - source: shacknews-russo
+        note: "То же"
+
+  - id: re-russo-codes
+    statement:
+      ru: "Коды для бункеров президента Руссо: 010317 от двери на Sharktooth Island, 2975 от сейфа с пистолетом Russo's 1922, 085355 от люка в лесу, где клавиатура висит на дереве."
+      en: "Codes for the President Russo bunkers: 010317 for the door on Sharktooth Island, 2975 for the safe with the Russo's 1922 pistol, 085355 for the hatch in the forest, where the keypad is on a tree."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-russo-bunker
+        note: "Все три"
+      - source: shacknews-russo
+        note: "Все три"
+      - source: keengamer-safe-codes
+        note: "010317 и 2975"
+
+  - id: re-russo-tank
+    statement:
+      ru: "Во втором бункере президента Руссо кнопка в комнате управления открывает ангар. Внутри винтовка Cold War 556 и танк Hauners Ridgway."
+      en: "In the second President Russo bunker, a button in the control room opens the hangar. Inside are the Cold War 556 rifle and the Hauners Ridgway tank."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-russo-bunker
+        note: "Кнопка, винтовка, танк"
+      - source: shacknews-russo
+        note: "Кнопка, винтовка, танк"
+
+  - id: re-capri-cops
+    statement:
+      ru: "Получите в Capri одну или две звезды и сдайтесь: вместо обычного ареста вы очнётесь в клетке. На выходе загляните в багажник полицейской машины, там ваше снаряжение и уникальный дробовик CPD Moreland 850. Сама игра о нём не скажет, а уедете без него, и он пропадёт навсегда."
+      en: "Get one or two stars in Capri and surrender: instead of the usual arrest you wake up in a cage. On the way out, open the trunk of the police car for your gear and the unique CPD Moreland 850 shotgun. The game won't tell you about it, and if you leave without it, it's gone for good."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-capri-secret
+        note: "Клетка, багажник, дробовик"
+      - source: gamerant-capri-cops
+        note: "То же"
+      - source: gtaboom-capri-cops
+        note: "То же"
+
+  - id: re-mushroom-one-hero
+    statement:
+      ru: "Прибавку к выносливости от грибов из ящика ??? у озера Tallaloko получит только тот герой, кто их съел. Ещё откроется татуировка, её делают в салоне."
+      en: "Only the character who eats the mushrooms from the ??? box by Lake Tallaloko gets the stamina boost. You also unlock a tattoo, which you get at a parlor."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: vgc-mushroom-trip
+        note: "Прибавка тому, кто съел, татуировка"
+      - source: beebom-mushroom-trip
+        note: "То же"
+
+  - id: re-alan-janet
+    statement:
+      ru: "На Sunbelt Highway в Key Lento, у Billie's Gift Shop, Алан может попросить найти его жену Джанет. Отвезите его в бар La Medusa, потом к дому на Dolphin Drive. Заплатят $300."
+      en: "On Sunbelt Highway in Key Lento, by Billie's Gift Shop, Alan may ask you to help find his wife Janet. Drive him to the La Medusa bar, then to the house on Dolphin Drive. You get $300."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: gamerant-alan
+        note: "Маршрут, $300"
+      - source: neonlights-random-encounters
+        note: "Бары Key Lento, $300"
+
+  - id: re-wendy-ronny
+    statement:
+      ru: "В Frogswater вас может остановить Венди, женщина в халате, и попросить помочь с мужем Ронни. Если помочь до конца, заплатят $10 000."
+      en: "In Frogswater, Wendy, a woman in a robe, may flag you down and ask for help with her husband Ronny. Help her to the end and you get $10,000."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: gamerant-wendy-ronny
+        note: "$10 000; зависит ли сумма от героя, страница не говорит"
+    variants:
+      - statement:
+          ru: "В прохождении GTABoom за Люсию Венди из Frogswater заплатила $3 750."
+          en: "In GTABoom's run as Lucia, Wendy from Frogswater paid $3,750."
+        sources:
+          - source: gtaboom-wendy-ronnie
+            note: "Играли за Люсию, пришло $3 750 через BuckMe; зависит ли сумма от героя, страница не говорит"
+
+  - id: re-rita-psychic
+    statement:
+      ru: "Гадалка Рита принимает у себя дома в Grayson после 21:00, и только если вы пришли в одиночку. Сеанс стоит $50, награды нет. Не перемещайтесь прямо к дому, иначе дверь может не открыться."
+      en: "The psychic Rita sees you at her house in Grayson after 9 PM, and only if you come alone. A reading costs $50 and gives no reward. Don't fast travel straight to the house, or the door may stay shut."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-rita
+        note: "После 21:00, в одиночку, $50"
+      - source: neonlights-random-encounters
+        note: "Те же часы и цена"
+
+  - id: re-evergreen-cabin
+    statement:
+      ru: "В доме Evergreen Cabin на Lake Tallaloko введите на двери наверху 7304. За ней нож Tallaloko Knife и украшения на $67 200. Сначала пройдите главу 2 и сфотографируйте письмо Маркуса Филдинга в магазине Poppers Convenience в Watson Bay. По данным KeenGamer, нужно ещё фото письма Занды Бург на подводной базе BURG."
+      en: "At Evergreen Cabin on Lake Tallaloko, enter 7304 on the upstairs door. Behind it are the Tallaloko Knife and jewelry worth $67,200. Finish Chapter 2 first and photograph Marcus Fielding's email at the Poppers Convenience store in Watson Bay. KeenGamer says you also need a photo of Zanda Burg's email at the underwater BURG base."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: beebom-secret-cabin
+        note: "7304, $67 200, письмо"
+      - source: keengamer-tallaloko-knife
+        note: "7304, письмо, плюс второе фото на базе BURG"

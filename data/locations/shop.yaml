@@ -3,7 +3,7 @@
 - id: shop-twa-ponya
   title:
     ru: "Тату-салон Twa Ponya"
-    en: "Twa Ponya tattoo parlour"
+    en: "Twa Ponya tattoo parlor"
   spoiler: 1
   chapter_min: 1
   claims:
@@ -14,12 +14,12 @@
   district: la-perle
   landmark_hint:
     ru: "La Perle; один из 11 тату-салонов."
-    en: "La Perle; one of 11 tattoo parlours."
+    en: "La Perle; one of 11 tattoo parlors."
 
 - id: shop-inkomplete
   title:
     ru: "Тату-салон Inkomplete"
-    en: "Inkomplete tattoo parlour"
+    en: "Inkomplete tattoo parlor"
   spoiler: 1
   chapter_min: 1
   claims:
@@ -30,12 +30,12 @@
   district: rockridge
   landmark_hint:
     ru: "Rockridge; один из 11 тату-салонов."
-    en: "Rockridge; one of 11 tattoo parlours."
+    en: "Rockridge; one of 11 tattoo parlors."
 
 - id: shop-hyper-ink
   title:
     ru: "Тату-салон Hyper Ink"
-    en: "Hyper Ink tattoo parlour"
+    en: "Hyper Ink tattoo parlor"
   spoiler: 1
   chapter_min: 1
   claims:
@@ -46,12 +46,16 @@
   district: little-cuba
   landmark_hint:
     ru: "Little Cuba; один из 11 тату-салонов."
-    en: "Little Cuba; one of 11 tattoo parlours."
+    en: "Little Cuba; one of 11 tattoo parlors."
+  coord_source: gtadb-anchor
+  anchor: L6750
+  x: -1360.3
+  y: 407.3
 
 - id: shop-dominion-ink
   title:
     ru: "Тату-салон Dominion Ink"
-    en: "Dominion Ink tattoo parlour"
+    en: "Dominion Ink tattoo parlor"
   spoiler: 1
   chapter_min: 1
   claims:
@@ -62,12 +66,12 @@
   district: downtown
   landmark_hint:
     ru: "Downtown; один из 11 тату-салонов."
-    en: "Downtown; one of 11 tattoo parlours."
+    en: "Downtown; one of 11 tattoo parlors."
 
 - id: shop-blood-sugar
   title:
     ru: "Тату-салон Blood Sugar"
-    en: "Blood Sugar tattoo parlour"
+    en: "Blood Sugar tattoo parlor"
   spoiler: 1
   chapter_min: 1
   claims:
@@ -77,12 +81,12 @@
   region: ambrosia
   landmark_hint:
     ru: "Ambrosia; один из 11 тату-салонов."
-    en: "Ambrosia; one of 11 tattoo parlours."
+    en: "Ambrosia; one of 11 tattoo parlors."
 
 - id: shop-electric-fang
   title:
     ru: "Тату-салон Electric Fang"
-    en: "Electric Fang tattoo parlour"
+    en: "Electric Fang tattoo parlor"
   spoiler: 1
   chapter_min: 1
   claims:
@@ -135,3 +139,778 @@
   anchor: L360
   x: -2553.8
   y: -3404.2
+
+- id: shop-moses-watkins
+  title:
+    ru: "Мозес, Watkins Auto Parts"
+    en: "Moses, Watkins Auto Parts"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - moses-watkins-place
+  layer: shop
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Угол US-9 и Cavalry Street, напротив Burnout Scooters."
+    en: "Corner of US-9 and Cavalry Street, across from Burnout Scooters."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L348
+  x: -6442.4
+  y: 3272.0
+
+- id: shop-dunk-trailer
+  title:
+    ru: "Скупщик Данк"
+    en: "Dunk, fence"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - fence-dunk-place
+  layer: shop
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Трейлер на Tanglewood Lane, к северу от Freedom Tattoo."
+    en: "Trailer on Tanglewood Lane, north of Freedom Tattoo."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L3956
+  x: -6434.7
+  y: 3690.3
+
+- id: shop-randy-auto-world
+  title:
+    ru: "Рэнди, Leonida Auto World"
+    en: "Randy, Leonida Auto World"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - randy-place
+  layer: shop
+  region: vice-city
+  district: balsero
+  landmark_hint:
+    ru: "Автосалон в Balsero, к юго-востоку от билборда Peewees."
+    en: "Car showroom in Balsero, southeast of the Peewees billboard."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L3743
+  x: -2626.0
+  y: 838.2
+
+- id: shop-tyrone
+  title:
+    ru: "Скупщик Тайрон"
+    en: "Tyrone, fence"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - fence-tyrone-yasmani-places
+  layer: shop
+  region: vice-city
+  district: la-perle
+  landmark_hint:
+    ru: "Квартира в La Perle. Улицу источники не называют."
+    en: "An apartment in La Perle. The sources give no street."
+  available_from: chapter-3
+
+- id: shop-yasmani
+  title:
+    ru: "Скупщик Ясмани"
+    en: "Yasmani, fence"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - fence-tyrone-yasmani-places
+  layer: shop
+  region: vice-city
+  district: little-cuba
+  landmark_hint:
+    ru: "Лавка в Little Cuba. Улицу источники не называют."
+    en: "His shop in Little Cuba. The sources give no street."
+  available_from: chapter-3
+
+- id: shop-brian-lockup
+  title:
+    ru: "Скупщик, Brian's Lockup"
+    en: "Brian's Lockup, fence"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - ch1-lab-fees-lockup-fence
+  - ch1-brian-fence-only-ch1
+  layer: shop
+  region: leonida-keys
+  landmark_hint:
+    ru: "Южный край Key Lento, работает только в главе 1."
+    en: "Southern end of Key Lento, open only in Chapter 1."
+  available_from: chapter-1
+  available_until: chapter-1
+
+- id: shop-chucks-tackle
+  title:
+    ru: "Chuck's Tackle & Shot"
+    en: "Chuck's Tackle & Shot"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-first-shop
+  layer: shop
+  region: leonida-keys
+  landmark_hint:
+    ru: "Оружейный в Key Lento, к востоку от дома Джейсона."
+    en: "Gun store in Key Lento, east of Jason's house."
+
+- id: shop-barrage-gun
+  title:
+    ru: "Barrage Gun Supply"
+    en: "Barrage Gun Supply"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-stores-outside-vice-dale
+  layer: shop
+  region: leonida-keys
+  district: southwind
+  landmark_hint:
+    ru: "Оружейный рядом с Mile Zero Air Station."
+    en: "Gun store close to Mile Zero Air Station."
+  coord_source: gtadb-anchor
+  anchor: L903
+  x: -6410.6
+  y: -6345.5
+
+- id: shop-guns-aplenty
+  title:
+    ru: "Guns Aplenty!"
+    en: "Guns Aplenty!"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-stores-outside-vice-dale
+  layer: shop
+  region: grassrivers
+  landmark_hint:
+    ru: "Охотничий магазин в Watson Bay, на одной площадке с Randy's Big Gas Mart."
+    en: "Hunting store in Watson Bay, on the same lot as Randy's Big Gas Mart."
+  coord_source: gtadb-anchor
+  anchor: L2406
+  x: -4835.9
+  y: -3388.8
+
+- id: shop-richardson-hunting
+  title:
+    ru: "Richardson Hunting Supplies"
+    en: "Richardson Hunting Supplies"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-stores-outside-vice-dale
+  layer: shop
+  region: grassrivers
+  landmark_hint:
+    ru: "Оружейный на US-82, у билборда Peewees."
+    en: "Gun store on US-82, by the Peewees billboard."
+  coord_source: gtadb-anchor
+  anchor: L6069
+  x: -5563.5
+  y: -1445.8
+
+- id: shop-woodhatch
+  title:
+    ru: "Woodhatch"
+    en: "Woodhatch"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-expanded-stores
+  layer: shop
+  region: grassrivers
+  landmark_hint:
+    ru: "Оружейный Expanded в Capri, недалеко от мастерской Capri Classic."
+    en: "Expanded gun store in Capri, near the mod shop Capri Classic."
+  coord_source: gtadb-anchor
+  anchor: L2874
+  x: -6759.7
+  y: -94.4
+
+- id: shop-big-shots
+  title:
+    ru: "Big Shots"
+    en: "Big Shots"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-expanded-stores
+  layer: shop
+  region: hamlet
+  landmark_hint:
+    ru: "Оружейный Expanded на Palmetto Avenue, на востоке Hamlet."
+    en: "Expanded gun store on Palmetto Avenue in eastern Hamlet."
+  coord_source: gtadb-anchor
+  anchor: L2873
+  x: -2345.8
+  y: -3398.0
+
+- id: shop-hamlet-traders
+  title:
+    ru: "Hamlet Traders"
+    en: "Hamlet Traders"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-standard-stores-vice-dale
+  layer: shop
+  region: hamlet
+  landmark_hint:
+    ru: "Оружейный к северу от центра Hamlet."
+    en: "Gun store north of the center of Hamlet."
+  coord_source: gtadb-anchor
+  anchor: L6397
+  x: -2574.4
+  y: -3052.7
+
+- id: shop-phils
+  title:
+    ru: "Phil's Ammu-Nation"
+    en: "Phil's Ammu-Nation"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-expanded-stores
+  layer: shop
+  region: vice-city
+  district: southside
+  landmark_hint:
+    ru: "Оружейный Expanded в торговом центре Gator Plaza."
+    en: "Expanded gun store in Gator Plaza."
+  coord_source: gtadb-anchor
+  anchor: L1074
+  x: -1838.8
+  y: -2476.6
+
+- id: shop-tequesta-guns
+  title:
+    ru: "Tequesta Guns & Ammo"
+    en: "Tequesta Guns & Ammo"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-standard-stores-vice-dale
+  layer: shop
+  region: vice-city
+  district: tequesta
+  landmark_hint:
+    ru: "Оружейный на SW 5th Street, юго-запад Tequesta."
+    en: "Gun store on SW 5th Street, southwest Tequesta."
+  coord_source: gtadb-anchor
+  anchor: L5814
+  x: -1175.9
+  y: -1198.8
+
+- id: shop-jackson-firearms
+  title:
+    ru: "Jackson Firearms"
+    en: "Jackson Firearms"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-standard-stores-vice-dale
+  layer: shop
+  region: vice-city
+  district: balsero
+  landmark_hint:
+    ru: "Оружейный на юго-востоке Balsero."
+    en: "Gun store in the southeast corner of Balsero."
+  coord_source: gtadb-anchor
+  anchor: L2395
+  x: -1724.1
+  y: 428.6
+
+- id: shop-vc-gun-pawn
+  title:
+    ru: "Vice City Gun & Pawn"
+    en: "Vice City Gun & Pawn"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-standard-stores-vice-dale
+  layer: shop
+  region: vice-city
+  district: rockridge
+  landmark_hint:
+    ru: "Оружейный и ломбард на юге Rockridge."
+    en: "Gun store and pawn shop at the south end of Rockridge."
+  coord_source: gtadb-anchor
+  anchor: L2747
+  x: -1252.1
+  y: 641.9
+
+- id: shop-black-eagle
+  title:
+    ru: "Black Eagle"
+    en: "Black Eagle"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-expanded-stores
+  layer: shop
+  region: vice-city
+  district: balsero
+  landmark_hint:
+    ru: "Оружейный Expanded на SR-120, у Griffin Shooting Range."
+    en: "Expanded gun store on SR-120, by the Griffin Shooting Range."
+  coord_source: gtadb-anchor
+  anchor: L2393
+  x: -2595.1
+  y: 1357.4
+
+- id: shop-zenons
+  title:
+    ru: "Zenon's Pawn Shop"
+    en: "Zenon's Pawn Shop"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - unique-shop-variants-prices
+  layer: shop
+  region: vice-city
+  district: la-perle
+  landmark_hint:
+    ru: "Ломбард в La Perle, где есть и оружие."
+    en: "Pawn shop in La Perle that also sells guns."
+  coord_source: gtadb-anchor
+  anchor: L2397
+  x: -1119.1
+  y: 1320.3
+
+- id: shop-iron-oak
+  title:
+    ru: "Iron & Oak"
+    en: "Iron & Oak"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-expanded-stores
+  layer: shop
+  region: vice-city
+  district: stockyard
+  landmark_hint:
+    ru: "Оружейный Expanded в Stockyard, недалеко от Electric Fang."
+    en: "Expanded gun store in Stockyard, near Electric Fang."
+  coord_source: gtadb-anchor
+  anchor: L1661
+  x: -270.1
+  y: 1831.6
+
+- id: shop-prestige
+  title:
+    ru: "Prestige Firearms"
+    en: "Prestige Firearms"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-expanded-stores
+  layer: shop
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Оружейный Expanded на севере Ocean Beach."
+    en: "Expanded gun store at the north end of Ocean Beach."
+
+- id: shop-pg-pawn-gun
+  title:
+    ru: "Pawn & Gun в Port Gellhorn"
+    en: "Pawn & Gun, Port Gellhorn"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-stores-outside-vice-dale
+  layer: shop
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Оружейный на I-404, южная часть города."
+    en: "Gun store on I-404, in the south of town."
+  coord_source: gtadb-anchor
+  anchor: L298
+  x: -6345.0
+  y: 3366.5
+
+- id: shop-gellhorn-outfitters
+  title:
+    ru: "Gellhorn Outfitters"
+    en: "Gellhorn Outfitters"
+  spoiler: 0
+  chapter_min: 1
+  claims:
+  - unique-darknite-drifter
+  layer: shop
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Оружейный на Gellhorn Avenue, западная часть города у пляжа."
+    en: "Gun store on Gellhorn Avenue, on the west side by the beach."
+  coord_source: gtadb-anchor
+  anchor: L2413
+  x: -6748.3
+  y: 4035.4
+
+- id: shop-biffs
+  title:
+    ru: "Biff's Gun Supply"
+    en: "Biff's Gun Supply"
+  spoiler: 0
+  chapter_min: 1
+  claims:
+  - unique-jack-sheepe-hl38
+  layer: shop
+  region: ambrosia
+  landmark_hint:
+    ru: "Оружейный на северо-западе Ambrosia."
+    en: "Gun store on the northwest side of Ambrosia."
+  coord_source: gtadb-anchor
+  anchor: L2412
+  x: -3297.4
+  y: 4240.6
+
+- id: shop-rusty-willis
+  title:
+    ru: "Rusty Willis Jr. Hunting Supplies"
+    en: "Rusty Willis Jr. Hunting Supplies"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - weapons-stores-outside-vice-dale
+  layer: shop
+  region: mount-kalaga
+  landmark_hint:
+    ru: "Охотничий магазин на Forest Mill Road, к северо-западу от Kalaga Reservoir."
+    en: "Hunting store on Forest Mill Road, northwest of Kalaga Reservoir."
+  coord_source: gtadb-anchor
+  anchor: L3818
+  x: -3162.1
+  y: 6954.3
+
+- id: shop-coastal-auto
+  title:
+    ru: "Coastal Auto Care"
+    en: "Coastal Auto Care"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-outside-vice-city
+  layer: shop
+  region: leonida-keys
+  landmark_hint:
+    ru: "Мастерская на Sunbelt Highway, юго-запад Key Lento."
+    en: "Mod shop on Sunbelt Highway, southwest Key Lento."
+  coord_source: gtadb-anchor
+  anchor: L3492
+  x: -3091.1
+  y: -6615.9
+
+- id: shop-capri-classic
+  title:
+    ru: "Capri Classic"
+    en: "Capri Classic"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-outside-vice-city
+  layer: shop
+  region: grassrivers
+  landmark_hint:
+    ru: "Мастерская в Capri, South Cunningham Drive, к югу от Tortoise Lake."
+    en: "Mod shop in Capri, South Cunningham Drive, south of Tortoise Lake."
+  coord_source: gtadb-anchor
+  anchor: L1616
+  x: -6633.5
+  y: -136.5
+
+- id: shop-two-wheel-fury
+  title:
+    ru: "Two Wheel Fury Motorsport"
+    en: "Two Wheel Fury Motorsport"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-vice-city
+  layer: shop
+  region: vice-city
+  district: southside
+  landmark_hint:
+    ru: "Мастерская на западе Southside."
+    en: "Mod shop on the west side of Southside."
+  coord_source: gtadb-anchor
+  anchor: L1608
+  x: -2071.5
+  y: -2109.7
+
+- id: shop-euroform
+  title:
+    ru: "Euroform Automotive"
+    en: "Euroform Automotive"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-vice-city
+  layer: shop
+  region: vice-city
+  district: little-cuba
+  landmark_hint:
+    ru: "Мастерская в Little Cuba. Улицу источники не называют."
+    en: "Mod shop in Little Cuba. The sources give no street."
+  coord_source: gtadb-anchor
+  anchor: L1369
+  x: -1164.0
+  y: -119.0
+
+- id: shop-vice-auto
+  title:
+    ru: "Vice Auto Customs"
+    en: "Vice Auto Customs"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-vice-city
+  layer: shop
+  region: vice-city
+  district: balsero
+  landmark_hint:
+    ru: "Мастерская на NW 17th Street, юго-восток Balsero."
+    en: "Mod shop on NW 17th Street, southeast Balsero."
+  coord_source: gtadb-anchor
+  anchor: L2394
+  x: -1612.9
+  y: 404.3
+
+- id: shop-lowballers
+  title:
+    ru: "Lowballers Customs"
+    en: "Lowballers Customs"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-vice-city
+  layer: shop
+  region: vice-city
+  district: balsero
+  landmark_hint:
+    ru: "Мастерская на границе Balsero и Salton."
+    en: "Mod shop where Balsero meets Salton."
+  coord_source: gtadb-anchor
+  anchor: L2396
+  x: -2243.9
+  y: 287.8
+
+- id: shop-rideout
+  title:
+    ru: "Rideout Customs"
+    en: "Rideout Customs"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-vice-city
+  layer: shop
+  region: vice-city
+  district: crosstown
+  landmark_hint:
+    ru: "Мастерская в Crosstown, только в Ultimate Edition."
+    en: "Mod shop in Crosstown, Ultimate Edition only."
+  coord_source: gtadb-anchor
+  anchor: L2375
+  x: -870.0
+  y: 972.5
+
+- id: shop-vice-vinyl
+  title:
+    ru: "Vice Vinyl"
+    en: "Vice Vinyl"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-vice-city
+  layer: shop
+  region: vice-city
+  district: stockyard
+  landmark_hint:
+    ru: "Мастерская на юге Stockyard."
+    en: "Mod shop at the south end of Stockyard."
+  coord_source: gtadb-anchor
+  anchor: L1781
+  x: -381.0
+  y: 1669.1
+
+- id: shop-stockyard-speed
+  title:
+    ru: "Stockyard Speedshop"
+    en: "Stockyard Speedshop"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-vice-city
+  layer: shop
+  region: vice-city
+  district: stockyard
+  landmark_hint:
+    ru: "Мастерская на севере Stockyard."
+    en: "Mod shop at the north end of Stockyard."
+  coord_source: gtadb-anchor
+  anchor: L2402
+  x: -241.5
+  y: 1953.8
+
+- id: shop-whisler
+  title:
+    ru: "Whisler Motorsport"
+    en: "Whisler Motorsport"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-outside-vice-city
+  layer: shop
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Мастерская на южной окраине города."
+    en: "Mod shop at the south end of town."
+  coord_source: gtadb-anchor
+  anchor: L282
+  x: -6433.3
+  y: 2596.1
+
+- id: shop-dirt-merchants
+  title:
+    ru: "Dirt Merchants"
+    en: "Dirt Merchants"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-outside-vice-city
+  layer: shop
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Мастерская на юге Orchard Avenue, недалеко от Bargain World."
+    en: "Mod shop on southern Orchard Avenue, near Bargain World."
+  coord_source: gtadb-anchor
+  anchor: L3308
+  x: -6406.4
+  y: 2780.8
+
+- id: shop-wasteland
+  title:
+    ru: "Wasteland Off-Road"
+    en: "Wasteland Off-Road"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-outside-vice-city
+  layer: shop
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Мастерская на I-404, северная окраина города."
+    en: "Mod shop on I-404, at the north end of town."
+  coord_source: gtadb-anchor
+  anchor: L960
+  x: -6296.9
+  y: 4225.3
+
+- id: shop-one-eyed-willies
+  title:
+    ru: "One-Eyed Willie's Auto Shop"
+    en: "One-Eyed Willie's Auto Shop"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-outside-vice-city
+  layer: shop
+  region: waning-sands
+  landmark_hint:
+    ru: "Мастерская у северной части Lake Leonida, только в Ultimate Edition."
+    en: "Mod shop by northern Lake Leonida, Ultimate Edition only."
+
+- id: shop-inked-mermaid
+  title:
+    ru: "Тату-салон The Inked Mermaid"
+    en: "The Inked Mermaid tattoo parlor"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places-rest
+  layer: shop
+  region: leonida-keys
+  landmark_hint:
+    ru: "Key Lento, к северу от дома Джейсона."
+    en: "Key Lento, north of Jason's house."
+
+- id: shop-layin-ink
+  title:
+    ru: "Тату-салон Layin' Ink"
+    en: "Layin' Ink tattoo parlor"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places-rest
+  layer: shop
+  region: hamlet
+  landmark_hint:
+    ru: "Центр Hamlet."
+    en: "Center of Hamlet."
+  coord_source: gtadb-anchor
+  anchor: L6105
+  x: -2555.0
+  y: -3446.7
+
+- id: shop-cross-my-heart
+  title:
+    ru: "Тату-салон Cross My Heart"
+    en: "Cross My Heart tattoo parlor"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places-rest
+  layer: shop
+  region: vice-city
+  district: crosstown
+  landmark_hint:
+    ru: "Чуть севернее Down Town Pawn."
+    en: "Just north of Down Town Pawn."
+  coord_source: gtadb-anchor
+  anchor: L1687
+  x: -742.3
+  y: 937.2
+
+- id: shop-black-spot
+  title:
+    ru: "Тату-салон Black Spot"
+    en: "Black Spot tattoo parlor"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places-rest
+  layer: shop
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Север Ocean Beach, южнее гаража Atlantic Court."
+    en: "North Ocean Beach, south of the Atlantic Court garage."
+  coord_source: gtadb-anchor
+  anchor: L2871
+  x: 1792.8
+  y: 971.5
+
+- id: shop-freedom-tattoo
+  title:
+    ru: "Тату-салон Freedom Tattoo"
+    en: "Freedom Tattoo parlor"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - tattoo-shop-places-rest
+  layer: shop
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Центр Port Gellhorn."
+    en: "Central Port Gellhorn."
+  coord_source: gtadb-anchor
+  anchor: L964
+  x: -6390.0
+  y: 3632.8

@@ -48,8 +48,6 @@ sections:
       en: "Strangers & Freaks"
     claims:
       - strangers-after-finale
-      - strangers-trophy
-      - strangers-trophy-moses
   - id: missable
     title:
       ru: "Можно упустить"
@@ -285,7 +283,7 @@ claims:
           - source: thegamer-how-long
             note: "Экстраполяция: 80 часов и 62% к титрам"
       - statement:
-          ru: "На платину уходит около 200 часов."
+          ru: "На платиновый трофей уходит около 200 часов."
           en: "The platinum takes about 200 hours."
         sources:
           - source: keengamer-trophy-guide
@@ -553,54 +551,6 @@ claims:
       - source: gamerant-strangers-freaks
         note: "В главе X и позже"
 
-  - id: strangers-trophy
-    statement:
-      ru: "Трофей Strangers & Freaks (серебро) дают за 8 цепочек. Цепочки Билли и Энди в счёт не идут."
-      en: "The Strangers & Freaks trophy (silver) takes 8 chains. Billy's and Andy's chains don't count."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: keengamer-trophy-guide
-        note: "8 цепочек"
-      - source: pushsquare-trophy
-        note: "То же"
-      - source: gamesradar-trophy-list
-        note: "То же"
-      - source: gamerant-strangers-freaks
-        note: "Билли и Энди не идут"
-      - source: fextralife-strangers
-        note: "То же"
-
-  - id: strangers-trophy-moses
-    statement:
-      ru: "Цепочки Мозеса, Ясмани и Эдди Акосты не идут в счёт трофея Strangers & Freaks."
-      en: "Moses', Yasmani's and Eddie Acosta's chains don't count toward the Strangers & Freaks trophy."
-    status: disputed
-    confidence: low
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
-    sources:
-      - source: gamerant-strangers-freaks
-        note: "Не идут"
-      - source: alcasthq-strangers
-        note: "Мозес, Ясмани, Эдди не идут"
-      - source: powerpyx-trophy
-        note: "Мозес, Ясмани, Эдди не идут"
-      - source: gtawiki-sf-vi
-        note: "Мозес, Ясмани и Эдди не в счёт, правка 2026-12-13"
-    variants:
-      - statement:
-          ru: "Цепочки Мозеса, Ясмани и Эдди Акосты идут в счёт трофея."
-          en: "Moses', Yasmani's and Eddie Acosta's chains count toward the trophy."
-        sources:
-          - source: fextralife-strangers
-            note: "Идут"
 
   - id: missable-shirley
     statement:
@@ -638,20 +588,22 @@ claims:
 
   - id: missable-shayna-call
     statement:
-      ru: "Звонок Шейны в главе 4, после Lawyer Up, можно упустить навсегда."
-      en: "Shayna's call in Chapter 4, after Lawyer Up, can be missed for good."
+      ru: "Звонок Шейны можно упустить навсегда."
+      en: "Shayna's call can be missed for good."
     status: verified
     confidence: medium
     spoiler: 2
-    chapter_min: 4
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-22
     sources:
       - source: gamerant-strangers-freaks
-        note: "Shayna's call"
+        note: "Пропускается"
       - source: keengamer-side-missions
         note: "This Is a Free Call From…"
+      - source: vgc-shayna
+        note: "Пропускается"
 
   - id: trophies-total
     statement:
@@ -676,7 +628,7 @@ claims:
   - id: trophies-activities
     statement:
       ru: "Трофеи за активности: Cunning Stunts за 250 трюков, The Shootist за все 42 золотые медали в тирах, Top Fun за гонку дронов во всех 14 точках, Whip It Good за 100 машин, Little Boxes за все 8 гаражей, On the Spot за 10 машин через Scooter Bros."
-      en: "Activity trophies: Cunning Stunts for 250 stunts, The Shootist for all 42 gold medals at the ranges, Top Fun for drone races at all 14 spots, Whip It Good for 100 cars, Little Boxes for all 8 garages, On the Spot for 10 cars through Scooter Bros."
+      en: "Activity trophies: Cunning Stunts for 250 stunts, The Shootist for all 42 gold medals at the ranges, Top Fun for drone races at all 14 spots, Whip It Good for 100 vehicles, Little Boxes for all 8 garages, and On the Spot for 10 cars through Scooter Bros."
     status: verified
     confidence: medium
     spoiler: 1
@@ -694,7 +646,7 @@ claims:
   - id: trophies-none-glitched
     statement:
       ru: "На 30 ноября сломанных трофеев нет."
-      en: "As of 30 November no trophy is glitched."
+      en: "As of November 30, no trophy is glitched."
     status: verified
     confidence: medium
     spoiler: 1
@@ -710,7 +662,7 @@ claims:
   - id: completion-patch-fixes
     statement:
       ru: "По заметкам Rockstar, в записи от 30 ноября исправлены счётчики меню Progress, регистрация трюковых прыжков, мишени тира, прицеливание в бильярде и мини-гольфе, игры JoySystem, застревание необязательных миссий и кислород в акваланге."
-      en: "According to Rockstar's notes, the 30 November entry fixes the Progress menu counters, stunt jump registration, shooting range targets, aiming in pool and mini golf, JoySystem games, stuck optional missions and scuba oxygen."
+      en: "According to Rockstar's notes, the November 30 entry fixes the Progress menu counters, stunt jump registration, shooting range targets, aiming in pool and mini golf, JoySystem games, stuck optional missions and scuba oxygen."
     status: verified
     confidence: high
     spoiler: 1

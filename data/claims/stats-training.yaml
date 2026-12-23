@@ -11,7 +11,7 @@ claims:
   - id: gyms-nine-total
     statement:
       ru: "В Вайс-Сити девять спортзалов. Muscle Sands в Ocean Beach бесплатный, в остальных вы один раз платите от $250 до $1 800, и взнос общий для Джейсона и Люсии."
-      en: "Vice City has nine gyms. Muscle Sands in Ocean Beach is free, the rest charge a one-time fee from $250 to $1,800 that covers both Jason and Lucia."
+      en: "Vice City has nine gyms. Muscle Sands in Ocean Beach is free, and the rest charge a one-time fee from $250 to $1,800 that covers both Jason and Lucia."
     status: verified
     confidence: medium
     spoiler: 1
@@ -28,14 +28,14 @@ claims:
 
   - id: gyms-outdoor
     statement:
-      ru: "Два зала под открытым небом: Muscle Sands на пляже и Aichi Condominiums Outdoor Gym на Washington Island."
-      en: "Two gyms are outdoors: Muscle Sands on the beach and the Aichi Condominiums Outdoor Gym on Washington Island."
+      ru: "Два зала под открытым небом: Muscle Sands на пляже в Ocean Beach и Aichi Condominiums Outdoor Gym на севере Washington Beach."
+      en: "Two gyms are outdoors: Muscle Sands on the beach in Ocean Beach and Aichi Condominiums Outdoor Gym in northern Washington Beach."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: redbull-daily-routine
         note: "Оба помечены уличными"
@@ -43,6 +43,8 @@ claims:
         note: "Aichi уличный"
       - source: gamesgg-fitness
         note: "Muscle Sands на песке"
+      - source: gamerant-gyms
+        note: "Районы обоих залов"
 
   - id: gyms-map-filter
     statement:
@@ -148,14 +150,14 @@ claims:
 
   - id: workout-one-per-day
     statement:
-      ru: "Силу и кардио можно тренировать примерно раз в игровые сутки: следующее окно откроется примерно через день."
-      en: "You can train Strength and Cardio about once per in-game day: the next window opens about a day later."
+      ru: "У силы и кардио по одному окну тренировки в игровые сутки. Полная тренировка это три упражнения, лишние в этот день не засчитываются."
+      en: "Strength and Cardio each have one workout window per in-game day. Three exercises make a full workout, and extra ones that day don't count."
     status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
       - source: comicbook-stats
         note: "Около суток, протеин полдня"
@@ -163,6 +165,8 @@ claims:
         note: "Одна тренировка в сутки"
       - source: spawningpoint-stats
         note: "Сессия за игровой день"
+      - source: gtawiki-weightlifting
+        note: "Одно окно в день, три упражнения"
     variants:
       - statement:
           ru: "За игровые сутки можно провести до трёх тренировок."
@@ -269,7 +273,7 @@ claims:
     variants:
       - statement:
           ru: "Пойманная рыба даёт около 5% Focus."
-          en: "A fish caught gives about 5% Focus."
+          en: "Each fish caught gives about 5% Focus."
         sources:
           - source: beebom-stats
             note: "Рыбалка около 5%"
@@ -346,14 +350,14 @@ claims:
 
   - id: final-flush-stamina
     statement:
-      ru: "Побочная цепочка The Final Flush доступна с главы 1. Герою, который её пройдёт, она навсегда поднимет максимум выносливости."
-      en: "The Final Flush side chain is available from Chapter 1. It permanently raises max stamina for the character who completes it."
+      ru: "Побочная цепочка The Final Flush доступна с главы 1. Начинается она с плаката с QR-кодом в туалете на Corsair Key. Герою, который её пройдёт, она навсегда поднимет максимум выносливости."
+      en: "The Final Flush side chain is available from Chapter 1. It starts with a QR code poster in a restroom on Corsair Key and permanently raises max stamina for the character who completes it."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: vgc-stat-boosts
         note: "Выносливость, глава 1"
@@ -361,27 +365,14 @@ claims:
         note: "Stamina, глава 1"
       - source: spawningpoint-stats
         note: "Выносливость навсегда"
-
-  - id: final-flush-start
-    statement:
-      ru: "Чтобы начать The Final Flush, найдите в туалете на Corsair Key плакат No Flushers с QR-кодом и отсканируйте его в WAiNK. Потом ответьте TRUTH и поезжайте в Frank's Waffles."
-      en: "To start The Final Flush, find the No Flushers QR poster in the Corsair Key restroom and scan it with WAiNK. Then reply TRUTH and head to Frank's Waffles."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
       - source: vgc-final-flush
-        note: "Плакат, WAiNK, ответ TRUTH"
-      - source: niadb-stat-boosts
-        note: "Corsair Key, Frank's Waffles"
+        note: "Плакат в туалете"
+
 
   - id: fastest-max-route
     statement:
       ru: "Быстрее всего статы растут, если с Coffee Break в главе 2 тренировать силу и кардио вдвоём в одно окно, а после пить протеин. Focus добирайте между окнами медитациями и тиром."
-      en: "Stats grow fastest if, from Coffee Break in Chapter 2, you train Strength and Cardio as a pair in one window and have protein afterwards. Between windows, build up Focus with meditations and the range."
+      en: "Stats grow fastest if, from Coffee Break in Chapter 2, you train Strength and Cardio with your partner in one window and have protein afterwards. Between windows, build up Focus with meditations and the shooting range."
     status: verified
     confidence: low
     spoiler: 2
@@ -397,25 +388,6 @@ claims:
       - source: spawningpoint-stats
         note: "После Coffee Break вдвое меньше"
 
-  - id: no-hidden-skills
-    statement:
-      ru: "Статов три: Strength (здоровье), Cardio (выносливость) и Focus."
-      en: "There are three stats: Strength (health), Cardio (stamina) and Focus."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
-    sources:
-      - source: kamilabs-stats
-        note: "Три шкалы против семи"
-      - source: screenrant-stats
-        note: "Три главных стата"
-      - source: powerpyx-stats
-        note: "Три стата"
-      - source: insidergaming-fitness
-        note: "Strength, cardio, focus"
 
   - id: gyms-price-list
     statement:
@@ -451,16 +423,18 @@ claims:
 
   - id: cardio-machine-score-90
     statement:
-      ru: "Для зачёта кардио называют счёт от 90: один источник пишет так про бокс, другой про велотренажёр."
-      en: "A score of 90 or more is given as the cardio pass mark: one source says so for boxing, another for the exercise bike."
-    status: unverified
-    confidence: low
+      ru: "Кардио засчитывается, если набрать 90 очков или больше."
+      en: "A cardio exercise counts if you score 90 or more."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-22
     sources:
       - source: beebom-stats
         note: "Счёт от 90 только у бокса, дорожка и велотренажёр по инструкции"
       - source: allthings-cardio
         note: "Счёт от 90 только у велотренажёра"
+      - source: gtawiki-weightlifting
+        note: "Не меньше 90 очков для кардио"

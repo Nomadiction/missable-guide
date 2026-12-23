@@ -69,8 +69,8 @@ claims:
     statement:
       ru: "Из 55 трофеев 1 платиновый, 2 золотых, 6 серебряных и 46 бронзовых."
       en: "Of the 55 trophies, 1 is platinum, 2 gold, 6 silver and 46 bronze."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
@@ -88,13 +88,6 @@ claims:
         note: "1, 2, 6, 46"
       - source: beebom-trophy-list
         note: "Maximum Withdrawal серебро"
-    variants:
-      - statement:
-          ru: "Серебряных трофеев 5, бронзовых 47: Maximum Withdrawal бронзовый."
-          en: "There are 5 silver trophies and 47 bronze: Maximum Withdrawal is bronze."
-        sources:
-          - source: pushsquare-trophy
-            note: "1, 2, 5, 47"
 
   - id: trophies-platinum
     statement:
@@ -116,28 +109,23 @@ claims:
 
   - id: trophies-hidden-count
     statement:
-      ru: "В игре 27 скрытых трофеев."
-      en: "The game has 27 hidden trophies."
-    status: disputed
+      ru: "В игре 28 скрытых трофеев, Personal Best среди них."
+      en: "The game has 28 hidden trophies, Personal Best among them."
+    status: verified
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
-      - source: pushsquare-trophy
-        note: "27 скрытых, Personal Best открытый"
-    variants:
-      - statement:
-          ru: "В игре 28 скрытых трофеев: Personal Best тоже скрыт."
-          en: "The game has 28 hidden trophies: Personal Best is hidden too."
-        sources:
-          - source: meowdb-trophies
-            note: "28 скрытых"
-          - source: beebom-trophy-list
-            note: "28 скрытых"
-          - source: insidergaming-trophy-list
-            note: "Personal Best скрытый"
+      - source: meowdb-trophies
+        note: "28 скрытых"
+      - source: beebom-trophy-list
+        note: "28 скрытых"
+      - source: insidergaming-trophy-list
+        note: "Personal Best скрытый"
+      - source: gamesfuze-achievements
+        note: "28, Personal Best скрытый"
 
   - id: trophies-story-chapters
     statement:
@@ -289,7 +277,7 @@ claims:
   - id: trophy-road-to-rehabilitation
     statement:
       ru: "Road to Rehabilitation (бронза, скрытый) дают за пять миссий Энди: проходите их по порядку за Люсию. Цепочка открывается в главе 3."
-      en: "You get Road to Rehabilitation (bronze, hidden) for Andy's five missions, played in order as Lucia. The chain opens in Chapter 3."
+      en: "You get Road to Rehabilitation (bronze, hidden) for Andy's five missions, played in order as Lucia. The chain unlocks in Chapter 3."
     status: verified
     confidence: medium
     spoiler: 2
@@ -306,7 +294,7 @@ claims:
   - id: trophy-spin-on-this
     statement:
       ru: "Spin On This! (бронза, скрытый) можно получить только за Джейсона. Его дают за последнее задание цепочки Тайрона, где вы уничтожаете лаборатории наполнителя для кошачьих туалетов. Оно открывается после миссии Here, Kitty Kitty в главе 3."
-      en: "You can get Spin On This! (bronze, hidden) only as Jason. It comes with the last job of Tyrone's chain, where you destroy kitty-litter labs. The job opens after the Chapter 3 mission Here, Kitty Kitty."
+      en: "You can get Spin On This! (bronze, hidden) only as Jason. It comes with the last job of Tyrone's chain, where you destroy kitty-litter labs. The job unlocks after the Chapter 3 mission Here, Kitty Kitty."
     status: verified
     confidence: medium
     spoiler: 2
@@ -341,7 +329,7 @@ claims:
   - id: trophy-gunslinger
     statement:
       ru: "Gunslinger (бронза) дают за пятерых противников за одно включение боевого Focus. Удобнее всего это сделать в Illegal Operations."
-      en: "You get Gunslinger (bronze) for five enemies in one use of Combat Focus. Illegal Operations are the easiest place for it."
+      en: "You get Gunslinger (bronze) for taking out five enemies in one use of Combat Focus. Illegal Operations are the easiest place for it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -504,7 +492,7 @@ claims:
   - id: trophy-lets-go-bowling
     statement:
       ru: "Чтобы получить Let's Go Bowling (бронза, скрытый), украдите все три главные ценности в Kingpin Bowling в Port Gellhorn (операция Kolt & Associates) и уйдите от полиции."
-      en: "To get Let's Go Bowling (bronze, hidden), steal all three key valuables at Kingpin Bowling in Port Gellhorn (the Kolt & Associates operation) and lose the police."
+      en: "To get Let's Go Bowling (bronze, hidden), steal all three Key Valuables at Kingpin Bowling in Port Gellhorn (the Kolt & Associates operation) and lose the police."
     status: verified
     confidence: medium
     spoiler: 2
@@ -577,24 +565,26 @@ claims:
 
   - id: trophy-ten-pin
     statement:
-      ru: "Чтобы получить Ten Pin (бронза, скрытый), сбейте с мотоцикла 10 прохожих за 60 секунд. Проще всего это сделать в людном Ocean Beach."
-      en: "To get Ten Pin (bronze, hidden), knock 10 pedestrians off a moving bike within 60 seconds. Busy Ocean Beach is the easiest place."
+      ru: "Чтобы получить Ten Pin (бронза, скрытый), сядьте на мотоцикл и на ходу пните 10 прохожих за 60 секунд (квадрат). Проще всего это сделать в людном Ocean Beach."
+      en: "To get Ten Pin (bronze, hidden), ride a motorcycle and kick 10 pedestrians within 60 seconds (Square). Busy Ocean Beach is the easiest place."
     status: verified
     confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: pushsquare-trophy
-        note: "10 за 60 секунд"
+        note: "С мотоцикла пнуть 10 прохожих за 60 секунд"
       - source: gamerant-trophy-list
-        note: "То же, Ocean Beach"
+        note: "10 прохожих за 60 секунд, Ocean Beach"
+      - source: vgc-ten-pin
+        note: "Удар на ходу, квадрат, 10 за минуту"
 
   - id: trophy-dime-on-the-dollar
     statement:
       ru: "Чтобы получить Dime on the Dollar (бронза), отмойте через скупщиков $250 000 меченых купюр, в сумме за все ограбления. Dye Pack Jammer открывается в главе 3, а больше всех платит Ясмани."
-      en: "To get Dime on the Dollar (bronze), launder $250,000 in marked bills through fences, counted across all robberies. The Dye Pack Jammer opens in Chapter 3, and Yasmani pays the most."
+      en: "To get Dime on the Dollar (bronze), launder $250,000 in marked bills through fences, counted across all robberies. You get the Dye Pack Jammer in Chapter 3, and Yasmani pays the most."
     status: verified
     confidence: medium
     spoiler: 2

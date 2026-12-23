@@ -11,7 +11,7 @@
   priority: 1
   advice:
     ru: "Для лучшей концовки до встречи с Эйбом поднимите отношения до Hot Together, держите обоих на профиле Professional и копите Family Savings до $2 000 000. Хватит ли профиля Hardened, источники расходятся."
-    en: "For the best ending, before meeting Abe raise the relationship to Hot Together, keep both on the Professional profile and build Family Savings to $2,000,000. Sources disagree on whether Hardened is enough."
+    en: "For the best ending, raise the relationship to Hot Together, keep both characters on the Professional profile and build Family Savings to $2,000,000 before meeting Abe. Sources disagree on whether Hardened is enough."
   based_on: [ending-best-relationship, ending-best-profile, ending-best-savings]
 
 - id: tip-finale-violent-no-swim

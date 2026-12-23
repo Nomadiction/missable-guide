@@ -92,7 +92,7 @@ claims:
   - id: shirley-missions-deadline
     statement:
       ru: "Задания соседки Ширли, Get Shirley's Rum и Steal the Scooter, есть только в главе 1. Когда начнётся Tourist Trap, оба пропадут."
-      en: "Jason's neighbour Shirley has two jobs, Get Shirley's Rum and Steal the Scooter. They exist only in Chapter 1 and vanish when Tourist Trap starts."
+      en: "Jason's neighbor Shirley has two jobs, Get Shirley's Rum and Steal the Scooter. They exist only in Chapter 1 and vanish when Tourist Trap starts."
     status: verified
     confidence: medium
     spoiler: 1
@@ -156,7 +156,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-shirley
         note: "Ром: прибавка Focus и сдвиг профиля к Professional. Скутер: прибавок нет"
@@ -168,8 +168,14 @@ claims:
         note: "Ром даёт Focus, скутер ничего"
     variants:
       - statement:
+          ru: "Прибавка Focus за Get Shirley's Rum временная."
+          en: "The Focus increase for Get Shirley's Rum is temporary."
+        sources:
+          - source: gamerant-stat-boosts
+            note: "Прибавка за ром временная, постоянной её называют ошибочно"
+      - statement:
           ru: "После обоих заданий Джейсону достаётся машина Ширли, спорткар Penumbra."
-          en: "After both jobs Jason gets Shirley's car, a Penumbra sports car."
+          en: "After both of Shirley's jobs, Jason gets Shirley's car, a Penumbra sports car."
         sources:
           - source: keengamer-ch1-guide
             note: "Выполнение обоих даёт Penumbra, которая не возвращается, если её разбить или бросить"
@@ -177,7 +183,7 @@ claims:
             note: "После скутера её машиной можно пользоваться"
       - statement:
           ru: "Задания выводят на тайник примерно с $1 300."
-          en: "The jobs lead to a hidden stash of about $1,300."
+          en: "Shirley's jobs lead to a hidden stash of about $1,300."
         sources:
           - source: outputlag-missables
             note: "Ром ведёт к тайнику примерно на $1300"
@@ -374,7 +380,7 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     owner_hypothesis: H1
     sources:
       - source: keengamer-ch1-guide
@@ -389,24 +395,29 @@ claims:
         note: "Шкафчик в оружейном"
       - source: meowdb-missables
         note: "Своё оружие переходит"
+      - source: keengamer-ch2-lost-money
+        note: "Купленное оружие переходит в главу 2"
 
   - id: ch1-house-collectibles
     statement:
-      ru: "Журналы, книги и комиксы в доме Джейсона можно собрать только в главе 1, и они идут в зачёт 100%."
-      en: "You can only collect the magazines, books and comics in Jason's house in Chapter 1, and they count toward 100% completion."
+      ru: "В доме Джейсона лежат пять журналов и книг: Orca, Lethal by Design, Body Copy, Off the Hook и Ashes of Glory. Прочитать их там можно только в главе 1. Копии есть и в других местах, поэтому на 100% это не влияет."
+      en: "Jason's house has five magazines and books: Orca, Lethal by Design, Body Copy, Off the Hook and Ashes of Glory. You can only read them there in Chapter 1. There are copies in other places too, so this doesn't affect 100%."
     status: verified
     confidence: medium
     spoiler: 1
-    missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-09
+    checked_at: 2026-12-22
     owner_hypothesis: H3
     sources:
       - source: keengamer-ch1-guide
-        note: "Чтение в доме Джейсона стоит в списке пропускаемого и идёт в зачёт 100%"
-      - source: game-checklists-missables
-        note: "Коллекционные предметы в доме Джейсона доступны только в главе 1"
+        note: "Копии в доме становятся недоступны"
+      - source: pushsquare-magazines
+        note: "Пять изданий, прочитать до конца главы 1"
+      - source: screenrant-ch1-missables
+        note: "Те же пять, часть копий есть в других местах"
+      - source: powerpyx-magazines
+        note: "Все пять названы и в других местах"
 
   - id: ultimate-edition-vehicles-lost
     statement:
@@ -500,14 +511,14 @@ claims:
         note: "4, 2 и 2 без занятий"
     variants:
       - statement:
-          ru: "Таких миссий шесть."
-          en: "There are six such missions."
+          ru: "Необязательных миссий, которые можно упустить, шесть."
+          en: "The game has six optional missions you can miss."
         sources:
           - source: gtabase-missions
             note: "В тексте той же страницы сказано шесть, то есть страница расходится сама с собой"
       - statement:
-          ru: "Таких миссий пять: две в главе 1, одна в главе 3 и две в главе 4."
-          en: "There are five such missions: two in Chapter 1, one in Chapter 3 and two in Chapter 4."
+          ru: "Необязательных миссий, которые можно упустить, пять: две в главе 1, одна в главе 3 и две в главе 4."
+          en: "The game has five optional missions you can miss: two in Chapter 1, one in Chapter 3 and two in Chapter 4."
         sources:
           - source: gmtreks-missables
             note: "Пять миссий, которые можно пропустить навсегда"
@@ -583,7 +594,7 @@ claims:
   - id: ch1-pipework-macizo-cigars
     statement:
       ru: "В конце Pipework у дома Мэнди останется коробка с тремя сигарами Macizo. Бесплатно её можно взять только в этой миссии."
-      en: "At the end of Pipework, a box with three Macizo cigars is left by Mandy's house. You can only take it for free during that mission."
+      en: "At the end of Pipework, there's a box with three Macizo cigars next to Mandy's house. You can only take it for free during that mission."
     status: verified
     confidence: medium
     spoiler: 1

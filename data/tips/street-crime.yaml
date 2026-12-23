@@ -3,7 +3,7 @@
   priority: 1
   advice:
     ru: "Перед угоном просканируйте машину в WAiNK. Если указан доступ Key cloner, без этого инструмента её не завести. Обычную машину тихо, без сигнализации, откроет Slim Jim."
-    en: "Scan a car in WAiNK before you steal it. If access says Key cloner, it won't start without that tool. An ordinary car opens quietly with the Slim Jim, no alarm."
+    en: "Scan a car in WAiNK before you steal it. If access says Key cloner, it won't start without that tool. The Slim Jim opens an ordinary car quietly, with no alarm."
   based_on: [crime-keyless, crime-slim-jim-quiet, crime-smash-alarm]
 
 - id: tip-crime-advanced-tracker-speed

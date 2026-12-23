@@ -3,7 +3,7 @@
   priority: 1
   advice:
     ru: "До The Cartel Heist заберите ноутбук Ванессы и журналы из квартиры Буби, выиграйте гонку у Яго и закончите линию Галифакса: сразу после ограбления всё это может пропасть."
-    en: "Before The Cartel Heist, take Vanessa's laptop and the magazines from Boobie's flat, win the race against Yago and finish Halifax's line: all of it can be gone right after the heist."
+    en: "Before The Cartel Heist, take Vanessa's laptop and the magazines from Boobie's apartment, win the race against Yago and finish Halifax's job chain: all of it can be gone right after the heist."
   based_on: [ch3-heist-closes-missables, ch3-bayside-items-lost, ch3-race-against-yago, ch3-halifax-finish-in-chapter]
 
 - id: tip-ch3-mission-loot
@@ -11,7 +11,7 @@
   priority: 2
   advice:
     ru: "В миссиях The Missing Link, Safe Word и Bricked Up осматривайтесь: пистолет Монти, Kalinga .50 и сумку с $3 500 можно взять только во время миссии."
-    en: "Look around in The Missing Link, Safe Word and Bricked Up: you can only take Monty's pistol, the Kalinga .50 and the $3,500 bag during the mission."
+    en: "Look around in The Missing Link, Safe Word and Bricked Up: Monty's pistol, the Kalinga .50 and the bag with $3,500 can only be taken during those missions."
   based_on: [ch3-monty-pistol, ch3-safe-word-kalinga, ch3-bricked-up-bag]
 
 - id: tip-ch3-save-before-port-gellhorn

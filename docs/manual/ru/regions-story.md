@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
 
 ## Факты
 
@@ -19,10 +19,10 @@
 - В конце главы 1 дом Джейсона в Key Lento сгорает. Источники: [Insider Gaming, What Happens If You Go Back to Jason's House](https://insider-gaming.com/jasons-house-gta-6-what-happens-return/), [Beebom, GTA 6 Safehouse Locations](https://beebom.com/gta-6-safehouse-locations/). Уверенность: средняя.
 - Банк Sinfrontera National Bank стоит в Tequesta. Его грабят в миссии The Cartel Heist в конце главы 3. Источники: [VGC, GTA 6 Sinfrontera](https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough-how-to-scope-out-the-bank/), [gta.wiki, Sinfrontera National Bank](https://gta.wiki/w/Sinfrontera_National_Bank). Уверенность: средняя.
 - Миссии главы 4 Too Much Baggage и VCIA Takedown проходят в аэропорту Vice City (VCIA). Источники: [Beebom, GTA 6 Missions List and Walkthrough](https://beebom.com/gta-6-missions-list-walkthrough/), [KeenGamer, All Chapters and Story Missions in Order](https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/). Уверенность: средняя.
-- Джейсон забирает Люсию из тюрьмы Hamlet Correctional и везёт в бар Rusty Anchor в Key Lento. Источники: [Beebom, GTA 6 Coming Home Mission Guide](https://beebom.com/gta-6-coming-home-mission/), [All Things How, GTA 6 Prison Location](https://allthings.how/gta-6-prison-location/). Уверенность: средняя.
 - Миссия Dubious Provenance из главы 3 проходит в Capri: сначала антикварная лавка Evelyn Andrews Antiques, потом дом, откуда начинается погоня. Источники: [KeenGamer, Benedict Halifax Dubious Provenance Walkthrough](https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/), [VGC, Dubious Provenance walkthrough: Should you trust Halifax?](https://www.videogameschronicle.com/guide/gta-6-dubious-provenance-walkthrough-should-you-trust-halifax/), [Screen Rant, GTA 6: Should You Give Halifax The Statue In Dubious Provenance](https://screenrant.com/gta-6-should-halifax-statue-dubious-provenance/). Уверенность: средняя.
 - В Discharge Time, последней миссии главы 1, Люсия ищет Джейсона в Vice City Hospital. Он лежит в палате 203 на втором этаже. Источники: [Beebom, GTA 6 Discharge Time Mission Guide](https://beebom.com/gta-6-discharge-time-mission/), [GTA BOOM, GTA 6 Discharge Time Walkthrough and Hospital Escape Guide](https://www.gtaboom.com/gta-6-discharge-time-walkthrough-05d7), [gta.wiki, Discharge Time](https://gta.wiki/w/Discharge_Time). Уверенность: средняя.
 - В миссии Meet the Heders Джейсон и Люсия ужинают с Брайаном и Лори в Effluvia, баре на крыше в Vice City. Источники: [Game Rant, GTA 6 Meet the Heders: What Happens If You Don't Choose Surf & Turf?](https://gamerant.com/gta-6-meet-the-heders-choose-surf-turf/), [gta.wiki, GTA 6 Meet The Heders](https://gta.wiki/w/Meet_the_Heders), [GTA BOOM, How to Complete Meet the Heders and Keep the SCOOP Tool in GTA 6](https://www.gtaboom.com/gta-6-meet-the-heders-walkthrough-4c06). Уверенность: низкая.
+- Миссия Starting From Zero идёт через весь Vice City: из Southside на Aqua Stadium, потом на склад Big House Storage в Crosstown и в отель. Источники: [PowerPyx, Starting From Zero](https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/), [VGC, Starting From Zero Walkthrough](https://www.videogameschronicle.com/guide/gta-6-starting-from-zero-walkthrough/), [gta.wiki, Starting From Zero](https://gta.wiki/w/Starting_From_Zero). Уверенность: средняя.
 
 ## Спорное
 
@@ -30,3 +30,6 @@
 
 - Вариант 1: Y Hotel, убежище главы 4 (номер 701), стоит в Washington Beach. Источники: [Beebom, GTA 6 Safehouse Locations](https://beebom.com/gta-6-safehouse-locations/), [VGC, GTA 6 Company Cars walkthrough](https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/), [gta.wiki, Ocean Beach (mission)](https://gta.wiki/w/Ocean_Beach_(mission)).
 - Вариант 2: Y Hotel стоит в Ocean Beach. Источники: [Red Bull, Garages](https://www.redbull.com/us-en/gta-6-garages), [AllThings.How, GTA 6 Y Hotel Guide: Suite 701](https://allthings.how/gta-6-y-hotel-guide/).
+
+- Вариант 1: Джейсон забирает Люсию из тюрьмы Hamlet Correctional и везёт в бар Rusty Anchor в Key Lento. Источники: [Beebom, GTA 6 Coming Home Mission Guide](https://beebom.com/gta-6-coming-home-mission/), [All Things How, GTA 6 Prison Location](https://allthings.how/gta-6-prison-location/).
+- Вариант 2: Джейсон забирает Люсию из тюрьмы Leonida State Prison в округе Kelly. Источники: [Beebom, All GTA 6 Locations in Leonida](https://beebom.com/gta-6-locations/).

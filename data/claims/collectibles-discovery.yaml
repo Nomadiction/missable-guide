@@ -307,21 +307,6 @@ claims:
       - source: playerone-animals
         note: "Охота не нужна"
 
-  - id: hunting-opens-ch2
-    statement:
-      ru: "Охота для Брета открывается в главе 2, и проходят её за Джейсона."
-      en: "Hunting for Bret opens in Chapter 2, and you play it as Jason."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: keengamer-hunting
-        note: "Глава 2, Джейсон"
-      - source: thegamer-trophy-guide
-        note: "После Coffee Break, Джейсон"
 
   - id: animals-progress
     statement:
@@ -448,25 +433,6 @@ claims:
           - source: dexerto-meditation-map
             note: "То же"
 
-  - id: meditation-ascent-last
-    statement:
-      ru: "Последняя медитация, Ascent на Mount Kalaga, открывается только после всех остальных."
-      en: "The last meditation, Ascent on Mount Kalaga, opens only after all the others."
-    status: verified
-    confidence: medium
-    spoiler: 1
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: keengamer-meditation
-        note: "Последняя"
-      - source: beebom-meditation
-        note: "Последняя"
-      - source: gamerant-meditation
-        note: "После всех"
-      - source: vgc-meditation
-        note: "После всех за обоих"
 
   - id: meditation-map-icons
     statement:

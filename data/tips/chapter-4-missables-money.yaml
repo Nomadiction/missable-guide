@@ -10,15 +10,15 @@
   topic: chapter-4-missables-money
   priority: 2
   advice:
-    ru: "В финальной перестрелке VCIA Takedown подберите LMG-6 Франциско до посадки в фургон."
-    en: "In the final VCIA Takedown shootout, pick up Francisco's LMG-6 before getting in the van."
+    ru: "В финальной перестрелке VCIA Takedown подберите LMG 6 Франциско до посадки в фургон."
+    en: "In the final VCIA Takedown shootout, pick up Francisco's LMG 6 before getting in the van."
   based_on: [ch4-lmg6]
 
 - id: tip-ch4-answer-shayna
   topic: chapter-4-missables-money
   priority: 2
   advice:
-    ru: "Не откладывайте звонок Шайны, когда играете за Люсию: миссия с песочными часами пропадёт, если её игнорировать."
+    ru: "Не откладывайте звонок Шейны, когда играете за Люсию: миссия с песочными часами пропадёт, если её игнорировать."
     en: "Don't put off Shayna's call when you play as Lucia: the hourglass mission vanishes if you ignore it."
   based_on: [ch4-free-call]
 

@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 1.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
 
 ## Советы
 
@@ -16,7 +16,7 @@
 
 ## Факты
 
-- У Джейсона и Люсии по три стата, и у каждого героя они свои. Strength поднимает запас здоровья, Cardio запас выносливости, а с Focus дольше длится замедление Combat Focus. Источники: [Screen Rant, Permanent Stat Increases](https://screenrant.com/gta-6-permanent-stat-strength-cardio-focus-increase/), [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide), [PowerPyx, How to Increase Character Stats](https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus). Уверенность: средняя.
+- У Джейсона и Люсии по три стата, у каждого героя они свои, и в каждом по четыре уровня. Strength поднимает запас здоровья, Cardio запас выносливости, а с Focus дольше длится замедление Combat Focus. Источники: [Screen Rant, Permanent Stat Increases](https://screenrant.com/gta-6-permanent-stat-strength-cardio-focus-increase/), [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide), [PowerPyx, How to Increase Character Stats](https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus), [Beebom, How to Increase Stats in GTA 6](https://beebom.com/how-to-increase-stats-in-gta-6/), [Insider Gaming, How Fitness Works in GTA 6](https://insider-gaming.com/how-fitness-works-gta-6-strength-cardio-focus/). Уверенность: средняя.
 - Strength растёт от силовых тренировок, Cardio от бега, велосипеда и плавания, Focus от тиров, гольфа, бильярда, баскетбола, рыбалки и медитации. Источники: [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide), [PowerPyx, How to Increase Character Stats](https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus), [Screen Rant, Permanent Stat Increases](https://screenrant.com/gta-6-permanent-stat-strength-cardio-focus-increase/). Уверенность: средняя.
 - В главе 1 Strength можно качать бесплатно: тренажёры стоят на террасе дома Джейсона. Источники: [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide), [PowerPyx, How to Increase Character Stats](https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus). Уверенность: средняя.
 - Первая медитация, которая поднимает Focus, доступна уже в главе 1, вместе с Люсией у дома Джейсона. Источники: [Screen Rant, Permanent Stat Increases](https://screenrant.com/gta-6-permanent-stat-strength-cardio-focus-increase/), [GTA BOOM, Focus and Stealth Guide](https://www.gtaboom.com/gta-6-focus-stealth-guide-02ba). Уверенность: средняя.
@@ -45,8 +45,8 @@
 Источники расходятся, поэтому показаны все варианты.
 
 - Вариант 1: Бонус к Focus за действия в бою пополняет шкалу в текущем бою. Источники: [Red Bull, Criminal Profile Levels Explained](https://www.redbull.com/int-en/gta-6-criminal-profile-levels-explained), [Screen Rant, Improve Criminal Profile Fast](https://screenrant.com/gta-6-improve-criminal-profile-fast/), [Dexerto, Why Rockstar Added Criminal Profile](https://www.dexerto.com/gta/rockstar-explains-why-gta-6-added-its-criminal-profile-system-3431455/), [GTABase, GTA 6 Criminal Profile Guide](https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho).
-- Вариант 2: Такие действия навсегда поднимают сам стат Focus. Источники: [PowerPyx, How to Increase Character Stats](https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus), [allthings.how, Level Up Focus](https://allthings.how/?p=363441).
-- Вариант 3: Каждое засчитанное действие добавляет 1% к следующему уровню Focus. Источники: [games.gg, How to Increase Focus and Focus Levels](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-increase-focus-and-focus-levels/).
+- Вариант 2: Действия в бою, за которые дают бонус к Focus, навсегда поднимают сам стат Focus. Источники: [PowerPyx, How to Increase Character Stats](https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus), [allthings.how, Level Up Focus](https://allthings.how/?p=363441).
+- Вариант 3: Каждое действие в бою, за которое дают бонус к Focus, добавляет 1% к следующему уровню Focus. Источники: [games.gg, How to Increase Focus and Focus Levels](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-increase-focus-and-focus-levels/).
 
 - Вариант 1: Убийства вооружённых врагов засчитываются, в том числе в миссиях, но сами по себе не опустят профиль ниже Hardened. Ниже его тянут добивание лежачих и убийства мирных и полиции. Источники: [VGC, Criminal Profiles Explained](https://www.videogameschronicle.com/guide/gta-6-criminal-profiles-explained/), [GTABase, GTA 6 Criminal Profile Guide](https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho).
 - Вариант 2: Убийства, которых требует миссия, профиль не портят вовсе. Источники: [Forbes, Clearing Up False Info About Criminal Profile](https://www.forbes.com/sites/paultassi/2026/11/23/clearing-up-false-info-about-the-gta-6-criminal-profile-system/).

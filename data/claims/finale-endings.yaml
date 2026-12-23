@@ -45,7 +45,7 @@ claims:
   - id: endings-factors
     statement:
       ru: "Концовка зависит от четырёх вещей: выбора с Мендесом в Protective Custody, уровня отношений, Criminal Profile каждого героя и суммы в Family Savings."
-      en: "The ending depends on four things: the Mendez choice in Protective Custody, the relationship level, each hero's Criminal Profile and the Family Savings total."
+      en: "The ending depends on four things: the Mendez choice in Protective Custody, the relationship level, each character's Criminal Profile and the Family Savings total."
     status: verified
     confidence: medium
     spoiler: 3
@@ -130,7 +130,7 @@ claims:
   - id: ending-swamp
     statement:
       ru: "Если принять сделку Мендеса, он убьёт обоих героев в болоте."
-      en: "If you take Mendez's deal, he kills both heroes in the swamp."
+      en: "If you take Mendez's deal, he kills both protagonists in the swamp."
     status: verified
     confidence: medium
     spoiler: 3
@@ -152,7 +152,7 @@ claims:
   - id: ending-no-surrender
     statement:
       ru: "Если на мосту выбрать No Surrender, оба героя погибнут в перестрелке у заграждения при любом Criminal Profile."
-      en: "If you pick No Surrender on the bridge, both heroes die in the shootout at the roadblock, whatever their Criminal Profile."
+      en: "If you pick No Surrender on the bridge, both protagonists die in the shootout at the roadblock, whatever their Criminal Profile."
     status: verified
     confidence: medium
     spoiler: 3
@@ -192,7 +192,7 @@ claims:
   - id: ending-best
     statement:
       ru: "В лучшей концовке Джейсон берёт вину на себя и садится в тюрьму. Через два года Люсия выкупает его, и семья живёт вместе с Томасом."
-      en: "In the best ending Jason takes the blame and goes to prison. Two years later Lucia buys his freedom, and the family lives together with Thomas."
+      en: "In the best ending Jason takes the blame and goes to prison. Two years later Lucia buys his freedom, and the family lives together with Tomás."
     status: verified
     confidence: medium
     spoiler: 3
@@ -268,13 +268,13 @@ claims:
   - id: ending-best-profile
     statement:
       ru: "Для лучшей концовки обоим героям нужен профиль Professional."
-      en: "For the best ending both heroes need a Professional profile."
+      en: "For the best ending both characters need a Professional profile."
     status: disputed
     confidence: low
     spoiler: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-endings
         note: "Professional у обоих"
@@ -297,6 +297,8 @@ claims:
             note: "Hardened или Professional"
           - source: gamingbible-endings
             note: "То же"
+          - source: keengamer-best-ending
+            note: "Professional или Hardened"
       - statement:
           ru: "Для лучшей концовки хватает любого профиля ниже Psycho."
           en: "For the best ending any profile below Psycho is enough."
@@ -307,7 +309,7 @@ claims:
   - id: ending-savings-reach-family
     statement:
       ru: "Если в Family Savings есть $2 000 000, деньги дойдут до семьи и в плохой концовке. Эйб привезёт их родным Люсии, а Томас вырастет в большом доме."
-      en: "With $2,000,000 in Family Savings, the money reaches the family even in a bad ending. Abe brings it to Lucia's family, and Thomas grows up in a big house."
+      en: "With $2,000,000 in Family Savings, the money reaches the family even in a bad ending. Abe brings it to Lucia's family, and Tomás grows up in a big house."
     status: verified
     confidence: medium
     spoiler: 3
@@ -360,7 +362,7 @@ claims:
   - id: finale-protective-custody-choice
     statement:
       ru: "В Protective Custody можно застрелить Мендеса или дождаться подсказки Take Deal. От этого зависит, кто поведёт финал: Кэл с Брайаном или Мендес."
-      en: "In Protective Custody you can shoot Mendez or wait for the Take Deal prompt. That decides who leads the finale: Cal and Brian or Mendez."
+      en: "In Protective Custody, you can shoot Mendez or wait for the Take Deal prompt. That decides who leads the finale: Cal and Brian or Mendez."
     status: verified
     confidence: medium
     spoiler: 3
@@ -446,7 +448,7 @@ claims:
   - id: finale-relationship-lock
     statement:
       ru: "После точки невозврата отношения и профиль поменять трудно, а Irredeemable не снять совсем. Надёжный путь: загрузить раннее сохранение."
-      en: "After the point of no return, relationship and profile are hard to change, and Irredeemable can't be undone. The reliable way is to load an earlier save."
+      en: "After the point of no return, it's hard to change your relationship or profile, and Irredeemable can't be undone. The reliable way is to load an earlier save."
     status: disputed
     confidence: low
     spoiler: 3
@@ -471,7 +473,7 @@ claims:
     variants:
       - statement:
           ru: "Профиль и отношения можно менять и после точки невозврата, чтобы получить другую концовку."
-          en: "You can still change profile and relationship after the point of no return to reach another ending."
+          en: "You can still change your profile and relationship after the point of no return to reach another ending."
         sources:
           - source: gamingbible-endings
             note: "Можно менять"
@@ -495,7 +497,7 @@ claims:
   - id: postgame-free-roam
     statement:
       ru: "После титров можно свободно играть дальше, доступны оба героя."
-      en: "After the credits you can keep playing in free roam, with both heroes available."
+      en: "After the credits you can keep playing in free roam, with both characters available."
     status: verified
     confidence: medium
     spoiler: 3
@@ -569,7 +571,7 @@ claims:
   - id: ending-jason-takes-the-fall
     statement:
       ru: "Джейсон останется в тюрьме, если Мендеса застрелили, пара вместе и в хороших отношениях, вы выбрали Swim For It, но в Family Savings меньше $2 000 000. Люсия растит сына, и сын навещает отца."
-      en: "Jason stays in prison if Mendez is shot, the couple is together on good terms and you pick Swim For It, but Family Savings hold less than $2,000,000. Lucia raises their son, and he visits his father in prison."
+      en: "Jason stays in prison if Mendez is shot, the couple is together on good terms and you pick Swim For It, but Family Savings holds less than $2,000,000. Lucia raises their son, and he visits his father in prison."
     status: verified
     confidence: medium
     spoiler: 3

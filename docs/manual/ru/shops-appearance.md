@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 1.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-11.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
 
 ## Советы
 
@@ -43,7 +43,10 @@
 - Голод мешает восстановлению здоровья, пока вы не поедите. Источники: [NiaDB, GTA 6 Body: Weight, Muscle and Gyms](https://meowdb.com/gta6/body), [Gfinity, How to Eat and Drink in GTA 6](https://www.gfinityesports.com/article/how-to-eat-and-drink-in-gta-6-complete-diet-guide), [allthings.how, How to Stop Being Hungry or Tired as Jason and Lucia in GTA 6](https://allthings.how/?p=372941). Уверенность: низкая.
 - В восьми спортзалах нужен абонемент. Цены от $250 в Grand Majestic Gym до $1 800 в Ajax Gym. Источники: [NiaDB, GTA 6 Body: Weight, Muscle and Gyms](https://meowdb.com/gta6/body), [Red Bull, GTA 6 character customisation guide](https://www.redbull.com/int-en/gta-6-character-customisation-guide). Уверенность: низкая.
 - Чтобы восстановить здоровье, выпейте Zombix: L1 и квадрат. Его продают в магазинах, например за $15. Источники: [Beebom, How to Heal in GTA 6](https://beebom.com/how-to-heal-in-gta-6/), [AllThings.How, GTA 6 Alpha Store in Port Gellhorn: Zombix and Food Prices](https://allthings.how/gta-6-alpha-store-port-gellhorn-prices/), [NiaDB, GTA 6 Body: Weight, Muscle and Gyms](https://meowdb.com/gta6/body). Уверенность: средняя.
-- Ломбард покупает коллекционные карты, метеориты и дублоны. Проданная карта остаётся в коллекции. Источники: [Red Bull, Collectible Card Sets](https://www.redbull.com/us-en/gta-6-collectible-card-sets), [NiaDB, GTA 6 Collectibles and 100% Checklist](https://meowdb.com/gta6/collectibles). Уверенность: средняя.
+- Ломбард покупает коллекционные карты, метеориты и дублоны. Источники: [Red Bull, Collectible Card Sets](https://www.redbull.com/us-en/gta-6-collectible-card-sets), [NiaDB, GTA 6 Collectibles and 100% Checklist](https://meowdb.com/gta6/collectibles). Уверенность: средняя.
+- Спортзалы в материковой части Vice City: Grand Majestic Gym ($250) и зал Vice Seven Condominiums ($450) в Tequesta, Zenith ($750) в Downtown и Dynamix Fitness ($600) в Bayside. Абонемент оплачивается один раз. Источники: [Game Rant, All gym locations](https://gamerant.com/gta-6-all-gym-locations/), [PowerPyx, GTA 6 All Gym Locations (Fitness Centers)](https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/), [gtadb.org, landmarks of the GTA VI map (gtadb.org and all contributors)](https://github.com/rolux/gtadb.org/blob/main/map/data/6/landmarks.json). Уверенность: средняя.
+- Бесплатный спортзал один, Muscle Sands на пляже в Ocean Beach. Там же Venus Fitness ($600), а в Washington Beach стоят Ajax Gym ($1 800) и открытый зал у Aichi Condominiums ($950). Источники: [Game Rant, All gym locations](https://gamerant.com/gta-6-all-gym-locations/), [PowerPyx, GTA 6 All Gym Locations (Fitness Centers)](https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/), [gtadb.org, landmarks of the GTA VI map (gtadb.org and all contributors)](https://github.com/rolux/gtadb.org/blob/main/map/data/6/landmarks.json). Уверенность: средняя.
+- Ещё пять тату-салонов: The Inked Mermaid в Key Lento, Layin' Ink в Hamlet, Cross My Heart в Crosstown, Black Spot в Ocean Beach и Freedom Tattoo в Port Gellhorn. Источники: [Game Rant, All Tattoo Shop Locations in GTA 6](https://gamerant.com/gta-6-all-tattoo-shop-locations/), [KeenGamer, All 11 tattoo shop locations](https://www.keengamer.com/articles/guides/gta-6-all-11-tattoo-shop-locations-and-matching-tattoos/). Уверенность: средняя.
 
 ## Спорное
 

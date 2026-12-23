@@ -5,7 +5,7 @@
   priority: 2
   advice:
     ru: "Ездите по местам медитации вдвоём и медитируйте на каждом дважды подряд, переключая героя на месте: Ascent откроется, только когда оба пройдут все восемь мест."
-    en: "Travel to the meditation spots as a pair and meditate twice at each, switching character on site: Ascent opens only once both have done all eight."
+    en: "Travel to the meditation spots as a pair and meditate twice at each, switching characters on site: Ascent opens only once both have done all eight."
   based_on: [meditation-ascent-together, meditation-structure, meditation-unlock-coffee-break]
 
 - id: tip-meditation-lummox-trip

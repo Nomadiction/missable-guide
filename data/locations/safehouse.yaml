@@ -34,7 +34,7 @@
   region: port-gellhorn
   landmark_hint:
     ru: "Мотель Starlet в Port Gellhorn; номер покидают навсегда в миссии Checking Out."
-    en: "The Starlet Motel in Port Gellhorn; the room is left for good in the mission Checking Out."
+    en: "The Starlet Motel in Port Gellhorn; you leave the room for good in the mission Checking Out."
   available_from: chapter-2
   available_until: chapter-2
 
@@ -53,7 +53,7 @@
   district: bayside
   landmark_hint:
     ru: "Bayside Apartments на севере Vice City, квартира 201; её покидают в первой миссии главы 4."
-    en: "Bayside Apartments in the north of Vice City, apartment 201; it is left in the first Chapter 4 mission."
+    en: "Bayside Apartments in the north of Vice City, apartment 201; you leave it in the first Chapter 4 mission."
   available_from: chapter-3
   available_until: chapter-3
 
@@ -70,7 +70,7 @@
   region: vice-beach
   landmark_hint:
     ru: "Седьмой этаж Y Hotel; в каком районе стоит отель, источники расходятся."
-    en: "The seventh floor of the Y Hotel; sources disagree on which neighbourhood the hotel is in."
+    en: "The seventh floor of the Y Hotel; sources disagree on which neighborhood the hotel is in."
   available_from: chapter-4
   available_until: chapter-4
 

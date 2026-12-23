@@ -15,7 +15,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-18.
 | Take out the phone | ↑ |
 | WAiNK app | hold ↑ |
 | Focus | L3 + R3 |
-| Weapon wheel | hold L1 |
+| Weapon and gear wheel | hold L1 |
 | Look behind | hold R3 |
 | Change radio station | ← |
 | Partner menu | hold → |
@@ -53,7 +53,7 @@ Sources: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [Output L
 | Switch shoulder | ← |
 | Detonate explosives | → |
 | Quick swap weapon | △ |
-| Quick throw | hold R1 |
+| Quick explosive throw | hold R1 |
 | Holster weapon | L1 |
 
 Sources: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [Gaming Bible, 19 Helpful Hidden Controller Inputs](https://www.gamingbible.com/news/gta-6-19-helpful-hidden-controller-inputs-ps5-xbox-773139-20261125), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout).
@@ -99,7 +99,7 @@ Sources: [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [Output L
 | --- | --- |
 | Brake | L2 |
 | Sprint | ✕ |
-| Bunnyhop | ○ |
+| Bunny hop | ○ |
 | Bell | L3 |
 | Melee | □ |
 | Dismount | △ |

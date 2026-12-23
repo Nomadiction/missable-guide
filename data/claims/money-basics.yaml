@@ -160,15 +160,17 @@ claims:
     statement:
       ru: "За одно снятие можно взять не больше $20 000, столько же помещается в карман героя."
       en: "A single withdrawal is capped at $20,000, the same as the pocket cash limit."
-    status: unverified
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-buckme-guide
         note: "До $20000 за раз"
+      - source: allthings-atm-withdraw
+        note: "Экран снятия: Account Limit $20000"
 
   - id: money-atm-finder
     statement:
@@ -190,37 +192,22 @@ claims:
 
   - id: money-map-cash-deposits
     statement:
-      ru: "Банкоматы на карте ищите в категории Personal."
-      en: "Look for ATMs on the map under the Personal category."
+      ru: "Банкоматы на карте ищите в категории Personal, строка Cash Deposits."
+      en: "Look for ATMs on the map under the Personal category, in the Cash Deposits row."
     status: verified
     confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-22
     sources:
       - source: beebom-atm-locations
         note: "Банкоматы в категории Personal"
       - source: meowdb-buckme
         note: "Personal, Cash Deposits"
-
-  - id: money-map-cash-deposits-row
-    statement:
-      ru: "В указателе карты банкоматы стоят в категории Personal."
-      en: "In the map index, ATMs are listed under the Personal category."
-    status: verified
-    confidence: medium
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
-    sources:
-      - source: beebom-atm-locations
-        note: "Банкоматы в категории Personal указателя карты, рядом с убежищами и гаражами"
-      - source: meowdb-buckme
-        note: "Personal, строка Cash Deposits"
       - source: theclick-atm
         note: "Personal, Cash Deposits"
+
 
   - id: money-zero-cash-pays-buckme
     statement:
@@ -322,14 +309,14 @@ claims:
 
   - id: money-fee-name
     statement:
-      ru: "Деньги, которые BuckMe списывает при смерти и аресте, называются сбором за обслуживание (maintenance fee)."
-      en: "The money BuckMe takes on death and arrest is called a maintenance fee."
-    status: disputed
-    confidence: low
+      ru: "Деньги, которые BuckMe списывает при смерти и аресте, в игре называются BuckMe Maintenance Fee: ищите эту строку в списке операций банкомата."
+      en: "The money BuckMe takes on death and arrest is called the BuckMe Maintenance Fee in the game: look for that line in the ATM transaction list."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-buckme-guide
         note: "Maintenance fee"
@@ -337,64 +324,29 @@ claims:
         note: "Maintenance fee с Checking"
       - source: meowdb-buckme
         note: "Maintenance fee"
-    variants:
-      - statement:
-          ru: "При смерти списывается больничный сбор (hospital fee), при аресте сбор за освобождение (release или bailout fee)."
-          en: "Death charges a hospital fee, arrest a release or bailout fee."
-        sources:
-          - source: gamerant-die-or-surrender
-            note: "Hospital и release fee"
-          - source: gamerant-arrested
-            note: "Bailout fee"
+      - source: allthings-die-money
+        note: "BuckMe Maintenance Fee в справке игры и в списке банкомата"
 
-  - id: money-owned-weapons-death
+
+  - id: money-bags-respawn-message
     statement:
-      ru: "Купленное оружие после смерти не пропадает: заберите его в багажнике своей машины или в шкафчике Ammu-Nation (Manage Weapons)."
-      en: "You keep the weapons you bought when you die: pick them up from your car's trunk or an Ammu-Nation locker (Manage Weapons)."
+      ru: "Сумки с добычей, которые вы несёте, при смерти или аресте обычно пропадают. Если полиция забрала машину на штрафстоянку, сумки из неё либо пропали, либо лежат в багажнике полицейской машины рядом. Поэтому приезжайте туда сами и проверьте патрульные машины."
+      en: "Loot bags you carry are usually lost on death or arrest. If the police impound your car, the bags in it are either lost or locked in the trunk of a police car nearby. So go to the lot yourself and search the patrol cars."
     status: verified
     confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
+      - source: keengamer-impound
+        note: "Подсказка игры: сумки пропали или лежат в полицейской машине рядом"
+      - source: leonidalist-loot-bag
+        note: "Та же подсказка из справки"
+      - source: allthings-die-money
+        note: "Сумки при себе скорее всего пропадут"
       - source: gamerant-die-or-surrender
-        note: "Своё оружие возвращается"
-      - source: gtaboom-die
-        note: "Шкафчик или багажник"
-      - source: meowdb-buckme
-        note: "Багажник или шкафчик"
-
-  - id: money-bags-respawn-message
-    statement:
-      ru: "После смерти игра пишет, пропали сумки с добычей или их можно вернуть, а возвратные отмечены на карте как Impounded."
-      en: "After death the game says whether your stash bags were lost or can be recovered, and recoverable ones show on the map as Impounded."
-    status: unverified
-    confidence: low
-    spoiler: 0
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-14
-    sources:
-      - source: gtaboom-die
-        note: "Сообщение: пропали или вернуть"
-      - source: meowdb-buckme
-        note: "Метка Impounded"
-    variants:
-      - statement:
-          ru: "Сумки при себе после смерти теряются, а сумки в эвакуированной машине можно вернуть вместе с машиной."
-          en: "Bags you carry are lost on death, while bags in an impounded car can be recovered with the car."
-        sources:
-          - source: gamesgg-die-arrested
-            note: "Сумки при себе теряются"
-          - source: gamingpromax-arrested
-            note: "Сумки в машине можно забрать со штрафстоянки"
-      - statement:
-          ru: "Все сумки с добычей при себе теряются, и сумки в багажнике эвакуированной машины тоже пропадают."
-          en: "All stash bags you carry are lost, and bags in the trunk of an impounded vehicle are lost too."
-        sources:
-          - source: gamerant-die-or-surrender
-            note: "Сумки при себе и в багажнике эвакуированной машины теряются"
+        note: "Сумки при себе теряются"
 
   - id: money-mission-arrest
     statement:
@@ -414,22 +366,24 @@ claims:
 
   - id: money-atm-needs-account
     statement:
-      ru: "До миссии Buck Me банкомат не работает: игра сообщает, что нужен счёт."
-      en: "Before the Buck Me mission ATMs do not work: the game says you need an account."
-    status: unverified
-    confidence: low
+      ru: "Банкоматы не работают, пока вы не пройдёте миссию Buck Me в главе 1 и не получите счёт BuckMe."
+      en: "ATMs don't work until you finish the Buck Me mission in Chapter 1 and get a BuckMe account."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: insidergaming-bank-account
         note: "Уведомление у банкомата"
+      - source: tposegaming-atm
+        note: "До Buck Me банкомат не работает"
 
   - id: money-spending
     statement:
       ru: "В сюжете деньги уходят в основном на машины (регистрация, ремонт, тюнинг), гаражи, внешность (одежда, причёски, татуировки), оружие с обвесами и патронами и абонементы в спортзалы."
-      en: "In the story your money goes mostly on cars (registration, repairs, mods), garages, looks (clothes, haircuts, tattoos), weapons with attachments and ammo, and gym memberships."
+      en: "In the story your money goes mostly to cars (registration, repairs, mods), garages, looks (clothes, haircuts, tattoos), weapons with attachments and ammo, and gym memberships."
     status: verified
     confidence: medium
     spoiler: 0
@@ -469,12 +423,14 @@ claims:
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-buckme-guide
         note: "До $1000"
       - source: beebom-deposit-buckme
         note: "Наличные до $999"
+      - source: gamesradar-buckme
+        note: "Порог $1000"
 
   - id: money-account-full
     statement:

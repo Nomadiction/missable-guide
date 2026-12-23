@@ -85,7 +85,7 @@ claims:
   - id: sleep-preset-times
     statement:
       ru: "После сна вы проснётесь около 7:00, 12:30, 18:00 или в полночь. Точный час выбрать нельзя."
-      en: "Sleep wakes you at about 7:00, 12:30, 18:00 or midnight. You can't pick an exact hour."
+      en: "Sleep wakes you at about 7 AM, 12:30 PM, 6 PM or midnight. You can't pick an exact hour."
     status: verified
     confidence: low
     spoiler: 1
@@ -192,7 +192,7 @@ claims:
     statement:
       ru: "Полные игровые сутки длятся 144 реальные минуты: 6 минут на игровой час."
       en: "A full in-game day lasts 144 real minutes: 6 minutes per in-game hour."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
@@ -209,13 +209,6 @@ claims:
         note: "144 минуты, 6 минут на час"
       - source: tech4gamers-time-sleep
         note: "6 минут на игровой час"
-    variants:
-      - statement:
-          ru: "Полные игровые сутки длятся 120 реальных минут: 5 минут на игровой час."
-          en: "A full in-game day lasts 120 real minutes: 5 minutes per in-game hour."
-        sources:
-          - source: thegamer-day-length
-            note: "120 минут"
 
   - id: clock-on-phone
     statement:
@@ -315,8 +308,8 @@ claims:
 
   - id: ch2-clock-bug-fixed
     statement:
-      ru: "Ошибку, из-за которой в главе 2 не шло время суток, исправило обновление от 2026-11-30."
-      en: "A bug that stopped the time of day in Chapter 2 was fixed by the 2026-11-30 update."
+      ru: "Ошибку, из-за которой в главе 2 не шло время суток, исправило обновление от 30 ноября."
+      en: "A bug that stopped the time of day in Chapter 2 was fixed by the November 30 update."
     status: verified
     confidence: medium
     spoiler: 1
@@ -329,8 +322,8 @@ claims:
 
   - id: weather-bug-fixed
     statement:
-      ru: "На старте погода могла подолгу не меняться. Rockstar исправила это 2026-11-23, а 2026-11-30 исправила застрявшую или слишком быструю смену погоды."
-      en: "At launch the weather could stay the same for long stretches. Rockstar fixed it on 2026-11-23, then fixed stuck or very fast weather changes on 2026-11-30."
+      ru: "На старте погода могла подолгу не меняться. Rockstar исправила это 23 ноября, а 30 ноября исправила застрявшую или слишком быструю смену погоды."
+      en: "At launch the weather could stay the same for long stretches. Rockstar fixed it on November 23, then fixed stuck or very fast weather changes on November 30."
     status: verified
     confidence: medium
     spoiler: 1
@@ -436,7 +429,7 @@ claims:
   - id: photo-studio-lights
     statement:
       ru: "В Photo Studio можно поставить до пяти источников света и настроить их цвет, яркость, размер и угол луча."
-      en: "In Photo Studio you can place up to five lights and adjust their colour, intensity, size and beam angle."
+      en: "In Photo Studio you can place up to five lights and adjust their color, intensity, size and beam angle."
     status: verified
     confidence: medium
     spoiler: 1
@@ -555,31 +548,28 @@ claims:
 
   - id: photo-studio-poses
     statement:
-      ru: "В Photo Studio можно менять позы и выражения лиц героев."
-      en: "Photo Studio can change the characters' poses and facial expressions."
-    status: disputed
-    confidence: low
+      ru: "Позы и выражения лица выбираются в селфи-камере телефона, в Photo Studio их поменять нельзя."
+      en: "Poses and facial expressions are chosen in the phone's selfie camera. Photo Studio can't change them."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
-      - source: screenrant-photo-mode
-        note: "Первый источник, статья общая"
-    variants:
-      - statement:
-          ru: "Позы и выражения лица выбирают в селфи-камере телефона, а в Photo Studio героя можно только скрыть или показать."
-          en: "Poses and facial expressions are chosen in the phone's selfie camera; Photo Studio only lets you hide or show the character."
-        sources:
-          - source: gamerant-photo-mode-selfie
-            note: "В Photo Studio поз нет"
-          - source: beebom-photo-mode
-            note: "Позы только в селфи"
+      - source: beebom-photo-mode
+        note: "Позы только в селфи"
+      - source: gamerant-photo-mode-selfie
+        note: "В Photo Studio поз нет"
+      - source: gamingst-photo-studio
+        note: "В Photo Studio поз нет"
+      - source: allthings-selfie
+        note: "Позы и выражения в селфи-камере"
 
   - id: phone-camera-rear
     statement:
       ru: "Основная камера телефона приближает до 5x (крестовина вверх и вниз), в ней 17 фильтров (влево и вправо). L3 включает сетку 3x3, L1 вспышку."
-      en: "The phone's rear camera zooms up to 5x (D-pad up and down) and has 17 filters (left and right). L3 turns on a 3x3 grid, L1 a light."
+      en: "The phone's rear camera zooms up to 5x (D-pad up and down) and has 17 filters (left and right). L3 turns on a 3x3 grid, L1 the flash."
     status: verified
     confidence: medium
     spoiler: 1
@@ -626,8 +616,8 @@ claims:
 
   - id: phone-gallery-full-bug-fixed
     statement:
-      ru: "Ошибку, из-за которой галерея телефона показывалась заполненной, исправило обновление от 2026-11-30."
-      en: "A bug that showed the phone gallery as full was fixed by the 2026-11-30 update."
+      ru: "Ошибку, из-за которой галерея телефона показывалась заполненной, исправило обновление от 30 ноября."
+      en: "A bug that showed the phone gallery as full was fixed by the November 30 update."
     status: verified
     confidence: medium
     spoiler: 1

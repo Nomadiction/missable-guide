@@ -139,7 +139,7 @@ claims:
   - id: ch5-abe-fee-150k
     statement:
       ru: "Второй гонорар Эйба, $150 000, оплатите через BuckMe с текущего счёта: без него Protective Custody не откроется."
-      en: "Pay Abe's second fee of $150,000 through BuckMe from checking: Protective Custody stays locked without it."
+      en: "Pay Abe's second fee of $150,000 through BuckMe from your Checking account: Protective Custody stays locked without it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -157,7 +157,7 @@ claims:
   - id: ch5-checking-frozen
     statement:
       ru: "В начале главы 5 текущий счёт заморожен."
-      en: "At the start of Chapter 5 the checking account is frozen."
+      en: "At the start of Chapter 5 your Checking account is frozen."
     status: verified
     confidence: medium
     spoiler: 2
@@ -191,7 +191,7 @@ claims:
   - id: ch5-unfreeze-after-savage-glory
     statement:
       ru: "После Operation Savage Glory текущий счёт разморозят."
-      en: "After Operation Savage Glory, your checking account is unfrozen."
+      en: "After Operation Savage Glory, your Checking account is unfrozen."
     status: verified
     confidence: low
     spoiler: 2
@@ -206,34 +206,17 @@ claims:
       - source: powerpyx-savage-glory
         note: "В конце миссии возвращается всё, что отобрали до главы 5; счёт прямо не назван, фраза засчитана как его возврат, docs/decisions/2026-12-18_recheck-majority.md"
 
-  - id: ch5-family-savings-no-withdraw
-    statement:
-      ru: "Деньги из Family Savings не снять: потратить или потерять их там нельзя."
-      en: "You can't withdraw money from Family Savings: it's never spent or lost there."
-    status: verified
-    confidence: medium
-    spoiler: 2
-    platforms: [ps5]
-    patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
-    sources:
-      - source: beebom-best-ending
-        note: "Не снимаются"
-      - source: playerone-family-savings
-        note: "То же"
-      - source: keengamer-buckme-guide
-        note: "То же"
 
   - id: ch5-savings-transfer-method
     statement:
-      ru: "Чтобы пополнить Family Savings, положите наличные на текущий счёт через банкомат, а потом переведите их в приложении BuckMe кнопкой Buck Yourself. Снять их оттуда нельзя."
-      en: "To top up Family Savings, put your cash into Checking at an ATM, then move it with the Buck Yourself button in the BuckMe app. You can't withdraw it from there."
+      ru: "Чтобы пополнить Family Savings, положите наличные на текущий счёт через банкомат, а потом переведите их в приложении BuckMe кнопкой Buck Yourself. Снять, потратить или потерять их там нельзя."
+      en: "To top up Family Savings, put your cash into Checking at an ATM, then move it with the Buck Yourself button in the BuckMe app. Once it's in Family Savings, you can't withdraw, spend or lose it."
     status: verified
     confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: beebom-best-ending
         note: "Банкомат"
@@ -268,7 +251,7 @@ claims:
   - id: ch5-pegassi-residences
     statement:
       ru: "После Operation Savage Glory откроется убежище Pegassi Residences, пентхаус Джорджо."
-      en: "After Operation Savage Glory you unlock the Pegassi Residences safehouse, Giorgio's penthouse."
+      en: "After Operation Savage Glory, you unlock the Pegassi Residences safehouse, Giorgio's penthouse."
     status: verified
     confidence: medium
     spoiler: 2
@@ -368,7 +351,7 @@ claims:
   - id: ch5-patch-no-chapter-5
     statement:
       ru: "В заметках патча 930.087.001 нет ни одной миссии главы 5: в записи от 8 декабря названы Fully Catered, Power Play и The Cartel Heist."
-      en: "The 930.087.001 patch notes don't mention any Chapter 5 mission: the 8 December entry names Fully Catered, Power Play and The Cartel Heist."
+      en: "The 930.087.001 patch notes don't mention any Chapter 5 mission: the December 8 entry names Fully Catered, Power Play and The Cartel Heist."
     status: verified
     confidence: high
     spoiler: 2

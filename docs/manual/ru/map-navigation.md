@@ -2,7 +2,9 @@
 
 Страница собрана скриптом из `data/`. Руками не править: правка делается в данных.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
+Внимание, спойлеры уровня 1.
+
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
 
 ## Советы
 
@@ -31,6 +33,7 @@
 - В режиме Dynamic миникарта скрыта, пока вы не сядете за руль или не поставите точку на карте. Источники: [Beebom, GTA 6 Minimap and Compass Navigation Guide](https://beebom.com/gta-6-minimap-and-compass-navigation-experience-guide/), [Game Rant, How to Turn Off the Minimap in GTA 6 (Keep Compass & GPS Tones)](https://gamerant.com/gta-6-turn-off-minimap-keep-compass-gps/). Уверенность: средняя.
 - Туман на карте сходит целыми участками, а не кругом вокруг вас. Достаточно попасть на участок, и он откроется весь, объезжать каждый угол не нужно. Источники: [Beebom, How to Unfog GTA 6 Map and Reveal It](https://beebom.com/how-to-remove-map-fog-in-gta-6/), [Push Square, GTA 6: Map Fog Explained & How to Clear It](https://www.pushsquare.com/guides/gta-6-map-fog-explained-and-how-to-clear-it). Уверенность: средняя.
 - Песочные часы на значке необязательного задания на карте значат, что у него есть срок. Если долго не браться, задание пропадёт навсегда. Источники: [ComicBook.com, Every Major Missable Mission Reward by Chapter](https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/). Уверенность: средняя.
+- Открывать туман на карте лучше на кукурузнике Bottcher Duster, а не на истребителе: топлива у него больше и погони за ним нет. Источники: [Beebom, How to Unfog GTA 6 Map and Reveal It](https://beebom.com/how-to-remove-map-fog-in-gta-6/), [GamesFuze, Best early plane location](https://gamesfuze.com/locations/best-early-plane-location-in-gta-6-unlock-map-fast/). Уверенность: низкая.
 
 ## Спорное
 

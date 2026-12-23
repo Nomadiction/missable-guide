@@ -34,6 +34,7 @@ sections:
       - unique-mahi-nipper
       - unique-shop-variants-prices
       - unique-jack-sheepe-hl38
+      - unique-jack-sheepe-ultimate
       - unique-darknite-drifter
       - unique-big-shots-variants
       - unique-nite-raptor-k17
@@ -64,6 +65,7 @@ sections:
       - unique-clunker-556
       - unique-unpacked-comshot
       - unique-killtelligence-sm69
+      - unique-turnt-nipper
 
 claims:
   - id: unique-weapons-per-store
@@ -126,12 +128,12 @@ claims:
     statement:
       ru: "Уникальных вариантов оружия 130."
       en: "There are 130 unique weapon variants."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-weapons-list
         note: "130"
@@ -141,15 +143,10 @@ claims:
         note: "130"
       - source: allthings-weapon-count
         note: "Счётчик 0 из 130"
-    variants:
-      - statement:
-          ru: "Уникальных вариантов оружия 127."
-          en: "There are 127 unique weapon variants."
-        sources:
-          - source: pcgamer-unique-weapons
-            note: "127"
-          - source: outputlag-unique-weapons
-            note: "То же"
+      - source: outputlag-unique-weapons
+        note: "127 в обычном издании, ещё три из Ultimate Edition"
+      - source: pcgamer-unique-weapons
+        note: "127, без оружия Ultimate Edition"
 
   - id: unique-nipper-free
     statement:
@@ -227,8 +224,8 @@ claims:
 
   - id: unique-francisco-lmg
     statement:
-      ru: "В VCIA Takedown (глава 4) подберите Francisco's LMG 6 до отъезда в фургоне. Потом его, возможно, уже не получить."
-      en: "In VCIA Takedown (Chapter 4), pick up Francisco's LMG 6 before you leave in the van. You may not be able to get it later."
+      ru: "В VCIA Takedown (глава 4) подберите Francisco's LMG 6 до отъезда в фургоне. Его можно упустить навсегда."
+      en: "In VCIA Takedown (Chapter 4), pick up Francisco's LMG 6 before you leave in the van. You can miss it for good."
     status: verified
     confidence: low
     spoiler: 2
@@ -301,7 +298,7 @@ claims:
   - id: unique-hunter-cabin-pair
     statement:
       ru: "В болотах Pelican Valley можно бесплатно взять два уникальных ствола. Swamp Bait Akulus лежит в разрушенной хижине у воды, а Cruel Huntsman's SM-69 на мостках у охотничьей хижины."
-      en: "You can pick up two unique guns for free in the Pelican Valley swamps. The Swamp Bait Akulus lies in a ruined cabin by the water, the Cruel Huntsman's SM-69 on the walkway of a hunting cabin."
+      en: "You can pick up two unique guns for free in the Pelican Valley swamps. The Swamp Bait Akulus lies in a ruined cabin by the water, and the Cruel Huntsman's SM-69 is on the walkway of a hunting cabin."
     status: verified
     confidence: medium
     spoiler: 2
@@ -528,14 +525,39 @@ claims:
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-22
     sources:
       - source: screenrant-unique-weapons
         note: "$2260, Biff's Gun Supply, Ambrosia"
       - source: meowdb-unique-weapons
         note: "$2260, Biff's Gun Supply"
       - source: keengamer-weapons-list
-        note: "$2260, Ambrosia, с пометкой Requires Ultimate Edition"
+        note: "$2260, Ambrosia"
+      - source: powerpyx-weapon-variants
+        note: "$2260, Ambrosia, про издание не пишет"
+
+  - id: unique-jack-sheepe-ultimate
+    statement:
+      ru: "Для Jack Sheepe H&L .38 нужна Ultimate Edition."
+      en: "The Jack Sheepe H&L .38 requires the Ultimate Edition."
+    status: disputed
+    confidence: low
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-weapons-list
+        note: "Пометка Requires Ultimate Edition, другие гайды её не ставят"
+      - source: gmtreks-jack-sheepe
+        note: "Только Ultimate Edition"
+    variants:
+      - statement:
+          ru: "Outputlag описывает Jack Sheepe H&L .38 как обычное оружие из Biff's Gun Supply за $2 260 и среди стволов Ultimate Edition его не называет."
+          en: "Outputlag lists the Jack Sheepe H&L .38 as a regular weapon at Biff's Gun Supply for $2,260 and does not name it among the Ultimate Edition guns."
+        sources:
+          - source: outputlag-unique-weapons
+            note: "Biff's Gun Supply, $2 260, нет среди оружия Ultimate Edition"
 
   - id: unique-clunker-556
     statement:
@@ -668,7 +690,7 @@ claims:
   - id: unique-unpacked-comshot
     statement:
       ru: "Unpacked Comshot 12 стоит за дверью ванной на втором этаже дома на северо-западном берегу Key Lento."
-      en: "The Unpacked Comshot 12 stands behind the upstairs bathroom door of a house on the north-west shore of Key Lento."
+      en: "The Unpacked Comshot 12 stands behind the upstairs bathroom door of a house on the northwest shore of Key Lento."
     status: verified
     confidence: medium
     spoiler: 1
@@ -691,10 +713,12 @@ claims:
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-22
     sources:
       - source: keengamer-weapons-list
         note: "Даёт Брет в начале охоты, глава 2"
+      - source: vandal-bret
+        note: "Глава 2, но как награда за миссию"
     variants:
       - statement:
           ru: "Killtelligence SM-69 дают в награду за охоту на оленя на Mount Kalaga: это задание Брета после главы 3."
@@ -702,3 +726,19 @@ claims:
         sources:
           - source: screenrant-unique-weapons
             note: "Награда за охоту на оленя после главы 3"
+
+  - id: unique-turnt-nipper
+    statement:
+      ru: "Turnt Nipper .38 можно взять бесплатно на краю Bobcat Key, у Bobcat Bight. Там на сосне висит разбившийся параплан: отстрелите стропы, чтобы он упал, и заберите пистолет."
+      en: "The Turnt Nipper .38 is free at the tip of Bobcat Key, by Bobcat Bight. A crashed paraglider hangs in a pine there: shoot the lines so it drops, then take the pistol."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-early-unique-weapons
+        note: "Bobcat Bight, стропы"
+      - source: beebom-easter-eggs
+        note: "Край Bobcat Key, параплан"

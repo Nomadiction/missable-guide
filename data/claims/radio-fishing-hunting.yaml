@@ -107,7 +107,7 @@ claims:
   - id: radio-talk-stations
     statement:
       ru: "На станциях The Wipe и WKTT только говорят, музыки там нет. На The Wipe звонки слушателей и сатира, на WKTT политические комментарии."
-      en: "The Wipe and WKTT are talk stations with no music. The Wipe has listener calls and satire, WKTT has political commentary."
+      en: "The Wipe and WKTT are talk stations with no music. The Wipe has listener calls and satire, and WKTT has political commentary."
     status: verified
     confidence: medium
     spoiler: 1
@@ -175,7 +175,7 @@ claims:
   - id: radio-controls
     statement:
       ru: "Чтобы выбрать радиостанцию на PS5, держите влево на крестовине, переключайте L1, R1 или правым стиком и отпустите. Так же радио работает на велосипеде, в лодке, в самолёте и на приёмниках в мире."
-      en: "To pick a radio station on PS5, hold D-pad left, choose with L1, R1 or the right stick, then release. It works the same on bikes, boats, planes and world radios."
+      en: "To pick a radio station on PS5, hold D-pad left, choose with L1, R1 or the right stick, then release. It works the same on bicycles, boats, planes and radios around the world."
     status: verified
     confidence: medium
     spoiler: 1
@@ -315,18 +315,24 @@ claims:
   - id: radio-sniper-poster-ch3
     statement:
       ru: "Один из четырёх постеров The Sniper of La Perle висит наверху в Jack of Hearts. Добраться до него можно только с главы 3."
-      en: "One of the four posters for The Sniper of La Perle is upstairs at Jack of Hearts. You can reach it only from Chapter 3."
+      en: "One of the four posters for The Sniper of La Perle is upstairs at the Jack of Hearts. You can't reach it before Chapter 3."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: vgc-radio
         note: "Нужна глава 3"
       - source: vice-radio-songs
         note: "Открывается по сюжету"
+      - source: keengamer-secret-radio
+        note: "С главы 3"
+      - source: thegamer-radio
+        note: "Недоступен до главы 3"
+      - source: screenrant-radio
+        note: "Открывается в главе 3"
 
   - id: fishing-controls
     statement:
@@ -456,14 +462,14 @@ claims:
 
   - id: fishing-study-vs-catch
     statement:
-      ru: "Рыбу можно записать в справочник животных, не поймав: подплывите близко и зажмите R1, чтобы изучить её. Для испытаний по рыбалке это не улов."
-      en: "You can log a fish in the animal compendium without catching it: swim close and hold R1 to study it. For fishing challenges this doesn't count as a catch."
-    status: disputed
+      ru: "Рыбу можно записать в справочник животных, не поймав: подплывите близко и зажмите R1, чтобы изучить её."
+      en: "You can log a fish in the animal compendium without catching it: swim close and hold R1 to study it."
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-all-fish
         note: "Изучить под водой"
@@ -471,13 +477,6 @@ claims:
         note: "Изучить R1 или поймать"
       - source: playerone-fishing
         note: "Рыбу вносят, изучив вблизи"
-    variants:
-      - statement:
-          ru: "Рыба попадает в справочник животных, только если её поймать."
-          en: "A fish is logged in the animal compendium only when you catch it."
-        sources:
-          - source: redbull-wildlife
-            note: "Только поимка"
 
   - id: fishing-boat
     statement:
@@ -502,7 +501,7 @@ claims:
   - id: fishing-cal-chain
     statement:
       ru: "После первого задания Кэл просит Atlantic Spadefish тяжелее 6 фунтов: её ловят на среднюю морскую приманку в Leonida Straits, к югу от Key Lento. Потом нужны Channel Catfish, Permit и Cobia, для последних понадобится большая морская приманка."
-      en: "After his first fishing challenge Cal asks for an Atlantic Spadefish over 6 lb: use the Medium Saltwater lure in Leonida Straits, south of Key Lento. Then come a Channel Catfish, a Permit and a Cobia, and the last ones need the Large Saltwater lure."
+      en: "After his first fishing challenge, Cal asks for an Atlantic Spadefish over 6 lb: use the Medium Saltwater lure in Leonida Straits, south of Key Lento. Then come a Channel Catfish, a Permit and a Cobia, and the last ones need the Large Saltwater lure."
     status: verified
     confidence: medium
     spoiler: 1
@@ -584,13 +583,13 @@ claims:
   - id: hunting-veteran-hunted
     statement:
       ru: "Охота открывается в главе 2 побочной миссией Брета Фогеля Veteran Hunted. Она начинается на севере Lummox County, и проходит её только Джейсон, без Люсии. Магазин Брета Killtelligence Provisions стоит в Mount Kalaga National Park."
-      en: "Hunting opens in Chapter 2 with Bret Vogel's side mission Veteran Hunted. It starts in northern Lummox County and is for Jason only, without Lucia. Bret's shop, Killtelligence Provisions, is in Mount Kalaga National Park."
+      en: "Hunting unlocks in Chapter 2 with Bret Vogel's side mission Veteran Hunted. It starts in northern Lummox County and is for Jason only, without Lucia. Bret's shop, Killtelligence Provisions, is in Mount Kalaga National Park."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-target-decks
         note: "Veteran Hunted, Джейсон один"
@@ -600,6 +599,10 @@ claims:
         note: "Lummox, магазин"
       - source: gamerant-hunting-weapons
         note: "Lummox County"
+      - source: keengamer-hunting
+        note: "Глава 2, Джейсон"
+      - source: thegamer-trophy-guide
+        note: "После Coffee Break, Джейсон"
 
   - id: hunting-carcass-condition
     statement:
@@ -762,19 +765,21 @@ claims:
 
   - id: hunting-legendary-hunter
     statement:
-      ru: "Для испытания Survival Legendary Hunter нужно убить всех восьмерых уникальных зверей. Изучение не считается."
-      en: "For the Survival challenge Legendary Hunter you have to kill all 8 unique animals. Studying them doesn't count."
+      ru: "Для испытания Survival Legendary Hunter нужно убить восемь зверей с пометкой Unique: оленя, чёрного медведя, крокодила, болотного аллигатора, кабана, пантеру, койота и белую лису. Засчитывают ли аллигатора с гольф-поля, не подтверждено."
+      en: "For the Survival challenge Legendary Hunter, kill the eight animals marked Unique: the buck, black bear, crocodile, swamp alligator, wild boar, panther, coyote and white fox. Whether the golf course alligator counts is unconfirmed."
     status: verified
-    confidence: low
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: powerpyx-challenges
-        note: "8 зверей"
+        note: "Убить восемь, без имён"
       - source: theclick-legendary-hunter
-        note: "То же"
+        note: "Те же восемь, зачёт аллигатора с гольф-поля не подтверждён"
+      - source: keengamer-hunting
+        note: "Названы все восемь, аллигатор с гольф-поля отдельно"
 
   - id: hunting-other-challenges
     statement:

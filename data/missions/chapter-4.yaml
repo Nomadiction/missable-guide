@@ -323,8 +323,6 @@
   playable: lucia
   missable: true
   closes_when: timed
-  prerequisites:
-  - lawyer-up
 - id: eddie-acosta-party
   title:
     ru: Вечеринка Эдди Акосты
@@ -345,11 +343,11 @@
   spoiler: 2
   chapter_min: 4
   claims:
-  - sc4-bad-driver
+  - ch4-bad-driver
   chapter: chapter-4
   type: optional
   missable: true
-  closes_when: sunset
+  closes_when: power-play
 - id: pilot-pete-chain
   title:
     ru: Цепочка пилота Пита
@@ -370,10 +368,9 @@
   chapter_min: 4
   claims:
   - ch4-vault-heists
-  - vaults-unlock
   - postgame-vault-unlock
   - postgame-vault-unlock-alternative
-  - van-tip-price
+  - postgame-yasmani-tip
   chapter: chapter-4
   type: optional
   giver: Yasmani

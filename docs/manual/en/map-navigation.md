@@ -2,7 +2,9 @@
 
 This page is built by a script from `data/`. Do not edit by hand: change the data.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-18.
+Spoiler warning, level 1.
+
+Checked on patch: 930.087.001. Date checked: 2026-12-22.
 
 ## Tips
 
@@ -11,7 +13,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 ## Facts
 
-- On the pause map, press D-pad right to open the Index. Story missions come first, and Cross on any entry sets a route to it. Sources: [Push Square, Tips and Tricks](https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know), [AllThings.How, How to Find Any Store, Gym, Bar or Bus Stop With the Map Index](https://allthings.how/?p=363555). Confidence: medium.
+- On the pause menu map, press D-pad right to open the Index. Story missions come first, and Cross on any entry sets a route to it. Sources: [Push Square, Tips and Tricks](https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know), [AllThings.How, How to Find Any Store, Gym, Bar or Bus Stop With the Map Index](https://allthings.how/?p=363555). Confidence: medium.
 - The map Index lists only places you have already found. Undiscovered shops and gyms aren't there. Sources: [AllThings.How, How to Find Any Store, Gym, Bar or Bus Stop With the Map Index](https://allthings.how/?p=363555), [Beebom, GTA 6 Map: Full Interactive Map, All Locations, and Icon Meanings](https://beebom.com/gta-6-map/). Confidence: medium.
 - To set a route, press Cross on any point of the map, even where you haven't been yet. The minimap shows a pink line and the distance. Sources: [Beebom, How to Set and Track Waypoints in GTA 6](https://beebom.com/how-to-set-and-track-waypoints-in-gta-6/), [AllThings.How, How to Open the Map in GTA 6 and Set a Destination or Marker](https://allthings.how/gta-6-open-map-set-destination-marker/). Confidence: medium.
 - Besides the destination, you can place your own markers on the map. Sources: [Beebom, GTA 6 Map: Full Interactive Map, All Locations, and Icon Meanings](https://beebom.com/gta-6-map/), [AllThings.How, How to Open the Map in GTA 6 and Set a Destination or Marker](https://allthings.how/gta-6-open-map-set-destination-marker/). Confidence: medium.
@@ -31,6 +33,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-18.
 - In Dynamic mode the minimap stays hidden until you drive or set a waypoint. Sources: [Beebom, GTA 6 Minimap and Compass Navigation Guide](https://beebom.com/gta-6-minimap-and-compass-navigation-experience-guide/), [Game Rant, How to Turn Off the Minimap in GTA 6 (Keep Compass & GPS Tones)](https://gamerant.com/gta-6-turn-off-minimap-keep-compass-gps/). Confidence: medium.
 - Map fog clears in whole segments, not in a circle around you. Enter a segment and all of it opens up, so you don't have to cover every corner. Sources: [Beebom, How to Unfog GTA 6 Map and Reveal It](https://beebom.com/how-to-remove-map-fog-in-gta-6/), [Push Square, GTA 6: Map Fog Explained & How to Clear It](https://www.pushsquare.com/guides/gta-6-map-fog-explained-and-how-to-clear-it). Confidence: medium.
 - An hourglass on an optional job's map icon means it has a time limit. Leave the job too long and it's gone for good. Sources: [ComicBook.com, Every Major Missable Mission Reward by Chapter](https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/). Confidence: medium.
+- To clear the map fog, a Bottcher Duster crop duster is better than a fighter jet: it has more fuel and nobody chases you for it. Sources: [Beebom, How to Unfog GTA 6 Map and Reveal It](https://beebom.com/how-to-remove-map-fog-in-gta-6/), [GamesFuze, Best early plane location](https://gamesfuze.com/locations/best-early-plane-location-in-gta-6-unlock-map-fast/). Confidence: low.
 
 ## Disputed
 

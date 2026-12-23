@@ -159,7 +159,7 @@ claims:
   - id: play-nurse-visits
     statement:
       ru: "Пока Джейсон лечится, навещайте его за Люсию в номере, когда значок мотеля на карте розовый: так продвигаются его выздоровление и их отношения."
-      en: "While Jason recovers, visit him in the room as Lucia whenever the motel icon turns pink: it moves his recovery and their relationship along."
+      en: "While Jason recovers, visit him in the motel room as Lucia whenever the motel icon turns pink: it moves his recovery and their relationship along."
     status: verified
     confidence: medium
     spoiler: 2
@@ -174,7 +174,7 @@ claims:
 
   - id: wyman-encounter-ch2-only
     statement:
-      ru: "Встретиться с Вайманом на парковке мотеля можно только в главе 2."
+      ru: "Встретиться с Уайманом на парковке мотеля можно только в главе 2."
       en: "You can only meet Wyman in the motel parking lot in Chapter 2."
     status: verified
     confidence: medium
@@ -185,11 +185,11 @@ claims:
     checked_at: 2026-12-10
     sources:
       - source: keengamer-ch2-guide
-        note: "Помочь Вайману за Люсию, держать обороты, после переезда только загрузка старого сохранения"
+        note: "Помочь Уайману за Люсию, держать обороты, после переезда только загрузка старого сохранения"
       - source: screenrant-ch2
         note: "Задача Help Wyman со сроком до Checking Out"
       - source: outputlag-missables
-        note: "Задание Ваймана может закрыться с концом главы 2"
+        note: "Задание Уаймана может закрыться с концом главы 2"
 
   - id: motel-shotgun
     statement:
@@ -227,7 +227,7 @@ claims:
   - id: vicki-performance
     statement:
       ru: "После Girls' Trip Вики выступает в Delights Cabaret примерно с 15:00 до 18:00 игрового времени. После Afternoon Delight выступления уже не будет. Наград за него нет."
-      en: "After Girls' Trip, Vicki performs at Delights Cabaret from roughly 3 PM to 6 PM in-game. After Afternoon Delight the show is gone. There's no reward for it."
+      en: "After Girls' Trip, Vicki performs at Delights Cabaret from roughly 3 PM to 6 PM in-game. After Afternoon Delight, the show is gone. There's no reward for it."
     status: verified
     confidence: medium
     spoiler: 2
@@ -246,63 +246,63 @@ claims:
 
   - id: ambulance-chaser-deadline
     statement:
-      ru: "Уничтожьте угнанную скорую из Ambulance Chaser до Slam Dunk, иначе её найдёт полиция и задача пропадёт."
-      en: "Destroy the stolen ambulance from Ambulance Chaser before Slam Dunk, or the police find it and you lose the task."
-    status: disputed
-    confidence: low
+      ru: "Миссия Ambulance Chaser идёт по сюжету, но угнанную скорую уничтожьте до Slam Dunk: когда он начнётся, её найдёт полиция и задача пропадёт."
+      en: "Ambulance Chaser is a regular story mission, but destroy the stolen ambulance before Slam Dunk: once that starts, the police find it and the task disappears."
+    status: verified
+    confidence: medium
     spoiler: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: screenrant-ch2
         note: "Избавиться от скорой до Slam Dunk, иначе её может найти полиция"
-      - source: gtaboom-behind-payments
-        note: "Неуничтоженная скорая может поднять счёт за номер"
       - source: gtaboss-ambulance
         note: "Пропадает, если начать Slam Dunk"
-    variants:
-      - statement:
-          ru: "Упустить Ambulance Chaser нельзя: это обычная сюжетная миссия."
-          en: "You can't miss Ambulance Chaser: it's a regular story mission."
-        sources:
-          - source: gtawiki-ambulance
-            note: "Тип миссии: сюжетная"
-          - source: keengamer-walkthrough
-            note: "Миссия в списке основных"
-          - source: vgc-ambulance-chaser
-            note: "Основная миссия главы 2"
-          - source: powerpyx-ambulance-chaser
-            note: "Основная миссия, срока нет"
+      - source: gamesgg-ambulance
+        note: "Задача пропадает с началом Slam Dunk, отношения падают"
+      - source: vgc-ambulance-chaser
+        note: "Основная миссия, о сроке не пишет"
+      - source: powerpyx-ambulance-chaser
+        note: "Основная миссия, о сроке не пишет"
 
   - id: bowling-pawn-robberies
     statement:
-      ru: "Ограбления Kingpin Bowling и Avery Pawn пропадут, если не успеть до Checking Out."
-      en: "You lose the Kingpin Bowling and Avery Pawn robberies if you don't do them before Checking Out."
-    status: disputed
-    confidence: low
+      ru: "Ломбард Avery Pawn ограбьте до Checking Out: потом его уже не ограбить."
+      en: "Rob Avery Pawn before Checking Out: afterwards you can't."
+    status: verified
+    confidence: medium
     spoiler: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-22
     sources:
       - source: screenrant-ch2
-        note: "Оба ограбления со сроком до Checking Out"
+        note: "Срок до Checking Out"
       - source: gamingbible-ch2
-        note: "Оба в списке того, что пропадает"
-    variants:
-      - statement:
-          ru: "Боулинг можно ограбить снова в главе 3."
-          en: "You can rob the bowling alley again in Chapter 3."
-        sources:
-          - source: keengamer-ch2-guide
-            note: "Боулинг снова доступен для ограбления в главе 3"
-          - source: leonidahub-ch2
-            note: "Сейф боулинга можно взять позже"
-          - source: ofzen-ch3-missables
-            note: "Боулинг вернётся в главе 3"
+        note: "В списке того, что пропадает"
+
+  - id: bowling-robbery-returns
+    statement:
+      ru: "Если не ограбили Kingpin Bowling до Checking Out, ничего не потеряно: примерно в главе 3 боулинг снова можно ограбить."
+      en: "If you didn't rob Kingpin Bowling before Checking Out, nothing is lost: around Chapter 3 you can rob it again."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-22
+    sources:
+      - source: keengamer-ch2-guide
+        note: "Боулинг снова доступен для ограбления в главе 3"
+      - source: keengamer-ch3-missables
+        note: "Kingpin снова можно ограбить"
+      - source: leonidahub-ch2
+        note: "Сейф боулинга можно взять позже"
+      - source: ofzen-ch3-missables
+        note: "Боулинг вернётся в главе 3"
 
   - id: mud-club-continues
     statement:
@@ -382,7 +382,7 @@ claims:
   - id: motel-cards-three
     statement:
       ru: "В мотеле Starlet три карточки. Карточка Вики (Delights Dancers) лежит у унитаза в ванной офиса, Victor Maravilla (Los Santos Corkers) на холодильнике в общей кухне, Bryson Powers (Vice City Narcos) на стиральной машине в прачечной."
-      en: "The Starlet Motel has three cards. Vicki's card (Delights Dancers) is by the toilet in the office bathroom, Victor Maravilla (Los Santos Corkers) on the fridge in the shared kitchen, Bryson Powers (Vice City Narcos) on a washing machine in the laundry room."
+      en: "The Starlet Motel has three cards. Vicki's card (Delights Dancers) is by the toilet in the office bathroom, Victor Maravilla (Los Santos Corkers) is on the fridge in the shared kitchen, and Bryson Powers (Vice City Narcos) is on a washing machine in the laundry room."
     status: verified
     confidence: medium
     spoiler: 2
@@ -401,7 +401,7 @@ claims:
   - id: motel-books-two
     statement:
       ru: "В мотеле Starlet две книги. Help Me, Help You, Help Me: The Pyramid of Success лежит на стойке ресепшена у компьютера, Children of Wizard Wang на стойке кафетерия у окна."
-      en: "The Starlet Motel has two books. Help Me, Help You, Help Me: The Pyramid of Success is on the reception desk by the computer, Children of Wizard Wang on the cafeteria counter by the window."
+      en: "The Starlet Motel has two books. Help Me, Help You, Help Me: The Pyramid of Success is on the reception desk by the computer, and Children of Wizard Wang is on the cafeteria counter by the window."
     status: verified
     confidence: medium
     spoiler: 2
@@ -450,7 +450,7 @@ claims:
     variants:
       - statement:
           ru: "Соперник по бильярду стоит у центрального стола в Delights, а клуб позже открывается снова."
-          en: "The pool opponent is at the centre table in Delights, and the club reopens later."
+          en: "The pool opponent is at the center table in Delights, and the club reopens later."
         sources:
           - source: keengamer-ch2-guide
             note: "Клуб открывается снова"

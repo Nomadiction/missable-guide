@@ -11,5 +11,5 @@
   priority: 1
   advice:
     ru: "После скана журнала зайдите в парикмахерскую или тату-салон: сам по себе стиль не появится."
-    en: "After you scan a magazine, visit a salon or tattoo parlour: the style doesn't apply itself."
+    en: "After you scan a magazine, visit a salon or tattoo parlor: the style doesn't apply itself."
   based_on: [styles-apply]
