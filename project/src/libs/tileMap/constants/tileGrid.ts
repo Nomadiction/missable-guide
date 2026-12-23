@@ -9,9 +9,9 @@ export const GRID_HALF_SIZE_M = 16384;
 // Edge of the part of the grid gtadb draws, in game metres: three columns and four rows of level-0 tiles.
 export const DRAWN_WIDTH_M = 3 * 256 * METRES_PER_PIXEL_AT_LEVEL_ZERO;
 export const DRAWN_HEIGHT_M = 4 * 256 * METRES_PER_PIXEL_AT_LEVEL_ZERO;
-// Sea a player can pull into view south of the drawn tiles, in game metres: room to lift the Leonida Keys above the
-// cards over the bottom of the map.
-export const PAN_ROOM_SOUTH_M = 8192;
+// Sea that can come into view north and south of the drawn tiles, in game metres: room to keep the northernmost points
+// below the controls over the map and to lift the Leonida Keys above the cards at its foot.
+export const PAN_ROOM_M = 12288;
 // The first and the last level fetched: 32 game metres per pixel and one.
 export const MIN_NATIVE_ZOOM = 0;
 export const MAX_NATIVE_ZOOM = 5;

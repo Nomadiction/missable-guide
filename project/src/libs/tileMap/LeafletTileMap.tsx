@@ -15,7 +15,7 @@ import {
   MAX_ZOOM,
   MIN_NATIVE_ZOOM,
   METRES_PER_PIXEL_AT_LEVEL_ZERO,
-  PAN_ROOM_SOUTH_M,
+  PAN_ROOM_M,
   MIN_ZOOM,
   POINT_ZOOM,
   STATE_BOUNDS_M,
@@ -43,8 +43,8 @@ const DRAWN_BOUNDS = L.latLngBounds(
   [GRID_HALF_SIZE_M, DRAWN_WIDTH_M - GRID_HALF_SIZE_M],
 );
 const PAN_BOUNDS = L.latLngBounds(
-  [DRAWN_BOUNDS.getSouth() - PAN_ROOM_SOUTH_M, DRAWN_BOUNDS.getWest()],
-  DRAWN_BOUNDS.getNorthEast(),
+  [DRAWN_BOUNDS.getSouth() - PAN_ROOM_M, DRAWN_BOUNDS.getWest()],
+  [DRAWN_BOUNDS.getNorth() + PAN_ROOM_M, DRAWN_BOUNDS.getEast()],
 );
 const STATE_BOUNDS = L.latLngBounds(
   [STATE_BOUNDS_M.south, STATE_BOUNDS_M.west],

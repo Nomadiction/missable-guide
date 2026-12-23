@@ -185,6 +185,40 @@ test.describe('numbered markers', () => {
   }
 });
 
+test.describe('the first view of the state', () => {
+  // The top inset is what Telegram covers with its own buttons when it opens an app full screen.
+  const screens = [
+    { width: 320, height: 568, topInset: 0 },
+    { width: 375, height: 700, topInset: 100 },
+  ];
+  for (const { width, height, topInset } of screens) {
+    test(`keeps every marker clear of the controls at ${width}x${height}, inset ${topInset}`, async ({ page }) => {
+      await page.setViewportSize({ width, height });
+      await page.addInitScript(
+        ({ key, value, inset }) => {
+          localStorage.setItem(key, value);
+          // The Telegram SDK writes this property on the root itself, so the test's value has to outrank it.
+          const insets = new CSSStyleSheet();
+          insets.replaceSync(`:root { --tg-viewport-content-safe-area-inset-top: ${inset}px !important; }`);
+          document.adoptedStyleSheets = [insets];
+        },
+        { key: SETTINGS_KEY, value: buildStoredSettings('ru', 1, 'all'), inset: topInset },
+      );
+      await page.goto('./#/map');
+      await waitForStillMap(page);
+      const controls = await page.locator('.map-top > :last-child').boundingBox();
+      const listButton = await page.getByRole('button', { name: 'Списком' }).boundingBox();
+      const markers = await page.locator('.tile-map-marker').all();
+      const boxes = await Promise.all(markers.map((marker) => marker.boundingBox()));
+      const tops = boxes.map((box) => box?.y ?? 0);
+      const bottoms = boxes.map((box) => (box ? box.y + box.height : Infinity));
+      expect(controls?.y).toBeGreaterThan(topInset);
+      expect(Math.min(...tops)).toBeGreaterThanOrEqual((controls?.y ?? Infinity) + (controls?.height ?? 0));
+      expect(Math.max(...bottoms)).toBeLessThanOrEqual(listButton?.y ?? 0);
+    });
+  }
+});
+
 test('the button over the map leads to the list of places under it', async ({ page }) => {
   await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
     key: SETTINGS_KEY,
