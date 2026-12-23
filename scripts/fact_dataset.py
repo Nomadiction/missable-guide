@@ -9,18 +9,18 @@ from enum import StrEnum
 class ClaimStatus(StrEnum):
     # Two independent sources and the tier rules hold.
     VERIFIED = "verified"
-    # Sources disagree; every variant is shown with its sources.
+    # Sources disagree, so every variant is shown with its sources.
     DISPUTED = "disputed"
-    # Not enough sources yet; kept in data, left out of the manual.
+    # Not enough sources yet. Kept in data, left out of the manual.
     UNVERIFIED = "unverified"
-    # Shown to be false; kept in data so nobody checks it again.
+    # Shown to be false. Kept in data so nobody checks it again.
     REJECTED = "rejected"
 
 
 # Statuses that reach the manual and the app.
 PUBLISHABLE = (ClaimStatus.VERIFIED, ClaimStatus.DISPUTED)
 
-# The manual's contents page of each language; it sits next to the topic pages, so no topic id may take the name.
+# The manual's contents page of each language. It sits next to the topic pages, so no topic id may take the name.
 # Kept here so datamodel can reserve it without importing the manual modules.
 INDEX_PAGE_NAME = "index"
 
@@ -49,7 +49,7 @@ class TopicGroup(StrEnum):
     VEHICLES = "vehicles"
     # Weapon lists, unique weapons, health and fighting.
     COMBAT = "combat"
-    # Rules that work across the whole game: wanted level, stats, training and Focus, partner, phone, saves, street crime.
+    # Rules that work across the whole game: wanted level, stats, training, Focus, partner, phone, saves, street crime.
     SYSTEMS = "systems"
     # Regions, districts, safehouses, shops and the map.
     WORLD = "world"

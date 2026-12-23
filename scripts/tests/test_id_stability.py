@@ -92,6 +92,43 @@ class MarkStorage(unittest.TestCase):
         self.assertEqual(len(errors), 1)
         self.assertIn(f"take {size} characters", errors[0])
 
+    def test_missable_fact_ids_over_one_value_are_reported_and_plain_facts_are_not_counted(self):
+        claims = {"motel-shotgun": {"missable": True}, "gun-price": {}}
+        dataset = types.SimpleNamespace(missions={}, collectibles={}, claims=claims, locations={}, chapters={})
+        size = len(json.dumps(["motel-shotgun"], separators=(",", ":")))
+        with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", size - 1):
+            errors = id_stability.check_mark_storage(dataset)
+        self.assertEqual(len(errors), 1)
+        self.assertIn(f"missable facts take {size} characters", errors[0])
+
+    def test_facts_cited_by_a_missable_record_are_counted_as_missable(self):
+        claims = {"job-gone": {}, "card-gone": {}, "job-stays": {}}
+        dataset = types.SimpleNamespace(
+            missions={
+                "a": {"chapter": "chapter-1", "missable": True, "claims": ["job-gone"]},
+                "b": {"chapter": "chapter-1", "claims": ["job-stays"]},
+            },
+            collectibles={"cards": {"missable": True, "claims": ["card-gone"]}},
+            claims=claims,
+            locations={},
+            chapters={},
+        )
+        size = len(json.dumps(["job-gone", "card-gone"], separators=(",", ":")))
+        with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", size - 1):
+            errors = id_stability.check_mark_storage(dataset)
+        self.assertEqual(len(errors), 1)
+        self.assertIn(f"missable facts take {size} characters", errors[0])
+
+    def test_map_point_ids_over_one_value_are_reported(self):
+        dataset = types.SimpleNamespace(
+            missions={}, collectibles={}, claims={}, locations={"pier-card": {}}, chapters={}
+        )
+        size = len(json.dumps(["pier-card"], separators=(",", ":")))
+        with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", size - 1):
+            errors = id_stability.check_mark_storage(dataset)
+        self.assertEqual(len(errors), 1)
+        self.assertIn(f"map points take {size} characters", errors[0])
+
 
 class RegistryShape(unittest.TestCase):
     def read_registry_text(self, text):

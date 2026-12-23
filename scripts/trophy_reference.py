@@ -9,7 +9,7 @@ from record_fields import check_bilingual_text, check_optional_flag, is_whole_nu
 
 # Trophy grades of the PS5, from the most common to the one for the whole list.
 TROPHY_GRADES = ("bronze", "silver", "gold", "platinum")
-# File name of the page; "trophies" is already the id of the trophies topic.
+# File name of the page, since "trophies" is already the id of the trophies topic.
 TROPHIES_PAGE_NAME = "trophy-list"
 
 

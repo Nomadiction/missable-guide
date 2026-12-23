@@ -59,8 +59,9 @@ def main(data_dir: Path = PROJECT_ROOT / "data", out_dir: Path = PROJECT_ROOT / 
         *datamodel.validate_dataset(dataset),
         *registry_errors,
         *released_id_errors,
-        *id_stability.check_mark_storage(dataset),
     ]
+    # The size check reads fields a broken record may lack, so it waits for data that passed the rest.
+    errors = errors or id_stability.check_mark_storage(dataset)
     if errors:
         datamodel.print_data_errors(errors, "Bundle")
         return EXIT_INVALID_DATA

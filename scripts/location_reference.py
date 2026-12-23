@@ -16,7 +16,7 @@ COLLECTIBLE_LAYER = "collectible"
 VEHICLE_LAYER = "vehicle"
 # Map filters of the app, one per kind of point, in the order the manual lists them.
 LAYERS = ("stash", COLLECTIBLE_LAYER, VEHICLE_LAYER, "garage", "shop", "safehouse", "activity", "landmark")
-# Layers whose points belong to a record of another kind; the point names it in a field called like the layer.
+# Layers whose points belong to a record of another kind, named in the point's field called like the layer.
 OWNER_LAYERS = (COLLECTIBLE_LAYER, VEHICLE_LAYER)
 # Coordinates of the gtadb.org landmark the point is described next to, so they are approximate.
 GTADB_ANCHOR = "gtadb-anchor"

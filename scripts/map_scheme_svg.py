@@ -19,7 +19,7 @@ TILE_WIDTH = 168
 TILE_HEIGHT = 64
 # Space between two tiles and between the tiles and the edge of the drawing.
 TILE_GAP = 12
-# Rounded corners of a tile, so the scheme reads as a scheme and not as a map.
+# Corner radius of a tile in SVG user units.
 TILE_CORNER_RADIUS = 8
 # Label size in SVG user units, about 8 units a letter, so Washington Beach fits the tile width.
 LABEL_FONT_SIZE = 14

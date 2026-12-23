@@ -16,7 +16,7 @@ from exit_codes import EXIT_OK
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 GTADB_REPOSITORY = "https://github.com/rolux/gtadb.org.git"
-# gtadb commit of 2026-12-18 the tiles are taken from; a newer map is a new commit here.
+# gtadb commit of 2026-12-18 the tiles are taken from.
 GTADB_COMMIT = "2aef1a882e7404a837b7f0241fd2831ab7b83755"
 # The tile set cut from the game's own map, named "official" in gtadb's tiles.py.
 TILE_SET_PATH = "maps/tiles/6/day"

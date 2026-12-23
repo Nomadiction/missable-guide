@@ -37,7 +37,7 @@ def collect_card_badges(
         claim_id: _build_badges(
             linked_records.get(claim_id, []),
             read_fact_chapter(claim, topics[claim["topic"]]),
-            claim.get("missable") is True,
+            is_fact_missable(claim, linked_records.get(claim_id, [])),
         )
         for claim_id, claim in claims.items()
     }
@@ -63,7 +63,12 @@ def _pair_records_with_chapters(missions: list[dict], collectibles: list[dict]) 
     ]
 
 
-def _build_badges(records: list[LinkedRecord], fact_chapter: int, is_marked_missable: bool) -> CardBadges:
+def is_fact_missable(claim: dict, records: list[LinkedRecord]) -> bool:
+    """A fact can be missed when it is marked so itself or a missable mission or collectible cites it."""
+    return claim.get("missable") is True or any(record.missable for record in records)
+
+
+def _build_badges(records: list[LinkedRecord], fact_chapter: int, missable: bool) -> CardBadges:
     chapter_numbers = [record.chapter_number for record in records if record.chapter_number is not None]
     from_chapter = min(chapter_numbers) if chapter_numbers else fact_chapter
-    return CardBadges(from_chapter, is_marked_missable or any(record.missable for record in records))
+    return CardBadges(from_chapter, missable)

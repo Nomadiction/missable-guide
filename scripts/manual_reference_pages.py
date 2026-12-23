@@ -44,7 +44,7 @@ from story_reference import ENDINGS_PAGE_NAME, MISSIONS_PAGE_NAME
 from trophy_reference import TROPHIES_PAGE_NAME
 from vehicle_reference import VEHICLES_PAGE_NAME
 
-# Name of the chapter records in the coverage report; they have no page of their own.
+# Name of the chapter records in the coverage report, since they have no page of their own.
 CHAPTERS_KIND_NAME = "chapters"
 # Column order of the coverage table.
 VISIBILITY_COLUMNS = (RecordVisibility.PUBLISHED, RecordVisibility.CAVEAT, RecordVisibility.HIDDEN)

@@ -1,4 +1,4 @@
-"""The contents page of the manual: topic pages by the groups of the app's reference screen, then the reference pages."""
+"""The contents page of the manual: topic pages by the groups of the app's guide, then the reference pages."""
 
 from __future__ import annotations
 

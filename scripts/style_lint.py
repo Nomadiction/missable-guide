@@ -22,7 +22,7 @@ from exit_codes import EXIT_HOOK_FEEDBACK, EXIT_OK, EXIT_STYLE_PROBLEMS
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 CHECKED_SUFFIXES = (".md", ".yaml")
-# prompts/ holds the owner's originals, which quote the very things they ban.
+# Folders the linter skips. prompts/ holds the owner's originals, which quote the very things they ban.
 SKIPPED_DIRS = ("prompts", "evidence", ".git", "node_modules", "scripts")
 # memory/status.md is a log that names banned words when it reports on them.
 SKIPPED_FILES = ("memory/status.md",)

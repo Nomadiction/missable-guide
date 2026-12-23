@@ -11,9 +11,9 @@ COUNTY = "county"
 REGION = "region"
 DISTRICT = "district"
 REGION_KINDS = (COUNTY, REGION, DISTRICT)
-# Kind of the parent each kind may sit in, one level up; a county sits in nothing.
+# Kind of the parent each kind may sit in, one level up. A county sits in nothing.
 PARENT_KINDS = {REGION: COUNTY, DISTRICT: REGION}
-# A district only makes sense inside its region; a region's county may be unknown to the sources.
+# Kinds that must name a parent: a district always sits in a region, a region's county may be unknown to the sources.
 KINDS_NEEDING_PARENT = (DISTRICT,)
 # Where a place lies inside its parent, as the sources describe it in words.
 DIRECTIONS = ("north", "north_east", "east", "south_east", "south", "south_west", "west", "north_west", "center")

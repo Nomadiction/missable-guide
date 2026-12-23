@@ -1,4 +1,4 @@
-"""Stability of the ids the app stores progress under: missions, collectibles and points on the map.
+"""Stability of the released ids of missions, collectibles and points on the map, which the app keeps progress under.
 
 Once an id is released, players have progress marks under it, so it may leave data/ only with a recorded
 replacement that the app moves the marks to.
@@ -12,18 +12,19 @@ from pathlib import Path
 import yaml
 
 import datamodel
+from card_badges import is_fact_missable, link_records_to_claims
 from compact_json import COMPACT_SEPARATORS
 from fact_dataset import Dataset
 
 # File of the released ids, kept in the repository because the previous build's manifest is not.
 REGISTRY_FILE_NAME = "released_ids.yaml"
-# Record kinds the app stores progress under: keys of the registry and names of their Dataset fields.
+# Record kinds whose released ids are tracked: keys of the registry and names of their Dataset fields.
 TRACKED_KINDS = ("missions", "collectibles", "locations")
 # Key of the list of replacements {kind, old, new} in the registry.
 REPLACEMENTS_KEY = "replacements"
 # Fields every replacement carries, all of them text.
 REPLACEMENT_FIELDS = ("kind", "old", "new")
-# Characters one CloudStorage value holds; the app keeps every done mission id in one value.
+# Characters one CloudStorage value holds. The app keeps every done id of one kind in one value.
 CLOUD_VALUE_LIMIT = 4096
 # Header of the registry, so whoever opens it knows the file is rewritten by a script and what to add by hand.
 REGISTRY_HEADER = (
@@ -66,13 +67,31 @@ def check_released_ids(registry: dict, dataset: Dataset) -> list[str]:
 
 
 def check_mark_storage(dataset: Dataset) -> list[str]:
-    """Return a line when the ids of every mission would not fit the one CloudStorage value the app keeps them in."""
+    """Return a line for each kind of done marks whose ids would not fit the one CloudStorage value it is kept in."""
+    return [
+        *_check_mark_size("missions", list(dataset.missions)),
+        *_check_mark_size("missable facts", _collect_missable_fact_ids(dataset)),
+        *_check_mark_size("map points", list(dataset.locations)),
+    ]
+
+
+def _collect_missable_fact_ids(dataset: Dataset) -> list[str]:
+    """Only a missable fact gets a tick in the app."""
+    linked = link_records_to_claims(
+        list(dataset.missions.values()), list(dataset.collectibles.values()), dataset.chapters
+    )
+    return [
+        claim_id for claim_id, claim in dataset.claims.items() if is_fact_missable(claim, linked.get(claim_id, []))
+    ]
+
+
+def _check_mark_size(subject: str, ids: list[str]) -> list[str]:
     # Counted as the app stores it, with JSON.stringify.
-    size = len(json.dumps(list(dataset.missions), ensure_ascii=False, separators=COMPACT_SEPARATORS))
+    size = len(json.dumps(ids, ensure_ascii=False, separators=COMPACT_SEPARATORS))
     if size <= CLOUD_VALUE_LIMIT:
         return []
     return [
-        f"done marks of all missions take {size} characters, more than one CloudStorage value holds "
+        f"done marks of all {subject} take {size} characters, more than one CloudStorage value holds "
         f"({CLOUD_VALUE_LIMIT}): the app must split them by chapter first"
     ]
 

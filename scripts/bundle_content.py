@@ -68,7 +68,7 @@ def build_sources_file(dataset: Dataset) -> dict:
 
 
 def list_reference_kinds(dataset: Dataset) -> dict[str, dict[str, dict]]:
-    """Records of the reference, story and map screens, and trophies, keyed by the name their list takes in the bundle."""
+    """Records of the reference, story and map screens and trophies, keyed by the name of their list in the bundle."""
     return {
         "controls": dataset.controls,
         "settings": dataset.settings,

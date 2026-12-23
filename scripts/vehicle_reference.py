@@ -14,11 +14,11 @@ from record_fields import (
 
 # Kinds of transport the game has, as the fact vehicles-types lists them.
 VEHICLE_TYPES = ("car", "motorcycle", "bicycle", "boat", "jetski", "plane", "helicopter")
-# Editions that bring a vehicle of their own; a vehicle without the field is in every edition.
+# Editions that bring a vehicle of their own. A vehicle without the field is in every edition.
 EDITIONS = ("ultimate", "preorder", "gta_plus")
 # Fields that every vehicle states as true or false.
 REQUIRED_FLAGS = ("unique", "registrable")
-# File name of the page; "vehicles" is already the id of the vehicles topic.
+# File name of the page, since "vehicles" is already the id of the vehicles topic.
 VEHICLES_PAGE_NAME = "vehicle-list"
 
 

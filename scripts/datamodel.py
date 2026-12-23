@@ -2,7 +2,7 @@
 
 The rules implemented here are the ones written down in
 docs/research/04-data-model.md and docs/decisions/. If a rule changes there,
-it changes here, not the other way round.
+it changes here.
 """
 
 from __future__ import annotations
@@ -62,7 +62,7 @@ OFFICIAL_TIER = "A"
 STRONG_TIERS = (OFFICIAL_TIER, "B")
 # Source kinds that show the game screen and carry a verified claim like a strong tier does.
 STRONG_KINDS = ("video", "ingame")
-# Kind of Rockstar's notes to a title update; as the only record of what a patch changed, one page carries a claim.
+# Kind of Rockstar's notes to a title update. One such page carries a claim, as the only record of what changed.
 PATCH_NOTES_KIND = "patch_notes"
 # Kind of Rockstar's own words on record (an interview, a letter to the press, the credits), which have one origin.
 STATEMENT_KIND = "statement"

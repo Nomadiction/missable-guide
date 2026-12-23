@@ -378,8 +378,8 @@ class BundleManifest(unittest.TestCase):
 
 
 class BundleWrite(unittest.TestCase):
-    def run_main(self, claims, registry=None, out_dir_files=()):
-        with DataDirectory(claims, chapters=build_three_chapters()) as root, tempfile.TemporaryDirectory() as out:
+    def run_main(self, claims, registry=None, out_dir_files=(), **records):
+        with DataDirectory(claims, chapters=build_three_chapters(), **records) as root, tempfile.TemporaryDirectory() as out:
             if registry is not None:
                 (root / REGISTRY_FILE_NAME).write_text(yaml.safe_dump(registry), encoding="utf-8")
             out_dir = Path(out) / "bundle"
@@ -396,6 +396,13 @@ class BundleWrite(unittest.TestCase):
 
     def test_invalid_data_writes_nothing(self):
         exit_code, names, report = self.run_main([build_claim("v", status="maybe")])
+        self.assertEqual((exit_code, names), (EXIT_INVALID_DATA, []))
+        self.assertIn("Bundle not built", report)
+
+    def test_mission_without_a_chapter_is_reported_and_does_not_crash_the_build(self):
+        mission = build_mission("m")
+        del mission["chapter"]
+        exit_code, names, report = self.run_main([build_claim("v")], missions=[mission])
         self.assertEqual((exit_code, names), (EXIT_INVALID_DATA, []))
         self.assertIn("Bundle not built", report)
 
