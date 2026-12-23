@@ -1,15 +1,18 @@
 import { screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 
-import { installFakeBundleServer } from '../test/fakeBundleServer';
+import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
+import { MAIN_FILE_RU } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
 import { renderAppAt } from '../test/renderAppAt';
 
 describe('first launch', () => {
+  let server: FakeBundleServer;
+
   beforeEach(() => {
-    installFakeBundleServer();
+    server = installFakeBundleServer();
   });
 
   it('sends a new player to the three questions and then to their chapter', async () => {
@@ -33,6 +36,21 @@ describe('first launch', () => {
       chapter: 3,
       spoilerMode: 'all',
     });
+  });
+
+  it('speaks the picked language at once, keeps the other answers and stores nothing before the start', async () => {
+    const { storage, user } = renderAppAt('/welcome', null);
+    await user.click(await screen.findByLabelText('Chapter 3'));
+    await user.click(screen.getByLabelText('Русский'));
+    expect(screen.getByRole('heading', { level: 1, name: 'Настроим справочник' })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Начать' })).toBeInTheDocument();
+    expect(screen.getByLabelText('Глава 3')).toBeChecked();
+    expect(document.documentElement).toHaveAttribute('lang', 'ru');
+    expect(storage.values.has(SETTINGS_KEY)).toBe(false);
+    // The form asks for nothing in the new language, so a failed load cannot replace it.
+    expect(server.requests).not.toContain(MAIN_FILE_RU);
+    await user.click(screen.getByLabelText('English'));
+    expect(screen.getByRole('button', { name: 'Start' })).toBeInTheDocument();
   });
 
   it('offers every chapter of the guide, before the story and after it', async () => {

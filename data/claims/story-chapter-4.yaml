@@ -417,3 +417,23 @@ claims:
         note: "Стреляет другой герой"
       - source: vgc-sunset
         note: "Последствий нет"
+
+  - id: sc4-pool-day
+    statement:
+      ru: "Pool Day идёт в главе 4 после Another Life: Джейсон и Люсия отдыхают у бассейна отеля Y Hotel. Часть гайдов считает её отдельной сюжетной миссией, но в других списках главы её нет."
+      en: "Pool Day comes after Another Life in Chapter 4: Jason and Lucia relax by the pool at the Y Hotel. Some guides count it as a separate story mission, but other chapter lists leave it out."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-pool-day
+        note: "После Another Life, в игре как миссия не отмечена"
+      - source: pushsquare-eddie
+        note: "Миссия Pool Day, бар у бассейна Y Hotel"
+      - source: gtaboom-pool-day
+        note: "После Another Life, бассейн Y Hotel"
+      - source: keengamer-walkthrough
+        note: "В списке главы её нет"

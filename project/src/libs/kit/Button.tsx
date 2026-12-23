@@ -5,6 +5,8 @@ export interface ButtonProps {
   variant?: 'primary' | 'secondary';
   type?: 'button' | 'submit';
   disabled?: boolean;
+  // As wide as the column, for the one main action of a screen.
+  wide?: boolean;
   // Makes it a toggle: screen readers say whether it is on, and the label stays the same in both states.
   pressed?: boolean;
   // The id of the text the button acts on, for a screen with several buttons of the same name.
@@ -19,6 +21,7 @@ export function Button({
   variant = 'primary',
   type = 'button',
   disabled = false,
+  wide = false,
   pressed,
   describedBy,
   onClick,
@@ -29,6 +32,7 @@ export function Button({
       ref={ref}
       className="kit-button"
       data-variant={variant}
+      data-wide={wide ? '' : undefined}
       type={type}
       disabled={disabled}
       aria-pressed={pressed}

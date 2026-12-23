@@ -10,6 +10,7 @@ import { ControlsScreen } from '../screens/ControlsScreen';
 import { EndingsScreen } from '../screens/EndingsScreen';
 import { GameSettingsScreen } from '../screens/GameSettingsScreen';
 import { GroupScreen } from '../screens/GroupScreen';
+import { GuideScreen } from '../screens/GuideScreen';
 import { KitScreen } from '../screens/KitScreen';
 import { MapScreen } from '../screens/MapScreen';
 import { MissionScreen } from '../screens/MissionScreen';
@@ -52,6 +53,7 @@ export function listAppRoutes(kitScreen: ReactElement | null): RouteObject[] {
             { path: ROUTES.home, element: <ChapterScreen /> },
             { path: ROUTES.chapter, element: <ChapterScreen /> },
             { path: ROUTES.mission, element: <MissionScreen /> },
+            { path: ROUTES.guide, element: <GuideScreen /> },
             { path: ROUTES.reference, element: <ReferenceScreen /> },
             { path: ROUTES.controls, element: <ControlsScreen /> },
             { path: ROUTES.gameSettings, element: <GameSettingsScreen /> },

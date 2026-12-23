@@ -5,6 +5,7 @@ import type {
   ControlBinding,
   Fact,
   GameSetting,
+  Guide,
   Location,
   MainFile,
   Mission,
@@ -55,8 +56,35 @@ function buildFact(id: string, text: string, change: Partial<Fact> = {}): Fact {
   };
 }
 
+// A guide of the chapter 2 plan. A test hands it to the fake server, since most screens are checked without guides.
+export function buildGuide(change: Partial<Guide> = {}): Guide {
+  return {
+    id: 'grab-shotgun',
+    topic: 'chapter-2-plan',
+    title: 'Заберите дробовик',
+    spoiler: 2,
+    chapter_min: 2,
+    reward: { text: 'Дробовик', facts: ['ch2-gone'] },
+    why: { text: 'Он бесплатный, а в магазине стоит денег.', facts: ['ch2-gone'] },
+    // Numbered out of order, as after a step was added to a released guide.
+    steps: [
+      { n: 1, text: 'Поднимитесь в номер.', facts: ['ch2-gone'] },
+      { n: 3, text: 'Откройте шкаф.', facts: ['ch2-gone'] },
+      { n: 2, text: 'Заберите дробовик.', facts: ['ch2-gone'] },
+    ],
+    where: { text: 'Номер у пирса.', facts: ['ch2-gone'], location: 'pier-card' },
+    when: { text: 'До последней миссии главы.', facts: ['ch2-gone'], before: 'finale-2' },
+    mark: { kind: 'fact', id: 'ch2-gone' },
+    covers: { facts: ['ch2-gone'], missions: [] },
+    facts: ['ch2-gone'],
+    disputed: false,
+    ...change,
+  };
+}
+
 export const MAIN_FILE: MainFile = {
   lang: 'ru',
+  guides: [],
   groups: ['story', 'money', 'controls'],
   patches: [
     { id: 'p0', name: 'PS5 01.002.002', released_at: '2026-11-30', notes_url: null },

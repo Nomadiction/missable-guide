@@ -1,0 +1,198 @@
+# Подробные карточки о транспорте: как оставить угнанную машину себе, продать, вернуть со штрафстоянки и найти самолёт.
+# Номер шага n постоянный: по нему приложение хранит отметку игрока.
+
+- id: keep-a-stolen-car
+  topic: vehicles
+  title:
+    ru: "Оставьте угнанную машину себе"
+    en: "Make a stolen car yours"
+  why:
+    ru: "Купить машину в автосалоне нельзя: её угоняют и регистрируют."
+    en: "You can't buy a car from a dealer: you steal one and register it."
+    claims: [vehicles-no-buying]
+  steps:
+    - n: 1
+      ru: "Освободите место в гараже. Первый гараж, Station в Port Gellhorn, дают за миссию Daily Driver."
+      en: "Make sure you have a free garage slot. You get your first garage, Station in Port Gellhorn, for the mission Daily Driver."
+      claims: [vehicles-garage-space-needed, daily-driver-free-garage]
+    - n: 2
+      ru: "Просканируйте машину в WAiNK: зажмите вверх на крестовине, наведите камеру и нажмите R1. В главе 2 Мозес берёт только машины без трекера."
+      en: "Scan the car with WAiNK: hold D-pad up, frame it and press R1. In Chapter 2 Moses takes only cars with no tracker."
+      claims: [waink-how-to-scan, vehicles-scan-shows, moses-no-tracker-only]
+    - n: 3
+      ru: "Slim Jim даёт Мозес в главе 2. Откройте им дверь, так сигнализация не сработает: ведите правый стик к шкале и держите, пока она не заполнится розовым."
+      en: "Moses gives you the Slim Jim in Chapter 2. Open the door with it so the alarm stays quiet: move the right stick to the gauge and hold it until it fills pink."
+      claims: [crime-slim-jim-quiet, crime-slim-jim-minigame, vehicles-slim-jim]
+    - n: 4
+      ru: "Пригоните машину к Мозесу, перекрасьте её там и зарегистрируйте. Без перекраски он откажет."
+      en: "Drive the car to Moses, respray it there and register it. He won't do it without a respray."
+      claims: [moses-watkins-place, respray-before-registration]
+  where:
+    ru: "Мастерская Watkins Auto Parts в Port Gellhorn, угол US-9 и Cavalry Street."
+    en: "Watkins Auto Parts in Port Gellhorn, on the corner of US-9 and Cavalry Street."
+    claims: [moses-watkins-place]
+    location: shop-moses-watkins
+  when:
+    ru: "С главы 2. Раньше регистрировать машины негде."
+    en: "From Chapter 2. Before that there's nowhere to register a car."
+    claims: [registration-unlocks-ch2, ch1-cars-not-kept]
+  if_missed:
+    ru: "Незарегистрированная машина пропадёт насовсем, если её разбить, потерять или загрузить сохранение."
+    en: "An unregistered car is gone for good if you wreck it, lose it or load a save."
+    claims: [registered-car-recover, save-load-unregistered-lost]
+  tip:
+    ru: "Первая регистрация бесплатная, за остальные платят, цена зависит от машины. Машины с обычным трекером с главы 3 регистрирует Pay 'n' Spray."
+    en: "The first registration is free. After that the fee depends on the car. From Chapter 3, Pay 'n' Spray registers cars with a standard tracker."
+    claims: [first-registration-free, standard-tracker-pay-n-spray]
+  mark:
+    fact: vehicles-no-buying
+  covers:
+    facts:
+      - vehicles-garage-space-needed
+      - registration-unlocks-ch2
+      - respray-before-registration
+      - first-registration-free
+      - standard-tracker-pay-n-spray
+      - crime-slim-jim-quiet
+      - crime-slim-jim-minigame
+      - moses-watkins-place
+  spoiler: 2
+  chapter_min: 2
+
+- id: sell-a-stolen-car
+  topic: vehicles
+  title:
+    ru: "Продайте угнанную машину"
+    en: "Sell a stolen car"
+  why:
+    ru: "Для 100% нужно продать машин на $200 000."
+    en: "100% needs $200,000 worth of cars sold."
+    claims: [completion-story-tasks]
+  steps:
+    - n: 1
+      ru: "Просканируйте машину в WAiNK до угона: он покажет цену продажи и трекер."
+      en: "Scan the car with WAiNK before you steal it: it shows the resale value and the tracker."
+      claims: [vehicles-scan-shows]
+    - n: 2
+      ru: "Доезжайте аккуратно: за целую машину дают больше."
+      en: "Drive carefully: an undamaged car sells for more."
+      claims: [vehicles-condition-price]
+    - n: 3
+      ru: "Машину без трекера сдайте Мозесу: такие он берёт точно. Возьмёт ли он с главы 3 и машины с трекером, источники спорят."
+      en: "Take a car with no tracker to Moses: those he takes for sure. Sources disagree on whether he also takes cars with a tracker from Chapter 3."
+      claims: [vehicles-buyers-moses-randy, moses-no-tracker-only]
+    - n: 4
+      ru: "Следующую привозите позже: после каждой продажи Мозес берёт паузу, а денег на день у него немного."
+      en: "Bring the next one later: Moses takes a break after each sale and has a daily budget."
+      claims: [vehicles-moses-limit]
+  where:
+    ru: "Мастерская Watkins Auto Parts в Port Gellhorn, угол US-9 и Cavalry Street."
+    en: "Watkins Auto Parts in Port Gellhorn, on the corner of US-9 and Cavalry Street."
+    claims: [moses-watkins-place]
+    location: shop-moses-watkins
+  when:
+    ru: "С главы 2. С главы 3 появится покупатель и на дорогие машины."
+    en: "From Chapter 2. From Chapter 3 there's also a buyer for expensive cars."
+    claims: [vehicles-buyers-moses-randy]
+  mark:
+    fact: vehicles-buyers-moses-randy
+  covers:
+    facts:
+      - vehicles-condition-price
+      - vehicles-moses-limit
+  spoiler: 2
+  chapter_min: 2
+
+- id: recover-impounded-car
+  topic: safehouses-garages
+  title:
+    ru: "Верните машину со штрафстоянки"
+    en: "Get your car back from the impound lot"
+  steps:
+    - n: 1
+      ru: "На карте откройте категорию Personal, строку Impounded Vehicles, и проложите маршрут к машине."
+      en: "On the map, open the Personal category and the Impounded Vehicles row, and set a route to the car."
+      claims: [impound-find-on-map]
+    - n: 2
+      ru: "Если готовы заплатить, выберите машину в Scooter Bros и нажмите Retrieve: обычно от $550 до $700, без розыска. Остальные шаги тогда не нужны."
+      en: "If you're ready to pay, pick the car in Scooter Bros and choose Retrieve: usually $550 to $700, no wanted level. You can skip the other steps then."
+      claims: [impound-scooter-fee]
+    - n: 3
+      ru: "Чтобы забрать бесплатно, перелезьте через забор пешком. Ворота не тараньте: сработает тревога."
+      en: "To get it for free, climb the fence on foot. Don't ram the gate: that sets off the alarm."
+      claims: [impound-break-in-quiet]
+    - n: 4
+      ru: "Проверьте багажники патрульных машин рядом: там могут лежать ваши сумки с добычей."
+      en: "Check the trunks of the patrol cars nearby: your loot bags may be there."
+      claims: [money-bags-respawn-message]
+    - n: 5
+      ru: "Садитесь в свою машину, уезжайте и сбросьте розыск: дадут 1 или 2 звезды."
+      en: "Get in your car, drive out and lose the police: you'll have 1 or 2 stars."
+      claims: [impound-break-in-quiet]
+  where:
+    ru: "Рядом с полицейскими участками: в Key Lento напротив банка Fleeca, в Hamlet на Penny Bun Street, в Port Gellhorn на Butternut Road, в Ocean Beach у управления Vice Beach."
+    en: "Next to police stations: across from Fleeca bank in Key Lento, on Penny Bun Street in Hamlet, on Butternut Road in Port Gellhorn, by the Vice Beach police department in Ocean Beach."
+    claims: [impound-lots-four-places]
+  when:
+    ru: "С главы 2. Scooter Bros откроется после миссии Moses."
+    en: "From Chapter 2. Scooter Bros opens after the Moses mission."
+    claims: [vehicles-scooter-bros]
+  if_missed:
+    ru: "Вернуть можно только зарегистрированную машину. Остальные пропадают насовсем."
+    en: "You can only get a registered car back. Any other is gone for good."
+    claims: [registered-car-recover]
+  mark:
+    fact: impound-how
+  covers:
+    facts:
+      - impound-find-on-map
+      - impound-scooter-fee
+      - impound-break-in-quiet
+      - impound-lots-four-places
+  spoiler: 2
+  chapter_min: 2
+
+- id: first-plane
+  topic: aviation-water
+  title:
+    ru: "Найдите первый самолёт"
+    en: "Get your first plane"
+  steps:
+    - n: 1
+      ru: "Пройдите Gone Fishing: после неё можно летать свободно."
+      en: "Finish Gone Fishing: after it you can fly freely."
+      claims: [flying-opens-after-gone-fishing]
+    - n: 2
+      ru: "Поезжайте к маленькой полосе недалеко от дома Джейсона, там стоит биплан Bottcher Duster. Если его нет, загляните позже."
+      en: "Drive to the small airstrip near Jason's house, where a Bottcher Duster biplane stands. If it isn't there, come back later."
+      claims: [duster-near-key-lento]
+    - n: 3
+      ru: "Взлетайте: R2 прибавляет тягу, левый стик вниз поднимает нос. L3 убирает шасси."
+      en: "Take off: R2 throttles up, left stick down raises the nose. L3 is the landing gear."
+      claims: [controls-default-aircraft, controls-default-sticks, setting-aircraft-inverted-default-on]
+    - n: 4
+      ru: "Следите за топливом. Когда шкала пожелтеет, садитесь на ближайшую полосу: с пустым баком самолёт упадёт."
+      en: "Watch the fuel. When the gauge turns yellow, land at the nearest airstrip: with an empty tank the plane crashes."
+      claims: [plane-fuel-runs-out]
+  where:
+    ru: "Полоса рядом с Key Lento. Запасной вариант: Sherwin Boatworks в Southwind, там гидросамолёт Dodo и вертолёт Maverick."
+    en: "The airstrip near Key Lento. The backup is Sherwin Boatworks in Southwind, with a Dodo seaplane and a Maverick helicopter."
+    claims: [duster-near-key-lento, vehicles-flying-from-ch1]
+  when:
+    ru: "С главы 1, сразу после Gone Fishing."
+    en: "From Chapter 1, right after Gone Fishing."
+    claims: [flying-opens-after-gone-fishing]
+  tip:
+    ru: "Dodo садится прямо на воду: снизьтесь над открытой водой и сбросьте газ."
+    en: "The Dodo lands right on the water: get low over open water and ease off the throttle."
+    claims: [dodo-water-landing]
+  mark:
+    fact: duster-near-key-lento
+  covers:
+    facts:
+      - flying-opens-after-gone-fishing
+      - vehicles-flying-from-ch1
+      - plane-fuel-runs-out
+      - dodo-water-landing
+  spoiler: 1
+  chapter_min: 1

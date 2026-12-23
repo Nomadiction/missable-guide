@@ -307,9 +307,9 @@ claims:
     checked_at: 2026-12-13
     sources:
       - source: keengamer-fast-travel
-        note: "Белая иконка машины на мини-карте"
+        note: "Белая иконка машины на миникарте"
       - source: pushsquare-tips
-        note: "Водитель виден на мини-карте"
+        note: "Водитель виден на миникарте"
 
   - id: map-minimap-compass-rows
     statement:

@@ -181,17 +181,18 @@ claims:
 
   - id: ch4-kz59-deadline
     statement:
-      ru: "Цепочку Пита можно пройти и позже, жёсткого срока у неё нет. Но винтовку KZ-59 заберите в миссии Passing the Torch до посадки в самолёт."
-      en: "You can do Pete's chain later: it has no hard deadline. But take the KZ-59 rifle during Passing the Torch, before you board the plane."
+      ru: "Цепочку Пита можно пройти и позже, жёсткого срока у неё нет. Но винтовку KZ-59 заберите в миссии Passing the Torch до посадки в самолёт: потом её не взять."
+      en: "You can do Pete's chain later: it has no hard deadline. But take the KZ-59 rifle during Passing the Torch, before you board the plane: you can't get it afterwards."
     status: verified
     confidence: medium
     spoiler: 2
+    missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: screenrant-ch4-missables
-        note: "Срока нет"
+        note: "Срока у цепочки нет"
       - source: gameriv-ponr
         note: "То же"
       - source: pushsquare-trophy
@@ -202,6 +203,8 @@ claims:
         note: "Винтовку взять до взлёта, за красной дверью"
       - source: beebom-ch4-missables
         note: "Винтовку взять до посадки в самолёт"
+      - source: powerpyx-weapon-variants
+        note: "Винтовка в списке пропускаемых"
 
   - id: ch4-sfb1000
     statement:
@@ -221,20 +224,26 @@ claims:
 
   - id: ch4-sr1-only-missables
     statement:
-      ru: "DWNPLY K17 из Headliners и наряды Нолы из Watch It можно упустить. Из нарядов взять можно только один."
-      en: "You can miss the DWNPLY K17 from Headliners and Nola's outfits from Watch It. You can take only one of the outfits."
+      ru: "Пистолет DWNPLY's K17 можно взять только в конце Headliners, если остаться в клубе. Если уйти, его уже не получить."
+      en: "You can only take DWNPLY's K17 pistol at the end of Headliners, if you stay in the club. If you leave, it's gone for good."
     status: verified
-    confidence: low
+    confidence: medium
     spoiler: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-23
     sources:
       - source: screenrant-ch4-missables
-        note: "Первый источник"
+        note: "Согласиться остаться в клубе"
+      - source: keengamer-ch4-guide
+        note: "Если уйти, пистолет закрыт навсегда"
+      - source: keengamer-headliners
+        note: "То же"
+      - source: powerpyx-weapon-variants
+        note: "В списке пропускаемых, остаться в клубе"
       - source: gamesgg-ch4-missables
-        note: "K17 и наряды из Watch It"
+        note: "Если уйти, вернуться нельзя"
 
   - id: ch4-company-cars
     statement:
@@ -529,3 +538,511 @@ claims:
         note: "Запись от 30 ноября"
       - source: keengamer-tu-930
         note: "Пересказ заметок"
+
+  - id: ch4-bad-driver-start
+    statement:
+      ru: "После Party Hard Андреа свяжется с вами, и на карте появится цель Find Felipe. Взяться за неё может и Джейсон, и Люсия."
+      en: "After Party Hard, Andrea contacts you and the Find Felipe objective appears on the map. Either Jason or Lucia can take it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch4-guide
+        note: "Звонок и цель, оба героя"
+      - source: powerpyx-bad-driver
+        note: "То же"
+      - source: theclick-bad-driver
+        note: "То же"
+
+  - id: ch4-bad-driver-tavern
+    statement:
+      ru: "Фелипе прячется в баре Jacob's Tavern в центре Millport, округ Lummox County."
+      en: "Felipe is hiding in Jacob's Tavern, a bar in the center of Millport in Lummox County."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch4-guide
+        note: "Jacob's Tavern, Millport"
+      - source: gtawiki-bad-driver
+        note: "То же, в центре Millport"
+      - source: powerpyx-bad-driver
+        note: "Отмеченный бар в Millport"
+
+  - id: ch4-bad-driver-chase
+    statement:
+      ru: "Идите вглубь бара: Фелипе выйдет из туалета и убежит через заднюю дверь к лесу. Догоните его и бейте, пока не сдастся, или сначала замедлите выстрелом в ноги."
+      en: "Walk to the back of the bar: Felipe comes out of the restroom and runs out the back door toward the woods. Catch him and hit him until he gives up, or slow him down first with a shot to the legs."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-bad-driver
+        note: "Туалет, задняя дверь, лес, выстрел в ноги"
+      - source: theclick-bad-driver
+        note: "То же"
+      - source: gtawiki-bad-driver
+        note: "Туалет и задний выход"
+
+  - id: ch4-bad-driver-talk
+    statement:
+      ru: "Когда Фелипе сдастся, наведитесь на него с L2 и расспросите. В этом разговоре его можно отпустить."
+      en: "Once Felipe gives up, hold L2 on him and question him. You can let him go in this conversation."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-bad-driver
+        note: "L2, пощада в диалоге"
+      - source: theclick-bad-driver
+        note: "L2 открывает разговор"
+
+  - id: ch4-felipe-gift-place
+    statement:
+      ru: "Impaler от Фелипе стоит у часовни рядом с кладбищем Lost Heaven Cemetery в Millport. Регистрация в Pay 'n' Spray стоит $1 050."
+      en: "Felipe's Impaler is parked at the chapel by Lost Heaven Cemetery in Millport. Registering it at a Pay 'n' Spray costs $1,050."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-ch4-missables
+        note: "Часовня у кладбища, $1050"
+      - source: keengamer-ch4-guide
+        note: "Lost Heaven Cemetery, $1050"
+      - source: gamesgg-ch4-missables
+        note: "То же"
+
+  - id: ch4-eddie-walk-away
+    statement:
+      ru: "В Pool Day дослушайте Эдди Акосту у бара. Если уйти посреди разговора, приглашения на вечеринку может не быть, и задание пропадёт."
+      en: "In Pool Day, hear Eddie Acosta out at the bar. If you walk off mid-conversation, the party invitation may never come and the job is lost."
+    status: verified
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Уход до конца разговора может закрыть миссию"
+      - source: gamesgg-ch4-missables
+        note: "Если уйти, миссии не будет"
+      - source: gamingdeputy-pool-day
+        note: "Если уйти, задание пропущено"
+
+  - id: ch4-eddie-any-answer
+    statement:
+      ru: "Согласиться на приглашение Эдди или отказаться, разницы нет: он всё равно вас пригласит."
+      en: "It doesn't matter whether you accept or decline Eddie's invitation: he invites you anyway."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-pool-day
+        note: "Приглашение при любом ответе"
+      - source: theclick-pool-day
+        note: "То же"
+      - source: gamesgg-pool-day
+        note: "То же, отказ миссию не закрывает"
+
+  - id: ch4-eddie-lobby
+    statement:
+      ru: "В Heathcliff Heights войдите в лобби и дождитесь Эдди у лифта: наверх вы поедете вместе."
+      en: "At Heathcliff Heights, enter the lobby and wait for Eddie by the elevator: you ride up together."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-eddie
+        note: "Эдди выходит из лифта"
+      - source: gtaboom-eddie
+        note: "То же"
+
+  - id: ch4-eddie-roof-bike
+    statement:
+      ru: "На крыше у Эдди под аркой из воздушных шаров стоит велосипед. Разгонитесь на нём по солнечным панелям, как по трамплину, и перелетите на соседнюю крышу: там есть лифт вниз."
+      en: "On Eddie's roof a bicycle stands under the balloon arch. Ride it at full speed over the solar panels, like a ramp, and jump to the next roof: there's an elevator down."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: gamepro-eddie
+        note: "Велосипед под аркой, панели, лифт"
+      - source: ppe-eddie
+        note: "Велосипед, соседнее здание с лифтом"
+      - source: gtaboom-eddie
+        note: "BMX у арки, панели, второй лифт"
+      - source: powerpyx-eddie
+        note: "Панели как трамплин, лифт на другой крыше"
+
+  - id: ch4-lmg6-spot
+    statement:
+      ru: "Francisco's LMG 6 лежит на земле рядом с разбитым грузовиком под эстакадой в La Perle."
+      en: "Francisco's LMG 6 is on the ground next to the crashed truck under the overpass in La Perle."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-ch4-missables
+        note: "La Perle, разбитый грузовик, на земле"
+      - source: screenrant-ch4-missables
+        note: "У разбитого грузовика"
+      - source: gameriv-lmg6
+        note: "Рядом с грузовиком под эстакадой"
+      - source: gamesgg-ch4-missables
+        note: "У разбитого грузовика в La Perle"
+      - source: keengamer-ch4-guide
+        note: "На земле в La Perle"
+
+  - id: ch4-lmg6-window
+    statement:
+      ru: "LMG 6 можно поднять на цели Defend Andrea, когда вы снова играете за Джейсона. Как только Андреа погрузит все сумки, она позовёт вас в фургон."
+      en: "You can pick up the LMG 6 during the Defend Andrea objective, when you're back in control of Jason. Once Andrea has loaded all the bags, she calls you to the van."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-vcia-takedown
+        note: "Defend Andrea, потом зов в фургон"
+      - source: powerpyx-vcia-takedown
+        note: "То же"
+      - source: gameriv-lmg6
+        note: "Defend Andrea, снова за Джейсона"
+      - source: beebom-ch4-missables
+        note: "До того, как Андреа позовёт"
+
+  - id: ch4-lmg6-attachments
+    statement:
+      ru: "Francisco's LMG 6 сразу идёт с прицелом и обвесами, поменять их нельзя."
+      en: "Francisco's LMG 6 comes with optics and attachments, and you can't change them."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-ch4-missables
+        note: "Прицел и обвесы, не меняются"
+      - source: gamesgg-ch4-missables
+        note: "То же"
+
+  - id: ch4-k17-stay-option
+    statement:
+      ru: "После выступления Real Dimez в Headliners Дре'Куан спросит, уходить или остаться. Чтобы остаться, выберите Stay in Club."
+      en: "After the Real Dimez set in Headliners, Dre'Quan asks whether to leave or stay. Pick Stay in Club to stay."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-headliners
+        note: "Stay in Club"
+      - source: gtaboom-headliners
+        note: "То же"
+      - source: powerpyx-headliners
+        note: "Вопрос после выступления"
+
+  - id: ch4-k17-route
+    statement:
+      ru: "К пистолету K17 идите от диджейского пульта в Club VYB налево. Пройдите первую лестницу и до второй сверните в дверь справа, это Storage Room. За следующей дверью студия, пистолет лежит на полу."
+      en: "To reach the K17, go left from the DJ booth at Club VYB. Pass the first staircase and, before the second, take the door on the right into the Storage Room. The next door leads to the studio, where the pistol is on the floor."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-headliners
+        note: "Весь путь"
+      - source: keengamer-dwnply-k17
+        note: "То же"
+      - source: screenrant-ch4-missables
+        note: "Мимо пульта, склад у лестницы, следующая дверь, на полу"
+
+  - id: ch4-nola-outfit
+    statement:
+      ru: "В Watch It Джейсон берёт в магазине Nola только один костюм из двух. Второй забирает Дре'Куан, и в гардеробе его не будет."
+      en: "In Watch It, Jason takes only one of two outfits at the Nola store. Dre'Quan takes the other, and it never reaches your wardrobe."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Оставить можно один"
+      - source: keengamer-ch4-guide
+        note: "Второй в гардероб не попадёт"
+      - source: gamesgg-ch4-missables
+        note: "Оба взять нельзя"
+
+  - id: ch4-nola-choice
+    statement:
+      ru: "Магазин Nola стоит на юге Ocean Beach. Костюмы надеты на два манекена, вы выбираете один, платит Дре'Куан."
+      en: "The Nola store is at the south end of Ocean Beach. The outfits are on two mannequins, you pick one, and Dre'Quan pays."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-watch-it
+        note: "Юг Ocean Beach, два манекена, платит Дре'Куан"
+      - source: powerpyx-watch-it
+        note: "То же"
+
+  - id: ch4-nola-default
+    statement:
+      ru: "Костюмы в Nola называются Relaxed Attire и Refined Attire. Если долго не выбирать, решит Дре'Куан, и Джейсону достанется Refined."
+      en: "The outfits at Nola are called Relaxed Attire and Refined Attire. If you take too long, Dre'Quan decides and Jason gets Refined."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: screenrant-ch4-missables
+        note: "Оба названия, без выбора решает Дре'Куан"
+      - source: gamesgg-ch4-missables
+        note: "Без выбора достаётся Refined"
+      - source: gamingdeputy-watch-it
+        note: "То же"
+
+  - id: ch4-toros-before-ch5
+    statement:
+      ru: "Pegassi Toros у Pegassi Residences угоните до главы 5: в ней эту машину уже не взять."
+      en: "Steal the Pegassi Toros at Pegassi Residences before Chapter 5: in that chapter you can't take this car anymore."
+    status: verified
+    confidence: low
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vice-ch5-missions
+        note: "В главе 5 эту машину уже не угнать"
+      - source: vice-toros
+        note: "То же"
+      - source: gamesgg-ch5-missions
+        note: "То же"
+
+  - id: ch4-toros-time
+    statement:
+      ru: "Toros у Pegassi Residences появляется не всегда: приезжайте примерно с 16:30 до 18:30 по игровому времени. Если его нет, уезжайте и возвращайтесь."
+      en: "The Toros at Pegassi Residences isn't always there: come between about 4:30 PM and 6:30 PM in-game. If it's missing, drive off and come back."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vice-toros
+        note: "С 16:30 до 18:30, уехать и вернуться"
+      - source: beebom-toros
+        note: "С 16:00 до 18:30, объехать квартал или вернуться позже"
+
+  - id: ch4-toros-cloner
+    statement:
+      ru: "Чтобы угнать Pegassi Toros, нужен Key Cloner из главы 3."
+      en: "To steal the Pegassi Toros, you need the Key Cloner from Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vice-toros
+        note: "Key Cloner, глава 3"
+      - source: beebom-toros
+        note: "То же"
+      - source: allthings-toros
+        note: "Нужен Key Cloner"
+
+  - id: ch4-finish-before-sunset
+    statement:
+      ru: "Записка на ресепшене Y Hotel запускает Sunset, и свободной игры в главе 4 после неё нет. Необязательные дела главы закончите до записки."
+      en: "The note at the Y Hotel front desk starts Sunset, and there's no more free roam in Chapter 4 after it. Finish the chapter's optional jobs before you take the note."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch4-guide
+        note: "После записки свободной игры нет, необязательное теряется"
+      - source: beebom-ch4-missables
+        note: "Записка заканчивает свободную игру"
+      - source: gamerant-points-of-no-return
+        note: "Сюжет не отпускает до главы 5"
+      - source: vgc-sunset
+        note: "Закончить дела главы до записки"
+      - source: comicbook-missable-rewards
+        note: "То же"
+
+  - id: ch4-front-desk-after-vcia
+    statement:
+      ru: "Цель подойти к ресепшену Y Hotel появляется после VCIA Takedown. До записки остаётся время на свободную игру."
+      en: "The goal to stop by the Y Hotel front desk appears after VCIA Takedown. Until you take the note, you still have time in free roam."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch4-guide
+        note: "Цель после VCIA Takedown"
+      - source: vgc-sunset
+        note: "Sunset открывается после VCIA Takedown"
+      - source: comicbook-missable-rewards
+        note: "После ограбления можно гулять до записки"
+      - source: meowdb-missables
+        note: "Цель после VCIA Takedown"
+
+  - id: ch4-sfb1000-yard
+    statement:
+      ru: "Дре'Куан напишет о подарке через несколько игровых дней после Photo/Shoot. Мотоцикл SFB 1000 ждёт в переулке за Pay 'n' Spray в La Perle, регистрация стоит $3 150."
+      en: "Dre'Quan texts about the gift a few in-game days after Photo/Shoot. The SFB 1000 waits in the alley behind the Pay 'n' Spray in La Perle, and registering it costs $3,150."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch4-guide
+        note: "Через несколько дней, за мастерской, $3150, советует до Sunset"
+      - source: powerpyx-drequans-gift
+        note: "Через несколько дней, переулок за Pay 'n' Spray"
+      - source: beebom-ch4-missables
+        note: "Переулок, $3150"
+      - source: screenrant-ch4-missables
+        note: "Забрать до Sunset на всякий случай"
+
+  - id: ch4-cash-before-sunset
+    statement:
+      ru: "Перед Sunset снимите наличные, пополните патроны и наденьте целый бронежилет: когда текущий счёт заморозят, тратить можно будет только наличные."
+      en: "Before Sunset, withdraw cash, stock up on ammo and put on fresh body armor: once Checking is frozen, cash is all you can spend."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-ch4-missables
+        note: "Наличные, патроны, броня до записки"
+      - source: gamesgg-ch4-missables
+        note: "То же"
+
+  - id: ch4-savings-before-sunset
+    statement:
+      ru: "Лишние деньги перед Sunset можно перевести в Family Savings кнопкой Buck Yourself в BuckMe. Обратно их не снять, поэтому оставьте себе на патроны и броню."
+      en: "Before Sunset, you can move spare money into Family Savings with the Buck Yourself button in BuckMe. You can't withdraw it later, so keep enough for ammo and armor."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch4-guide
+        note: "Buck Yourself, снять нельзя, оставить на патроны и броню"
+      - source: beebom-ch4-missables
+        note: "Перевести до главы 5"
+      - source: gamesgg-ch4-missables
+        note: "Перевести до Sunset"
+
+  - id: ch4-save-before-note
+    statement:
+      ru: "Прежде чем взять записку в Y Hotel, сохранитесь вручную."
+      en: "Make a manual save before you take the note at the Y Hotel."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch4-guide
+        note: "Сохранение до ресепшена"
+      - source: beebom-ch4-missables
+        note: "То же"
+      - source: gamesgg-ch4-missables
+        note: "То же"
+
+  - id: ch4-eddie-building-place
+    statement:
+      ru: "Дом Heathcliff Heights, куда зовёт Эдди Акоста, стоит на острове Catalan Island в Vice City."
+      en: "Heathcliff Heights, the building Eddie Acosta invites you to, is on Catalan Island in Vice City."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-eddie
+        note: "Catalan Island"
+      - source: gtaboom-eddie
+        note: "То же, на карте значок EA"
+
+  - id: ch4-vyb-place
+    statement:
+      ru: "Club VYB находится в отеле Doigt d'Or в Vice Beach."
+      en: "Club VYB is inside the Doigt d'Or hotel in Vice Beach."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-headliners
+        note: "В отеле Doigt d'Or, Vice Beach"
+      - source: gtawiki-vyb
+        note: "То же"

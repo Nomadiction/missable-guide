@@ -1,0 +1,353 @@
+# Источники подробных карточек главы 1 (data/guides/chapter-1-missables.yaml) от 2026-12-23. Каждая страница открыта
+# в этот день.
+
+- id: powerpyx-lost-drugs
+  name: "PowerPyx, GTA 6 Find the Lost Drugs Walkthrough"
+  url: https://powerpyx.com/gta-6-find-the-lost-drugs-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-chapter-1-fences
+  name: "PowerPyx, GTA 6 All Fence Locations"
+  url: https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-shirleys-rum
+  name: "PowerPyx, GTA 6 Get Shirley's Rum Walkthrough"
+  url: https://powerpyx.com/gta-6-get-shirleys-rum-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-steal-scooter
+  name: "PowerPyx, GTA 6 Steal the Scooter Walkthrough"
+  url: https://powerpyx.com/gta-6-steal-the-scooter-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-clock-out
+  name: "PowerPyx, GTA 6 Clock Out Walkthrough"
+  url: https://www.powerpyx.com/gta-6-clock-out-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-groceries
+  name: "PowerPyx, GTA 6 Pick Up Groceries Walkthrough"
+  url: https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-flowers
+  name: "PowerPyx, GTA 6 Buy Flowers Walkthrough"
+  url: https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-necklace
+  name: "PowerPyx, GTA 6 Buy Lucia a Necklace Walkthrough"
+  url: https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-get-the-chop
+  name: "PowerPyx, GTA 6 Get the Chop Walkthrough"
+  url: https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-lucias-clothes
+  name: "PowerPyx, GTA 6 Get Lucia's Clothes Walkthrough"
+  url: https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: beebom-home-sweet-home
+  name: "Beebom, GTA 6 Home Sweet Home Mission"
+  url: https://beebom.com/gta-6-home-sweet-home-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: beebom-pipework
+  name: "Beebom, GTA 6 Pipework (Mandy's Rent) Mission"
+  url: https://beebom.com/gta-6-pipework-mandy-rent-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: beebom-ch1-walkthrough
+  name: "Beebom, GTA 6 Chapter 1 Walkthrough"
+  url: https://beebom.com/gta-6-chapter-1-walkthrough/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtawiki-rusty-anchor
+  name: "gta.wiki, The Rusty Anchor"
+  url: https://gta.wiki/w/The_Rusty_Anchor
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-23
+
+- id: gtawiki-don-gone
+  name: "gta.wiki, Don Gone"
+  url: https://gta.wiki/wiki/Don_Gone
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-23
+
+- id: gtawiki-donnies-trailer
+  name: "gta.wiki, Donnie's Trailer"
+  url: https://gta.wiki/w/Donnie%27s_Trailer
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-23
+
+- id: libertycity-donnies-trailer
+  name: "libertycity.net, Donnie's Trailer"
+  url: https://libertycity.net/map/gta6/1437-donnies-trailer.html
+  tier: C
+  kind: fan_db
+  origin: libertycity
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: libertycity-brians-lockup
+  name: "libertycity.net, Brian's Lockup"
+  url: https://libertycity.net/map/gta6/1436-brians-lockup.html
+  tier: C
+  kind: fan_db
+  origin: libertycity
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-home-sweet-home
+  name: "GTABoom, GTA 6 Home Sweet Home Walkthrough"
+  url: https://www.gtaboom.com/gta-6-home-sweet-home-walkthrough-e4ac
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: allthings-shirleys-rum
+  name: "AllThings.How, GTA 6 Get Shirley's Rum"
+  url: https://allthings.how/gta-6-get-shirleys-rum/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: allthings-lost-drugs
+  name: "AllThings.How, GTA 6 Find the Lost Drugs Locations"
+  url: https://allthings.how/gta-6-find-the-lost-drugs-locations/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: allthings-lucias-release
+  name: "AllThings.How, GTA 6 What to Do Before Lucia's Release"
+  url: https://allthings.how/gta-6-what-to-do-before-lucias-release/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: allthings-home-sweet-home
+  name: "AllThings.How, GTA 6 Home Sweet Home Walkthrough"
+  url: https://allthings.how/gta-6-home-sweet-home-walkthrough/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: allthings-brians-lockup
+  name: "AllThings.How, GTA 6 Where to Sell Drugs: Brian's Lockup"
+  url: https://allthings.how/gta-6-where-to-sell-drugs-brians-lockup/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamesgg-steal-scooter
+  name: "games.gg, How to Steal Peggy's Scooter in GTA 6"
+  url: https://games.gg/grand-theft-auto-vi/guides/how-to-steal-peggys-scooter-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamesgg-clock-out
+  name: "games.gg, GTA 6 Clock Out Mission"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-clock-out-mission-how-to-pick-up-lucia-by-4pm/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamesgg-lucias-release
+  name: "games.gg, Lucia's Release Optional Tasks"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-lucias-release-optional-tasks/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-lost-drugs
+  name: "The Click, GTA 6 Find the Lost Drugs"
+  url: https://www.theclick.gg/?p=125992
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-lucias-clothes
+  name: "The Click, GTA 6 Get Lucia's Clothes"
+  url: https://www.theclick.gg/gta-6-get-lucias-clothes/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-ch1-outfits
+  name: "The Click, GTA 6 Missable Outfits of Chapter 1"
+  url: https://www.theclick.gg/?p=128797
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamingpromax-lost-drugs
+  name: "GamingProMax, GTA 6 Find the Lost Drugs Walkthrough"
+  url: https://gamingpromax.com/gta-6-find-the-lost-drugs-walkthrough/
+  tier: D
+  kind: guide
+  origin: gamingpromax
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamingpromax-home-sweet-home
+  name: "GamingProMax, GTA 6 Home Sweet Home Walkthrough"
+  url: https://gamingpromax.com/gta-6-home-sweet-home-walkthrough/
+  tier: D
+  kind: guide
+  origin: gamingpromax
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamingdeputy-ring-the-bell
+  name: "Gaming Deputy (France), GTA 6 Ring the Bell!"
+  url: https://www.gamingdeputy.com/france/gta-6-ring-the-bell-mission/
+  tier: D
+  kind: guide
+  origin: gamingdeputy
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamingdeputy-cal-merch
+  name: "Gaming Deputy (France), GTA 6 Cal's Merch at the Rusty Anchor"
+  url: https://www.gamingdeputy.com/france/gta-6-recuperer-marchandise-cal-rusty-anchor/
+  tier: D
+  kind: guide
+  origin: gamingdeputy
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamingdeputy-donnies-trailer
+  name: "Gaming Deputy (France), GTA 6 Donnie's Trailer"
+  url: https://www.gamingdeputy.com/france/gta-6-caravane-donnie-emplacement/
+  tier: D
+  kind: guide
+  origin: gamingdeputy
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamingdeputy-home-sweet-home
+  name: "Gaming Deputy (France), GTA 6 Home Sweet Home"
+  url: https://www.gamingdeputy.com/france/gta-6-home-sweet-home-echapper-police-veste-andy/
+  tier: D
+  kind: guide
+  origin: gamingdeputy
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboss-don-gone
+  name: "GTABoss, GTA 6 Don Gone"
+  url: https://www.gtaboss.gg/gta-6/guides/gta-6-mission-don-gone
+  tier: D
+  kind: guide
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboss-day-release
+  name: "GTABoss, GTA 6 Day Release"
+  url: https://www.gtaboss.gg/gta-6/guides/gta-6-mission-day-release
+  tier: D
+  kind: guide
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: nerdschalk-donnies-trailer
+  name: "Nerdschalk, How to Sell Narcotics at Donnie's Trailer"
+  url: https://nerdschalk.com/sell-narcotics-donnies-trailer-gta-6/
+  tier: D
+  kind: guide
+  origin: nerdschalk
+  licence: all rights reserved
+  accessed_at: 2026-12-23

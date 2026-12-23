@@ -71,6 +71,9 @@ sections:
       - impound-how
       - impound-lots-count
       - impound-lots-four-places
+      - impound-find-on-map
+      - impound-scooter-fee
+      - impound-break-in-quiet
 
 claims:
   - id: safehouses-five-no-buying
@@ -199,8 +202,8 @@ claims:
 
   - id: safehouse-starlet-motel
     statement:
-      ru: "Убежищем в главе 2 служит номер в мотеле Starlet в Port Gellhorn. В миссии Checking Out вы покинете его навсегда."
-      en: "Your Chapter 2 safehouse is a room at the Starlet Motel in Port Gellhorn. You leave it for good in the mission Checking Out."
+      ru: "Убежищем в главе 2 служит номер в мотеле Starlet к востоку от Port Gellhorn. В миссии Checking Out вы покинете его навсегда."
+      en: "Your Chapter 2 safehouse is a room at the Starlet Motel, east of Port Gellhorn. You leave it for good in the mission Checking Out."
     status: verified
     confidence: medium
     spoiler: 2
@@ -215,6 +218,10 @@ claims:
         note: "Мотель главы 2"
       - source: insidergaming-new-safehouse
         note: "После Discharge Time"
+      - source: gamerant-delights-cards
+        note: "К востоку от Port Gellhorn"
+      - source: gamesgg-motel-cards
+        note: "US-183, к востоку от города"
 
   - id: bayside-leave-ocean-beach
     statement:
@@ -274,7 +281,7 @@ claims:
 
   - id: y-hotel-features
     statement:
-      ru: "В Y Hotel, в номере 701, есть гардероб с новыми нарядами главы 4, две спальни, балкон и полка с вашими коллекционными картами."
+      ru: "В Y Hotel, в номере 701, есть гардероб с новыми нарядами главы 4, две спальни, балкон и полка с вашими коллекционными карточками."
       en: "Room 701 at the Y Hotel has a wardrobe with new Chapter 4 outfits, two bedrooms, a balcony and a shelf with your collectible cards."
     status: verified
     confidence: medium
@@ -898,3 +905,51 @@ claims:
         note: "Все четыре"
       - source: libertycity-impound
         note: "Все четыре города"
+
+  - id: impound-find-on-map
+    statement:
+      ru: "Чтобы найти машину на штрафстоянке, откройте на карте категорию Personal и строку Impounded Vehicles: оттуда можно проложить маршрут."
+      en: "To find your impounded car, open the Personal category on the map and the Impounded Vehicles row: you can set a route from there."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-impound
+        note: "Personal, Impounded Vehicles, маршрут"
+      - source: beebom-impound
+        note: "То же"
+
+  - id: impound-scooter-fee
+    statement:
+      ru: "В Scooter Bros выберите машину в Impounded Vehicles и нажмите Retrieve. Обычно это стоит от $550 до $700, и розыска не будет."
+      en: "In Scooter Bros, pick the car under Impounded Vehicles and choose Retrieve. It usually costs $550 to $700 and gives you no wanted level."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-impound
+        note: "$550-700, без розыска"
+      - source: beebom-impound
+        note: "Retrieve, около $550-700"
+
+  - id: impound-break-in-quiet
+    statement:
+      ru: "На штрафстоянку заходите пешком через забор: если таранить ворота, сработает тревога. Когда выедете на своей машине, получите 1 или 2 звезды."
+      en: "Go into the impound lot on foot, over the fence: ramming the gate sets off the alarm. When you drive your car out, you get 1 or 2 stars."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-impound
+        note: "Через забор, ворота с тревогой, одна или две звезды"
+      - source: beebom-impound
+        note: "То же"

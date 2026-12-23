@@ -1,0 +1,74 @@
+# Источники подробных карточек общих разделов (data/guides/: деньги, машины, коллекции, трофеи, побочные задания) от
+# 2026-12-23. Каждая страница открыта в этот день. Остальные источники этих карточек уже были в файлах своих тем.
+
+- id: vgc-sneakthief
+  name: "VGC, GTA 6 Sneakthief Trophy and Achievement Guide"
+  url: https://www.videogameschronicle.com/guide/gta-6-sneakthief-trophy-achievement-guide/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: stealthygaming-ufo
+  name: "StealthyGaming, GTA 6 UFO Location"
+  url: https://stealthygaming.com/gta-6-ufo-location/
+  tier: D
+  kind: guide
+  origin: stealthygaming
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: pushsquare-wrestling-cards
+  name: "Push Square, GTA 6 Backyard Wrestling Card Locations"
+  url: https://www.pushsquare.com/guides/gta-6-backyard-wrestling-card-locations
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-wrestling-cards
+  name: "PowerPyx, GTA 6 Backyard Wrestling Collectible Card Set Locations"
+  url: https://powerpyx.com/gta-6-backyard-wrestling-collectible-card-set-locations
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: beebom-jason-styles
+  name: "Beebom, All GTA 6 Jason Magazine Styles"
+  url: https://beebom.com/gta-6-jason-magazine-styles-locations/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-magazine-styles
+  name: "KeenGamer, GTA 6 All Magazine Style Locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-magazine-style-locations/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: pushsquare-eddie
+  name: "Push Square, GTA 6 Say Yes to Yield Walkthrough"
+  url: https://www.pushsquare.com/guides/gta-6-say-yes-to-yield-attend-eddie-acostas-party-walkthrough
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtawiki-vyb
+  name: "gta.wiki, VYB"
+  url: https://gta.wiki/w/VYB
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-23

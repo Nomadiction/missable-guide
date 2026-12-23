@@ -16,6 +16,7 @@ import id_stability  # noqa: E402
 import record_release  # noqa: E402
 from exit_codes import EXIT_INVALID_DATA, EXIT_OK  # noqa: E402
 from test_datamodel import DataDirectory, build_claim  # noqa: E402
+from test_guide_reference import build_guide, build_step  # noqa: E402
 from test_story_reference import build_mission, build_story_chapters  # noqa: E402
 
 
@@ -67,10 +68,22 @@ class ReleasedIds(unittest.TestCase):
         self.assertIn("released missions id 'old-name' is gone from data/ and has no replacement", errors)
 
     def test_release_records_every_tracked_kind_under_its_own_key(self):
-        # Only the three record lists are read, so a stand-in keeps the test free of region and map fixtures.
-        dataset = types.SimpleNamespace(missions={"m": {}}, collectibles={"c": {}}, locations={"l": {}})
+        # Only the tracked record lists are read, so a stand-in keeps the test free of region and map fixtures.
+        dataset = types.SimpleNamespace(missions={"m": {}}, collectibles={"c": {}}, locations={"l": {}}, guides={"g": {}})
         registry = id_stability.add_released_ids({}, dataset)
-        self.assertEqual(registry, {"missions": ["m"], "collectibles": ["c"], "locations": ["l"], "replacements": []})
+        expected = {"missions": ["m"], "collectibles": ["c"], "locations": ["l"], "guides": ["g"], "replacements": []}
+        self.assertEqual(registry, expected)
+
+    def test_released_guide_gone_without_a_replacement_is_reported(self):
+        errors = id_stability.check_released_ids({"guides": ["old-guide"]}, build_released_dataset())
+        self.assertEqual(errors, ["released guides id 'old-guide' is gone from data/ and has no replacement"])
+
+    def test_registry_from_before_the_guides_is_sound(self):
+        with DataDirectory([build_claim("v")], guides=[build_guide("take-bike")]) as root:
+            (root / id_stability.REGISTRY_FILE_NAME).write_text("missions: []\n", encoding="utf-8")
+            registry, errors = id_stability.read_registry(root)
+            dataset = datamodel.load_dataset(root)
+        self.assertEqual((errors, id_stability.check_released_ids(registry, dataset)), ([], []))
 
     def test_registry_without_a_file_is_empty(self):
         with DataDirectory([build_claim("v")]) as root:
@@ -94,12 +107,12 @@ class MarkStorage(unittest.TestCase):
 
     def test_missable_fact_ids_over_one_value_are_reported_and_plain_facts_are_not_counted(self):
         claims = {"motel-shotgun": {"missable": True}, "gun-price": {}}
-        dataset = types.SimpleNamespace(missions={}, collectibles={}, claims=claims, locations={}, chapters={})
+        dataset = types.SimpleNamespace(missions={}, collectibles={}, claims=claims, locations={}, chapters={}, guides={})
         size = len(json.dumps(["motel-shotgun"], separators=(",", ":")))
         with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", size - 1):
             errors = id_stability.check_mark_storage(dataset)
         self.assertEqual(len(errors), 1)
-        self.assertIn(f"missable facts take {size} characters", errors[0])
+        self.assertIn(f"missable and guide facts take {size} characters", errors[0])
 
     def test_facts_cited_by_a_missable_record_are_counted_as_missable(self):
         claims = {"job-gone": {}, "card-gone": {}, "job-stays": {}}
@@ -112,22 +125,54 @@ class MarkStorage(unittest.TestCase):
             claims=claims,
             locations={},
             chapters={},
+            guides={},
         )
         size = len(json.dumps(["job-gone", "card-gone"], separators=(",", ":")))
         with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", size - 1):
             errors = id_stability.check_mark_storage(dataset)
         self.assertEqual(len(errors), 1)
-        self.assertIn(f"missable facts take {size} characters", errors[0])
+        self.assertIn(f"missable and guide facts take {size} characters", errors[0])
 
     def test_map_point_ids_over_one_value_are_reported(self):
         dataset = types.SimpleNamespace(
-            missions={}, collectibles={}, claims={}, locations={"pier-card": {}}, chapters={}
+            missions={}, collectibles={}, claims={}, locations={"pier-card": {}}, chapters={}, guides={}
         )
         size = len(json.dumps(["pier-card"], separators=(",", ":")))
         with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", size - 1):
             errors = id_stability.check_mark_storage(dataset)
         self.assertEqual(len(errors), 1)
         self.assertIn(f"map points take {size} characters", errors[0])
+
+
+    def test_fact_that_marks_a_guide_is_counted_with_the_missable_ones_once(self):
+        claims = {"motel-shotgun": {"missable": True}, "bike-taken": {}, "gun-price": {}}
+        guides = {
+            "take-shotgun": build_guide("take-shotgun", mark={"fact": "motel-shotgun"}),
+            "take-bike": build_guide("take-bike", mark={"fact": "bike-taken"}),
+            "do-job": build_guide("do-job", mark={"mission": "gone-fishing"}),
+        }
+        dataset = types.SimpleNamespace(
+            missions={}, collectibles={}, claims=claims, locations={}, chapters={}, guides=guides
+        )
+        size = len(json.dumps(["motel-shotgun", "bike-taken"], separators=(",", ":")))
+        with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", size - 1):
+            errors = id_stability.check_mark_storage(dataset)
+        self.assertIn(f"missable and guide facts take {size} characters", errors[0])
+
+    def test_step_marks_of_all_guides_are_measured_with_every_step_done(self):
+        steps = [build_step(1), build_step(30)]
+        guides = {"take-bike": build_guide("take-bike", steps=steps, mark={"mission": "gone-fishing"})}
+        dataset = types.SimpleNamespace(
+            missions={}, collectibles={}, claims={}, locations={}, chapters={}, guides=guides
+        )
+        # Bits 0 and 29: the steps 1 and 30.
+        size = len('{"take-bike":536870913}')
+        with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", size):
+            self.assertEqual(id_stability.check_mark_storage(dataset), [])
+        with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", size - 1):
+            errors = id_stability.check_mark_storage(dataset)
+        self.assertEqual(len(errors), 1)
+        self.assertIn(f"guide steps take {size} characters", errors[0])
 
 
 class RegistryShape(unittest.TestCase):
@@ -145,7 +190,7 @@ class RegistryShape(unittest.TestCase):
         text = "replacements:\n- {kind: missions, old: a}\n- {kind: weapons, old: a, new: b}\n"
         registry, errors = self.read_registry_text(text)
         self.assertEqual(registry, {})
-        rule = "needs kind, old and new as text, kind one of missions, collectibles, locations"
+        rule = "needs kind, old and new as text, kind one of missions, collectibles, locations, guides"
         self.assertEqual(errors, [f"released_ids.yaml: replacement {number} {rule}" for number in (1, 2)])
 
     def test_empty_file_is_an_empty_registry(self):

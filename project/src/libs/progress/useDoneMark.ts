@@ -1,9 +1,6 @@
 import { tapFeedback } from '../telegram/tapFeedback';
-import type { ProgressContextValue } from './ProgressContext';
-import type { ProgressRecord } from './progressTypes';
+import { type DoneMarkKind, selectMarks } from './selectMarks';
 import { useProgress } from './useProgress';
-
-export type DoneMarkKind = Exclude<ProgressRecord, 'counts'>;
 
 export interface DoneMark {
   done: boolean;
@@ -24,15 +21,4 @@ export function useDoneMark(kind: DoneMarkKind, id: string): DoneMark | null {
       mark(id, done);
     },
   };
-}
-
-function selectMarks(progress: ProgressContextValue, kind: DoneMarkKind) {
-  switch (kind) {
-    case 'missions':
-      return { ids: progress.doneMissions, mark: progress.markMission };
-    case 'facts':
-      return { ids: progress.doneFacts, mark: progress.markFact };
-    case 'locations':
-      return { ids: progress.doneLocations, mark: progress.markLocation };
-  }
 }

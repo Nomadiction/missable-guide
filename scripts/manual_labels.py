@@ -98,9 +98,12 @@ COVERAGE_LABELS = {
     "hidden": "скрыто",
     "hidden_records": "Записи справочника, которые ждут проверки фактов",
     "no_hidden_records": "Таких записей нет.",
+    "guide_gaps": "Подробные карточки, где источники молчат о месте, сроке или последствиях",
+    "no_guide_gaps": "Таких карточек нет.",
 }
 
-# Wording of the reference pages: controls, settings, cheats, story, places, points, collections, vehicles, trophies.
+# Wording of the reference pages: controls, settings, cheats, story, places, points, collections, vehicles, trophies,
+# guides.
 REFERENCE_LABELS = {
     "ru": {
         "controls_title": "Управление PS5",
@@ -218,6 +221,12 @@ REFERENCE_LABELS = {
         "grades": {"bronze": "бронза", "silver": "серебро", "gold": "золото", "platinum": "платина"},
         "hidden_yes": "да",
         "hidden_no": "нет",
+        "guides_title": "Подробные карточки",
+        "guide_lines": {
+            "reward": "Награда", "why": "Зачем", "where": "Где", "when": "Когда успеть",
+            "if_missed": "Если пропустить", "tip": "Совет",
+        },
+        "guide_links": {"location": "Точка на карте: {title}.", "before": "Срок: до миссии {title}."},
         "directions": {
             "north": "север", "north_east": "северо-восток", "east": "восток", "south_east": "юго-восток",
             "south": "юг", "south_west": "юго-запад", "west": "запад", "north_west": "северо-запад", "center": "центр",
@@ -363,6 +372,12 @@ REFERENCE_LABELS = {
         "grades": {"bronze": "bronze", "silver": "silver", "gold": "gold", "platinum": "platinum"},
         "hidden_yes": "yes",
         "hidden_no": "no",
+        "guides_title": "Step-by-step guides",
+        "guide_lines": {
+            "reward": "Reward", "why": "Why", "where": "Where", "when": "When",
+            "if_missed": "If you miss it", "tip": "Tip",
+        },
+        "guide_links": {"location": "Point on the map: {title}.", "before": "Deadline: before the mission {title}."},
         "directions": {
             "north": "north", "north_east": "north-east", "east": "east", "south_east": "south-east",
             "south": "south", "south_west": "south-west", "west": "west", "north_west": "north-west", "center": "center",

@@ -1,6 +1,6 @@
 // The first part of every address under each bottom tab.
 export const SECTION_PREFIXES = {
-  chapter: ['/chapter', '/mission'],
+  chapter: ['/chapter', '/mission', '/guide'],
   map: ['/map'],
   reference: [
     '/reference',

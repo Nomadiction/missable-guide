@@ -29,8 +29,8 @@ export interface SearchMatches<Groups extends RecordGroups> {
 const NO_MATCH: RecordMatch = { matchedWords: 0, weight: 0, isAnswer: false };
 
 // Finds the records of every group that answer the query. All groups are weighed together, so they agree on what counts
-// as found: records that hold the most words, and with fewer than `enough` of them, those that hold a word less. A record
-// that holds only the action of the query is never found, unless the query is that action alone.
+// as found: records that hold the most words, and with fewer than `enough` of them, those that hold a word less. A
+// record that holds only the action of the query is never found, unless the query is that action alone.
 export function findInIndex<Groups extends RecordGroups>(
   query: string,
   { groups, stemByWord }: TextIndex<Groups>,

@@ -514,20 +514,22 @@ claims:
 
   - id: meditation-ch1-how-to-start
     statement:
-      ru: "Чтобы начать медитацию главы 1, после Down to Earth найдите Люсию в доме Джейсона, наведитесь на неё, удерживая L2, и выберите Accept. Это необязательно."
-      en: "To start the Chapter 1 meditation, find Lucia at Jason's house after Down to Earth, hold L2 to aim at her and choose Accept. It's optional."
+      ru: "Чтобы начать медитацию главы 1, после Down to Earth найдите Люсию в доме Джейсона, наведитесь на неё, удерживая L2, и выберите Accept крестиком. Это необязательно."
+      en: "To start the Chapter 1 meditation, find Lucia at Jason's house after Down to Earth, hold L2 to aim at her and choose Accept with Cross. It's optional."
     status: verified
     confidence: medium
     spoiler: 1
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-23
     sources:
       - source: keengamer-meditation
-        note: "После Down to Earth удержать L2 на Люсии и принять"
+        note: "После Down to Earth удержать L2 на Люсии и принять крестиком"
       - source: allthings-meditation
         note: "После Down to Earth найти Люсию в доме, L2, Accept"
+      - source: beebom-ch1-missables
+        note: "Удерживать L2, крестик"
 
   - id: meditation-smooth-sand-access
     statement:

@@ -313,3 +313,19 @@
   anchor: L1552
   x: -1117.5
   y: 5284.5
+
+- id: activity-salton-race-meet
+  title:
+    ru: "Сбор гонщиков в Salton"
+    en: "Salton race meet"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-yago-race-start
+  layer: activity
+  region: vice-city
+  district: salton
+  landmark_hint:
+    ru: "Salton. Гонки предлагает Сантьяго, во время задания место отмечено на карте."
+    en: "Salton. Santiago offers the races, and the spot is marked on the map during the job."
+  available_from: chapter-3

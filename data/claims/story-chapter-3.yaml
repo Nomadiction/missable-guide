@@ -67,8 +67,8 @@ claims:
 
   - id: sc3-order
     statement:
-      ru: "В Story Recap главы 3 South Leonida Real Estate идёт сразу после Mami Knows Best, а Bricked Up раньше Hidden Charges. В середине главы открыто сразу несколько миссий, так что играть можно и в другом порядке."
-      en: "In the Chapter 3 Story Recap, South Leonida Real Estate comes right after Mami Knows Best, and Bricked Up comes before Hidden Charges. Several missions are open at once mid-chapter, so you can play them in a different order."
+      ru: "В Story Recap главы 3 South Leonida Real Estate идёт сразу после Mami Knows Best. В середине главы открыто сразу несколько миссий, так что играть можно и в другом порядке."
+      en: "In the Chapter 3 Story Recap, South Leonida Real Estate comes right after Mami Knows Best. Several missions are open at once mid-chapter, so you can play them in a different order."
     status: verified
     confidence: low
     spoiler: 2

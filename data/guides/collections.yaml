@@ -1,0 +1,489 @@
+# Подробные карточки о коллекциях: с чего начать, как засчитать находку, где искать и что можно упустить.
+# Номер шага n постоянный: по нему приложение хранит отметку игрока.
+
+- id: collect-kenton-treasures
+  topic: collectibles-items
+  title:
+    ru: "Соберите сокровища для Кентона"
+    en: "Collect treasures for Kenton"
+  reward:
+    ru: "Около $200 за находку"
+    en: "About $200 per find"
+    claims: [kenton-200-each]
+  why:
+    ru: "Для 100% нужны любые 5 наборов из 7. За полный набор Кентон доплачивает."
+    en: "100% needs any 5 of the 7 sets. Kenton pays extra for a complete set."
+    claims: [collect-kenton, kenton-payout]
+  steps:
+    - n: 1
+      ru: "Пройдите миссию главы 1 Island Dreams: после неё на карте появятся фиолетовые сундуки, это места погружений."
+      en: "Finish the Chapter 1 mission Island Dreams: purple chests then mark the dive sites on the map."
+      claims: [kenton-opens]
+    - n: 2
+      ru: "Понадобятся акваланг, металлоискатель и лодка. Акваланг лежит на причале у лавки Кентона и на его лодке, которая там стоит."
+      en: "You need scuba gear, the metal detector and a boat. Scuba gear is on the dock at Kenton's shop and on his boat moored there."
+      claims: [kenton-scuba-at-shop, kenton-gear]
+    - n: 3
+      ru: "Начните с двух первых мест: Nuestra Señora de la Noche у южной оконечности Key Lento и Ética Laxa ещё южнее, у острова Abismo Key."
+      en: "Start with the first two sites: Nuestra Señora de la Noche off the southern tip of Key Lento and Ética Laxa farther south, off Abismo Key."
+      claims: [kenton-first-sites, kenton-site-noche, kenton-site-etica-laxa]
+    - n: 4
+      ru: "Под водой включите металлоискатель. Чем ближе сокровище, тем чаще он пищит, а красный свет меняется на зелёный."
+      en: "Turn on the metal detector underwater. The closer the treasure, the faster it beeps, and the light goes from red to green."
+      claims: [kenton-detector]
+    - n: 5
+      ru: "Отвезите полный набор Кентону в лавку: следующие места он открывает после сдачи."
+      en: "Take the full set to Kenton at his shop: he opens the next sites once you hand it in."
+      claims: [kenton-hand-in]
+  where:
+    ru: "Лавка Island Dreams в Key Lento, первые места погружений у южного берега острова."
+    en: "The Island Dreams shop in Key Lento. The first dive sites are off the south of the island."
+    claims: [kenton-scuba-at-shop, kenton-site-noche]
+    location: kenton-site-noche
+  when:
+    ru: "После Island Dreams. В конце главы 1 Кентон пропадает и снова звонит в конце главы 2 или в главе 3."
+    en: "After Island Dreams. Kenton leaves after Chapter 1 and calls again in late Chapter 2 or Chapter 3."
+    claims: [kenton-opens, kenton-not-missable]
+  if_missed:
+    ru: "Упустить его нельзя: закончить всё можно и после финала."
+    en: "You can't miss him: you can finish everything after the finale too."
+    claims: [kenton-not-missable]
+  tip:
+    ru: "От акул спасает гарпун Arras Bullhead. Патронов к нему мало, берегите их для акул."
+    en: "The Arras Bullhead speargun keeps sharks off. Its ammo is limited, so save it for them."
+    claims: [kenton-sharks-speargun]
+  mark:
+    fact: collect-kenton
+  covers:
+    facts:
+      - kenton-opens
+      - kenton-gear
+      - kenton-scuba-at-shop
+      - kenton-first-sites
+      - kenton-detector
+      - kenton-hand-in
+      - kenton-200-each
+      - kenton-payout
+      - kenton-not-missable
+      - kenton-sharks-speargun
+  spoiler: 1
+  chapter_min: 1
+
+- id: complete-three-card-sets
+  topic: collectibles-items
+  title:
+    ru: "Соберите три набора карточек"
+    en: "Complete three card sets"
+  reward:
+    ru: "Трофей Don't Touch My Deck"
+    en: "Don't Touch My Deck trophy"
+    claims: [collect-cards-trophy]
+  steps:
+    - n: 1
+      ru: "Начните с набора Backyard Wrestling: он самый маленький, 12 карточек. Ниже места шести из них."
+      en: "Start with the Backyard Wrestling set: it's the smallest, 12 cards. The spots of six of them are below."
+      claims: [cards-set-sizes]
+    - n: 2
+      ru: "Приехав на место, включите Focus (L3 и R3 вместе): карточка подсветится. Когда до неё можно дотянуться, появится жёлтый значок."
+      en: "When you get to a spot, turn on Focus (L3 and R3 together) to highlight the card. A yellow icon appears when it's within reach."
+      claims: [cards-focus-hint, focus-l3-r3]
+    - n: 3
+      ru: "Danny McLean: Watson Bay, под боксёрской грушей за большим красно-розовым домом."
+      en: "Danny McLean: Watson Bay, under the punching bag behind the big reddish-pink house."
+      claims: [cards-wrestling-danny-mclean]
+    - n: 4
+      ru: "Cherry O'Glade: жёлтый вагон у Seabell Avenue на севере Mariana, на полу."
+      en: "Cherry O'Glade: the yellow train car by Seabell Avenue in northern Mariana, on the floor."
+      claims: [cards-wrestling-cherry-oglade]
+    - n: 5
+      ru: "Chico Bonez: трибуна у ринга во дворе в Hamlet."
+      en: "Chico Bonez: the bleachers by the backyard ring in Hamlet."
+      claims: [cards-wrestling-chico-bonez]
+    - n: 6
+      ru: "Axel Hughes: Ambrosia, чёрный диван у бело-зелёного трейлера."
+      en: "Axel Hughes: Ambrosia, a black sofa by a green and white mobile home."
+      claims: [cards-wrestling-axel-hughes]
+    - n: 7
+      ru: "Shovel: трейлер на берегу Wild Hog Point, столик между креслами."
+      en: "Shovel: the beachside trailer at Wild Hog Point, the small table between the armchairs."
+      claims: [cards-wrestling-shovel]
+    - n: 8
+      ru: "Chrissy DeAngelo: крыльцо Boulder Cabin в парке Mount Kalaga, рядом с рюкзаком."
+      en: "Chrissy DeAngelo: the porch of Boulder Cabin in Mount Kalaga park, next to a backpack."
+      claims: [cards-wrestling-chrissy-deangelo]
+    - n: 9
+      ru: "Соберите ещё два набора. После Backyard Wrestling самый короткий Delights Dancers, 18 карточек, но часть из них можно упустить. В остальных наборах от 24 до 36 карточек."
+      en: "Complete two more sets. The next smallest is Delights Dancers with 18 cards, but some of those can be missed. The other sets have 24 to 36."
+      claims: [cards-set-sizes, collect-cards-missable]
+    - n: 10
+      ru: "Следите за счётом в Progress > Collections > Collectible Cards."
+      en: "Keep track in Progress > Collections > Collectible Cards."
+      claims: [cards-progress-menu]
+  where:
+    ru: "Обычные карточки лежат по всему штату, всегда на одних и тех же местах. В жёлтых контейнерах карточки случайные."
+    en: "Standard cards are all over the map, always at the same spots. Yellow containers hold random cards."
+    claims: [cards-random-containers]
+  tip:
+    ru: "Карточки можно продавать в ломбарде: в коллекции они всё равно останутся."
+    en: "You can sell cards at a pawn shop: they still stay in your collection."
+    claims: [collect-cards-pawn]
+  mark:
+    fact: collect-cards-trophy
+  covers:
+    facts:
+      - cards-focus-hint
+      - cards-progress-menu
+      - cards-wrestling-danny-mclean
+      - cards-wrestling-cherry-oglade
+      - cards-wrestling-chico-bonez
+      - cards-wrestling-axel-hughes
+      - cards-wrestling-shovel
+      - cards-wrestling-chrissy-deangelo
+      - cards-random-containers
+      - collect-cards-pawn
+  spoiler: 1
+  chapter_min: 1
+
+- id: save-delights-dancers-cards
+  topic: collectibles-items
+  title:
+    ru: "Не упустите карточки Delights Dancers"
+    en: "Don't miss the Delights Dancers cards"
+  why:
+    ru: "Без этих карточек набор не собрать, а он один из самых коротких, 18 карточек."
+    en: "You can't finish the set without these cards, and at 18 cards it's one of the shortest."
+    claims: [cards-set-sizes, cards-delights-choice]
+  steps:
+    - n: 1
+      ru: "Пока живёте в мотеле Starlet, возьмите карточку Вики: она лежит в ванной офиса мотеля."
+      en: "While you live at the Starlet Motel, take the Vicki card: it's in the bathroom of the motel office."
+      claims: [cards-delights-vicki]
+    - n: 2
+      ru: "В миссии Afternoon Delight Марио позовёт Джейсона на сцену. Согласитесь помочь танцорам."
+      en: "In the mission Afternoon Delight, Mario asks Jason to go on stage. Agree to help the dancers."
+      claims: [cards-delights-choice, ch2-afternoon-delight-help]
+    - n: 3
+      ru: "В главе 3 вернитесь в клуб Delights Cabaret в Port Gellhorn и возьмите карточку Officer XXX: она в туалете, у раковин."
+      en: "In Chapter 3, go back to the Delights Cabaret club in Port Gellhorn and take the Officer XXX card: it's in the restroom, by the sinks."
+      claims: [cards-delights-club-card, ch2-officer-card-place]
+  where:
+    ru: "Офис мотеля Starlet на трассе US-183 к востоку от Port Gellhorn и клуб Delights Cabaret в самом Port Gellhorn."
+    en: "The Starlet Motel office on US-183, east of Port Gellhorn, and the Delights Cabaret club in Port Gellhorn itself."
+    claims: [cards-delights-vicki, cards-delights-club-card, safehouse-starlet-motel, ch2-starlet-place]
+    location: safehouse-starlet-motel
+  when:
+    ru: "Карточку Вики возьмите, а танцорам помогите в главе 2, до миссии Checking Out."
+    en: "Take the Vicki card and help the dancers in Chapter 2, before the mission Checking Out."
+    claims: [cards-delights-vicki, cards-delights-choice, checking-out-point-of-no-return]
+    before: checking-out
+  if_missed:
+    ru: "Карточку Вики ещё можно найти на крыше дома в Southside, а карточка в клубе не появится. На 100% это не влияет."
+    en: "You can still find the Vicki card on a rooftop in Southside, but the one in the club won't appear. It doesn't affect 100%."
+    claims: [cards-delights-vicki, cards-delights-choice, collect-cards-missable]
+  mark:
+    fact: collect-cards-missable
+  covers:
+    facts:
+      - cards-delights-vicki
+      - cards-delights-club-card
+  spoiler: 2
+  chapter_min: 2
+
+- id: scan-100-waink-spots
+  topic: collectibles-discovery
+  title:
+    ru: "Отсканируйте 100 точек WAiNK"
+    en: "Scan 100 WAiNK spots"
+  reward:
+    ru: "Трофей You WAiNKer!"
+    en: "You WAiNKer! trophy"
+    claims: [collect-wainK]
+  steps:
+    - n: 1
+      ru: "Пройдите в главе 1 миссию Unwanted Attention: в ней открывается WAiNK."
+      en: "Play the Chapter 1 mission Unwanted Attention: it unlocks WAiNK."
+      claims: [waink-unlock]
+    - n: 2
+      ru: "Ездите по штату и следите за сигналом: рядом с точкой геймпад завибрирует, а справа внизу появится подсказка."
+      en: "Drive around the state and watch for the alert: near a spot the controller vibrates and a notice shows in the bottom right."
+      claims: [waink-nearby-alert]
+    - n: 3
+      ru: "Зажмите вверх на крестовине, наведите камеру на объект и нажмите R1."
+      en: "Hold D-pad up, frame the object and press R1."
+      claims: [waink-how-to-scan]
+    - n: 4
+      ru: "Проверяйте Progress > Collections > WAiNK Locations: там счёт по каждому виду точек."
+      en: "Check Progress > Collections > WAiNK Locations: it counts each kind of spot."
+      claims: [waink-progress]
+  where:
+    ru: "По всему штату 108 точек: 31 достопримечательность, 35 диковинок, 23 скульптуры, 4 билборда и 15 меток."
+    en: "There are 108 spots across the state: 31 landmarks, 35 curiosities, 23 sculptures, 4 billboards and 15 tags."
+    claims: [collect-wainK-total]
+  when:
+    ru: "В любой момент после Unwanted Attention. Восемь точек можно пропустить."
+    en: "Any time after Unwanted Attention. You can skip eight spots."
+    claims: [waink-unlock, collect-wainK, collect-wainK-total]
+  tip:
+    ru: "Среди точек есть четыре билборда Peewees. Отсканируйте их все, и в Peewees в Belville вам дадут наряд, в котором еда там бесплатная."
+    en: "Four of the spots are Peewees billboards. Scan them all, and the Peewees in Belville gives you an outfit that makes its food free."
+    claims: [peewees-billboards, peewees-puzzle-belville]
+  mark:
+    fact: collect-wainK
+  covers:
+    facts:
+      - collect-wainK-total
+      - waink-unlock
+      - waink-nearby-alert
+      - waink-how-to-scan
+      - waink-progress
+      - peewees-billboards
+  spoiler: 1
+  chapter_min: 1
+
+- id: break-100-flamingos
+  topic: collectibles-items
+  title:
+    ru: "Разбейте 100 фламинго с кокаином"
+    en: "Break 100 cocaine flamingos"
+  why:
+    ru: "Для 100% нужны 100 фламинго из 125."
+    en: "100% needs 100 of the 125 flamingos."
+    claims: [collect-flamingos]
+  steps:
+    - n: 1
+      ru: "Посмотрите на клюв. Чёрно-белый значит, что внутри кокаин. С чёрно-жёлтым фламинго не считаются и не разбиваются."
+      en: "Look at the beak. Black and white means cocaine inside. Flamingos with a black-and-yellow beak don't count and can't be broken."
+      claims: [flamingo-beak, flamingo-decoys]
+    - n: 2
+      ru: "Выстрелите в фламинго, чтобы он разбился: только тогда он засчитается."
+      en: "Shoot the flamingo so it breaks: only then does it count."
+      claims: [flamingo-break]
+    - n: 3
+      ru: "Если нужны деньги, заберите пакет кокаина и продайте. Для счёта это не нужно."
+      en: "If you want the money, take the cocaine package and sell it. The count doesn't need it."
+      claims: [flamingo-break]
+    - n: 4
+      ru: "Отметьте место у себя: игра показывает только общий счёт, а не то, каких фламинго вы уже взяли."
+      en: "Note the spot yourself: the game shows only the total, not which flamingos you've done."
+      claims: [flamingo-no-map]
+  where:
+    ru: "Начните с Key Lento, там их пять: у дороги к востоку от Rusty Anchor, у камней к северу от магазина The Wonder Whale, у дома к югу от Key Lento Kahuna. Ещё по одному на Abismo Key и Corsair Key. Потом Port Gellhorn: офис Avery Inn, трейлерный парк у мотеля La Cascara, пустой бассейн на Ignatius Road, двор синего дома на Washburn Avenue."
+    en: "Start in Key Lento, which has five: by the road east of the Rusty Anchor, by the rocks north of The Wonder Whale store, by a house south of Key Lento Kahuna. Abismo Key and Corsair Key have one each. Then Port Gellhorn: the Avery Inn office, the trailer park by La Cascara Motel, the empty pool on Ignatius Road, the yard of the blue house on Washburn Avenue."
+    claims: [flamingo-key-lento, flamingo-lower-keys, flamingo-gellhorn-motels, flamingo-gellhorn-yards]
+  when:
+    ru: "В любой момент. Счёт появится после первого найденного: Progress > Collections > Exploration > Cocaine Flamingos."
+    en: "Any time. The count appears after your first find: Progress > Collections > Exploration > Cocaine Flamingos."
+    claims: [flamingo-progress]
+  mark:
+    fact: collect-flamingos
+  covers:
+    facts:
+      - flamingo-beak
+      - flamingo-decoys
+      - flamingo-break
+      - flamingo-no-map
+      - flamingo-progress
+      - flamingo-key-lento
+      - flamingo-lower-keys
+      - flamingo-gellhorn-motels
+      - flamingo-gellhorn-yards
+  spoiler: 1
+  chapter_min: 1
+
+- id: discover-70-styles
+  topic: collectibles-items
+  title:
+    ru: "Откройте 70 стилей: журналы и часы"
+    en: "Discover 70 styles: magazines and watches"
+  why:
+    ru: "Для 100% нужны 70 стилей из 79, так что девять можно пропустить."
+    en: "100% needs 70 of the 79 styles, so you can skip nine."
+    claims: [collect-styles]
+  steps:
+    - n: 1
+      ru: "Журнал со стилем не поднимайте, а сканируйте: зажмите вверх на крестовине, наведите камеру и нажмите R1. Хватит одного раза."
+      en: "Don't pick a style magazine up, scan it: hold D-pad up, frame it and press R1. Once is enough."
+      claims: [styles-scan]
+    - n: 2
+      ru: "Первый журнал для Джейсона: Key Lento, трейлер к востоку от бара Rusty Anchor, на кровати."
+      en: "A first magazine for Jason: Key Lento, the trailer east of the Rusty Anchor bar, on the bed."
+      claims: [styles-jason-goatee]
+    - n: 3
+      ru: "Первый журнал для Люсии: Port Gellhorn, мотель Easy Inn, на земле у бассейна."
+      en: "A first magazine for Lucia: Port Gellhorn, the Easy Inn motel, on the ground by the pool."
+      claims: [styles-lucia-smoky-blue]
+    - n: 4
+      ru: "Первая татуировка: Port Gellhorn, Gellhorn Avenue, у задней двери жёлтого дома с надписью Welcome to Hellhouse."
+      en: "A first tattoo: Port Gellhorn, Gellhorn Avenue, by the back door of the yellow house with Welcome to Hellhouse on the wall."
+      claims: [styles-tattoo-circles-of-hell]
+    - n: 5
+      ru: "Найдите остальные журналы: всего их 45, из них 13 для Джейсона, 15 для Люсии и 17 с татуировками."
+      en: "Find the rest of the magazines: there are 45 in all, 13 for Jason, 15 for Lucia and 17 with tattoos."
+      claims: [collect-magazine-styles]
+    - n: 6
+      ru: "Берите дорогие часы, когда грабите укрытия банд: чаще всего они лежат там. Например, на северном краю Watson Bay, в укрытии La Polilla Negra, часы лежат на столе с мониторами. Всего их 34."
+      en: "Pick up luxury watches when you rob gang hideouts: that's where most of them are. For example, La Polilla Negra's hideout on the northern edge of Watson Bay has one on the desk with the monitors. There are 34 in all."
+      claims: [watches-where, watches-watson-bay, styles-watches]
+    - n: 7
+      ru: "Сверяйтесь с Progress > Collections > Exploration > Discovered Styles: у журналов и часов отдельные счётчики."
+      en: "Check Progress > Collections > Exploration > Discovered Styles: magazines and watches are counted separately."
+      claims: [styles-progress]
+  if_missed:
+    ru: "Насовсем пропадает только часть часов: одни зависят от выбора в разговоре, другие от времени суток и случайных встреч. На 100% это не влияет."
+    en: "Only some watches can be lost for good: some depend on a dialogue choice, others on time of day and random encounters. It doesn't affect 100%."
+    claims: [watches-missable]
+  tip:
+    ru: "Скан только открывает стиль. Причёску и макияж сделают в парикмахерской, татуировку в тату-салоне, а часы надевают в гардеробе, раздел Accessories."
+    en: "A scan only unlocks the style. Get hair and makeup at a salon, tattoos at a tattoo parlor, and put watches on in the wardrobe, under Accessories."
+    claims: [styles-apply, watches-where]
+  mark:
+    fact: collect-styles
+  covers:
+    facts:
+      - collect-magazine-styles
+      - styles-watches
+      - styles-scan
+      - styles-apply
+      - styles-progress
+      - watches-where
+      - watches-missable
+      - styles-jason-goatee
+      - styles-lucia-smoky-blue
+      - styles-tattoo-circles-of-hell
+      - watches-watson-bay
+  spoiler: 1
+  chapter_min: 1
+
+- id: do-all-meditations
+  topic: meditation-spots
+  title:
+    ru: "Пройдите все медитации"
+    en: "Do every meditation"
+  reward:
+    ru: "Focus + и трофей"
+    en: "Focus + and a trophy"
+    claims: [meditation-ascent-reward]
+  why:
+    ru: "Для 100% хватит 15 медитаций, для трофея Positive Mental Attitude нужны все 18. На восьми обычных местах герои медитируют по отдельности."
+    en: "100% needs 15 meditations, and the Positive Mental Attitude trophy takes all 18. At the eight regular spots each character meditates separately."
+    claims: [collect-meditations, meditation-structure]
+  steps:
+    - n: 1
+      ru: "Включите на карте фильтр Meditate Around Leonida: раздел Exploration, значок лупы."
+      en: "Turn on the Meditate Around Leonida filter on the map: Exploration, the magnifying glass icon."
+      claims: [meditation-map-filter]
+    - n: 2
+      ru: "Дыхание: держите оба курка, пока шкала не заполнится, и отпускайте. Сосредоточение: верните обе точки в центр стиками. Не выходите раньше, иначе не засчитается."
+      en: "Breathing: hold both triggers until the meter fills, then release. Focus: bring both dots back to the center with the sticks. Don't leave early, or it won't count."
+      claims: [meditation-session]
+    - n: 3
+      ru: "Smooth Sand: песчаная отмель у северной оконечности острова Belpoint, западнее Capri. Нужна лодка."
+      en: "Smooth Sand: a sandbar at the northern tip of Belpoint island, west of Capri. You need a boat."
+      claims: [meditation-smooth-sand, meditation-smooth-sand-access]
+    - n: 4
+      ru: "Swamp: причал у большой смотровой вышки посреди Buckskin Swamp. Лучше на аэроботе: в болоте аллигаторы."
+      en: "Swamp: a dock by the large lookout tower in the middle of Buckskin Swamp. An airboat is best: there are alligators."
+      claims: [meditation-swamp, meditation-swamp-boat]
+    - n: 5
+      ru: "Worn Stone: Camp Moonflower на берегу Emerald River, расписанный настил у цветного фургона."
+      en: "Worn Stone: Camp Moonflower on the Emerald River bank, a painted floor by a colorful van."
+      claims: [meditation-worn-stone]
+    - n: 6
+      ru: "Red Rocks: скалистый холм в Manifest Canyon, северо-восточнее Port Gellhorn, к югу от дороги, не доезжая железнодорожного моста."
+      en: "Red Rocks: a rocky hill in Manifest Canyon, northeast of Port Gellhorn, south of the road, just short of the rail bridge."
+      claims: [meditation-red-rocks]
+    - n: 7
+      ru: "Water Wheel: развалины фабрики Lawton Co. на юге Moreau, через воду от колеса. Тропа идёт на север от заправки West Kalaga 24/7."
+      en: "Water Wheel: the Lawton Co. mill ruins in southern Moreau, across the water from the wheel. Take the trail north from the West Kalaga 24/7 gas station."
+      claims: [meditation-water-wheel]
+    - n: 8
+      ru: "Jutting Cliff: край обрыва у вышки в Mount Kalaga, чуть северо-восточнее магазина Rusty Willis Jr. Hunting Supplies."
+      en: "Jutting Cliff: a cliff edge by a tower in Mount Kalaga, a little northeast of Rusty Willis Jr. Hunting Supplies."
+      claims: [meditation-jutting-cliff]
+    - n: 9
+      ru: "Waterfall: каменная площадка в реке у водопада, северо-восточный край Kalaga Reservoir."
+      en: "Waterfall: a rocky platform in the river by the waterfall, at the northeast end of Kalaga Reservoir."
+      claims: [meditation-waterfall]
+    - n: 10
+      ru: "Seaside: конец скалистого мыса на Vinewood Beach у Waning Sands, примерно посередине восточного побережья."
+      en: "Seaside: the tip of a rocky outcrop on Vinewood Beach by Waning Sands, about halfway up the east coast."
+      claims: [meditation-seaside]
+    - n: 11
+      ru: "Когда оба героя закончат все места, на карте в парке Mount Kalaga появится Ascent. Её проходят вдвоём."
+      en: "Once both characters have done every spot, Ascent appears on the map in Mount Kalaga park. You do it together."
+      claims: [meditation-ascent-together]
+  when:
+    ru: "Восемь обычных мест открываются после миссии Coffee Break в главе 2."
+    en: "The eight regular spots open after the mission Coffee Break in Chapter 2."
+    claims: [meditation-unlock-coffee-break]
+  if_missed:
+    ru: "Если вы пропустили медитацию у дома Джейсона, после Coffee Break Люсия позовёт помедитировать в лесу у Port Gellhorn."
+    en: "If you missed the meditation at Jason's house, Lucia invites you to meditate in the woods near Port Gellhorn after Coffee Break."
+    claims: [meditation-tutorial-ch2]
+  mark:
+    fact: collect-meditations
+  covers:
+    facts:
+      - meditation-map-filter
+      - meditation-session
+      - meditation-structure
+      - meditation-unlock-coffee-break
+      - meditation-smooth-sand
+      - meditation-smooth-sand-access
+      - meditation-swamp
+      - meditation-swamp-boat
+      - meditation-worn-stone
+      - meditation-red-rocks
+      - meditation-water-wheel
+      - meditation-jutting-cliff
+      - meditation-waterfall
+      - meditation-seaside
+      - meditation-ascent-together
+      - meditation-ascent-reward
+  spoiler: 2
+  chapter_min: 2
+
+- id: study-100-animals
+  topic: collectibles-discovery
+  title:
+    ru: "Изучите 100 животных"
+    en: "Study 100 animals"
+  why:
+    ru: "Для 100% хватит любых 100 животных из 255. Убивать их не нужно."
+    en: "100% needs any 100 of the 255 animals. You don't have to kill them."
+    claims: [animals-total, animals-hunting-not-needed]
+  steps:
+    - n: 1
+      ru: "Удерживайте L1 и выберите в колесе бинокль. Он появляется сам в миссии Gone Fishing."
+      en: "Hold L1 and pick the binoculars from the wheel. They come with the mission Gone Fishing."
+      claims: [animals-how-to-study, animals-binoculars-default, controls-default-general]
+    - n: 2
+      ru: "Наведите бинокль на животное и приближайте, пока не загорится значок Study. Потом зажмите R1."
+      en: "Aim at the animal and zoom until the Study icon lights up. Then hold R1."
+      claims: [animals-how-to-study]
+    - n: 3
+      ru: "Изучайте птиц, кошек и собак по дороге: это 60 и 34 записи, почти вся нужная сотня."
+      en: "Study birds, cats and dogs along the way: they make up 60 and 34 entries, almost the whole hundred."
+      claims: [animals-categories]
+    - n: 4
+      ru: "Рыбачьте: пойманная рыба тоже попадает в справочник, всего там 35 таких записей."
+      en: "Go fishing: a fish you catch is logged too, and the compendium has 35 of those entries."
+      claims: [animals-other-ways, animals-categories]
+    - n: 5
+      ru: "Смотрите счёт в Progress > Animals. Животные из сюжета тоже засчитываются."
+      en: "Check the count in Progress > Animals. Animals from the story count too."
+      claims: [animals-progress]
+  when:
+    ru: "С миссии Gone Fishing в главе 1."
+    en: "From the Chapter 1 mission Gone Fishing on."
+    claims: [animals-binoculars-default]
+  mark:
+    fact: animals-total
+  covers:
+    facts:
+      - animals-how-to-study
+      - animals-binoculars-default
+      - animals-other-ways
+      - animals-progress
+  spoiler: 1
+  chapter_min: 1

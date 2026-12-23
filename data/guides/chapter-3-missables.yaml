@@ -1,0 +1,518 @@
+# Подробные карточки главы 3: что сделать по шагам, где, до какого момента и что будет, если пропустить.
+# Номер шага n постоянный: по нему приложение хранит отметку игрока. Порядок записей это порядок по ходу главы.
+
+- id: clear-bayside-apartment
+  topic: chapter-3-missables-money
+  title:
+    ru: "Откройте ноутбук Ванессы и заберите журналы в Bayside"
+    en: "Unlock Vanessa's laptop and take the magazines in Bayside"
+  reward:
+    ru: "Pfister Growler и гараж"
+    en: "Pfister Growler and a garage"
+    claims: [ch3-vanessa-laptop-growler]
+  why:
+    ru: "Ноутбук ведёт к бесплатной розовой машине. И она, и гараж останутся у вас после главы 3."
+    en: "The laptop leads to a free pink car. You keep both the car and the garage after Chapter 3."
+    claims: [ch3-vanessa-laptop-growler]
+  steps:
+    - n: 1
+      ru: "На столике у кухни посмотрите фото собаки в рамке. Её звали Muffins, это первое слово пароля."
+      en: "Look at the framed dog photo on the small table by the kitchen. Her name was Muffins, the first word of the password."
+      claims: [ch3-laptop-clues]
+    - n: 2
+      ru: "В спальне возьмите блокнот с собакой в короне и переверните его. Это Queen и 15."
+      en: "In the bedroom, take the notepad with the dog in a crown and turn it over. That gives you Queen and 15."
+      claims: [ch3-laptop-clues]
+    - n: 3
+      ru: "Подойдите к ноутбуку в спальне и выберите по порядку Muffins, Queen и 15."
+      en: "Go to the laptop in the bedroom and pick Muffins, Queen and 15 in that order."
+      claims: [ch3-laptop-login]
+    - n: 4
+      ru: "Откройте в WhatUp переписку с Unknown: там код гаража, 92665."
+      en: "Open the WhatUp chat with Unknown: it has the garage code, 92665."
+      claims: [ch3-laptop-login]
+    - n: 5
+      ru: "Заберите журналы: Passion B.C. в ванной рядом с ванной, Two Pricks in the Bush в гостиной на столике перед телевизором."
+      en: "Take the magazines: Passion B.C. is in the bathroom next to the bathtub, Two Pricks in the Bush is in the living room on the table in front of the TV."
+      claims: [ch3-apartment-magazines]
+    - n: 6
+      ru: "Поезжайте на юг La Perle к закрытой закусочной Auntie's Place. Рядом маленький серый гараж с розовым бантом у двери. Введите 92665."
+      en: "Drive to the closed takeout place Auntie's Place in the south of La Perle. Next to it is a small gray garage with a pink bow by the door. Enter 92665."
+      claims: [ch3-growler-garage-door, ch3-laptop-login]
+    - n: 7
+      ru: "Выведите Growler из гаража: он зарегистрируется бесплатно."
+      en: "Drive the Growler out of the garage: it registers for free."
+      claims: [story-growler-registration, ch3-vanessa-laptop-growler]
+  where:
+    ru: "Квартира 201 в Bayside Apartments, на севере Vice City. Гараж в La Perle, на Del Rio Boulevard."
+    en: "Apartment 201 at Bayside Apartments, in the north of Vice City. The garage is in La Perle, on Del Rio Boulevard."
+    claims: [story-bayside-apartment, ch3-bayside-safehouse, story-growler-garage]
+    location: safehouse-bayside-apartments
+  when:
+    ru: "С миссии Welcome to Vice City и до The Cartel Heist."
+    en: "From the mission Welcome to Vice City until The Cartel Heist."
+    claims: [story-bayside-apartment, sc3-cartel-heist]
+    before: the-cartel-heist
+  if_missed:
+    ru: "Квартира закроется вместе с ноутбуком и журналами, а гараж не открыть, даже если знаете код. На 100% это не влияет."
+    en: "The apartment closes along with the laptop and the magazines, and you can't open the garage even if you know the code. It doesn't affect 100%."
+    claims: [ch3-bayside-items-lost, ch3-growler-gone-after, ch3-missables-not-for-100]
+  mark:
+    fact: ch3-bayside-items-lost
+  covers:
+    facts:
+      - ch3-vanessa-laptop-growler
+      - ch3-laptop-clues
+      - ch3-laptop-login
+      - ch3-growler-garage-door
+      - ch3-growler-gone-after
+      - ch3-apartment-magazines
+  spoiler: 2
+  chapter_min: 3
+
+- id: photograph-1010-murals
+  topic: chapter-3-missables-money
+  title:
+    ru: "Снимите пять муралов 1010 и заберите Cheetah"
+    en: "Photograph the five 1010 murals and get the Cheetah"
+  reward:
+    ru: "Cheetah '95 и гараж"
+    en: "'95 Cheetah and a garage"
+    claims: [story-cheetah-murals]
+  steps:
+    - n: 1
+      ru: "Откройте Snapmatic и прочитайте пост художника 1010 о машине Grotti. Не снимайте муралы раньше: поиск начинается с поста."
+      en: "Open Snapmatic and read the post about the Grotti car by the artist 1010. Don't photograph the murals before that: the hunt starts with the post."
+      claims: [ch3-1010-open-post-first]
+    - n: 2
+      ru: "Rockridge: поднимитесь на лифте на крышу Parlor Apartments на Northbrook Drive и снимите круглое здание через улицу. В доме может быть банда."
+      en: "Rockridge: take the elevator to the roof of Parlor Apartments on Northbrook Drive and photograph the round building across the street. There may be a gang in the building."
+      claims: [ch3-1010-parlor]
+    - n: 3
+      ru: "Downtown, Piker Financial Center: поднимитесь на лифте на крышу, залезьте на самый верх антенны и снимите крышу внизу. Дверь откройте Snap Gun: его даёт Ясмани за первое ювелирное задание, после миссии Boobie Time. Если дверь выбить, сработает сигнализация."
+      en: "Downtown, Piker Financial Center: take the elevator to the roof, climb to the very top of the antenna and photograph the roof below. Open the door with the Snap Gun, which Yasmani gives you for the first jewelry job, after the mission Boobie Time. Kicking the door in sets off the alarm."
+      claims: [ch3-1010-piker, ch3-jewelry-jobs, snap-gun]
+    - n: 4
+      ru: "Downtown, New Quay Plaza, к северу от Piker: из вестибюля на лифте на крышу, в северо-западный угол. Снимите соседнее здание ниже."
+      en: "Downtown, New Quay Plaza, north of Piker: take the lobby elevator to the roof and go to the northwest corner. Photograph the lower building next door."
+      claims: [ch3-1010-new-quay]
+    - n: 5
+      ru: "Crosstown: встаньте на метку на тротуаре NE 2nd Avenue, к югу от станции. Дождитесь расписанного поезда и снимайте, когда он остановится."
+      en: "Crosstown: stand on the mark on the NE 2nd Avenue sidewalk, south of the station. Wait for the painted train and take the photo once it stops."
+      claims: [ch3-1010-crosstown]
+    - n: 6
+      ru: "Ocean Beach: встаньте на метку на Barlow Street у бара Effluvia и снимите здание парковки на юго-востоке."
+      en: "Ocean Beach: stand on the mark on Barlow Street by the Effluvia bar and photograph the parking garage to the southeast."
+      claims: [ch3-1010-ocean-beach]
+    - n: 7
+      ru: "Поезжайте на юг Salton. Гараж стоит сразу к северу от Slator Towing, код 1010."
+      en: "Drive to the south of Salton. The garage is right north of Slator Towing, and the code is 1010."
+      claims: [ch3-1010-garage-place]
+    - n: 8
+      ru: "Зарегистрируйте Cheetah, чтобы она осталась у вас навсегда. Это платно."
+      en: "Register the Cheetah to keep it for good. There's a fee."
+      claims: [story-cheetah-register, vehicles-no-buying]
+  where:
+    ru: "Муралы в Rockridge, Downtown, Crosstown и Ocean Beach. Гараж в Salton."
+    en: "The murals are in Rockridge, Downtown, Crosstown and Ocean Beach. The garage is in Salton."
+    claims: [ch3-1010-parlor, ch3-1010-piker, ch3-1010-crosstown, ch3-1010-ocean-beach, ch3-1010-garage-place]
+    location: garage-southside-storage
+  when:
+    ru: "После Dealer's Choice, как только увидите пост. Когда он пропадёт, точно не известно, поэтому не откладывайте."
+    en: "After Dealer's Choice, as soon as you see the post. Nobody knows exactly when it disappears, so don't put it off."
+    claims: [story-cheetah-murals, ch3-1010-post-expires]
+  if_missed:
+    ru: "Пост исчезнет, и машину с гаражом уже не получить."
+    en: "The post disappears, and you can't get the car or the garage anymore."
+    claims: [ch3-1010-post-expires]
+  tip:
+    ru: "Снимайте с чёрно-белой метки 1010. Когда вы рядом с ней, геймпад вибрирует."
+    en: "Take each photo from the black and white 1010 mark. The controller vibrates when you're close to it."
+    claims: [ch3-1010-how-to-shoot]
+  mark:
+    fact: ch3-1010-post-expires
+  covers:
+    facts:
+      - story-cheetah-murals
+      - story-cheetah-register
+      - garage-southside-storage
+      - ch3-1010-open-post-first
+      - ch3-1010-how-to-shoot
+      - ch3-1010-parlor
+      - ch3-1010-piker
+      - ch3-1010-new-quay
+      - ch3-1010-crosstown
+      - ch3-1010-ocean-beach
+      - ch3-1010-garage-place
+  spoiler: 2
+  chapter_min: 3
+
+- id: finish-halifax-line
+  topic: chapter-3-missables-money
+  title:
+    ru: "Пройдите линию Галифакса до конца"
+    en: "Finish Halifax's line"
+  reward:
+    ru: "Часы, около $2 500 и '32 Hustler"
+    en: "A watch, about $2,500 and a '32 Hustler"
+    claims: [ch3-dubious-provenance-rewards]
+  steps:
+    - n: 1
+      ru: "В миссии Dubious Provenance возьмите сумку со статуэткой из шкафа в квартире в Bayside и отвезите её в магазин Evelyn Andrews Antiques в Capri."
+      en: "In the mission Dubious Provenance, take the bag with the statuette from the closet in the Bayside apartment and bring it to Evelyn Andrews Antiques in Capri."
+      claims: [ch3-halifax-statue-shop]
+    - n: 2
+      ru: "Эвелин откажется, а Галифакс предложит помочь. Отдайте ему статуэтку сразу: он оставит в залог часы Crowex Octane."
+      en: "Evelyn turns you down, but Halifax offers to help. Give him the statuette right away: he leaves his Crowex Octane watch as collateral."
+      claims: [ch3-halifax-statue-shop, ch3-halifax-watch-once, ch3-dubious-provenance-rewards]
+    - n: 3
+      ru: "Через несколько игровых дней вернитесь к магазину и дождитесь, пока Эвелин уйдёт. Сзади поднимитесь по лестнице, прыгните на нижнюю крышу и влезьте в окно над кондиционером."
+      en: "After a few in-game days, go back to the shop and wait for Evelyn to leave. At the back, climb the stairs, jump to the lower roof and get in through the window above the air conditioner."
+      claims: [ch3-halifax-shop-search]
+    - n: 4
+      ru: "Впустите Джейсона и обыщите ящик стола в северном углу."
+      en: "Let Jason in and search the desk drawer in the north corner."
+      claims: [ch3-halifax-shop-search]
+    - n: 5
+      ru: "Зайдите в соседний мотель Sweetbay Inn. На верхнем этаже, на западной стороне, постучите в номер 111."
+      en: "Go to the Sweetbay Inn, the motel next door. Upstairs, on the west side, knock on room 111."
+      claims: [ch3-halifax-motel-place, ch3-halifax-room-111]
+    - n: 6
+      ru: "Выберите Trust Halifax: с этим ответом часть 3 откроется точно. Про отказ источники спорят."
+      en: "Choose Trust Halifax: with that answer part 3 opens for sure. Sources disagree on what happens if you refuse."
+      claims: [ch3-trust-halifax]
+    - n: 7
+      ru: "Играйте дальше, пока не позвонит Эвелин. Поговорите с ней в магазине и езжайте к дому на северо-западе Capri."
+      en: "Keep playing until Evelyn calls. Talk to her at the shop and drive to the house in the northwest of Capri."
+      claims: [ch3-halifax-evelyn-call]
+    - n: 8
+      ru: "Догоните катер Галифакса на гидроцикле и рядом с ним удерживайте квадрат, чтобы запрыгнуть. Когда он угонит гольф-кар, возьмите велосипед во дворе."
+      en: "Catch Halifax's boat on the Seashark and hold Square next to it to jump aboard. When he steals a golf cart, take the bike in the yard."
+      claims: [ch3-halifax-chase]
+    - n: 9
+      ru: "За Люсию включите Focus (L3 и R3 вместе) и выстрелите ему в ногу. Подойдите и позвоните Джейсону."
+      en: "As Lucia, turn on Focus (L3 and R3 together) and shoot him in the leg. Walk up to him and call Jason."
+      claims: [ch3-halifax-lucia-shot, focus-l3-r3]
+    - n: 10
+      ru: "На складе Галифакса заберите деньги и украшения и уезжайте на '32 Hustler."
+      en: "In Halifax's storage unit, take the cash and jewelry and drive away in the '32 Hustler."
+      claims: [ch3-halifax-lockup]
+  where:
+    ru: "Магазин Evelyn Andrews Antiques в Capri, мотель стоит рядом."
+    en: "Evelyn Andrews Antiques in Capri, with the motel next door."
+    claims: [ch3-halifax-statue-shop, ch3-halifax-motel-place]
+    location: landmark-evelyn-andrews-antiques
+  when:
+    ru: "До The Cartel Heist. Начните пораньше: между частями проходит по несколько игровых дней."
+    en: "Before The Cartel Heist. Start early: a few in-game days pass between the parts."
+    claims: [ch3-halifax-finish-in-chapter, ch3-halifax-shop-search, ch3-halifax-evelyn-call]
+    before: the-cartel-heist
+  if_missed:
+    ru: "Если отказать Галифаксу и не перезвонить ему, в конце главы пропадут части 2 и 3 вместе с деньгами и машиной."
+    en: "If you refuse Halifax and never call him back, parts 2 and 3 are gone at the end of the chapter, along with the money and the car."
+    claims: [ch3-halifax-finish-in-chapter, ch3-dubious-provenance-rewards]
+  tip:
+    ru: "Когда в конце придётся решать, отпустите Галифакса. На сюжет это не влияет, а если его убить, Criminal Profile сдвинется к жестокости и приедет полиция. Выстрел в ногу из шага 9 это часть погони."
+    en: "When you have to decide at the end, let Halifax go. It doesn't change the story, while killing him pushes your Criminal Profile toward violence and brings the police. The leg shot in step 9 is part of the chase."
+    claims: [ch3-halifax-kill-or-spare, ch3-halifax-lucia-shot]
+  mark:
+    mission: halifax-part-3
+  covers:
+    facts:
+      - ch3-halifax-finish-in-chapter
+      - ch3-trust-halifax
+      - ch3-dubious-provenance-rewards
+      - ch3-halifax-kill-or-spare
+      - ch3-halifax-statue-shop
+      - ch3-halifax-watch-once
+      - ch3-halifax-shop-search
+      - ch3-halifax-motel-place
+      - ch3-halifax-room-111
+      - ch3-halifax-evelyn-call
+      - ch3-halifax-chase
+      - ch3-halifax-lucia-shot
+      - ch3-halifax-lockup
+    missions:
+      - halifax-part-2
+  spoiler: 2
+  chapter_min: 3
+
+- id: win-race-against-yago
+  topic: chapter-3-missables-money
+  title:
+    ru: "Успейте на гонку против Яго"
+    en: "Race Yago before the timer runs out"
+  reward:
+    ru: "$3 800"
+    en: "$3,800"
+    claims: [ch3-race-against-yago]
+  why:
+    ru: "Победа открывает Brother to Brother, финал цепочки, где вы получите машину Яго."
+    en: "Winning unlocks Brother to Brother, the end of the chain, where you get Yago's car."
+    claims: [ch3-race-against-yago, sf-yago]
+  steps:
+    - n: 1
+      ru: "За Джейсона пройдите первые задания Яго, они открываются после Dealer's Choice: Join a Street Race в Salton и Bumper to Bumper в Little Cuba."
+      en: "As Jason, finish Yago's first jobs, which open after Dealer's Choice: Join a Street Race in Salton and Bumper to Bumper in Little Cuba."
+      claims: [sf-yago, sf-yago-order, sf-yago-bumper]
+    - n: 2
+      ru: "Играйте дальше. Через несколько игровых дней Яго напишет Джейсону, и на карте появится метка с песочными часами."
+      en: "Keep playing. A few in-game days later Yago texts Jason, and a marker with an hourglass appears on the map."
+      claims: [ch3-yago-race-start]
+    - n: 3
+      ru: "Сразу поезжайте на сбор гонщиков в Salton и поговорите с Сантьяго."
+      en: "Go to the race meet in Salton right away and talk to Santiago."
+      claims: [ch3-yago-race-start, sf-yago-race-timed]
+    - n: 4
+      ru: "Выберите Freeway Run, вторую гонку в списке."
+      en: "Choose Freeway Run, the second race on the list."
+      claims: [ch3-yago-race-start]
+    - n: 5
+      ru: "Придите первым: $3 800 дают только за первое место."
+      en: "Finish first: only first place pays $3,800."
+      claims: [ch3-yago-race-place-pay]
+  where:
+    ru: "Сбор гонщиков в Salton."
+    en: "The race meet in Salton."
+    claims: [ch3-yago-race-start]
+    location: activity-salton-race-meet
+  when:
+    ru: "Пока на метке не вышло время, и до The Cartel Heist."
+    en: "Before the timer on the marker runs out, and before The Cartel Heist."
+    claims: [sf-yago-race-timed, sc3-cartel-heist]
+    before: the-cartel-heist
+  if_missed:
+    ru: "Гонка пропадёт навсегда. Откроется ли потом Brother to Brother, источники спорят."
+    en: "The race is gone for good. Sources disagree on whether Brother to Brother still opens after that."
+    claims: [sf-yago-race-timed, ch3-yago-finale-after-miss]
+  tip:
+    ru: "Нужна ли эта гонка для трофея Strangers & Freaks, источники тоже спорят, так что лучше не пропускать."
+    en: "Sources also disagree on whether the Strangers & Freaks trophy needs this race, so it's better not to skip it."
+    claims: [sf-yago-race-trophy]
+  mark:
+    mission: race-against-yago
+  covers:
+    facts:
+      - ch3-race-against-yago
+      - sf-yago-race-timed
+      - sf-yago-race-trophy
+      - ch3-yago-race-start
+      - ch3-yago-race-place-pay
+      - ch3-yago-finale-after-miss
+  spoiler: 2
+  chapter_min: 3
+
+- id: take-y-hotel-cars
+  topic: chapter-3-missables-money
+  title:
+    ru: "Угоните машины у входа в Y Hotel"
+    en: "Steal the cars outside the Y Hotel"
+  why:
+    ru: "Некоторые продаются дороже $10 000, а часть может быть в списке Рэнди."
+    en: "Some sell for more than $10,000, and some may be on Randy's list."
+    claims: [ch3-y-hotel-cars-value]
+  steps:
+    - n: 1
+      ru: "Приезжайте к Y Hotel в Vice Beach и посмотрите, что стоит у входа."
+      en: "Go to the Y Hotel in Vice Beach and see what's parked at the entrance."
+      claims: [ch3-y-hotel-cars-value]
+    - n: 2
+      ru: "Угоните машину и отвезите Рэнди в Leonida Auto World в Balsero: он скупает дорогие."
+      en: "Steal a car and take it to Randy at Leonida Auto World in Balsero: he buys expensive ones."
+      claims: [ch3-bb1-only-missables, randy-place]
+    - n: 3
+      ru: "Машину со стандартным трекером можно оставить себе: зарегистрируйте её в Pay 'n' Spray."
+      en: "You can keep a car with a standard tracker: register it at Pay 'n' Spray."
+      claims: [standard-tracker-pay-n-spray]
+  where:
+    ru: "Вход в Y Hotel, Vice Beach."
+    en: "The entrance of the Y Hotel, Vice Beach."
+    claims: [ch3-y-hotel-cars-value]
+    location: activity-y-hotel-gym
+  when:
+    ru: "До конца главы 3, то есть до The Cartel Heist."
+    en: "Before Chapter 3 ends, that is, before The Cartel Heist."
+    claims: [ch3-bb1-only-missables, ch3-start-end]
+    before: the-cartel-heist
+  if_missed:
+    ru: "После главы 3 эти машины уже не взять."
+    en: "After Chapter 3 you can't take these cars anymore."
+    claims: [ch3-bb1-only-missables]
+  mark:
+    fact: ch3-bb1-only-missables
+  covers:
+    facts:
+      - ch3-y-hotel-cars-value
+  spoiler: 2
+  chapter_min: 3
+
+- id: take-monty-pistol
+  topic: chapter-3-missables-money
+  title:
+    ru: "Заберите пистолет Монти в The Missing Link"
+    en: "Take Monty's pistol in The Missing Link"
+  reward:
+    ru: "Пистолет Monty's 1922"
+    en: "Monty's 1922 pistol"
+    claims: [unique-monty-missable]
+  steps:
+    - n: 1
+      ru: "За Люсию приезжайте в бар Sloppy Molly's в Watson Bay и идите за Андреа на склад."
+      en: "As Lucia, go to Sloppy Molly's in Watson Bay and follow Andrea to the warehouse."
+      claims: [ch3-missing-link-start, unique-monty-missable]
+    - n: 2
+      ru: "Сделайте снимки в комнате Монти. Начнётся драка: вырубите его."
+      en: "Take the pictures in Monty's room. A fight breaks out: knock him out."
+      claims: [ch3-monty-photo-room]
+    - n: 3
+      ru: "Убейте первого врага и вернитесь в комнату с фотографиями."
+      en: "Kill the first enemy and go back to the room with the photos."
+      claims: [ch3-monty-pistol]
+    - n: 4
+      ru: "Поднимите пистолет с пола и только потом прорывайтесь к выходу со склада."
+      en: "Pick the pistol up off the floor, and only then fight your way out of the warehouse."
+      claims: [ch3-monty-photo-room, unique-monty-missable]
+  where:
+    ru: "Пол комнаты для съёмки на складе у бара Sloppy Molly's, Watson Bay."
+    en: "The floor of the photo room in the warehouse by Sloppy Molly's, Watson Bay."
+    claims: [ch3-monty-photo-room, ch3-missing-link-start]
+    location: landmark-sloppy-mollys
+  when:
+    ru: "Только в миссии The Missing Link, пока вы не ушли со склада. Она откроется после Company Property."
+    en: "Only in the mission The Missing Link, before you leave the warehouse. It opens after Company Property."
+    claims: [unique-monty-missable, ch3-missing-link-start]
+  if_missed:
+    ru: "Одни источники пишут, что пистолет пропадёт навсегда, другие, что он окажется у бассейна, где допрашивают Монти. Проверьте там, но берегитесь аллигатора."
+    en: "Some sources say the pistol is gone for good, others that it turns up by the pool where Monty is questioned. Check there, but watch out for the alligator."
+    claims: [ch3-monty-pistol]
+  tip:
+    ru: "На допросе не опускайте Монти в воду целиком, иначе не получите бонус Professional."
+    en: "During the questioning, don't lower Monty all the way into the water, or you lose the Professional bonus."
+    claims: [ch3-monty-interrogation-bonus]
+  mark:
+    fact: ch3-monty-pistol
+  covers:
+    facts:
+      - unique-monty-missable
+      - ch3-missing-link-start
+      - ch3-monty-photo-room
+      - ch3-monty-interrogation-bonus
+  spoiler: 2
+  chapter_min: 3
+
+- id: open-gil-practice-safe
+  topic: chapter-3-missables-money
+  title:
+    ru: "Вскройте тренировочный сейф в Safe Word"
+    en: "Open the practice safe in Safe Word"
+  reward:
+    ru: "Kalinga .50 и $1 500"
+    en: "Kalinga .50 and $1,500"
+    claims: [ch3-safe-word-kalinga]
+  steps:
+    - n: 1
+      ru: "Начните Safe Word у Николь на базе Рауля в Stockyard и привезите сейф."
+      en: "Start Safe Word with Nicole at Raul's compound in Stockyard and bring the safe back."
+      claims: [ch3-safe-word-start, ch3-safe-word-practice-later]
+    - n: 2
+      ru: "Когда спросят про тренировку, нажмите крестик, Practice Now."
+      en: "When you're asked about the practice, press Cross for Practice Now."
+      claims: [ch3-safe-word-practice-later]
+    - n: 3
+      ru: "Дрель: удерживайте L2 и R2, обе шкалы должны быть в нужной зоне. Лампа краснеет, значит ослабьте нажим."
+      en: "Drill: hold L2 and R2 and keep both gauges in the right zone. If the light turns red, ease off."
+      claims: [ch3-safe-word-drill]
+    - n: 4
+      ru: "Кабель: ведите его левым стиком, обзор поворачивайте правым, стенки не задевайте. У золотого кольца нажмите R2."
+      en: "Cable: move it with the left stick, turn the view with the right one and don't touch the walls. Press R2 at the gold ring."
+      claims: [ch3-safe-word-cable]
+    - n: 5
+      ru: "Дверь: удерживайте L2 и R2 и быстро нажимайте крестик, пока Николь её не откроет."
+      en: "Door: hold L2 and R2 and keep tapping Cross until Nicole opens it."
+      claims: [ch3-safe-word-door]
+    - n: 6
+      ru: "Заберите Kalinga .50 и деньги и только потом выходите из тренировки. Не вышло открыть, пробуйте ещё раз."
+      en: "Take the Kalinga .50 and the cash, and only then quit the practice. If the safe won't open, try again."
+      claims: [ch3-safe-word-kalinga, ch3-safe-word-retry]
+  where:
+    ru: "База Рауля в Stockyard."
+    en: "Raul's compound in Stockyard."
+    claims: [ch3-safe-word-start]
+    location: landmark-raul-compound
+  when:
+    ru: "В конце Safe Word. Если отложили тренировку, вернитесь к ней до The Cartel Heist."
+    en: "At the end of Safe Word. If you put the practice off, come back to it before The Cartel Heist."
+    claims: [ch3-safe-word-kalinga, ch3-safe-word-practice-later]
+    before: the-cartel-heist
+  if_missed:
+    ru: "Пистолета и денег из сейфа уже не будет."
+    en: "The pistol and the cash from the safe are gone."
+    claims: [ch3-safe-word-kalinga, unique-gil-kalinga]
+  tip:
+    ru: "Не получается, включите Simplified Mini Games на вкладке Gameplay в настройках: взлом станет проще."
+    en: "If it's too hard, turn on Simplified Mini Games in the Gameplay tab of the settings: safecracking gets easier."
+    claims: [save-simplified-minigames]
+  mark:
+    fact: ch3-safe-word-kalinga
+  covers:
+    facts:
+      - unique-gil-kalinga
+      - ch3-safe-word-start
+      - ch3-safe-word-practice-later
+      - ch3-safe-word-drill
+      - ch3-safe-word-cable
+      - ch3-safe-word-door
+      - ch3-safe-word-retry
+  spoiler: 2
+  chapter_min: 3
+
+- id: grab-boobie-red-bag
+  topic: chapter-3-missables-money
+  title:
+    ru: "Возьмите красную сумку Буби в Bricked Up"
+    en: "Grab Boobie's red bag in Bricked Up"
+  reward:
+    ru: "$3 500 и бонус Professional"
+    en: "$3,500 and a Professional bonus"
+    claims: [ch3-bricked-up-bag]
+  steps:
+    - n: 1
+      ru: "Когда Буби позовёт, приезжайте в квартиру в Bayside, а оттуда к Venture Apartments в Rockridge. Машину оставьте за красной зоной на карте, иначе её увезут на штрафстоянку."
+      en: "When Boobie calls, go to the Bayside apartment, then drive to Venture Apartments in Rockridge. Park outside the red area on the map, or your car gets impounded."
+      claims: [ch3-bricked-up-start, ch3-bricked-up-parking]
+    - n: 2
+      ru: "Спросите Рэймонда у человека возле лифта, поднимитесь и постучите в красную дверь."
+      en: "Ask the man by the elevator for Raymond, go upstairs and knock on the red door."
+      claims: [ch3-bricked-up-red-door]
+    - n: 3
+      ru: "Как только начнётся облава, возьмите красную сумку у края стола. Сделайте это до выхода из комнаты."
+      en: "As soon as the raid starts, take the red bag near the end of the table. Do it before you leave the room."
+      claims: [ch3-bricked-up-table, ch3-bricked-up-bag]
+    - n: 4
+      ru: "Выберитесь из дома, оторвитесь от полиции и езжайте к Jack of Hearts: Буби ждёт снаружи."
+      en: "Get out of the building, lose the police and drive to the Jack of Hearts: Boobie is waiting outside."
+      claims: [ch3-bricked-up-delivery]
+  where:
+    ru: "Venture Apartments в Rockridge, первая комната за красной дверью."
+    en: "Venture Apartments in Rockridge, the first room behind the red door."
+    claims: [ch3-bricked-up-start, ch3-bricked-up-red-door, ch3-bricked-up-table]
+    location: landmark-venture-apartments
+  when:
+    ru: "Только в Bricked Up, пока вы не вышли из первой комнаты. Миссия откроется после Hidden Charges."
+    en: "Only in Bricked Up, before you leave the first room. The mission opens after Hidden Charges."
+    claims: [ch3-bricked-up-bag, ch3-bricked-up-start]
+  if_missed:
+    ru: "Не будет ни $3 500, ни бонуса, а миссию не переиграть."
+    en: "You get neither the $3,500 nor the bonus, and you can't replay the mission."
+    claims: [ch3-bricked-up-bag, no-mission-replay]
+  mark:
+    fact: ch3-bricked-up-bag
+  covers:
+    facts:
+      - ch3-bricked-up-start
+      - ch3-bricked-up-parking
+      - ch3-bricked-up-red-door
+      - ch3-bricked-up-table
+      - ch3-bricked-up-delivery
+  spoiler: 2
+  chapter_min: 3

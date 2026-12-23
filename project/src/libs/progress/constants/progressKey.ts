@@ -7,3 +7,5 @@ export const MISSIONS_KEY = 'missions_v1';
 export const FACTS_KEY = 'facts_v1';
 // Map points the player has been to.
 export const LOCATIONS_KEY = 'locations_v1';
+// Steps ticked in the guides that are started and not finished yet.
+export const STEPS_KEY = 'steps_v1';

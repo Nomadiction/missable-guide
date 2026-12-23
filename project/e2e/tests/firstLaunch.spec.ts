@@ -9,7 +9,7 @@ test('a new player answers three questions and lands on their chapter', async ({
 
   await page.getByRole('button', { name: 'Начать' }).click();
   await expect(page.getByRole('heading', { level: 1, name: /^Глава 2/ })).toBeVisible();
-  const gone = page.getByRole('list', { name: 'Пропадёт с концом главы' });
+  const gone = page.getByRole('region', { name: 'Успеть до конца главы' });
   await expect(gone.getByRole('link', { name: /Точка невозврата$/ })).toBeVisible();
   await page.screenshot({ path: 'e2e/screenshots/02-chapter.png', fullPage: true });
 
@@ -27,12 +27,22 @@ test('a new player answers three questions and lands on their chapter', async ({
   await expect(page.getByRole('link', { name: /Управление и настройки/ })).toBeVisible();
 });
 
+test('a new player who picks another language reads the questions in it at once', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('group', { name: 'Где вы сейчас в сюжете' }).getByLabel('Глава 2').check();
+  await page.getByLabel('English').check();
+  await expect(page.getByRole('heading', { level: 1, name: 'Set up the guide' })).toBeVisible();
+  await expect(page.getByLabel('Chapter 2')).toBeChecked();
+  await page.getByRole('button', { name: 'Start' }).click();
+  await expect(page.getByRole('heading', { level: 1, name: /^Chapter 2/ })).toBeVisible();
+});
+
 test('a mission of the chapter says when it is gone and what is known about it', async ({ page }) => {
   await page.goto('./#/welcome');
   await page.getByRole('group', { name: 'Где вы сейчас в сюжете' }).getByLabel('Глава 1').check();
   await page.getByRole('button', { name: 'Начать' }).click();
   await page
-    .getByRole('list', { name: 'Пропадёт с концом главы' })
+    .getByRole('list', { name: 'Миссии' })
     .getByRole('link', { name: /Можно упустить$/ })
     .first()
     .click();

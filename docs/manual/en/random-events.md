@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 ## Facts
 
@@ -40,6 +40,8 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - On Sunbelt Highway in Key Lento, by Billie's Gift Shop, Alan may ask you to help find his wife Janet. Drive him to the La Medusa bar, then to the house on Dolphin Drive. You get $300. Sources: [Game Rant, Alan's red truck request](https://gamerant.com/gta-6-search-area-red-truck-where-find-location-alan-quest/), [Neon Lights Media, GTA 6 random encounters](https://www.neonlightsmedia.com/blog/gta-6-random-encounters). Confidence: low.
 - The psychic Rita sees you at her house in Grayson after 9 PM, and only if you come alone. A reading costs $50 and gives no reward. Don't fast travel straight to the house, or the door may stay shut. Sources: [KeenGamer, Rita the Fortune Teller](https://www.keengamer.com/articles/guides/gta-6-how-to-find-rita-the-fortune-teller/), [Neon Lights Media, GTA 6 random encounters](https://www.neonlightsmedia.com/blog/gta-6-random-encounters). Confidence: low.
 - At Evergreen Cabin on Lake Tallaloko, enter 7304 on the upstairs door. Behind it are the Tallaloko Knife and jewelry worth $67,200. Finish Chapter 2 first and photograph Marcus Fielding's email at the Poppers Convenience store in Watson Bay. KeenGamer says you also need a photo of Zanda Burg's email at the underwater BURG base. Sources: [Beebom, Secret cabin and Tallaloko Knife](https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/), [KeenGamer, Tallaloko Knife](https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/). Confidence: medium.
+- The easiest place to find Capri's crooked cops is the center of town: an officer comes up and threatens you. Sources: [VGC, Secret mission in Capri](https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri-how-to-find-and-complete-the-hidden-mission/), [Game Rant, Capri cops secret mission](https://gamerant.com/gta-6-capri-cops-secret-mission-cell-keys/). Confidence: medium.
+- You can break out of the Capri cops' cage by hitting the door. The car with your gear is outside. Sources: [Game Rant, Capri cops secret mission](https://gamerant.com/gta-6-capri-cops-secret-mission-cell-keys/), [VGC, Secret mission in Capri](https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri-how-to-find-and-complete-the-hidden-mission/). Confidence: medium.
 
 ## Disputed
 

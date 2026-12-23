@@ -7,17 +7,16 @@ import type { ReadyBundle } from '../libs/bundle/BundleView';
 import { BundleView } from '../libs/bundle/BundleView';
 import { mapPatchTitles } from '../libs/bundle/mapPatchTitles';
 import { useStrings } from '../libs/i18n/useStrings';
-import { AccentBlock } from '../libs/kit/AccentBlock';
-import { BulletList } from '../libs/kit/BulletList';
+import { HeroStat } from '../libs/kit/HeroStat';
 import { HintText } from '../libs/kit/HintText';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { Notice } from '../libs/kit/Notice';
-import { ProgressLine } from '../libs/kit/ProgressLine';
 import { RowList } from '../libs/kit/RowList';
-import { ScreenHero, ScreenHeroText, toRockstarFrame } from '../libs/kit/ScreenHero';
+import { ScreenHero, ScreenHeroText } from '../libs/kit/ScreenHero';
+import { toRockstarFrame } from '../libs/art/toRockstarFrame';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
-import { TextRow } from '../libs/kit/TextRow';
+import { TipCarousel } from '../libs/kit/TipCarousel';
 import { combineStatus } from '../libs/progress/combineStatus';
 import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
@@ -37,7 +36,9 @@ import type { ChapterView } from '../modules/chapters/helpers/selectChapterView'
 import { SOLE_SPOILER_NUMBER } from '../modules/facts/constants/soleSpoiler';
 import { EndingSpoiler } from '../modules/facts/components/EndingSpoiler';
 import { FactList } from '../modules/facts/components/FactList';
+import { GuideList } from '../modules/guides/components/GuideList';
 import { MissionList } from '../modules/missions/components/MissionList';
+import { nameMission } from '../modules/missions/helpers/nameMission';
 import { ReferenceTopicList } from '../modules/reference/components/ReferenceTopicList';
 import { NotFoundScreen } from './NotFoundScreen';
 
@@ -107,6 +108,7 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
     <>
       <ScreenHero picture={chapterPicture}>
         <ScreenTitle text={view.chapter.title} />
+        <GoneStat view={view} />
       </ScreenHero>
       {chapterSwitch}
       <ChapterBody view={view} bundle={bundle} />
@@ -120,11 +122,11 @@ function ChapterBody({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
   const progress = useProgress();
   return (
     <>
-      <ProgressReadNotice records={['missions', 'facts']} />
+      <ProgressReadNotice records={['missions', 'facts', 'steps']} />
       <GoneSection view={view} bundle={bundle} />
       {view.tips.length > 0 && (
         <Section title={strings.chapterFirstTitle}>
-          <BulletList label={strings.chapterFirstTitle} items={view.tips} />
+          <TipCarousel label={strings.chapterFirstTitle} items={view.tips} />
         </Section>
       )}
       {view.topics.length > 0 && (
@@ -153,30 +155,54 @@ function ChapterBody({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
   );
 }
 
-// What is lost once the chapter ends, as a list to tick off before going on.
+// How much of what ends with the chapter is still to do, right under the chapter's name.
+function GoneStat({ view }: { view: ChapterView }) {
+  const strings = useStrings();
+  const settings = useChosenSettings();
+  const progress = useProgress();
+  const count = countGoneItems(view, settings, progress);
+  if (combineStatus(progress.statuses, ['missions', 'facts']) !== 'ready' || count.total === 0) {
+    return null;
+  }
+  const until = view.pointOfNoReturn;
+  return (
+    <HeroStat
+      share={count.done / count.total}
+      value={strings.chapterGoneLeft(count.total - count.done, count.total)}
+      note={
+        until && count.done < count.total ? strings.chapterGoneUntil(nameMission(until, settings, strings)) : undefined
+      }
+    />
+  );
+}
+
+// What is lost once the chapter ends, to tick off before going on: first the guides, then what has no steps yet.
 function GoneSection({ view, bundle }: { view: ChapterView; bundle: ReadyBundle }) {
   const strings = useStrings();
   const settings = useChosenSettings();
   const progress = useProgress();
-  const missions = view.pointOfNoReturn ? [view.pointOfNoReturn, ...view.missable] : view.missable;
-  if (missions.length === 0 && view.missableFacts.length === 0) {
+  const missions = view.pointOfNoReturn ? [...view.missable, view.pointOfNoReturn] : view.missable;
+  if (missions.length === 0 && view.missableFacts.length === 0 && view.guides.length === 0) {
     return null;
   }
-  const count = countGoneItems(view, settings, progress.doneMissions, progress.doneFacts);
   return (
     <Section title={strings.chapterGoneTitle}>
-      <AccentBlock>
-        {combineStatus(progress.statuses, ['missions', 'facts']) === 'ready' && count.total > 0 && (
-          <RowList label={strings.chapterGoneProgress}>
-            <TextRow>
-              <ProgressLine
-                title={strings.chapterGoneProgress}
-                value={strings.collectedOf(count.done, count.total)}
-                share={count.done / count.total}
-              />
-            </TextRow>
-          </RowList>
+      <div className="kit-stack">
+        {view.guides.length > 0 && (
+          <GuideList
+            label={strings.guidesTitle}
+            guides={view.guides}
+            missions={bundle.data.missions}
+            settings={settings}
+          />
         )}
+        <FactList
+          facts={view.missableFacts}
+          settings={settings}
+          patchTitles={mapPatchTitles(bundle.data.patches)}
+          sourcesFile={bundle.manifest.sources}
+          hasTicks
+        />
         {missions.length > 0 && (
           <MissionList
             label={strings.chapterGoneTitle}
@@ -187,14 +213,7 @@ function GoneSection({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
             hasTicks
           />
         )}
-        <FactList
-          facts={view.missableFacts}
-          settings={settings}
-          patchTitles={mapPatchTitles(bundle.data.patches)}
-          sourcesFile={bundle.manifest.sources}
-          hasTicks
-        />
-      </AccentBlock>
+      </div>
     </Section>
   );
 }

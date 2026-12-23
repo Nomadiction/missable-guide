@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import type { Tip } from '../../../libs/bundle/bundleTypes';
-import { MAIN_FILE } from '../../../test/fixtures/bundleFixture';
+import { buildGuide, MAIN_FILE } from '../../../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../../../test/fixtures/settingsFixture';
 import { selectChapterView } from './selectChapterView';
 
@@ -36,6 +36,30 @@ describe('selectChapterView', () => {
     expect(readIds(view?.tips ?? [])).toEqual(['tip-safe']);
   });
 
+  it('leaves out a tip that rests only on facts the missable list shows, not one that adds to them', () => {
+    const buildTip = (id: string, facts: string[]): Tip => ({
+      id,
+      topic: 'chapter-2-plan',
+      text: 'Совет.',
+      priority: 1,
+      spoiler: 1,
+      chapter_min: 2,
+      facts,
+      disputed: false,
+    });
+    const tips = [
+      buildTip('repeat', ['ch2-gone']),
+      buildTip('adds', ['ch2-gone', 'ch2-fact']),
+      // The list shows only a stub for this fact, so the tip is the one place that says it.
+      buildTip('of-closed-fact', ['ch2-gone-ending']),
+      buildTip('no-facts', []),
+      buildTip('fourth', []),
+      buildTip('fifth', []),
+    ];
+    const view = selectChapterView({ ...MAIN_FILE, tips }, 2, CHAPTER_TWO);
+    expect(readIds(view?.tips ?? [])).toEqual(['adds', 'of-closed-fact', 'no-facts', 'fourth', 'fifth']);
+  });
+
   it('hides a chapter tip from a player who has not reached the chapter, unless every spoiler is allowed', () => {
     const earlier = { ...CHAPTER_TWO, chapter: 1 };
     expect(selectChapterView(MAIN_FILE, 2, earlier)?.tips).toEqual([]);
@@ -50,6 +74,45 @@ describe('selectChapterView', () => {
 
   it('lists missable facts of the chapter topics once, leaving out those a missable mission already brings', () => {
     const view = selectChapterView(MAIN_FILE, 2, CHAPTER_TWO);
+    expect(readIds(view?.missableFacts ?? [])).toEqual(['ch2-gone', 'ch2-gone-ending']);
+  });
+
+  it('leaves out what an open guide covers, with every fact of a covered mission', () => {
+    const guide = buildGuide({ covers: { facts: ['ch2-gone'], missions: ['side-job'] } });
+    const view = selectChapterView({ ...MAIN_FILE, guides: [guide] }, 2, CHAPTER_TWO);
+    expect(readIds(view?.guides ?? [])).toEqual(['grab-shotgun']);
+    expect(readIds(view?.missable ?? [])).toEqual(['call-back']);
+    expect(readIds(view?.missableFacts ?? [])).toEqual(['ch2-gone-ending']);
+    // The mission list of the chapter still has the covered mission.
+    expect(readIds(view?.missions ?? [])).toContain('side-job');
+  });
+
+  it('takes a guide of its own mission though the guide lives under another topic', () => {
+    const guide = buildGuide({ topic: 'elsewhere', mark: { kind: 'mission', id: 'side-job' } });
+    const view = selectChapterView({ ...MAIN_FILE, guides: [guide] }, 2, CHAPTER_TWO);
+    expect(readIds(view?.guides ?? [])).toEqual(['grab-shotgun']);
+  });
+
+  it('leaves out a tip that rests only on the facts of an open guide', () => {
+    const tip: Tip = {
+      id: 'tip-of-guide',
+      topic: 'chapter-2-plan',
+      text: 'Совет.',
+      priority: 1,
+      spoiler: 1,
+      chapter_min: 2,
+      facts: ['ch2-fact'],
+      disputed: false,
+    };
+    const guide = buildGuide({ facts: ['ch2-gone', 'ch2-fact'] });
+    expect(selectChapterView({ ...MAIN_FILE, tips: [tip], guides: [guide] }, 2, CHAPTER_TWO)?.tips).toEqual([]);
+    expect(readIds(selectChapterView({ ...MAIN_FILE, tips: [tip] }, 2, CHAPTER_TWO)?.tips ?? [])).toEqual([tip.id]);
+  });
+
+  it('takes neither a guide closed by spoilers nor one of another chapter, and keeps what they cover', () => {
+    const guides = [buildGuide({ spoiler: 3 }), buildGuide({ id: 'elsewhere', topic: 'money-ch2' })];
+    const view = selectChapterView({ ...MAIN_FILE, guides }, 2, CHAPTER_TWO);
+    expect(view?.guides).toEqual([]);
     expect(readIds(view?.missableFacts ?? [])).toEqual(['ch2-gone', 'ch2-gone-ending']);
   });
 

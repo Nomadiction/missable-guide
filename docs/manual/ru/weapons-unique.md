@@ -4,11 +4,11 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
 ## Советы
 
-1. Не забудьте забрать в миссиях уникальное оружие. В Don Gone возьмите Donnie's H&L .38 из багажника, а в The Missing Link заберите Monty's 1922 до выхода со склада.
+1. Не забудьте забрать в миссиях уникальное оружие. В Don Gone возьмите Donnie's H&L .38 из багажника, а в The Missing Link заберите Monty's 1922 до выхода со склада. Совет опирается на спорный факт, см. раздел "Спорное".
 2. С главы 1 заберите бесплатный Assassin Nipper .38 с глушителем из разбитой лодки в Permit Keys.
 
 ## Факты
@@ -19,7 +19,6 @@
 - Уникальных вариантов оружия 130. Источники: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [NiaDB, GTA 6 Unique Weapons: Gold Variants List](https://meowdb.com/gta6/unique-weapons), [PowerPyx, GTA 6 All Weapons](https://www.powerpyx.com/gta-6-all-weapons/), [AllThings.How, How Many Weapons Are in GTA 6](https://allthings.how/?p=362989), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/), [PC Gamer, GTA 6 Unique Weapons](https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/). Уверенность: средняя.
 - Assassin Nipper .38 с глушителем можно взять бесплатно с главы 1: он лежит в разбитой лодке в Permit Keys. Источники: [PC Gamer, GTA 6 Unique Weapons](https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/), [KeenGamer, 15 Best Legendary Weapons](https://www.keengamer.com/articles/guides/gta-6-15-best-legendary-weapons-and-where-to-find-them/). Уверенность: средняя.
 - В миссии Don Gone (глава 1) заберите Donnie's H&L .38 из багажника машины Донни, пока её не уничтожили. Источники: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/). Уверенность: средняя.
-- В The Missing Link (глава 3, за Люсию) заберите Monty's 1922 до выхода со склада. Потом катсцена закроет комнату, и оружие пропадёт навсегда. Источники: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/). Уверенность: средняя.
 - Gil's Kalinga .50 дают в Safe Word (глава 3) за вскрытие тренировочного сейфа. Не бросайте мини-игру, иначе вы его не получите. Источники: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Beebom, GTA 6 Best Weapons](https://beebom.com/gta-6-best-weapons/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/), [PowerPyx, GTA 6 Gil Reynolds (Character)](https://www.powerpyx.com/gta-6-gil-reynolds-character/), [VGC, GTA 6 Safe Word Mission Walkthrough](https://www.videogameschronicle.com/guide/gta-6-safe-word-mission-walkthrough-how-to-steal-the-practice-safe/). Уверенность: низкая.
 - В VCIA Takedown (глава 4) подберите Francisco's LMG 6 до отъезда в фургоне. Его можно упустить навсегда. Источники: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/). Уверенность: низкая.
 - Raul's 1922 лежит на столе в кабинете Рауля наверху его гаража в Stockyard. Источники: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [GTABase, Raul's 1922](https://www.gtabase.com/gta-6/weapons/rauls-1992). Уверенность: средняя.
@@ -51,6 +50,9 @@
 ## Спорное
 
 Источники расходятся, поэтому показаны все варианты.
+
+- Вариант 1: В The Missing Link (глава 3, за Люсию) заберите Monty's 1922 до выхода со склада. Потом катсцена закроет комнату, и оружие пропадёт навсегда. Источники: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/).
+- Вариант 2: Если не взять пистолет Монти на складе, он окажется у бассейна с аллигатором, где Рауль допрашивает Монти. Источники: [PowerPyx, GTA 6 All Weapon Variants Locations](https://www.powerpyx.com/gta-6-all-weapon-variants-locations/), [GTABoom, GTA 6 The Missing Link Walkthrough](https://www.gtaboom.com/gta-6-the-missing-link-walkthrough), [gta.wiki, The Missing Link](https://gta.wiki/w/The_Missing_Link).
 
 - Вариант 1: Raul's 1922 появляется в кабинете Рауля с начала главы 5. Источники: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [GTABase, Raul's 1922](https://www.gtabase.com/gta-6/weapons/rauls-1992).
 - Вариант 2: Raul's 1922 лежит в кабинете Рауля уже после VCIA Takedown, в главе 4. Источники: [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/).

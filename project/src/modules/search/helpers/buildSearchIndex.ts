@@ -14,6 +14,12 @@ export function buildSearchIndex(data: MainFile, settings: AppSettings, strings:
   const shownCollectibles = keepShown(data.collectibles, settings);
   const collectiblesById = new Map(shownCollectibles.map((record) => [record.id, record]));
   return buildTextIndex({
+    guides: indexRecords(keepShown(data.guides, settings), (guide) => [
+      guide.title,
+      guide.reward?.text,
+      guide.where?.text,
+      ...guide.steps.map((step) => step.text),
+    ]),
     topics: indexRecords(shownTopics, (topic) => [topic.title]),
     // A section has no spoiler level of its own, so it is found once its topic is open.
     sections: indexRecords(

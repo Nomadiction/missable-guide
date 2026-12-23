@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import type { MainFile } from '../../../libs/bundle/bundleTypes';
 import { STRINGS } from '../../../libs/i18n/constants/strings';
 import type { AppSettings } from '../../../libs/settings/settingsTypes';
-import { MAIN_FILE } from '../../../test/fixtures/bundleFixture';
+import { buildGuide, MAIN_FILE } from '../../../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../../../test/fixtures/settingsFixture';
 import { buildSearchIndex } from './buildSearchIndex';
 import { searchGuide } from './searchGuide';
@@ -52,6 +52,11 @@ describe('searchGuide', () => {
     expect(searchIn(MAIN_FILE, 'поворот').facts).toEqual([]);
     expect(searchIn(MAIN_FILE, 'судьба', { ...CHAPTER_TWO, spoilerMode: 'all' }).facts).toEqual([]);
     expect(searchIn(MAIN_FILE, 'поворот', { ...CHAPTER_TWO, chapter: 3 }).facts).toHaveLength(1);
+  });
+
+  it('finds a guide by a word of a step, but not one that spoilers hide', () => {
+    const guides = [buildGuide(), buildGuide({ id: 'ending', spoiler: 3 }), buildGuide({ id: 'late', chapter_min: 3 })];
+    expect(readIds(searchIn({ ...MAIN_FILE, guides }, 'шкаф').guides)).toEqual(['grab-shotgun']);
   });
 
   it('waits for two letters', () => {

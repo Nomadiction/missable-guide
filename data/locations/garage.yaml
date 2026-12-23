@@ -243,3 +243,20 @@
   anchor: L4610
   x: -977.7
   y: 1372.9
+
+- id: garage-southside-storage
+  title:
+    ru: "Гараж Southside Storage"
+    en: "Southside Storage garage"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - garage-southside-storage
+  - ch3-1010-garage-place
+  layer: garage
+  region: vice-city
+  district: salton
+  landmark_hint:
+    ru: "Юг Salton, сразу к северу от Slator Towing. Одно место, код 1010."
+    en: "South Salton, right north of Slator Towing. One space, code 1010."
+  available_from: chapter-3

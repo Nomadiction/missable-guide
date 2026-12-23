@@ -14,15 +14,19 @@ export interface VehicleListProps {
   settings: AppSettings;
 }
 
-// A later chapter's vehicle keeps its place without its name. An ending one links under a numbered neutral name.
+// A later chapter's vehicle stands after those the player can read about, by its chapter and without its name. An
+// ending one links under a numbered neutral name.
 export function VehicleList({ label, vehicles, settings }: VehicleListProps) {
   const strings = useStrings();
+  const closedUntil = (vehicle: Vehicle) =>
+    classifyFactVisibility(vehicle, settings) === 'until-chapter' ? vehicle.chapter_min : 0;
+  const sorted = [...vehicles].sort((left, right) => closedUntil(left) - closedUntil(right));
   const endingIds = vehicles
     .filter((vehicle) => classifyFactVisibility(vehicle, settings) === 'ending')
     .map((vehicle) => vehicle.id);
   return (
     <RowList label={label}>
-      {vehicles.map((vehicle) => {
+      {sorted.map((vehicle) => {
         const visibility = classifyFactVisibility(vehicle, settings);
         if (visibility === 'until-chapter') {
           return <TextRow key={vehicle.id}>{strings.lockedVehicle(vehicle.chapter_min)}</TextRow>;

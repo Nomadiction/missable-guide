@@ -98,16 +98,16 @@ const EN_DAY = new Intl.DateTimeFormat('en', { day: 'numeric', month: 'long', ye
 // The validator lets only ISO days into the bundle, and a day it missed still shows as written.
 function formatDay(format: Intl.DateTimeFormat, isoDay: string): string {
   const day = new Date(`${isoDay}T00:00:00Z`);
-  return Number.isNaN(day.getTime()) ? isoDay : format.format(day);
+  // The date stays on one line.
+  return Number.isNaN(day.getTime()) ? isoDay : format.format(day).replaceAll(' ', '\u00a0');
 }
 
 const RU_CONFIDENCE: Record<Confidence, string> = { low: 'низкая', medium: 'средняя', high: 'высокая' };
 const EN_CONFIDENCE: Record<Confidence, string> = { low: 'Low', medium: 'Medium', high: 'High' };
 
 const RU = {
-  appTitle: 'Справочник GTA VI',
   sections: 'Разделы',
-  unofficial: 'Неофициальный справочник, с Rockstar Games и Take\u2011Two не связан.',
+  unofficial: 'Неофициальный справочник, с\u00a0Rockstar Games и\u00a0Take\u2011Two не\u00a0связан.',
   search: 'Поиск',
   settings: 'Настройки',
   loadingGuide: 'Загружаем справочник',
@@ -159,6 +159,8 @@ const RU = {
     controls: 'Управление и настройки',
   } satisfies Record<TopicGroup, string>,
   topicCount: (count: number) => formatCountRu(count, 'тема', 'темы', 'тем'),
+  guideSize: (topics: number, facts: number) =>
+    `${formatCountRu(topics, 'тема', 'темы', 'тем')}, ${formatCountRu(facts, 'факт', 'факта', 'фактов')}`,
   factCount: (count: number) => formatCountRu(count, 'факт', 'факта', 'фактов'),
   filters: 'Показать',
   onlyMissable: 'Только то, что можно упустить',
@@ -193,7 +195,7 @@ const RU = {
   revealEndingCard: 'Открыть концовку',
   searchLabel: 'Что найти',
   searchHint:
-    'Ищет по темам, миссиям, местам, точкам, машинам, коллекциям, советам и тексту фактов. То, что закрыто спойлерами, не ищется.',
+    'Ищет по делам, темам, миссиям, местам, точкам, машинам, коллекциям, советам и тексту фактов. То, что закрыто спойлерами, не ищется.',
   searchTooShort: 'Введите хотя бы две буквы.',
   searchStartersTitle: 'С чего начать',
   searchTopics: 'Темы',
@@ -289,13 +291,16 @@ const RU = {
   collectionOnMapLink: 'Точки на карте',
   mapCollectionFilter: (title: string) => `Показаны только точки коллекции "${title}".`,
   mapShowAllPoints: 'Показать все точки',
-  hideUntakeableVehicles: 'Скрыть машины, недоступные в моей главе',
+  hideUntakeableVehicles: 'Только доступные машины',
   layerName: (layer: string) => LAYER_NAMES_RU[layer] ?? layer,
   layerOnMap: (layer: string) => `${LAYER_NAMES_RU[layer] ?? layer} на карте`,
   mapSearchLabel: 'Найти на карте',
   mapSearchHint: 'Место, гараж, магазин, коллекция. Ищет по всей Леониде.',
   mapSearchNothingLeft: (query: string) => `По запросу "${query}" с выбранными фильтрами ничего нет.`,
-  hideDonePoints: 'Скрыть отмеченные точки',
+  mapSearchVehicleHidden:
+    'Такая машина есть, но в вашей главе её не взять, поэтому она скрыта. Чтобы увидеть её, выключите "Только доступные машины" над картой.',
+  mapOpenList: 'Списком',
+  hideDonePoints: 'Без отмеченных точек',
   mapNearTitle: 'Ближайшие точки',
   distance: (metres: number) => formatDistance(metres, DISTANCE_RU),
   mapPlacesTitle: 'Места',
@@ -448,8 +453,28 @@ const RU = {
   pressModeLabels: { press: '', hold: 'держать', double: 'дважды' } satisfies Record<PressMode, string>,
   buttonsTogether: (names: string[]) => `${names.join(' и ')} вместе`,
   chapterSwitch: 'Другие главы',
-  chapterGoneTitle: 'Пропадёт с концом главы',
-  chapterGoneProgress: 'Сделано из списка',
+  chapterGoneTitle: 'Успеть до конца главы',
+  chapterGoneLeft: (left: number, total: number): string =>
+    left === 0 ? 'Всё из списка сделано' : `Осталось ${left} из ${total}`,
+  chapterGoneUntil: (mission: string) => `успеть до миссии ${mission}`,
+  guideDue: (mission: string) => `До ${mission}`,
+  guideDueMission: (mission: string) => `Миссия ${mission}`,
+  guideStepCount: (count: number) => formatCountRu(count, 'шаг', 'шага', 'шагов'),
+  guideStepsDone: (done: number, total: number) =>
+    `${done} из ${total} ${RU_PLURAL.select(total) === 'one' ? 'шага' : 'шагов'}`,
+  guideStepsTitle: 'Что делать',
+  guideTipTitle: 'Совет',
+  guideWhereTitle: 'Где',
+  guideWhenTitle: 'Когда успеть',
+  guideMissedTitle: 'Если пропустить',
+  guideOpenMap: 'Показать на карте',
+  guideOpenArea: 'Открыть район на карте',
+  guideMarkDone: 'Отметить сделанным',
+  guideUndo: 'Сделано, снять отметку',
+  guideSources: (count: number) => `На чём основано: ${formatCountRu(count, 'факт', 'факта', 'фактов')}`,
+  guideOpen: 'Как это сделать',
+  guidesTitle: 'По шагам',
+  lockedGuideTitle: 'Дело из сюжета',
   done: 'Готово',
   doneNamed: (name: string) => `Готово: ${name}`,
   chapterFirstTitle: 'Сделать в первую очередь',
@@ -550,7 +575,6 @@ const RU = {
 export type Strings = typeof RU;
 
 const EN: Strings = {
-  appTitle: 'GTA VI guide',
   sections: 'Sections',
   unofficial: 'Unofficial guide, not affiliated with Rockstar Games or Take\u2011Two.',
   search: 'Search',
@@ -604,6 +628,8 @@ const EN: Strings = {
     controls: 'Controls and settings',
   },
   topicCount: (count: number) => formatCountEn(count, 'topic', 'topics'),
+  guideSize: (topics: number, facts: number) =>
+    `${formatCountEn(topics, 'topic', 'topics')}, ${formatCountEn(facts, 'fact', 'facts')}`,
   factCount: (count: number) => formatCountEn(count, 'fact', 'facts'),
   filters: 'Show',
   onlyMissable: 'Only what can be missed',
@@ -638,7 +664,7 @@ const EN: Strings = {
   revealEndingCard: 'Reveal ending',
   searchLabel: 'Find',
   searchHint:
-    'Searches topics, missions, places, markers, vehicles, collections, tips and fact texts. Hidden spoilers are not searched.',
+    'Searches guides, topics, missions, places, markers, vehicles, collections, tips and fact texts. Hidden spoilers are not searched.',
   searchTooShort: 'Type at least two letters.',
   searchStartersTitle: 'Where to start',
   searchTopics: 'Topics',
@@ -731,13 +757,16 @@ const EN: Strings = {
   collectionOnMapLink: 'Show on map',
   mapCollectionFilter: (title: string) => `Only the markers of the "${title}" collection are shown.`,
   mapShowAllPoints: 'Show all markers',
-  hideUntakeableVehicles: "Hide vehicles I can't get yet",
+  hideUntakeableVehicles: 'Only vehicles I can get',
   layerName: (layer: string) => LAYER_NAMES_EN[layer] ?? layer,
   layerOnMap: (layer: string) => `${LAYER_NAMES_EN[layer] ?? layer} on the map`,
   mapSearchLabel: 'Find on the map',
   mapSearchHint: 'A place, garage, shop or collection. Searches all of Leonida.',
   mapSearchNothingLeft: (query: string) => `Nothing found for "${query}" with the chosen filters.`,
-  hideDonePoints: 'Hide markers marked done',
+  mapSearchVehicleHidden:
+    "You can't get this vehicle in your chapter, so it's hidden. To see it, turn off 'Only vehicles I can get' above the map.",
+  mapOpenList: 'As a list',
+  hideDonePoints: 'Hide done markers',
   mapNearTitle: 'Nearest markers',
   distance: (metres: number) => formatDistance(metres, DISTANCE_EN),
   mapPlacesTitle: 'Places',
@@ -886,8 +915,27 @@ const EN: Strings = {
   pressModeLabels: { press: '', hold: 'hold', double: 'twice' },
   buttonsTogether: (names: string[]) => `${names.join(' and ')} together`,
   chapterSwitch: 'Other chapters',
-  chapterGoneTitle: 'Gone when the chapter ends',
-  chapterGoneProgress: 'Done so far',
+  chapterGoneTitle: 'Before the chapter ends',
+  chapterGoneLeft: (left: number, total: number): string =>
+    left === 0 ? 'Everything on the list is done' : `${left} of ${total} left`,
+  chapterGoneUntil: (mission: string) => `do it before ${mission}`,
+  guideDue: (mission: string) => `Before ${mission}`,
+  guideDueMission: (mission: string) => `Mission ${mission}`,
+  guideStepCount: (count: number) => formatCountEn(count, 'step', 'steps'),
+  guideStepsDone: (done: number, total: number) => `${done} of ${formatCountEn(total, 'step', 'steps')}`,
+  guideStepsTitle: 'What to do',
+  guideTipTitle: 'Tip',
+  guideWhereTitle: 'Where',
+  guideWhenTitle: 'By when',
+  guideMissedTitle: 'If you miss it',
+  guideOpenMap: 'Show on the map',
+  guideOpenArea: 'Open the area on the map',
+  guideMarkDone: 'Mark as done',
+  guideUndo: 'Done, clear the mark',
+  guideSources: (count: number) => `Based on ${formatCountEn(count, 'fact', 'facts')}`,
+  guideOpen: 'How to do it',
+  guidesTitle: 'Step by step',
+  lockedGuideTitle: 'Something from the story',
   done: 'Done',
   doneNamed: (name: string) => `Done: ${name}`,
   chapterFirstTitle: 'Do first',

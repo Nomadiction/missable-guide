@@ -1,4 +1,4 @@
-"""Stability of the released ids of missions, collectibles and points on the map, which the app keeps progress under.
+"""Stability of the released ids of missions, collectibles, points on the map and guides the app keeps progress under.
 
 Once an id is released, players have progress marks under it, so it may leave data/ only with a recorded
 replacement that the app moves the marks to.
@@ -15,11 +15,13 @@ import datamodel
 from card_badges import is_fact_missable, link_records_to_claims
 from compact_json import COMPACT_SEPARATORS
 from fact_dataset import Dataset
+from guide_reference import FACT_MARK, read_mark
+from record_fields import is_list_of_text
 
 # File of the released ids, kept in the repository because the previous build's manifest is not.
 REGISTRY_FILE_NAME = "released_ids.yaml"
 # Record kinds whose released ids are tracked: keys of the registry and names of their Dataset fields.
-TRACKED_KINDS = ("missions", "collectibles", "locations")
+TRACKED_KINDS = ("missions", "collectibles", "locations", "guides")
 # Key of the list of replacements {kind, old, new} in the registry.
 REPLACEMENTS_KEY = "replacements"
 # Fields every replacement carries, all of them text.
@@ -67,27 +69,37 @@ def check_released_ids(registry: dict, dataset: Dataset) -> list[str]:
 
 
 def check_mark_storage(dataset: Dataset) -> list[str]:
-    """Return a line for each kind of done marks whose ids would not fit the one CloudStorage value it is kept in."""
+    """Return a line for each kind of done marks that would not fit the one CloudStorage value it is kept in."""
     return [
         *_check_mark_size("missions", list(dataset.missions)),
-        *_check_mark_size("missable facts", _collect_missable_fact_ids(dataset)),
+        *_check_mark_size("missable and guide facts", _collect_markable_fact_ids(dataset)),
         *_check_mark_size("map points", list(dataset.locations)),
+        *_check_mark_size("guide steps", _build_full_step_masks(dataset)),
     ]
 
 
-def _collect_missable_fact_ids(dataset: Dataset) -> list[str]:
-    """Only a missable fact gets a tick in the app."""
+def _collect_markable_fact_ids(dataset: Dataset) -> list[str]:
+    """A fact gets a tick in the app when it is missable or is the done mark of a guide."""
     linked = link_records_to_claims(
         list(dataset.missions.values()), list(dataset.collectibles.values()), dataset.chapters
     )
-    return [
+    missable_ids = [
         claim_id for claim_id, claim in dataset.claims.items() if is_fact_missable(claim, linked.get(claim_id, []))
     ]
+    guide_marks = [read_mark(guide) for guide in dataset.guides.values()]
+    return list(dict.fromkeys([*missable_ids, *(mark.record_id for mark in guide_marks if mark.kind == FACT_MARK)]))
 
 
-def _check_mark_size(subject: str, ids: list[str]) -> list[str]:
+def _build_full_step_masks(dataset: Dataset) -> dict[str, int]:
+    """The largest value the app may store: every guide with every step done, step n as bit n - 1."""
+    return {
+        guide_id: sum(1 << (step["n"] - 1) for step in guide["steps"]) for guide_id, guide in dataset.guides.items()
+    }
+
+
+def _check_mark_size(subject: str, marks: list[str] | dict[str, int]) -> list[str]:
     # Counted as the app stores it, with JSON.stringify.
-    size = len(json.dumps(ids, ensure_ascii=False, separators=COMPACT_SEPARATORS))
+    size = len(json.dumps(marks, ensure_ascii=False, separators=COMPACT_SEPARATORS))
     if size <= CLOUD_VALUE_LIMIT:
         return []
     return [
@@ -120,7 +132,7 @@ def _check_registry_shape(registry: object) -> list[str]:
     if not isinstance(registry, dict):
         return [f"{REGISTRY_FILE_NAME}: must map {', '.join(TRACKED_KINDS)} to id lists"]
     unknown_keys = [key for key in registry if key not in (*TRACKED_KINDS, REPLACEMENTS_KEY)]
-    bad_lists = [kind for kind in TRACKED_KINDS if not _is_list_of_text(registry.get(kind, []))]
+    bad_lists = [kind for kind in TRACKED_KINDS if not is_list_of_text(registry.get(kind, []))]
     return [
         *(f"{REGISTRY_FILE_NAME}: unknown key '{key}'" for key in unknown_keys),
         *(f"{REGISTRY_FILE_NAME}: {kind} must be a list of ids" for kind in bad_lists),
@@ -137,10 +149,6 @@ def _check_replacements(replacements: object) -> list[str]:
         for number, replacement in enumerate(replacements, start=1)
         if not _is_sound_replacement(replacement)
     ]
-
-
-def _is_list_of_text(value: object) -> bool:
-    return isinstance(value, list) and all(isinstance(item, str) for item in value)
 
 
 def _is_sound_replacement(replacement: object) -> bool:

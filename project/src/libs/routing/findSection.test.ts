@@ -7,6 +7,7 @@ describe('findSection', () => {
     ['/', 'chapter'],
     ['/chapter/3', 'chapter'],
     ['/mission/opening', 'chapter'],
+    ['/guide/grab-shotgun', 'chapter'],
     ['/map/harbor', 'map'],
     ['/topic/money-ch2', 'reference'],
     ['/cheats', 'reference'],

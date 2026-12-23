@@ -6,7 +6,7 @@
 
 | Пункт меню | По умолчанию | Советуем | Кому | Почему |
 | --- | --- | --- | --- | --- |
-| Settings > Control Scheme | Default | Classic | тем, кто играл в прошлые GTA | Бег возвращается на cross, как в прошлых GTA. |
+| Settings > Control Scheme | Default | Classic | тем, кто играл в прошлые GTA | Бег возвращается на крестик, как в прошлых GTA. |
 | Settings > Gameplay > Movement > Movement Speed | Walk | Jog | всем | Полный наклон стика двигает героя бодро без кнопки бега, лёгкий наклон по-прежнему даёт шаг. |
 | Settings > Gameplay > Accessibility > Nitrous | Hold | Press | всем | Не нужно держать L3, пока рулишь. |
 | Settings > Controller > Aim & Look Sensitivity > Aim Response Curve | Standard | Linear | всем | Прицел откликается ровно и предсказуемо, как в привычных шутерах. |

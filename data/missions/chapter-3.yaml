@@ -338,6 +338,7 @@
   claims:
   - sf-yago-race-timed
   - sf-yago
+  - ch3-race-against-yago
   chapter: chapter-3
   type: stranger
   giver: Yago

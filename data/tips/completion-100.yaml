@@ -2,7 +2,7 @@
   topic: completion-100
   priority: 1
   advice:
-    ru: "Для 100% не нужно собирать всё: хватит 15 наборов карт из 18, 100 фламинго из 125, 15 медитаций из 18 и 70 стилей из 79."
+    ru: "Для 100% не нужно собирать всё: хватит 15 наборов карточек из 18, 100 фламинго из 125, 15 медитаций из 18 и 70 стилей из 79."
     en: "You don't need to collect everything for 100%: 15 of 18 card sets, 100 of 125 flamingos, 15 of 18 meditations and 70 of 79 styles are enough."
   based_on: [collect-cards, collect-flamingos, collect-meditations, collect-styles]
 

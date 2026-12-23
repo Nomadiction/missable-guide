@@ -6,7 +6,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-18.
 
 | Menu item | Default | We suggest | For | Why |
 | --- | --- | --- | --- | --- |
-| Settings > Control Scheme | Default | Classic | players of earlier GTA games | Run moves back to cross, as in earlier GTA games. |
+| Settings > Control Scheme | Default | Classic | players of earlier GTA games | Run moves back to the cross button, as in earlier GTA games. |
 | Settings > Gameplay > Movement > Movement Speed | Walk | Jog | everyone | Pushing the stick all the way moves you briskly without the run button, and a light tilt still makes you walk. |
 | Settings > Gameplay > Accessibility > Nitrous | Hold | Press | everyone | No need to hold L3 while steering. |
 | Settings > Controller > Aim & Look Sensitivity > Aim Response Curve | Standard | Linear | everyone | Aim responds evenly and predictably, as in familiar shooters. |

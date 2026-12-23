@@ -3,6 +3,7 @@ import { type RefObject, useRef } from 'react';
 import { selectBookmarkedRecords } from '../libs/bookmarks/selectBookmarkedRecords';
 import { useBookmarks } from '../libs/bookmarks/useBookmarks';
 import { useMovedBookmarks } from '../libs/bookmarks/useMovedBookmarks';
+import type { GuideMark } from '../libs/bundle/bundleTypes';
 import { BundleView, type ReadyBundle } from '../libs/bundle/BundleView';
 import { mapPatchTitles } from '../libs/bundle/mapPatchTitles';
 import { useStrings } from '../libs/i18n/useStrings';
@@ -12,9 +13,12 @@ import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
 import { ScreenSkeleton } from '../libs/kit/ScreenSkeleton';
 import { useFocusOnRemoval } from '../libs/kit/useFocusOnRemoval';
+import { GUIDE_MARK_RECORDS } from '../libs/progress/constants/guideMarkRecords';
 import { useProgress } from '../libs/progress/useProgress';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
+import { keepShown } from '../libs/spoilers/keepShown';
 import { FactList } from '../modules/facts/components/FactList';
+import { GuideSection } from '../modules/guides/components/GuideSection';
 import { MissionList } from '../modules/missions/components/MissionList';
 
 export function BookmarksScreen() {
@@ -46,8 +50,17 @@ function BookmarksContent({
   const bookmarks = useBookmarks();
   const progress = useProgress();
   useMovedBookmarks(bundle.manifest.replacements);
-  const { missions, facts, gone } = selectBookmarkedRecords(bookmarks.bookmarks, bundle.data);
+  const marked = selectBookmarkedRecords(bookmarks.bookmarks, bundle.data);
+  const { missions, facts, gone } = marked;
   useFocusOnRemoval(missions.length + facts.length, titleRef);
+  // A bookmark of a record that a guide stands for shows the guide, since the player saved the thing to do.
+  const guides = keepShown(bundle.data.guides, settings).filter(({ mark }) =>
+    marked[GUIDE_MARK_RECORDS[mark.kind]].some(({ id }) => id === mark.id),
+  );
+  const isGuided = (kind: GuideMark['kind'], id: string) =>
+    guides.some(({ mark }) => mark.kind === kind && mark.id === id);
+  const plainMissions = missions.filter(({ id }) => !isGuided('mission', id));
+  const plainFacts = facts.filter(({ id }) => !isGuided('fact', id));
   if (bookmarks.status === 'loading') {
     return <ScreenSkeleton label={strings.loadingProgress} />;
   }
@@ -58,21 +71,23 @@ function BookmarksContent({
   return (
     <>
       {missions.length === 0 && facts.length === 0 && <HintText>{strings.bookmarksEmpty}</HintText>}
-      {missions.length > 0 && (
+      <GuideSection bundle={bundle} guides={guides} />
+      {plainMissions.length > 0 && (
         <Section title={strings.bookmarksMissions}>
           <MissionList
             label={strings.bookmarksMissions}
-            missions={missions}
+            missions={plainMissions}
             settings={settings}
             pointOfNoReturn={null}
             doneMissionIds={progress.doneMissions}
           />
         </Section>
       )}
-      {facts.length > 0 && (
+      {plainFacts.length > 0 && (
         <Section title={strings.bookmarksFacts}>
           <FactList
-            facts={facts}
+            facts={plainFacts}
+            guides={bundle.data.guides}
             settings={settings}
             patchTitles={mapPatchTitles(bundle.data.patches)}
             sourcesFile={bundle.manifest.sources}

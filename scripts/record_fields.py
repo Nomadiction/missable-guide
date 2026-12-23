@@ -49,6 +49,10 @@ def is_positive_whole_number(value: object) -> bool:
     return is_whole_number(value) and value > 0
 
 
+def is_list_of_text(value: object) -> bool:
+    return isinstance(value, list) and all(isinstance(item, str) for item in value)
+
+
 def check_bilingual_text(record: dict, field_name: str) -> list[str]:
     """Return a problem when a text field lacks its Russian or English version."""
     return [] if has_both_languages(record.get(field_name)) else [f"needs {field_name}.ru and {field_name}.en"]
@@ -59,6 +63,17 @@ def check_spoiler_level(record: dict) -> list[str]:
     if is_spoiler_level(record.get("spoiler")):
         return []
     return [f"spoiler must be {SPOILER_RANGE[0]}..{SPOILER_RANGE[-1]}"]
+
+
+def check_spoiler_covers_claims(level: object, claim_ids: list[str], claims: dict[str, dict]) -> list[str]:
+    """Return a problem when a record that retells claims has a level below theirs. A wrong level is not its concern."""
+    if not is_spoiler_level(level):
+        return []
+    claim_levels = [claims[claim_id].get("spoiler") for claim_id in claim_ids if claim_id in claims]
+    highest_level = max((claim_level for claim_level in claim_levels if is_spoiler_level(claim_level)), default=level)
+    if level < highest_level:
+        return [f"spoiler {level} is below spoiler {highest_level} of its claims"]
+    return []
 
 
 def check_known_chapter(record: dict, field_name: str, chapters: dict[str, dict]) -> list[str]:

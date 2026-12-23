@@ -16,6 +16,8 @@ export interface OnboardingSettingsFormProps {
   initial: AppSettings;
   chapterNumbers: number[];
   submitLabel: string;
+  // Lets the first-launch screen speak the picked language before anything is stored.
+  onLanguageChange?: (language: BundleLanguage) => void;
   onSubmit: (settings: AppSettings) => Promise<void>;
 }
 
@@ -26,6 +28,7 @@ export function OnboardingSettingsForm({
   initial,
   chapterNumbers,
   submitLabel,
+  onLanguageChange,
   onSubmit,
 }: OnboardingSettingsFormProps) {
   const strings = useStrings();
@@ -40,6 +43,10 @@ export function OnboardingSettingsForm({
   const updateAnswers = (change: Partial<AppSettings>) => {
     setSettings({ ...settings, ...change });
     setSaveState('idle');
+  };
+  const changeLanguage = (language: BundleLanguage) => {
+    updateAnswers({ language });
+    onLanguageChange?.(language);
   };
   const saveAnswers = async (event: FormEvent) => {
     event.preventDefault();
@@ -62,7 +69,8 @@ export function OnboardingSettingsForm({
           lang: language,
         }))}
         value={settings.language}
-        onChange={(language) => updateAnswers({ language })}
+        onChange={changeLanguage}
+        look="segments"
       />
       <ChoiceGroup
         legend={strings.chapterQuestion}
@@ -79,6 +87,7 @@ export function OnboardingSettingsForm({
         ]}
         value={settings.spoilerMode}
         onChange={(spoilerMode) => updateAnswers({ spoilerMode })}
+        look="segments"
       />
       {saveState === 'failed' && (
         <Notice tone="danger">
@@ -86,7 +95,7 @@ export function OnboardingSettingsForm({
         </Notice>
       )}
       <LiveRegion>{saveState === 'saved' ? strings.saved : ''}</LiveRegion>
-      <Button type="submit" disabled={saveState === 'saving'}>
+      <Button type="submit" wide disabled={saveState === 'saving'}>
         {saveState === 'saving' ? strings.saving : saveState === 'failed' ? strings.retry : submitLabel}
       </Button>
     </form>

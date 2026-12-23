@@ -14,9 +14,10 @@ describe('patches page', () => {
     renderAppAt('/settings/patches');
     expect(await screen.findByText('Факты сверены по обновлению 930.087.001 от 8 декабря 2026 г.')).toBeInTheDocument();
     const updates = within(screen.getByRole('list', { name: 'Обновления' })).getAllByRole('listitem');
+    // A date never breaks between its words.
     expect(updates.map((row) => row.textContent)).toEqual([
-      'Обновление 930.087.001, заметки Rockstar (откроется в браузере)8 декабря 2026 г.',
-      'Обновление PS5 01.002.00230 ноября 2026 г.',
+      'Обновление 930.087.001, заметки Rockstar (откроется в браузере)8\u00a0декабря\u00a02026\u00a0г.',
+      'Обновление PS5 01.002.00230\u00a0ноября\u00a02026\u00a0г.',
     ]);
   });
 

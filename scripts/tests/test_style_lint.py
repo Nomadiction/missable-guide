@@ -1,6 +1,8 @@
 import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
@@ -19,6 +21,19 @@ class Typography(unittest.TestCase):
 
     def test_hyphen_and_straight_quotes_pass(self):
         self.assertEqual(collect_style_problems('Кнопка "Карта", по второму - 5.'), [])
+
+
+class ProjectFiles(unittest.TestCase):
+    def test_skipped_folders_and_other_kinds_of_files_are_left_out(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder).resolve()
+            for name in ("docs/a.md", "data/b.yaml", "docs/c.txt", "project/node_modules/d.md", "prompts/e.md"):
+                path = root / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text("", encoding="utf-8")
+            with mock.patch.object(style_lint, "PROJECT_ROOT", root):
+                files = [path.relative_to(root).as_posix() for path in style_lint._collect_project_files()]
+        self.assertEqual(files, ["data/b.yaml", "docs/a.md"])
 
 
 class Officialese(unittest.TestCase):

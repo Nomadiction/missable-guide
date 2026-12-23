@@ -33,8 +33,8 @@
   layer: safehouse
   region: port-gellhorn
   landmark_hint:
-    ru: "Мотель Starlet в Port Gellhorn; номер покидают навсегда в миссии Checking Out."
-    en: "The Starlet Motel in Port Gellhorn; you leave the room for good in the mission Checking Out."
+    ru: "Мотель Starlet к востоку от Port Gellhorn; номер покидают навсегда в миссии Checking Out."
+    en: "The Starlet Motel, east of Port Gellhorn; you leave the room for good in the mission Checking Out."
   available_from: chapter-2
   available_until: chapter-2
 

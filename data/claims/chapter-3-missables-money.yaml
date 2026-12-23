@@ -123,18 +123,31 @@ claims:
     statement:
       ru: "Пистолет Монти можно взять только во время The Missing Link: после первого врага вернитесь в комнату с фотографиями."
       en: "You can only take Monty's pistol during The Missing Link: after the first enemy, go back to the room with the photos."
-    status: verified
-    confidence: medium
+    status: disputed
+    confidence: low
     spoiler: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-23
     sources:
       - source: keengamer-ch3-missables
-        note: "Комната с фотографиями"
+        note: "Комната с фотографиями, пропадает с концом миссии"
       - source: beebom-ch3-missables
         note: "То же"
+      - source: gameriv-monty-pistol
+        note: "Пропадает навсегда, помогает только старое сохранение"
+    variants:
+      - statement:
+          ru: "Если не взять пистолет Монти на складе, он окажется у бассейна с аллигатором, где Рауль допрашивает Монти."
+          en: "If you don't take Monty's pistol at the warehouse, it turns up by the alligator pool where Raul questions Monty."
+        sources:
+          - source: powerpyx-weapon-variants
+            note: "У края бассейна, рядом аллигатор"
+          - source: gtaboom-missing-link
+            note: "У ступеней бассейна за домом на Vespucci Island"
+          - source: gtawiki-missing-link
+            note: "Появляется у бассейна после миссии"
 
   - id: ch3-safe-word-kalinga
     statement:
@@ -267,14 +280,14 @@ claims:
 
   - id: ch3-trust-halifax
     statement:
-      ru: "Если поверить Галифаксу в мотеле, откроется часть 3 его линии."
-      en: "Trust Halifax at the motel and part 3 of his line unlocks."
-    status: verified
+      ru: "Часть 3 линии Галифакса откроется, только если поверить ему в мотеле."
+      en: "Part 3 of Halifax's line only opens if you trust him at the motel."
+    status: disputed
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: beebom-ch3-missables
         note: "Доверие открывает часть 3"
@@ -282,6 +295,19 @@ claims:
         note: "Без доверия часть 3 не откроется"
       - source: insidergaming-halifax
         note: "Недоверие заканчивает миссию"
+      - source: powerpyx-dubious-provenance
+        note: "Доверие открывает часть 3"
+    variants:
+      - statement:
+          ru: "Часть 3 будет при любом ответе. Если Галифаксу не поверить, погоня начнётся сразу, без ожидания."
+          en: "Part 3 happens whichever you choose. If you don't trust Halifax, the chase starts right away, with no waiting."
+        sources:
+          - source: keengamer-halifax
+            note: "Оба ответа ведут к одной погоне"
+          - source: screenrant-ch3-missables
+            note: "Недоверие только ускоряет часть 3"
+          - source: gtaboom-dubious-provenance
+            note: "Без доверия миссия продолжается сразу"
 
   - id: ch3-dealers-choice
     statement:
@@ -532,3 +558,766 @@ claims:
     sources:
       - source: rockstar-tu-930-087-001
         note: "Запись от 8 декабря"
+
+  - id: ch3-missables-not-for-100
+    statement:
+      ru: "Пропущенное в главе 3 не помешает набрать 100%."
+      en: "Nothing you miss in Chapter 3 keeps you from 100%."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-ch3-missables
+        note: "Пропуски не мешают 100%"
+      - source: screenrant-ch3-missables
+        note: "То же"
+      - source: gamerant-ch3-before
+        note: "В списке 100% нет ничего, что пропадает навсегда"
+
+  - id: ch3-laptop-clues
+    statement:
+      ru: "Подсказки к паролю ноутбука Ванессы лежат в той же квартире. На столике у кухни стоит фото собаки в рамке, её звали Muffins. В спальне лежит блокнот с рисунком собаки в короне, а на обороте написано Class of '15."
+      en: "The clues to Vanessa's laptop password are in the same apartment. A framed photo on a small table by the kitchen shows a dog called Muffins. In the bedroom there's a notepad with a drawing of a dog in a crown, and the back says Class of '15."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-la-perle-garage
+        note: "Фото у кухни, блокнот в спальне, надпись на обороте"
+      - source: vgc-ch3-laptop
+        note: "То же"
+      - source: gtaboom-pink-growler
+        note: "Столик напротив кухонной стойки, блокнот у кровати"
+
+  - id: ch3-laptop-login
+    statement:
+      ru: "Ноутбук Ванессы стоит в спальне. Выберите по порядку Muffins, Queen и 15, потом откройте в WhatUp переписку с Unknown: в ней код гаража 92665."
+      en: "Vanessa's laptop is in the bedroom. Pick Muffins, Queen and 15 in that order, then open the WhatUp chat with Unknown: it has the garage code, 92665."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-ch3-missables
+        note: "Три слова, WhatUp, Unknown, код"
+      - source: playerone-laptop-puzzle
+        note: "Тот же порядок, тот же код"
+      - source: keengamer-la-perle-garage
+        note: "То же"
+      - source: gtaboom-pink-growler
+        note: "То же"
+
+  - id: ch3-growler-garage-door
+    statement:
+      ru: "Гараж Ванессы стоит на юге La Perle рядом с закрытой закусочной Auntie's Place, недалеко от Twa Ponya Tattoo. Это маленький серый гараж, у двери нарисован розовый бант, рядом кодовая панель."
+      en: "Vanessa's garage is in the south of La Perle, next to the closed takeout place Auntie's Place and close to Twa Ponya Tattoo. It's a small gray garage with a pink bow painted by the door and a keypad next to it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-la-perle-garage
+        note: "Серый гараж, бант у двери, стоянка напротив Twa Ponya"
+      - source: playerone-laptop-puzzle
+        note: "Юг La Perle, закрытая закусочная, бант у панели"
+      - source: beebom-ch3-missables
+        note: "Закрытая Auntie's Place, бант у двери"
+
+  - id: ch3-growler-gone-after
+    statement:
+      ru: "Гараж Ванессы и Growler надо открыть в главе 3. После неё их уже не получить, даже если знаете код."
+      en: "Open Vanessa's garage and take the Growler in Chapter 3. After that you can't get them, even if you know the code."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: screenrant-ch3-missables
+        note: "После главы гараж не открыть даже с кодом"
+      - source: beebom-ch3-missables
+        note: "Гараж и машина теряются навсегда"
+      - source: playerone-laptop-puzzle
+        note: "С главой 4 теряются оба"
+
+  - id: ch3-apartment-magazines
+    statement:
+      ru: "Журналы в квартире в Bayside: Passion B.C. лежит в ванной рядом с ванной, Two Pricks in the Bush в гостиной на столике перед телевизором."
+      en: "Magazines in the Bayside apartment: Passion B.C. is in the bathroom next to the bathtub, and Two Pricks in the Bush is in the living room on the table in front of the TV."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Оба места"
+      - source: beebom-ch3-missables
+        note: "То же"
+      - source: gamerant-ch3-before
+        note: "То же"
+
+  - id: ch3-1010-post-expires
+    statement:
+      ru: "Пост художника 1010 в Snapmatic со временем пропадёт, а без него Cheetah и гараж уже не получить."
+      en: "The Snapmatic post by the artist 1010 disappears after a while, and without it you can't get the Cheetah and the garage."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    missable: true
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-1010-murals
+        note: "Пост пропадает, прочитать до главы 4"
+      - source: screenrant-ch3-missables
+        note: "Пропадает по ходу сюжета, точный момент неизвестен"
+      - source: vgc-1010-murals
+        note: "После какого-то момента сюжета задание недоступно"
+
+  - id: ch3-1010-open-post-first
+    statement:
+      ru: "Сначала откройте в Snapmatic пост художника 1010 о машине Grotti: поиск муралов начинается с него."
+      en: "First open the post about the Grotti car by the artist 1010 in Snapmatic: the mural hunt starts with it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-1010-murals
+        note: "Пост New 1010 X Grotti Collab запускает задание"
+      - source: shacknews-1010-murals
+        note: "Сначала нужно посмотреть пост"
+      - source: gamesgg-ch3-missables
+        note: "Снимки до поста не считаются"
+
+  - id: ch3-1010-how-to-shoot
+    statement:
+      ru: "Мурал 1010 снимают с чёрно-белой метки художника. Когда вы рядом с ней, геймпад вибрирует. Встаньте на метку, откройте камеру телефона и сфотографируйте рисунок."
+      en: "You shoot a 1010 mural from the artist's black and white mark. The controller vibrates when you're close to it. Stand on the mark, open the phone camera and photograph the artwork."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-1010-murals
+        note: "Метка, вибрация, камера"
+      - source: shacknews-1010-murals
+        note: "То же"
+
+  - id: ch3-1010-parlor
+    statement:
+      ru: "Мурал 1010 в Rockridge снимают с крыши Parlor Apartments на Northbrook Drive, наверх ведёт лифт. Рисунок на круглом здании через улицу. В доме может быть банда."
+      en: "You shoot the 1010 mural in Rockridge from the roof of Parlor Apartments on Northbrook Drive. The elevator goes up there. The artwork is on the round building across the street. There may be a gang in the building."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-1010-murals
+        note: "Крыша, круглое здание, банда"
+      - source: keengamer-1010-murals
+        note: "Лифт, круглая крыша через улицу"
+      - source: shacknews-1010-murals
+        note: "Лифт, дом San4San"
+
+  - id: ch3-1010-piker
+    statement:
+      ru: "Мурал 1010 в Downtown снимают с антенны на крыше Piker Financial Center. На крышу ведёт лифт, метка на самом верху антенны, рисунок на крыше ниже. Дверь откройте Snap Gun: если её выбить, сработает сигнализация."
+      en: "You shoot one 1010 mural in Downtown from the antenna on the roof of Piker Financial Center. The elevator goes to the roof, the mark is at the very top of the antenna, and the artwork is on a roof below. Open the door with the Snap Gun: kicking it in sets off the alarm."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-1010-murals
+        note: "Лифт, вышка, сигнализация, Snap Gun"
+      - source: keengamer-1010-murals
+        note: "Лифт, южная антенна, рисунок внизу"
+      - source: vgc-1010-murals
+        note: "То же"
+      - source: shacknews-1010-murals
+        note: "Snap Gun или выбить дверь"
+
+  - id: ch3-1010-new-quay
+    statement:
+      ru: "Второй мурал 1010 в Downtown снимают с крыши New Quay Plaza, к северу от Piker Financial Center. Поднимитесь на лифте из вестибюля, метка в северо-западном углу крыши, рисунок на соседнем здании ниже."
+      en: "You shoot the second 1010 mural in Downtown from the roof of New Quay Plaza, north of Piker Financial Center. Take the lobby elevator up. The mark is in the northwest corner of the roof, and the artwork is on the lower building next door."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-1010-murals
+        note: "Лифт, северо-западный угол, соседняя крыша"
+      - source: keengamer-1010-murals
+        note: "То же"
+      - source: vgc-1010-murals
+        note: "Лифт, рисунок на крыше ниже"
+
+  - id: ch3-1010-crosstown
+    statement:
+      ru: "Мурал 1010 в Crosstown нарисован на поезде. Встаньте на метку на тротуаре NE 2nd Avenue к югу от станции и ждите расписанный поезд. Снимайте, когда он остановится."
+      en: "The 1010 mural in Crosstown is painted on a train. Stand on the mark on the NE 2nd Avenue sidewalk, south of the station, and wait for the painted train. Take the photo once it stops."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-1010-murals
+        note: "Метка у станции, снимать после остановки"
+      - source: keengamer-1010-murals
+        note: "Тротуар к югу от станции, поезд"
+      - source: vgc-1010-murals
+        note: "Расписан один поезд из нескольких"
+
+  - id: ch3-1010-ocean-beach
+    statement:
+      ru: "Мурал 1010 в Ocean Beach снимают с тротуара Barlow Street у бара Effluvia. Смотрите на юго-восток: рисунок на здании парковки."
+      en: "You shoot the 1010 mural in Ocean Beach from the Barlow Street sidewalk by the Effluvia bar. Look southeast: the artwork is on the parking garage."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-1010-murals
+        note: "Barlow Street у Effluvia, парковка на юго-востоке"
+      - source: keengamer-1010-murals
+        note: "То же"
+
+  - id: ch3-1010-garage-place
+    statement:
+      ru: "Гараж с Cheetah от 1010 стоит на юге Salton, сразу к северу от Slator Towing. Код 1010 вводят на панели у двери."
+      en: "The garage with the Cheetah by the artist 1010 is in the south of Salton, right north of Slator Towing. You enter the code 1010 on the keypad by the door."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-1010-murals
+        note: "К северу от Slator Towing, код 1010"
+      - source: keengamer-1010-murals
+        note: "То же"
+      - source: shacknews-1010-murals
+        note: "Юг Salton у Slator Towing"
+
+  - id: ch3-halifax-statue-shop
+    statement:
+      ru: "Dubious Provenance начинается с сумки в шкафу квартиры в Bayside: в ней статуэтка. Отвезите её в магазин Evelyn Andrews Antiques в Capri. Эвелин откажется, а Галифакс предложит оценить статуэтку в частном порядке."
+      en: "Dubious Provenance starts with the bag in the closet of the Bayside apartment: the statuette is inside. Take it to Evelyn Andrews Antiques in Capri. Evelyn turns you down, but Halifax offers a private appraisal."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-halifax
+        note: "Сумка в шкафу, магазин, предложение"
+      - source: powerpyx-dubious-provenance
+        note: "То же"
+      - source: gtaboom-dubious-provenance
+        note: "То же"
+
+  - id: ch3-halifax-watch-once
+    statement:
+      ru: "Галифакс оставит часы в залог, если отдать ему статуэтку сразу. Если отказать, статуэтку можно отдать позже по звонку, но часов уже не будет."
+      en: "Halifax leaves his watch as collateral if you hand him the statuette right away. If you refuse, you can still call him and hand it over later, but the watch is gone."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-halifax
+        note: "Часы предлагают один раз"
+      - source: gtaboom-dubious-provenance
+        note: "То же"
+      - source: screenrant-ch3-missables
+        note: "После отказа часов нет, но позвонить можно"
+
+  - id: ch3-halifax-shop-search
+    statement:
+      ru: "Через несколько игровых дней вернитесь в магазин в Capri и дождитесь, пока Эвелин уйдёт. Тихий вход сзади: по лестнице, прыжком на нижнюю крышу и в окно над кондиционером. Впустите Джейсона и обыщите ящик стола в северном углу."
+      en: "After a few in-game days, go back to the Capri shop and wait for Evelyn to leave. The quiet way in is at the back: up the stairs, a jump to the lower roof and in through the window above the air conditioner. Let Jason in and search the desk drawer in the north corner."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-halifax
+        note: "Несколько дней, окно над кондиционером, стол"
+      - source: powerpyx-dubious-provenance
+        note: "Тот же путь"
+      - source: gtaboom-dubious-provenance
+        note: "Тот же путь"
+      - source: vgc-halifax
+        note: "Тот же путь"
+
+  - id: ch3-halifax-motel-place
+    statement:
+      ru: "Галифакс прячется в мотеле Sweetbay Inn, соседнем с магазином Эвелин в Capri. Его комната на верхнем этаже, на западной стороне."
+      en: "Halifax is hiding at the Sweetbay Inn, the motel next to Evelyn's shop in Capri. His room is upstairs, on the west side."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-halifax
+        note: "Мотель рядом, верхний этаж, запад"
+      - source: powerpyx-dubious-provenance
+        note: "То же"
+      - source: gtaboom-dubious-provenance
+        note: "То же"
+
+  - id: ch3-halifax-room-111
+    statement:
+      ru: "Комната Галифакса в мотеле Sweetbay Inn: номер 111."
+      en: "Halifax's room at the Sweetbay Inn is number 111."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: gtaboom-dubious-provenance
+        note: "111, между 110 и 112"
+      - source: gtawiki-dubious-provenance
+        note: "111"
+      - source: gamesgg-halifax-location
+        note: "111"
+
+  - id: ch3-halifax-evelyn-call
+    statement:
+      ru: "Если поверить Галифаксу, он пропадёт, а позже позвонит Эвелин. Поговорите с ней в магазине в Capri, и она отправит вас к дому на северо-западе Capri."
+      en: "If you trust Halifax, he goes silent, and later Evelyn calls. Talk to her at the shop in Capri and she sends you to a house in the northwest of Capri."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-halifax
+        note: "Звонок Эвелин, дом на северо-западе"
+      - source: powerpyx-dubious-provenance
+        note: "То же"
+      - source: gtaboom-dubious-provenance
+        note: "То же, звонок пришёл не раньше чем через четыре игровых дня"
+
+  - id: ch3-halifax-chase
+    statement:
+      ru: "Галифакс уплывает на катере. Догоните его на гидроцикле и рядом с катером удерживайте квадрат, чтобы запрыгнуть. Потом он бежит и угоняет гольф-кар: возьмите велосипед во дворе."
+      en: "Halifax escapes by boat. Catch up on the Seashark and hold Square next to the boat to jump aboard. Then he runs and steals a golf cart: take the bike in the yard."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-dubious-provenance
+        note: "Квадрат, гольф-кар, велосипед"
+      - source: gtaboom-dubious-provenance
+        note: "То же"
+      - source: keengamer-halifax
+        note: "Тот же порядок погони"
+
+  - id: ch3-halifax-lucia-shot
+    statement:
+      ru: "В конце погони вы играете за Люсию. Включите Focus и выстрелите Галифаксу в ногу, подойдите к нему и позвоните Джейсону с её телефона."
+      en: "At the end of the chase you play as Lucia. Turn on Focus and shoot Halifax in the leg, walk up to him and call Jason on her phone."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-halifax
+        note: "Focus, нога, звонок"
+      - source: powerpyx-dubious-provenance
+        note: "То же"
+      - source: vgc-halifax
+        note: "То же"
+
+  - id: ch3-halifax-lockup
+    statement:
+      ru: "На складе Галифакса заберите деньги и украшения и уезжайте на Vapid '32 Hustler. Машину можно оставить себе или продать."
+      en: "Take the cash and jewelry from Halifax's storage unit and drive away in the Vapid '32 Hustler. You can keep the car or sell it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-halifax
+        note: "Добыча и машина"
+      - source: powerpyx-dubious-provenance
+        note: "То же"
+      - source: vgc-halifax
+        note: "То же"
+
+  - id: ch3-yago-race-start
+    statement:
+      ru: "Через несколько игровых дней после Bumper to Bumper Яго напишет Джейсону, и на карте появится метка гонки с песочными часами. На сборе гонщиков в Salton поговорите с Сантьяго и выберите вторую гонку, Freeway Run."
+      en: "A few in-game days after Bumper to Bumper, Yago texts Jason and a race marker with an hourglass appears on the map. At the race meet in Salton, talk to Santiago and choose the second race, Freeway Run."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-race-against-yago
+        note: "Несколько дней, песочные часы, Сантьяго, вторая гонка"
+      - source: keengamer-yago
+        note: "То же"
+      - source: pushsquare-yago-race
+        note: "Сообщение Джейсону, Сантьяго, Freeway Run"
+
+  - id: ch3-yago-race-place-pay
+    statement:
+      ru: "В Race Against Yago платят по занятому месту: $3 800 дают только за первое."
+      en: "Race Against Yago pays by finishing position: only first place gets $3,800."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-race-against-yago
+        note: "Сумма зависит от места, за первое $3800"
+      - source: keengamer-yago
+        note: "До $3800"
+      - source: gameriv-yago-race
+        note: "За другие места меньше"
+
+  - id: ch3-yago-finale-after-miss
+    statement:
+      ru: "Если Race Against Yago пропадёт, финал цепочки, Brother to Brother, тоже не откроется."
+      en: "If you miss Race Against Yago, the last job of the chain, Brother to Brother, won't open either."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Вместе с гонкой пропадает финал"
+      - source: beebom-ch3-missables
+        note: "Пропуск может остановить цепочку"
+    variants:
+      - statement:
+          ru: "Brother to Brother открывается и без Race Against Yago."
+          en: "Brother to Brother opens even without Race Against Yago."
+        sources:
+          - source: gameriv-yago-race
+            note: "По сообщениям игроков, финал всё равно открывается"
+
+  - id: ch3-y-hotel-cars-value
+    statement:
+      ru: "У входа в Y Hotel в Vice Beach стоят дорогие машины. Некоторые продаются дороже $10 000, а часть может быть в списке Рэнди."
+      en: "Expensive cars are parked outside the Y Hotel in Vice Beach. Some sell for more than $10,000, and some may be on Randy's list."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-ch3-missables
+        note: "Дороже $10000, список Рэнди"
+      - source: screenrant-ch3-missables
+        note: "Дорогие машины, возможно из списка Рэнди"
+      - source: gamesgg-ch3-missables
+        note: "Дороже $10000"
+
+  - id: ch3-missing-link-start
+    statement:
+      ru: "The Missing Link открывается после Company Property. За Люсию приезжайте одна в бар Sloppy Molly's в Watson Bay, там ждёт Андреа."
+      en: "The Missing Link opens after Company Property. As Lucia, go alone to Sloppy Molly's in Watson Bay, where Andrea is waiting."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-missing-link
+        note: "После Company Property, Люсия, Sloppy Molly's"
+      - source: keengamer-ch3-missables
+        note: "То же"
+      - source: gamesgg-missing-link
+        note: "То же"
+
+  - id: ch3-monty-photo-room
+    statement:
+      ru: "Монти приводит Люсию и Андреа в комнату для съёмки, и после снимков начинается драка. Вырубите его: пистолет останется на полу этой комнаты."
+      en: "Monty takes Lucia and Andrea to a photo room, and after the pictures a fight breaks out. Knock him out: the pistol is on the floor of that room."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-missing-link
+        note: "Снимки, драка, пистолет на полу"
+      - source: keengamer-ch3-missables
+        note: "Пистолет на полу комнаты"
+      - source: gameriv-monty-pistol
+        note: "То же"
+
+  - id: ch3-monty-interrogation-bonus
+    statement:
+      ru: "На допросе Монти в The Missing Link не опускайте его в воду целиком: он погибнет, и вы не получите бонус Professional."
+      en: "When Monty is questioned in The Missing Link, don't lower him all the way into the water: he dies and you lose the Professional bonus."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-missing-link
+        note: "Под водой погибает, бонуса нет"
+      - source: beebom-ch3-missables
+        note: "Не опускать целиком ради бонуса"
+      - source: keengamer-ch3-missables
+        note: "Держать над водой"
+
+  - id: ch3-safe-word-start
+    statement:
+      ru: "Safe Word открывается после Company Property. Её даёт Николь на базе Рауля в Stockyard."
+      en: "Safe Word opens after Company Property. Nicole gives it at Raul's compound in Stockyard."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-safe-word
+        note: "После Company Property, Николь"
+      - source: powerpyx-safe-word
+        note: "То же"
+      - source: keengamer-ch3-missables
+        note: "То же"
+
+  - id: ch3-safe-word-practice-later
+    statement:
+      ru: "Когда сейф будет у Рауля, выберите Practice Now (крестик). Если выбрать Practice Later (квадрат), вернуться к тренировке можно только до The Cartel Heist."
+      en: "Once the safe is at Raul's place, choose Practice Now (Cross). If you pick Practice Later (Square), you can only come back to the practice before The Cartel Heist."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-safe-word
+        note: "Тренировку можно отложить до конца главы 3"
+      - source: gtaboom-safe-word
+        note: "Кнопки, вернуться до ограбления"
+      - source: gtaboss-safe-word
+        note: "Вернуться до ограбления"
+
+  - id: ch3-safe-word-drill
+    statement:
+      ru: "Первый этап взлома сейфа: удерживайте L2 и R2 и держите обе шкалы дрели в нужной зоне. Если лампа на дрели краснеет, ослабьте нажим."
+      en: "The first stage of safecracking: hold L2 and R2 and keep both drill gauges in the right zone. If the light on the drill turns red, ease off."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-safe-word
+        note: "L2 и R2, шкалы, красная лампа"
+      - source: gtaboom-safe-word
+        note: "То же"
+
+  - id: ch3-safe-word-cable
+    statement:
+      ru: "Второй этап взлома сейфа: ведите кабель с камерой левым стиком, правым поворачивайте обзор и не задевайте стенки. У золотого кольца нажмите R2."
+      en: "The second stage of safecracking: move the camera cable with the left stick, turn the view with the right one and don't touch the walls. Press R2 at the gold ring."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-safe-word
+        note: "Стики, кольцо, R2"
+      - source: theclick-safe-word
+        note: "То же"
+      - source: gtaboom-safe-word
+        note: "То же"
+
+  - id: ch3-safe-word-door
+    statement:
+      ru: "Последний этап взлома сейфа: удерживайте L2 и R2 и быстро нажимайте крестик, пока Николь не откроет дверь."
+      en: "The last stage of safecracking: hold L2 and R2 and keep tapping Cross until Nicole opens the door."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-safe-word
+        note: "L2, R2 и крестик"
+      - source: theclick-safe-word
+        note: "То же"
+      - source: gtaboom-safe-word
+        note: "То же"
+
+  - id: ch3-safe-word-retry
+    statement:
+      ru: "Если сейф не поддался, попробуйте ещё раз. Выходите из тренировки, только когда сейф открыт и деньги у вас."
+      en: "If the safe won't open, try again. Quit the practice only when the safe is open and you have the cash."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch3-missables
+        note: "Неудачную попытку можно повторить, деньги взять до выхода"
+      - source: powerpyx-safe-word
+        note: "Повторять можно сколько угодно"
+      - source: theclick-safe-word
+        note: "Взять деньги, потом выходить"
+
+  - id: ch3-bricked-up-start
+    statement:
+      ru: "Bricked Up открывается после Hidden Charges, когда Буби позовёт вас в квартиру в Bayside. Потом вы едете в Venture Apartments в Rockridge."
+      en: "Bricked Up opens after Hidden Charges, when Boobie calls you back to the Bayside apartment. Then you drive to Venture Apartments in Rockridge."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-bricked-up
+        note: "После Hidden Charges, Venture Apartments"
+      - source: powerpyx-bricked-up
+        note: "То же"
+      - source: gtawiki-bricked-up
+        note: "То же"
+
+  - id: ch3-bricked-up-parking
+    statement:
+      ru: "У Venture Apartments оставьте машину за красной зоной на карте: из зоны её увезут на штрафстоянку."
+      en: "At Venture Apartments, park outside the red area on the map: a car left inside it gets impounded."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-bricked-up
+        note: "Из зоны машину увезут"
+      - source: keengamer-ch3-missables
+        note: "Внутри зоны машину заберут"
+      - source: theclick-bricked-up
+        note: "То же"
+
+  - id: ch3-bricked-up-red-door
+    statement:
+      ru: "В Venture Apartments спросите Рэймонда у человека возле лифта, поднимитесь и постучите в красную дверь со смотровой щелью. Потом нагрянет полиция."
+      en: "At Venture Apartments, ask the man by the elevator for Raymond, go upstairs and knock on the red door with a slot in it. Then the police raid starts."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-bricked-up
+        note: "Лифт, красная дверь, облава"
+      - source: powerpyx-bricked-up
+        note: "То же"
+      - source: theclick-bricked-up
+        note: "То же"
+
+  - id: ch3-bricked-up-table
+    statement:
+      ru: "Красная сумка Буби лежит в первой комнате, у края стола. Возьмите её, как только начнётся облава."
+      en: "Boobie's red bag is in the first room, near the end of the table. Take it as soon as the raid starts."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-bricked-up
+        note: "Край стола, взять до выхода"
+      - source: powerpyx-bricked-up
+        note: "То же"
+      - source: keengamer-ch3-missables
+        note: "То же"
+
+  - id: ch3-bricked-up-delivery
+    statement:
+      ru: "В конце Bricked Up оторвитесь от полиции и езжайте к Jack of Hearts: Буби ждёт снаружи и платит за сумку там."
+      en: "At the end of Bricked Up, lose the police and drive to the Jack of Hearts: Boobie waits outside and pays for the bag there."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-bricked-up
+        note: "Буби ждёт у Jack of Hearts"
+      - source: powerpyx-bricked-up
+        note: "То же, в своей машине"
+      - source: gtawiki-bricked-up
+        note: "То же"

@@ -14,7 +14,7 @@ describe('countGoneItems', () => {
     const ending = view.missableFacts.find((fact) => fact.id === 'ch2-gone-ending');
     expect(ending).toBeDefined();
     const doneMissions = new Set([view.pointOfNoReturn?.id ?? '', 'side-job']);
-    expect(countGoneItems(view, CHAPTER_TWO, doneMissions, new Set(['ch2-gone-ending']))).toEqual({
+    expect(countGoneItems(view, CHAPTER_TWO, { doneMissions, doneFacts: new Set(['ch2-gone-ending']) })).toEqual({
       done: 1,
       total: 3,
     });

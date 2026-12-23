@@ -10,8 +10,10 @@ import { Card } from '../../../libs/kit/Card';
 import { Disclosure } from '../../../libs/kit/Disclosure';
 import { IconToggle } from '../../../libs/kit/IconToggle';
 import { LiveRegion } from '../../../libs/kit/LiveRegion';
+import { MoreLink } from '../../../libs/kit/MoreLink';
 import { Notice } from '../../../libs/kit/Notice';
 import { DoneMarkToggle } from '../../../libs/progress/DoneMarkToggle';
+import { buildPath } from '../../../libs/routing/buildPath';
 import { FactSources } from './FactSources';
 
 export interface FactCardProps {
@@ -19,10 +21,12 @@ export interface FactCardProps {
   patchTitle: string;
   sourcesFile: string;
   hasTick?: boolean;
+  // The guide that tells how to do what the fact is about.
+  guideId?: string | undefined;
 }
 
 // One card for every fact on every screen (docs/design/01-screens.md).
-export function FactCard({ fact, patchTitle, sourcesFile, hasTick = false }: FactCardProps) {
+export function FactCard({ fact, patchTitle, sourcesFile, hasTick = false, guideId }: FactCardProps) {
   const strings = useStrings();
   const textId = useId();
   const disputed = fact.status === 'disputed';
@@ -65,6 +69,7 @@ export function FactCard({ fact, patchTitle, sourcesFile, hasTick = false }: Fac
         </Notice>
       )}
       <LiveRegion>{bookmark?.isFull ? strings.bookmarksFull : ''}</LiveRegion>
+      {guideId && <MoreLink to={buildPath('guide', { guideId })}>{strings.guideOpen}</MoreLink>}
       <Disclosure label={strings.sourceCount(sourceCount)}>
         <FactSources fact={fact} patchTitle={patchTitle} sourcesFile={sourcesFile} />
       </Disclosure>

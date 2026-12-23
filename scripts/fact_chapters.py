@@ -1,4 +1,4 @@
-"""The chapter a fact or a tip opens at, and the check that its text names nothing of a later chapter.
+"""The chapter a fact, a tip or a guide opens at, and the check that its text names nothing of a later chapter.
 
 A fact opens at its topic's chapter unless it carries its own, later chapter_min: a fact of a chapter 1 topic that
 names a chapter 4 mission must wait for chapter 4, or its text would give away what the mission's own screen hides.
@@ -11,6 +11,7 @@ from collections.abc import Iterator
 from typing import NamedTuple
 
 from fact_dataset import PUBLISHABLE, Dataset
+from guide_reference import list_guide_lines
 from record_fields import LANGUAGES, MAX_OPEN_SPOILER, is_whole_number, read_fact_chapter
 
 # Levels shown in every spoiler mode ignore the chapter, so a chapter of its own hides only the levels above them.
@@ -50,8 +51,8 @@ class NamedRecord(NamedTuple):
 
 
 def check_fact_chapter(record: dict, topic: dict, spoiler: object) -> list[str]:
-    """Return the problems of an optional chapter_min on a fact or a tip: a whole number, never before its topic's,
-    and above it only with a spoiler level the chapter rule applies to."""
+    """Return the problems of an optional chapter_min on a fact, a tip or a guide: a whole number, never before
+    its topic's, and above it only with a spoiler level the chapter rule applies to."""
     if "chapter_min" not in record:
         return []
     chapter = record["chapter_min"]
@@ -65,24 +66,24 @@ def check_fact_chapter(record: dict, topic: dict, spoiler: object) -> list[str]:
     return []
 
 
-def check_tip_chapter(tip: dict, topic: dict, dataset: Dataset) -> list[str]:
-    """A tip retells its claims, so it opens no earlier than the latest of them."""
-    tip_chapter = read_fact_chapter(tip, topic)
-    if not is_whole_number(tip_chapter):
+def check_chapter_covers_claims(record: dict, topic: dict, claim_ids: list[str], dataset: Dataset) -> list[str]:
+    """A tip or a guide retells its claims, so it opens no earlier than the latest of them."""
+    record_chapter = read_fact_chapter(record, topic)
+    if not is_whole_number(record_chapter):
         return []
     claim_chapters = [
         read_fact_chapter(dataset.claims[claim_id], dataset.topics[dataset.claims[claim_id]["topic"]])
-        for claim_id in tip.get("based_on") or []
+        for claim_id in claim_ids
         if claim_id in dataset.claims
     ]
-    latest = max((chapter for chapter in claim_chapters if is_whole_number(chapter)), default=tip_chapter)
-    if tip_chapter < latest:
-        return [f"chapter {tip_chapter} is before chapter {latest} of its claims"]
+    latest = max((chapter for chapter in claim_chapters if is_whole_number(chapter)), default=record_chapter)
+    if record_chapter < latest:
+        return [f"chapter {record_chapter} is before chapter {latest} of its claims"]
     return []
 
 
 def find_names_of_later_records(dataset: Dataset) -> list[str]:
-    """Return a line per shown fact or tip whose text names a record the app still hides at its chapter."""
+    """Return a line per shown fact, tip or guide whose text names a record the app still hides at its chapter."""
     named = list(_list_hidden_names(dataset))
     shown_claims = (
         (f"claim {claim_id}", claim, _list_claim_texts(claim))
@@ -90,8 +91,9 @@ def find_names_of_later_records(dataset: Dataset) -> list[str]:
         if claim.get("status") in PUBLISHABLE
     )
     tips = ((f"tip {tip_id}", tip, _list_tip_texts(tip)) for tip_id, tip in dataset.tips.items())
+    guides = ((f"guide {guide_id}", guide, _list_guide_texts(guide)) for guide_id, guide in dataset.guides.items())
     problems = []
-    for label, record, texts in (*shown_claims, *tips):
+    for label, record, texts in (*shown_claims, *tips, *guides):
         if record.get("topic") not in dataset.topics:
             continue
         chapter = read_fact_chapter(record, dataset.topics[record["topic"]])
@@ -132,6 +134,14 @@ def _compile_names(record: dict, named_kind: NamedKind) -> dict[str, re.Pattern[
 def _list_tip_texts(tip: dict) -> dict[str, str]:
     advice = tip.get("advice") or {}
     return {lang: advice.get(lang, "") for lang in LANGUAGES}
+
+
+def _list_guide_texts(guide: dict) -> dict[str, str]:
+    """The title and every line of the card, since any of them may name a later record."""
+    title = guide.get("title")
+    # A title that is plain text is reported by check_guide, so here it is only passed over.
+    texts = [*([title] if isinstance(title, dict) else []), *list_guide_lines(guide)]
+    return {lang: "\n".join(str(text.get(lang, "")) for text in texts) for lang in LANGUAGES}
 
 
 def _list_claim_texts(claim: dict) -> dict[str, str]:

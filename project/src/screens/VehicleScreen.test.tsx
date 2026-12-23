@@ -24,8 +24,8 @@ describe('vehicles', () => {
     ).toEqual([
       'Declasse Runner Машина',
       'Shitzu Club Мотоцикл',
-      'Машина из сюжета, откроется с главы 3.',
       'Машина из финала 1',
+      'Машина из сюжета, откроется с главы 3.',
     ]);
     expect(screen.queryByText(/Вертолёт третьей главы|Лодка из финала/)).not.toBeInTheDocument();
   });

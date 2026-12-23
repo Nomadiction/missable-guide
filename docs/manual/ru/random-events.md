@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
 ## Факты
 
@@ -40,6 +40,8 @@
 - На Sunbelt Highway в Key Lento, у Billie's Gift Shop, Алан может попросить найти его жену Джанет. Отвезите его в бар La Medusa, потом к дому на Dolphin Drive. Заплатят $300. Источники: [Game Rant, Alan's red truck request](https://gamerant.com/gta-6-search-area-red-truck-where-find-location-alan-quest/), [Neon Lights Media, GTA 6 random encounters](https://www.neonlightsmedia.com/blog/gta-6-random-encounters). Уверенность: низкая.
 - Гадалка Рита принимает у себя дома в Grayson после 21:00, и только если вы пришли в одиночку. Сеанс стоит $50, награды нет. Не перемещайтесь прямо к дому, иначе дверь может не открыться. Источники: [KeenGamer, Rita the Fortune Teller](https://www.keengamer.com/articles/guides/gta-6-how-to-find-rita-the-fortune-teller/), [Neon Lights Media, GTA 6 random encounters](https://www.neonlightsmedia.com/blog/gta-6-random-encounters). Уверенность: низкая.
 - В доме Evergreen Cabin на Lake Tallaloko введите на двери наверху 7304. За ней нож Tallaloko Knife и украшения на $67 200. Сначала пройдите главу 2 и сфотографируйте письмо Маркуса Филдинга в магазине Poppers Convenience в Watson Bay. По данным KeenGamer, нужно ещё фото письма Занды Бург на подводной базе BURG. Источники: [Beebom, Secret cabin and Tallaloko Knife](https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/), [KeenGamer, Tallaloko Knife](https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/). Уверенность: средняя.
+- Проще всего найти продажных полицейских в центре Capri: офицер сам подойдёт и начнёт угрожать. Источники: [VGC, Secret mission in Capri](https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri-how-to-find-and-complete-the-hidden-mission/), [Game Rant, Capri cops secret mission](https://gamerant.com/gta-6-capri-cops-secret-mission-cell-keys/). Уверенность: средняя.
+- Клетку, в которой держат полицейские Capri, можно выбить ударами. Машина с вашим снаряжением стоит снаружи. Источники: [Game Rant, Capri cops secret mission](https://gamerant.com/gta-6-capri-cops-secret-mission-cell-keys/), [VGC, Secret mission in Capri](https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri-how-to-find-and-complete-the-hidden-mission/). Уверенность: средняя.
 
 ## Спорное
 

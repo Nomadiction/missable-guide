@@ -1,4 +1,4 @@
-import { render, waitFor } from '@testing-library/react';
+import { act, render, waitFor } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 
 import { createMemoryStorage } from '../../test/memoryStorage';
@@ -40,5 +40,23 @@ describe('SettingsProvider', () => {
     await seen.current?.save({ language: 'en', chapter: 2, spoilerMode: 'all' });
     expect(stored.values.get(SETTINGS_KEY)).toContain('"language":"en"');
     await waitFor(() => expect(seen.current?.settings?.language).toBe('en'));
+  });
+
+  it('forgets the draft language once answers are stored, so a reset asks in the detected language again', async () => {
+    const seen: { current: SettingsContextValue | null } = { current: null };
+    function Probe() {
+      seen.current = useSettings();
+      return null;
+    }
+    render(
+      <SettingsProvider storage={createMemoryStorage({})}>
+        <Probe />
+      </SettingsProvider>,
+    );
+    await waitFor(() => expect(seen.current?.status).toBe('ready'));
+    act(() => seen.current?.setDraftLanguage('ru'));
+    expect(seen.current?.draftLanguage).toBe('ru');
+    await act(async () => seen.current?.save({ language: 'ru', chapter: 2, spoilerMode: 'all' }));
+    expect(seen.current?.draftLanguage).toBeNull();
   });
 });

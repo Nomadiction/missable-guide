@@ -1,6 +1,6 @@
 import { useStrings } from '../../../libs/i18n/useStrings';
 import { CheckboxField } from '../../../libs/kit/CheckboxField';
-import { Fieldset } from '../../../libs/kit/Fieldset';
+import { ToggleRow } from '../../../libs/kit/ToggleRow';
 import type { FactFilters } from '../helpers/filterFacts';
 
 export interface FactFilterFieldsProps {
@@ -13,7 +13,7 @@ export interface FactFilterFieldsProps {
 export function FactFilterFields({ filters, hasChapter, onChange }: FactFilterFieldsProps) {
   const strings = useStrings();
   return (
-    <Fieldset legend={strings.filters}>
+    <ToggleRow label={strings.filters}>
       <CheckboxField
         label={strings.onlyMissable}
         checked={filters.onlyMissable}
@@ -26,6 +26,6 @@ export function FactFilterFields({ filters, hasChapter, onChange }: FactFilterFi
           onChange={(on) => onChange('onlyMyChapter', on)}
         />
       )}
-    </Fieldset>
+    </ToggleRow>
   );
 }

@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 ## Tips
 
@@ -35,7 +35,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - Of the regular meditation spots, only Smooth Sand is in Mariana County, near Capri. The rest are in Kelly and Lummox counties and at Waning Sands in eastern Leonard. The meditation at Jason's house in Key Lento happens only in Chapter 1. Sources: [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [Beebom, All GTA 6 Meditation Spots Locations](https://beebom.com/gta-6-meditation-spots-locations/). Confidence: medium.
 - The Ascent meditation opens last, after the other spots, and completes the Positive Mental Attitude trophy. Like any meditation, it raises Focus. Sources: [Game Rant, All Meditation Spots In GTA 6](https://gamerant.com/gta-6-meditation-spot-locations-around-leonida-positive-mental-attitude/), [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/). Confidence: medium.
 - To see every meditation spot on the map, turn on the Meditate Around Leonida filter. It's under Exploration, the section with the magnifying glass icon. Sources: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [All Things How, GTA 6 Meditation Spots: How to Meditate](https://allthings.how/gta-6-meditation-spots-how-to-meditate/). Confidence: medium.
-- To start the Chapter 1 meditation, find Lucia at Jason's house after Down to Earth, hold L2 to aim at her and choose Accept. It's optional. Sources: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [All Things How, GTA 6 Meditation Spots: How to Meditate](https://allthings.how/gta-6-meditation-spots-how-to-meditate/). Confidence: medium.
+- To start the Chapter 1 meditation, find Lucia at Jason's house after Down to Earth, hold L2 to aim at her and choose Accept with Cross. It's optional. Sources: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [All Things How, GTA 6 Meditation Spots: How to Meditate](https://allthings.how/gta-6-meditation-spots-how-to-meditate/), [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/). Confidence: medium.
 - The Smooth Sand meditation spot is on a sandbar, so you reach it over water, best by boat. Sources: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/). Confidence: medium.
 
 ## Disputed

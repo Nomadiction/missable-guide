@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
 ## Факты
 
@@ -54,6 +54,8 @@
 - В заброшенном доме в Emerald Springs есть сейф с кодом 23554. Внутрь попадают через дыру в крыше. Источники: [KeenGamer, GTA 6 All Safe Codes and Locations](https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/), [meowdb, Safe codes](https://meowdb.com/gta6/safe-codes). Уверенность: средняя.
 - Скупщик Данк сидит в своём трейлере в Port Gellhorn. Он работает с главы 2. Источники: [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/). Уверенность: средняя.
 - С главы 3 краденое берут ещё двое: Тайрон в квартире в La Perle и Ясмани в своей лавке в Little Cuba. Источники: [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/). Уверенность: средняя.
+- По одной точке каждой банды: Kingpin Bowling (Kolt & Associates), Sunrise RV Park (Kingfishers), Farm Fix (Final Chapter), Janjak's Garage (San4San), Casa Guardia (Guardia Brothers), Palmer Fishing Warehouse (La Polilla Negra), M7 Compound (M7) и дом в Southside (PTT Youngin$). Источники: [KeenGamer, How to Rob Illegal Operations in GTA 6: All 9 Gangs](https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/), [PowerPyx, GTA 6 All Illegal Gang Operations Locations](https://powerpyx.com/gta-6-all-illegal-gang-operations-locations). Уверенность: средняя.
+- Если после налёта у банды в Progress > Gangs всё ещё ноль пройденных точек, вы взяли не все ключевые ценности. Наведите курсор на значок точки и проверьте список. Источники: [KeenGamer, How to Rob Illegal Operations in GTA 6: All 9 Gangs](https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/), [PowerPyx, GTA 6 All Illegal Gang Operations Locations](https://powerpyx.com/gta-6-all-illegal-gang-operations-locations). Уверенность: средняя.
 
 ## Спорное
 

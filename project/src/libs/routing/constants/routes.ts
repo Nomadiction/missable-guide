@@ -3,6 +3,7 @@ export const ROUTES = {
   home: '/',
   chapter: '/chapter/:chapterNumber',
   mission: '/mission/:missionId',
+  guide: '/guide/:guideId',
   reference: '/reference',
   controls: '/controls',
   gameSettings: '/game-settings',
@@ -39,7 +40,10 @@ export const SEARCH_PARAMS = {
   onlyTakeable: 'takeable',
   onlyLeft: 'left',
   section: 'section',
+  point: 'point',
 } as const;
 
 // Value of a filter parameter that is on. An off filter leaves the address.
 export const FLAG_ON = '1';
+// Value of a filter that is on by default and was turned off. On, it leaves the address.
+export const FLAG_OFF = '0';

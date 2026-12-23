@@ -1,7 +1,7 @@
 import { createContext } from 'react';
 
 import type { IdReplacement } from '../bundle/bundleTypes';
-import type { CollectedCounts, ProgressStatuses } from './progressTypes';
+import type { CollectedCounts, ProgressStatuses, StepMasks } from './progressTypes';
 
 export interface ProgressContextValue {
   statuses: ProgressStatuses;
@@ -11,6 +11,7 @@ export interface ProgressContextValue {
   doneFacts: ReadonlySet<string>;
   // Map points the player has been to, by location id.
   doneLocations: ReadonlySet<string>;
+  stepMasks: StepMasks;
   // True while the marks on screen are newer than the last write that reached the storage.
   saveFailed: boolean;
   // True once a mark was dropped because another device changed the marks first.
@@ -24,6 +25,8 @@ export interface ProgressContextValue {
   markFact: (factId: string, done: boolean) => void;
   // Does nothing until the marks are read.
   markLocation: (locationId: string, done: boolean) => void;
+  // A mask of 0 forgets the guide. Does nothing until the steps are read.
+  saveSteps: (guideId: string, mask: number) => void;
   // Writes the marks on screen again after a failed save.
   retrySave: () => void;
   retry: () => void;

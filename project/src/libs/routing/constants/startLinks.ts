@@ -5,6 +5,7 @@ import type { RouteName } from './routes';
 export const START_LINKS = {
   chapter: { route: 'chapter', param: 'chapterNumber' },
   mission: { route: 'mission', param: 'missionId' },
+  guide: { route: 'guide', param: 'guideId' },
   topic: { route: 'topic', param: 'topicId' },
   group: { route: 'group', param: 'groupId' },
   vehicle: { route: 'vehicle', param: 'vehicleId' },

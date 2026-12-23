@@ -33,8 +33,8 @@ describe('mission', () => {
     expect(screen.getByRole('link', { name: 'Первое дело' })).toHaveAttribute('href', '/mission/opening');
     expect(screen.queryByText('Поздняя работа')).not.toBeInTheDocument();
     expect(screen.getAllByRole('article').map((card) => card.querySelector('p')?.textContent)).toEqual([
-      'Квартиру лучше купить до третьей главы.',
       'Кирк звонит только во второй главе.',
+      'Квартиру лучше купить до третьей главы.',
       'Подработку Кирка закрывает конец главы.',
     ]);
   });

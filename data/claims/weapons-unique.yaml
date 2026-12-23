@@ -186,18 +186,29 @@ claims:
     statement:
       ru: "В The Missing Link (глава 3, за Люсию) заберите Monty's 1922 до выхода со склада. Потом катсцена закроет комнату, и оружие пропадёт навсегда."
       en: "In The Missing Link (Chapter 3, as Lucia), take Monty's 1922 before you leave the warehouse. After that a cutscene locks the room and the gun is gone for good."
-    status: verified
-    confidence: medium
+    status: disputed
+    confidence: low
     spoiler: 2
     chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-23
     sources:
       - source: gamespot-unique-weapons
         note: "Пропускается"
       - source: outputlag-unique-weapons
         note: "То же"
+    variants:
+      - statement:
+          ru: "Если не взять пистолет Монти на складе, он окажется у бассейна с аллигатором, где Рауль допрашивает Монти."
+          en: "If you don't take Monty's pistol at the warehouse, it turns up by the alligator pool where Raul questions Monty."
+        sources:
+          - source: powerpyx-weapon-variants
+            note: "У края бассейна, рядом аллигатор"
+          - source: gtaboom-missing-link
+            note: "У ступеней бассейна за домом на Vespucci Island"
+          - source: gtawiki-missing-link
+            note: "Появляется у бассейна после миссии"
 
   - id: unique-gil-kalinga
     statement:

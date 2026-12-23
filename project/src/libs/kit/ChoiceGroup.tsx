@@ -1,6 +1,7 @@
 import { useId, useLayoutEffect, useRef } from 'react';
 
 import { scrollToCheckedChoice } from './scrollToCheckedChoice';
+import { useSidewaysWheel } from './useSidewaysWheel';
 
 export interface Choice<T extends string> {
   value: T;
@@ -15,8 +16,9 @@ export interface ChoiceGroupProps<T extends string> {
   value: T;
   onChange: (value: T) => void;
   hint?: string;
-  // Chips fit a long list into one line that scrolls sideways, such as the map's layers.
-  look?: 'list' | 'chips';
+  // Chips fit a long list, such as the map's layers, into one line a finger or a wheel scrolls. For a mouse they wrap
+  // where they cover nothing. Segments are for two or three short answers.
+  look?: 'list' | 'chips' | 'segments';
 }
 
 export function ChoiceGroup<T extends string>({
@@ -30,6 +32,7 @@ export function ChoiceGroup<T extends string>({
   const name = useId();
   const hintId = `${name}-hint`;
   const listRef = useRef<HTMLDivElement>(null);
+  useSidewaysWheel(listRef);
   // A choice read from the address may stand past the edge of a row of chips, where nobody would see it is on.
   useLayoutEffect(() => {
     if (listRef.current) {

@@ -5,8 +5,8 @@ export interface SetSearchParamOptions {
   flushSync?: boolean;
 }
 
-// Sets a query parameter of the screen, or removes it for null, in place of the current history entry: a filter is
-// a state of the screen, not a step the back button should walk through.
+// Sets a query parameter of the screen, or removes it for null, in place of the current history entry, so the back
+// button does not walk through every filter.
 export function useSetSearchParam(): (name: string, value: string | null, options?: SetSearchParamOptions) => void {
   const [, setSearchParams] = useSearchParams();
   return (name, value, options) =>

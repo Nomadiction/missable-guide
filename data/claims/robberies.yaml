@@ -3,7 +3,7 @@ title:
   ru: "Ограбления и скупщики"
   en: "Robberies and fences"
 spoiler: 2
-chapter_min: 4
+chapter_min: 1
 group: money
 order: 50
 
@@ -54,6 +54,7 @@ sections:
       - payday-loans-seven
       - yasmani-payday-tip
       - bad-luck-trophy
+      - bad-luck-back-garage
   - id: street
     title:
       ru: "На улице"
@@ -81,6 +82,8 @@ sections:
       - fence-payment
       - partner-fence
       - marked-bills-jammer
+      - fence-partner-command
+      - fence-garage-pickup
 
 claims:
   - id: stickup-threaten
@@ -243,6 +246,7 @@ claims:
     status: verified
     confidence: low
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -263,6 +267,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -283,6 +288,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -299,6 +305,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -321,6 +328,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -357,6 +365,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -375,6 +384,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -420,6 +430,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -438,6 +449,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -476,6 +488,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -512,6 +525,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -530,6 +544,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -548,6 +563,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -568,6 +584,7 @@ claims:
     status: disputed
     confidence: low
     spoiler: 2
+    chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-18
@@ -593,6 +610,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -609,6 +627,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -633,6 +652,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -651,6 +671,7 @@ claims:
     status: verified
     confidence: low
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -667,6 +688,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -685,6 +707,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -701,6 +724,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -711,3 +735,54 @@ claims:
         note: "Забранное не возвращается, оставленное остаётся"
       - source: gamesradar-illegal-ops
         note: "Возвращается то, что не продано и не зарегистрировано"
+
+  - id: bad-luck-back-garage
+    statement:
+      ru: "В Payday Loans в Little Cuba можно войти сзади, через гараж: внутри вас ждёт охрана."
+      en: "You can enter the Little Cuba Payday Loans from the back, through the garage: there are guards inside."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-bad-luck
+        note: "Гараж сзади как запасной вход, внутри охранник"
+      - source: gamerant-little-cuba
+        note: "Вход сзади через ворота гаража, два охранника"
+
+  - id: fence-partner-command
+    statement:
+      ru: "Чтобы напарник продал добычу, положите сумку в багажник своей машины, зажмите вправо на крестовине и выберите команду продажи."
+      en: "To have your partner sell the loot, put the bag in the trunk of your own car, hold D-pad right and pick the sell command."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-chapter-1-fences
+        note: "Вправо на крестовине, Fence Goods, багажник личной машины"
+      - source: keengamer-fence-guide
+        note: "Вправо на крестовине, команда продажи"
+
+  - id: fence-garage-pickup
+    statement:
+      ru: "После заданий Ясмани в главе 3 добычу можно оставить в своём гараже, и её заберёт скупщик."
+      en: "After Yasmani's jobs in Chapter 3 you can leave loot in your garage, and a fence picks it up."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-fence-guide
+        note: "После двух Payday Loans, за отдельную плату"
+      - source: powerpyx-chapter-1-fences
+        note: "С главы 3, когда откроется Ясмани"

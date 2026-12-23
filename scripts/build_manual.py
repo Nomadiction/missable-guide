@@ -10,6 +10,7 @@ import sys
 from pathlib import Path
 
 import datamodel
+import manual_guide_page
 import manual_index_page
 import manual_reference_pages
 from exit_codes import EXIT_INVALID_DATA, EXIT_OK
@@ -162,6 +163,7 @@ def render_coverage(dataset: Dataset) -> str:
         *_render_recheck_section(dataset),
         *_render_hidden_tips_section(dataset),
         *manual_reference_pages.render_reference_coverage(dataset),
+        *manual_guide_page.render_guide_gaps_section(dataset),
     ]
     return "\n".join(lines) + "\n"
 

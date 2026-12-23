@@ -1,5 +1,6 @@
 import { DoneToggle } from '../kit/DoneToggle';
-import { useDoneMark, type DoneMarkKind } from './useDoneMark';
+import type { DoneMarkKind } from './selectMarks';
+import { useDoneMark } from './useDoneMark';
 
 export interface DoneMarkToggleProps {
   kind: DoneMarkKind;

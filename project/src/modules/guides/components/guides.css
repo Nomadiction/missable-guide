@@ -1,0 +1,42 @@
+.guide-why {
+  margin: 0 0 var(--space-section);
+  font-size: var(--font-size-card);
+  text-wrap: pretty;
+}
+
+.guide-block-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-snug);
+  margin-bottom: var(--space-snug);
+}
+
+.guide-block-head .kit-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--color-link);
+}
+
+.guide-block-head[data-tone='danger'] .kit-icon {
+  color: var(--color-danger-text);
+}
+
+.guide-block-title {
+  margin: 0;
+  font-size: var(--font-size-card);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+}
+
+.guide-block-note {
+  margin-inline-start: auto;
+  color: var(--color-hint);
+  font-size: var(--font-size-small);
+  font-variant-numeric: tabular-nums;
+}
+
+.guide-steps {
+  margin: 0 0 var(--space-item);
+  padding: 0;
+  list-style: none;
+}

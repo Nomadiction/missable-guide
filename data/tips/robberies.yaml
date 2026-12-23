@@ -1,5 +1,7 @@
 - id: tip-jammer-before-banks
   topic: robberies
+  spoiler: 2
+  chapter_min: 3
   priority: 1
   advice:
     ru: "Не грабьте банки и Payday Loans до миссии Credit Check в главе 3: без глушилки Dye Pack Jammer пакет с краской взорвётся, и добыча пропадёт."
@@ -8,6 +10,8 @@
 
 - id: tip-hover-fence
   topic: robberies
+  spoiler: 2
+  chapter_min: 3
   priority: 3
   advice:
     ru: "Перед продажей наведите курсор на скупщика: цена зависит от вида товара. За украшения и меченые купюры больше всех платит Ясмани."

@@ -7,7 +7,7 @@
   path: ["Settings", "Control Scheme"]
   default: "Default"
   recommended: "Classic"
-  reason: {ru: "Бег возвращается на cross, как в прошлых GTA.", en: "Run moves back to cross, as in earlier GTA games."}
+  reason: {ru: "Бег возвращается на крестик, как в прошлых GTA.", en: "Run moves back to the cross button, as in earlier GTA games."}
   audience: classic_gta_player
 
 - id: set-movement-speed

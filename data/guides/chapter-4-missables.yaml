@@ -1,0 +1,414 @@
+# Подробные карточки главы 4: что сделать по шагам, где, до какого момента и что будет, если пропустить.
+# Номер шага n постоянный: по нему приложение хранит отметку игрока. Порядок записей это порядок по ходу главы.
+
+- id: go-to-eddie-party
+  topic: chapter-4-missables-money
+  title:
+    ru: "Сходите на вечеринку Эдди Акосты"
+    en: "Go to Eddie Acosta's party"
+  why:
+    ru: "У Эдди одно задание на всю игру. Денег за него не дают."
+    en: "Eddie has only one job in the whole game. It doesn't pay."
+    claims: [sf-eddie-acosta, sf-eddie-no-followup]
+  steps:
+    - n: 1
+      ru: "В Pool Day, у бара при бассейне Y Hotel, Эдди заговорит с вами. Дослушайте его до конца: согласиться или отказаться, разницы нет."
+      en: "In Pool Day, by the pool bar at the Y Hotel, Eddie starts talking to you. Hear him out: it doesn't matter whether you accept or decline."
+      claims: [sc4-pool-day, sf-eddie-party-trigger, ch4-eddie-walk-away, ch4-eddie-any-answer]
+    - n: 2
+      ru: "Через несколько игровых дней он пригласит вас в Heathcliff Heights. Езжайте без напарника."
+      en: "A few in-game days later he invites you to Heathcliff Heights. Go without your partner."
+      claims: [sf-eddie-party-trigger]
+    - n: 3
+      ru: "Войдите в лобби, дождитесь Эдди у лифта и поднимитесь с ним на крышу."
+      en: "Enter the lobby, wait for Eddie by the elevator and ride up to the roof with him."
+      claims: [ch4-eddie-lobby]
+    - n: 4
+      ru: "На крыше он потребует денег. Не платите: взамен дадут только картинку NFT."
+      en: "On the roof he demands money. Don't pay: all you get is an NFT image."
+      claims: [sf-eddie-demand]
+    - n: 5
+      ru: "Возьмите велосипед под аркой из воздушных шаров, разгонитесь по солнечным панелям и перелетите на соседнюю крышу. Там есть лифт вниз."
+      en: "Take the bicycle under the balloon arch, ride over the solar panels at full speed and jump to the next roof. There's an elevator down."
+      claims: [ch4-eddie-roof-bike]
+  where:
+    ru: "Дом Heathcliff Heights на острове Catalan Island в Vice City."
+    en: "The Heathcliff Heights building on Catalan Island in Vice City."
+    claims: [ch4-eddie-building-place]
+  when:
+    ru: "Приглашение придёт через несколько игровых дней после Pool Day. Успейте до Sunset."
+    en: "The invitation comes a few in-game days after Pool Day. Go before Sunset."
+    claims: [sf-eddie-party-trigger, ch4-finish-before-sunset]
+    before: sunset
+  if_missed:
+    ru: "Если уйти от Эдди посреди разговора, приглашения может не быть. На трофей Strangers & Freaks это не влияет."
+    en: "If you walk away from Eddie mid-conversation, the invitation may never come. It doesn't affect the Strangers & Freaks trophy."
+    claims: [ch4-eddie-walk-away, sf-trophy-excluded]
+  tip:
+    ru: "Сколько он просит, источники спорят: $50 000 или $20 000."
+    en: "Sources disagree on how much he asks for: $50,000 or $20,000."
+    claims: [sf-eddie-demand]
+  mark:
+    mission: eddie-acosta-party
+  covers:
+    facts:
+      - ch4-eddie-walk-away
+      - ch4-eddie-any-answer
+      - ch4-eddie-lobby
+      - ch4-eddie-roof-bike
+      - ch4-eddie-building-place
+  spoiler: 2
+  chapter_min: 4
+
+- id: take-pete-rifle
+  topic: chapter-4-missables-money
+  title:
+    ru: "Возьмите винтовку KZ-59 в ангаре Пита"
+    en: "Take the KZ-59 rifle from Pete's hangar"
+  steps:
+    - n: 1
+      ru: "Играя за Джейсона, дождитесь звонка пилота Пита и приезжайте на аэродром Sundown Private Airfield."
+      en: "Playing as Jason, wait for Pilot Pete's call and drive to Sundown Private Airfield."
+      claims: [sf-pilot-pete]
+    - n: 2
+      ru: "Не садитесь сразу в самолёт: откройте в ангаре красную дверь и возьмите винтовку со стола."
+      en: "Don't board the plane yet: open the red door in the hangar and take the rifle from the table."
+      claims: [ch4-kz59, ch4-kz59-deadline]
+    - n: 3
+      ru: "В той же комнате откройте сейф, код 3718."
+      en: "Open the safe in the same room. The code is 3718."
+      claims: [sf-pete-safe-code]
+    - n: 4
+      ru: "Теперь садитесь в самолёт и летите."
+      en: "Now board the plane and take off."
+      claims: [ch4-kz59-deadline]
+  where:
+    ru: "Аэродром Sundown Private Airfield в Leonard County, комната за красной дверью в ангаре."
+    en: "Sundown Private Airfield in Leonard County, the room behind the red door in the hangar."
+    claims: [sf-pilot-pete, ch4-kz59]
+  when:
+    ru: "Только в миссии Passing the Torch, пока вы не сели в самолёт."
+    en: "Only in the mission Passing the Torch, before you board the plane."
+    claims: [ch4-kz59, ch4-kz59-deadline]
+  if_missed:
+    ru: "Винтовку уже не взять. Остальные задания Пита не пропадут."
+    en: "You can't get the rifle anymore. Pete's other jobs stay available."
+    claims: [ch4-kz59-deadline]
+  tip:
+    ru: "Когда Пит звонит, источники спорят: одни пишут, что вскоре после Pool Day, другие, что ещё в главе 3."
+    en: "Sources disagree on when Pete calls: some say soon after Pool Day, others as early as Chapter 3."
+    claims: [sf-pilot-pete]
+  mark:
+    fact: ch4-kz59-deadline
+  covers:
+    facts:
+      - ch4-kz59
+  spoiler: 2
+  chapter_min: 4
+
+- id: find-felipe
+  topic: chapter-4-missables-money
+  title:
+    ru: "Найдите Фелипе до Power Play"
+    en: "Find Felipe before Power Play"
+  reward:
+    ru: "$20 000 или машина '80 Impaler"
+    en: "$20,000 or an '80 Impaler"
+    claims: [ch4-felipe-choice]
+  why:
+    ru: "Задание есть, только если Фелипе сбежал в The Cartel Heist."
+    en: "You only get this job if Felipe bailed in The Cartel Heist."
+    claims: [ch4-bad-driver]
+  steps:
+    - n: 1
+      ru: "После Party Hard дождитесь, пока Андреа свяжется с вами и на карте появится Find Felipe. Годится любой герой."
+      en: "After Party Hard, wait for Andrea to contact you and for Find Felipe to appear on the map. Either character will do."
+      claims: [ch4-bad-driver-start]
+    - n: 2
+      ru: "Поезжайте в бар Jacob's Tavern в центре Millport и идите вглубь: Фелипе выйдет из туалета и убежит через заднюю дверь."
+      en: "Drive to Jacob's Tavern in the center of Millport and walk to the back: Felipe comes out of the restroom and runs out the back door."
+      claims: [ch4-bad-driver-tavern, ch4-bad-driver-chase]
+    - n: 3
+      ru: "Догоните его у леса и бейте, пока не сдастся. Можно сначала выстрелить в ногу, чтобы он бежал медленнее."
+      en: "Catch him by the woods and hit him until he gives up. You can shoot him in the leg first to slow him down."
+      claims: [ch4-bad-driver-chase]
+    - n: 4
+      ru: "Удерживайте L2, глядя на него, и расспросите. Дальше выбор: убить и получить $20 000 от Андреа или отпустить и получить машину."
+      en: "Hold L2 on him and question him. Then choose: kill him for $20,000 from Andrea, or let him go and get the car."
+      claims: [ch4-bad-driver-talk, ch4-felipe-choice]
+    - n: 5
+      ru: "Если отпустили, дождитесь цели Collect Felipe's Gift. Impaler стоит у часовни рядом с Lost Heaven Cemetery в Millport, регистрация $1 050."
+      en: "If you let him go, wait for the goal Collect Felipe's Gift. The Impaler is at the chapel by Lost Heaven Cemetery in Millport, and registering it costs $1,050."
+      claims: [ch4-felipe-choice, ch4-felipe-gift-place]
+  where:
+    ru: "Бар Jacob's Tavern в центре Millport, Lummox County."
+    en: "Jacob's Tavern in the center of Millport, Lummox County."
+    claims: [ch4-bad-driver-tavern]
+  when:
+    ru: "После Party Hard и до того, как начнёте Power Play."
+    en: "After Party Hard and before you start Power Play."
+    claims: [ch4-bad-driver]
+    before: power-play
+  if_missed:
+    ru: "Задание пропадёт навсегда, вместе с ним и деньги, и машина."
+    en: "The job is gone for good, and so are the money and the car."
+    claims: [ch4-bad-driver, ch4-felipe-choice]
+  tip:
+    ru: "Обе награды сразу не получить. Сохраните игру вручную до бара, если хотите увидеть оба исхода."
+    en: "You can't get both rewards. Save manually before the bar if you want to see both outcomes."
+    claims: [ch4-felipe-choice, save-anywhere-free-roam]
+  mark:
+    mission: bad-driver
+  covers:
+    facts:
+      - ch4-bad-driver
+      - ch4-felipe-choice
+      - ch4-bad-driver-start
+      - ch4-bad-driver-tavern
+      - ch4-bad-driver-chase
+      - ch4-bad-driver-talk
+      - ch4-felipe-gift-place
+  spoiler: 2
+  chapter_min: 4
+
+- id: choose-nola-outfit
+  topic: chapter-4-missables-money
+  title:
+    ru: "Выберите костюм в магазине Nola"
+    en: "Pick an outfit at the Nola store"
+  reward:
+    ru: "Бесплатный костюм для Джейсона"
+    en: "A free outfit for Jason"
+    claims: [ch4-nola-outfit, ch4-nola-choice]
+  steps:
+    - n: 1
+      ru: "В миссии Watch It зайдите с Дре'Куаном в магазин Nola и осмотрите оба манекена: на одном Relaxed Attire, на другом Refined Attire."
+      en: "In the mission Watch It, go into the Nola store with Dre'Quan and look at both mannequins: one wears Relaxed Attire, the other Refined Attire."
+      claims: [ch4-nola-choice, ch4-nola-default]
+    - n: 2
+      ru: "Выберите костюм сами и не тяните: иначе решит Дре'Куан, и вам достанется Refined."
+      en: "Choose one yourself and don't wait: otherwise Dre'Quan decides and you get Refined."
+      claims: [ch4-nola-default]
+  where:
+    ru: "Магазин Nola на юге Ocean Beach."
+    en: "The Nola store at the south end of Ocean Beach."
+    claims: [ch4-nola-choice]
+  when:
+    ru: "Только в миссии Watch It."
+    en: "Only in the mission Watch It."
+    claims: [ch4-nola-outfit]
+  if_missed:
+    ru: "Второй костюм уйдёт Дре'Куану, и в гардеробе его не будет."
+    en: "Dre'Quan takes the other outfit, and it never reaches your wardrobe."
+    claims: [ch4-nola-outfit]
+  mark:
+    fact: ch4-nola-outfit
+  covers:
+    facts:
+      - ch4-nola-choice
+      - ch4-nola-default
+  spoiler: 2
+  chapter_min: 4
+
+- id: take-dwnply-pistol
+  topic: chapter-4-missables-money
+  title:
+    ru: "Заберите пистолет DWNPLY's K17 в клубе"
+    en: "Get DWNPLY's K17 pistol at the club"
+  steps:
+    - n: 1
+      ru: "В конце Headliners досмотрите выступление Real Dimez. Дре'Куан спросит, уходить или остаться."
+      en: "At the end of Headliners, watch the Real Dimez set to the end. Dre'Quan asks whether to leave or stay."
+      claims: [ch4-k17-stay-option]
+    - n: 2
+      ru: "Выберите Stay in Club."
+      en: "Pick Stay in Club."
+      claims: [ch4-k17-stay-option]
+    - n: 3
+      ru: "От диджейского пульта идите налево мимо первой лестницы. Не доходя до второй, откройте дверь справа: это Storage Room."
+      en: "From the DJ booth, go left past the first staircase. Before the second one, open the door on the right: it's the Storage Room."
+      claims: [ch4-k17-route]
+    - n: 4
+      ru: "За следующей дверью студия. Поднимите пистолет с пола."
+      en: "The next door leads to the studio. Pick the pistol up off the floor."
+      claims: [ch4-k17-route]
+  where:
+    ru: "Club VYB в отеле Doigt d'Or в Vice Beach, студия за комнатой Storage Room."
+    en: "Club VYB in the Doigt d'Or hotel in Vice Beach, the studio behind the Storage Room."
+    claims: [ch4-vyb-place, ch4-k17-route]
+  when:
+    ru: "В самом конце миссии Headliners, пока вы не ушли из клуба."
+    en: "At the very end of the mission Headliners, before you leave the club."
+    claims: [ch4-sr1-only-missables, ch4-k17-stay-option]
+  if_missed:
+    ru: "Если уйти из клуба, пистолета в этом сохранении уже не будет: миссию не переиграть."
+    en: "If you leave the club, you can't get the pistol on this save: there's no mission replay."
+    claims: [ch4-sr1-only-missables, no-mission-replay]
+  mark:
+    fact: ch4-sr1-only-missables
+  covers:
+    facts:
+      - ch4-k17-stay-option
+      - ch4-k17-route
+      - ch4-vyb-place
+  spoiler: 2
+  chapter_min: 4
+
+- id: take-francisco-lmg
+  topic: chapter-4-missables-money
+  title:
+    ru: "Поднимите пулемёт Francisco's LMG 6"
+    en: "Pick up Francisco's LMG 6"
+  why:
+    ru: "Пулемёт сразу идёт с прицелом и обвесами."
+    en: "The machine gun comes with optics and attachments."
+    claims: [ch4-lmg6-attachments]
+  steps:
+    - n: 1
+      ru: "Дойдите в VCIA Takedown до цели Defend Andrea: вы снова играете за Джейсона, а Андреа грузит сумки."
+      en: "In VCIA Takedown, get to the Defend Andrea objective: you're back in control of Jason, and Andrea is loading the bags."
+      claims: [ch4-lmg6-window]
+    - n: 2
+      ru: "Найдите разбитый грузовик под эстакадой и поднимите пулемёт с земли рядом с ним."
+      en: "Find the crashed truck under the overpass and pick the machine gun up off the ground next to it."
+      claims: [ch4-lmg6-spot]
+    - n: 3
+      ru: "Только потом садитесь в фургон."
+      en: "Only then get in the van."
+      claims: [ch4-lmg6]
+  where:
+    ru: "La Perle, земля у разбитого грузовика под эстакадой."
+    en: "La Perle, on the ground by the crashed truck under the overpass."
+    claims: [ch4-lmg6-spot]
+  when:
+    ru: "В последней перестрелке VCIA Takedown, пока Андреа не погрузила все сумки и не позвала вас в фургон."
+    en: "In the last shootout of VCIA Takedown, until Andrea has loaded all the bags and calls you to the van."
+    claims: [ch4-lmg6, ch4-lmg6-window]
+  if_missed:
+    ru: "Пулемёта в этом сохранении уже не будет: миссию не переиграть."
+    en: "You can't get the gun on this save anymore: there's no mission replay."
+    claims: [ch4-lmg6, no-mission-replay]
+  mark:
+    fact: ch4-lmg6
+  covers:
+    facts:
+      - ch4-lmg6-spot
+      - ch4-lmg6-window
+      - ch4-lmg6-attachments
+  spoiler: 2
+  chapter_min: 4
+
+- id: steal-toros-at-residences
+  topic: chapter-4-missables-money
+  title:
+    ru: "Угоните Pegassi Toros у Pegassi Residences"
+    en: "Steal the Pegassi Toros at Pegassi Residences"
+  reward:
+    ru: "Бонус $7 500 от Рэнди за целую машину"
+    en: "A $7,500 bonus from Randy for an undamaged car"
+    claims: [vehicles-toros-bonus]
+  why:
+    ru: "Эта машина есть в списке Рэнди."
+    en: "This car is on Randy's list."
+    claims: [story-toros-place]
+  steps:
+    - n: 1
+      ru: "Возьмите с собой Key Cloner: без него эту машину не угнать. Его дают в главе 3 за миссию Clonin' Keys, Makin' Gs."
+      en: "Bring the Key Cloner: you can't steal this car without it. It unlocks in Chapter 3 with the mission Clonin' Keys, Makin' Gs."
+      claims: [ch4-toros-cloner, ch3-randys-wish-list]
+    - n: 2
+      ru: "Приезжайте к восточной башне примерно с 16:30 до 18:30 игрового времени, машина стоит под навесом. Если её нет, уезжайте и вернитесь."
+      en: "Come to the east tower between about 4:30 PM and 6:30 PM in-game. The car sits under the canopy. If it isn't there, drive off and come back."
+      claims: [story-toros-place, ch4-toros-time]
+    - n: 3
+      ru: "Нажмите у водительской двери треугольник, выберите Clone Key и ведите правый стик, пока полоска не заполнится."
+      en: "Press Triangle at the driver's door, pick Clone Key and work the right stick until the bar fills."
+      claims: [crime-key-cloner-use]
+    - n: 4
+      ru: "Отвезите машину Рэнди в Leonida Auto World в Balsero и постарайтесь её не помять."
+      en: "Take the car to Randy at Leonida Auto World in Balsero and try not to dent it."
+      claims: [vehicles-toros-bonus, randy-place]
+  where:
+    ru: "Навес у восточной башни Pegassi Residences в Tequesta Retreat."
+    en: "The canopy by the east tower of Pegassi Residences in Tequesta Retreat."
+    claims: [story-toros-place]
+    location: vehicle-toros-pegassi
+  when:
+    ru: "До Sunset: в главе 5 эту машину уже не взять."
+    en: "Before Sunset: in Chapter 5 you can't take this car anymore."
+    claims: [ch4-toros-before-ch5, ch4-finish-before-sunset]
+    before: sunset
+  if_missed:
+    ru: "Эта машина станет недоступна, но другие Toros попадаются на набережной Vice Beach и на островах Starfish и Casanova."
+    en: "This one becomes unavailable, but other Toros turn up along the Vice Beach strip and on Starfish and Casanova Islands."
+    claims: [ch4-toros-before-ch5, story-toros-after-move]
+  mark:
+    fact: ch4-toros-before-ch5
+  covers:
+    facts:
+      - ch4-toros-time
+      - ch4-toros-cloner
+  spoiler: 2
+  chapter_min: 4
+
+- id: prepare-for-sunset
+  topic: chapter-4-missables-money
+  title:
+    ru: "Подготовьтесь, прежде чем взять записку в Y Hotel"
+    en: "Get ready before you take the note at the Y Hotel"
+  why:
+    ru: "Записка на ресепшене запускает Sunset, это точка невозврата главы."
+    en: "The note at the front desk starts Sunset, the chapter's point of no return."
+    claims: [ch4-point-of-no-return]
+  steps:
+    - n: 1
+      ru: "Закончите необязательные задания главы."
+      en: "Finish the chapter's optional jobs."
+      claims: [ch4-finish-before-sunset]
+    - n: 2
+      ru: "Заберите подарок Дре'Куана, мотоцикл Nagasaki SFB 1000: он в переулке за Pay 'n' Spray в La Perle, регистрация $3 150."
+      en: "Collect Dre'Quan's gift, a Nagasaki SFB 1000: it's in the alley behind the Pay 'n' Spray in La Perle, and registering it costs $3,150."
+      claims: [ch4-sfb1000, ch4-sfb1000-yard]
+    - n: 3
+      ru: "Купите патроны и бронежилет и наденьте его."
+      en: "Buy ammo and body armor, and put the armor on."
+      claims: [ch4-cash-before-sunset, weapons-body-armor]
+    - n: 4
+      ru: "Снимите наличные в банкомате через Withdraw: текущий счёт скоро заморозят. С собой помещается не больше $20 000."
+      en: "Take out cash at an ATM with Withdraw: your Checking account is about to be frozen. You can carry at most $20,000."
+      claims: [money-atm-withdraw, ch4-cash-before-sunset, ch4-checking-freeze, arrest-cash-cap]
+    - n: 5
+      ru: "Лишнее переведите в Family Savings в приложении BuckMe, кнопка Buck Yourself. Не переводите всё: снять эти деньги потом нельзя, а они ещё понадобятся, хотя бы на патроны и бронежилет."
+      en: "Move what you don't need into Family Savings in the BuckMe app with Buck Yourself. Don't move everything: you can't withdraw it later, and you'll still need money, for ammo and armor at least."
+      claims: [ch4-savings-before-sunset]
+    - n: 6
+      ru: "Сохранитесь вручную: Options, вкладка Game, Save Game. Теперь можно брать записку."
+      en: "Save manually: Options, the Game tab, Save Game. Now you can take the note."
+      claims: [ch4-save-before-note, save-menu-path]
+  where:
+    ru: "Записка лежит на ресепшене Y Hotel."
+    en: "The note is at the Y Hotel front desk."
+    claims: [ch4-point-of-no-return]
+    location: safehouse-y-hotel
+  when:
+    ru: "После VCIA Takedown, когда появится цель подойти к ресепшену, и до того, как взяли записку."
+    en: "After VCIA Takedown, once the goal to stop by the front desk appears, and before you take the note."
+    claims: [ch4-front-desk-after-vcia, ch4-finish-before-sunset]
+    before: sunset
+  if_missed:
+    ru: "Свободной игры в главе 4 больше не будет, а текущий счёт заморозят."
+    en: "There's no more free roam in Chapter 4, and your Checking account is frozen."
+    claims: [ch4-finish-before-sunset, ch4-checking-freeze]
+  mark:
+    fact: ch4-finish-before-sunset
+  covers:
+    facts:
+      - ch4-checking-freeze
+      - ch4-sfb1000
+      - ch4-sfb1000-yard
+      - ch4-front-desk-after-vcia
+      - ch4-cash-before-sunset
+      - ch4-savings-before-sunset
+      - ch4-save-before-note
+  spoiler: 2
+  chapter_min: 4

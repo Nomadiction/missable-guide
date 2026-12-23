@@ -6,6 +6,7 @@ import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
 import { HintText } from '../libs/kit/HintText';
 import { ProgressLine } from '../libs/kit/ProgressLine';
+import { RingLine } from '../libs/kit/RingLine';
 import { RowList } from '../libs/kit/RowList';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { ScreenHero } from '../libs/kit/ScreenHero';
@@ -90,7 +91,7 @@ function ProgressContent({ data, manifest }: { data: MainFile; manifest: BundleM
   );
 }
 
-// The hint under the bar says what is not counted here, so the number is not taken for the percentage in the game.
+// The hint under the ring says what is not counted here, so the number is not taken for the percentage in the game.
 function HundredTotal({ rows }: { rows: HundredRow[] }) {
   const strings = useStrings();
   const percent = calcHundredPercent(rows);
@@ -98,7 +99,7 @@ function HundredTotal({ rows }: { rows: HundredRow[] }) {
     <Section title={strings.hundredTotalTitle}>
       <RowList label={strings.hundredTotalTitle}>
         <TextRow>
-          <ProgressLine title={strings.collectedTerm} value={strings.percent(percent)} share={percent / 100} />
+          <RingLine title={strings.collectedTerm} value={strings.percent(percent)} share={percent / 100} />
         </TextRow>
       </RowList>
       <HintText>{strings.hundredTotalHint}</HintText>

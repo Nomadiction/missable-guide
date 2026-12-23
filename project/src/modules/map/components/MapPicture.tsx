@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router';
 import { flushSync } from 'react-dom';
 
 import type { Location } from '../../../libs/bundle/bundleTypes';
@@ -6,7 +7,9 @@ import { useStrings } from '../../../libs/i18n/useStrings';
 import { HintText } from '../../../libs/kit/HintText';
 import { LegendList } from '../../../libs/kit/LegendList';
 import { useProgress } from '../../../libs/progress/useProgress';
+import { SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
 import type { AppSettings } from '../../../libs/settings/settingsTypes';
+import { partSharedSpots } from '../../../libs/tileMap/partSharedSpots';
 import { TileMap } from '../../../libs/tileMap/TileMap';
 import { selectDrawnLocations } from '../helpers/selectDrawnLocations';
 import { selectLegend } from '../helpers/selectLegend';
@@ -27,16 +30,21 @@ export interface MapPictureProps {
 
 // The picture of a map level: the gtadb tiles with the level's points and what their icons mean, or the scheme of
 // plates when the tiles cannot be loaded. A tapped marker shows its card over the bottom of the map,
-// and a tapped spot with several points shows all of theirs.
+// and a tapped marker of points no zoom can part shows all of theirs.
 export function MapPicture({ points, framePoints, settings, schemeFile, schemeHeight, attribution }: MapPictureProps) {
   const strings = useStrings();
   const { doneLocations } = useProgress();
   const [tilesFailed, setTilesFailed] = useState(false);
-  const [pickedIds, setPickedIds] = useState<string[]>([]);
+  // A link to one point opens its card. An id that is not drawn here is let go below, as a filtered point is.
+  const [searchParams] = useSearchParams();
+  const [pickedIds, setPickedIds] = useState(() => searchParams.getAll(SEARCH_PARAMS.point));
   const overlayRef = useRef<HTMLElement>(null);
   // The map draws its markers again for a new list, so the lists change only with what they hold.
   const drawn = useMemo(() => selectDrawnLocations(points, settings), [points, settings]);
-  const mapPoints = useMemo(() => drawn.map((location) => toMapPoint(location, doneLocations)), [drawn, doneLocations]);
+  const mapPoints = useMemo(
+    () => partSharedSpots(drawn.map((location) => toMapPoint(location, doneLocations))),
+    [drawn, doneLocations],
+  );
   if (tilesFailed) {
     return schemeFile ? (
       <MapScheme fileName={schemeFile} caption={strings.mapAttribution(attribution)} height={schemeHeight} />

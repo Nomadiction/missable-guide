@@ -7,13 +7,19 @@ import type { Mission } from '../libs/bundle/bundleTypes';
 import type { ReadyBundle } from '../libs/bundle/BundleView';
 import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
-import { RecordActions } from '../libs/kit/RecordActions';
 import { FieldList } from '../libs/kit/FieldList';
+import { LinkRow } from '../libs/kit/LinkRow';
+import { RecordActions } from '../libs/kit/RecordActions';
+import { RowList } from '../libs/kit/RowList';
+import { toRockstarFrame } from '../libs/art/toRockstarFrame';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { buildPath } from '../libs/routing/buildPath';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
+import { keepShown } from '../libs/spoilers/keepShown';
+import { CHAPTER_ART } from '../modules/chapters/constants/chapterArt';
 import { GatedRecord } from '../modules/facts/components/GatedRecord';
 import { RecordFacts } from '../modules/facts/components/RecordFacts';
+import { sortByCloseness } from '../modules/missions/helpers/sortByCloseness';
 import { describeMission, type MissionLinePart } from '../modules/missions/helpers/describeMission';
 import { nameMission } from '../modules/missions/helpers/nameMission';
 import { MissionDoneField } from '../modules/progress/components/MissionDoneField';
@@ -35,6 +41,7 @@ function MissionContent({ bundle }: { bundle: ReadyBundle }) {
   if (!mission) {
     return <NotFoundScreen />;
   }
+  const chapter = bundle.data.chapters.find((candidate) => candidate.id === mission.chapter);
   // The key closes the spoiler again when a link leads from one ending mission to another.
   return (
     <GatedRecord
@@ -43,6 +50,8 @@ function MissionContent({ bundle }: { bundle: ReadyBundle }) {
       settings={settings}
       title={mission.title}
       neutralTitle={nameMission(mission, settings, strings)}
+      picture={toRockstarFrame(CHAPTER_ART[mission.chapter], strings.rockstarFrameCredit)}
+      eyebrow={chapter && strings.chapter(chapter.number)}
     >
       <MissionDetails bundle={bundle} mission={mission} missionsById={missionsById} />
     </GatedRecord>
@@ -58,6 +67,7 @@ interface MissionDetailsProps {
 function MissionDetails({ bundle, mission, missionsById }: MissionDetailsProps) {
   const strings = useStrings();
   const settings = useChosenSettings();
+  const guide = keepShown(bundle.data.guides, settings).find(({ covers }) => covers.missions.includes(mission.id));
   const lines = describeMission(mission, missionsById, settings, strings);
   return (
     <>
@@ -65,13 +75,23 @@ function MissionDetails({ bundle, mission, missionsById }: MissionDetailsProps) 
         <MissionDoneField missionId={mission.id} />
         <BookmarkToggle kind="missions" id={mission.id} />
       </RecordActions>
+      {guide && (
+        <RowList label={strings.guidesTitle}>
+          <LinkRow
+            to={buildPath('guide', { guideId: guide.id })}
+            title={strings.guideOpen}
+            meta={strings.guideStepCount(guide.steps.length)}
+          />
+        </RowList>
+      )}
       <FieldList items={lines.map((line) => ({ term: line.term, value: <MissionLineValue parts={line.parts} /> }))} />
       <RecordFacts
-        factIds={mission.facts}
+        factIds={sortByCloseness(mission.facts, bundle.data.missions)}
         facts={bundle.data.facts}
         patches={bundle.data.patches}
         sourcesFile={bundle.manifest.sources}
         settings={settings}
+        guides={bundle.data.guides}
       />
     </>
   );

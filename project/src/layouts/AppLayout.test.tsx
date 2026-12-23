@@ -86,10 +86,9 @@ describe('keyboard focus', () => {
   const placeBox = (element: Element, top: number, bottom: number) =>
     vi.spyOn(element, 'getBoundingClientRect').mockReturnValue({ top, bottom } as DOMRect);
 
-  it('scrolls a control out from under the section tabs and the header when it takes focus', async () => {
+  it('scrolls a control out from under the section tabs and the top edge when it takes focus', async () => {
     renderAppAt('/reference');
     const link = await screen.findByRole('link', { name: /Деньги/ });
-    placeBox(screen.getByRole('banner'), 0, 50);
     placeBox(screen.getByRole('navigation', { name: 'Разделы' }), 700, 760);
     const scrollBy = vi.spyOn(window, 'scrollBy').mockImplementation(() => undefined);
 
@@ -98,7 +97,7 @@ describe('keyboard focus', () => {
     expect(scrollBy).toHaveBeenLastCalledWith(0, 40);
 
     link.blur();
-    placeBox(link, 20, 70);
+    placeBox(link, -30, 20);
     act(() => link.focus());
     expect(scrollBy).toHaveBeenLastCalledWith(0, -30);
   });

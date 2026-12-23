@@ -156,7 +156,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: keengamer-shirley
         note: "Ром: прибавка Focus и сдвиг профиля к Professional. Скутер: прибавок нет"
@@ -166,6 +166,8 @@ claims:
         note: "Прибавка Focus, у Scooter наград нет"
       - source: screenrant-ch1-missables
         note: "Ром даёт Focus, скутер ничего"
+      - source: powerpyx-steal-scooter
+        note: "За скутер награды нет"
     variants:
       - statement:
           ru: "Прибавка Focus за Get Shirley's Rum временная."
@@ -181,6 +183,8 @@ claims:
             note: "Выполнение обоих даёт Penumbra, которая не возвращается, если её разбить или бросить"
           - source: skycoach-ch1-missables
             note: "После скутера её машиной можно пользоваться"
+          - source: gamesgg-steal-scooter
+            note: "Penumbra у дома Ширли можно брать"
       - statement:
           ru: "Задания выводят на тайник примерно с $1 300."
           en: "Shirley's jobs lead to a hidden stash of about $1,300."
@@ -341,17 +345,23 @@ claims:
       ru: "Найденные наркотики продайте Донни до миссии Swamped: после неё он перестанет их скупать."
       en: "Sell the drugs you find to Donnie before the mission Swamped: after it he stops buying."
     status: verified
-    confidence: low
+    confidence: medium
     spoiler: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-23
     sources:
       - source: keengamer-ch1-guide
         note: "Продать Донни до Swamped, потом он как скупщик не работает"
       - source: beebom-ch1-missables
         note: "После Swamped Донни не скупает"
+      - source: powerpyx-chapter-1-fences
+        note: "Донни недоступен после Swamped"
+      - source: libertycity-donnies-trailer
+        note: "Работает до миссии Swamped"
+      - source: gtawiki-fences
+        note: "Недоступен после Swamped"
 
   - id: donnie-revolver-missable
     statement:
@@ -533,12 +543,16 @@ claims:
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-23
     sources:
       - source: beebom-ch1-missables
         note: "Пара у перил на средней палубе, у входа вниз"
       - source: screenrant-ch1-missables
         note: "Lucia's Sunglasses, пара у лестницы на средней палубе"
+      - source: gtaboss-day-release
+        note: "Средняя палуба, пара у перил, единственный шанс"
+      - source: theclick-ch1-outfits
+        note: "То же, пара сама предлагает очки"
 
   - id: ch1-don-gone-aviators
     statement:
@@ -559,20 +573,22 @@ claims:
 
   - id: ch1-home-sweet-home-andy-jacket
     statement:
-      ru: "В миссии Home Sweet Home Люсия получит куртку Энди, если позвонит ему и незаметно дойдёт до его машины. Если её заметят, куртки не будет."
-      en: "In Home Sweet Home Lucia gets Andy's jacket if she calls him and reaches his car unseen. If she's spotted, there is no jacket."
+      ru: "В миссии Home Sweet Home Люсия получит куртку Энди, если позвонит ей и незаметно дойдёт до её машины. Если Люсию заметят, куртки не будет."
+      en: "In Home Sweet Home Lucia gets Andy's jacket if she calls Andy and reaches Andy's car unseen. If Lucia is spotted, there is no jacket."
     status: verified
     confidence: medium
     spoiler: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-23
     sources:
       - source: beebom-ch1-missables
         note: "Позвонить Энди, дойти незамеченной"
       - source: screenrant-ch1-missables
         note: "Andy's Jacket, дойти до машины незамеченной"
+      - source: beebom-home-sweet-home
+        note: "Куртка, если не заметят до машины Энди"
 
   - id: ch1-clock-out
     statement:
@@ -607,3 +623,992 @@ claims:
         note: "Коробка из трёх сигар у Мэнди после Pipework"
       - source: theclick-macizo-cigars
         note: "Мэнди выбрасывает коробку у дома, три сигары, только в Pipework"
+
+  - id: ch1-lost-drugs-start
+    statement:
+      ru: "Find the Lost Drugs открывается после Down to Earth. На карте появятся четыре круга поиска, их удобно проходить с юга на север."
+      en: "Find the Lost Drugs opens after Down to Earth. Four search circles appear on the map, and going from south to north is convenient."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-lost-drugs
+        note: "После Down to Earth, четыре зоны по порядку с юга на север"
+      - source: gamingpromax-lost-drugs
+        note: "Четыре зоны на карте, советует идти с юга на север"
+      - source: theclick-lost-drugs
+        note: "Четыре зоны, искать с юга на север"
+
+  - id: ch1-lost-drugs-signal
+    statement:
+      ru: "Пакеты из Find the Lost Drugs пищат и мигают жёлтым, а Focus помогает их заметить."
+      en: "Packages in Find the Lost Drugs beep and flash yellow, and Focus helps you spot them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-lost-drugs
+        note: "Пакеты пищат и мигают жёлтым"
+      - source: gamingpromax-lost-drugs
+        note: "Писк, жёлтый огонёк, Focus на L3 + R3"
+      - source: allthings-lost-drugs
+        note: "L3 + R3 показывает, откуда идёт звук"
+
+  - id: ch1-lost-drugs-recreation-area
+    statement:
+      ru: "В Recreation Area, самом южном круге Find the Lost Drugs, два пакета. Один застрял на дереве на пляже: рядом трое врагов, а пакет сбивают выстрелом. Второй лежит у конца причала на южной стороне."
+      en: "Recreation Area, the southernmost circle of Find the Lost Drugs, has two packages. One is stuck in a tree on the beach: three enemies stand nearby, and you shoot the package down. The other is at the end of the dock on the south side."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-lost-drugs
+        note: "Дерево на пляже, трое врагов, сбить выстрелом; второй у конца причала"
+      - source: gamingpromax-lost-drugs
+        note: "То же, второй в воде у южного конца причала"
+      - source: theclick-lost-drugs
+        note: "То же"
+      - source: allthings-lost-drugs
+        note: "Дерево рядом с вооружёнными людьми, второй на южном причале"
+
+  - id: ch1-lost-drugs-burned-houses
+    statement:
+      ru: "В круге Burned Houses три пакета: на южном берегу у второго сгоревшего дома, если идти с востока, в единственном сгоревшем доме на северном берегу и в синем детском бассейне на юго-западном краю."
+      en: "The Burned Houses circle has three packages: on the south shore by the second burned house as you come from the east, inside the only burned house on the north shore, and in a blue paddling pool at the southwest edge."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-lost-drugs
+        note: "Три пакета, те же места"
+      - source: gamingpromax-lost-drugs
+        note: "Три пакета, те же места"
+      - source: theclick-lost-drugs
+        note: "Три пакета, те же места"
+
+  - id: ch1-lost-drugs-pelican-valley
+    statement:
+      ru: "В круге Pelican Valley два пакета лежат рядом, на берегу с аллигаторами."
+      en: "In the Pelican Valley circle two packages lie close together on a bank with alligators."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-lost-drugs
+        note: "Два пакета рядом, аллигаторов отогнать выстрелами"
+      - source: gamingpromax-lost-drugs
+        note: "Два пакета на одном берегу с аллигаторами"
+      - source: theclick-lost-drugs
+        note: "Два пакета рядом, аллигаторы"
+      - source: allthings-lost-drugs
+        note: "Оба пакета возле аллигаторов"
+
+  - id: ch1-lost-drugs-thorpe
+    statement:
+      ru: "В Thorpe Adventures, самом северном круге Find the Lost Drugs, пакет снаружи уже пустой. Внутри двое врагов, а кокаин у них."
+      en: "At Thorpe Adventures, the northernmost circle of Find the Lost Drugs, the package outside is already empty. Two enemies are inside, and they have the cocaine."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-lost-drugs
+        note: "Пустой пакет снаружи, двое внутри, Half Brick of Cocaine"
+      - source: gamingpromax-lost-drugs
+        note: "То же, кокаин на прилавке"
+      - source: theclick-lost-drugs
+        note: "То же"
+      - source: allthings-lost-drugs
+        note: "То же"
+
+  - id: ch1-lost-drugs-clear-skies
+    statement:
+      ru: "Находки из Find the Lost Drugs надёжнее сдать Донни ещё до миссии Clear Skies."
+      en: "It's safer to sell the haul from Find the Lost Drugs to Donnie before the mission Clear Skies."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: screenrant-ch1-missables
+        note: "Советует закончить до Clear Skies ради цены Донни"
+      - source: gamingpromax-lost-drugs
+        note: "Советует срок до Clear Skies"
+      - source: theclick-lost-drugs
+        note: "Продать Донни до Clear Skies"
+
+  - id: ch1-donnie-trailer-landmark
+    statement:
+      ru: "Трейлер Донни стоит в Key Lento рядом с вышкой Badger R&D Tower. На карте у него свой значок скупщика."
+      en: "Donnie's trailer is in Key Lento, next to Badger R&D Tower. It has its own fence icon on the map."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: gtawiki-donnies-trailer
+        note: "Sunset Drive, рядом с Badger R&D Tower"
+      - source: libertycity-donnies-trailer
+        note: "Badger R&D Tower среди соседних точек"
+      - source: powerpyx-chapter-1-fences
+        note: "Key Lento, зелёный значок скупщика на карте"
+
+  - id: ch1-donnie-trailer-part
+    statement:
+      ru: "Трейлер Донни стоит на юге Key Lento."
+      en: "Donnie's trailer is in the south of Key Lento."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-chapter-1-fences
+        note: "Юг Key Lento"
+      - source: libertycity-donnies-trailer
+        note: "Южная часть Key Lento"
+    variants:
+      - statement:
+          ru: "Трейлер Донни стоит в середине острова Key Lento."
+          en: "Donnie's trailer is in the middle of Key Lento."
+        sources:
+          - source: gtawiki-fences
+            note: "Центр Key Lento"
+          - source: gamingdeputy-donnies-trailer
+            note: "Почти середина острова, чуть южнее подписи Gambit Bay"
+      - statement:
+          ru: "Трейлер Донни стоит на севере Key Lento, напротив магазина Nifty Threads Island Wear."
+          en: "Donnie's trailer is in the north of Key Lento, across from Nifty Threads Island Wear."
+        sources:
+          - source: beebom-fences
+            note: "Север Key Lento, напротив Nifty Threads Island Wear"
+
+  - id: ch1-donnie-sell-box
+    statement:
+      ru: "Добычу Донни сдают снаружи: положите сумку в ящик у трейлера, кнопка треугольник."
+      en: "You hand goods to Donnie outside: put the bag in the box by the trailer with Triangle."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-chapter-1-fences
+        note: "Положить товар в контейнер у значка скупщика"
+      - source: gtawiki-fences
+        note: "Ящик за трейлером"
+      - source: gamingdeputy-donnies-trailer
+        note: "Деревянный ящик сзади, треугольник"
+      - source: nerdschalk-donnies-trailer
+        note: "Большой ящик снаружи, треугольник"
+
+  - id: ch1-fence-payment-delay
+    statement:
+      ru: "Донни и Брайан платят не сразу: деньги приходят позже, в почтовый ящик у дома Джейсона или переводом на счёт BuckMe."
+      en: "Donnie and Brian don't pay at once: the money comes later, to the mailbox at Jason's house or as a transfer to BuckMe."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-chapter-1-fences
+        note: "Сначала почтовый ящик, после открытия счёта перевод"
+      - source: gtawiki-fences
+        note: "Деньги приходят позже, у Донни наличными"
+      - source: gamingdeputy-donnies-trailer
+        note: "После сдачи баланс не изменился, деньги пришли в почтовый ящик"
+
+  - id: ch1-rum-focus-boost
+    statement:
+      ru: "За Get Shirley's Rum Джейсон получает прибавку Focus, а его Criminal Profile сдвигается к Professional."
+      en: "Get Shirley's Rum gives Jason a Focus boost and moves his Criminal Profile toward Professional."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-shirleys-rum
+        note: "Focus Increase и Professional Criminal Rating Increase"
+      - source: keengamer-shirley
+        note: "Те же две награды"
+      - source: pushsquare-shirley-rum
+        note: "Прибавка Focus"
+
+  - id: ch1-rum-start
+    statement:
+      ru: "Ширли живёт по соседству с Джейсоном в Key Lento. После миссии Unwanted Attention, примерно когда открывается Pipework, она окликнет его у дома."
+      en: "Shirley lives next door to Jason in Key Lento. After the mission Unwanted Attention, about when Pipework opens, she calls out to him near his house."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-shirleys-rum
+        note: "Соседка, окликает рядом, когда открыта Pipework"
+      - source: keengamer-shirley
+        note: "После Unwanted Attention кричит, когда вы едете по улице Джейсона"
+      - source: pushsquare-shirley-rum
+        note: "После Unwanted Attention, у дома Джейсона"
+
+  - id: ch1-rum-shop
+    statement:
+      ru: "Ром для Ширли ждёт в магазине Three Sheets Liquor, к югу от дома Джейсона. Когда вы согласитесь помочь, магазин появится на карте."
+      en: "Shirley's rum is at Three Sheets Liquor, south of Jason's house. The store appears on the map once you agree to help."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-shirleys-rum
+        note: "Three Sheets Liquor на юге, отмечен на карте"
+      - source: keengamer-shirley
+        note: "К югу от дома Джейсона, появляется на карте"
+      - source: pushsquare-shirley-rum
+        note: "К югу, значок бутылки"
+
+  - id: ch1-rum-clerk
+    statement:
+      ru: "В Three Sheets Liquor удерживайте L2, глядя на продавца, и нажмите крестик, чтобы попросить ром для Ширли. Он поставит бутылку на прилавок, её надо отнести Ширли."
+      en: "At Three Sheets Liquor hold L2 on the clerk and press Cross to ask for Shirley's rum. He puts the bottle on the counter, and you take it back to Shirley."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-shirleys-rum
+        note: "L2 на продавца, крестик, вернуться к Ширли"
+      - source: keengamer-shirley
+        note: "L2 и крестик, отнести бутылку"
+      - source: pushsquare-shirley-rum
+        note: "Продавец ставит ром на прилавок"
+      - source: allthings-shirleys-rum
+        note: "Крестик у строки Shirley's Rum, бутылка на прилавке"
+
+  - id: ch1-scooter-call
+    statement:
+      ru: "Если Ширли не зовёт насчёт скутера, поспите в доме Джейсона день или два и пройдите мимо её дома."
+      en: "If Shirley doesn't call you about the scooter, sleep at Jason's house for a day or two and walk past her house."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-shirley
+        note: "Если звонка нет, советует промотать время сном"
+      - source: bloxodes-scooter
+        note: "Поспать день или два и пройти мимо дома Ширли"
+
+  - id: ch1-peggy-house
+    statement:
+      ru: "Дом Пегги стоит прямо за домом Ширли, через воду: можно переплыть или объехать по дороге."
+      en: "Peggy's house is right behind Shirley's, across the water: swim over or go around by road."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-steal-scooter
+        note: "Прямо за домом Ширли, через воду"
+      - source: keengamer-shirley
+        note: "За домом Ширли, вплавь или по дороге"
+      - source: gamesgg-steal-scooter
+        note: "Другой берег, вплавь или в объезд"
+
+  - id: ch1-scooter-take
+    statement:
+      ru: "Скутер Пегги стоит на подъездной дорожке у наружной лестницы. Пегги выйдет и начнёт кричать, но ответ ничего не меняет: можно сразу сесть и уехать."
+      en: "Peggy's scooter is in the driveway by the outside stairs. She comes out shouting, but your answer changes nothing: you can just get on and ride off."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-steal-scooter
+        note: "Дорожка у лестницы, соврать или не отвечать"
+      - source: keengamer-shirley
+        note: "То же"
+      - source: bloxodes-scooter
+        note: "У нижней ступени наружной лестницы, оба ответа ведут к одному"
+
+  - id: ch1-scooter-park
+    statement:
+      ru: "Скутер везут к Ширли по дороге. Она откроет дверь веранды, и его надо завезти прямо в дом."
+      en: "You ride the scooter to Shirley's by road. She opens the porch door, and you have to drive it right into the house."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-steal-scooter
+        note: "Ширли открывает веранду, скутер ставят в доме"
+      - source: keengamer-shirley
+        note: "Через дверь веранды внутрь"
+      - source: bloxodes-scooter
+        note: "Поставить внутри дома Ширли"
+
+  - id: ch1-clock-out-call
+    statement:
+      ru: "Люсия звонит насчёт Clock Out днём, на следующий игровой день после Day Release. Если отказать, миссия пропадёт."
+      en: "Lucia calls about Clock Out in the daytime, the in-game day after Day Release. If you decline, you lose the mission."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-clock-out
+        note: "На следующий день после Day Release, отказ пропускает миссию"
+      - source: gameriv-clock-out
+        note: "То же"
+      - source: gamesgg-clock-out
+        note: "То же"
+
+  - id: ch1-clock-out-place
+    statement:
+      ru: "Забирать Люсию надо у Key Lento Community Center. Пешком она не пойдёт, но подойдёт любая машина, даже угнанная."
+      en: "You pick Lucia up at the Key Lento Community Center. She won't walk, but any car will do, even a stolen one."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-clock-out
+        note: "Community Center, нужна машина, годится угнанная"
+      - source: gameriv-clock-out
+        note: "Ждёт у центра, без машины жалуется"
+      - source: gamesgg-clock-out
+        note: "Community Center, любая машина"
+
+  - id: ch1-clock-out-end
+    statement:
+      ru: "Отвезите Люсию к дому Джейсона: там Clock Out закончится."
+      en: "Drive Lucia to Jason's house: Clock Out ends there."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-clock-out
+        note: "У дома она выходит сама, миссия закончена"
+      - source: gameriv-clock-out
+        note: "Миссия заканчивается у дома Джейсона"
+      - source: gamesgg-clock-out
+        note: "Выходит сама у дома"
+
+  - id: ch1-clock-out-fail
+    statement:
+      ru: "Если не забрать Люсию до 16:00, Clock Out провалится, но сюжет пойдёт дальше. Игровое время видно у миникарты и в телефоне."
+      en: "If you don't pick Lucia up before 4 PM, Clock Out fails, but the story goes on. The in-game time shows by the minimap and on the phone."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-clock-out
+        note: "После 16:00 провал, время у миникарты и в телефоне, миссия необязательная"
+      - source: gameriv-clock-out
+        note: "После 16:00 провал, сюжет можно продолжать"
+
+  - id: ch1-clock-out-relationship
+    statement:
+      ru: "Звонок насчёт Clock Out приходит не всегда: возможно, нужен уровень отношений Crazy in Love, третий из четырёх."
+      en: "The Clock Out call doesn't always come: it may need the relationship at Crazy in Love, the third of four levels."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-clock-out
+        note: "Предполагает, что нужен Crazy in Love, 3 из 4"
+      - source: gameriv-clock-out
+        note: "То же предположение"
+
+  - id: ch1-cigars-street
+    statement:
+      ru: "Коробка сигар Macizo появится, когда Джейсон починит Мэнди раковину и откажется от подарка: она выбросит коробку на улицу перед домом."
+      en: "The box of Macizo cigars appears once Jason has fixed Mandy's sink and turned her gift down: she throws the box into the street in front of the house."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-pipework
+        note: "После раковины бросает коробку на улицу"
+      - source: beebom-pipework
+        note: "Коробка на улице у дома после разговора"
+      - source: theclick-macizo-cigars
+        note: "У дороги перед домом, только после ремонта"
+
+  - id: ch1-cigars-optional
+    statement:
+      ru: "Сигары Macizo подбирать не обязательно: Pipework засчитается и без них."
+      en: "Picking up the Macizo cigars is optional: Pipework counts as done without them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: theclick-macizo-cigars
+        note: "Миссия завершается в любом случае"
+      - source: beebom-pipework
+        note: "Сигары указаны как необязательная находка"
+
+  - id: ch1-don-gone-pack
+    statement:
+      ru: "В Don Gone соберите в трейлере Донни сумку, фото, расписание рейсов, одежду, документы и карту. L3 и R3 вместе подсветят вещи."
+      en: "In Don Gone, collect the bag, photo, flight schedule, clothes, ID and map in Donnie's trailer. L3 and R3 together highlight the items."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-don-gone
+        note: "Список вещей, подсветка L3 + R3"
+      - source: vgc-don-gone
+        note: "Те же вещи"
+      - source: gtaboss-don-gone
+        note: "Те же вещи, подсветка через Focus"
+
+  - id: ch1-don-gone-fight
+    statement:
+      ru: "Когда вы выйдете из трейлера в Don Gone, на Джейсона нападут трое, с которыми он дрался в баре. Их можно побить или сразу бежать к машине."
+      en: "When you leave the trailer in Don Gone, the three men Jason fought in the bar attack him. Beat them or run straight for the car."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-don-gone
+        note: "Трое из бара, драться или бежать к машине"
+      - source: vgc-don-gone
+        note: "Драка с тремя из бара"
+      - source: beebom-ch1-missables
+        note: "Трое у трейлера"
+
+  - id: ch1-donnie-car
+    statement:
+      ru: "Машина Донни в Don Gone это красная Dinka Blista у трейлера."
+      en: "Donnie's car in Don Gone is the red Dinka Blista by the trailer."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Красная Dinka Blista у трейлера, револьвер в багажнике"
+      - source: gtaboss-don-gone
+        note: "Ржаво-красная Dinka Blista у трейлера"
+      - source: gtawiki-don-gone
+        note: "Blista, револьвер сзади под дверью багажника"
+
+  - id: ch1-homecoming-three-of-four
+    statement:
+      ru: "Если до приезда Люсии выполнить все пять поручений (продукты, цветы, ожерелье, стрижка, её одежда), отношения начнутся с 3 из 4."
+      en: "If you finish all five errands before Lucia comes home (groceries, flowers, necklace, haircut, her clothes), the relationship starts at 3 of 4."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-coming-home
+        note: "Все пять дают 3 из 4"
+      - source: beebom-coming-home
+        note: "Три сердца из четырёх за все пять"
+
+  - id: ch1-homecoming-unlock
+    statement:
+      ru: "Поручения к приезду Люсии открываются после Feng Shui, а ремонт дома Джейсона после Gone Fishing."
+      en: "The errands for Lucia's homecoming open after Feng Shui, and the repairs to Jason's house open after Gone Fishing."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-jasons-house
+        note: "Ремонт после Gone Fishing"
+      - source: screenrant-ch1-missables
+        note: "Поручения после Feng Shui, ремонт с началом свободной игры"
+      - source: powerpyx-groceries
+        note: "После Feng Shui"
+      - source: gamesgg-lucias-release
+        note: "После Feng Shui"
+
+  - id: ch1-homecoming-groceries
+    statement:
+      ru: "Для поручения с продуктами возьмите в отмеченном магазине Key Lento любые три товара с розовой отметкой. Деньги спишутся сразу, касса не нужна. Потом отвезите пакеты к дому Джейсона и занесите внутрь."
+      en: "For the grocery errand, take any three items with a pink marker at the marked store in Key Lento. You pay as you pick them up, no register needed. Then drive the bags to Jason's house and carry them in."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-groceries
+        note: "Три любых товара с розовой отметкой, оплата сразу, занести в дом"
+      - source: gamesgg-lucias-release
+        note: "То же"
+
+  - id: ch1-homecoming-flowers
+    statement:
+      ru: "Цветы для Люсии продают в ларьке на юге Key Lento: большой букет $10, розы $25. Хватит одной покупки, к дому их доставят сами."
+      en: "Lucia's flowers are sold at a stall in the south of Key Lento: a large bouquet costs $10, roses $25. One purchase is enough, and they get delivered to the house."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-flowers
+        note: "Ларёк на юге, $10 и $25, доставка"
+      - source: gamesgg-lucias-release
+        note: "Ларёк на юге, те же цены"
+      - source: allthings-lucias-release
+        note: "Те же цены, доставка"
+
+  - id: ch1-homecoming-south-shops
+    statement:
+      ru: "Ювелирный магазин The Siren's Chest стоит на юге Key Lento, соседняя дверь это парикмахерская Barnacle Beauties. Для поручения подойдёт любая платная стрижка."
+      en: "The jewelry store The Siren's Chest is in the south of Key Lento, and the hair salon Barnacle Beauties is next door. Any paid haircut counts for the errand."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-necklace
+        note: "Юг Key Lento, рядом с парикмахерской"
+      - source: powerpyx-get-the-chop
+        note: "Barnacle Beauties рядом с ювелирным, любая стрижка"
+      - source: gamesgg-lucias-release
+        note: "Два магазина рядом на юге, любая причёска"
+
+  - id: ch1-homecoming-clothes
+    statement:
+      ru: "Одежду Люсии отдаёт Энди в баре Manatee's Rest на севере Key Lento: бармен покажет, где она. Сумку положите в багажник машины Джейсона и на ней же езжайте за Люсией."
+      en: "Andy has Lucia's clothes at the Manatee's Rest bar in the north of Key Lento, and the bartender points her out. Put the bag in the trunk of Jason's car and take that same car to pick Lucia up."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-lucias-clothes
+        note: "Manatee's Rest на севере, спросить бармена, сумку в свой багажник"
+      - source: vgc-coming-home
+        note: "Советует ехать на машине Джейсона и сложить одежду в багажник"
+      - source: theclick-lucias-clothes
+        note: "То же, в чужой машине сумка может пропасть"
+
+  - id: ch1-homecoming-repairs
+    statement:
+      ru: "В доме Джейсона четыре места для ремонта: ступени у стопки досок перед входом, крыша, куда ведёт лестница у входной двери, перила задней террасы у тренажёров и стена в спальне."
+      en: "Jason's house has four things to repair: the steps by the pile of wood at the entrance, the roof up the ladder by the front door, the back deck railing next to the workout gear, and the bedroom wall."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-jasons-house
+        note: "Все четыре места"
+      - source: svg-jason-house
+        note: "Все четыре места"
+      - source: powerpyx-coming-home
+        note: "Стена, ступени, крыша по лестнице, перила у тренажёров"
+
+  - id: ch1-homecoming-wait-call
+    statement:
+      ru: "Когда поручения закончены, ложитесь спать в доме Джейсона до утра: Люсия позвонит, и её можно будет забирать. Если звонка нет, поспите ещё раз."
+      en: "Once the errands are done, sleep at Jason's house until morning: Lucia calls, and you can pick her up. If she doesn't, sleep again."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-coming-home
+        note: "Спать до утра, без звонка повторить"
+      - source: beebom-coming-home
+        note: "Метка у тюрьмы появляется раньше, но надо ждать звонка"
+      - source: gamesgg-lucias-release
+        note: "Спать в доме, пока не позвонит"
+
+  - id: ch1-homecoming-skipped
+    statement:
+      ru: "Поручения к приезду Люсии можно пропустить, сюжет это не остановит. Но без них и без ремонта отношения начнутся с более низкого уровня."
+      en: "You can skip the errands for Lucia's homecoming without blocking the story. But without them and the repairs the relationship starts at a lower level."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-coming-home
+        note: "Поручения можно пропустить, но они влияют на отношения"
+      - source: vgc-jasons-house
+        note: "Без ремонта отношения на старте заметно ниже"
+      - source: theclick-lucias-clothes
+        note: "Пропуск сюжет не блокирует"
+
+  - id: ch1-meditation-kitchen
+    statement:
+      ru: "Утром после Down to Earth поговорите с Люсией на кухне дома Джейсона, пока она не скажет, что идёт медитировать, и выйдите за ней. Значка на карте у этой медитации нет."
+      en: "On the morning after Down to Earth, talk to Lucia in the kitchen of Jason's house until she says she's going to meditate, then follow her outside. This meditation has no map icon."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-meditation
+        note: "Кухня, выйти за ней, на карте не отмечена"
+      - source: powerpyx-meditation
+        note: "Кухня утром, выйти за ней"
+      - source: screenrant-ch1-missables
+        note: "Кухня, на карте не отмечена"
+      - source: gameriv-meditation
+        note: "Кухня, выйти за ней"
+
+  - id: ch1-meditation-counts
+    statement:
+      ru: "Медитация с Люсией в главе 1 прибавляет единицу к счётчику медитаций, где всего их 18."
+      en: "The Chapter 1 meditation with Lucia adds one to the meditation counter, which goes up to 18."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-meditation
+        note: "Счётчик Meditations растёт на единицу"
+      - source: powerpyx-meditation
+        note: "Плюс один к счётчику, хотя точкой не отмечена"
+      - source: gameriv-meditation
+        note: "Одно очко в разделе Meditations"
+      - source: theclick-meditation
+        note: "Добавляет одну запись к счётчику"
+
+  - id: ch1-meditation-trophy-doubt
+    statement:
+      ru: "Для трофея Positive Mental Attitude медитация главы 1 не нужна."
+      en: "You don't need the Chapter 1 meditation for the Positive Mental Attitude trophy."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-meditation
+        note: "В счёт трофея не идёт"
+      - source: theclick-meditation
+        note: "Трофей её не требует"
+    variants:
+      - statement:
+          ru: "Если пропустить медитацию главы 1, трофей Positive Mental Attitude в этом сохранении уже не получить."
+          en: "If you skip the Chapter 1 meditation, you can't get the Positive Mental Attitude trophy on that save."
+        sources:
+          - source: keengamer-ch1-guide
+            note: "Без неё трофей в этом сохранении недоступен"
+          - source: gmtreks-meditation
+            note: "Пропускаемая точка, нужна для трофея"
+          - source: gtaboom-jason-house
+            note: "Первая из 18, а трофей требует все точки"
+
+  - id: ch1-ring-the-bell-text
+    statement:
+      ru: "После Day Release Кэл напишет Джейсону и позовёт выпить в Rusty Anchor: так начинается Ring the Bell!"
+      en: "After Day Release Cal texts Jason and invites him for drinks at the Rusty Anchor: that's how Ring the Bell! starts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-ch1-missables
+        note: "Кэл пишет после Day Release, ехать в бар"
+      - source: screenrant-ch1-missables
+        note: "Ответить на сообщение Кэла и приехать в бар"
+      - source: gamingdeputy-ring-the-bell
+        note: "Сообщение сразу после Day Release"
+
+  - id: ch1-rusty-anchor-place
+    statement:
+      ru: "Бар Rusty Anchor стоит на севере Key Lento, у воды."
+      en: "The Rusty Anchor bar is in the north of Key Lento, by the water."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-skunk-ape
+        note: "Север Key Lento"
+      - source: beebom-coming-home
+        note: "Север Key Lento"
+      - source: gtawiki-rusty-anchor
+        note: "Северо-западный берег, свой причал"
+
+  - id: ch1-ring-the-bell-ride
+    statement:
+      ru: "В Ring the Bell! Кэл напьётся и попросит подвезти. Согласитесь и довезите его до дома: награду дают только за это."
+      en: "In Ring the Bell! Cal gets drunk and asks for a ride. Say yes and drive him home: that's the only way to earn the reward."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: screenrant-ch1-missables
+        note: "Мерч открывается, если отвезти Кэла домой"
+      - source: gamesgg-ring-the-bell
+        note: "Выбрать поездку домой, без неё награды нет"
+      - source: gamingdeputy-ring-the-bell
+        note: "То же, бросать Кэла нельзя"
+
+  - id: ch1-ring-the-bell-merch
+    statement:
+      ru: "За Ring the Bell! в баре Rusty Anchor откроются белая футболка и кепка. Забрать их надо до Tourist Trap."
+      en: "Ring the Bell! unlocks a white T-shirt and a cap at the Rusty Anchor bar. Collect them before Tourist Trap."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: screenrant-ch1-missables
+        note: "Футболка и кепка, срок до Tourist Trap"
+      - source: gamesgg-ring-the-bell
+        note: "Белая футболка и кепка в меню Merch, до Tourist Trap"
+      - source: gamingdeputy-cal-merch
+        note: "Приз Кэла среди мерча бара, забрать до Tourist Trap"
+
+  - id: ch1-ring-the-bell-merch-price
+    statement:
+      ru: "Белая футболка и кепка Rusty Anchor после Ring the Bell! бесплатные."
+      en: "The white Rusty Anchor T-shirt and cap are free after Ring the Bell!"
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: gtawiki-rusty-anchor
+        note: "Белая футболка и кепка бесплатно, $40 стоит другая"
+      - source: gamesgg-ring-the-bell
+        note: "Обе вещи бесплатно"
+    variants:
+      - statement:
+          ru: "После Ring the Bell! белую футболку и кепку Rusty Anchor надо купить."
+          en: "After Ring the Bell! you have to buy the white Rusty Anchor T-shirt and cap."
+        sources:
+          - source: beebom-ch1-walkthrough
+            note: "Награда: футболка и кепка, которые можно купить"
+          - source: theclick-ch1-outfits
+            note: "Становятся доступны для покупки"
+          - source: gamingdeputy-ring-the-bell
+            note: "После миссии их можно купить"
+
+  - id: ch1-yacht-route
+    statement:
+      ru: "В Day Release после выбора платья вы сами идёте по яхте к Маттиа. Он ждёт на самой нижней палубе, и после встречи с ним яхта заканчивается."
+      en: "In Day Release, after picking the dress, you walk through the yacht to Mattia yourself. He's on the lowest deck, and the yacht part ends once you find him."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-day-release
+        note: "После платья найти Маттиа на нижней палубе, дальше Vice City"
+      - source: vgc-day-release
+        note: "Маттиа на нижних палубах, потом гонка в Vice City"
+      - source: gtaboss-day-release
+        note: "Очки по пути вниз, Маттиа на нижней палубе"
+
+  - id: ch1-hsh-backyards
+    statement:
+      ru: "После взрыва в Home Sweet Home пригнитесь и уходите от дома дворами соседей: улицы осматривает полиция, над ними летает вертолёт."
+      en: "After the explosion in Home Sweet Home, crouch and leave through the neighbors' yards: police search the streets, and a helicopter flies above."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-home-sweet-home
+        note: "Пригнуться кругом и уйти от дома, избегая полиции"
+      - source: vgc-home-sweet-home
+        note: "Красться мимо трейлеров и домов, вертолёт над улицами"
+      - source: gtaboom-home-sweet-home
+        note: "Соседние дворы вместо улицы"
+
+  - id: ch1-hsh-call-andy
+    statement:
+      ru: "В Home Sweet Home звоните Энди, когда отойдёте от дома и рядом нет полиции: крестовина вверх, контакты, Энди. Потом идите к её машине по отметке."
+      en: "In Home Sweet Home, call Andy once you're away from the house with no police nearby: D-pad up, contacts, Andy. Then follow the marker to her car."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-home-sweet-home
+        note: "Звонить на безопасном расстоянии, крестовина вверх, она пришлёт место"
+      - source: allthings-home-sweet-home
+        note: "Телефон, контакты, Энди"
+      - source: gtaboom-home-sweet-home
+        note: "Позвонить из укрытия и идти по её отметке"
+
+  - id: ch1-hsh-roadblock
+    statement:
+      ru: "В машине Энди не выглядывайте: на дороге её остановит полицейский пост."
+      en: "Stay down in Andy's car: the police stop it at a roadblock."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-home-sweet-home
+        note: "На посту не выглядывать, иначе заметят"
+      - source: allthings-home-sweet-home
+        note: "Не трогать Peek на посту"
+      - source: gtaboom-home-sweet-home
+        note: "Не поднимать голову на посту"
+
+  - id: ch1-hsh-own-way
+    statement:
+      ru: "Из Home Sweet Home можно уйти и без Энди, на чужой машине, лодке или гидроцикле. Миссия засчитается, но куртки не будет."
+      en: "You can also leave in Home Sweet Home without Andy, in a stolen car, a boat or on a jet ski. The mission counts as done, but you don't get the jacket."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-home-sweet-home
+        note: "Вода или чужая машина ведут к той же больнице, куртку даёт Энди"
+      - source: gamingpromax-home-sweet-home
+        note: "Куртка только на пути с Энди"
+      - source: gamingdeputy-home-sweet-home
+        note: "Без Энди куртки нет"
+
+  - id: ch1-hsh-photo
+    statement:
+      ru: "В Home Sweet Home фото Томаса стоит слева от входной двери. Берут его по пути из горящего дома."
+      en: "In Home Sweet Home, the photo of Tomás is to the left of the front door. You take it on the way out of the burning house."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-home-sweet-home
+        note: "Слева от входной двери, взять до выхода"
+      - source: vgc-home-sweet-home
+        note: "Фото у двери на выходе"
+      - source: gtaboom-home-sweet-home
+        note: "Полочка слева от выхода"
+
+  - id: ch1-trailer-cash-place
+    statement:
+      ru: "Деньги в Gone Fishing лежат в бело-красном трейлере в лагере Kingfishers, на пути к самолёту. Внутри ждёт враг."
+      en: "The cash in Gone Fishing is in a white and red trailer in the Kingfishers camp, on the way to the plane. An enemy waits inside."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-gone-fishing
+        note: "Бело-красный трейлер по пути к самолёту, внутри враг"
+      - source: vgc-gone-fishing
+        note: "Враг в трейлере, деньги на столе"
+      - source: screenrant-ch1-missables
+        note: "Бело-красный трейлер в лагере"

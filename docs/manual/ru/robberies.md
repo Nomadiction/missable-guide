@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
 ## Советы
 
@@ -43,6 +43,9 @@
 - Чтобы получить трофей Bad Luck, I Guess, после Credit Check ограбьте Payday Loans в Little Cuba за Люсию без Джейсона и уйдите от полиции пешком. Источники: [VGC, GTA 6 Bad Luck, I Guess trophy guide](https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/), [Insider Gaming, Bad Luck, I Guess Trophy Walkthrough](https://insider-gaming.com/bad-luck-i-guess-gta-6-trophy/), [Game Rant, How to Rob Little Cuba Loans Store](https://gamerant.com/gta-6-bad-luck-i-guess-trophy-achievement-little-cuba-payday-loans/). Уверенность: средняя.
 - Инкассаторские фургоны ездят между банками с хранилищами в Downtown и Ocean Beach. Такой фургон можно ограбить прямо на улице: взорвите задние двери. Источники: [Insider Gaming, Where To Find Armored Trucks](https://insider-gaming.com/where-to-find-armored-trucks-gta-6-classic-blitz/), [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/). Уверенность: средняя.
 - Особая добыча с точек банд (машины, именное оружие, часы, карточки) второй раз не появляется, если вы её уже забрали. То, что не взяли, может ждать вас в следующий раз. Источники: [Insider Gaming, Can You Repeat Robberies](https://insider-gaming.com/can-you-repeat-robberies-in-gta-6-make-more-money-fast/), [games.gg, Can You Repeat Robberies](https://games.gg/grand-theft-auto-vi/guides/can-you-repeat-robberies-in-gta-6/), [GamesRadar+, All GTA 6 illegal operations](https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/). Уверенность: средняя.
+- В Payday Loans в Little Cuba можно войти сзади, через гараж: внутри вас ждёт охрана. Источники: [VGC, GTA 6 Bad Luck, I Guess trophy guide](https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/), [Game Rant, How to Rob Little Cuba Loans Store](https://gamerant.com/gta-6-bad-luck-i-guess-trophy-achievement-little-cuba-payday-loans/). Уверенность: средняя.
+- Чтобы напарник продал добычу, положите сумку в багажник своей машины, зажмите вправо на крестовине и выберите команду продажи. Источники: [PowerPyx, GTA 6 All Fence Locations](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/), [KeenGamer, How to Fence Stolen Goods in GTA 6: All Fence Locations and Marked Bills](https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/). Уверенность: средняя.
+- После заданий Ясмани в главе 3 добычу можно оставить в своём гараже, и её заберёт скупщик. Источники: [KeenGamer, How to Fence Stolen Goods in GTA 6: All Fence Locations and Marked Bills](https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/), [PowerPyx, GTA 6 All Fence Locations](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/). Уверенность: средняя.
 
 ## Спорное
 

@@ -33,20 +33,35 @@
 .tile-map-overlay {
   position: absolute;
   inset-inline: var(--space-item);
-  bottom: var(--space-item);
+  bottom: calc(var(--map-cover-bottom, 0px) + var(--space-item));
   z-index: var(--layer-map-overlay);
   /* The cards of several points scroll here, so the map above them stays in sight. */
-  max-height: 70%;
+  max-height: 60%;
   overflow-y: auto;
   overscroll-behavior: contain;
-  box-shadow: var(--shadow-marker);
   border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-float);
+}
+
+/* The picked cards and what is near them share the one panel, so lines part them instead of gaps. */
+.tile-map-overlay .kit-card-list {
+  gap: 0;
+}
+
+.tile-map-overlay :is(.kit-card-list > li + li, .kit-card-list + .kit-card) {
+  margin: 0;
+  border-top: 1px solid var(--color-separator);
+  border-radius: 0;
+}
+
+.tile-map-overlay .kit-card-list + .kit-card {
+  padding-block: 0;
 }
 
 .tile-map-overlay-title {
-  margin: 0 0 var(--space-tight);
-  padding: var(--space-tight) var(--space-item);
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
+  margin: 0;
+  padding: var(--space-item) var(--space-screen) 0;
+  font-size: var(--font-size-small);
   font-weight: 600;
 }

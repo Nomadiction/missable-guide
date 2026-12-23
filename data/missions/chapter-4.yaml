@@ -317,6 +317,7 @@
   claims:
   - sf-shayna
   - sf-shayna-chapter
+  - ch4-free-call
   chapter: chapter-4
   type: stranger
   giver: Shayna
@@ -332,6 +333,7 @@
   claims:
   - sf-eddie-acosta
   - sf-trophy-excluded
+  - ch4-eddie-walk-away
   chapter: chapter-4
   type: optional
   giver: Eddie Acosta

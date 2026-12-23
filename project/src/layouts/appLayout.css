@@ -1,82 +1,69 @@
-/* Keyboard focus scrolls clear of the sticky header and tabs instead of stopping under them (WCAG 2.4.11). */
+/* Keyboard focus scrolls clear of the floating tabs instead of stopping under them (WCAG 2.4.11). */
 html {
-  /* A button, its padding, the border and the insets on top. */
-  --layout-header-height: calc(
-    var(--target-control) + 2 * var(--space-item) + 1px + var(--tg-viewport-safe-area-inset-top, 0px) +
-      var(--tg-viewport-content-safe-area-inset-top, 0px)
+  /* What the device and Telegram's own controls take from the top and the bottom. Both are 0 in a plain browser. */
+  --layout-inset-top: calc(
+    var(--tg-viewport-safe-area-inset-top, 0px) + var(--tg-viewport-content-safe-area-inset-top, 0px)
   );
-  /* Each bar plus room for the focus ring and its offset (kit.css). */
-  scroll-padding-top: calc(var(--layout-header-height) + var(--space-tight));
-  scroll-padding-bottom: calc(
-    var(--target-row) + 1px + var(--space-tight) +
-      var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
+  --layout-inset-bottom: calc(
+    var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
       var(--tg-viewport-content-safe-area-inset-bottom, 0px)
   );
+  /* The tabs, the gap under them, and room for the focus ring and its offset (kit.css). */
+  --layout-tabs-room: calc(var(--tabs-height) + var(--space-item) + var(--space-snug) + var(--layout-inset-bottom));
+  scroll-padding-top: calc(var(--layout-inset-top) + var(--space-snug));
+  scroll-padding-bottom: var(--layout-tabs-room);
 }
 
-/* A column as tall as the screen, so the tabs of a short screen still sit on the bottom edge. */
+/* A column as tall as the screen, so the tabs of a short screen still float at the bottom edge. */
 .app-layout {
+  position: relative;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
   min-height: 100dvh;
-  /* Device inset (home indicator) plus Telegram's own controls. Both are 0 in a plain browser and a tall bot frame. */
-  padding-bottom: calc(
-    var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
-      var(--tg-viewport-content-safe-area-inset-bottom, 0px)
-  );
+  padding-bottom: var(--layout-inset-bottom);
+  /* A screen slides in from beyond the edge. Hidden would make a scroller of its own and stop the tabs from floating. */
+  overflow-x: clip;
 }
 
+/* Two round buttons over the corner of the screen: a frame runs under them, a plain title leaves them room. */
 .app-layout-header {
-  position: sticky;
-  top: 0;
+  position: absolute;
+  top: calc(var(--layout-inset-top) + var(--space-item));
+  /* Lines up with the reading column on a wide screen. */
+  right: max(var(--space-item), calc((100% - var(--layout-max-width)) / 2 + var(--space-item)));
   z-index: var(--layer-header);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-item);
-  padding: var(--space-item) var(--space-screen);
-  /* In full screen Telegram draws its buttons over the top edge of the page. */
-  padding-top: calc(
-    var(--space-item) + var(--tg-viewport-safe-area-inset-top, 0px) +
-      var(--tg-viewport-content-safe-area-inset-top, 0px)
-  );
-  border-bottom: 1px solid var(--color-separator);
-  /* The page colour, which Telegram's own header above is set to as well, so the two read as one bar. */
-  background: var(--color-page);
 }
 
 .app-layout-header nav {
   display: flex;
-  margin-inline-end: calc(-1 * var(--space-item));
+  gap: var(--space-snug);
 }
 
-/* Icon links with hidden names: the square is the target, the icon is drawn in the link colour. */
-.app-layout-header nav a {
+.app-layout-header a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: var(--target-control);
   height: var(--target-control);
-  border-radius: var(--radius-control);
+  border-radius: 50%;
+  background: var(--color-fill);
   color: var(--color-link);
+  transition: transform var(--motion-press) var(--motion-ease);
 }
 
-.app-layout-header nav a:active {
-  background: var(--color-pressed);
+.app-layout-header a:active {
+  transform: scale(0.9);
 }
 
-/* On the narrowest phone a long title is cut with an ellipsis instead of breaking or pushing the links off screen. */
-.app-layout-home {
-  display: block;
-  min-width: 0;
-  overflow: hidden;
-  line-height: var(--target-control);
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  color: var(--color-text);
-  font-weight: 700;
-  text-decoration: none;
+.app-layout:has(.app-layout-main > .kit-screen-hero[data-picture]) .app-layout-header a {
+  background: var(--color-glass);
+  color: var(--color-on-scrim);
+}
+
+/* A map that fills the screen brings a search field of its own to the same corner. */
+.app-layout:has(.app-layout-stage[data-covers='screen'] .tile-map) .app-layout-header {
+  display: none;
 }
 
 .app-layout-main {
@@ -84,13 +71,36 @@ html {
   width: 100%;
   max-width: var(--layout-max-width);
   margin: 0 auto;
-  padding: var(--space-screen);
+  padding: calc(var(--layout-inset-top) + var(--space-screen)) var(--space-screen) var(--space-screen);
+}
+
+/* A title without a frame stands level with the round buttons and never runs under them. */
+.app-layout[data-tabs='true'] .app-layout-main > .kit-screen-title,
+.app-layout[data-tabs='true'] .app-layout-main > .kit-screen-hero:not([data-picture]) {
+  padding-inline-end: calc(2 * var(--target-control) + 2 * var(--space-snug));
+}
+
+/* A frame runs to the edges of the screen, under Telegram's controls and the round buttons. */
+.app-layout-main > .kit-screen-hero[data-picture] {
+  margin: calc(-1 * (var(--layout-inset-top) + var(--space-screen))) calc(-1 * var(--space-screen)) var(--space-section);
+  border-radius: 0 0 var(--radius-card) var(--radius-card);
+}
+
+/* A map takes the frame's lower edge as its own upper one. */
+.app-layout-main > .kit-screen-hero[data-picture]:has(+ .app-layout-stage) {
+  margin-bottom: 0;
+  border-radius: 0;
+}
+
+/* A switch climbs onto the frame, so the frame ends straight behind it. */
+.app-layout-main > .kit-screen-hero[data-picture]:has(+ .kit-segments) {
+  border-radius: 0;
 }
 
 .app-layout-notices {
   position: sticky;
-  top: var(--layout-header-height);
-  z-index: var(--layer-header);
+  top: calc(var(--layout-inset-top) + var(--space-snug));
+  z-index: calc(var(--layer-header) + 1);
 }
 
 .app-layout-footer {
@@ -99,7 +109,9 @@ html {
   margin: 0 auto;
   padding: var(--space-section) var(--space-screen);
   color: var(--color-hint);
-  font-size: var(--font-size-small);
+  font-size: var(--font-size-label);
+  text-align: center;
+  text-wrap: balance;
 }
 
 /* Hidden while a whole screen waits: the data would push it down the screen, a footer appearing later moves nothing. */
@@ -107,41 +119,74 @@ html {
   display: none;
 }
 
-/* The four sections stay under the thumb, as in the design: chapter, map, guide, progress. */
+/* The four sections float under the thumb, and the screen scrolls behind them. */
 .app-layout-tabs {
   position: sticky;
-  bottom: 0;
+  bottom: calc(var(--space-item) + var(--layout-inset-bottom));
   z-index: var(--layer-header);
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  border-top: 1px solid var(--color-separator);
+  width: calc(100% - 2 * var(--space-item));
+  max-width: var(--layout-max-width);
+  height: var(--tabs-height);
+  margin: 0 auto var(--space-item);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-float);
   background: var(--color-bar);
-  /* The tabs sit on the bottom edge, so the device and Telegram insets go under them instead of under the page. */
-  padding-bottom: calc(
-    var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
-      var(--tg-viewport-content-safe-area-inset-bottom, 0px)
-  );
+  box-shadow: var(--shadow-float);
 }
 
-.app-layout[data-tabs='true'] {
-  padding-bottom: 0;
-}
-
-/* Icon over a short label at a row's height, the shape of Telegram's own tab bar. */
 .app-layout-tabs a {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: var(--space-hairline);
-  min-height: var(--target-row);
+  border-radius: var(--radius-float);
   color: var(--color-hint);
   font-size: var(--font-size-tab);
+  font-weight: 500;
   line-height: var(--line-height-tight);
   text-decoration: none;
+  transition: transform var(--motion-press) var(--motion-ease);
+}
+
+.app-layout-tabs a:active {
+  transform: scale(0.94);
+}
+
+/* The open tab lifts its icon onto a plate, so it reads by more than colour. */
+.app-layout-tab-icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 1.75rem;
+}
+
+.app-layout-tab-icon::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-chip);
+  background: var(--color-accent-soft);
+  opacity: 0;
+  transform: scaleX(0.6);
+  transition:
+    opacity var(--motion-quick) var(--motion-ease),
+    transform var(--motion-screen) var(--motion-ease);
+}
+
+.app-layout-tab-icon > * {
+  position: relative;
 }
 
 .app-layout-tabs a[aria-current='page'] {
   color: var(--color-link);
   font-weight: 600;
+}
+
+.app-layout-tabs a[aria-current='page'] .app-layout-tab-icon::before {
+  opacity: 1;
+  transform: none;
 }

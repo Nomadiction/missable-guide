@@ -1,7 +1,8 @@
 import { useStrings } from '../../../libs/i18n/useStrings';
 import { CheckboxField } from '../../../libs/kit/CheckboxField';
 import { ChoiceGroup } from '../../../libs/kit/ChoiceGroup';
-import { FLAG_ON, SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
+import { ToggleRow } from '../../../libs/kit/ToggleRow';
+import { FLAG_OFF, FLAG_ON, SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
 import { useSetSearchParam } from '../../../libs/routing/useSetSearchParam';
 import { ALL_LAYERS } from '../constants/mapLayers';
 import type { MapFilters } from '../hooks/useMapFilters';
@@ -37,15 +38,19 @@ export function MapFilterFields({ filters, canHide, onBoxGone }: MapFilterFields
         onChange={(next) => setSearchParam(SEARCH_PARAMS.layer, next)}
         look="chips"
       />
-      {canHideVehicles && (
-        <CheckboxField
-          label={strings.hideUntakeableVehicles}
-          checked={onlyTakeable}
-          onChange={(on) => setSearchParam(SEARCH_PARAMS.onlyTakeable, on ? FLAG_ON : null)}
-        />
-      )}
-      {(canHideDone || onlyLeft) && (
-        <CheckboxField label={strings.hideDonePoints} checked={onlyLeft} onChange={changeOnlyLeft} />
+      {(canHideVehicles || canHideDone || onlyLeft) && (
+        <ToggleRow label={strings.filters}>
+          {canHideVehicles && (
+            <CheckboxField
+              label={strings.hideUntakeableVehicles}
+              checked={onlyTakeable}
+              onChange={(on) => setSearchParam(SEARCH_PARAMS.onlyTakeable, on ? null : FLAG_OFF)}
+            />
+          )}
+          {(canHideDone || onlyLeft) && (
+            <CheckboxField label={strings.hideDonePoints} checked={onlyLeft} onChange={changeOnlyLeft} />
+          )}
+        </ToggleRow>
       )}
     </>
   );

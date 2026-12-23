@@ -19,6 +19,7 @@ import yaml
 import collectible_reference
 import fact_chapters
 import game_reference
+import guide_reference
 import location_reference
 import map_layout
 import region_reference
@@ -42,9 +43,9 @@ from record_fields import (
     LANGUAGES,
     check_bilingual_text,
     check_optional_flag,
+    check_spoiler_covers_claims,
     check_spoiler_level,
     has_both_languages,
-    is_spoiler_level,
     is_whole_number,
     read_tip_spoiler,
 )
@@ -96,6 +97,7 @@ RESERVED_PAGE_NAMES = (
     collectible_reference.COLLECTIBLES_PAGE_NAME,
     vehicle_reference.VEHICLES_PAGE_NAME,
     trophy_reference.TROPHIES_PAGE_NAME,
+    guide_reference.GUIDES_PAGE_NAME,
 )
 
 
@@ -124,6 +126,7 @@ RECORD_FOLDERS = (
     RecordFolder("collectibles", "collectibles", "collectible"),
     RecordFolder("vehicles", "vehicles", "vehicle"),
     RecordFolder("trophies", "trophies", "trophy"),
+    RecordFolder("guides", "guides", "guide"),
     RecordFolder("map_cells", "map_layout", "map cell"),
 )
 
@@ -236,6 +239,7 @@ def validate_dataset(dataset: Dataset) -> list[str]:
         ("collectible", dataset.collectibles, _build_reference_check(dataset, _bind_collectible_check(dataset))),
         ("vehicle", dataset.vehicles, _build_reference_check(dataset, _bind_vehicle_check(dataset))),
         ("trophy", dataset.trophies, _build_reference_check(dataset, _bind_trophy_check(dataset))),
+        ("guide", dataset.guides, lambda guide: _check_guide(guide, dataset)),
         ("map cell", dataset.map_cells, lambda cell: map_layout.check_map_cell(cell, dataset.regions)),
     )
     for kind, records, check in checks:
@@ -245,7 +249,9 @@ def validate_dataset(dataset: Dataset) -> list[str]:
         *errors,
         *source_checks.check_source_urls(dataset.sources),
         *story_reference.check_chapter_numbers(dataset.chapters),
+        *story_reference.check_missable_claims(dataset.claims, dataset.missions),
         *collectible_reference.check_set_totals(dataset.collectibles),
+        *guide_reference.check_guide_overlaps(dataset.guides),
         *map_layout.check_map_layout(dataset.map_cells, dataset.regions),
         *fact_chapters.find_names_of_later_records(dataset),
         *russian_text.find_ungrouped_amounts(_list_texts_by_kind(dataset)),
@@ -498,7 +504,7 @@ def _check_tip(tip: dict, dataset: Dataset) -> list[str]:
         topic = dataset.topics[tip["topic"]]
         problems.extend(_check_tip_spoiler(tip, topic, dataset.claims))
         problems.extend(fact_chapters.check_fact_chapter(tip, topic, read_tip_spoiler(tip, topic)))
-        problems.extend(fact_chapters.check_tip_chapter(tip, topic, dataset))
+        problems.extend(fact_chapters.check_chapter_covers_claims(tip, topic, tip.get("based_on") or [], dataset))
     return [*problems, *_check_claim_references(tip.get("based_on"), "based_on", dataset.claims)]
 
 
@@ -510,16 +516,23 @@ def _check_tip_spoiler(tip: dict, topic: dict, claims: dict[str, dict]) -> list[
     own_level_problems = check_spoiler_level(tip) if "spoiler" in tip else []
     if own_level_problems:
         return own_level_problems
-    level = read_tip_spoiler(tip, topic)
-    if not is_spoiler_level(level):
-        # The topic check already reports a topic without a valid level.
-        return []
-    claim_levels = [claims[claim_id].get("spoiler") for claim_id in tip.get("based_on") or [] if claim_id in claims]
-    highest_level = max((claim_level for claim_level in claim_levels if is_spoiler_level(claim_level)), default=level)
-    if level < highest_level:
-        return [f"spoiler {level} is below spoiler {highest_level} of its claims"]
-    return []
+    # The topic check already reports a topic without a valid level.
+    return check_spoiler_covers_claims(read_tip_spoiler(tip, topic), tip.get("based_on") or [], claims)
 
+
+def _check_guide(guide: dict, dataset: Dataset) -> list[str]:
+    """A guide is held to its topic and claims like a tip, but always states its own spoiler level and chapter."""
+    problems = [*guide_reference.check_guide(guide, dataset), *_check_spoiler_and_chapter(guide)]
+    if guide.get("topic") not in dataset.topics:
+        return [*problems, f"unknown topic '{guide.get('topic')}'"]
+    topic = dataset.topics[guide["topic"]]
+    claim_ids = guide_reference.list_guide_claim_ids(guide)
+    return [
+        *problems,
+        *check_spoiler_covers_claims(guide.get("spoiler"), claim_ids, dataset.claims),
+        *fact_chapters.check_fact_chapter(guide, topic, guide.get("spoiler")),
+        *fact_chapters.check_chapter_covers_claims(guide, topic, claim_ids, dataset),
+    ]
 
 
 def _build_reference_check(

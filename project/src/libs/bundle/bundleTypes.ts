@@ -268,11 +268,52 @@ export interface Collectible {
   disputed: boolean;
 }
 
+// A line of a guide with the facts it rests on.
+export interface GuideText {
+  text: string;
+  facts: string[];
+}
+
+export interface GuideStep extends GuideText {
+  // Kept for good once released: the player's tick of the step is stored under it. Steps are shown in list order.
+  n: number;
+}
+
+// The mark that says a guide is done. It is the tick a fact or a mission already has, so older ticks count too.
+export interface GuideMark {
+  kind: 'fact' | 'mission';
+  id: string;
+}
+
+// One thing to do, told step by step. Optional fields are left out when the sources do not say.
+export interface Guide {
+  id: string;
+  topic: string;
+  title: string;
+  spoiler: SpoilerLevel;
+  chapter_min: number;
+  // A short label, such as "$3,400".
+  reward?: GuideText;
+  why?: GuideText;
+  steps: GuideStep[];
+  where?: GuideText & { location?: string };
+  // `before` is the mission that ends the chance.
+  when?: GuideText & { before?: string };
+  if_missed?: GuideText;
+  tip?: GuideText;
+  mark: GuideMark;
+  // What the guide replaces in the lists of its chapter, the mark included.
+  covers: { facts: string[]; missions: string[] };
+  facts: string[];
+  disputed: boolean;
+}
+
 export interface MainFile {
   lang: BundleLanguage;
   groups: string[];
   patches: PatchInfo[];
   topics: Topic[];
+  guides: Guide[];
   facts: Fact[];
   tips: Tip[];
   controls: ControlBinding[];

@@ -1,9 +1,9 @@
-import { render, waitFor } from '@testing-library/react';
+import { act, render, waitFor } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 
 import { createMemoryStorage } from '../../test/memoryStorage';
 import { StaleCopyError } from '../storage/StaleCopyError';
-import { FACTS_KEY, MISSIONS_KEY, PROGRESS_KEY } from './constants/progressKey';
+import { FACTS_KEY, MISSIONS_KEY, PROGRESS_KEY, STEPS_KEY } from './constants/progressKey';
 import type { ProgressContextValue } from './ProgressContext';
 import { ProgressProvider } from './ProgressProvider';
 import { useProgress } from './useProgress';
@@ -46,6 +46,24 @@ describe('ProgressProvider', () => {
     // A macrotask lets every queued write run, however many awaits the queue takes.
     await new Promise((resolve) => setTimeout(resolve, 0));
     expect(storage.setItem).not.toHaveBeenCalled();
+  });
+
+  it('writes no step while the stored steps could not be read, so they are not erased', async () => {
+    const { storage, seen } = renderProvider(STEPS_KEY);
+    await waitFor(() => expect(seen.current?.statuses.steps).toBe('failed'));
+    seen.current?.saveSteps('grab-shotgun', 1);
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    expect(storage.setItem).not.toHaveBeenCalled();
+  });
+
+  it('moves the steps of a renamed guide to its new id, and clears them with every other mark', async () => {
+    const { storage, seen } = renderProvider();
+    await waitFor(() => expect(seen.current?.statuses.steps).toBe('ready'));
+    act(() => seen.current?.saveSteps('old-guide', 5));
+    act(() => seen.current?.applyReplacements([{ kind: 'guides', old: 'old-guide', new: 'new-guide' }]));
+    await waitFor(() => expect(storage.values.get(STEPS_KEY)).toBe('{"new-guide":5}'));
+    await act(() => seen.current?.reset() ?? Promise.resolve());
+    expect(storage.values.get(STEPS_KEY)).toBe('{}');
   });
 
   it('marks missions while another record could not be read', async () => {

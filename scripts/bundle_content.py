@@ -1,7 +1,7 @@
 """Content of the app bundle, built from a validated dataset: a main file per language and one sources file.
 
 What reaches the bundle follows the manual's rules, so the app and the manual never disagree: verified and disputed
-claims with every variant, and tips and records whose claims are all publishable, flagged when one is disputed.
+claims with every variant, and tips, guides and records whose claims are all publishable, flagged when one is disputed.
 """
 
 from __future__ import annotations
@@ -9,6 +9,7 @@ from __future__ import annotations
 import card_badges
 import datamodel
 import fact_chapters
+import guide_reference
 import source_checks
 from fact_dataset import Dataset, RecordVisibility, ShownRecord, TopicGroup
 from map_layout import COLUMN, ROW
@@ -43,6 +44,7 @@ def build_main_file(dataset: Dataset, lang: str) -> dict:
         "topics": [_build_topic(topic, claims, lang) for topic in dataset.topics.values()],
         "facts": _build_facts(claims, dataset, badges, lang),
         "tips": [_build_tip(tip, visibility, dataset, lang) for tip, visibility in _select_shown_tips(dataset)],
+        "guides": [_build_guide(guide, visibility, lang) for guide, visibility in _select_shown_guides(dataset)],
         **_build_record_lists(records, lang),
         "map_layout": _select_shown_cells(dataset.map_cells, records["regions"]),
     }
@@ -122,6 +124,11 @@ def _select_shown_records(dataset: Dataset) -> dict[str, list[ShownRecord]]:
 
 def _select_shown_tips(dataset: Dataset) -> list[ShownRecord]:
     return datamodel.select_shown_tips(dataset.tips.values(), dataset.claims)
+
+
+def _select_shown_guides(dataset: Dataset) -> list[ShownRecord]:
+    guides = guide_reference.collect_guides_with_claims(dataset.guides)
+    return datamodel.select_shown_reference_records(guides.values(), dataset.claims)
 
 
 def _collect_badges(
@@ -210,6 +217,37 @@ def _build_tip(tip: dict, visibility: RecordVisibility, dataset: Dataset, lang: 
         FACTS_KEY: tip["based_on"],
         "disputed": visibility == RecordVisibility.CAVEAT,
     }
+
+
+def _build_guide(guide: dict, visibility: RecordVisibility, lang: str) -> dict:
+    """A guide from collect_guides_with_claims. Steps keep the order of data/, and a line it lacks has no key at all."""
+    mark = guide_reference.read_mark(guide)
+    return {
+        "id": guide["id"],
+        "topic": guide["topic"],
+        "title": guide["title"][lang],
+        "spoiler": guide["spoiler"],
+        "chapter_min": guide["chapter_min"],
+        "steps": [{"n": step["n"], **_build_guide_line(step, lang)} for step in guide["steps"]],
+        **{
+            name: {**_build_guide_line(guide[name], lang), **_pick_line_link(guide[name], name)}
+            for name in guide_reference.OPTIONAL_LINES
+            if name in guide
+        },
+        "mark": {"kind": mark.kind, "id": mark.record_id},
+        "covers": guide_reference.collect_covered_ids(guide),
+        FACTS_KEY: guide["claims"],
+        "disputed": visibility == RecordVisibility.CAVEAT,
+    }
+
+
+def _build_guide_line(line: dict, lang: str) -> dict:
+    return {TEXT_KEY: line[lang], FACTS_KEY: line["claims"]}
+
+
+def _pick_line_link(line: dict, name: str) -> dict:
+    link = guide_reference.LINE_LINKS.get(name)
+    return {link.key: line[link.key]} if link and link.key in line else {}
 
 
 def _build_record_lists(records: dict[str, list[ShownRecord]], lang: str) -> dict[str, list[dict]]:

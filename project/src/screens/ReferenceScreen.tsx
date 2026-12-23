@@ -1,5 +1,6 @@
 import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
+import { HintText } from '../libs/kit/HintText';
 import { ScreenHero } from '../libs/kit/ScreenHero';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
@@ -14,7 +15,12 @@ export function ReferenceScreen() {
         <ScreenTitle text={strings.referenceTitle} />
       </ScreenHero>
       <BundleView language={settings.language}>
-        {({ data }) => <ReferenceGroupList groups={data.groups} topics={data.topics} />}
+        {({ data }) => (
+          <>
+            <HintText>{strings.guideSize(data.topics.length, data.facts.length)}</HintText>
+            <ReferenceGroupList groups={data.groups} topics={data.topics} />
+          </>
+        )}
       </BundleView>
     </>
   );

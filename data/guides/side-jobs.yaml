@@ -1,0 +1,403 @@
+# Подробные карточки о побочных заданиях и розыске: порядок действий, награды и то, что легко испортить.
+# Номер шага n постоянный: по нему приложение хранит отметку игрока.
+
+- id: lose-the-police
+  topic: wanted-police
+  title:
+    ru: "Уйдите от полиции"
+    en: "Lose the police"
+  steps:
+    - n: 1
+      ru: "Скройтесь из виду. Пока звёзды белые и не мигают, полиция вас видит. На миникарте полицейских нет, ищите их через Focus (L3 и R3 вместе)."
+      en: "Break line of sight. While the stars are solid white, the police can see you. Officers aren't on the minimap, so look for them with Focus (L3 and R3 together)."
+      claims: [wanted-solid-white, wanted-police-via-focus, focus-l3-r3]
+    - n: 2
+      ru: "Посмотрите на значки под звёздами: они показывают, что полиция о вас знает."
+      en: "Check the icons under the stars: they show what the police know about you."
+      claims: [wanted-heat-icons]
+    - n: 3
+      ru: "Уберите приметы. Машину перекрасьте или смените, одежду поменяйте целиком, длинное оружие положите в багажник, с напарником разойдитесь."
+      en: "Get rid of what they know. Respray or swap the car, change your whole outfit, put long guns in the trunk, split up from your partner."
+      claims: [vehicles-car-heat-respray, wanted-change-clothes, wanted-weapon-icon, wanted-split-up-star]
+    - n: 4
+      ru: "Выйдите из красной зоны и не возвращайтесь, пока звёзды не пропадут. Новое преступление в зоне вернёт прежний уровень."
+      en: "Leave the red zone and stay out until the stars are gone. Another crime inside the zone brings the old level back."
+      claims: [wanted-escape-order, wanted-red-stars]
+  where:
+    ru: "Сменить одежду можно в магазине, в гардеробе убежища или из багажника своей машины, а перекрасить машину в Pay 'n' Spray."
+    en: "Change clothes at a store, at a safehouse wardrobe or from the trunk of your own car. Respray at Pay 'n' Spray."
+    claims: [wanted-change-clothes, vehicles-car-heat-respray]
+  tip:
+    ru: "Не доводите до шести звёзд: от них не уйти, погоня кончится только арестом или смертью. Если узнали в лицо, поможет аксессуар или новая причёска."
+    en: "Don't let it reach six stars: you can't escape those, and the chase only ends in arrest or death. If they know your face, an accessory or a new haircut helps."
+    claims: [wanted-six-stars-no-escape, wanted-face-icon]
+  mark:
+    fact: wanted-escape-order
+  covers:
+    facts:
+      - wanted-solid-white
+      - wanted-red-stars
+      - wanted-heat-icons
+      - wanted-police-via-focus
+      - wanted-change-clothes
+      - wanted-face-icon
+      - wanted-weapon-icon
+      - wanted-split-up-star
+      - wanted-six-stars-no-escape
+      - vehicles-car-heat-respray
+  spoiler: 1
+  chapter_min: 1
+
+- id: help-dr-merle
+  topic: strangers-freaks
+  title:
+    ru: "Помогите доктору Мерлу: The Final Flush"
+    en: "Help Dr. Merle: The Final Flush"
+  reward:
+    ru: "Больше выносливости навсегда"
+    en: "More stamina for good"
+    claims: [sf-dr-merle]
+  steps:
+    - n: 1
+      ru: "Найдите в туалете плакат STOP! DON'T FLUSH. В кемпинге у Watson Bay он висит всегда."
+      en: "Find a STOP! DON'T FLUSH poster in a restroom. The campground by Watson Bay always has one."
+      claims: [sf-dr-merle, sf-merle-sure-poster]
+    - n: 2
+      ru: "Отсканируйте QR-код через WAiNK (зажмите вверх на крестовине, наведите камеру, нажмите R1) и ответьте TRUTH."
+      en: "Scan the QR code with WAiNK (hold D-pad up, frame it, press R1) and reply TRUTH."
+      claims: [sf-dr-merle, waink-how-to-scan]
+    - n: 3
+      ru: "Приезжайте в Frank's Waffles в Tequesta и подойдите к пожилому мужчине в синей рубашке за столиком."
+      en: "Go to Frank's Waffles in Tequesta and walk up to the older man in a blue shirt in a booth."
+      claims: [sf-dr-merle, sf-merle-meeting]
+    - n: 4
+      ru: "Отвезите Мерла на очистную станцию на Gloriana Key. Маркера нет: слушайте его, сначала на юг, потом на восток."
+      en: "Drive Merle to the sewage plant on Gloriana Key. There's no marker: follow his directions, first south, then east."
+      claims: [sf-merle-route]
+    - n: 5
+      ru: "Если подойдёт рабочий, выберите Defuse."
+      en: "If a worker comes up to you, choose Defuse."
+      claims: [sf-merle-worker]
+    - n: 6
+      ru: "Поднимитесь к пульту, нажмите слева среднюю и нижнюю кнопки до зелёных ламп и потяните рычаг: в полу откроется спуск."
+      en: "Go up to the console, press the middle and bottom buttons on the left until the lights are green, then pull the lever: a way down opens in the floor."
+      claims: [sf-merle-console]
+    - n: 7
+      ru: "Когда Мерл встанет в камеру, нажмите кнопку, а потом зайдите сами. Вы очнётесь в убежище."
+      en: "When Merle is in the chamber, press the button, then step in yourself. You wake up at your safehouse."
+      claims: [sf-merle-chamber]
+  where:
+    ru: "Плакат в кемпинге у Watson Bay в Mariana County, встреча в Frank's Waffles в Tequesta."
+    en: "The poster is at the campground by Watson Bay in Mariana County, the meeting at Frank's Waffles in Tequesta."
+    claims: [sf-merle-sure-poster, sf-dr-merle]
+  tip:
+    ru: "Выносливость вырастет только у героя, за которого вы играли, так что выберите заранее."
+    en: "Only the character you played gets the stamina boost, so choose beforehand."
+    claims: [sf-dr-merle]
+  mark:
+    fact: sf-dr-merle
+  covers:
+    facts:
+      - sf-merle-sure-poster
+      - sf-merle-meeting
+      - sf-merle-route
+      - sf-merle-worker
+      - sf-merle-console
+      - sf-merle-chamber
+  spoiler: 1
+  chapter_min: 1
+
+- id: break-into-freddie-base
+  topic: strangers-freaks
+  title:
+    ru: "Проверьте оборону Фредди"
+    en: "Test Freddie's defenses"
+  reward:
+    ru: "Benefactor Dubsta"
+    en: "Benefactor Dubsta"
+    claims: [sf-freddie]
+  steps:
+    - n: 1
+      ru: "На базе у северного берега Lake Leonida найдите двор с оранжевым контейнером и отодвиньте его бульдозером: под ним туннель."
+      en: "At the compound on the north shore of Lake Leonida, find the yard with an orange container and push it aside with the bulldozer: there's a tunnel under it."
+      claims: [sf-freddie, sf-freddie-first-entry]
+    - n: 2
+      ru: "Сбейте издалека два дрона и дойдите до бункера."
+      en: "Shoot down two drones from a distance and reach the bunker."
+      claims: [sf-freddie-drones]
+    - n: 3
+      ru: "Подождите 2 или 3 игровых дня: Фредди пришлёт сообщение и попросит проверить базу ещё раз."
+      en: "Wait 2 or 3 in-game days: Freddie texts and asks you to test the compound again."
+      claims: [sf-freddie, sf-freddie-second-entry]
+    - n: 4
+      ru: "Во второй раз туннель не поможет. Поднимитесь на первый ярус вышки в северо-восточном углу и прыгайте через забор."
+      en: "The tunnel won't work the second time. Climb to the first level of the tower in the northeast corner and jump the fence."
+      claims: [sf-freddie-second-entry, sf-freddie-tower]
+    - n: 5
+      ru: "Включите Focus (L3 и R3 вместе), чтобы видеть мины, и сбейте дроны: сначала два, потом ещё три."
+      en: "Turn on Focus (L3 and R3 together) to see the mines, and shoot down the drones: first two, then three more."
+      claims: [sf-freddie-second-entry, sf-freddie-drones, focus-l3-r3]
+    - n: 6
+      ru: "Останьтесь с Фредди на время урагана, и машина ваша. О деньгах источники спорят: одни пишут, что за это дают от $5 000 до $10 000, другие, что деньги, около $6 250, получит только тот, кто уйдёт."
+      en: "Stay with Freddie through the hurricane and the car is yours. Sources disagree on the money: some say staying pays $5,000 to $10,000, others that only leaving pays, about $6,250."
+      claims: [sf-freddie-money, sf-freddie-bunny-pjs]
+  where:
+    ru: "Северный берег Lake Leonida."
+    en: "The north shore of Lake Leonida."
+    claims: [sf-freddie]
+  when:
+    ru: "В любой главе, за любого героя. Потом в погоде навсегда появятся ураганы."
+    en: "In any chapter, as either character. Hurricanes then become part of the weather for good."
+    claims: [sf-freddie-any-chapter, sf-freddie]
+  tip:
+    ru: "Пижаму Bunny PJs получит только Люсия, поэтому ради неё играйте за неё."
+    en: "Only Lucia can get the Bunny PJs, so play as her if you want them."
+    claims: [sf-freddie-bunny-pjs]
+  mark:
+    fact: sf-freddie
+  covers:
+    facts:
+      - sf-freddie-any-chapter
+      - sf-freddie-first-entry
+      - sf-freddie-second-entry
+      - sf-freddie-tower
+      - sf-freddie-drones
+      - sf-freddie-bunny-pjs
+      - sf-freddie-money
+  spoiler: 1
+  chapter_min: 1
+
+- id: finish-alvan-alone
+  topic: strangers-freaks
+  title:
+    ru: "Закончите цепочку Алвана в одиночку"
+    en: "Finish Alvan's chain alone"
+  why:
+    ru: "Вдвоём задание закончится на складе. В одиночку вы попадёте в шахту и пройдёте длинный финал."
+    en: "With your partner along, it ends at the warehouse. Alone, you get to a mine and a longer finale."
+    claims: [sf-alvan-alone-loot]
+  steps:
+    - n: 1
+      ru: "Осмотрите плакат Missing Persons в офисе мотеля Starlet: в контактах появится Kelly County Tip Line."
+      en: "Look at the Missing Persons poster in the Starlet Motel office: Kelly County Tip Line appears in your contacts."
+      claims: [sf-alvan-tip-line]
+    - n: 2
+      ru: "Пролезьте через дыру в боковой стене склада напротив мастерской Мозеса и сфотографируйте три набора улик."
+      en: "Go through the hole in the side wall of the warehouse across from Moses' shop and photograph the three sets of clues."
+      claims: [sf-alvan-trophy-room]
+    - n: 3
+      ru: "Найдите трёх туристов: багажник розовой машины на свалке у Pay 'n' Spray, под полом трейлера у водонапорной башни на севере, затопленная машина у Wild Hog Point. На каждом месте выберите Report Body."
+      en: "Find the three tourists: the trunk of a pink car in the junkyard by Pay 'n' Spray, under the floor of a trailer by the water tower to the north, and a sunken car at Wild Hog Point. Choose Report Body at each."
+      claims: [sf-alvan-three-spots, sf-alvan-report-body]
+    - n: 4
+      ru: "Дождитесь звонка и вернитесь на склад без напарника."
+      en: "Wait for the call and go back to the warehouse without your partner."
+      claims: [sf-alvan-report-body, sf-alvan-alone-loot]
+    - n: 5
+      ru: "Игра переключит вас на второго героя. В шахте у Dawson Dam разберите камни, освободите напарника и догоните Алвана. Осмотритесь по пути: одни источники находят там Island Poacher FF-50, Mahi Nipper .38 и Mason and Keen Longshot, другие пишут, что оружия там нет."
+      en: "The game switches you to the other character. In the mine near Dawson Dam, clear the rocks, free your partner and go after Alvan. Look around on the way: some sources find the Island Poacher FF-50, Mahi Nipper .38 and Mason and Keen Longshot there, others say there are no weapons."
+      claims: [sf-alvan-mine, sf-alvan-alone-loot]
+  where:
+    ru: "Port Gellhorn и окрестности, финал в шахте в округе Lummox."
+    en: "Port Gellhorn and the area around it, with the finale in a mine in Lummox County."
+    claims: [sf-alvan, sf-alvan-mine]
+    location: safehouse-starlet-motel
+  when:
+    ru: "С главы 2. Плакат осмотрите до Checking Out: откроется ли офис мотеля потом, источники спорят."
+    en: "From Chapter 2. Look at the poster before Checking Out: sources disagree on whether you can get into the motel office later."
+    claims: [sf-alvan, motel-office-after-checking-out]
+  if_missed:
+    ru: "Придёте вдвоём, и шахты не будет."
+    en: "Come with your partner and there's no mine."
+    claims: [sf-alvan-alone-loot]
+  tip:
+    ru: "Денег за цепочку не дают, зато в одиночном финале вырастут отношения Джейсона и Люсии."
+    en: "The chain pays no money, but going alone improves Jason and Lucia's relationship."
+    claims: [sf-alvan, sf-alvan-relationship]
+  mark:
+    fact: sf-alvan-alone-loot
+  covers:
+    facts:
+      - sf-alvan
+      - sf-alvan-tip-line
+      - sf-alvan-trophy-room
+      - sf-alvan-three-spots
+      - sf-alvan-report-body
+      - sf-alvan-mine
+      - sf-alvan-relationship
+  spoiler: 2
+  chapter_min: 2
+
+- id: escape-capri-cops
+  topic: random-events
+  title:
+    ru: "Сбегите от продажных полицейских в Capri"
+    en: "Escape the crooked cops in Capri"
+  reward:
+    ru: "Дробовик CPD Moreland 850"
+    en: "CPD Moreland 850 shotgun"
+    claims: [re-capri-cops]
+  steps:
+    - n: 1
+      ru: "Сохраните игру вручную: сдаться придётся с риском потерять наличные."
+      en: "Save manually: you have to surrender, and an arrest can cost you your cash."
+      claims: [save-menu-path, arrest-cash-lost]
+    - n: 2
+      ru: "Получите в центре Capri одну или две звезды."
+      en: "Get one or two wanted stars in the center of Capri."
+      claims: [re-capri-cops, re-capri-start]
+    - n: 3
+      ru: "Сдайтесь: уберите оружие, зажмите R1 и дождитесь наручников."
+      en: "Surrender: put your weapon away, hold R1 and wait for the handcuffs."
+      claims: [surrender-how, re-capri-cops]
+    - n: 4
+      ru: "Вы очнётесь в клетке. Бейте по дверце, пока она не откроется, и выходите."
+      en: "You wake up in a cage. Hit the door until it opens and get out."
+      claims: [re-capri-cops, re-capri-cage]
+    - n: 5
+      ru: "Прежде чем уезжать, откройте багажник полицейской машины снаружи: там ваше снаряжение и дробовик."
+      en: "Before you drive off, open the trunk of the police car outside: it holds your gear and the shotgun."
+      claims: [re-capri-cops, re-capri-cage]
+  where:
+    ru: "Центр Capri."
+    en: "The center of Capri."
+    claims: [re-capri-start]
+  if_missed:
+    ru: "Уедете без дробовика, и он пропадёт навсегда. Сама игра о нём не подскажет."
+    en: "Leave without the shotgun and it's gone for good. The game won't remind you."
+    claims: [re-capri-cops]
+  tip:
+    ru: "С профилем Psycho или Irredeemable сдаться нельзя: полиция сразу стреляет."
+    en: "You can't surrender with a Psycho or Irredeemable profile: the police shoot right away."
+    claims: [surrender-psycho]
+  mark:
+    fact: re-capri-cops
+  covers:
+    facts:
+      - re-capri-start
+      - re-capri-cage
+      - surrender-how
+      - surrender-psycho
+  spoiler: 1
+  chapter_min: 1
+
+- id: help-kirk-skunk-ape
+  topic: strangers-freaks
+  title:
+    ru: "Помогите Кирку найти Skunk Ape"
+    en: "Help Kirk find the Skunk Ape"
+  reward:
+    ru: "До $10 000 и винтовка"
+    en: "Up to $10,000 and a rifle"
+    claims: [sf-kirk-rewards]
+  steps:
+    - n: 1
+      ru: "Найдите листовку Кирка в баре Skeeter's в Hamlet или в Rusty Anchor на севере Key Lento."
+      en: "Find Kirk's flyer at Skeeter's bar in Hamlet or at the Rusty Anchor in northern Key Lento."
+      claims: [sf-kirk-start]
+    - n: 2
+      ru: "Ночью приезжайте к его грузовику на Pelican River: там начинается Search for the Skunk Ape."
+      en: "At night, go to his truck on the Pelican River: Search for the Skunk Ape starts there."
+      claims: [sf-kirk-truck, sf-kirk-order]
+    - n: 3
+      ru: "В Search for Tree Effigies найдите в Gullet Marsh три чучела: деревья, из которых растёт тело. Focus (L3 и R3 вместе) их подсвечивает."
+      en: "In Search for Tree Effigies, find three effigies in Gullet Marsh: trees with a body growing out of them. Focus (L3 and R3 together) highlights them."
+      claims: [sf-kirk-effigies, sf-kirk-order, focus-l3-r3]
+    - n: 4
+      ru: "Через несколько игровых дней Кирк напишет. Переключитесь на Люсию и приезжайте ночью к Cottonmouth Lake."
+      en: "Kirk texts a few in-game days later. Switch to Lucia and go to Cottonmouth Lake at night."
+      claims: [sf-kirk-finale-place, sf-kirk-finale-hero]
+    - n: 5
+      ru: "Сначала договоритесь с Кирком, потом усыпите Mr. Mangrove: это $10 000. Если усыпить сразу, будет $5 000."
+      en: "Negotiate with Kirk first, then tranquilize Mr. Mangrove: that pays $10,000. Tranquilize him right away and it's $5,000."
+      claims: [sf-kirk-rewards]
+  where:
+    ru: "Болотистые места: Pelican River, Gullet Marsh и Cottonmouth Lake."
+    en: "The wetlands: Pelican River, Gullet Marsh and Cottonmouth Lake."
+    claims: [sf-kirk-truck, sf-kirk-effigies, sf-kirk-finale-place]
+  when:
+    ru: "Начать можно в главе 1, финал открывается с главы 2."
+    en: "You can start in Chapter 1. The finale opens from Chapter 2."
+    claims: [sf-kirk-start]
+  if_missed:
+    ru: "Если выстрелить в Кирка или ни в кого не стрелять, денег не будет. Винтовку Mister Mangrove Laird 350 дадут в любом случае."
+    en: "Shoot Kirk, or shoot no one, and you get no money. You get the Mister Mangrove Laird 350 rifle either way."
+    claims: [sf-kirk-rewards]
+  mark:
+    fact: sf-kirk-rewards
+  covers:
+    facts:
+      - sf-kirk-start
+      - sf-kirk-order
+      - sf-kirk-truck
+      - sf-kirk-effigies
+      - sf-kirk-finale-place
+      - sf-kirk-finale-hero
+  spoiler: 2
+  chapter_min: 2
+
+- id: pick-up-shayna
+  topic: strangers-freaks
+  title:
+    ru: "Подвезите Шейну из тюрьмы"
+    en: "Give Shayna a ride from prison"
+  reward:
+    ru: "Добыча примерно на $6 500"
+    en: "About $6,500 worth of loot"
+    claims: [ch4-shayna-loot, ch4-shayna-split]
+  steps:
+    - n: 1
+      ru: "Играя за Люсию, проедьте рядом с Hamlet: Шейна позвонит и попросит её забрать."
+      en: "Playing as Lucia, drive near Hamlet: Shayna calls and asks for a ride."
+      claims: [sf-shayna, sf-shayna-route]
+    - n: 2
+      ru: "Заберите её у тюрьмы в Hamlet и отвезите к дому Рафа в Southside. Зайдите внутрь вместе с ней."
+      en: "Pick her up at the prison in Hamlet and drive her to Raph's house in Southside. Go inside with her."
+      claims: [sf-shayna-route, ch4-shayna-loot]
+    - n: 3
+      ru: "Пока они ругаются, обыщите кухонный стол и спальню справа: там добра на $1 500."
+      en: "While they argue, search the kitchen table and the bedroom on the right: there's $1,500 worth of loot."
+      claims: [ch4-shayna-loot]
+    - n: 4
+      ru: "Когда Шейна достанет пистолет, отговорите её стрелять."
+      en: "When Shayna pulls a gun, talk her out of shooting."
+      claims: [ch4-shayna-raph-gun]
+    - n: 5
+      ru: "Войдут трое бандитов. Застрелите всех троих, и доля Люсии будет около $5 000 наркотиками. Если договориться, останется только на $1 200."
+      en: "Three gang members come in. Shoot all three and Lucia's share is about $5,000 in narcotics. Talk them down and you get only $1,200 worth."
+      claims: [ch4-shayna-split]
+    - n: 6
+      ru: "Поделите сумку с Шейной и сразу уезжайте из Southside, пока нет полиции."
+      en: "Split the bag with Shayna and leave Southside right away, before the police show up."
+      claims: [ch4-shayna-leave]
+  where:
+    ru: "Тюрьма в Hamlet, потом дом Рафа в Southside."
+    en: "The prison in Hamlet, then Raph's house in Southside."
+    claims: [sf-shayna-route]
+  when:
+    ru: "Звонок возможен с конца главы 3 и до конца главы 4. Он ограничен по времени, а точный срок неизвестен, поэтому поезжайте сразу."
+    en: "The call can come from late Chapter 3 until the end of Chapter 4. It's timed, and the exact limit isn't known, so go right away."
+    claims: [sf-shayna-chapter, sf-shayna]
+  if_missed:
+    ru: "Шейна больше не позвонит. На трофей Strangers & Freaks это не влияет."
+    en: "Shayna won't call again. It doesn't affect the Strangers & Freaks trophy."
+    claims: [sf-shayna, sf-shayna-no-trophy]
+  tip:
+    ru: "Наркотики сдайте Тайрону в La Perle: он платит за них дорого."
+    en: "Sell the narcotics to Tyrone in La Perle: he pays a high rate for them."
+    claims: [fence-rates, fence-tyrone-yasmani-places]
+  mark:
+    mission: shayna-call
+  covers:
+    facts:
+      - ch4-free-call
+      - sf-shayna
+      - sf-shayna-chapter
+      - sf-shayna-route
+      - sf-shayna-loot
+      - ch4-shayna-raph-gun
+      - ch4-shayna-loot
+      - ch4-shayna-split
+      - ch4-shayna-leave
+  spoiler: 2
+  chapter_min: 3

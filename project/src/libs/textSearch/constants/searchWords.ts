@@ -47,9 +47,9 @@ export const QUESTION_WORDS: ReadonlySet<string> = new Set([
   ...['what', 'when', 'where', 'which', 'with', 'fast', 'quickly', 'find', 'get', 'my', 'me', 'should', 'why', 'best'],
 ]);
 
-// What the player wants to do. A record that holds only such a word of a longer query answers something else: "где купить
-// парашют" is not about everything on sale. Verb forms stand here in full, since the stemmer cuts only noun endings.
-// "заработать" is not here: it asks for money.
+// What the player wants to do. A record that holds only such a word of a longer query answers something else: "где
+// купить парашют" is not about everything on sale. Verb forms stand here in full, since the stemmer cuts only noun
+// endings. "заработать" is not here: it asks for money.
 export const ACTION_WORDS: ReadonlySet<string> = new Set([
   ...['купить', 'куплю', 'купил', 'купила', 'покупать', 'покупаю', 'покупка', 'покупку', 'купим', 'купят'],
   ...['продать', 'продам', 'продал', 'продала', 'продавать', 'продажа', 'продажу', 'сбыть'],

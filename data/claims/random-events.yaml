@@ -689,3 +689,35 @@ claims:
         note: "7304, $67 200, письмо"
       - source: keengamer-tallaloko-knife
         note: "7304, письмо, плюс второе фото на базе BURG"
+
+  - id: re-capri-start
+    statement:
+      ru: "Проще всего найти продажных полицейских в центре Capri: офицер сам подойдёт и начнёт угрожать."
+      en: "The easiest place to find Capri's crooked cops is the center of town: an officer comes up and threatens you."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-capri-secret
+        note: "Центральная площадь Capri, подойдёт любой офицер"
+      - source: gamerant-capri-cops
+        note: "Центр Capri, офицер подходит и угрожает"
+
+  - id: re-capri-cage
+    statement:
+      ru: "Клетку, в которой держат полицейские Capri, можно выбить ударами. Машина с вашим снаряжением стоит снаружи."
+      en: "You can break out of the Capri cops' cage by hitting the door. The car with your gear is outside."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: gamerant-capri-cops
+        note: "Бить по клетке, пока не откроется, машина справа от выхода"
+      - source: vgc-capri-secret
+        note: "Выбить клетку или забрать ключи, машина снаружи"

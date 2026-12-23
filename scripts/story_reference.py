@@ -7,6 +7,7 @@ spoiler and chapter of a record are checked by datamodel, the same way for every
 from __future__ import annotations
 
 from record_fields import (
+    LANGUAGES,
     SPOILER_RANGE,
     check_bilingual_text,
     check_optional_flag,
@@ -59,6 +60,22 @@ def check_chapter_numbers(chapters: dict[str, dict]) -> list[str]:
     return errors
 
 
+def check_missable_claims(claims: dict[str, dict], missions: dict[str, dict]) -> list[str]:
+    """Return a line per missable claim that names a missable mission and is not among that mission's claims.
+
+    The chapter screen lists missable missions and the missable claims they do not cite, so a claim left out would show
+    the same thing to do twice.
+    """
+    missable_missions = [mission for mission in missions.values() if mission.get("missable") is True]
+    return [
+        f"mission {mission['id']}: missable claim '{claim_id}' names the mission and is not in its claims"
+        for claim_id, claim in claims.items()
+        if claim.get("missable") is True
+        for mission in missable_missions
+        if claim_id not in (mission.get("claims") or []) and _names_record(claim, mission)
+    ]
+
+
 def check_mission(mission: dict, chapters: dict[str, dict], missions: dict[str, dict]) -> list[str]:
     """Return the problems of a mission's own fields and of its links to chapters and other missions."""
     return [
@@ -92,6 +109,12 @@ def check_ending(ending: dict) -> list[str]:
         problems.append(f"spoiler must be {ENDING_SPOILER}")
     problems.extend(check_bilingual_text(ending, "outcome"))
     return [*problems, *_check_requirements(ending)]
+
+
+def _names_record(claim: dict, record: dict) -> bool:
+    if not has_both_languages(claim.get("statement")) or not has_both_languages(record.get("title")):
+        return False
+    return any(record["title"][language] in claim["statement"][language] for language in LANGUAGES)
 
 
 def _check_title(record: dict) -> list[str]:

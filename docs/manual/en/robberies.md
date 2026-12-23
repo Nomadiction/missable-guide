@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 ## Tips
 
@@ -43,6 +43,9 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - To get the Bad Luck, I Guess trophy, rob the Little Cuba Payday Loans after Credit Check as Lucia, without Jason, and lose the police on foot. Sources: [VGC, GTA 6 Bad Luck, I Guess trophy guide](https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/), [Insider Gaming, Bad Luck, I Guess Trophy Walkthrough](https://insider-gaming.com/bad-luck-i-guess-gta-6-trophy/), [Game Rant, How to Rob Little Cuba Loans Store](https://gamerant.com/gta-6-bad-luck-i-guess-trophy-achievement-little-cuba-payday-loans/). Confidence: medium.
 - Armored trucks drive between the vault banks in Downtown and Ocean Beach. You can rob one right on the street: blow up the rear doors. Sources: [Insider Gaming, Where To Find Armored Trucks](https://insider-gaming.com/where-to-find-armored-trucks-gta-6-classic-blitz/), [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/). Confidence: medium.
 - Special loot from gang operations (cars, named weapons, watches, cards) doesn't come back once you've taken it. What you left behind can still be there next time. Sources: [Insider Gaming, Can You Repeat Robberies](https://insider-gaming.com/can-you-repeat-robberies-in-gta-6-make-more-money-fast/), [games.gg, Can You Repeat Robberies](https://games.gg/grand-theft-auto-vi/guides/can-you-repeat-robberies-in-gta-6/), [GamesRadar+, All GTA 6 illegal operations](https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/). Confidence: medium.
+- You can enter the Little Cuba Payday Loans from the back, through the garage: there are guards inside. Sources: [VGC, GTA 6 Bad Luck, I Guess trophy guide](https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/), [Game Rant, How to Rob Little Cuba Loans Store](https://gamerant.com/gta-6-bad-luck-i-guess-trophy-achievement-little-cuba-payday-loans/). Confidence: medium.
+- To have your partner sell the loot, put the bag in the trunk of your own car, hold D-pad right and pick the sell command. Sources: [PowerPyx, GTA 6 All Fence Locations](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/), [KeenGamer, How to Fence Stolen Goods in GTA 6: All Fence Locations and Marked Bills](https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/). Confidence: medium.
+- After Yasmani's jobs in Chapter 3 you can leave loot in your garage, and a fence picks it up. Sources: [KeenGamer, How to Fence Stolen Goods in GTA 6: All Fence Locations and Marked Bills](https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/), [PowerPyx, GTA 6 All Fence Locations](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/). Confidence: medium.
 
 ## Disputed
 

@@ -13,6 +13,7 @@ const SCREENS = [
   { path: '#/welcome', heading: 'Настроим справочник', fresh: true },
   { path: '#/chapter/2', heading: /^Глава 2/ },
   { path: '#/mission/gone-fishing', heading: 'Gone Fishing' },
+  { path: '#/guide/grab-trailer-cash', heading: 'Заберите деньги из трейлера в лагере Kingfishers' },
   { path: '#/reference', heading: 'Темы' },
   { path: '#/topic/chapter-1-money', heading: /^Глава 1: деньги/ },
   { path: '#/topic/activities', heading: 'Активности' },

@@ -1,8 +1,9 @@
-import { screen, waitFor } from '@testing-library/react';
+import { act, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
-import { MAIN_FILE_RU } from '../test/fixtures/bundleFixture';
+import { buildGuide, MAIN_FILE_RU } from '../test/fixtures/bundleFixture';
+import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { renderAppAt } from '../test/renderAppAt';
 
 describe('guide start', () => {
@@ -18,6 +19,20 @@ describe('guide start', () => {
     expect(list.textContent).toBe('Сюжет и главы 3 темыДеньги 3 темыУправление и настройки 1 тема');
     expect(document.documentElement.lang).toBe('ru');
     expect(screen.getByRole('main')).toContainElement(list);
+  });
+
+  it('leads a group with the guides of its topics, but not with those of a chapter', async () => {
+    server.guides = [
+      buildGuide(),
+      buildGuide({ id: 'sell-loot', topic: 'money-ch2', title: 'Сдайте добычу' }),
+      buildGuide({ id: 'late', topic: 'money-ch2', title: 'Поздняя карточка', chapter_min: 3 }),
+    ];
+    const { router } = renderAppAt('/group/money', CHAPTER_TWO);
+    const guides = within(await screen.findByRole('list', { name: 'По шагам' })).getAllByRole('heading');
+    expect(guides.map((guide) => guide.textContent)).toEqual(['Сдайте добычу']);
+    await act(() => router.navigate('/group/story'));
+    expect(await screen.findByRole('heading', { level: 1, name: 'Сюжет и главы' })).toBeInTheDocument();
+    expect(screen.queryByRole('list', { name: 'По шагам' })).not.toBeInTheDocument();
   });
 
   it('names a failed load and loads again on retry', async () => {

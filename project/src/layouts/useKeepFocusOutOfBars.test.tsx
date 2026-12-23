@@ -10,12 +10,10 @@ function placeAt(element: Element | null, top: number, bottom: number) {
 }
 
 function Screen() {
-  const header = useRef<HTMLElement>(null);
   const tabs = useRef<HTMLElement>(null);
-  useKeepFocusOutOfBars(header, tabs);
+  useKeepFocusOutOfBars(tabs);
   return (
     <>
-      <header ref={header}>Шапка</header>
       <div className="app-layout-notices">Отметка не сохранилась</div>
       <button type="button">Строка</button>
       <nav ref={tabs}>Вкладки</nav>
@@ -26,13 +24,12 @@ function Screen() {
 describe('useKeepFocusOutOfBars', () => {
   afterEach(() => vi.restoreAllMocks());
 
-  it('scrolls a focused control out from under the notice that sticks below the header', () => {
+  it('scrolls a focused control out from under the notice that sticks to the top', () => {
     const scrollBy = vi.spyOn(window, 'scrollBy').mockImplementation(() => undefined);
     render(<Screen />);
-    placeAt(screen.getByRole('banner'), 0, 60);
-    placeAt(screen.getByText('Отметка не сохранилась'), 60, 150);
+    placeAt(screen.getByText('Отметка не сохранилась'), 10, 100);
     placeAt(screen.getByRole('navigation'), 700, 760);
-    placeAt(screen.getByRole('button'), 100, 140);
+    placeAt(screen.getByRole('button'), 50, 90);
     screen.getByRole('button').focus();
     expect(scrollBy).toHaveBeenCalledWith(0, -50);
   });

@@ -172,3 +172,67 @@
   anchor: L354
   x: -6956.5
   y: -6402.9
+
+- id: landmark-evelyn-andrews-antiques
+  title:
+    ru: "Магазин Evelyn Andrews Antiques"
+    en: "Evelyn Andrews Antiques"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-halifax-statue-shop
+  - ch3-halifax-motel-place
+  layer: landmark
+  region: grassrivers
+  landmark_hint:
+    ru: "Capri, рядом с мотелем Sweetbay Inn."
+    en: "Capri, next to the Sweetbay Inn motel."
+  available_from: chapter-3
+
+- id: landmark-sloppy-mollys
+  title:
+    ru: "Бар Sloppy Molly's"
+    en: "Sloppy Molly's"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-missing-link-start
+  layer: landmark
+  region: grassrivers
+  landmark_hint:
+    ru: "Watson Bay. Здесь Андреа ждёт Люсию в начале The Missing Link."
+    en: "Watson Bay. Andrea waits for Lucia here at the start of The Missing Link."
+  available_from: chapter-3
+
+- id: landmark-venture-apartments
+  title:
+    ru: "Venture Apartments"
+    en: "Venture Apartments"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-bricked-up-start
+  - ch3-bricked-up-red-door
+  layer: landmark
+  region: vice-city
+  district: rockridge
+  landmark_hint:
+    ru: "Rockridge. Дом из миссии Bricked Up."
+    en: "Rockridge. The building from the mission Bricked Up."
+  available_from: chapter-3
+
+- id: landmark-raul-compound
+  title:
+    ru: "База Рауля"
+    en: "Raul's compound"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-safe-word-start
+  layer: landmark
+  region: vice-city
+  district: stockyard
+  landmark_hint:
+    ru: "Stockyard. Здесь даёт задания Николь и стоит тренировочный сейф."
+    en: "Stockyard. Nicole gives jobs here, and the practice safe is here too."
+  available_from: chapter-3

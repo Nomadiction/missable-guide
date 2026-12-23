@@ -196,14 +196,17 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: vgc-gone-fishing
         note: "Необязательные деньги в трейлере"
       - source: powerpyx-gone-fishing
         note: "Бело-красный трейлер, пропускается"
+      - source: screenrant-ch1-missables
+        note: "Дополнительные деньги, обыскать до ухода из лагеря"
 
   - id: ch1-gone-fishing-ends-at-house
     statement:

@@ -36,6 +36,7 @@ sections:
       - sf-kirk-effigies
       - sf-kirk-finale-place
       - sf-kirk-first-pay
+      - sf-kirk-truck
   - id: chapter-2
     title:
       ru: "С главы 2"
@@ -63,6 +64,9 @@ sections:
       - sf-moses-nightblade
       - sf-bret-unlock
       - sf-alvan-relationship
+      - sf-alvan-tip-line
+      - sf-alvan-report-body
+      - sf-alvan-mine
   - id: chapter-3
     title:
       ru: "С главы 3"
@@ -130,6 +134,10 @@ sections:
       - sf-shayna-route
       - sf-shayna-raph
       - sf-shayna-loot
+      - ch4-shayna-raph-gun
+      - ch4-shayna-loot
+      - ch4-shayna-split
+      - ch4-shayna-leave
       - sf-pete-mission-names
       - sf-randy-mamba-place
       - sf-randy-thrax-place
@@ -154,6 +162,14 @@ sections:
       - sf-dodos-wait-text
       - sf-dodos-finale-start
       - sf-scarlet-sun
+      - sf-merle-meeting
+      - sf-merle-route
+      - sf-merle-worker
+      - sf-merle-console
+      - sf-merle-chamber
+      - sf-freddie-any-chapter
+      - sf-freddie-tower
+      - sf-freddie-drones
 
 claims:
   - id: sf-kirk-start
@@ -216,8 +232,8 @@ claims:
 
   - id: sf-kyle
     statement:
-      ru: "Цепочка Кайла Маккиттрика из трёх заданий открывается в главе 2 листовкой Pilot Wanted у ресепшена Starlet Motel в Port Gellhorn. Играть можно за обоих героев."
-      en: "Kyle McKittrick's three-job chain unlocks in Chapter 2 with the Pilot Wanted flyer at the Starlet Motel reception in Port Gellhorn. You can play it as either character."
+      ru: "Цепочка Кайла Маккиттрика из трёх заданий открывается в главе 2 листовкой Pilot Wanted у ресепшена мотеля Starlet к востоку от Port Gellhorn. Играть можно за обоих героев."
+      en: "Kyle McKittrick's three-job chain unlocks in Chapter 2 with the Pilot Wanted flyer at the reception of the Starlet Motel, east of Port Gellhorn. You can play it as either character."
     status: verified
     confidence: medium
     spoiler: 2
@@ -572,7 +588,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
-    chapter_min: 4
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -986,8 +1002,8 @@ claims:
 
   - id: sf-eddie-demand
     statement:
-      ru: "На крыше Эдди требует вложить $50 000 в его криптовалюту. Если заплатить, вы получите только картинку NFT. С крыши уходят на мотоцикле по солнечным панелям."
-      en: "On the roof Eddie demands that you invest $50,000 in his crypto. If you pay, all you get is an NFT image. You leave the roof on a motorcycle over the solar panels."
+      ru: "На крыше Эдди требует вложить $50 000 в его криптовалюту. Если заплатить, вы получите только картинку NFT. С крыши уходят на велосипеде по солнечным панелям."
+      en: "On the roof Eddie demands that you invest $50,000 in his crypto. If you pay, all you get is an NFT image. You leave the roof on a bicycle over the solar panels."
     status: disputed
     confidence: low
     spoiler: 2
@@ -1072,6 +1088,86 @@ claims:
         note: "$1500, $1200, $5000"
       - source: vgc-shayna
         note: "Те же суммы"
+
+  - id: ch4-shayna-raph-gun
+    statement:
+      ru: "В доме Рафа Шейна достанет пистолет. Отговорите её: если велеть ей стрелять, сцена закончится быстро."
+      en: "At Raph's house Shayna pulls a gun. Talk her down: if you tell her to shoot, the scene ends quickly."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-shayna
+        note: "Уговоры продлевают сцену, выстрел обрывает"
+      - source: vgc-shayna
+        note: "То же"
+      - source: powerpyx-shayna-walk
+        note: "Советует сначала уговорить"
+
+  - id: ch4-shayna-loot
+    statement:
+      ru: "Пока Шейна ругается с Рафом, обыщите кухонный стол и спальню справа: там добра на $1 500."
+      en: "While Shayna argues with Raph, search the kitchen table and the bedroom on the right: there's $1,500 worth of loot."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-shayna
+        note: "$1500, стол и спальня справа"
+      - source: powerpyx-shayna-walk
+        note: "То же"
+      - source: keengamer-shayna
+        note: "То же, до стрельбы"
+      - source: theclick-shayna
+        note: "То же"
+
+  - id: ch4-shayna-split
+    statement:
+      ru: "В дом Рафа придут трое бандитов. Если договориться с ними, останется наркотиков на $1 200. Если застрелить всех троих, доля Люсии будет около $5 000."
+      en: "Three gang members come to Raph's house. Talk them down and you're left with $1,200 worth of narcotics. Shoot all three and Lucia's share is about $5,000."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-shayna
+        note: "$1200 или около $5000"
+      - source: powerpyx-shayna-walk
+        note: "То же"
+      - source: keengamer-shayna
+        note: "То же"
+      - source: theclick-shayna
+        note: "То же"
+
+  - id: ch4-shayna-leave
+    statement:
+      ru: "Поделив сумку с Шейной, быстро уезжайте из Southside, пока не приехала полиция: на этом миссия закончится."
+      en: "Once you've split the bag with Shayna, get out of Southside before the police arrive: that ends the mission."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-shayna
+        note: "Уехать, пока полиция не заметила"
+      - source: vgc-shayna
+        note: "Уйти до приезда полиции"
+      - source: powerpyx-shayna-walk
+        note: "То же, миссия закончена"
 
   - id: sf-shayna-no-trophy
     statement:
@@ -1661,14 +1757,14 @@ claims:
     statement:
       ru: "На финал цепочки Алвана, Missing Person, идите в одиночку: тогда вы попадёте в заброшенную шахту, где лежат Island Poacher FF-50, Mahi Nipper .38 и Mason and Keen Longshot. Вдвоём задание закончится на складе, и шахты не будет."
       en: "Go to Missing Person, the finale of Alvan's chain, alone: then you reach the abandoned mine with the Island Poacher FF-50, Mahi Nipper .38 and Mason and Keen Longshot. As a pair, the job ends in the warehouse and you never see the mine."
-    status: verified
-    confidence: medium
+    status: disputed
+    confidence: low
     spoiler: 2
     chapter_min: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: vgc-missing-persons
         note: "Шахта и оружие, если прийти одному"
@@ -1676,6 +1772,13 @@ claims:
         note: "То же"
       - source: pushsquare-alvan
         note: "В одиночку задание длиннее"
+    variants:
+      - statement:
+          ru: "В шахте нет ничего интересного, кроме очков Алвана."
+          en: "There's nothing of interest in the mine except Alvan's glasses."
+        sources:
+          - source: vandal-alvan
+            note: "Из ценного в шахте только очки Алвана"
 
   - id: sf-moses-yosemite-futo
     statement:
@@ -2350,3 +2453,212 @@ claims:
         note: "То же"
       - source: vandal-alvan
         note: "То же"
+
+  - id: sf-merle-meeting
+    statement:
+      ru: "В Frank's Waffles подойдите к пожилому мужчине в синей рубашке, который сидит за столиком: это доктор Мерл."
+      en: "At Frank's Waffles, go up to the older man in a blue shirt sitting in a booth: that's Dr. Merle."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-final-flush
+        note: "Пожилой мужчина в синей рубашке"
+      - source: vandal-dr-merle
+        note: "Мужчина в синей рубашке"
+      - source: vgc-final-flush
+        note: "Сидит за столиком"
+
+  - id: sf-merle-route
+    statement:
+      ru: "На очистную станцию на Gloriana Key доктор Мерл ведёт голосом, маркера на карте нет: сначала на юг, потом на восток."
+      en: "Dr. Merle talks you to the sewage plant on Gloriana Key, with no map marker: first south, then east."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-dr-merle
+        note: "Без маркера: юг, потом восток через мосты"
+      - source: beebom-final-flush
+        note: "Миникарта маршрут не показывает: юг, потом восток"
+      - source: vandal-dr-merle
+        note: "То же"
+
+  - id: sf-merle-worker
+    statement:
+      ru: "Если у станции на Gloriana Key к вам с доктором Мерлом подойдёт рабочий, выберите ответ Defuse."
+      en: "If a worker comes up to you and Dr. Merle at the plant on Gloriana Key, choose Defuse."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-final-flush
+        note: "Вариант Defuse"
+      - source: vandal-dr-merle
+        note: "Вариант с тем же смыслом, успокоить рабочего"
+      - source: beebom-final-flush
+        note: "Поговорить с рабочими и разрядить обстановку"
+
+  - id: sf-merle-console
+    statement:
+      ru: "На очистной станции поднимитесь к пульту и нажмите слева среднюю и нижнюю кнопки: все лампы станут зелёными. Потом потяните рычаг, и в полу откроется спуск."
+      en: "At the sewage plant, go up to the console and press the middle and bottom buttons on the left until every light is green. Then pull the lever, and a way down opens in the floor."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-final-flush
+        note: "Средняя и нижняя кнопки слева, рычаг, лестница вниз"
+      - source: pushsquare-dr-merle
+        note: "То же"
+      - source: vandal-dr-merle
+        note: "Все лампы зелёные, потом рычаг"
+
+  - id: sf-merle-chamber
+    statement:
+      ru: "Когда доктор Мерл встанет в камеру, нажмите кнопку, а потом зайдите в неё сами: вы очнётесь у себя в убежище, и задание засчитается."
+      en: "When Dr. Merle is in the chamber, press the button, then step in yourself: you wake up at your safehouse and the job is done."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-final-flush
+        note: "Кнопка, камера, убежище"
+      - source: beebom-final-flush
+        note: "То же"
+      - source: pushsquare-dr-merle
+        note: "То же"
+
+  - id: sf-freddie-any-chapter
+    statement:
+      ru: "Задание Фредди можно начать в любой главе и за любого героя."
+      en: "You can start Freddie's job in any chapter and as either character."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-freddie
+        note: "Любая глава, Джейсон или Люсия"
+      - source: keengamer-hurricane
+        note: "То же"
+
+  - id: sf-freddie-tower
+    statement:
+      ru: "На вторую проверку базы Фредди заходите через вышку в северо-восточном углу: поднимитесь на первый ярус и прыгайте через забор."
+      en: "For the second test of Freddie's compound, use the tower in the northeast corner: climb to the first level and jump over the fence."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-freddie
+        note: "Водонапорная башня на северо-востоке, первый ярус"
+      - source: pushsquare-freddie
+        note: "Первая лестница вышки, прыжок через забор"
+      - source: keengamer-hurricane
+        note: "Башня на северо-востоке"
+
+  - id: sf-freddie-drones
+    statement:
+      ru: "Бункер Фредди охраняют дроны, которые взрываются при касании: в первый раз их два, во второй сначала два, потом ещё три. Сбивайте их издалека."
+      en: "Exploding drones guard Freddie's bunker: two the first time, then two and three more the second time. Shoot them down before they reach you."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-freddie
+        note: "Два дрона, потом группы из двух и трёх"
+      - source: pushsquare-freddie
+        note: "То же"
+      - source: keengamer-hurricane
+        note: "То же"
+
+  - id: sf-kirk-truck
+    statement:
+      ru: "Первое задание Кирка начинается ночью у его грузовика на Pelican River."
+      en: "Kirk's first job starts at night by his truck on the Pelican River."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-skunk-ape
+        note: "У грузовика рядом с Pelican River, после темноты"
+      - source: vgc-skunk-ape
+        note: "У грузовика на Pelican River, ночью"
+
+  - id: sf-alvan-tip-line
+    statement:
+      ru: "Плакат Missing Persons висит в офисе мотеля Starlet. Осмотрите его, и в контактах появится Kelly County Tip Line."
+      en: "There's a Missing Persons poster in the Starlet Motel office. Look at it and Kelly County Tip Line appears in your contacts."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-missing-persons-alvan
+        note: "Офис мотеля, контакт появляется"
+      - source: vgc-missing-persons
+        note: "То же"
+
+  - id: sf-alvan-report-body
+    statement:
+      ru: "Каждую находку в цепочке Алвана осмотрите и выберите Report Body. После третьей вам перезвонят и позовут на склад."
+      en: "Examine each find in Alvan's chain and choose Report Body. After the third you get a call back and are told to go to the warehouse."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-missing-persons
+        note: "Report Body, потом обратный звонок"
+      - source: keengamer-missing-persons-alvan
+        note: "То же"
+
+  - id: sf-alvan-mine
+    statement:
+      ru: "Шахта из финала цепочки Алвана стоит в округе Lummox, рядом с Dawson Dam. Игра переключит вас на второго героя: разберите камни, освободите напарника и догоните Алвана."
+      en: "The mine in the finale of Alvan's chain is in Lummox County, near Dawson Dam. The game switches you to the other character: clear the rocks, free your partner and go after Alvan."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-missing-persons-alvan
+        note: "Шахта у Dawson Dam, камни, погоня"
+      - source: pushsquare-alvan
+        note: "То же, округ Lummox"

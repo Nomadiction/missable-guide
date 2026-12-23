@@ -1,5 +1,7 @@
 import { useId, useState, type ReactNode } from 'react';
 
+import { Icon } from './Icon';
+
 export interface DisclosureProps {
   label: string;
   children: ReactNode;
@@ -20,6 +22,7 @@ export function Disclosure({ label, children }: DisclosureProps) {
         onClick={() => setOpen(!open)}
       >
         {label}
+        <Icon name="chevron" />
       </button>
       {open && (
         <div className="kit-disclosure-panel" id={panelId}>

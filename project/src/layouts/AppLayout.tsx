@@ -1,11 +1,10 @@
-import { useCallback, useEffect, useRef } from 'react';
+import { useCallback, useRef } from 'react';
 import { Link, Outlet, useLocation, useNavigate } from 'react-router';
 
 import { useDocumentLanguage } from '../libs/i18n/useDocumentLanguage';
 import { useStrings } from '../libs/i18n/useStrings';
 import type { IconName } from '../libs/kit/constants/icons';
 import { Icon } from '../libs/kit/Icon';
-import { riseIn } from '../libs/kit/riseIn';
 import { VisuallyHidden } from '../libs/kit/VisuallyHidden';
 import { buildPath } from '../libs/routing/buildPath';
 import { ROUTES } from '../libs/routing/constants/routes';
@@ -16,6 +15,7 @@ import { useTelegramBackButton } from '../libs/telegram/useTelegramBackButton';
 import { useTelegramSettingsButton } from '../libs/telegram/useTelegramSettingsButton';
 import './appLayout.css';
 import { useKeepFocusOutOfBars } from './useKeepFocusOutOfBars';
+import { useScreenEntrance } from './useScreenEntrance';
 
 export function AppLayout() {
   const strings = useStrings();
@@ -37,19 +37,15 @@ export function AppLayout() {
   useTelegramBackButton(pathname !== ROUTES.home && pathname !== ROUTES.welcome, goBack);
   const openSettings = useCallback(() => void navigate(buildPath('settings')), [navigate]);
   useTelegramSettingsButton(!isWelcome, openSettings);
-  const headerRef = useRef<HTMLElement>(null);
   const tabsRef = useRef<HTMLElement>(null);
   const screenRef = useRef<HTMLElement>(null);
-  useEffect(() => riseIn(screenRef.current), [pathname]);
-  useKeepFocusOutOfBars(headerRef, tabsRef);
+  useScreenEntrance(screenRef, pathname, section);
+  useKeepFocusOutOfBars(tabsRef);
   return (
     <div className="app-layout" data-tabs={!isWelcome}>
-      <header className="app-layout-header" ref={headerRef}>
-        <Link className="app-layout-home" to={buildPath('home')}>
-          {strings.appTitle}
-        </Link>
-        {/* Before the first answers every link would only lead back here. */}
-        {!isWelcome && (
+      {/* Before the first answers every link would only lead back here. */}
+      {!isWelcome && (
+        <header className="app-layout-header">
           <nav aria-label={strings.tools}>
             <Link to={buildPath('search')}>
               <Icon name="search" />
@@ -60,8 +56,8 @@ export function AppLayout() {
               <VisuallyHidden>{strings.settings}</VisuallyHidden>
             </Link>
           </nav>
-        )}
-      </header>
+        </header>
+      )}
       <main className="app-layout-main" ref={screenRef}>
         <Outlet />
       </main>
@@ -70,7 +66,9 @@ export function AppLayout() {
         <nav className="app-layout-tabs" aria-label={strings.sections} ref={tabsRef}>
           {tabs.map((tab) => (
             <Link key={tab.section} to={tab.to} aria-current={section === tab.section ? 'page' : undefined}>
-              <Icon name={tab.icon} />
+              <span className="app-layout-tab-icon">
+                <Icon name={tab.icon} />
+              </span>
               {tab.label}
             </Link>
           ))}

@@ -124,7 +124,7 @@ claims:
 
   - id: completion-exploration
     statement:
-      ru: "Для группы Exploration & Activities в чеклисте 100% нужно вот что. Находки и коллекции: 5 наборов Кентона, 15 наборов карт, 100 точек WAiNK, 33 подводные находки, 30 журналов и книг, 15 медитаций, 100 фламинго, 2 плейлиста и 70 стилей. Активности: 30 гонок, 10 золотых гоночных испытаний, 42 золота в тире, 4 видеоигры, 5 соперников в бильярде, 2 мини-гольфа, 90 бросков в кольцо, 42 гонки дронов, 300 трюков, 70 испытаний и 15 колод мишеней Брета."
+      ru: "Для группы Exploration & Activities в чеклисте 100% нужно вот что. Находки и коллекции: 5 наборов Кентона, 15 наборов карточек, 100 точек WAiNK, 33 подводные находки, 30 журналов и книг, 15 медитаций, 100 фламинго, 2 плейлиста и 70 стилей. Активности: 30 гонок, 10 золотых гоночных испытаний, 42 золота в тире, 4 видеоигры, 5 соперников в бильярде, 2 мини-гольфа, 90 бросков в кольцо, 42 гонки дронов, 300 трюков, 70 испытаний и 15 колод мишеней Брета."
       en: "Here is what the Exploration & Activities group of the 100% checklist needs. Finds and collections: 5 Kenton sets, 15 card sets, 100 WAiNK spots, 33 underwater discoveries, 30 magazines and books, 15 meditations, 100 flamingos, 2 playlists and 70 styles. Activities: 30 races, 10 race challenge golds, 42 shooting range golds, 4 video games, 5 pool opponents, 2 mini golf, 90 hoops, 42 drone time trials, 300 stunts, 70 challenges and 15 of Bret's target decks."
     status: verified
     confidence: medium
@@ -295,7 +295,7 @@ claims:
 
   - id: collect-cards
     statement:
-      ru: "Всего в игре 480 карт в 18 наборах. Для 100% хватит 15 наборов."
+      ru: "Всего в игре 480 карточек в 18 наборах. Для 100% хватит 15 наборов."
       en: "There are 480 cards in 18 sets. You need 15 sets for 100%."
     status: verified
     confidence: medium
@@ -313,7 +313,7 @@ claims:
 
   - id: collect-cards-pawn
     statement:
-      ru: "Карты можно продавать в ломбарде: дают примерно от $20 до $1 000 и больше. Проданная карта всё равно остаётся в коллекции."
+      ru: "Карточки можно продавать в ломбарде: дают примерно от $20 до $1 000 и больше. Проданная карточка всё равно остаётся в коллекции."
       en: "You can sell cards at the pawn shop for roughly $20 to $1,000 and more. A sold card still stays in your collection."
     status: verified
     confidence: medium
@@ -329,7 +329,7 @@ claims:
 
   - id: collect-cards-missable
     statement:
-      ru: "После главы 2 часть карт набора Delights Dancers уже не достать, но на 100% это не влияет."
+      ru: "После главы 2 часть карточек набора Delights Dancers уже не достать, но на 100% это не влияет."
       en: "After Chapter 2 you can no longer get some of the Delights Dancers cards, but that doesn't affect 100%."
     status: verified
     confidence: medium
@@ -339,13 +339,13 @@ claims:
     checked_at: 2026-12-10
     sources:
       - source: redbull-card-sets
-        note: "Две карты"
+        note: "Две карточки"
       - source: gfinity-cards
-        note: "Карта Vicki"
+        note: "Карточка Вики"
 
   - id: collect-cards-trophy
     statement:
-      ru: "Соберите 3 полных набора карт, и получите трофей Don't Touch My Deck (серебро)."
+      ru: "Соберите 3 полных набора карточек, и получите трофей Don't Touch My Deck (серебро)."
       en: "Complete 3 card sets to get the Don't Touch My Deck trophy (silver)."
     status: verified
     confidence: low

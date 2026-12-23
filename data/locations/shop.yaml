@@ -247,6 +247,23 @@
   available_from: chapter-1
   available_until: chapter-1
 
+- id: shop-donnie-trailer
+  title:
+    ru: "Скупщик, трейлер Донни"
+    en: "Donnie's Trailer, fence"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - ch1-donnie-trailer-landmark
+  - find-lost-drugs-deadline
+  layer: shop
+  region: leonida-keys
+  landmark_hint:
+    ru: "Key Lento, рядом с вышкой Badger R&D Tower. Скупает только до миссии Swamped."
+    en: "Key Lento, next to Badger R&D Tower. Buys only until the mission Swamped."
+  available_from: chapter-1
+  available_until: chapter-1
+
 - id: shop-chucks-tackle
   title:
     ru: "Chuck's Tackle & Shot"

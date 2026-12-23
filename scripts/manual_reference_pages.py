@@ -1,6 +1,7 @@
 """Reference pages of the manual and their part of the coverage report.
 
-Pages: controls, settings, cheats, missions, endings, places, points on the map, collections, vehicles and trophies.
+Pages: controls, settings, cheats, missions, endings, places, points on the map, collections, vehicles, trophies
+and guides.
 
 A record is shown when every claim it rests on is published, the same rule as for tips.
 A kind without any records gets no page, and chapters never get one: they head the missions page.
@@ -13,6 +14,7 @@ from typing import NamedTuple
 
 import datamodel
 import manual_collectible_page
+import manual_guide_page
 import manual_location_page
 import manual_region_page
 import manual_story_pages
@@ -28,6 +30,7 @@ from game_reference import (
     SETTINGS_PAGE_NAME,
     parse_press,
 )
+from guide_reference import GUIDES_PAGE_NAME, collect_guides_with_claims
 from location_reference import LOCATIONS_PAGE_NAME
 from manual_labels import COVERAGE_LABELS, COVERAGE_LANG, LABELS, REFERENCE_LABELS
 from manual_markdown import render_patch_line
@@ -124,6 +127,12 @@ def _list_reference_kinds(dataset: Dataset) -> tuple[_ReferenceKind, ...]:
         ),
         _ReferenceKind(VEHICLES_PAGE_NAME, dataset.vehicles, manual_vehicle_page.render_vehicles_body, warning_key=None),
         _ReferenceKind(TROPHIES_PAGE_NAME, dataset.trophies, manual_trophy_page.render_trophies_body, warning_key=None),
+        _ReferenceKind(
+            GUIDES_PAGE_NAME,
+            collect_guides_with_claims(dataset.guides),
+            manual_guide_page.render_guides_body,
+            warning_key=None,
+        ),
     )
 
 

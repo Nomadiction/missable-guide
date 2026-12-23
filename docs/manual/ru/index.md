@@ -32,7 +32,7 @@
 
 - [100%: чеклист, коллекции, трофеи](completion-100.md)
 - [Трофеи PS5](trophies.md)
-- [Коллекции: карты, сокровища, журналы, фламинго, стили](collectibles-items.md)
+- [Коллекции: карточки, сокровища, журналы, фламинго, стили](collectibles-items.md)
 - [Коллекции: WAiNK, машины, животные, оружие, медитации](collectibles-discovery.md)
 - [Места коллекций: сокровища Кентона и билборды Peewees](collection-spots.md)
 - [Места медитации](meditation-spots.md)
@@ -94,3 +94,4 @@
 - [Коллекции](collectibles.md)
 - [Машины](vehicle-list.md)
 - [Трофеи](trophy-list.md)
+- [Подробные карточки](guides.md)

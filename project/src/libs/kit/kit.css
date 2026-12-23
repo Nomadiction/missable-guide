@@ -29,8 +29,13 @@ p {
 }
 
 .kit-screen-title {
-  margin: 0 0 var(--space-item);
-  font-size: var(--font-size-title);
+  margin: 0 0 var(--space-screen);
+  font-size: var(--font-size-hero);
+  font-weight: 800;
+  line-height: 1.13;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
 }
 
 .kit-screen-title:focus {
@@ -38,20 +43,16 @@ p {
 }
 
 .kit-section {
-  margin-block: var(--space-section);
+  margin-block: var(--space-block);
 }
 
-/* A caption over its group, as in Telegram's settings, so the groups carry the screen. */
 .kit-section-title {
-  margin: 0 0 var(--space-tight);
-  color: var(--color-section-header);
-  font-size: var(--font-size-small);
-  font-weight: 600;
-}
-
-/* Over a group the caption lines up with the words in its rows. */
-.kit-section:has(> .kit-row-list) > .kit-section-title {
-  padding-inline: var(--space-item);
+  margin: 0 0 var(--space-item);
+  font-size: var(--font-size-section);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: -0.01em;
+  text-wrap: balance;
 }
 
 .kit-text-hint {
@@ -64,14 +65,22 @@ p {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: var(--space-tight);
   min-height: var(--target-control);
-  padding: 0 var(--space-section);
-  border: 1px solid var(--color-accent);
+  padding: var(--space-snug) var(--space-section);
+  border: 0;
   border-radius: var(--radius-control);
   font: inherit;
   font-weight: 600;
+  line-height: var(--line-height-tight);
   cursor: pointer;
   transition: transform var(--motion-press) var(--motion-ease);
+}
+
+/* The one main action of a screen, as wide as the reading column. */
+.kit-button[data-wide] {
+  width: 100%;
+  min-height: var(--target-row);
 }
 
 .kit-button:active {
@@ -84,15 +93,11 @@ p {
 }
 
 .kit-button[data-variant='secondary'] {
-  background: transparent;
+  background: var(--color-accent-soft);
   color: var(--color-link);
 }
 
-/* Stays a secondary button with a check, so ten bookmarked facts do not read as ten calls to action. */
-.kit-button[aria-pressed='true'] {
-  border-color: var(--color-accent);
-}
-
+/* A check beside the same words, so the on state reads by more than colour. */
 .kit-button[aria-pressed='true']::before {
   /* The first line is for webviews without alt text in content, which drop the whole second line. */
   content: '\2713\00a0';
@@ -115,7 +120,7 @@ p {
 /* A hint right under a list reads as the list's own footnote, so it keeps a gap and lines up with the words. */
 .kit-row-list + .kit-text-hint {
   margin-top: var(--space-item);
-  padding-inline: var(--space-item);
+  padding-inline: var(--space-screen);
 }
 
 .kit-row-list > li {
@@ -133,12 +138,12 @@ p {
   position: absolute;
   top: 0;
   right: 0;
-  left: var(--space-item);
+  left: var(--space-screen);
   border-top: 1px solid var(--color-separator);
 }
 
 .kit-row-list > li:has(.kit-icon-tile) + li:has(.kit-icon-tile)::before {
-  left: calc(2 * var(--space-item) + var(--icon-tile-size));
+  left: calc(var(--space-screen) + var(--space-item) + var(--icon-tile-size));
 }
 
 /* A control beside the link takes its own width, and the link the rest of the line. */
@@ -155,7 +160,7 @@ p {
   align-items: center;
   gap: var(--space-item);
   min-height: var(--target-row);
-  padding: var(--space-item);
+  padding: var(--space-item) var(--space-screen);
   color: var(--color-text);
   text-decoration: none;
 }
@@ -211,6 +216,13 @@ p {
   stroke-width: var(--icon-stroke);
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+
+/* A chevron after words is as tall as they are, and thicker, so it reads as part of the line. */
+:is(.kit-link-row-chevron, .kit-more-link, .kit-disclosure-button, .kit-link-card-meta) .kit-icon {
+  width: var(--chevron-size);
+  height: var(--chevron-size);
+  stroke-width: 2.25;
 }
 
 .kit-icon[data-filled='true'] {
@@ -278,6 +290,7 @@ p {
   background: none;
   color: var(--color-hint);
   cursor: pointer;
+  transition: transform var(--motion-press) var(--motion-ease);
 }
 
 .kit-icon-toggle[aria-pressed='true'] {
@@ -285,16 +298,83 @@ p {
 }
 
 .kit-icon-toggle:active {
-  background: var(--color-pressed);
+  transform: scale(0.88);
+}
+
+/* The tick of a to-do list. The filled disc springs in from the middle of the ring and the check draws itself. */
+.kit-tick {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: var(--tick-size);
+  height: var(--tick-size);
+  border: 2px solid var(--color-hint);
+  border-radius: 50%;
+  font-size: var(--font-size-small);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.kit-tick::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  opacity: 0;
+  transform: scale(0.4);
+  transition:
+    opacity var(--motion-quick) var(--motion-ease),
+    transform var(--motion-screen) var(--motion-spring);
+}
+
+.kit-tick-check {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--color-accent-text);
+  stroke-width: 2.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+  transition: stroke-dashoffset var(--motion-screen) var(--motion-ease);
+}
+
+[aria-pressed='true'] > .kit-tick {
+  color: transparent;
+}
+
+[aria-pressed='true'] > .kit-tick::before {
+  opacity: 1;
+  transform: none;
+}
+
+[aria-pressed='true'] > .kit-tick > .kit-tick-check {
+  opacity: 1;
+  stroke-dashoffset: 0;
 }
 
 .kit-tile-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
   gap: var(--space-item);
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+/* The first picture leads the grid, so nine tiles do not read as one flat wall. */
+.kit-tile-grid > li:first-child:has(.kit-link-tile-pictured) {
+  grid-column: 1 / -1;
+}
+
+.kit-tile-grid > li:first-child .kit-link-tile-pictured {
+  aspect-ratio: 2 / 1;
 }
 
 .kit-link-tile {
@@ -303,7 +383,7 @@ p {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: 4 / 3;
   border-radius: var(--radius-card);
   background: var(--color-surface);
   color: var(--color-text);
@@ -346,8 +426,10 @@ p {
 }
 
 .kit-link-tile-title {
-  font-weight: 600;
-  font-size: var(--font-size-section);
+  font-weight: 700;
+  font-size: var(--font-size-card);
+  line-height: var(--line-height-tight);
+  text-wrap: balance;
 }
 
 .kit-link-tile-meta {
@@ -362,7 +444,7 @@ p {
   display: flex;
   align-items: center;
   min-height: var(--target-row);
-  padding: var(--space-item);
+  padding: var(--space-item) var(--space-screen);
   color: var(--color-hint);
 }
 
@@ -374,38 +456,184 @@ p {
 
 .kit-card {
   margin: 0 0 var(--space-item);
-  padding: var(--space-item);
+  padding: var(--space-screen);
   border-radius: var(--radius-card);
   background: var(--color-surface);
 }
 
+.kit-card[data-tone='danger'] {
+  background: var(--color-danger-soft);
+}
+
 .kit-card p {
-  margin: 0 0 var(--space-tight);
+  margin: 0 0 var(--space-snug);
+}
+
+.kit-card > :last-child,
+.kit-card-body > :last-child {
+  margin-bottom: 0;
 }
 
 /* A row has the card's inset of its own, so a list in a card takes the card's back and its words line up with the rest. */
 .kit-card .kit-row-list {
-  margin-inline: calc(-1 * var(--space-item));
+  margin-inline: calc(-1 * var(--space-screen));
 }
 
 /* The action keeps a column of its own on the right, so the text never runs under it or moves when it loads. */
 .kit-card:has(> .kit-card-action) {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-tight);
+  position: relative;
+}
+
+/* Only the first line makes room for the controls, so the text under it runs the full width. */
+.kit-card:has(> .kit-card-action) .kit-card-body > :first-child {
+  padding-inline-end: var(--target-control);
+}
+
+.kit-card:has(> .kit-card-action > :nth-child(2)) .kit-card-body > :first-child {
+  padding-inline-end: calc(2 * var(--target-control));
 }
 
 .kit-card-body {
-  flex: 1;
   min-width: 0;
 }
 
 .kit-card-action {
+  position: absolute;
+  inset-block-start: var(--space-tight);
+  inset-inline-end: var(--space-snug);
+  display: flex;
+}
+
+/* A card that opens a screen. Its words are close to the foot, since the controls there carry the lower gap. */
+.kit-link-card {
+  position: relative;
+  padding: var(--space-screen) var(--space-screen) var(--space-tight);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  transition: transform var(--motion-press) var(--motion-ease);
+}
+
+/* Only a press that opens the card moves it, not one on its controls. */
+.kit-link-card:has(a:active) {
+  transform: scale(var(--motion-press-scale));
+}
+
+.kit-link-card-title {
+  margin: 0;
+  font-size: var(--font-size-card);
+  font-weight: 600;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+.kit-link-card-title a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* The link covers the card, so a tap anywhere but on a control opens it. */
+.kit-link-card-title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-card);
+}
+
+.kit-link-card-title a:focus-visible {
+  outline: none;
+}
+
+.kit-link-card-title a:focus-visible::after {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.kit-link-card[data-muted] :is(.kit-link-card-title, .kit-link-card-text) {
+  color: var(--color-hint);
+}
+
+.kit-link-card-text {
+  margin: var(--space-tight) 0 0;
+  color: var(--color-hint);
+  font-size: var(--font-size-small);
+  text-wrap: pretty;
+}
+
+.kit-link-card-foot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-item);
+  margin-top: var(--space-item);
+  border-top: 1px solid var(--color-separator);
+  padding-top: var(--space-tight);
+}
+
+/* Over the link that covers the card. */
+.kit-link-card-foot > button {
+  position: relative;
+}
+
+.kit-link-card-foot > .kit-icon-toggle {
+  margin-inline: auto calc(-1 * var(--space-item));
+}
+
+.kit-link-card-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-hairline);
+  color: var(--color-link);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.kit-worded-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-snug);
+  min-height: var(--target-control);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.kit-worded-toggle[aria-pressed='true'] {
+  color: var(--color-link);
+}
+
+.kit-tick-row {
   display: grid;
-  align-content: start;
-  min-width: var(--target-control);
-  margin-block-start: calc(-1 * var(--space-tight));
-  margin-inline-end: calc(-1 * var(--space-tight));
+  grid-template-columns: auto 1fr;
+  gap: var(--space-item);
+  align-items: start;
+  width: 100%;
+  min-height: var(--target-control);
+  padding: var(--space-snug) 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+
+button.kit-tick-row {
+  cursor: pointer;
+}
+
+.kit-tick-row-text {
+  /* Centres the first line on the tick beside it. */
+  padding-top: 0.125rem;
+  text-wrap: pretty;
+  transition: color var(--motion-quick) var(--motion-ease);
+}
+
+.kit-tick-row[aria-pressed='true'] .kit-tick-row-text {
+  color: var(--color-hint);
 }
 
 .kit-legend {
@@ -447,22 +675,29 @@ p {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-tight);
-  margin: 0 0 var(--space-tight);
+  margin: 0 0 var(--space-snug);
   padding: 0;
   list-style: none;
 }
 
 .kit-badge {
-  display: inline-block;
-  padding: 0 var(--space-tight);
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.375rem;
+  padding: 0 var(--space-snug);
   border-radius: var(--radius-badge);
-  font-size: var(--font-size-small);
+  font-size: var(--font-size-label);
   font-weight: 600;
 }
 
 .kit-badge[data-tone='neutral'] {
-  border: 1px solid var(--color-border);
+  background: var(--color-fill);
   color: var(--color-hint);
+}
+
+.kit-badge[data-tone='accent'] {
+  background: var(--color-accent-soft);
+  color: var(--color-link);
 }
 
 .kit-badge[data-tone='warning'] {
@@ -471,49 +706,96 @@ p {
 }
 
 .kit-badge[data-tone='danger'] {
-  border: 1px solid var(--color-danger);
-  color: var(--color-danger);
+  background: var(--color-danger-soft);
+  color: var(--color-danger-text);
 }
 
 .kit-notice {
   margin: 0 0 var(--space-item);
-  padding: var(--space-item);
+  padding: var(--space-screen);
   border-radius: var(--radius-card);
-  border-left: 4px solid var(--color-link);
-  background: var(--color-surface);
+  background: var(--color-accent-soft);
+}
+
+/* Inside a card a notice is a plate of the card, so its corners follow the card's own. */
+.kit-card .kit-notice {
+  padding: var(--space-item);
+  border-radius: var(--radius-control);
 }
 
 .kit-notice[data-tone='warning'] {
-  border-left-color: var(--color-warning-text);
+  background: var(--color-warning-fill);
+  color: var(--color-warning-text);
 }
 
 .kit-notice[data-tone='danger'] {
-  border-left-color: var(--color-danger);
+  background: var(--color-danger-soft);
 }
 
 .kit-notice p {
-  margin: 0 0 var(--space-tight);
+  margin: 0 0 var(--space-snug);
+}
+
+.kit-notice > :last-child {
+  margin-bottom: 0;
+}
+
+/* On a tinted plate the button takes the plain surface, or its own tint would melt into the plate. */
+.kit-notice .kit-button[data-variant='secondary'] {
+  background: var(--color-surface);
+}
+
+.kit-more-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-hairline);
+  width: fit-content;
+  min-height: var(--target-control);
+  margin-bottom: calc(-1 * var(--space-snug));
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  text-decoration: none;
 }
 
 .kit-disclosure-button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-tight);
   min-height: var(--target-control);
-  padding: var(--space-tight) 0;
+  /* The words end where the card's own inset starts, so the tall target adds no empty line under them. */
+  margin-block-end: calc(-1 * var(--space-snug));
+  padding: 0;
   border: 0;
   background: none;
   color: var(--color-link);
   font: inherit;
   font-size: var(--font-size-small);
+  font-weight: 600;
   cursor: pointer;
 }
 
+.kit-disclosure-button .kit-icon {
+  transform: rotate(90deg);
+  transition: transform var(--motion-quick) var(--motion-ease);
+}
+
+.kit-disclosure-button[aria-expanded='true'] .kit-icon {
+  transform: rotate(-90deg);
+}
+
 .kit-disclosure-panel {
-  margin-top: var(--space-tight);
+  margin-top: var(--space-snug);
   font-size: var(--font-size-small);
   animation: kit-rise var(--motion-screen) var(--motion-ease);
 }
 
-/* Source lists sit close together, so each row keeps the minimum height of a target on its own. */
-.kit-disclosure-panel li {
+.kit-plain-links {
+  margin: 0 0 var(--space-snug);
+  padding-inline-start: var(--space-screen);
+}
+
+/* The links sit close together, so each row keeps the minimum height of a target on its own. */
+.kit-plain-links li {
   min-height: var(--target-list-link);
   padding-block: var(--space-tight);
 }
@@ -525,9 +807,10 @@ p {
 }
 
 .kit-fieldset legend {
-  margin-bottom: var(--space-tight);
+  margin-bottom: var(--space-item);
   padding: 0;
-  font-weight: 600;
+  font-size: var(--font-size-card);
+  font-weight: 700;
 }
 
 .kit-choice {
@@ -552,7 +835,54 @@ p {
   accent-color: var(--color-accent);
 }
 
-/* Chips: one line that scrolls sideways, so a long list of choices does not push the screen's subject down. */
+/* A list of choices stands on one plate, a line between the rows, as in Telegram's own settings. */
+.kit-fieldset:not([data-look='chips'], [data-look='segments']) > .kit-choice-list {
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.kit-fieldset:not([data-look='chips'], [data-look='segments']) .kit-choice {
+  min-height: var(--target-row);
+  padding-inline: var(--space-screen);
+}
+
+.kit-fieldset:not([data-look='chips'], [data-look='segments']) .kit-choice + .kit-choice {
+  /* Drawn as a shadow, so the label is as tall as its row. */
+  box-shadow: inset 0 1px var(--color-separator);
+}
+
+/* Two or three short answers side by side on one track. The picked one is a plate on it. */
+.kit-fieldset[data-look='segments'] .kit-choice-list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  padding: var(--space-tight);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.kit-fieldset[data-look='segments'] .kit-choice {
+  position: relative;
+  min-height: var(--target-control);
+}
+
+.kit-fieldset[data-look='segments'] .kit-choice label {
+  justify-content: center;
+  padding: var(--space-tight) var(--space-snug);
+  border-radius: var(--radius-control);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  line-height: var(--line-height-tight);
+  text-align: center;
+  transition: background-color var(--motion-quick) var(--motion-ease);
+}
+
+.kit-fieldset[data-look='segments'] .kit-choice input:checked + label {
+  background: var(--color-accent);
+  color: var(--color-accent-text);
+}
+
+/* Chips: on a touch screen one line that scrolls sideways, so a long list does not push the screen's subject down. */
 /* A fieldset is as wide as its content by default, which would stretch the page instead of scrolling the row. */
 .kit-fieldset[data-look='chips'] {
   min-inline-size: 0;
@@ -562,11 +892,19 @@ p {
 
 .kit-fieldset[data-look='chips'] .kit-choice-list {
   display: flex;
-  gap: var(--space-tight);
+  gap: var(--space-snug);
   margin-inline: calc(-1 * var(--space-screen));
   padding: var(--space-tight) var(--space-screen);
   overflow-x: auto;
-  scrollbar-width: thin;
+  /* The cut-off chip at the edge says there is more, and a bar under the chips would cover the next control. */
+  scrollbar-width: none;
+}
+
+/* A mouse has no sideways swipe, so every chip is in sight there. */
+@media (hover: hover) and (pointer: fine) {
+  .kit-fieldset[data-look='chips'] .kit-choice-list {
+    flex-wrap: wrap;
+  }
 }
 
 .kit-fieldset[data-look='chips'] .kit-choice {
@@ -576,8 +914,9 @@ p {
   min-height: var(--target-chip);
 }
 
-/* The radio lies unseen over its chip, so a tap lands on it and the keyboard and screen readers keep it. */
-.kit-fieldset[data-look='chips'] .kit-choice input {
+/* The radio or checkbox lies unseen over its plate, so a tap lands on it and the keyboard and screen readers keep it. */
+:is(.kit-fieldset:is([data-look='chips'], [data-look='segments']) .kit-choice, .kit-toggle-row .kit-checkbox-field)
+  input {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -587,58 +926,87 @@ p {
   cursor: pointer;
 }
 
-.kit-fieldset[data-look='chips'] .kit-choice label {
-  padding: 0 var(--space-item);
+:is(.kit-fieldset[data-look='chips'] .kit-choice, .kit-toggle-row .kit-checkbox-field) label {
+  padding: 0 var(--space-screen);
   border-radius: var(--radius-chip);
   background: var(--color-surface);
   color: var(--color-text);
   font-size: var(--font-size-small);
+  font-weight: 600;
   white-space: nowrap;
   cursor: pointer;
+  transition: background-color var(--motion-quick) var(--motion-ease);
 }
 
-.kit-fieldset[data-look='chips'] .kit-choice input:checked + label {
+:is(.kit-fieldset[data-look='chips'] .kit-choice, .kit-toggle-row .kit-checkbox-field) input:checked + label {
   background: var(--color-accent);
   color: var(--color-accent-text);
-  font-weight: 600;
 }
 
-.kit-fieldset[data-look='chips'] .kit-choice input:focus-visible + label {
+:is(.kit-fieldset:is([data-look='chips'], [data-look='segments']) .kit-choice, .kit-toggle-row .kit-checkbox-field)
+  input:focus-visible
+  + label {
   outline: var(--focus-ring);
   outline-offset: 2px;
 }
 
 /* A search field over filters is its own block, since it asks a question of its own. */
+.kit-search + .kit-text-hint {
+  margin-top: var(--space-snug);
+}
+
 .kit-field + .kit-fieldset {
   margin-top: var(--space-section);
 }
 
-.kit-field label {
-  display: block;
-  margin-bottom: var(--space-tight);
-  font-weight: 600;
+.kit-search {
+  position: relative;
+}
+
+.kit-search > .kit-icon {
+  position: absolute;
+  top: 50%;
+  left: var(--space-screen);
+  color: var(--color-hint);
+  transform: translateY(-50%);
+  pointer-events: none;
 }
 
 .kit-field input {
   width: 100%;
-  min-height: var(--target-control);
-  padding: 0 var(--space-item);
+  min-height: var(--target-row);
+  padding: 0 var(--space-screen) 0 calc(var(--space-screen) + var(--icon-size) + var(--space-snug));
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-control);
+  border-radius: var(--radius-chip);
   background: var(--color-surface);
   color: var(--color-text);
   font: inherit;
 }
 
 .kit-skeleton-line {
-  height: 1rem;
+  position: relative;
+  overflow: hidden;
+  height: 4.5rem;
   margin-bottom: var(--space-item);
-  border-radius: var(--radius-badge);
+  border-radius: var(--radius-card);
   background: var(--color-surface);
 }
 
-.kit-skeleton-line:nth-child(odd) {
-  width: 80%;
+/* A light passes over the plates while they wait. It only moves, and only for a player who takes motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .kit-skeleton-line::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, transparent 20%, var(--color-fill) 50%, transparent 80%);
+    animation: kit-shimmer 1.4s linear infinite;
+  }
+}
+
+.kit-disclosure-panel .kit-skeleton-line {
+  height: 1rem;
+  border-radius: var(--radius-badge);
+  background: var(--color-fill);
 }
 
 .kit-live-region {
@@ -686,12 +1054,17 @@ p {
 /* A group like a row list, so the terms of a record read as one block on the page. */
 .kit-field-list {
   margin: 0 0 var(--space-section);
-  padding: 0 var(--space-item);
+  padding: 0 var(--space-screen);
   border-radius: var(--radius-card);
   background: var(--color-surface);
 }
 
+/* Terms in one column and values in the other, so a glance runs down either. */
 .kit-field-list-row {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, 2fr) 3fr;
+  gap: var(--space-item);
+  align-items: baseline;
   padding: var(--space-item) 0;
 }
 
@@ -705,31 +1078,30 @@ p {
 }
 
 .kit-field-list dd {
+  min-width: 0;
   margin: 0;
+  overflow-wrap: break-word;
 }
 
 .kit-bullet-list {
-  margin: 0 0 var(--space-section);
-  padding-left: var(--space-section);
+  margin: 0;
+  padding: var(--space-screen) var(--space-screen) var(--space-tight) calc(var(--space-screen) + var(--space-section));
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
 }
 
 .kit-bullet-list li {
   margin-bottom: var(--space-item);
 }
 
-.kit-accent-block {
-  border-left: var(--border-accent) solid var(--color-danger);
-  border-radius: var(--radius-card);
-}
-
 /* A stack spaces its children by its own gap, so the margins they carry elsewhere are dropped here. */
-.kit-accent-block,
+.kit-stack,
 .kit-record-actions {
   display: grid;
   gap: var(--space-item);
 }
 
-.kit-accent-block > *,
+.kit-stack > *,
 .kit-record-actions > * {
   margin: 0;
 }
@@ -738,9 +1110,12 @@ p {
   margin: 0 0 var(--space-section);
 }
 
-/* A button keeps the width of its words, while the rows around it fill the line. */
-.kit-record-actions > .kit-button {
-  justify-self: start;
+/* The done mark is the first thing to do here, so it stands on a plate as a row does. */
+.kit-record-actions > .kit-checkbox-field {
+  min-height: var(--target-row);
+  padding-inline: var(--space-screen);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
 }
 
 /* Nothing to act on yet (marks still loading, no bookmark): no box, so no gap above the content. */
@@ -758,37 +1133,171 @@ p {
   margin: 0 0 var(--space-item);
 }
 
-.kit-fieldset .kit-checkbox-field {
-  margin: 0;
-}
-
-.kit-pager {
+/* On and off filters as chips. */
+.kit-toggle-row {
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-snug);
   margin-bottom: var(--space-section);
 }
 
-/* A pill on the section background, so a step through a sequence reads as a control. */
-.kit-pager a {
-  display: inline-flex;
-  align-items: center;
+.kit-toggle-row .kit-checkbox-field {
+  position: relative;
+  min-height: var(--target-chip);
+  margin: 0;
+}
+
+.kit-toggle-row .kit-checkbox-field label {
   gap: var(--space-tight);
-  min-height: var(--target-control);
-  padding: 0 var(--space-item);
+}
+
+/* A check as well as a colour says the filter is on. */
+.kit-toggle-row .kit-checkbox-field input:checked + label::before {
+  content: '\2713';
+  content: '\2713' / '';
+}
+
+/* Screens of one kind side by side, such as the chapters. A plate marks the open one. */
+.kit-segments {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  margin: 0 0 var(--space-section);
+  padding: var(--space-tight);
   border-radius: var(--radius-chip);
   background: var(--color-surface);
-  font-size: var(--font-size-small);
-  font-weight: 600;
+  box-shadow: var(--shadow-float);
+}
+
+.kit-segments a {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 2.5rem;
+  border-radius: var(--radius-chip);
+  color: var(--color-hint);
+  font-weight: 700;
   text-decoration: none;
 }
 
-.kit-pager a:active {
-  background: var(--color-pressed);
+.kit-segments a[aria-current='page'] {
+  color: var(--color-accent-text);
 }
 
-/* With no previous link the next one still sits on the right, where "next" reads. */
-.kit-pager-next {
-  margin-left: auto;
+/* As wide as one part of the track, and moved by whole parts, so it slides from one chapter to the next. */
+.kit-segments-thumb {
+  position: absolute;
+  inset: var(--space-tight) auto var(--space-tight) var(--space-tight);
+  width: calc((100% - 2 * var(--space-tight)) / var(--segment-count));
+  border-radius: var(--radius-chip);
+  background: var(--color-accent);
+  transform: translateX(calc(100% * var(--segment-index)));
+  transition: transform var(--motion-screen) var(--motion-ease);
+}
+
+/* Right after a picture the track climbs onto its lower edge. */
+.kit-screen-hero[data-picture] + .kit-segments {
+  z-index: var(--layer-raised);
+  margin-top: calc(-1 * (var(--hero-overlap) + var(--space-section)));
+}
+
+/* Cards in one line a finger scrolls, each stopping at the reading edge. */
+.kit-carousel {
+  display: flex;
+  gap: var(--space-item);
+  margin: 0 calc(-1 * var(--space-screen));
+  padding: 0 var(--space-screen);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--space-screen);
+  scrollbar-width: none;
+  list-style: none;
+}
+
+.kit-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.kit-carousel > li {
+  flex: 0 0 min(17rem, 82%);
+  scroll-snap-align: start;
+}
+
+/* A mouse has no sideways swipe, so every card is in sight there. */
+@media (hover: hover) and (pointer: fine) {
+  .kit-carousel {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    overflow: visible;
+  }
+}
+
+.kit-tip {
+  height: 100%;
+  padding: var(--space-screen);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  text-wrap: pretty;
+}
+
+.kit-tip-number {
+  display: block;
+  margin-bottom: var(--space-tight);
+  color: var(--color-link);
+  font-size: 1.625rem;
+  font-weight: 800;
+  line-height: var(--line-height-tight);
+  font-variant-numeric: tabular-nums;
+}
+
+.kit-ring {
+  flex-shrink: 0;
+  width: var(--ring-size);
+  height: var(--ring-size);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+}
+
+.kit-ring[data-size='large'] {
+  width: var(--ring-size-large);
+  height: var(--ring-size-large);
+}
+
+.kit-ring-line {
+  display: flex;
+  align-items: center;
+  gap: var(--space-section);
+  padding-block: var(--space-snug);
+}
+
+.kit-ring-line .kit-ring {
+  color: var(--color-accent);
+}
+
+.kit-ring-line-value {
+  color: var(--color-text);
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.kit-ring-track {
+  opacity: 0.25;
+}
+
+.kit-ring-value {
+  stroke-dasharray: 1;
+  transition: stroke-dashoffset var(--motion-fill) var(--motion-ease);
+}
+
+/* A round end of a zero-length line would leave a dot on an empty ring. */
+.kit-ring[data-empty] .kit-ring-value {
+  visibility: hidden;
 }
 
 .kit-pair-row {
@@ -832,7 +1341,7 @@ p {
   height: 100%;
   border-radius: inherit;
   background: var(--color-accent);
-  transition: transform var(--motion-screen) var(--motion-ease);
+  transition: transform var(--motion-fill) var(--motion-ease);
 }
 
 .kit-progress-bar[data-done] > .kit-progress-bar-fill {
@@ -932,49 +1441,104 @@ p {
   font: inherit;
 }
 
+/* The head of a screen that has no frame: the title and what stands with it, right on the page. */
 .kit-screen-hero {
   margin: 0 0 var(--space-section);
-  padding: var(--space-section) var(--space-screen) var(--space-item);
-  border-radius: var(--radius-card);
-  background: linear-gradient(135deg, var(--color-hero-tint), var(--color-surface) 70%);
 }
 
 .kit-screen-hero .kit-screen-title {
   margin: 0;
-  font-size: var(--font-size-hero);
+}
+
+.kit-screen-hero-words > .kit-badge-list {
+  margin: var(--space-snug) 0 0;
+}
+
+.kit-screen-hero-eyebrow {
+  margin: 0 0 var(--space-tight);
+  color: var(--color-hint);
+  font-size: var(--font-size-label);
+  font-weight: 700;
+  letter-spacing: 0.05em;
   line-height: var(--line-height-tight);
+  text-transform: uppercase;
 }
 
+/* The height holds the space before the file arrives and the solid base fills it, so the screen does not jump. */
 .kit-screen-hero[data-picture] {
-  display: grid;
-  gap: var(--space-tight);
-  padding: 0;
-  background: none;
-}
-
-/* The ratio holds the space before the file arrives and the solid base fills it, so the screen does not jump. */
-.kit-screen-hero-frame {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 16 / 9;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: var(--hero-height-short);
   border-radius: var(--radius-card);
   background: var(--color-picture-base);
+  color: var(--color-on-scrim);
+}
+
+.kit-screen-hero[data-size='tall'] {
+  min-height: var(--hero-height);
 }
 
 .kit-screen-hero-image {
-  display: block;
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-/* The lower edge darkens to the scrim under the title, so white words read on any frame. */
-.kit-screen-hero-title {
+/* Dark at the top under the buttons and solid under the words, so white reads on any frame. */
+.kit-screen-hero[data-picture] .kit-screen-hero-words {
+  position: relative;
+  padding: 5rem var(--space-screen) var(--space-screen);
+  background: linear-gradient(to top, var(--color-scrim) calc(100% - 5rem), transparent);
+}
+
+.kit-screen-hero[data-picture]:has(+ .kit-segments) .kit-screen-hero-words {
+  padding-bottom: calc(var(--hero-overlap) + var(--space-screen));
+}
+
+.kit-screen-hero[data-picture] .kit-screen-hero-eyebrow {
+  color: inherit;
+}
+
+.kit-screen-hero[data-size='short'][data-picture] .kit-screen-title {
+  font-size: var(--font-size-title);
+  font-weight: 700;
+}
+
+/* On its own dark plate, since the sky of a frame is often as light as the words. */
+.kit-screen-hero-credit {
   position: absolute;
-  inset: auto 0 0;
-  padding: var(--space-section) var(--space-screen) var(--space-item);
-  background: linear-gradient(to top, var(--color-scrim) 45%, transparent);
+  top: calc(var(--layout-inset-top, 0px) + var(--space-item));
+  left: var(--space-item);
+  max-width: calc(100% - 8.5rem);
+  padding: var(--space-tight) var(--space-snug);
+  border-radius: var(--radius-badge);
+  background: var(--color-glass);
   color: var(--color-on-scrim);
+  font-size: var(--font-size-tab);
+  line-height: var(--line-height-tight);
+}
+
+.kit-hero-stat {
+  display: flex;
+  align-items: center;
+  gap: var(--space-item);
+  margin-top: var(--space-item);
+}
+
+.kit-hero-stat p {
+  margin: 0;
+  font-size: var(--font-size-small);
+  line-height: 1.35;
+}
+
+.kit-hero-stat strong {
+  display: block;
+  font-size: var(--font-size-body);
 }
 
 .kit-scheme {
@@ -1002,10 +1566,20 @@ p {
   cursor: pointer;
 }
 
-/* An opened panel rises into place as it fades in, as a new screen does through riseIn. */
+/* An opened panel rises into place as it fades in, as a new screen does through enterScreen. */
 @keyframes kit-rise {
   from {
     opacity: 0;
     transform: translateY(var(--motion-rise));
+  }
+}
+
+@keyframes kit-shimmer {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100%);
   }
 }

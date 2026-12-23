@@ -1,6 +1,6 @@
 id: collectibles-items
 title:
-  ru: "Коллекции: карты, сокровища, журналы, фламинго, стили"
+  ru: "Коллекции: карточки, сокровища, журналы, фламинго, стили"
   en: "Collectibles: cards, treasures, magazines, flamingos, styles"
 spoiler: 1
 chapter_min: 1
@@ -10,7 +10,7 @@ order: 30
 sections:
   - id: cards
     title:
-      ru: "Карты"
+      ru: "Карточки"
       en: "Cards"
     claims:
       - cards-set-names
@@ -21,6 +21,14 @@ sections:
       - cards-focus-hint
       - cards-random-containers
       - cards-delights-choice
+      - cards-delights-vicki
+      - cards-delights-club-card
+      - cards-wrestling-chico-bonez
+      - cards-wrestling-danny-mclean
+      - cards-wrestling-cherry-oglade
+      - cards-wrestling-shovel
+      - cards-wrestling-axel-hughes
+      - cards-wrestling-chrissy-deangelo
   - id: treasures
     title:
       ru: "Сокровища Кентона"
@@ -36,6 +44,8 @@ sections:
       - kenton-trophy
       - kenton-not-missable
       - kenton-progress
+      - kenton-first-sites
+      - kenton-hand-in
   - id: underwater
     title:
       ru: "Подводные находки"
@@ -65,6 +75,10 @@ sections:
       - flamingo-decoys
       - flamingo-break
       - flamingo-progress
+      - flamingo-key-lento
+      - flamingo-lower-keys
+      - flamingo-gellhorn-motels
+      - flamingo-gellhorn-yards
   - id: styles
     title:
       ru: "Стили и часы"
@@ -77,11 +91,15 @@ sections:
       - watches-not-sellable
       - watches-missable
       - styles-progress
+      - styles-jason-goatee
+      - styles-lucia-smoky-blue
+      - styles-tattoo-circles-of-hell
+      - watches-watson-bay
 
 claims:
   - id: cards-set-names
     statement:
-      ru: "Наборов карт 18: Vice City Flamingos, Vice City Narcos, Vice City Manatees, Vice City Club de Futbol, Liberty City Swingers, Liberty City Penetrators, Liberty City Wrath, Los Santos Corkers, Los Santos Panic, Los Santos Pounders, Backyard Wrestling, America's Next Top Hooker, Delights Dancers, Jack of Hearts Dancers, Nine1Nine Dancers, The Legends of Ratface, Right Wing: America's Hero и Ed Comics Universe."
+      ru: "Наборов карточек 18: Vice City Flamingos, Vice City Narcos, Vice City Manatees, Vice City Club de Futbol, Liberty City Swingers, Liberty City Penetrators, Liberty City Wrath, Los Santos Corkers, Los Santos Panic, Los Santos Pounders, Backyard Wrestling, America's Next Top Hooker, Delights Dancers, Jack of Hearts Dancers, Nine1Nine Dancers, The Legends of Ratface, Right Wing: America's Hero и Ed Comics Universe."
       en: "The 18 card sets are Vice City Flamingos, Vice City Narcos, Vice City Manatees, Vice City Club de Futbol, Liberty City Swingers, Liberty City Penetrators, Liberty City Wrath, Los Santos Corkers, Los Santos Panic, Los Santos Pounders, Backyard Wrestling, America's Next Top Hooker, Delights Dancers, Jack of Hearts Dancers, Nine1Nine Dancers, The Legends of Ratface, Right Wing: America's Hero and Ed Comics Universe."
     status: verified
     confidence: medium
@@ -97,7 +115,7 @@ claims:
 
   - id: cards-set-sizes
     statement:
-      ru: "По 36 карт в наборах Jack of Hearts Dancers, Nine1Nine Dancers и трёх наборах комиксов. В Club de Futbol 30 карт, в Delights Dancers 18, в Backyard Wrestling 12, в остальных наборах по 24."
+      ru: "По 36 карточек в наборах Jack of Hearts Dancers, Nine1Nine Dancers и трёх наборах комиксов. В Club de Futbol 30 карточек, в Delights Dancers 18, в Backyard Wrestling 12, в остальных наборах по 24."
       en: "Jack of Hearts Dancers, Nine1Nine Dancers and the three comic card sets have 36 cards each. Club de Futbol has 30, Delights Dancers 18, Backyard Wrestling 12, and the other sets 24 each."
     status: verified
     confidence: low
@@ -113,11 +131,11 @@ claims:
       - source: meowdb-cards
         note: "Те же размеры, Corkers 24"
       - source: redbull-card-sets
-        note: "18 наборов, 480 карт, Corkers 24"
+        note: "18 наборов, 480 карточек, Corkers 24"
 
   - id: cards-value
     statement:
-      ru: "Коллекционная карта приносит деньги, только если её продать. Обычная стоит около $20, а за редкие цветные и металлические варианты дают тысячи."
+      ru: "Коллекционная карточка приносит деньги, только если её продать. Обычная стоит около $20, а за редкие цветные и металлические варианты дают тысячи."
       en: "A collectible card brings money only if you sell it. A standard one fetches about $20, while rare color and metal variants go for thousands."
     status: verified
     confidence: medium
@@ -133,7 +151,7 @@ claims:
 
   - id: cards-progress-menu
     statement:
-      ru: "Прогресс по картам виден в Progress > Collections > Collectible Cards."
+      ru: "Прогресс по карточкам виден в Progress > Collections > Collectible Cards."
       en: "Card progress is shown under Progress > Collections > Collectible Cards."
     status: verified
     confidence: medium
@@ -151,7 +169,7 @@ claims:
 
   - id: cards-collection-box
     statement:
-      ru: "Карты, которые вы не продали, лежат в коллекционной коробке в убежище."
+      ru: "Карточки, которые вы не продали, лежат в коллекционной коробке в убежище."
       en: "Cards you haven't sold are kept in a collection box at the safehouse."
     status: verified
     confidence: medium
@@ -163,11 +181,11 @@ claims:
       - source: pushsquare-cards
         note: "Деревянная коробка в квартире"
       - source: keengamer-cards
-        note: "Проданная карта уходит из коробки"
+        note: "Проданная карточка уходит из коробки"
 
   - id: cards-focus-hint
     statement:
-      ru: "Включите Focus, и коллекционные карты рядом подсветятся. Когда до карты можно дотянуться, появится жёлтый значок."
+      ru: "Включите Focus, и коллекционные карточки рядом подсветятся. Когда до карточки можно дотянуться, появится жёлтый значок."
       en: "Turn on Focus to highlight nearby collectible cards. When one is within reach, a yellow card icon appears."
     status: verified
     confidence: low
@@ -183,7 +201,7 @@ claims:
 
   - id: cards-random-containers
     statement:
-      ru: "Обычные коллекционные карты лежат на постоянных местах. Случайные карты дают жёлтые контейнеры на карте мира."
+      ru: "Обычные коллекционные карточки лежат на постоянных местах. Случайные карточки дают жёлтые контейнеры на карте мира."
       en: "Standard collectible cards sit at fixed spots. Random cards come from the yellow containers around the map."
     status: verified
     confidence: low
@@ -195,16 +213,17 @@ claims:
       - source: pushsquare-cards
         note: "Первый источник"
       - source: redbull-card-sets
-        note: "Жёлтые ящики дают случайные карты"
+        note: "Жёлтые ящики дают случайные карточки"
 
   - id: cards-delights-choice
     statement:
-      ru: "Помогите Фрэнки и танцовщицам в миссии главы 2 Afternoon Delight: только тогда в главе 3 появится одна из карт Delights Dancers."
+      ru: "Помогите Фрэнки и танцорам в миссии главы 2 Afternoon Delight: только тогда в главе 3 появится одна из карточек Delights Dancers."
       en: "Help Frankie and the dancers in the Chapter 2 mission Afternoon Delight: only then does one of the Delights Dancers cards appear in Chapter 3."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 2
+    missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -760,3 +779,297 @@ claims:
         note: "Счётчик по категориям"
       - source: keengamer-tattoo-magazines
         note: "Счётчик тату"
+
+  - id: cards-delights-vicki
+    statement:
+      ru: "Карточка Вики из набора Delights Dancers лежит в ванной офиса мотеля Starlet, но после главы 2 оттуда пропадает. Потом такую же ищите на крыше дома в Southside."
+      en: "The Vicki card from the Delights Dancers set is in the bathroom of the Starlet Motel office, but it's gone from there after Chapter 2. After that, look for it on a rooftop in Southside."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: gamerant-delights-cards
+        note: "Туалет офиса мотеля, запасное место на крыше в Southside"
+      - source: screenrant-deck-trophy
+        note: "Офис мотеля до конца главы 2, потом крыша в Southside"
+
+  - id: cards-delights-club-card
+    statement:
+      ru: "Карточка, которую открывает Afternoon Delight, лежит в клубе Delights Cabaret в Port Gellhorn, забрать её можно с главы 3."
+      en: "The card that Afternoon Delight unlocks is in the Delights Cabaret club in Port Gellhorn. You can take it from Chapter 3 on."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: gamerant-delights-cards
+        note: "Туалет клуба в главе 3, когда клуб снова откроется"
+      - source: screenrant-deck-trophy
+        note: "Delights, только с главы 3"
+
+  - id: kenton-first-sites
+    statement:
+      ru: "Первыми Кентон открывает два места погружений: Nuestra Señora de la Noche и Ética Laxa."
+      en: "Kenton opens two dive sites first: Nuestra Señora de la Noche and Ética Laxa."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-kenton
+        note: "Наборы 1 и 2 доступны первыми"
+      - source: keengamer-kenton
+        note: "Первое сообщение Кентона ведёт к этим двум"
+
+  - id: kenton-hand-in
+    statement:
+      ru: "Собранный набор отвезите Кентону в лавку Island Dreams в Key Lento: следующие места погружений он открывает после сдачи."
+      en: "Take a finished set to Kenton at the Island Dreams shop in Key Lento: he opens the next dive sites once you hand it in."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-kenton
+        note: "Сдача наборов двигает цепочку"
+      - source: keengamer-kenton
+        note: "Звонит со следующим погружением после сдачи набора"
+
+  - id: cards-wrestling-chico-bonez
+    statement:
+      ru: "Карточка Chico Bonez из набора Backyard Wrestling лежит на трибуне у ринга Backyard American Mania, во дворе дома в Hamlet."
+      en: "The Chico Bonez card from the Backyard Wrestling set is on the bleachers by the Backyard American Mania ring, in a backyard in Hamlet."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-wrestling-cards
+        note: "Трибуна у ринга"
+      - source: powerpyx-wrestling-cards
+        note: "Двор с рингом, Hamlet"
+
+  - id: cards-wrestling-danny-mclean
+    statement:
+      ru: "Карточка Danny McLean из набора Backyard Wrestling лежит в Watson Bay, за большим красно-розовым домом: на полу спортивного уголка, под боксёрской грушей."
+      en: "The Danny McLean card from the Backyard Wrestling set is in Watson Bay, behind the big reddish-pink house: on the floor of the small gym area, under the punching bag."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-wrestling-cards
+        note: "Большой красный дом, под грушей"
+      - source: powerpyx-wrestling-cards
+        note: "Розовый дом, спортивный уголок, у груши"
+
+  - id: cards-wrestling-cherry-oglade
+    statement:
+      ru: "Карточка Cherry O'Glade из набора Backyard Wrestling лежит на полу заброшенного жёлтого вагона у Seabell Avenue, на севере округа Mariana."
+      en: "The Cherry O'Glade card from the Backyard Wrestling set is on the floor of the abandoned yellow train car by Seabell Avenue, in northern Mariana County."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-wrestling-cards
+        note: "Жёлтый вагон у Seabell Ave, север Mariana"
+      - source: powerpyx-wrestling-cards
+        note: "Тот же вагон, на полу"
+
+  - id: cards-wrestling-shovel
+    statement:
+      ru: "Карточка Shovel из набора Backyard Wrestling лежит в трейлере на берегу Wild Hog Point, на столике между двумя креслами."
+      en: "The Shovel card from the Backyard Wrestling set is in the beachside trailer at Wild Hog Point, on the small table between two armchairs."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-wrestling-cards
+        note: "Отдельный трейлер, стол между креслами"
+      - source: powerpyx-wrestling-cards
+        note: "Дом на берегу, столик между креслами"
+
+  - id: cards-wrestling-axel-hughes
+    statement:
+      ru: "Карточка Axel Hughes из набора Backyard Wrestling лежит в Ambrosia, на чёрном диване у бело-зелёного трейлера."
+      en: "The Axel Hughes card from the Backyard Wrestling set is in Ambrosia, on a black sofa by a green and white mobile home."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-wrestling-cards
+        note: "Запад Ambrosia, чёрный диван"
+      - source: powerpyx-wrestling-cards
+        note: "Чёрный диван у бело-зелёного трейлера"
+
+  - id: cards-wrestling-chrissy-deangelo
+    statement:
+      ru: "Карточка Chrissy DeAngelo из набора Backyard Wrestling лежит в парке Mount Kalaga, на крыльце домика Boulder Cabin: у входной двери, рядом с рюкзаком."
+      en: "The Chrissy DeAngelo card from the Backyard Wrestling set is in Mount Kalaga park, on the porch of Boulder Cabin: by the front door, next to a backpack."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-wrestling-cards
+        note: "Boulder Cabin, у двери, рядом рюкзак"
+      - source: powerpyx-wrestling-cards
+        note: "То же"
+
+  - id: flamingo-key-lento
+    statement:
+      ru: "В Key Lento пять фламинго с кокаином. Один лежит у дороги к востоку от бара Rusty Anchor, второй стоит у прибрежных камней к северу от магазина The Wonder Whale, третий у дома к югу от Key Lento Kahuna."
+      en: "Key Lento has five cocaine flamingos. One is by the road east of the Rusty Anchor bar, another by the shore rocks north of The Wonder Whale store, a third by a house south of Key Lento Kahuna."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-flamingos
+        note: "Пять, номера 6-10"
+      - source: pushsquare-flamingos
+        note: "Пять, те же три места"
+
+  - id: flamingo-lower-keys
+    statement:
+      ru: "По одному фламинго с кокаином есть на Abismo Key и Corsair Key. На Abismo Key он стоит среди выброшенных пластиковых фламинго, на Corsair Key среди живых, в воде у южной оконечности острова."
+      en: "Abismo Key and Corsair Key have one cocaine flamingo each. On Abismo Key it's among dumped plastic flamingos, on Corsair Key among live ones, in the water at the island's southern tip."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-flamingos
+        note: "Номера 5 и 11"
+      - source: pushsquare-flamingos
+        note: "То же"
+
+  - id: flamingo-gellhorn-motels
+    statement:
+      ru: "В Port Gellhorn фламинго с кокаином стоят у офиса мотеля Avery Inn и в трейлерном парке рядом с мотелем La Cascara, перед маленьким белым домиком."
+      en: "In Port Gellhorn there are cocaine flamingos by the office of the Avery Inn and in the trailer park next to La Cascara Motel, in front of a small white building."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-flamingos
+        note: "Номера 82 и 85"
+      - source: pushsquare-flamingos
+        note: "Те же два места"
+
+  - id: flamingo-gellhorn-yards
+    statement:
+      ru: "В Port Gellhorn проверьте пустой бассейн на Ignatius Road, на западе города, и двор синего дома на Washburn Avenue. Во дворе фламинго много, засчитается один."
+      en: "In Port Gellhorn, check the empty pool on Ignatius Road, on the west side of town, and the yard of the blue house on Washburn Avenue. The yard has several flamingos, and only one counts."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-flamingos
+        note: "Номера 84 и 87"
+      - source: pushsquare-flamingos
+        note: "Те же два места, названия улиц"
+
+  - id: styles-jason-goatee
+    statement:
+      ru: "Журнал Джейсона со стилем Square Goatee лежит в Key Lento, в трейлере к востоку от бара Rusty Anchor: на кровати в спальне."
+      en: "Jason's Square Goatee magazine is in Key Lento, in the trailer east of the Rusty Anchor bar: on the bed in the bedroom."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-styles
+        note: "Трейлер к востоку от бара, кровать"
+      - source: beebom-jason-styles
+        note: "Трейлер напротив бара, кровать"
+      - source: keengamer-magazine-styles
+        note: "То же"
+
+  - id: styles-lucia-smoky-blue
+    statement:
+      ru: "Журнал Люсии с макияжем Smoky Blue лежит в Port Gellhorn, у уличного бассейна мотеля Easy Inn: на земле рядом с шезлонгами."
+      en: "Lucia's Smoky Blue makeup magazine is in Port Gellhorn, by the outdoor pool of the Easy Inn motel: on the ground next to the loungers."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: gamerant-lucia-styles
+        note: "Easy Inn, на земле у шезлонгов"
+      - source: keengamer-magazine-styles
+        note: "То же"
+      - source: pushsquare-styles
+        note: "Easy Inn на I-404, у бассейна"
+
+  - id: styles-tattoo-circles-of-hell
+    statement:
+      ru: "Журнал с татуировкой Circles of Hell лежит в Port Gellhorn на Gellhorn Avenue, за жёлтым домом с надписью Welcome to Hellhouse: у задней двери."
+      en: "The Circles of Hell tattoo magazine is in Port Gellhorn on Gellhorn Avenue, behind the yellow house with Welcome to Hellhouse on the wall: by the back door."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-tattoo-magazines
+        note: "Ступенька у зарешеченной двери"
+      - source: pushsquare-styles
+        note: "За домом, у двери"
+
+  - id: watches-watson-bay
+    statement:
+      ru: "Часы B&G Ark Royal Quantum лежат в укрытии банды La Polilla Negra на северном краю Watson Bay, на столе с мониторами."
+      en: "The B&G Ark Royal Quantum watch is in La Polilla Negra's hideout on the northern edge of Watson Bay, on the desk with the monitors."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-watches
+        note: "Наверху, стол с мониторами охраны"
+      - source: beebom-watches
+        note: "Стол с мониторами"

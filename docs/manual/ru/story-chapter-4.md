@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 3.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
 ## Факты
 
@@ -29,6 +29,7 @@
 - VCIA Takedown откроется, только когда вы пройдёте все подготовки и Headliners. Источники: [GTA BOOM, GTA 6 Vcia Takedown](https://www.gtaboom.com/gta-6-vcia-takedown-walkthrough-how-to-complete-the-airport-heist-38a5), [gta.wiki, GTA 6 Team Building](https://gta.wiki/w/Team_Building), [PowerPyx, GTA 6 VCIA Takedown Walkthrough](https://www.powerpyx.com/?p=369851). Уверенность: средняя.
 - В VCIA Takedown у Джейсона на крыше аэропорта пять минут, чтобы добраться до сетевого терминала. Других таймеров в миссии нет. Источники: [VGC, VCIA Takedown Walkthrough](https://www.videogameschronicle.com/guide/gta-6-vcia-takedown-walkthrough-all-rewards-and-missable-weapons/), [GTA BOOM, GTA 6 Vcia Takedown](https://www.gtaboom.com/gta-6-vcia-takedown-walkthrough-how-to-complete-the-airport-heist-38a5). Уверенность: средняя.
 - В Sunset замученный Рауль просит его добить. Можно выстрелить или отказаться: если откажетесь, выстрелит напарник. Рауль погибнет при любом выборе. Источники: [Beebom, GTA 6 Raul Fate](https://beebom.com/does-raul-die-in-gta-6/), [gta.wiki, GTA 6 Sunset](https://gta.wiki/w/Sunset), [VGC, GTA 6 Sunset](https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough-psa-for-gta-6-chapter-4-point-of-no-return/). Уверенность: средняя.
+- Pool Day идёт в главе 4 после Another Life: Джейсон и Люсия отдыхают у бассейна отеля Y Hotel. Часть гайдов считает её отдельной сюжетной миссией, но в других списках главы её нет. Источники: [PowerPyx, GTA 6 Pool Day Walkthrough](https://www.powerpyx.com/gta-6-pool-day-walkthrough/), [Push Square, GTA 6 Say Yes to Yield Walkthrough](https://www.pushsquare.com/guides/gta-6-say-yes-to-yield-attend-eddie-acostas-party-walkthrough), [GTA BOOM, Pool Day Walkthrough](https://www.gtaboom.com/gta-6-pool-day-walkthrough-a87b), [KeenGamer, All Chapters and Story Missions in Order](https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/). Уверенность: средняя.
 
 ## Спорное
 

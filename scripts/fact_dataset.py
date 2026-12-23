@@ -90,6 +90,8 @@ class Dataset:
     collectibles: dict[str, dict] = field(default_factory=dict)
     vehicles: dict[str, dict] = field(default_factory=dict)
     trophies: dict[str, dict] = field(default_factory=dict)
+    # Detailed cards: what to do step by step, where, until when and what if it is missed.
+    guides: dict[str, dict] = field(default_factory=dict)
     # Cells of the map scheme, keyed by the id of the place each one holds.
     map_cells: dict[str, dict] = field(default_factory=dict)
     errors: list[str] = field(default_factory=list)

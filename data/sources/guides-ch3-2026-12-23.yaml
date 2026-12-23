@@ -1,0 +1,191 @@
+# Источники подробных карточек главы 3 (data/guides/chapter-3-missables.yaml) от 2026-12-23. Каждая страница открыта
+# в этот день.
+
+- id: powerpyx-dubious-provenance
+  name: "PowerPyx, GTA 6 Dubious Provenance Walkthrough"
+  url: https://powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-race-against-yago
+  name: "PowerPyx, GTA 6 Race Against Yago Walkthrough"
+  url: https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-safe-word
+  name: "PowerPyx, GTA 6 Safe Word Walkthrough"
+  url: https://www.powerpyx.com/?p=369811
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-bricked-up
+  name: "PowerPyx, GTA 6 Bricked Up Walkthrough"
+  url: https://www.powerpyx.com/?p=369817
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: vgc-ch3-laptop
+  name: "VGC, GTA 6 Chapter 3 Laptop Password"
+  url: https://www.videogameschronicle.com/guide/gta-6-chapter-3-laptop-password-how-to-unlock-the-laptop-in-boobies-apartment
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: vgc-1010-murals
+  name: "VGC, GTA 6 All 1010 Mural Locations"
+  url: https://www.videogameschronicle.com/guide/gta-6-all-1010-mural-locations-secret-mission-walkthrough
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: vgc-bricked-up
+  name: "VGC, GTA 6 Bricked Up Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-bricked-up-walkthrough-how-to-get-the-bonus-reward-in-bricked-up/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-dubious-provenance
+  name: "GTABoom, GTA 6 Dubious Provenance Walkthrough"
+  url: https://www.gtaboom.com/gta-6-dubious-provenance-walkthrough
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-missing-link
+  name: "GTABoom, GTA 6 The Missing Link Walkthrough"
+  url: https://www.gtaboom.com/gta-6-the-missing-link-walkthrough
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-safe-word
+  name: "GTABoom, GTA 6 Safe Word Walkthrough"
+  url: https://www.gtaboom.com/gta-6-safe-word-walkthrough
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtawiki-missing-link
+  name: "gta.wiki, The Missing Link"
+  url: https://gta.wiki/w/The_Missing_Link
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-23
+
+- id: gtawiki-dubious-provenance
+  name: "gta.wiki, Dubious Provenance"
+  url: https://gta.wiki/w/Dubious_Provenance
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-23
+
+- id: gtawiki-bricked-up
+  name: "gta.wiki, Bricked Up"
+  url: https://gta.wiki/w/Bricked_Up
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-23
+
+- id: gtaboss-safe-word
+  name: "GTABoss, GTA 6 Safe Word"
+  url: https://www.gtaboss.gg/gta-6/guides/gta-6-mission-safe-word
+  tier: D
+  kind: guide
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-safe-word
+  name: "The Click, GTA 6 Safe Word Walkthrough"
+  url: https://www.theclick.gg/?p=119722
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-bricked-up
+  name: "The Click, GTA 6 Bricked Up Walkthrough"
+  url: https://www.theclick.gg/?p=119738
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gameriv-yago-race
+  name: "GameRiv, How to Unlock Yago's Secret Race"
+  url: https://gameriv.com/gta-6-how-to-unlock-yagos-secret-race/
+  tier: D
+  kind: guide
+  origin: gameriv
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gameriv-monty-pistol
+  name: "GameRiv, How to Get Monty's 1992 Pistol"
+  url: https://gameriv.com/gta-6-how-to-get-montys-1992-pistol/
+  tier: D
+  kind: guide
+  origin: gameriv
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamesgg-missing-link
+  name: "games.gg, GTA 6 The Missing Link Walkthrough"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-missing-link-walkthrough/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamesgg-halifax-location
+  name: "games.gg, GTA 6 Halifax Location"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-halifax-location-where-to-find-him/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: shacknews-1010-murals
+  name: "Shacknews, 1010 Mural Locations for the Grotti Snapmatic Post"
+  url: https://www.shacknews.com/article/151516/1010-murals-locations-grotti-snapmatic-gta6
+  tier: D
+  kind: guide
+  origin: shacknews
+  licence: all rights reserved
+  accessed_at: 2026-12-23

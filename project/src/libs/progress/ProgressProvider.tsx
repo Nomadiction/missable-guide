@@ -5,12 +5,12 @@ import type { KeyValueStorage } from '../storage/keyValueStorage';
 import { useStoredRecord, type StoredRecord } from '../storage/useStoredRecord';
 import { applyCountReplacements } from './applyCountReplacements';
 import { applyMarkReplacements } from './applyMarkReplacements';
-import { LOCATION_KIND, MISSION_KIND } from './constants/replacementKinds';
-import { FACTS_KEY, LOCATIONS_KEY, MISSIONS_KEY } from './constants/progressKey';
+import { COLLECTIBLE_KIND, GUIDE_KIND, LOCATION_KIND, MISSION_KIND } from './constants/replacementKinds';
+import { FACTS_KEY, LOCATIONS_KEY, MISSIONS_KEY, PROGRESS_KEY, STEPS_KEY } from './constants/progressKey';
+import { createCountStore } from './createCountStore';
 import { createDoneMarkStore } from './createDoneMarkStore';
 import { ProgressContext } from './ProgressContext';
-import { readProgress, writeProgress } from './progressStore';
-import type { CollectedCounts, ProgressStatuses } from './progressTypes';
+import type { CollectedCounts, ProgressStatuses, StepMasks } from './progressTypes';
 import { NO_MARKS, useDoneMarks } from './useDoneMarks';
 
 interface ProgressProviderProps {
@@ -19,7 +19,10 @@ interface ProgressProviderProps {
 }
 
 const NO_COUNTS: CollectedCounts = {};
+const NO_STEPS: StepMasks = {};
 // Made once, since a new store on every render would read the storage again.
+const COUNT_STORE = createCountStore(PROGRESS_KEY);
+const STEP_STORE = createCountStore(STEPS_KEY);
 const MISSION_STORE = createDoneMarkStore(MISSIONS_KEY);
 const FACT_STORE = createDoneMarkStore(FACTS_KEY);
 const LOCATION_STORE = createDoneMarkStore(LOCATIONS_KEY);
@@ -31,13 +34,14 @@ type AnyRecord = Pick<
 >;
 
 export function ProgressProvider({ storage, children }: ProgressProviderProps) {
-  const counts = useStoredRecord(storage, readProgress, writeProgress, NO_COUNTS);
+  const counts = useStoredRecord(storage, COUNT_STORE.read, COUNT_STORE.write, NO_COUNTS);
   const missions = useDoneMarks(storage, MISSION_STORE);
   const facts = useDoneMarks(storage, FACT_STORE);
   const locations = useDoneMarks(storage, LOCATION_STORE);
+  const steps = useStoredRecord(storage, STEP_STORE.read, STEP_STORE.write, NO_STEPS);
   const records = useMemo<AnyRecord[]>(
-    () => [counts, missions.record, facts.record, locations.record],
-    [counts, missions, facts, locations],
+    () => [counts, missions.record, facts.record, locations.record, steps],
+    [counts, missions, facts, locations, steps],
   );
   const statuses = useMemo<ProgressStatuses>(
     () => ({
@@ -45,8 +49,9 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       missions: missions.record.status,
       facts: facts.record.status,
       locations: locations.record.status,
+      steps: steps.status,
     }),
-    [counts.status, missions.record.status, facts.record.status, locations.record.status],
+    [counts.status, missions.record.status, facts.record.status, locations.record.status, steps.status],
   );
 
   const saveCount = useCallback(
@@ -57,6 +62,18 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       }
     },
     [counts],
+  );
+  const saveSteps = useCallback(
+    (guideId: string, mask: number) => {
+      const current = steps.latest.current;
+      // A write after a failed read would erase the steps that could not be read.
+      if (steps.status !== 'ready' || (current[guideId] ?? 0) === mask) {
+        return;
+      }
+      const rest = Object.fromEntries(Object.entries(current).filter(([id]) => id !== guideId));
+      void steps.store(mask === 0 ? rest : { ...rest, [guideId]: mask });
+    },
+    [steps],
   );
   const retrySave = useCallback(() => {
     records.filter((record) => record.saveFailed).forEach((record) => record.resave());
@@ -69,15 +86,16 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
   }, [records]);
   const reset = useCallback(async () => {
     const marks = [missions, facts, locations].map(({ record }) => record.store(NO_MARKS));
-    await Promise.all([counts.store(NO_COUNTS), ...marks]);
-  }, [counts, missions, facts, locations]);
+    await Promise.all([counts.store(NO_COUNTS), steps.store(NO_STEPS), ...marks]);
+  }, [counts, missions, facts, locations, steps]);
   const applyReplacements = useCallback(
     (replacements: IdReplacement[]) => {
-      moveRecord(counts, (value) => applyCountReplacements(value, replacements));
+      moveRecord(counts, (value) => applyCountReplacements(value, COLLECTIBLE_KIND, replacements));
       moveRecord(missions.record, (ids) => applyMarkReplacements(ids, MISSION_KIND, replacements));
       moveRecord(locations.record, (ids) => applyMarkReplacements(ids, LOCATION_KIND, replacements));
+      moveRecord(steps, (value) => applyCountReplacements(value, GUIDE_KIND, replacements));
     },
-    [counts, missions, locations],
+    [counts, missions, locations, steps],
   );
 
   const saveFailed = records.some((record) => record.saveFailed);
@@ -89,6 +107,7 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       doneMissions: missions.ids,
       doneFacts: facts.ids,
       doneLocations: locations.ids,
+      stepMasks: steps.value,
       saveFailed,
       changedElsewhere,
       dismissChangedElsewhere,
@@ -96,6 +115,7 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       markMission: missions.mark,
       markFact: facts.mark,
       markLocation: locations.mark,
+      saveSteps,
       retrySave,
       retry,
       reset,
@@ -107,10 +127,12 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       missions,
       facts,
       locations,
+      steps.value,
       saveFailed,
       changedElsewhere,
       dismissChangedElsewhere,
       saveCount,
+      saveSteps,
       retrySave,
       retry,
       reset,

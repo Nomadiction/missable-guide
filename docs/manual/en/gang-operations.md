@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 ## Facts
 
@@ -54,6 +54,8 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - The deserted house in Emerald Springs has a safe with the code 23554. Get in through the opening in the roof. Sources: [KeenGamer, GTA 6 All Safe Codes and Locations](https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/), [meowdb, Safe codes](https://meowdb.com/gta6/safe-codes). Confidence: medium.
 - The fence Dunk works from his trailer in Port Gellhorn, starting in Chapter 2. Sources: [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/). Confidence: medium.
 - From Chapter 3 two more fences take stolen goods: Tyrone in an apartment in La Perle and Yasmani at his shop in Little Cuba. Sources: [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/). Confidence: medium.
+- One site of each gang: Kingpin Bowling (Kolt & Associates), Sunrise RV Park (Kingfishers), Farm Fix (Final Chapter), Janjak's Garage (San4San), Casa Guardia (Guardia Brothers), Palmer Fishing Warehouse (La Polilla Negra), M7 Compound (M7) and the house in Southside (PTT Youngin$). Sources: [KeenGamer, How to Rob Illegal Operations in GTA 6: All 9 Gangs](https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/), [PowerPyx, GTA 6 All Illegal Gang Operations Locations](https://powerpyx.com/gta-6-all-illegal-gang-operations-locations). Confidence: medium.
+- If a gang still shows zero sites done in Progress > Gangs after a raid, you missed a key valuable. Hover over the site's icon and check the list. Sources: [KeenGamer, How to Rob Illegal Operations in GTA 6: All 9 Gangs](https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/), [PowerPyx, GTA 6 All Illegal Gang Operations Locations](https://powerpyx.com/gta-6-all-illegal-gang-operations-locations). Confidence: medium.
 
 ## Disputed
 

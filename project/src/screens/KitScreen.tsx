@@ -1,4 +1,3 @@
-import { AccentBlock } from '../libs/kit/AccentBlock';
 import { Badge } from '../libs/kit/Badge';
 import { BulletList } from '../libs/kit/BulletList';
 import { RecordActions } from '../libs/kit/RecordActions';
@@ -17,18 +16,24 @@ import { Disclosure } from '../libs/kit/Disclosure';
 import { ErrorState } from '../libs/kit/ErrorState';
 import { ExternalLink } from '../libs/telegram/ExternalLink';
 import { FieldList } from '../libs/kit/FieldList';
-import { Fieldset } from '../libs/kit/Fieldset';
 import { HintText } from '../libs/kit/HintText';
 import { ICON_PATHS, ICON_TILE_TONES, type IconName, type TileIconName } from '../libs/kit/constants/icons';
 import { Icon } from '../libs/kit/Icon';
 import { IconToggle } from '../libs/kit/IconToggle';
 import { KeyCap } from '../libs/kit/KeyCap';
 import { KeyCombo } from '../libs/kit/KeyCombo';
+import { LinkCard } from '../libs/kit/LinkCard';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { LinkTile } from '../libs/kit/LinkTile';
 import { LiveRegion } from '../libs/kit/LiveRegion';
+import { MoreLink } from '../libs/kit/MoreLink';
 import { Notice } from '../libs/kit/Notice';
-import { PagerLinks } from '../libs/kit/PagerLinks';
+import { ProgressRing } from '../libs/kit/ProgressRing';
+import { RingLine } from '../libs/kit/RingLine';
+import { SegmentLinks } from '../libs/kit/SegmentLinks';
+import { ToggleRow } from '../libs/kit/ToggleRow';
+import { TipCarousel } from '../libs/kit/TipCarousel';
+import { HeroStat } from '../libs/kit/HeroStat';
 import { PairRow } from '../libs/kit/PairRow';
 import { ProgressLine } from '../libs/kit/ProgressLine';
 import { RevealNotice } from '../libs/kit/RevealNotice';
@@ -40,10 +45,12 @@ import { SearchField } from '../libs/kit/SearchField';
 import { Section } from '../libs/kit/Section';
 import { Skeleton } from '../libs/kit/Skeleton';
 import { TextRow } from '../libs/kit/TextRow';
+import { TickRow } from '../libs/kit/TickRow';
 import { TileGrid } from '../libs/kit/TileGrid';
 import { TokenSwatch } from '../libs/kit/TokenSwatch';
 import { VisuallyHidden } from '../libs/kit/VisuallyHidden';
 import { buildPath } from '../libs/routing/buildPath';
+import { SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { useStrings } from '../libs/i18n/useStrings';
 
 const COLOUR_TOKENS = [
@@ -60,7 +67,8 @@ const COLOUR_TOKENS = [
   '--color-warning-text',
   '--color-border',
   '--color-separator',
-  '--color-section-header',
+  '--color-accent-soft',
+  '--color-fill',
   '--color-pressed',
   '--color-focus',
   '--color-scrim',
@@ -69,7 +77,9 @@ const COLOUR_TOKENS = [
   '--color-progress-track',
   '--color-map-sea',
   '--color-marker-group',
-  '--color-hero-tint',
+  '--color-glass',
+  '--color-danger-soft',
+  '--color-danger-text',
   '--color-on-tile',
   '--color-tile-blue',
   '--color-tile-green',
@@ -89,6 +99,8 @@ const SCALE_TOKENS = [
   '--font-body',
   '--font-size-small',
   '--font-size-body',
+  '--font-size-card',
+  '--font-size-label',
   '--font-size-section',
   '--font-size-title',
   '--font-size-hero',
@@ -96,8 +108,10 @@ const SCALE_TOKENS = [
   '--line-height',
   '--line-height-tight',
   '--space-tight',
+  '--space-snug',
   '--space-item',
   '--space-section',
+  '--space-block',
   '--space-screen',
   '--space-hairline',
   '--target-control',
@@ -114,20 +128,34 @@ const SCALE_TOKENS = [
   '--icon-stroke',
   '--icon-tile-stroke',
   '--map-height',
+  '--hero-height',
+  '--hero-height-short',
+  '--hero-overlap',
+  '--tabs-height',
+  '--chevron-size',
+  '--tick-size',
+  '--ring-size',
+  '--ring-size-large',
   '--layout-max-width',
-  '--border-accent',
   '--border-marker',
   '--shadow-marker',
+  '--shadow-float',
   '--radius-control',
   '--radius-card',
+  '--radius-float',
   '--radius-badge',
   '--radius-tile',
   '--radius-chip',
   '--motion-press',
+  '--motion-quick',
+  '--motion-fill',
+  '--motion-spring',
+  '--motion-slide',
   '--motion-screen',
   '--motion-ease',
   '--motion-rise',
   '--motion-press-scale',
+  '--layer-raised',
   '--layer-header',
   '--layer-map-overlay',
   '--focus-ring',
@@ -258,15 +286,23 @@ export function KitScreen() {
       </Section>
       <Section title="Screen hero">
         <HintText>
-          The head of a main screen: a band tinted with the accent, or an official frame with its owner named under it
-          and the title on its darkened edge. A screen puts its ScreenTitle inside; ScreenHeroText is the title that is
-          not a heading.
+          The head of a screen: the title on the page, or an official frame with its owner named on it and the title on
+          its darkened edge. Tall for a chapter, short one level deeper, with a stat of what is left under the title. A
+          screen puts its ScreenTitle inside; ScreenHeroText is the title that is not a heading.
         </HintText>
         <ScreenHero>
           <ScreenHeroText text="Topics" />
         </ScreenHero>
         <ScreenHero picture={{ imageUrl: SAMPLE_PICTURE, credit: strings.rockstarFrameCredit }}>
           <ScreenHeroText text="Vice City" />
+          <HeroStat share={0.25} value="6 of 8 left" note="do it before Tourist Trap" />
+        </ScreenHero>
+        <ScreenHero
+          picture={{ imageUrl: SAMPLE_PICTURE, credit: strings.rockstarFrameCredit }}
+          eyebrow={strings.chapter(1)}
+          size="short"
+        >
+          <ScreenHeroText text="Mission" />
         </ScreenHero>
       </Section>
       <Section title="External link">
@@ -283,6 +319,7 @@ export function KitScreen() {
         <Card action={<IconToggle label={strings.bookmarkToggle} icon="bookmark" pressed={false} onClick={NOOP} />}>
           <BadgeList label="Example badges">
             <Badge text={strings.fromChapter(2)} />
+            <Badge text="$3,400" tone="accent" />
             <Badge text={strings.missable} tone="warning" />
             <Badge text={strings.disputed} tone="danger" />
           </BadgeList>
@@ -291,6 +328,48 @@ export function KitScreen() {
             <p>Sources load when this opens for the first time.</p>
           </Disclosure>
         </Card>
+        <Card tone="danger" labelledBy="kit-danger-card">
+          <h3 id="kit-danger-card">What a player loses</h3>
+          <p>A card with a heading is a region of its own, and its link leads on to the screen that tells more.</p>
+          <MoreLink to={buildPath('map')}>{strings.guideOpenMap}</MoreLink>
+        </Card>
+      </Section>
+      <Section title="Card that opens a screen">
+        <HintText>
+          A tap anywhere on the card opens it. The tick and the bookmark in its foot work on their own.
+        </HintText>
+        <CardList label="Example link cards">
+          {[false, true].map((done) => (
+            <LinkCard
+              key={String(done)}
+              title={done ? 'Thing done' : 'Thing to do'}
+              titleId={`kit-link-card-${done ? 'done' : 'open'}`}
+              to={buildPath('kit')}
+              badges={
+                <BadgeList label="Example badges">
+                  <Badge text="$3,400" tone="accent" />
+                </BadgeList>
+              }
+              text="Why it is worth the time."
+              meta={done ? strings.guideStepsDone(3, 3) : strings.guideStepCount(3)}
+              muted={done}
+              tick={
+                <DoneToggle
+                  label={strings.done}
+                  done={done}
+                  describedBy={`kit-link-card-${done ? 'done' : 'open'}`}
+                  look="worded"
+                  onChange={NOOP}
+                />
+              }
+              action={<IconToggle label={strings.bookmarkToggle} icon="bookmark" pressed={done} onClick={NOOP} />}
+            />
+          ))}
+        </CardList>
+        <HintText>A step is ticked by a tap anywhere on its row. Without its tick loaded it is only read.</HintText>
+        <TickRow number={1} text="A step done." done onChange={NOOP} />
+        <TickRow number={2} text="The next step." done={false} onChange={NOOP} />
+        <TickRow number={3} text="A step to read." done={false} />
       </Section>
       <Section title="Notices">
         <HintText>
@@ -343,9 +422,20 @@ export function KitScreen() {
           onChange={NOOP}
           look="chips"
         />
-        <Fieldset legend={strings.filters}>
+        <HintText>Segments for two or three short answers.</HintText>
+        <ChoiceGroup
+          legend={strings.language}
+          choices={[
+            { value: 'ru', label: 'Русский', lang: 'ru' },
+            { value: 'en', label: 'English', lang: 'en' },
+          ]}
+          value="ru"
+          onChange={NOOP}
+          look="segments"
+        />
+        <ToggleRow label={strings.filters}>
           <CheckboxField label={strings.onlyMissable} checked={false} onChange={NOOP} />
-        </Fieldset>
+        </ToggleRow>
         <SearchField label={strings.searchLabel} hint={strings.searchHint} value="" onChange={NOOP} />
         <CountField
           label="Example set"
@@ -369,21 +459,33 @@ export function KitScreen() {
         <HintText>While the drawing loads, its height from the manifest and its caption hold the place.</HintText>
         <SchemeSkeleton label="Loading the scheme" caption="Our own rough scheme, not to scale." height={76} />
       </Section>
-      <Section title="Emphasis and neighbours">
+      <Section title="Neighbours, tips and shares">
         <HintText>
-          An accent block marks a list the player must not overlook. Pager links lead to the screens before and after
-          this one in a sequence.
+          Segments hold the screens of one kind on one track. Tips go one card each in a row a finger scrolls. A ring
+          shows a share whose words stand beside it.
         </HintText>
-        <AccentBlock>
-          <RowList label="Example accented list">
-            <TextRow>{strings.pointOfNoReturn}</TextRow>
-          </RowList>
-        </AccentBlock>
-        <PagerLinks
+        <SegmentLinks
           label={strings.chapterSwitch}
-          previous={{ to: buildPath('kit'), text: strings.chapter(1) }}
-          next={{ to: buildPath('kit'), text: strings.chapter(3) }}
+          currentIndex={1}
+          links={[1, 2, 3].map((number) => ({
+            to: buildPath('kit', {}, { [SEARCH_PARAMS.query]: String(number) }),
+            text: String(number),
+            name: strings.chapter(number),
+          }))}
         />
+        <TipCarousel
+          label="Example tips"
+          items={[
+            { id: 'first', text: 'The most urgent tip comes first.' },
+            { id: 'second', text: 'The next card shows at the edge, so the row reads as one that scrolls.' },
+          ]}
+        />
+        <ProgressRing share={0} /> <ProgressRing share={0.4} /> <ProgressRing share={1} />
+        <RowList label="Example total">
+          <TextRow>
+            <RingLine title={strings.collectedTerm} value={strings.percent(24)} share={0.24} />
+          </TextRow>
+        </RowList>
       </Section>
       <Section title="Controller keys">
         <HintText>

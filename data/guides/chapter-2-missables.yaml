@@ -1,0 +1,545 @@
+# Подробные карточки главы 2: что сделать по шагам, где, до какого момента и что будет, если пропустить.
+# Номер шага n постоянный: по нему приложение хранит отметку игрока. Порядок записей это порядок по ходу главы.
+
+- id: burn-stolen-ambulance
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Уничтожьте угнанную скорую до Slam Dunk"
+    en: "Destroy the stolen ambulance before Slam Dunk"
+  steps:
+    - n: 1
+      ru: "После What's in the Bag? откроется Ambulance Chaser. Идите к сараю сразу к востоку от мотеля и поднимитесь по лестнице сзади."
+      en: "After What's in the Bag?, Ambulance Chaser opens. Go to the barn just east of the motel and take the stairs at the back."
+      claims: [ch2-ambulance-barn]
+    - n: 2
+      ru: "Когда скорую угонят, садитесь на квадроцикл в сарае и не отставайте: она сама врежется в дерево. Если отстаёте, стреляйте по колёсам."
+      en: "When they drive off in the ambulance, take the quad bike in the barn and keep up: it crashes into a tree by itself. If you fall behind, shoot the tires."
+      claims: [ch2-ambulance-chase-tree]
+    - n: 3
+      ru: "Поднимите красную канистру позади скорой, облейте машину (удерживайте R1) и подожгите треугольником."
+      en: "Pick up the red gas can behind the ambulance, pour gas on the vehicle (hold R1) and light it with Triangle."
+      claims: [ch2-ambulance-burn]
+    - n: 4
+      ru: "Сразу уезжайте: на взрыв приедет полиция."
+      en: "Leave right away: the explosion brings the police."
+      claims: [ch2-ambulance-police]
+  where:
+    ru: "Сарай сразу к востоку от мотеля Starlet."
+    en: "The barn just east of the Starlet Motel."
+    claims: [ch2-ambulance-barn]
+    location: safehouse-starlet-motel
+  when:
+    ru: "После What's in the Bag? и до Slam Dunk."
+    en: "After What's in the Bag? and before Slam Dunk."
+    claims: [ch2-ambulance-barn, ambulance-chaser-deadline]
+    before: slam-dunk
+  if_missed:
+    ru: "Скорую найдёт полиция, и задача пропадёт."
+    en: "The police find the ambulance, and the task disappears."
+    claims: [ambulance-chaser-deadline]
+  mark:
+    mission: ambulance-chaser
+  covers:
+    facts:
+      - ambulance-chaser-deadline
+      - ch2-ambulance-barn
+      - ch2-ambulance-chase-tree
+      - ch2-ambulance-burn
+      - ch2-ambulance-police
+  spoiler: 2
+  chapter_min: 2
+
+- id: pay-linda-rent
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Заплатите Линде за номер и верните ожерелье"
+    en: "Pay Linda for the room and get the necklace back"
+  reward:
+    ru: "Ожерелье Люсии, если Джейсон купил его в главе 1"
+    en: "Lucia's necklace, if Jason bought it in Chapter 1"
+    claims: [necklace-collateral]
+  why:
+    ru: "Пока счёт не оплачен, он растёт, а ожерелье лежит у Линды в залоге."
+    en: "The bill grows until you pay, and Linda keeps the necklace as collateral."
+    claims: [motel-bill-cash-grows, necklace-collateral]
+  steps:
+    - n: 1
+      ru: "В миссии Just Moved In сначала зайдите за Люсию к Линде на ресепшен, а потом идите за продуктами: счёт будет $900, а не $1 080."
+      en: "In the mission Just Moved In, see Linda at reception as Lucia first, then go grocery shopping: the bill is $900 instead of $1,080."
+      claims: [linda-rent-order, ch2-just-moved-in-groceries]
+    - n: 2
+      ru: "Проверьте, сколько вы должны: откройте карту, раздел Story, пункт Behind on Payments."
+      en: "Check how much you owe: open the map, go to Story and select Behind on Payments."
+      claims: [ch2-rent-where-to-see]
+    - n: 3
+      ru: "Снимите наличные в банкомате в лобби мотеля."
+      en: "Withdraw cash from the ATM in the motel lobby."
+      claims: [motel-bill-cash-grows]
+    - n: 4
+      ru: "Вернитесь к Линде на ресепшен и оплатите счёт наличными."
+      en: "Go back to Linda at reception and pay the bill in cash."
+      claims: [motel-bill-cash-grows, necklace-collateral]
+  where:
+    ru: "Ресепшен мотеля Starlet, к востоку от Port Gellhorn."
+    en: "The reception of the Starlet Motel, east of Port Gellhorn."
+    claims: [motel-bill-cash-grows, ch2-starlet-place]
+    location: safehouse-starlet-motel
+  when:
+    ru: "Лучше до Slam Dunk: потом счёт станет ещё больше. Крайний срок: до Checking Out."
+    en: "Before Slam Dunk if you can: the bill goes up again after that. The final deadline is Checking Out."
+    claims: [ch2-rent-before-slam-dunk, ch2-behind-on-payments-deadline]
+    before: checking-out
+  if_missed:
+    ru: "Поручение пропадёт, ожерелье останется у Линды. Можно ли потом забрать его из закрытого мотеля, источники спорят."
+    en: "You lose the errand, and Linda keeps the necklace. Sources disagree on whether you can take it from the closed motel later."
+    claims: [ch2-behind-on-payments-deadline, necklace-collateral, motel-office-after-checking-out]
+  tip:
+    ru: "Не хватает денег? Угоните машину и продайте её Мозесу."
+    en: "Short on cash? Steal a car and sell it to Moses."
+    claims: [vehicles-buyers-moses-randy]
+  mark:
+    fact: ch2-behind-on-payments-deadline
+  covers:
+    facts:
+      - linda-rent-order
+      - motel-bill-cash-grows
+      - necklace-collateral
+      - ch2-rent-where-to-see
+      - ch2-rent-before-slam-dunk
+  spoiler: 2
+  chapter_min: 2
+
+- id: collect-motel-cards-books
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Соберите карточки и книги в мотеле"
+    en: "Pick up the cards and books at the motel"
+  reward:
+    ru: "3 карточки и 2 книги"
+    en: "3 cards and 2 books"
+    claims: [motel-cards-three, motel-books-two]
+  steps:
+    - n: 1
+      ru: "Приёмная: книга Help Me, Help You, Help Me: The Pyramid of Success на стойке ресепшена, у компьютера."
+      en: "Reception: the book Help Me, Help You, Help Me: The Pyramid of Success is on the desk, by the computer."
+      claims: [motel-books-two]
+    - n: 2
+      ru: "Ванная офиса, дверь справа от входа в приёмную: карточка Вики на полу у унитаза."
+      en: "Office bathroom, the door on the right as you enter reception: Vicki's card is on the floor by the toilet."
+      claims: [ch2-motel-bathroom-door, motel-cards-three]
+    - n: 3
+      ru: "Общая кухня: карточка Victor Maravilla на холодильнике."
+      en: "Shared kitchen: the Victor Maravilla card is on the fridge."
+      claims: [motel-cards-three]
+    - n: 4
+      ru: "Прачечная: карточка Bryson Powers на стиральной машине."
+      en: "Laundry room: the Bryson Powers card is on a washing machine."
+      claims: [motel-cards-three]
+    - n: 5
+      ru: "Кафетерий: книга Children of Wizard Wang на стойке у окна."
+      en: "Cafeteria: the book Children of Wizard Wang is on the counter by the window."
+      claims: [motel-books-two]
+  where:
+    ru: "Мотель Starlet на трассе US-183, к востоку от Port Gellhorn."
+    en: "The Starlet Motel on US-183, east of Port Gellhorn."
+    claims: [ch2-starlet-place]
+    location: safehouse-starlet-motel
+  when:
+    ru: "В любой момент главы 2, до Checking Out."
+    en: "Any time in Chapter 2, before Checking Out."
+    claims: [starlet-collectibles]
+    before: checking-out
+  if_missed:
+    ru: "В мотеле их уже не взять. Трофеям и 100% это не мешает: многие карточки и книги есть в других местах."
+    en: "You can't get them at the motel anymore. It doesn't affect trophies or 100%: many cards and books exist elsewhere."
+    claims: [starlet-collectibles, collectibles-not-needed-for-100]
+  mark:
+    fact: starlet-collectibles
+  covers:
+    facts:
+      - motel-cards-three
+      - motel-books-two
+      - ch2-motel-bathroom-door
+  spoiler: 2
+  chapter_min: 2
+
+- id: help-wyman-tune-car
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Помогите Уайману настроить машину"
+    en: "Help Wyman tune his car"
+  steps:
+    - n: 1
+      ru: "За Люсию подойдите к Уайману на парковке мотеля: он возится с двигателем своего Dominator."
+      en: "As Lucia, go up to Wyman in the motel parking lot: he's working on the engine of his Dominator."
+      claims: [ch2-wyman-tune-up]
+    - n: 2
+      ru: "Удерживайте L2, чтобы заговорить, и согласитесь помочь."
+      en: "Hold L2 to talk and agree to help."
+      claims: [controls-default-on-foot, ch2-wyman-tune-up]
+    - n: 3
+      ru: "Сядьте за руль и держите обороты, как он просит: газ на R2."
+      en: "Get in the driver's seat and hold the revs where he asks: R2 is the gas."
+      claims: [ch2-wyman-tune-up, controls-default-vehicle]
+  where:
+    ru: "Парковка мотеля Starlet, к востоку от Port Gellhorn."
+    en: "The parking lot of the Starlet Motel, east of Port Gellhorn."
+    claims: [ch2-wyman-tune-up, ch2-starlet-place]
+    location: safehouse-starlet-motel
+  when:
+    ru: "Только в главе 2, до Checking Out."
+    en: "Only in Chapter 2, before Checking Out."
+    claims: [wyman-encounter-ch2-only]
+    before: checking-out
+  if_missed:
+    ru: "Этой встречи больше не будет. Но в Mud Club Уайман всё равно позовёт вас в Coffee Break."
+    en: "You won't get this encounter again. But Wyman still invites you to the Mud Club in Coffee Break."
+    claims: [wyman-encounter-ch2-only, ch2-wyman-mud-club-anyway]
+  tip:
+    ru: "Люсия получит прибавку Focus. Какую, источники спорят: 3% или 2%."
+    en: "Lucia gets a Focus boost. Sources disagree on how much: 3% or 2%."
+    claims: [ch2-wyman-focus]
+  mark:
+    fact: wyman-encounter-ch2-only
+  covers:
+    facts:
+      - ch2-wyman-tune-up
+      - ch2-wyman-focus
+      - ch2-wyman-mud-club-anyway
+  spoiler: 2
+  chapter_min: 2
+
+- id: watch-vicki-show
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Посмотрите выступление Вики"
+    en: "Watch Vicki's show"
+  why:
+    ru: "Это разовая сцена. Наград за неё нет."
+    en: "It's a one-time scene. There's no reward for it."
+    claims: [vicki-performance]
+  steps:
+    - n: 1
+      ru: "Сразу после Girls' Trip поезжайте за Люсию в Delights Cabaret. Не спите и не начинайте другие миссии."
+      en: "Right after Girls' Trip, go to Delights Cabaret as Lucia. Don't sleep or start other missions."
+      claims: [ch2-vicki-same-day, sc2-heroes]
+    - n: 2
+      ru: "Будьте в клубе примерно с 15:00 до 18:00 игрового времени."
+      en: "Be in the club from roughly 3 PM to 6 PM in-game."
+      claims: [vicki-performance]
+    - n: 3
+      ru: "Сядьте у главной сцены и ждите, пока диджей не объявит Вики."
+      en: "Sit by the main stage and wait until the DJ announces Vicki."
+      claims: [ch2-vicki-show-watch]
+  where:
+    ru: "Клуб Delights Cabaret в Port Gellhorn, у главной сцены."
+    en: "The Delights Cabaret club in Port Gellhorn, by the main stage."
+    claims: [ch2-delights-harley-card, ch2-vicki-show-watch]
+  when:
+    ru: "Лучше в тот же игровой день, что и Girls' Trip. Крайний срок: до Afternoon Delight."
+    en: "Best on the same in-game day as Girls' Trip. The final deadline is Afternoon Delight."
+    claims: [ch2-vicki-same-day, vicki-performance]
+    before: afternoon-delight
+  if_missed:
+    ru: "После Afternoon Delight выступления уже не будет."
+    en: "After Afternoon Delight, the show is gone."
+    claims: [vicki-performance]
+  mark:
+    fact: vicki-performance
+  covers:
+    facts:
+      - ch2-vicki-show-watch
+      - ch2-vicki-same-day
+  spoiler: 2
+  chapter_min: 2
+
+- id: finish-lucia-errands
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Выполните три поручения Люсии"
+    en: "Finish Lucia's three errands"
+  steps:
+    - n: 1
+      ru: "Pick Up a Gun: купите оружие в Gellhorn Outfitters или заберите своё из зелёного шкафа там же."
+      en: "Pick Up a Gun: buy a weapon at Gellhorn Outfitters or take one you own from the green locker there."
+      claims: [ch2-errand-gun]
+    - n: 2
+      ru: "New Look: купите любую причёску в салоне Pearl House Hair Salon в Port Gellhorn."
+      en: "New Look: buy any hairstyle at Pearl House Hair Salon in Port Gellhorn."
+      claims: [ch2-errand-hair, lucia-errands-shops]
+    - n: 3
+      ru: "How Do I Look?: купите верх и штаны или шорты в Bargain World на юге Port Gellhorn. Подойдут любые."
+      en: "How Do I Look?: buy a top and pants or shorts at Bargain World in the south of Port Gellhorn. Any will do."
+      claims: [ch2-errand-clothes]
+  where:
+    ru: "Три магазина в Port Gellhorn."
+    en: "Three shops in Port Gellhorn."
+    claims: [ch2-errand-gun, ch2-errand-hair, ch2-errand-clothes]
+    location: shop-gellhorn-outfitters
+  when:
+    ru: "После Girls' Trip и до Checking Out. Порядок любой."
+    en: "After Girls' Trip and before Checking Out. Any order works."
+    claims: [ch2-errands-open, lucia-errands-before-checking-out]
+    before: checking-out
+  if_missed:
+    ru: "Все невыполненные поручения пропадут."
+    en: "You lose every errand you haven't done."
+    claims: [lucia-errands-before-checking-out]
+  mark:
+    fact: lucia-errands-before-checking-out
+  covers:
+    facts:
+      - lucia-errands-shops
+      - ch2-errands-open
+      - ch2-errand-gun
+      - ch2-errand-hair
+      - ch2-errand-clothes
+  spoiler: 2
+  chapter_min: 2
+
+- id: search-dr-bill
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Обыщите доктора Билла в Slam Dunk"
+    en: "Search Dr. Bill in Slam Dunk"
+  reward:
+    ru: "Около $1 000"
+    en: "About $1,000"
+    claims: [slam-dunk-dunk-1700]
+  steps:
+    - n: 1
+      ru: "На встрече у аэродрома начнётся бой: Kolts убьют доктора Билла. Перебейте их всех."
+      en: "The meeting at the airstrip turns into a fight: the Kolts kill Dr. Bill. Take them all out."
+      claims: [ch2-dr-bill-fight, ch2-slam-dunk-fence, ch2-dr-bill-loot]
+    - n: 2
+      ru: "Обыщите тело доктора Билла и возьмите деньги."
+      en: "Search Dr. Bill's body and take the money."
+      claims: [ch2-mission-money]
+    - n: 3
+      ru: "Только потом идите в здание к Данку и уезжайте."
+      en: "Only then go to Dunk in the building and leave."
+      claims: [ch2-dr-bill-fight, ch2-dr-bill-loot]
+  where:
+    ru: "Аэродром, на котором проходит встреча."
+    en: "The airstrip where the meeting takes place."
+    claims: [ch2-dr-bill-loot]
+  when:
+    ru: "Только во время Slam Dunk, до отъезда с аэродрома."
+    en: "Only during Slam Dunk, before you leave the airstrip."
+    claims: [ch2-dr-bill-loot]
+  if_missed:
+    ru: "Этих денег уже не взять: миссию не переиграть."
+    en: "You can't get this money anymore: there's no mission replay."
+    claims: [ch2-dr-bill-loot, no-mission-replay]
+  mark:
+    fact: ch2-dr-bill-loot
+  covers:
+    facts:
+      - ch2-dr-bill-fight
+  spoiler: 2
+  chapter_min: 2
+
+- id: rob-avery-pawn
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Ограбьте ломбард Avery Pawn"
+    en: "Rob Avery Pawn"
+  reward:
+    ru: "Добыча от $1 000 до $10 000"
+    en: "Loot worth $1,000 to $10,000"
+    claims: [ch2-avery-sell]
+  steps:
+    - n: 1
+      ru: "Прицельтесь в продавца (L2) и пригрозите квадратом несколько раз, пока он не назовёт код сейфа. Не убивайте и не вырубайте его: тогда код не узнать, а чужой не подойдёт."
+      en: "Aim at the clerk (L2) and threaten them with Square several times until you get the safe code. Don't kill or knock them out: you won't get the code, and someone else's won't work."
+      claims: [ch2-avery-code, stickup-threaten]
+    - n: 2
+      ru: "Пройдите в кабинет через служебную дверь за прилавком. Отключите там сигнализацию и уничтожьте записи камер."
+      en: "Go to the back office through the staff door behind the counter. Turn off the alarm there and destroy the camera footage."
+      claims: [ch2-avery-safe-place, ch2-avery-alarm-cctv]
+    - n: 3
+      ru: "Введите код на сейфе рядом со столом и заберите всё."
+      en: "Enter the code on the safe next to the desk and take everything."
+      claims: [ch2-avery-safe-place, ch2-avery-code]
+    - n: 4
+      ru: "Витрины с украшениями бейте в последнюю очередь: разбитое стекло вызывает полицию."
+      en: "Smash the jewelry cases last: breaking the glass calls the police."
+      claims: [ch2-avery-glass-police]
+    - n: 5
+      ru: "Уйдите от полиции и сдайте добычу Данку, его трейлер в Port Gellhorn."
+      en: "Lose the police and sell the loot to Dunk at his trailer in Port Gellhorn."
+      claims: [ch2-avery-sell, fence-dunk-place]
+  where:
+    ru: "Ломбард Avery Pawn в Port Gellhorn, отмечен на карте после Coffee Break."
+    en: "Avery Pawn in Port Gellhorn, marked on the map after Coffee Break."
+    claims: [ch2-avery-open]
+  when:
+    ru: "После Coffee Break и до Checking Out."
+    en: "After Coffee Break and before Checking Out."
+    claims: [ch2-avery-open, bowling-pawn-robberies]
+    before: checking-out
+  if_missed:
+    ru: "Задание Hit Avery Pawn пропадёт."
+    en: "You lose the job Hit Avery Pawn."
+    claims: [bowling-pawn-robberies]
+  mark:
+    fact: bowling-pawn-robberies
+  covers:
+    facts:
+      - ch2-avery-open
+      - ch2-avery-code
+      - ch2-avery-glass-police
+      - ch2-avery-safe-place
+      - ch2-avery-alarm-cctv
+      - ch2-avery-sell
+  spoiler: 2
+  chapter_min: 2
+
+- id: recover-lucia-car
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Верните машину Люсии со штрафстоянки"
+    en: "Get Lucia's car back from the impound lot"
+  reward:
+    ru: "Личная машина Люсии"
+    en: "Lucia's personal car"
+    claims: [ch2-impounded-vehicle-car]
+  steps:
+    - n: 1
+      ru: "После Coffee Break поезжайте к штрафстоянке у полицейского участка в Port Gellhorn. Можно за любого из героев."
+      en: "After Coffee Break, drive to the impound lot by the police station in Port Gellhorn. Either character will do."
+      claims: [ch2-impounded-vehicle-car, impound-lots-four-places]
+    - n: 2
+      ru: "Быстрее всего въехать прямо через забор. Полицейские заметят вас на въезде и дадут две звезды."
+      en: "The quickest way is to drive straight through the fence. Officers spot you on the way in, and you get two stars."
+      claims: [ch2-impounded-vehicle-steps, ch2-impounded-vehicle]
+    - n: 3
+      ru: "Сразу пересядьте в машину Люсии и уйдите от полиции."
+      en: "Switch to Lucia's car right away and lose the police."
+      claims: [ch2-impounded-vehicle-steps]
+  where:
+    ru: "Штрафстоянка на Butternut Road, на юге Port Gellhorn."
+    en: "The impound lot on Butternut Road, in the south of Port Gellhorn."
+    claims: [impound-lots-four-places]
+    location: landmark-impound-gellhorn
+  when:
+    ru: "После Coffee Break и до Checking Out."
+    en: "After Coffee Break and before Checking Out."
+    claims: [ch2-impounded-vehicle-car, ch2-impounded-vehicle-deadline]
+    before: checking-out
+  if_missed:
+    ru: "Задание пропадёт. Забрать машину со стоянки можно и за плату, через приложение Scooter Bros."
+    en: "You lose the job. You can also get a car out of the lot for a fee, with the Scooter Bros app."
+    claims: [ch2-impounded-vehicle-deadline, vehicles-scooter-bros]
+  mark:
+    fact: ch2-impounded-vehicle-deadline
+  covers:
+    facts:
+      - ch2-impounded-vehicle-car
+      - ch2-impounded-vehicle-steps
+  spoiler: 2
+  chapter_min: 2
+
+- id: help-dancers-for-card
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Помогите танцорам в Afternoon Delight ради карточки"
+    en: "Help the dancers in Afternoon Delight to get a card"
+  reward:
+    ru: "Карточка Officer XXX, $350"
+    en: "Officer XXX card, $350"
+    claims: [ch2-officer-card-value, ch2-officer-card-place]
+  why:
+    ru: "Карточка из набора Delights Dancers появится, только если помочь. Плата за миссию при любом выборе одна."
+    en: "The card from the Delights Dancers set only appears if you help. The mission pays the same either way."
+    claims: [cards-delights-choice, ch2-afternoon-delight-dance]
+  steps:
+    - n: 1
+      ru: "В Afternoon Delight проведите Джейсона через забор за клубом в гримёрную танцоров."
+      en: "In Afternoon Delight, take Jason over the fence behind the club and into the dancers' dressing room."
+      claims: [ch2-afternoon-delight-entry-safe, ch2-afternoon-delight-help]
+    - n: 2
+      ru: "Когда Марио позовёт на сцену, согласитесь помочь."
+      en: "When Mario asks you to go on stage, agree to help."
+      claims: [ch2-afternoon-delight-help, cards-delights-choice]
+    - n: 3
+      ru: "Люсию поймают у сейфа: выручите её и уходите. Потом купите Джейсону одежду и отвезите деньги Вики."
+      en: "Lucia gets caught at the safe: rescue her and get out. Then buy Jason clothes and take the money to Vicki."
+      claims: [ch2-afternoon-delight-dance, ch2-afternoon-delight-clothes]
+    - n: 4
+      ru: "В главе 3, когда клуб снова откроется, возьмите карточку в туалете, у раковин."
+      en: "In Chapter 3, once the club reopens, pick up the card in the restroom, by the sinks."
+      claims: [ch2-officer-card-place]
+  where:
+    ru: "Клуб Delights Cabaret в Port Gellhorn."
+    en: "The Delights Cabaret club in Port Gellhorn."
+    claims: [ch2-delights-harley-card]
+  when:
+    ru: "Выбор делают один раз, в Afternoon Delight. Карточку забирают в главе 3."
+    en: "You make the choice once, in Afternoon Delight. You pick up the card in Chapter 3."
+    claims: [ch2-afternoon-delight-help, no-mission-replay, ch2-officer-card-place]
+  if_missed:
+    ru: "Карточка не появится. Трофеям и 100% это не мешает."
+    en: "The card won't appear. It doesn't affect trophies or 100%."
+    claims: [cards-delights-choice, collectibles-not-needed-for-100]
+  mark:
+    fact: cards-delights-choice
+  covers:
+    facts:
+      - ch2-afternoon-delight-help
+      - ch2-afternoon-delight-clothes
+      - ch2-officer-card-place
+      - ch2-officer-card-value
+  spoiler: 2
+  chapter_min: 2
+
+- id: grab-motel-shotgun
+  topic: chapter-2-missables-motel
+  title:
+    ru: "Возьмите дробовик с кровати в мотеле"
+    en: "Take the shotgun from the motel bed"
+  reward:
+    ru: "Дробовик"
+    en: "A shotgun"
+    claims: [motel-shotgun]
+  steps:
+    - n: 1
+      ru: "Закончите все дела в главе и сохранитесь вручную в отдельный слот."
+      en: "Finish everything you want in the chapter and save manually to a separate slot."
+      claims: [checking-out-point-of-no-return, save-anywhere-free-roam]
+    - n: 2
+      ru: "Подойдите к двери ванной в номере: с неё начинается Checking Out."
+      en: "Go to the bathroom door in the room: that's where Checking Out starts."
+      claims: [checking-out-bathroom-door]
+    - n: 3
+      ru: "После сцены сразу возьмите дробовик с кровати."
+      en: "After the scene, take the shotgun from the bed right away."
+      claims: [motel-shotgun]
+    - n: 4
+      ru: "Только потом выходите и пробивайтесь к Люсии в кафетерий."
+      en: "Only then go outside and fight your way to Lucia in the cafeteria."
+      claims: [ch2-checking-out-ambush, motel-shotgun]
+  where:
+    ru: "Кровать в вашем номере в мотеле Starlet."
+    en: "The bed in your room at the Starlet Motel."
+    claims: [motel-shotgun, safehouse-starlet-motel]
+    location: safehouse-starlet-motel
+  when:
+    ru: "В начале Checking Out, пока вы не вышли из номера."
+    en: "At the start of Checking Out, before you leave the room."
+    claims: [motel-shotgun]
+  if_missed:
+    ru: "В номер уже не вернуться."
+    en: "You can't go back to the room."
+    claims: [motel-shotgun, checking-out-point-of-no-return]
+  tip:
+    ru: "Какой это дробовик, источники спорят: обычный Moreland 850 или уникальный Gutterball Moreland 850."
+    en: "Sources disagree on which shotgun it is: a standard Moreland 850 or the unique Gutterball Moreland 850."
+    claims: [ch2-motel-shotgun-model]
+  mark:
+    fact: motel-shotgun
+  covers:
+    facts:
+      - ch2-motel-shotgun-model
+  spoiler: 2
+  chapter_min: 2

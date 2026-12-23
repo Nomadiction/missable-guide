@@ -55,8 +55,8 @@ test('a disputed fact shows the other version and its sources on demand', async 
 
   await disputed.getByRole('button', { name: /источник/ }).click();
   await expect(disputed.getByRole('link').first()).toBeVisible();
-  // Any patch number: the line must survive the next title update.
-  await expect(disputed.getByText(/Проверено \d{1,2} [а-я]+ \d{4} г\., обновление \d+(\.\d+)+/)).toBeVisible();
+  // Any patch number: the line must survive the next title update. The date holds together by no-break spaces.
+  await expect(disputed.getByText(/Проверено \d{1,2}\s[а-я]+\s\d{4}\sг\., обновление \d+(\.\d+)+/)).toBeVisible();
   await disputed.screenshot({ path: 'e2e/screenshots/04-disputed-card.png' });
 });
 

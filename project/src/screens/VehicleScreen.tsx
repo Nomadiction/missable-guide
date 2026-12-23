@@ -62,6 +62,7 @@ function VehicleDetails({ bundle, vehicle }: { bundle: ReadyBundle; vehicle: Veh
         patches={bundle.data.patches}
         sourcesFile={bundle.manifest.sources}
         settings={settings}
+        guides={bundle.data.guides}
       />
     </>
   );

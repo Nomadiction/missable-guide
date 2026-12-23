@@ -20,7 +20,11 @@ export function useMapPoints(
   { chapter }: AppSettings,
   doneIds: ReadonlySet<string>,
 ): ShownMapPoints {
-  const { points: chosenPoints, canHideVehicles } = useMemo(
+  const {
+    points: chosenPoints,
+    canHideVehicles,
+    hiddenVehicles,
+  } = useMemo(
     () => selectMapPoints(data, { placeId, layer, collection, onlyTakeable, chapter }),
     [data, placeId, layer, collection, onlyTakeable, chapter],
   );
@@ -32,5 +36,5 @@ export function useMapPoints(
   const canHideDone = chosenPoints.some(
     (location) => doneIds.has(location.id) && isPointInPlace(placeId, location, regionsById),
   );
-  return { points, canHideVehicles, canHideDone };
+  return { points, canHideVehicles, hiddenVehicles, canHideDone };
 }

@@ -147,6 +147,27 @@ class StoryRecords(unittest.TestCase):
         errors = collect_story_errors(chapters=[build_chapter("ch1", -1)])
         self.assertIn("chapter ch1: number must be a whole number from 0", errors)
 
+    def test_missable_claim_naming_a_missable_mission_belongs_to_it(self):
+        claim = build_claim("deadline", missable=True, statement={"ru": "Успейте на Rum.", "en": "Do Rum in time."})
+        rum = build_mission("rum", type="optional", missable=True, title={"ru": "Rum", "en": "Rum"})
+        problem = "mission rum: missable claim 'deadline' names the mission and is not in its claims"
+        story = {"chapters": build_story_chapters()}
+        self.assertIn(problem, collect_validation_errors([build_claim("v"), claim], missions=[rum], **story))
+        cited = {**rum, "claims": ["v", "deadline"]}
+        self.assertEqual(collect_validation_errors([build_claim("v"), claim], missions=[cited], **story), [])
+
+    def test_claim_naming_a_mission_stays_apart_unless_both_can_be_missed(self):
+        statement = {"ru": "Успейте на Rum.", "en": "Do Rum in time."}
+        title = {"ru": "Rum", "en": "Rum"}
+        for claim_missable, mission_missable in ((None, True), (True, False)):
+            flag = {} if claim_missable is None else {"missable": claim_missable}
+            claims = [build_claim("v"), build_claim("deadline", statement=statement, **flag)]
+            rum = build_mission("rum", type="optional", missable=mission_missable, title=title)
+            with self.subTest(claim=claim_missable, mission=mission_missable):
+                self.assertEqual(
+                    collect_validation_errors(claims, missions=[rum], chapters=build_story_chapters()), []
+                )
+
     def test_ending_is_always_spoiler_three(self):
         errors = collect_story_errors(endings=[build_ending("best", spoiler=2)])
         self.assertIn("ending best: spoiler must be 3", errors)

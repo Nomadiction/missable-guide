@@ -49,6 +49,7 @@ function ControlsContent({ data }: { data: MainFile }) {
         choices={CONTROL_SCHEMES.map((value) => ({ value, label: strings.controlSchemes[value] }))}
         value={scheme}
         onChange={chooseScheme}
+        look="segments"
       />
       {scheme !== DEFAULT_SCHEME && <HintText>{strings.schemeChangesOnly}</HintText>}
       {groupBindingsByContext(bindings, strings).map((group) => (

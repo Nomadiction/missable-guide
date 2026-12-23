@@ -1,6 +1,6 @@
 import { vi } from 'vitest';
 
-import type { BundleManifest } from '../libs/bundle/bundleTypes';
+import type { BundleManifest, Guide } from '../libs/bundle/bundleTypes';
 import {
   MAIN_FILE,
   MAIN_FILE_EN,
@@ -37,6 +37,8 @@ export interface FakeBundleServer {
   manifest: BundleManifest;
   // New file name to the old one whose content it serves, as after a deploy with the same data.
   renamed: Map<string, string>;
+  // Guides of the main file in either language, or none at all as in a bundle built before there were guides.
+  guides: Guide[] | undefined;
 }
 
 // The one network double of the suite: answers bundle requests by file name.
@@ -50,6 +52,7 @@ export function installFakeBundleServer(): FakeBundleServer {
     gated: new Set(),
     manifest: MANIFEST,
     renamed: new Map(),
+    guides: [],
   };
   vi.spyOn(globalThis, 'fetch').mockImplementation(async (input, init) => {
     const fileName = String(input).split('/').pop() ?? '';
@@ -58,7 +61,8 @@ export function installFakeBundleServer(): FakeBundleServer {
     if (server.gated.size === 0 || server.gated.has(fileName)) {
       await server.gate;
     }
-    const body = fileName === 'manifest.json' ? server.manifest : RESPONSES[server.renamed.get(fileName) ?? fileName];
+    const contentName = server.renamed.get(fileName) ?? fileName;
+    const body = fileName === 'manifest.json' ? server.manifest : RESPONSES[contentName];
     if (body === undefined || server.missing.has(fileName)) {
       return new Response('', { status: 404 });
     }
@@ -66,7 +70,11 @@ export function installFakeBundleServer(): FakeBundleServer {
       return new Response('', { status: 503 });
     }
     // A map scheme is text, every other bundle file is JSON.
-    return typeof body === 'string' ? new Response(body) : Response.json(body);
+    if (typeof body === 'string') {
+      return new Response(body);
+    }
+    const isMainFile = contentName === MAIN_FILE_RU || contentName === MAIN_FILE_EN;
+    return Response.json(isMainFile ? { ...body, guides: server.guides } : body);
   });
   return server;
 }

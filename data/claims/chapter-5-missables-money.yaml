@@ -121,20 +121,22 @@ claims:
 
   - id: ch5-vice-small-missables
     statement:
-      ru: "В финале можно потерять наличные в кармане. А Pegassi Toros у входа в Pegassi Residences после переезда уже не взять."
-      en: "You can lose the cash in your pocket in the finale. And you can't take the Pegassi Toros at the Pegassi Residences entrance after the move."
+      ru: "Наличные, которые у вас с собой, в финале можно потерять. Переведите их в Family Savings до встречи с Эйбом."
+      en: "You can lose the cash you're carrying in the finale. Move it into Family Savings before you meet Abe."
     status: verified
-    confidence: low
+    confidence: medium
     spoiler: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-23
     sources:
       - source: vice-ch5-missions
-        note: "Первый источник"
+        note: "Наличные можно потерять, перевести заранее"
       - source: gamesgg-ch5-missions
-        note: "Наличные и Toros после переезда"
+        note: "То же"
+      - source: playday-ch5
+        note: "Деньги вне Family Savings можно потерять"
 
   - id: ch5-abe-fee-150k
     statement:
@@ -399,3 +401,41 @@ claims:
         note: "Герои"
       - source: gtabase-missions
         note: "То же"
+
+  - id: ch5-save-before-proceed
+    statement:
+      ru: "Перед тем как выбрать Proceed у офиса Эйба, сделайте отдельное ручное сохранение: миссии в игре не переиграть."
+      en: "Make a separate manual save before you pick Proceed at Abe's office: you can't replay missions."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-protective-custody
+        note: "Отдельное сохранение до Proceed"
+      - source: vice-ch5-missions
+        note: "Сохраниться до согласия"
+      - source: gamesgg-protective-custody
+        note: "То же, миссии не переиграть"
+      - source: playday-ch5
+        note: "То же"
+
+  - id: ch5-abe-office-place
+    statement:
+      ru: "Офис Эйба, Lucretia Law Group, находится в Downtown в Vice City. Protective Custody начинается у его двери."
+      en: "Abe's office, Lucretia Law Group, is in Downtown Vice City. Protective Custody starts at its door."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-protective-custody
+        note: "Lucretia Law Group, Downtown"
+      - source: powerpyx-protective-custody
+        note: "Старт в Downtown"
+      - source: vice-ch5-missions
+        note: "Офис в Downtown"

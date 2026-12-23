@@ -22,6 +22,7 @@ import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility'
 import { describeFound } from '../libs/textSearch/describeFound';
 import { isQueryTooShort } from '../libs/textSearch/isQueryTooShort';
 import { FactList } from '../modules/facts/components/FactList';
+import { GuideList } from '../modules/guides/components/GuideList';
 import { LocationList } from '../modules/map/components/LocationList';
 import { PlaceList } from '../modules/map/components/PlaceList';
 import { MissionList } from '../modules/missions/components/MissionList';
@@ -77,8 +78,13 @@ const SearchResults = memo(function SearchResults({ data, manifest, query }: Sea
           <ReferenceTopicList label={strings.searchStartersTitle} topics={starterTopics} settings={settings} />
         </Section>
       )}
-      {(results.missions.length > 0 || results.points.length > 0) && (
-        <ProgressReadNotice records={['missions', 'locations']} />
+      {(results.guides.length > 0 || results.missions.length > 0 || results.points.length > 0) && (
+        <ProgressReadNotice records={['facts', 'missions', 'locations', 'steps']} />
+      )}
+      {results.guides.length > 0 && (
+        <Section title={strings.guidesTitle}>
+          <GuideList label={strings.guidesTitle} guides={results.guides} missions={data.missions} settings={settings} />
+        </Section>
       )}
       {results.topics.length > 0 && (
         <Section title={strings.searchTopics}>
@@ -152,6 +158,7 @@ const SearchResults = memo(function SearchResults({ data, manifest, query }: Sea
             settings={settings}
             patchTitles={mapPatchTitles(data.patches)}
             sourcesFile={manifest.sources}
+            guides={data.guides}
           />
         </Section>
       )}

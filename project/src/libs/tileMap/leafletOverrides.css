@@ -54,6 +54,10 @@
   transform: scale(1.35);
 }
 
+.tile-map .leaflet-top {
+  top: var(--map-cover-top, 0px);
+}
+
 .tile-map .leaflet-control-zoom {
   border: 0;
   border-radius: var(--radius-control);

@@ -22,13 +22,14 @@ from fact_dataset import Dataset  # noqa: E402
 from id_stability import REGISTRY_FILE_NAME  # noqa: E402
 from test_collectible_reference import build_collectible  # noqa: E402
 from test_datamodel import DataDirectory, build_claim, build_reference_claims  # noqa: E402
+from test_guide_reference import build_guide, build_step  # noqa: E402
 from test_region_reference import build_region  # noqa: E402
 from test_story_reference import build_chapter, build_ending, build_mission  # noqa: E402
 from test_vehicle_reference import build_vehicle  # noqa: E402
 
 BUILT_AT = "2026-12-11T00:00:00+00:00"
-# Dataset fields that hold no records of a screen: the fact layer, the gtadb landmarks copied into locations, the map.
-NON_RECORD_FIELDS = {"sources", "patches", "topics", "claims", "tips", "anchors", "map_cells", "errors"}
+# Dataset fields without the claims of a reference record: the fact layer, the gtadb landmarks, the guides, the map.
+NON_RECORD_FIELDS = {"sources", "patches", "topics", "claims", "tips", "anchors", "guides", "map_cells", "errors"}
 
 
 def build_story_claims():
@@ -228,6 +229,57 @@ class BundleRecords(unittest.TestCase):
     def test_kinds_list_covers_every_record_field_of_the_dataset(self):
         record_fields = {field.name for field in dataclasses.fields(Dataset)} - NON_RECORD_FIELDS
         self.assertEqual(set(bundle_content.list_reference_kinds(Dataset())), record_fields)
+
+
+class BundleGuides(unittest.TestCase):
+    def build_guides(self, *guides, lang="en"):
+        missions = [build_mission("gone-fishing"), build_mission("clear-skies")]
+        data = build_main_file(
+            build_story_claims(), lang=lang, chapters=build_three_chapters(), missions=missions, guides=guides
+        )
+        return data["guides"]
+
+    def test_guide_comes_out_with_every_field_the_card_reads(self):
+        guide = build_guide(
+            "sell-drugs",
+            steps=[build_step(2, claims=["w"]), build_step(1)],
+            reward={"ru": "$3\u00a0400", "en": "$3,400", "claims": ["v"]},
+            where={"ru": "У дома.", "en": "By the house.", "claims": ["x"], "location": "house"},
+            when={"ru": "До отъезда.", "en": "Before leaving.", "claims": ["v"], "before": "clear-skies"},
+            covers={"facts": ["x", "v"], "missions": ["gone-fishing"]},
+        )
+        self.assertEqual(self.build_guides(guide), [{
+            "id": "sell-drugs",
+            "topic": "topic",
+            "title": "Do the job",
+            "spoiler": 1,
+            "chapter_min": 1,
+            "steps": [{"n": 2, "text": "Step 2.", "facts": ["w"]}, {"n": 1, "text": "Step 1.", "facts": ["v"]}],
+            "reward": {"text": "$3,400", "facts": ["v"]},
+            "where": {"text": "By the house.", "facts": ["x"], "location": "house"},
+            "when": {"text": "Before leaving.", "facts": ["v"], "before": "clear-skies"},
+            "mark": {"kind": "fact", "id": "v"},
+            "covers": {"facts": ["v", "x"], "missions": ["gone-fishing"]},
+            "facts": ["w", "v", "x"],
+            "disputed": False,
+        }])
+
+    def test_guide_texts_are_in_the_language_of_the_file(self):
+        guide = self.build_guides(build_guide("sell-drugs"), lang="ru")[0]
+        self.assertEqual((guide["title"], guide["steps"][0]["text"]), ("Сделать дело", "Шаг 1."))
+
+    def test_guide_marked_by_a_mission_covers_it(self):
+        guide = self.build_guides(build_guide("go-fishing", mark={"mission": "gone-fishing"}))[0]
+        self.assertEqual(guide["mark"], {"kind": "mission", "id": "gone-fishing"})
+        self.assertEqual(guide["covers"], {"facts": [], "missions": ["gone-fishing"]})
+
+    def test_guide_on_an_unverified_fact_stays_out_and_on_a_disputed_one_is_flagged(self):
+        guides = self.build_guides(
+            build_guide("sure"),
+            build_guide("argued", steps=[build_step(1), build_step(2, claims=["d"])]),
+            build_guide("rumour", steps=[build_step(1), build_step(2, claims=["u"])]),
+        )
+        self.assertEqual([(guide["id"], guide["disputed"]) for guide in guides], [("sure", False), ("argued", True)])
 
 
 class CardBadges(unittest.TestCase):

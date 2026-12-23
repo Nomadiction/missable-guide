@@ -1,4 +1,4 @@
-import { memo, useMemo } from 'react';
+import { memo, type RefObject, useMemo } from 'react';
 
 import type { BundleManifest, Location, MainFile, Region } from '../../../libs/bundle/bundleTypes';
 import { readSchemeFile } from '../../../libs/bundle/readSchemeFile';
@@ -24,8 +24,11 @@ export interface MapResultsProps {
   regionsById: Map<string, Region>;
   // The points the filters left, of the whole state.
   points: Location[];
+  hiddenVehicles: Location[];
   isFiltered: boolean;
   query: string;
+  // The lists under the picture, for the screen to move focus to.
+  listsRef: RefObject<HTMLDivElement | null>;
 }
 
 // The picture and the lists of a map level, narrowed to what the query finds. Memoized, so a key press that has not
@@ -36,8 +39,10 @@ export const MapResults = memo(function MapResults({
   placeId,
   regionsById,
   points,
+  hiddenVehicles,
   isFiltered,
   query,
+  listsRef,
 }: MapResultsProps) {
   const strings = useStrings();
   const settings = useChosenSettings();
@@ -57,10 +62,22 @@ export const MapResults = memo(function MapResults({
   const listedPoints = matches?.results.points ?? points.filter((location) => findLocationPlace(location) === placeId);
   const pointsTitle = matches ? strings.searchPoints : strings.mapPointsTitle;
   const foundCount = listedPlaces.length + listedPoints.length;
-  const status =
-    foundCount === 0 && isFiltered
+  const isAnswered = foundCount > 0 && matches?.isExact === true;
+  const isVehicleHidden = useMemo(() => {
+    if (!isSearching || isAnswered) {
+      return false;
+    }
+    const { results, isExact } = findOnMap(query, buildMapIndex(data, hiddenVehicles, settings));
+    return isExact && results.points.length > 0;
+  }, [isSearching, isAnswered, query, data, hiddenVehicles, settings]);
+  const describeSearch = () => {
+    if (isVehicleHidden) {
+      return strings.mapSearchVehicleHidden;
+    }
+    return foundCount === 0 && isFiltered
       ? strings.mapSearchNothingLeft(query.trim())
       : describeFound(foundCount, matches?.isExact ?? true, query, strings);
+  };
   return (
     <>
       {/* A new level is a new picture, so a pick or a tile failure of the last level does not carry over. */}
@@ -73,23 +90,25 @@ export const MapResults = memo(function MapResults({
         schemeHeight={readSchemeHeight(manifest, placeId)}
         attribution={manifest.attribution}
       />
-      <LiveRegion>{matches && status}</LiveRegion>
-      {listedPlaces.length > 0 && (
-        <Section title={strings.mapPlacesTitle}>
-          <PlaceList
-            label={strings.mapPlacesTitle}
-            places={listedPlaces}
-            points={points}
-            regionsById={regionsById}
-            settings={settings}
-          />
-        </Section>
-      )}
-      {listedPoints.length > 0 && (
-        <Section title={pointsTitle}>
-          <LocationList label={pointsTitle} locations={listedPoints} settings={settings} />
-        </Section>
-      )}
+      <div className="map-lists" ref={listsRef} tabIndex={-1}>
+        <LiveRegion>{matches && describeSearch()}</LiveRegion>
+        {listedPlaces.length > 0 && (
+          <Section title={strings.mapPlacesTitle}>
+            <PlaceList
+              label={strings.mapPlacesTitle}
+              places={listedPlaces}
+              points={points}
+              regionsById={regionsById}
+              settings={settings}
+            />
+          </Section>
+        )}
+        {listedPoints.length > 0 && (
+          <Section title={pointsTitle}>
+            <LocationList label={pointsTitle} locations={listedPoints} settings={settings} />
+          </Section>
+        )}
+      </div>
     </>
   );
 });

@@ -1,0 +1,170 @@
+# Подробные карточки о трофеях, к которым нужно готовиться: место, условия и порядок действий.
+# Номер шага n постоянный: по нему приложение хранит отметку игрока.
+
+- id: steal-a-tank
+  topic: trophies
+  title:
+    ru: "Угоните танк для трофея Challenging Tank"
+    en: "Steal a tank for the Challenging Tank trophy"
+  steps:
+    - n: 1
+      ru: "Сохраните игру вручную: на базе вас сразу начнут искать минимум с 4 звёзд."
+      en: "Save the game manually: on the base you get at least 4 wanted stars right away."
+      claims: [save-menu-path, wanted-restricted-areas]
+    - n: 2
+      ru: "Приезжайте на машине, разгонитесь на трамплине у юго-восточного въезда и перелетите через забор."
+      en: "Come by car, take the ramp by the southeast entrance at speed and jump the fence."
+      claims: [trophy-tank-place]
+    - n: 3
+      ru: "Езжайте в южную часть базы: танки стоят там. Сядьте в любой."
+      en: "Drive to the southern part of the base, where the tanks are. Get in any of them."
+      claims: [trophy-tank-place, trophy-challenging-tank]
+    - n: 4
+      ru: "Выстрелите из орудия танка."
+      en: "Fire the tank's gun."
+      claims: [trophy-challenging-tank]
+  where:
+    ru: "Авиабаза Mile Zero в округе Mariana."
+    en: "Mile Zero Air Station in Mariana County."
+    claims: [trophy-challenging-tank]
+    location: landmark-mile-zero
+  when:
+    ru: "С главы 1, после миссии Gone Fishing: с этого момента база открыта."
+    en: "From Chapter 1, after the mission Gone Fishing: that's when the base opens."
+    claims: [flying-opens-after-gone-fishing]
+  tip:
+    ru: "Танк из чит-кода не подойдёт: коды отключают трофеи."
+    en: "A tank from a cheat code won't work: cheats turn trophies off."
+    claims: [trophy-challenging-tank]
+  mark:
+    fact: trophy-challenging-tank
+  covers:
+    facts:
+      - trophy-tank-place
+  spoiler: 2
+  chapter_min: 1
+
+- id: see-the-ufo
+  topic: trophies
+  title:
+    ru: "Увидьте НЛО для трофея The Truth Is Out There"
+    en: "See the UFO for The Truth Is Out There trophy"
+  steps:
+    - n: 1
+      ru: "Около 2 часов ночи приезжайте на дорогу у мотеля Starlet, без напарника."
+      en: "Around 2 AM, drive to the road by the Starlet Motel, without your partner."
+      claims: [trophy-truth-is-out-there, trophy-ufo-alone]
+    - n: 2
+      ru: "Найдите машину с мигающими фарами. Если её нет, вернитесь в другую ночь: событие бывает не каждую."
+      en: "Look for a car with flashing lights. If it isn't there, come back another night: it doesn't happen every night."
+      claims: [trophy-truth-is-out-there]
+    - n: 3
+      ru: "Идите от машины в лес по разбросанной одежде: она выведет к НЛО."
+      en: "From the car, follow the scattered clothes into the woods: they lead to the UFO."
+      claims: [trophy-ufo-trail]
+    - n: 4
+      ru: "Помогите женщине, которую высадит НЛО, и вернитесь к её машине."
+      en: "Help the woman the UFO drops off, and go back to her car."
+      claims: [trophy-truth-is-out-there]
+  where:
+    ru: "Дорога у мотеля Starlet в округе Kelly."
+    en: "The road by the Starlet Motel in Kelly County."
+    claims: [trophy-truth-is-out-there]
+    location: safehouse-starlet-motel
+  when:
+    ru: "С главы 2, около 2 часов ночи."
+    en: "From Chapter 2, around 2 AM."
+    claims: [trophy-truth-is-out-there]
+  mark:
+    fact: trophy-truth-is-out-there
+  covers:
+    facts:
+      - trophy-ufo-trail
+      - trophy-ufo-alone
+  spoiler: 2
+  chapter_min: 2
+
+- id: rob-jeweler-unseen
+  topic: trophies
+  title:
+    ru: "Ограбьте ювелирный магазин незаметно для трофея Sneakthief"
+    en: "Rob a jeweler unseen for the Sneakthief trophy"
+  steps:
+    - n: 1
+      ru: "Получите Snap Gun: после миссии Boobie Time возьмите у Ясмани в Little Cuba первое ювелирное задание и сдайте добычу."
+      en: "Get the Snap Gun: after the mission Boobie Time, take Yasmani's first jewelry job in Little Cuba and hand over the loot."
+      claims: [trophy-sneakthief, ch3-jewelry-jobs, fence-tyrone-yasmani-places]
+    - n: 2
+      ru: "Приезжайте к Richardson Jewelry & Diamonds в Downtown и зайдите в переулок к задней двери."
+      en: "Go to Richardson Jewelry & Diamonds in Downtown and into the alley, to the back door."
+      claims: [trophy-sneakthief-store]
+    - n: 3
+      ru: "Вскройте дверь: треугольник, Use Snap Gun, левым стиком найдите точку и часто жмите R2."
+      en: "Open the door: Triangle, Use Snap Gun, find the spot with the left stick and tap R2."
+      claims: [crime-snap-gun-minigame]
+    - n: 4
+      ru: "Внутри отключите сигнализацию и уберите запись камер. Никому не попадайтесь на глаза."
+      en: "Inside, turn off the alarm and get rid of the camera footage. Don't let anyone see you."
+      claims: [trophy-sneakthief]
+    - n: 5
+      ru: "Найдите в подсобке бумажку с кодом и откройте сейф. Взрывать его нельзя: вас заметят."
+      en: "Find the note with the code in the back room and open the safe. Don't blow it open: that gives you away."
+      claims: [trophy-sneakthief-code, trophy-sneakthief]
+  where:
+    ru: "Richardson Jewelry & Diamonds в Downtown, вход с переулка."
+    en: "Richardson Jewelry & Diamonds in Downtown, entrance from the alley."
+    claims: [trophy-sneakthief-store]
+  when:
+    ru: "С главы 3, когда у вас есть Snap Gun."
+    en: "From Chapter 3, once you have the Snap Gun."
+    claims: [trophy-sneakthief]
+  mark:
+    fact: trophy-sneakthief
+  covers:
+    facts:
+      - trophy-sneakthief-store
+      - trophy-sneakthief-code
+      - crime-snap-gun-minigame
+  spoiler: 2
+  chapter_min: 3
+
+- id: rob-every-gang
+  topic: trophies
+  title:
+    ru: "Ограбьте каждую банду для трофея Pest Control"
+    en: "Rob every gang for the Pest Control trophy"
+  steps:
+    - n: 1
+      ru: "Откройте на карте Robberies, затем Illegal Operations. Наведите курсор на точку: увидите, какие ценности там лежат."
+      en: "On the map, open Robberies, then Illegal Operations. Hover over a site to see which valuables are there."
+      claims: [gang-ops-map-filter]
+    - n: 2
+      ru: "Выберите по одной точке у каждой банды. Подойдут Kingpin Bowling, Sunrise RV Park, Farm Fix, Janjak's Garage, Casa Guardia, Palmer Fishing Warehouse, M7 Compound и дом PTT Youngin$ в Southside. Девятой возьмите любую точку без названия банды."
+      en: "Pick one site for each gang. Kingpin Bowling, Sunrise RV Park, Farm Fix, Janjak's Garage, Casa Guardia, Palmer Fishing Warehouse, M7 Compound and the PTT Youngin$ house in Southside all work. For the ninth, take any site with no named gang."
+      claims: [gang-ops-one-per-gang, gang-ops-per-gang, trophy-pest-control]
+    - n: 3
+      ru: "Забирайте на точке все ключевые ценности: без них она не засчитается."
+      en: "Take every key valuable at the site: it doesn't count without them."
+      claims: [gang-ops-zero-count]
+    - n: 4
+      ru: "Коды сейфов: Kingpin Bowling 0300, Sunrise RV Park 6769, Farm Fix 2121, Janjak's Garage 4444, Casa Guardia 1965."
+      en: "Safe codes: Kingpin Bowling 0300, Sunrise RV Park 6769, Farm Fix 2121, Janjak's Garage 4444, Casa Guardia 1965."
+      claims: [safe-kingpin-bowling, safe-sunrise-rv-park, safe-farm-fix, safe-janjaks-garage, safe-casa-guardia]
+    - n: 5
+      ru: "Проверьте Progress > Gangs: у каждой из девяти групп должна быть хотя бы одна пройденная точка."
+      en: "Check Progress > Gangs: each of the nine groups needs at least one finished site."
+      claims: [gang-ops-progress-gangs, trophy-pest-control]
+  if_missed:
+    ru: "Если у банды всё ещё ноль, вернитесь к точке и проверьте на карте, какую ценность вы пропустили."
+    en: "If a gang still shows zero, go back to the site and check on the map which valuable you missed."
+    claims: [gang-ops-zero-count]
+  mark:
+    fact: trophy-pest-control
+  covers:
+    facts:
+      - gang-ops-one-per-gang
+      - gang-ops-zero-count
+      - gang-ops-map-filter
+      - gang-ops-progress-gangs
+  spoiler: 2
+  chapter_min: 2

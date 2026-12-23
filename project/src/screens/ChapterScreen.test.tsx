@@ -4,6 +4,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { FACTS_KEY, MISSIONS_KEY } from '../libs/progress/constants/progressKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
+import { buildGuide } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
 import { renderAppAt } from '../test/renderAppAt';
@@ -40,18 +41,46 @@ describe('chapter home', () => {
   it('ticks a mission and a fact off the list of what is gone, counts both and stores the marks', async () => {
     const storage = buildStorage([]);
     const { user } = renderAppAt('/', CHAPTER_TWO, storage);
-    const gone = await screen.findByRole('region', { name: 'Пропадёт с концом главы' });
-    const progress = await within(gone).findByRole('list', { name: 'Сделано из списка' });
+    const gone = await screen.findByRole('region', { name: 'Успеть до конца главы' });
     // Two missions and one fact: the point of no return and the fact closed as an ending have no tick.
-    expect(progress).toHaveTextContent('0 из 3');
+    expect(screen.getByText('Осталось 3 из 3').closest('p')).toHaveTextContent('успеть до миссии Конец второй главы');
     await user.click(within(gone).getByRole('button', { name: 'Готово: Звонок' }));
     await user.click(within(gone).getByRole('button', { name: 'Готово' }));
-    expect(progress).toHaveTextContent('2 из 3');
+    expect(screen.getByText('Осталось 1 из 3')).toBeInTheDocument();
     expect(within(gone).getByRole('button', { name: 'Готово' })).toHaveAttribute('aria-pressed', 'true');
     await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('["ch2-gone"]'));
     expect(JSON.parse(storage.values.get(MISSIONS_KEY) ?? '')).toHaveLength(1);
     await user.click(within(gone).getByRole('button', { name: 'Готово' }));
-    expect(progress).toHaveTextContent('1 из 3');
+    expect(screen.getByText('Осталось 2 из 3')).toBeInTheDocument();
+  });
+
+  it('puts a guide in place of what it covers, counts it once and ticks it from its card', async () => {
+    server.guides = [buildGuide({ covers: { facts: ['ch2-gone'], missions: ['side-job'] } })];
+    const storage = buildStorage([]);
+    const { user } = renderAppAt('/', CHAPTER_TWO, storage);
+    const gone = await screen.findByRole('region', { name: 'Успеть до конца главы' });
+    const card = within(within(gone).getByRole('list', { name: 'По шагам' }));
+    expect(card.getByRole('link', { name: 'Заберите дробовик' })).toHaveAttribute('href', '/guide/grab-shotgun');
+    expect(card.getByText('До Конец второй главы')).toBeInTheDocument();
+    expect(within(gone).queryByText('Дробовик в номере надо забрать до конца главы.')).not.toBeInTheDocument();
+    expect(within(gone).queryByText('Подработка у Кирка')).not.toBeInTheDocument();
+    expect(screen.getByText('Осталось 2 из 2')).toBeInTheDocument();
+    await user.click(card.getByRole('button', { name: 'Готово' }));
+    expect(screen.getByText('Осталось 1 из 2')).toBeInTheDocument();
+    await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('["ch2-gone"]'));
+  });
+
+  it('opens from a bundle kept offline since before there were guides', async () => {
+    server.guides = undefined;
+    renderAppAt('/', CHAPTER_TWO);
+    expect(await screen.findByRole('region', { name: 'Успеть до конца главы' })).toBeInTheDocument();
+  });
+
+  it('keeps the stubs of what a closed guide covers', async () => {
+    server.guides = [buildGuide({ spoiler: 3 })];
+    renderAppAt('/', CHAPTER_TWO);
+    expect(await screen.findByText('Дробовик в номере надо забрать до конца главы.')).toBeInTheDocument();
+    expect(screen.queryByText('Заберите дробовик')).not.toBeInTheDocument();
   });
 
   it('gives no tick to the facts whose marks could not be read, and keeps the ticks of the missions', async () => {
@@ -61,7 +90,7 @@ describe('chapter home', () => {
       getItem: (key: string) => (key === FACTS_KEY ? Promise.reject(new Error('offline')) : stored.getItem(key)),
     };
     renderAppAt('/', CHAPTER_TWO, storage);
-    const gone = await screen.findByRole('region', { name: 'Пропадёт с концом главы' });
+    const gone = await screen.findByRole('region', { name: 'Успеть до конца главы' });
     expect(await screen.findByText(/Не удалось прочитать ваши отметки/)).toBeInTheDocument();
     expect(within(gone).queryByRole('button', { name: 'Готово' })).not.toBeInTheDocument();
     expect(within(gone).getAllByRole('button', { name: /^Готово: / })).not.toHaveLength(0);
@@ -70,7 +99,7 @@ describe('chapter home', () => {
   it('gives no tick to a fact opened as a spoiler, as the count leaves it out', async () => {
     const settings = { ...CHAPTER_TWO, spoilerMode: 'all' as const };
     const { user } = renderAppAt('/', settings, createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(settings) }));
-    const gone = await screen.findByRole('region', { name: 'Пропадёт с концом главы' });
+    const gone = await screen.findByRole('region', { name: 'Успеть до конца главы' });
     await user.click(within(gone).getByRole('button', { name: /Показать спойлер/ }));
     expect(within(gone).getByText('Кирка не спасти, если не успеть до конца главы.')).toBeInTheDocument();
     expect(within(gone).getAllByRole('button', { name: 'Готово' })).toHaveLength(1);
@@ -84,7 +113,7 @@ describe('chapter home', () => {
         key === FACTS_KEY ? Promise.reject(new Error('offline')) : stored.setItem(key, value),
     };
     const { user } = renderAppAt('/', CHAPTER_TWO, storage);
-    const gone = await screen.findByRole('region', { name: 'Пропадёт с концом главы' });
+    const gone = await screen.findByRole('region', { name: 'Успеть до конца главы' });
     await user.click(await within(gone).findByRole('button', { name: 'Готово' }));
     expect(await screen.findByText('Отметка не сохранилась, попробуйте ещё раз.')).toBeInTheDocument();
   });
@@ -110,12 +139,12 @@ describe('chapter home', () => {
   it('opens on the player chapter with what is gone first, then tips, topics and missions', async () => {
     renderAppAt('/');
     expect(await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' })).toBeInTheDocument();
-    expect(readRows('Пропадёт с концом главы')).toEqual([
-      'Конец второй главы Точка невозврата',
+    expect(readRows('Успеть до конца главы')).toEqual([
       'Подработка у Кирка Можно упуститьГотово: Подработка у Кирка',
       'Звонок Можно упуститьГотово: Звонок',
+      'Конец второй главы Точка невозврата',
     ]);
-    const gone = screen.getByRole('region', { name: 'Пропадёт с концом главы' });
+    const gone = screen.getByRole('region', { name: 'Успеть до конца главы' });
     expect(within(gone).getByText('Дробовик в номере надо забрать до конца главы.')).toBeInTheDocument();
     // Only missable facts of this chapter's topics: neither a plain chapter fact nor a missable fact of another topic.
     expect(within(gone).queryByText('Кирк звонит только во второй главе.')).not.toBeInTheDocument();
@@ -123,7 +152,7 @@ describe('chapter home', () => {
     // A missable fact that tells an ending stays closed behind its button here too.
     expect(within(gone).queryByText('Кирка не спасти, если не успеть до конца главы.')).not.toBeInTheDocument();
     expect(within(gone).getByRole('button', { name: /Показать спойлер/ })).toBeInTheDocument();
-    expect(readRows('Сделать в первую очередь')).toEqual([1, 2, 3, 4, 5].map((n) => `Совет номер ${n}.`));
+    expect(readRows('Сделать в первую очередь')).toEqual([1, 2, 3, 4, 5].map((n) => `0${n}Совет номер ${n}.`));
     expect(screen.getByRole('link', { name: 'Глава 2: что не пропустить 4 факта' })).toHaveAttribute(
       'href',
       '/topic/chapter-2-plan',
@@ -162,14 +191,15 @@ describe('chapter home', () => {
     expect(screen.queryByText(/Поздняя работа|название/)).not.toBeInTheDocument();
   });
 
-  it('links the chapters right before and after a later one when every spoiler is allowed', async () => {
+  it('links every chapter by its number and names it to a screen reader', async () => {
     renderAppAt('/chapter/3', { language: 'ru', chapter: 2, spoilerMode: 'all' });
     const switcher = await screen.findByRole('navigation', { name: 'Другие главы' });
     expect(
       within(switcher)
         .getAllByRole('link')
-        .map((link) => link.textContent),
-    ).toEqual(['←Глава 2', 'Глава 4→']);
+        .map((link) => `${link.textContent} ${link.getAttribute('aria-label')}`),
+    ).toEqual(['1 Глава 1', '2 Глава 2', '3 Глава 3', '4 Глава 4']);
+    expect(within(switcher).getByRole('link', { current: 'page' })).toHaveTextContent('3');
   });
 
   it('offers a player who has not started the buttons, the settings and the chapters, not a closed chapter', async () => {

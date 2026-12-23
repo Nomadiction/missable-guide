@@ -179,7 +179,7 @@ describe('topic', () => {
   it('opens a topic with its own tips, the tips of other topics left out', async () => {
     renderAppAt('/topic/money-ch2');
     const tips = await screen.findByRole('list', { name: 'Советы' });
-    expect(tips).toHaveTextContent(/^Совет другой темы\.$/);
+    expect(tips).toHaveTextContent(/^01Совет другой темы\.$/);
   });
 
   it('shows no tips heading on a topic without tips', async () => {

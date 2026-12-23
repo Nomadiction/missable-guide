@@ -3,7 +3,13 @@ import { describe, expect, it } from 'vitest';
 import { combineStatus } from './combineStatus';
 import type { ProgressStatuses } from './progressTypes';
 
-const STATUSES: ProgressStatuses = { counts: 'ready', missions: 'ready', facts: 'loading', locations: 'failed' };
+const STATUSES: ProgressStatuses = {
+  counts: 'ready',
+  missions: 'ready',
+  facts: 'loading',
+  locations: 'failed',
+  steps: 'ready',
+};
 
 describe('combineStatus', () => {
   it('is ready once every needed record is, whatever the others do', () => {

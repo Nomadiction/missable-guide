@@ -123,6 +123,7 @@ export default function LeafletTileMap({
     if (!map) {
       return;
     }
+    measureAgain(map);
     if (!hasFittedRef.current) {
       // A level without a drawn point still opens on its own place, framed by the spots of its other points. The first
       // view jumps there, since Leaflet drops the taps made while it moves.
@@ -148,10 +149,11 @@ export default function LeafletTileMap({
     if (!map || !picked) {
       return;
     }
+    measureAgain(map);
     const mapHeight = map.getSize().y;
     const coveredHeight = mapHeight - (overlayRef.current?.offsetTop ?? mapHeight);
     map.panInside(toLatLng(picked), {
-      paddingTopLeft: [GROUP_SIZE_PX, GROUP_SIZE_PX],
+      paddingTopLeft: [GROUP_SIZE_PX, GROUP_SIZE_PX + readCovered(map, 'top')],
       paddingBottomRight: [GROUP_SIZE_PX, GROUP_SIZE_PX + coveredHeight],
       ...readPanMotion(),
     });
@@ -171,9 +173,11 @@ function createMap(element: HTMLElement, onFail: () => void): L.Map {
     maxBounds: PAN_BOUNDS,
     maxBoundsViscosity: 1,
     attributionControl: false,
+    zoomControl: false,
     keyboard: false,
     ...readLeafletMotion(),
   });
+  L.control.zoom({ position: 'topright' }).addTo(map);
   const tiles = L.tileLayer(TILE_URL_TEMPLATE, {
     bounds: DRAWN_BOUNDS,
     minNativeZoom: MIN_NATIVE_ZOOM,
@@ -227,16 +231,27 @@ function watchTileFailures(tiles: L.TileLayer, onFail: () => void): void {
   });
 }
 
+// Leaflet keeps the size it first saw, while the screen changes the height of the map for a search and a picked card.
+function measureAgain(map: L.Map): void {
+  map.invalidateSize({ animate: false, pan: false });
+}
+
 function fitSpots(map: L.Map, spots: TileMapSpot[], motion: L.PanOptions): void {
   if (spots.length === 0) {
     map.fitBounds(STATE_BOUNDS, motion);
     return;
   }
   map.fitBounds(boundPoints(spots), {
-    padding: [FIT_PADDING_PX, FIT_PADDING_PX],
+    paddingTopLeft: [FIT_PADDING_PX, FIT_PADDING_PX + readCovered(map, 'top')],
+    paddingBottomRight: [FIT_PADDING_PX, FIT_PADDING_PX + readCovered(map, 'bottom')],
     maxZoom: POINT_ZOOM,
     ...motion,
   });
+}
+
+// How much of the map's edge the screen covers with its own controls, as the screen's styles tell in pixels.
+function readCovered(map: L.Map, edge: 'top' | 'bottom'): number {
+  return Number.parseFloat(getComputedStyle(map.getContainer()).getPropertyValue(`--map-cover-${edge}`)) || 0;
 }
 
 function boundPoints(spots: TileMapSpot[]): L.LatLngBounds {

@@ -7,6 +7,7 @@ describe('resolveStartLink', () => {
     expect(resolveStartLink('mission_ch1-intro')).toBe('/mission/ch1-intro');
     expect(resolveStartLink('place_vice-city')).toBe('/map/vice-city');
     expect(resolveStartLink('chapter_2')).toBe('/chapter/2');
+    expect(resolveStartLink('guide_grab-shotgun')).toBe('/guide/grab-shotgun');
   });
 
   it('opens a screen without an id by its kind alone', () => {

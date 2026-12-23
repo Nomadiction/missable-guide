@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
 ## Советы
 
@@ -35,7 +35,7 @@
 - Из постоянных мест медитации в округе Mariana только Smooth Sand, у Capri. Остальные в округах Kelly и Lummox и у Waning Sands на востоке Leonard. У дома Джейсона в Key Lento медитация бывает только в главе 1. Источники: [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [Beebom, All GTA 6 Meditation Spots Locations](https://beebom.com/gta-6-meditation-spots-locations/). Уверенность: средняя.
 - Медитация Ascent открывается последней, после остальных мест, и закрывает трофей Positive Mental Attitude. Как и любая медитация, она поднимает Focus. Источники: [Game Rant, All Meditation Spots In GTA 6](https://gamerant.com/gta-6-meditation-spot-locations-around-leonida-positive-mental-attitude/), [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/). Уверенность: средняя.
 - Чтобы увидеть на карте все места медитации, включите фильтр Meditate Around Leonida. Он в разделе Exploration со значком лупы. Источники: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [All Things How, GTA 6 Meditation Spots: How to Meditate](https://allthings.how/gta-6-meditation-spots-how-to-meditate/). Уверенность: средняя.
-- Чтобы начать медитацию главы 1, после Down to Earth найдите Люсию в доме Джейсона, наведитесь на неё, удерживая L2, и выберите Accept. Это необязательно. Источники: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [All Things How, GTA 6 Meditation Spots: How to Meditate](https://allthings.how/gta-6-meditation-spots-how-to-meditate/). Уверенность: средняя.
+- Чтобы начать медитацию главы 1, после Down to Earth найдите Люсию в доме Джейсона, наведитесь на неё, удерживая L2, и выберите Accept крестиком. Это необязательно. Источники: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [All Things How, GTA 6 Meditation Spots: How to Meditate](https://allthings.how/gta-6-meditation-spots-how-to-meditate/), [Beebom, All Missable Things to Do Before GTA 6 Chapter 1 Ends](https://beebom.com/gta-6-chapter-1-missable-items-activities/). Уверенность: средняя.
 - Место медитации Smooth Sand на песчаной отмели, так что добираться туда нужно по воде, удобнее всего на лодке. Источники: [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/), [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/). Уверенность: средняя.
 
 ## Спорное

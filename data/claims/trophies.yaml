@@ -48,6 +48,9 @@ sections:
       - trophy-capital-offense
       - trophy-lets-go-bowling
       - trophy-dime-on-the-dollar
+      - trophy-tank-place
+      - trophy-sneakthief-store
+      - trophy-sneakthief-code
   - id: misc
     title:
       ru: "За занятия и находки"
@@ -63,6 +66,8 @@ sections:
       - trophy-truth-is-out-there
       - trophy-ten-pin
       - trophy-treat-yo-self
+      - trophy-ufo-trail
+      - trophy-ufo-alone
 
 claims:
   - id: trophies-grade-breakdown
@@ -187,8 +192,8 @@ claims:
 
   - id: trophies-none-missable
     statement:
-      ru: "Ни один трофей нельзя упустить насовсем, в том числе Positive Mental Attitude."
-      en: "You can't miss any trophy for good, and that includes Positive Mental Attitude."
+      ru: "Кроме Positive Mental Attitude и Strangers & Freaks, о которых источники спорят, ни один трофей нельзя упустить насовсем."
+      en: "Apart from Positive Mental Attitude and Strangers & Freaks, which sources disagree on, you can't miss any trophy for good."
     status: verified
     confidence: medium
     spoiler: 2
@@ -621,3 +626,91 @@ claims:
         note: "Накопительно"
       - source: gamerant-trophy-list
         note: "Виды магазинов"
+
+  - id: trophy-tank-place
+    statement:
+      ru: "Танки стоят в южной части авиабазы Mile Zero. У юго-восточного въезда есть трамплин, с него можно перелететь через забор."
+      en: "The tanks stand in the southern part of Mile Zero Air Station. There's a ramp by the southeast entrance that takes you over the fence."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-trophy
+        note: "Танки на юге базы, трамплин у юго-восточного въезда"
+      - source: pushsquare-trophy
+        note: "Трамплин после поста, за забором налево танки"
+      - source: keengamer-fighter-jet
+        note: "Трамплин у юго-восточного въезда"
+
+  - id: trophy-ufo-trail
+    statement:
+      ru: "От машины с мигающими фарами у мотеля Starlet идите в лес по разбросанной одежде: она выведет к НЛО."
+      en: "From the car with flashing lights near the Starlet Motel, follow the scattered clothes into the woods: they lead to the UFO."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-ufo-trophy
+        note: "Следовать за одеждой до луча света"
+      - source: pushsquare-trophy
+        note: "Одежда ведёт в лес"
+      - source: powerpyx-trophy
+        note: "Тропа в лес рядом с машиной"
+
+  - id: trophy-sneakthief-store
+    statement:
+      ru: "Для трофея Sneakthief хорошо подходит Richardson Jewelry & Diamonds в Downtown: у него есть задняя дверь в переулке."
+      en: "Richardson Jewelry & Diamonds in Downtown is a good pick for the Sneakthief trophy: it has a back door in the alley."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-sneakthief
+        note: "Самый простой ювелирный, задняя дверь в переулке"
+      - source: powerpyx-trophy
+        note: "Советует тот же магазин, вход через заднюю дверь"
+
+  - id: trophy-sneakthief-code
+    statement:
+      ru: "Код сейфа в ювелирном записан на бумажке в подсобке и каждый раз разный. Без кода сейф придётся взрывать, а это выдаст вас."
+      en: "The safe code in a jewelry store is on a note in the back room and changes every time. Without it you'd have to blow the safe open, and that gives you away."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-sneakthief
+        note: "Записка на столе, код меняется, взрыв слышат все"
+      - source: powerpyx-trophy
+        note: "Записка с кодом в подсобке"
+
+  - id: trophy-ufo-alone
+    statement:
+      ru: "На встречу с НЛО у мотеля Starlet приезжайте в одиночку: с напарником событие не начнётся."
+      en: "Go to the UFO encounter near the Starlet Motel alone: it won't start with your partner along."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-trophy
+        note: "Без напарника"
+      - source: stealthygaming-ufo
+        note: "То же"

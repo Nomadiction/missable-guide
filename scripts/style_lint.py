@@ -13,6 +13,7 @@ Usage:
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from collections.abc import Iterator
@@ -94,15 +95,22 @@ def _read_hook_target_files() -> list[Path]:
 
 
 def _collect_project_files() -> list[Path]:
-    return sorted(path for path in PROJECT_ROOT.rglob("*") if path.is_file() and _is_style_checked(path))
+    files = []
+    for folder, subfolders, names in os.walk(PROJECT_ROOT):
+        # A skipped folder is not walked at all: node_modules alone holds more files than the rest of the project.
+        subfolders[:] = [name for name in subfolders if name not in SKIPPED_DIRS]
+        files.extend(path for path in (Path(folder, name) for name in names) if _is_style_checked(path))
+    return sorted(files)
 
 
 def _is_style_checked(path: Path) -> bool:
+    if path.suffix not in CHECKED_SUFFIXES:
+        return False
     try:
         relative = path.resolve().relative_to(PROJECT_ROOT)
     except ValueError:
         return False
-    if relative.as_posix() in SKIPPED_FILES or path.suffix not in CHECKED_SUFFIXES:
+    if relative.as_posix() in SKIPPED_FILES:
         return False
     return not any(part in SKIPPED_DIRS for part in relative.parts)
 

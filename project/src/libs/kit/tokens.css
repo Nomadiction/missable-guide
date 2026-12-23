@@ -7,25 +7,29 @@
   dark text 14.0, hint 6.25, link 7.25, danger 6.86, warning 9.42, button text 4.88.
   Icon plates carry a white icon at 3.6:1 or more (orange 3.61, teal 3.80, green 3.96, blue 3.98, gray 4.08,
   violet 4.56, red 4.66), above the 3:1 floor for graphics, and are the same in both themes as in Telegram.
-  Inside Telegram the theme wins even where its hint colour is below 4.5:1 (some built-in themes are), since the
-  hint then matches the rest of the client the player chose. Main text and the links inside a screen never use the
-  hint colour, only the tabs that are not open do.
+  Hint and link are mixed towards the text colour on top of that, so both numbers only grow.
 */
 :root {
   --color-page: var(--tg-theme-secondary-bg-color, #f2f2f6);
   --color-surface: var(--tg-theme-section-bg-color, #ffffff);
   --color-bar: var(--tg-theme-bottom-bar-bg-color, var(--color-surface));
   --color-text: var(--tg-theme-text-color, #1c1c1e);
-  --color-hint: var(--tg-theme-hint-color, #6b6b70);
-  --color-link: var(--tg-theme-link-color, #1f66c6);
+  /* Mixed towards the text: the raw hint and link of some Telegram themes are below 4.5:1. */
+  --color-hint: color-mix(in srgb, var(--color-text) 35%, var(--tg-theme-hint-color, #6b6b70));
+  --color-link: color-mix(in srgb, var(--color-text) 15%, var(--tg-theme-link-color, #1f66c6));
   --color-accent: var(--tg-theme-button-color, #1f66c6);
   --color-accent-text: var(--tg-theme-button-text-color, #ffffff);
   --color-danger: var(--tg-theme-destructive-text-color, #b3261e);
+  --color-danger-soft: color-mix(in srgb, var(--color-danger) 12%, var(--color-surface));
+  /* On its own soft plate the raw danger colour of some themes is below 4.5:1. */
+  --color-danger-text: color-mix(in srgb, var(--color-text) 28%, var(--color-danger));
   --color-warning-fill: #fff1cc;
   --color-warning-text: #6e4a00;
   --color-border: color-mix(in srgb, var(--color-text) 14%, transparent);
   --color-separator: var(--tg-theme-section-separator-color, var(--color-border));
-  --color-section-header: var(--tg-theme-section-header-text-color, var(--color-hint));
+  /* A quiet plate inside a card: a step number, a chosen tab, a note. */
+  --color-accent-soft: color-mix(in srgb, var(--color-accent) 18%, var(--color-surface));
+  --color-fill: color-mix(in srgb, var(--color-text) 8%, transparent);
   /* A tap darkens or lightens a row by the text colour, so the press reads in any theme. */
   --color-pressed: color-mix(in srgb, var(--color-text) 8%, transparent);
   --color-on-tile: #ffffff;
@@ -43,30 +47,36 @@
   --color-scrim: rgb(0 0 0 / 75%);
   --color-on-scrim: #ffffff;
   --color-picture-base: #1c1c1e;
-  /* The corner of a main screen's head band: the theme's accent faded into the section colour. */
-  --color-hero-tint: color-mix(in srgb, var(--color-accent) 18%, var(--color-surface));
+  /* Round buttons and small labels right on a picture or the map. */
+  --color-glass: rgb(0 0 0 / 50%);
   /* The open sea of the gtadb tiles, shown behind them while they load and past their edge. */
   --color-map-sea: #2f90b0;
   /* A marker that stands for several points: darker than any layer's colour. */
   --color-marker-group: #1f2a37;
   /* Under a marker laid over the map, so it stands off the tiles in both themes. */
   --shadow-marker: 0 1px 4px rgb(0 0 0 / 40%);
+  /* Under what floats over the content: the tabs, the chapter switch, the search field of the map. */
+  --shadow-float: 0 0.25rem 1.25rem rgb(0 0 0 / 22%);
 
   --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-size-small: 0.8125rem;
   --font-size-body: 1rem;
   --font-size-title: 1.375rem;
-  --font-size-hero: 1.75rem;
-  --font-size-section: 1.0625rem;
+  --font-size-hero: 1.875rem;
+  --font-size-section: 1.25rem;
+  --font-size-card: 1.0625rem;
+  --font-size-label: 0.75rem;
   --font-size-tab: 0.6875rem;
   --line-height: 1.45;
   --line-height-tight: 1.2;
 
   /* Vertical rhythm by name: inside a block, between items of a list, between sections of a screen. */
   --space-tight: 0.25rem;
+  --space-snug: 0.5rem;
   --space-item: 0.75rem;
   --space-section: 1.5rem;
   --space-screen: 1rem;
+  --space-block: 2rem;
   /* Between an icon and its label in a tab, tighter than any gap of the text. */
   --space-hairline: 0.125rem;
 
@@ -75,7 +85,7 @@
   --target-row: 3rem;
   --target-list-link: 1.5rem;
   /* A chip in a sideways row: above the 1.5rem floor, lower than a control so the row stays one line of the screen. */
-  --target-chip: 2rem;
+  --target-chip: 2.25rem;
 
   /* A legend dot is the height of its line of small text, the least its icon stays readable at. */
   --legend-dot-size: 1.25rem;
@@ -84,35 +94,53 @@
   --marker-glyph: 0.9375rem;
   /* Icons: drawn at the text size of a row, and the plate around a section icon. */
   --icon-size: 1.375rem;
+  --chevron-size: 1.125rem;
+  --tick-size: 1.75rem;
+  --ring-size: 2.75rem;
+  --ring-size-large: 6.5rem;
   --icon-tile-size: 1.875rem;
   --icon-tile-glyph: 1.125rem;
   --icon-stroke: 1.75;
   --icon-tile-stroke: 2;
 
-  /* Height of the map: most of a phone screen, with room left to scroll past it. */
-  --map-height: clamp(18rem, 56svh, 30rem);
+  /* The map fills a phone screen, and the tabs float over its foot. */
+  --map-height: clamp(22rem, 100svh, 60rem);
+  /* Frames: tall on the home screen of a chapter, short on the screens under it. */
+  --hero-height: clamp(19rem, 44svh, 24rem);
+  --hero-height-short: 14.5rem;
+  /* How far the chapter switch climbs onto the frame above it. */
+  --hero-overlap: 1.375rem;
+  --tabs-height: 3.875rem;
   --border-marker: 0.1875rem;
 
   /* Width of the reading column on a tablet or desktop. A phone uses its whole width. */
   --layout-max-width: 40rem;
 
   --progress-bar-height: 0.375rem;
-  --border-accent: 0.25rem;
-  --radius-control: 0.625rem;
-  --radius-card: 0.875rem;
+  --radius-control: 0.875rem;
+  --radius-card: 1.25rem;
+  --radius-float: 1.5rem;
   --radius-badge: 0.375rem;
   --radius-tile: 0.5rem;
   --radius-chip: 999px;
 
-  /* Motion: a press answers at once, a new screen settles a little slower. Both only move or fade. */
-  --motion-press: 120ms;
-  --motion-screen: 180ms;
-  --motion-ease: cubic-bezier(0.2, 0, 0, 1);
+  /* Motion: a press answers at once, a new screen settles slower, a bar fills slowest. All of it moves or fades. */
+  --motion-press: 100ms;
+  --motion-quick: 160ms;
+  --motion-screen: 280ms;
+  --motion-fill: 520ms;
+  --motion-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  /* Overshoots a little, for a tick that lands. */
+  --motion-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
   /* How far a new screen or an opened panel rises as it fades in. */
-  --motion-rise: 0.375rem;
+  --motion-rise: 0.625rem;
+  /* How far a screen slides in from the side it comes from. */
+  --motion-slide: 2.5rem;
   --motion-press-scale: 0.97;
 
   /* Layers: the only stacking levels in the app. */
+  /* A control over the picture or map right beside it. */
+  --layer-raised: 1;
   --layer-header: 10;
   /* Over Leaflet's panes and controls (up to 1000) inside the map's own stacking context. */
   --layer-map-overlay: 1100;
@@ -125,8 +153,8 @@
     --color-page: var(--tg-theme-secondary-bg-color, #17181c);
     --color-surface: var(--tg-theme-section-bg-color, #222329);
     --color-text: var(--tg-theme-text-color, #f2f2f5);
-    --color-hint: var(--tg-theme-hint-color, #a3a3ab);
-    --color-link: var(--tg-theme-link-color, #7fb2ff);
+    --color-hint: color-mix(in srgb, var(--color-text) 35%, var(--tg-theme-hint-color, #a3a3ab));
+    --color-link: color-mix(in srgb, var(--color-text) 15%, var(--tg-theme-link-color, #7fb2ff));
     --color-accent: var(--tg-theme-button-color, #2f6fd0);
     --color-danger: var(--tg-theme-destructive-text-color, #ff8a80);
     --color-warning-fill: #3d3000;
@@ -138,6 +166,8 @@
 @media (prefers-reduced-motion: reduce) {
   :root {
     --motion-press: 0ms;
+    --motion-quick: 0ms;
     --motion-screen: 0ms;
+    --motion-fill: 0ms;
   }
 }

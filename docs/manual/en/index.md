@@ -94,3 +94,4 @@ An unofficial GTA VI guide for PS5. A page with spoilers warns about their level
 - [Collections](collectibles.md)
 - [Vehicles](vehicle-list.md)
 - [Trophies](trophy-list.md)
+- [Step-by-step guides](guides.md)

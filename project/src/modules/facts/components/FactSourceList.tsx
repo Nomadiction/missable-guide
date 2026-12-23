@@ -2,6 +2,7 @@ import { useId } from 'react';
 
 import type { Source } from '../../../libs/bundle/bundleTypes';
 import { useStrings } from '../../../libs/i18n/useStrings';
+import { PlainLinkList } from '../../../libs/kit/PlainLinkList';
 import { ExternalLink } from '../../../libs/telegram/ExternalLink';
 
 export interface FactSourceListProps {
@@ -17,7 +18,7 @@ export function FactSourceList({ label, sourceIds, sources }: FactSourceListProp
   return (
     <>
       <p id={captionId}>{label}</p>
-      <ul aria-labelledby={captionId}>
+      <PlainLinkList labelledBy={captionId}>
         {sourceIds.map((sourceId) => {
           const source = sources.get(sourceId);
           return (
@@ -33,7 +34,7 @@ export function FactSourceList({ label, sourceIds, sources }: FactSourceListProp
             </li>
           );
         })}
-      </ul>
+      </PlainLinkList>
     </>
   );
 }

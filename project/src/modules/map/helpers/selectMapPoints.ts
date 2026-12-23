@@ -18,6 +18,8 @@ export interface MapPoints {
   points: Location[];
   // True when the vehicle filter would hide a point of this place, so the checkbox is worth offering.
   canHideVehicles: boolean;
+  // Vehicles the filter left out, so a search for one can say where it went.
+  hiddenVehicles: Location[];
 }
 
 // The points of the whole state under the filters of the address, and whether the vehicle one would hide one here.
@@ -38,6 +40,7 @@ export function selectMapPoints(data: MainFile, filters: MapPointFilters): MapPo
   );
   const untakeable = chosenPoints.filter((location) => !isTakeable(location));
   return {
+    hiddenVehicles: onlyTakeable ? untakeable : [],
     points: onlyTakeable ? chosenPoints.filter(isTakeable) : chosenPoints,
     canHideVehicles: countPointsIn(placeId, untakeable, regionsById) > 0,
   };

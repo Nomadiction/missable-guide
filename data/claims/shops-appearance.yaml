@@ -644,7 +644,7 @@ claims:
 
   - id: pawn-buys
     statement:
-      ru: "Ломбард покупает коллекционные карты, метеориты и дублоны."
+      ru: "Ломбард покупает коллекционные карточки, метеориты и дублоны."
       en: "Pawn shops buy collectible cards, meteorites and doubloons."
     status: verified
     confidence: medium
@@ -654,7 +654,7 @@ claims:
     checked_at: 2026-12-22
     sources:
       - source: redbull-card-sets
-        note: "Карты"
+        note: "Карточки"
       - source: meowdb-collectibles
         note: "Меню ломбарда"
 

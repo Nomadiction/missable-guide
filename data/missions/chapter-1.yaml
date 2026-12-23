@@ -277,6 +277,7 @@
   chapter_min: 1
   claims:
   - sf-shirley
+  - shirley-missions-deadline
   chapter: chapter-1
   type: stranger
   giver: Shirley
@@ -291,6 +292,7 @@
   chapter_min: 1
   claims:
   - sf-shirley
+  - shirley-missions-deadline
   chapter: chapter-1
   type: stranger
   giver: Shirley

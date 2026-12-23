@@ -505,12 +505,14 @@ claims:
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-23
     sources:
       - source: redbull-fences
         note: "Склад Брайана работает только в главе 1"
       - source: keengamer-early-money-spots
         note: "Склад Брайана закрывается навсегда в конце главы 1"
+      - source: powerpyx-chapter-1-fences
+        note: "Недоступен после главы 1"
 
   - id: ch1-parrot-vent-stash
     statement:
@@ -543,3 +545,61 @@ claims:
         note: "Fleeca юго-западнее дома Джейсона, $100 переводят в Family Savings через Buck Yourself"
       - source: redbull-money-fast
         note: "Встреча с Люсией в Fleeca в Key Lento, $100 можно перевести в Family Savings"
+
+  - id: ch1-brian-lockup-place
+    statement:
+      ru: "Склад Брайана стоит на юге Key Lento рядом с клубом Isla Tropical."
+      en: "Brian's Lockup is in the south of Key Lento, next to the Isla Tropical club."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-chapter-1-fences
+        note: "Юг Key Lento"
+      - source: beebom-fences
+        note: "Самый юг Key Lento"
+      - source: gtawiki-fences
+        note: "Юго-запад, рядом с Isla Tropical"
+      - source: libertycity-brians-lockup
+        note: "Юг Key Lento, бассейн Isla Tropical среди соседних точек"
+      - source: allthings-brians-lockup
+        note: "Проулок у стены клуба Isla Tropical"
+
+  - id: ch1-brian-lockup-sell
+    statement:
+      ru: "Брайан берёт наркотики, украшения и меченые купюры. Сумку с добычей кладут в ящик внутри склада."
+      en: "Brian takes narcotics, jewelry and marked bills. You put the stash bag in the box inside the lockup."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-chapter-1-fences
+        note: "Три вида товара, положить в контейнер"
+      - source: gtawiki-fences
+        note: "Ящик внутри склада"
+      - source: allthings-brians-lockup
+        note: "Жёлтый ящик внутри, три вида товара"
+
+  - id: ch1-brian-lowest-price
+    statement:
+      ru: "За наркотики Донни платит больше Брайана, а украшения и меченые купюры оба берут одинаково дёшево."
+      en: "Donnie pays more than Brian for narcotics, while both pay the same very low rate for jewelry and marked bills."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-chapter-1-fences
+        note: "Донни: наркотики Low, остальное Very Low; Брайан: всё Very Low"
+      - source: beebom-fences
+        note: "То же"
+      - source: gtawiki-fences
+        note: "То же"

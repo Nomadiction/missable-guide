@@ -1,0 +1,56 @@
+# Подробные карточки главы 5: что сделать по шагам, где, до какого момента и что будет, если пропустить.
+# Номер шага n постоянный: по нему приложение хранит отметку игрока. Порядок записей это порядок по ходу главы.
+
+- id: save-cash-before-finale
+  topic: chapter-5-missables-money
+  title:
+    ru: "Спрячьте наличные до встречи с Эйбом"
+    en: "Put your cash away before you meet Abe"
+  why:
+    ru: "Деньги в Family Savings нельзя потерять, а наличные в финале можно."
+    en: "You can't lose money in Family Savings, but you can lose cash in the finale."
+    claims: [ch5-savings-transfer-method, ch5-vice-small-missables]
+  steps:
+    - n: 1
+      ru: "Положите наличные на текущий счёт: у банкомата нажмите треугольник, выберите Deposit, сумму и Confirm."
+      en: "Put your cash into Checking: press Triangle at an ATM, choose Deposit, an amount and Confirm."
+      claims: [money-atm-deposit]
+    - n: 2
+      ru: "Оплатите с этого счёта гонорар Эйба через BuckMe, $150 000. Сделайте это до перевода в накопления: обратно деньги не снять."
+      en: "Pay Abe's $150,000 fee from this account through BuckMe. Do it before you move money into savings: you can't withdraw it."
+      claims: [ch5-abe-fee-150k, ch5-savings-transfer-method]
+    - n: 3
+      ru: "Остальное переведите в Family Savings в приложении BuckMe, кнопка Buck Yourself."
+      en: "Move the rest into Family Savings in the BuckMe app with Buck Yourself."
+      claims: [ch5-savings-transfer-method]
+    - n: 4
+      ru: "Сделайте отдельное ручное сохранение: Options, вкладка Game, Save Game."
+      en: "Make a separate manual save: Options, the Game tab, Save Game."
+      claims: [ch5-save-before-proceed, save-menu-path]
+    - n: 5
+      ru: "Идите к офису Эйба. У двери игра спросит: Proceed запустит финальные миссии подряд, Postpone вернёт в свободную игру."
+      en: "Go to Abe's office. At the door the game asks you: Proceed runs the final missions back to back, Postpone returns you to free roam."
+      claims: [ch5-point-of-no-return]
+  where:
+    ru: "Наличные кладут на счёт в банкомате. Офис Эйба, Lucretia Law Group, в Downtown, Vice City."
+    en: "Deposit the cash at an ATM. Abe's office, Lucretia Law Group, is in Downtown Vice City."
+    claims: [money-atm-deposit, ch5-abe-office-place]
+  when:
+    ru: "После Operation Savage Glory, когда счёт снова работает, и до Proceed в Protective Custody."
+    en: "After Operation Savage Glory, when your account works again, and before you pick Proceed in Protective Custody."
+    claims: [ch5-unfreeze-after-savage-glory, ch5-point-of-no-return]
+    before: protective-custody
+  if_missed:
+    ru: "Наличные, которые остались с собой, можно потерять."
+    en: "You can lose any cash you still have on you."
+    claims: [ch5-vice-small-missables]
+  mark:
+    fact: ch5-vice-small-missables
+  covers:
+    facts:
+      - ch5-abe-fee-150k
+      - ch5-savings-transfer-method
+      - ch5-save-before-proceed
+      - ch5-abe-office-place
+  spoiler: 2
+  chapter_min: 5

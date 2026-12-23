@@ -1,0 +1,164 @@
+# Источники подробных карточек глав 4 и 5 (data/guides/chapter-4-missables.yaml, chapter-5-missables.yaml) от
+# 2026-12-23. Каждая страница открыта в этот день.
+
+- id: powerpyx-bad-driver
+  name: "PowerPyx, GTA 6 Bad Driver Find Felipe Walkthrough"
+  url: https://powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-bad-driver
+  name: "TheClick, GTA 6 Bad Driver Walkthrough"
+  url: https://www.theclick.gg/?p=121527
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-shayna
+  name: "TheClick, GTA 6 This Is a Free Call From Walkthrough"
+  url: https://www.theclick.gg/?p=127367
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-pool-day
+  name: "PowerPyx, GTA 6 Pool Day Walkthrough"
+  url: https://www.powerpyx.com/gta-6-pool-day-walkthrough/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-pool-day
+  name: "TheClick, GTA 6 Pool Day Walkthrough"
+  url: https://www.theclick.gg/?p=119988
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamesgg-pool-day
+  name: "games.gg, Grand Theft Auto 6 Pool Day Walkthrough"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-pool-day-walkthrough/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamingdeputy-pool-day
+  name: "Gaming Deputy, GTA 6 Pool Day"
+  url: https://www.gamingdeputy.com/france/gta-6-pool-day-soluce/
+  tier: D
+  kind: guide
+  origin: gamingdeputy
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-eddie
+  name: "GTA BOOM, GTA 6 Attend Eddie Acosta's Party Walkthrough"
+  url: https://gtaboom.com/gta-6-attend-eddie-acostas-party-walkthrough-b28f
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-dwnply-k17
+  name: "KeenGamer, GTA 6 DWNPLY's Car and K17 Pistol"
+  url: https://www.keengamer.com/articles/guides/gta-6-how-to-get-dwnplys-car-schutzen-location-and-k17-pistol/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-headliners
+  name: "KeenGamer, GTA 6 Headliners Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-headliners-walkthrough-best-vip-choices-and-k17-pistol/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: vgc-watch-it
+  name: "VGC, GTA 6 Watch It mission walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-watch-it-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-watch-it
+  name: "PowerPyx, GTA 6 Watch It Walkthrough"
+  url: https://www.powerpyx.com/gta-6-watch-it/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamingdeputy-watch-it
+  name: "Gaming Deputy, GTA 6 Watch It et la tenue Nola"
+  url: https://www.gamingdeputy.com/france/gta-6-watch-it-tenue-nola/
+  tier: D
+  kind: guide
+  origin: gamingdeputy
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gameriv-lmg6
+  name: "GameRiv, GTA 6 How to Unlock Francisco's Secret LMG-6"
+  url: https://gameriv.com/gta-6-how-to-get-franciscos-lmg-6/
+  tier: D
+  kind: guide
+  origin: gameriv
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-drequans-gift
+  name: "PowerPyx, GTA 6 Dre'Quan's Gift Walkthrough"
+  url: https://powerpyx.com/gta-6-drequans-gift-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-protective-custody
+  name: "KeenGamer, GTA 6 Protective Custody Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-protective-custody-walkthrough/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamesgg-protective-custody
+  name: "games.gg, Grand Theft Auto 6 Protective Custody Walkthrough"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-protective-custody-walkthrough/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: playday-ch5
+  name: "PlayDay, GTA 6 Chapter 5 Things Not to Miss"
+  url: https://playday.one/2026/11/27/gta-6-chapter-5-things-not-to-miss/
+  tier: D
+  kind: guide
+  origin: playday
+  licence: all rights reserved
+  accessed_at: 2026-12-23

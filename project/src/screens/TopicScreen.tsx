@@ -6,11 +6,12 @@ import type { ReadyBundle } from '../libs/bundle/BundleView';
 import { BundleView } from '../libs/bundle/BundleView';
 import { mapPatchTitles } from '../libs/bundle/mapPatchTitles';
 import { useStrings } from '../libs/i18n/useStrings';
-import { BulletList } from '../libs/kit/BulletList';
 import { LiveRegion } from '../libs/kit/LiveRegion';
 import { Notice } from '../libs/kit/Notice';
+import { ScreenHero } from '../libs/kit/ScreenHero';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
+import { TipCarousel } from '../libs/kit/TipCarousel';
 import { FLAG_ON, SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { useSetSearchParam } from '../libs/routing/useSetSearchParam';
 import { readStoryChapter } from '../libs/settings/readStoryChapter';
@@ -22,7 +23,9 @@ import { FactList } from '../modules/facts/components/FactList';
 import { TopicSectionChips } from '../modules/facts/components/TopicSectionChips';
 import { filterFacts } from '../modules/facts/helpers/filterFacts';
 import { groupFactsBySection } from '../modules/facts/helpers/groupFactsBySection';
+import { GuideSection } from '../modules/guides/components/GuideSection';
 import { nameTopic } from '../modules/reference/helpers/nameTopic';
+import { findTopicPicture } from './findTopicPicture';
 import { NotFoundScreen } from './NotFoundScreen';
 
 export function TopicScreen() {
@@ -53,15 +56,20 @@ function TopicContent({ bundle }: { bundle: ReadyBundle }) {
       </>
     );
   }
+  // The frame of an ending chapter would tell as much as the title it hides.
+  const isShown = classifyFactVisibility(topic, settings) === 'shown';
   const tips = selectShownTips(bundle.data.tips, new Set([topic.id]), settings);
   return (
     <>
-      <ScreenTitle text={nameTopic(topic, settings, strings)} />
+      <ScreenHero picture={isShown ? findTopicPicture(topic, strings) : undefined} size="short">
+        <ScreenTitle text={nameTopic(topic, settings, strings)} />
+      </ScreenHero>
       {tips.length > 0 && (
         <Section title={strings.topicTipsTitle}>
-          <BulletList label={strings.topicTipsTitle} items={tips} />
+          <TipCarousel label={strings.topicTipsTitle} items={tips} />
         </Section>
       )}
+      <GuideSection bundle={bundle} guides={bundle.data.guides.filter((guide) => guide.topic === topic.id)} />
       <TopicFacts bundle={bundle} topic={topic} facts={topicFacts} />
     </>
   );
@@ -113,6 +121,7 @@ function TopicFacts({ bundle, topic, facts }: TopicFactsProps) {
             settings={settings}
             patchTitles={mapPatchTitles(bundle.data.patches)}
             sourcesFile={bundle.manifest.sources}
+            guides={bundle.data.guides}
           />
         );
         return section ? (

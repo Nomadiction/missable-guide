@@ -1,6 +1,6 @@
 export interface BadgeProps {
   text: string;
-  tone?: 'neutral' | 'warning' | 'danger';
+  tone?: 'neutral' | 'accent' | 'warning' | 'danger';
 }
 
 // Badges sit in a BadgeList, so each one is a list item.
