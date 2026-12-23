@@ -1,5 +1,5 @@
 // A new screen rises into place as it fades in. The animation runs on the box that stays, so the screen inside keeps
-// its state; the timing comes from the motion tokens, which a player who asked for less motion has at zero.
+// its state. The timing comes from the motion tokens, which a player who asked for less motion has at zero.
 export function riseIn(element: HTMLElement | null): void {
   // jsdom and old engines have no Web Animations: the screen then simply appears.
   if (!element || typeof element.animate !== 'function') {

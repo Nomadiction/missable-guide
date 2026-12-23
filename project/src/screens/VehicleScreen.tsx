@@ -5,6 +5,8 @@ import { BundleView, type ReadyBundle } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
 import { FieldList } from '../libs/kit/FieldList';
 import { Section } from '../libs/kit/Section';
+import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
+import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { GatedRecord } from '../modules/facts/components/GatedRecord';
 import { RecordFacts } from '../modules/facts/components/RecordFacts';
@@ -21,6 +23,7 @@ function VehicleContent({ bundle }: { bundle: ReadyBundle }) {
   const strings = useStrings();
   const settings = useChosenSettings();
   const { vehicleId = '' } = useParams();
+  useMovedMarks(bundle.manifest.replacements);
   const vehicle = bundle.data.vehicles.find((record) => record.id === vehicleId);
   if (!vehicle) {
     return <NotFoundScreen />;
@@ -49,6 +52,7 @@ function VehicleDetails({ bundle, vehicle }: { bundle: ReadyBundle; vehicle: Veh
       <FieldList items={describeVehicle(vehicle, chaptersById, strings)} />
       {points.length > 0 && (
         <Section title={strings.vehiclePlacesTitle}>
+          <ProgressReadNotice records={['locations']} />
           <LocationList label={strings.vehiclePlacesTitle} locations={points} settings={settings} />
         </Section>
       )}

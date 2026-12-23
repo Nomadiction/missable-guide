@@ -4,7 +4,6 @@ import { useMovedBookmarks } from '../libs/bookmarks/useMovedBookmarks';
 import type { BundleManifest, MainFile } from '../libs/bundle/bundleTypes';
 import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
-import { ErrorState } from '../libs/kit/ErrorState';
 import { HintText } from '../libs/kit/HintText';
 import { ProgressLine } from '../libs/kit/ProgressLine';
 import { RowList } from '../libs/kit/RowList';
@@ -14,7 +13,7 @@ import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
 import { ScreenSkeleton } from '../libs/kit/ScreenSkeleton';
 import { TextRow } from '../libs/kit/TextRow';
-import { ProgressSaveNotice } from '../libs/progress/ProgressSaveNotice';
+import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
 import { buildPath } from '../libs/routing/buildPath';
@@ -46,17 +45,16 @@ function ProgressContent({ data, manifest }: { data: MainFile; manifest: BundleM
   const progress = useProgress();
   useMovedMarks(manifest.replacements);
   useMovedBookmarks(manifest.replacements);
-  if (progress.status === 'loading') {
+  if (progress.statuses.counts === 'loading') {
     return <ScreenSkeleton label={strings.loadingProgress} />;
   }
-  if (progress.status === 'failed') {
-    return <ErrorState message={strings.progressReadFailed} retryLabel={strings.retry} onRetry={progress.retry} />;
+  if (progress.statuses.counts === 'failed') {
+    return <ProgressReadNotice records={['counts']} />;
   }
   const { categories, lockedCategories, closedSetIds } = selectProgressCollections(data, settings);
   const hundredRows = selectHundredRows(categories, progress.counts);
   return (
     <>
-      <ProgressSaveNotice />
       {hundredRows.length > 0 && <HundredTotal rows={hundredRows} />}
       <BookmarksLink data={data} />
       {hundredRows.length > 0 && (

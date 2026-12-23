@@ -88,7 +88,7 @@ function TopicFacts({ bundle, topic, facts }: TopicFactsProps) {
   const shown = filterFacts(facts, filters, settings.chapter);
   const groups = groupFactsBySection(shown, pickedSection ? [pickedSection] : sections);
   const hasChapter = readStoryChapter(settings.chapter) !== null;
-  // Blaming the filters reads wrong when none is on; the chapter filter left in an address is hidden without a chapter.
+  // Blaming the filters reads wrong when none is on. A chapter filter left in an address is hidden without a chapter.
   const filterIsOn = filters.onlyMissable || (filters.onlyMyChapter && hasChapter);
   const emptyText = filterIsOn ? strings.noFactsForFilters : strings.noFactsInTopic;
   return (

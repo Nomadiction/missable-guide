@@ -14,7 +14,7 @@ describe('describeVehicle', () => {
   it('names the kind, the price of registration and any edition', () => {
     expect(readVehicleLines(findVehicle('dock-runner'))).toEqual([
       'Вид: Машина',
-      'Регистрация: $5000',
+      'Регистрация: $5\u00a0000',
       'Издание: Любое',
     ]);
   });
@@ -32,6 +32,8 @@ describe('describeVehicle', () => {
     const base = findVehicle('dock-runner');
     expect(readVehicleLines({ ...base, registrable: false })).toContain('Регистрация: Нельзя');
     expect(readVehicleLines({ ...base, registration_price: 0 })).toContain('Регистрация: Бесплатно');
-    expect(readVehicleLines({ ...base, type: 'hovercraft', edition: 'collector' })).toEqual(['Регистрация: $5000']);
+    expect(readVehicleLines({ ...base, type: 'hovercraft', edition: 'collector' })).toEqual([
+      'Регистрация: $5\u00a0000',
+    ]);
   });
 });

@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { Link } from 'react-router';
 
 import type { TileIconName } from './constants/icons';
@@ -15,10 +16,12 @@ export interface LinkRowProps {
   hiddenContext?: string;
   // The plate of a section, for rows that lead to a part of the guide rather than to one record.
   icon?: TileIconName;
+  // A control of the row, beside the link so that pressing it opens nothing.
+  action?: ReactNode;
 }
 
 // A row of a RowList that opens another screen.
-export function LinkRow({ to, title, meta, subtitle, hiddenContext, icon }: LinkRowProps) {
+export function LinkRow({ to, title, meta, subtitle, hiddenContext, icon, action }: LinkRowProps) {
   return (
     <li>
       <Link className="kit-link-row" to={to}>
@@ -36,6 +39,7 @@ export function LinkRow({ to, title, meta, subtitle, hiddenContext, icon }: Link
           <Icon name="chevron" />
         </span>
       </Link>
+      {action}
     </li>
   );
 }

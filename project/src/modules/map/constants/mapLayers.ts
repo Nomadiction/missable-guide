@@ -9,8 +9,8 @@ export interface LayerLook {
 }
 
 // Marker of each layer on the map. A layer with its own section takes that section's icon and colour, so a garage
-// looks the same on the map and in the list of topics. Seven colours serve eight layers, so the two rarest,
-// landmarks and stashes, share gray and differ by icon.
+// looks the same on the map and in the list of topics. Seven colours serve eight layers, so landmarks and stashes
+// share gray and differ by icon.
 const LAYER_LOOKS: Partial<Record<string, LayerLook>> = {
   activity: { icon: 'activity', tone: 'orange' },
   collectible: { icon: 'collectible', tone: 'violet' },

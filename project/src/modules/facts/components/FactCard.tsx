@@ -11,16 +11,18 @@ import { Disclosure } from '../../../libs/kit/Disclosure';
 import { IconToggle } from '../../../libs/kit/IconToggle';
 import { LiveRegion } from '../../../libs/kit/LiveRegion';
 import { Notice } from '../../../libs/kit/Notice';
+import { DoneMarkToggle } from '../../../libs/progress/DoneMarkToggle';
 import { FactSources } from './FactSources';
 
 export interface FactCardProps {
   fact: Fact;
   patchTitle: string;
   sourcesFile: string;
+  hasTick?: boolean;
 }
 
-// One card for every fact on every screen, so two facts can always be compared (docs/design/01-screens.md).
-export function FactCard({ fact, patchTitle, sourcesFile }: FactCardProps) {
+// One card for every fact on every screen (docs/design/01-screens.md).
+export function FactCard({ fact, patchTitle, sourcesFile, hasTick = false }: FactCardProps) {
   const strings = useStrings();
   const textId = useId();
   const disputed = fact.status === 'disputed';
@@ -32,15 +34,18 @@ export function FactCard({ fact, patchTitle, sourcesFile }: FactCardProps) {
   return (
     <Card
       action={
-        bookmark && (
-          <IconToggle
-            label={strings.bookmarkToggle}
-            icon="bookmark"
-            pressed={bookmark.pressed}
-            describedBy={textId}
-            onClick={bookmark.toggle}
-          />
-        )
+        <>
+          {hasTick && <DoneMarkToggle kind="facts" id={fact.id} label={strings.done} describedBy={textId} />}
+          {bookmark && (
+            <IconToggle
+              label={strings.bookmarkToggle}
+              icon="bookmark"
+              pressed={bookmark.pressed}
+              describedBy={textId}
+              onClick={bookmark.toggle}
+            />
+          )}
+        </>
       }
     >
       {hasBadges && (

@@ -1,13 +1,16 @@
 import { createContext } from 'react';
 
 import type { IdReplacement } from '../bundle/bundleTypes';
-import type { RecordStatus } from '../storage/recordStatus';
-import type { CollectedCounts } from './progressTypes';
+import type { CollectedCounts, ProgressStatuses } from './progressTypes';
 
 export interface ProgressContextValue {
-  status: RecordStatus;
+  statuses: ProgressStatuses;
   counts: CollectedCounts;
   doneMissions: ReadonlySet<string>;
+  // Missable facts the player has dealt with, by fact id.
+  doneFacts: ReadonlySet<string>;
+  // Map points the player has been to, by location id.
+  doneLocations: ReadonlySet<string>;
   // True while the marks on screen are newer than the last write that reached the storage.
   saveFailed: boolean;
   // True once a mark was dropped because another device changed the marks first.
@@ -17,12 +20,16 @@ export interface ProgressContextValue {
   saveCount: (collectionId: string, count: number) => void;
   // Does nothing until the marks are read.
   markMission: (missionId: string, done: boolean) => void;
+  // Does nothing until the marks are read.
+  markFact: (factId: string, done: boolean) => void;
+  // Does nothing until the marks are read.
+  markLocation: (locationId: string, done: boolean) => void;
   // Writes the marks on screen again after a failed save.
   retrySave: () => void;
   retry: () => void;
   // Clears every mark. Rejects when the storage refuses.
   reset: () => Promise<void>;
-  // Moves marks from renamed ids to their new ids and stores them. Does nothing until the marks are read.
+  // Moves marks from renamed ids to their new ids and stores them. Leaves alone a record not read yet.
   applyReplacements: (replacements: IdReplacement[]) => void;
 }
 

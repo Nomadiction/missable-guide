@@ -12,6 +12,16 @@ test('search finds topics and facts and keeps the query in the address', async (
   // One screen of it: the whole list of found facts outgrows the picture size WebKit can save.
   await page.screenshot({ path: 'e2e/screenshots/05-search.png' });
 
+  // A slip of the finger still finds it, and the player is told the match is a guess.
+  await page.getByLabel('Что найти').fill('мидитация');
+  await expect(page.getByRole('status').filter({ hasText: 'Точного совпадения нет.' })).toBeVisible();
+  await expect(
+    page
+      .getByRole('region', { name: 'Места' })
+      .or(page.getByRole('region', { name: 'Точки' }))
+      .first(),
+  ).toBeVisible();
+
   await page.getByLabel('Что найти').fill('ыыыыы');
   await expect(page.getByText('По запросу "ыыыыы" ничего нет.')).toBeVisible();
 });
@@ -31,7 +41,7 @@ test('search keeps every letter typed at a normal pace and an edit in the middle
   await page.getByRole('button', { name: 'Начать' }).click();
   await page.getByRole('link', { name: 'Поиск' }).click();
   const field = page.getByLabel('Что найти');
-  // 80 ms a key is a quick thumb; WebKit dropped letters at this pace while the field read its value from the address.
+  // 80 ms a key is quick typing. WebKit dropped letters at this pace when the field read its value from the address.
   await field.pressSequentially('машина гараж', { delay: 80 });
   await expect(field).toHaveValue('машина гараж');
   await expect(page).toHaveURL(/q=%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0(\+|%20)%D0%B3%D0%B0%D1%80%D0%B0%D0%B6$/);

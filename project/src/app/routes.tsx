@@ -31,7 +31,7 @@ import { SettingsGate } from './SettingsGate';
 
 // Build mode of the end-to-end run: a release build that keeps the kit reference for the tap-target test.
 const E2E_MODE = 'e2e';
-// The release build leaves the kit reference out, since players have no use for it (owner's decision, 2026-12-14).
+// The release build leaves the kit reference out, since players have no use for it.
 const SHOWS_KIT = import.meta.env.DEV || import.meta.env.MODE === E2E_MODE;
 
 // The same routes serve the hash router of the app and the memory router of the tests.

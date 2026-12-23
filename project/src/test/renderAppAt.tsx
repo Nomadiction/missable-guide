@@ -17,7 +17,7 @@ export function renderAppAt(
   storage = createMemoryStorage(settings ? { [SETTINGS_KEY]: JSON.stringify(settings) } : {}),
 ) {
   const router = createMemoryRouter(APP_ROUTES, { initialEntries: [path] });
-  // The production client with no retries: a failing request shows its error at once, not after the back-off.
+  // The production client without retries, so a failing request shows its error at once.
   const queryClient = createQueryClient();
   queryClient.setDefaultOptions({ queries: { ...queryClient.getDefaultOptions().queries, retry: false } });
   const user = userEvent.setup();

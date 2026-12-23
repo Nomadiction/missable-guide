@@ -15,6 +15,8 @@ export interface StoredRecord<T> {
   // The newest value, for a callback made before the last render.
   latest: RefObject<T>;
   store: (next: T) => Promise<void>;
+  // Writes the newest value again after a failed save.
+  resave: () => void;
   retry: () => void;
   dismissChangedElsewhere: () => void;
 }
@@ -59,8 +61,8 @@ export function useStoredRecord<T>(
           }
         },
         (error: unknown) => {
-          // Another device changed the record after an offline read: the fresh one replaces what is on screen, in place,
-          // so the control just pressed keeps its focus.
+          // Another device changed the record after an offline read. The fresh one replaces it on screen in place, so
+          // the control just pressed keeps its focus.
           if (error instanceof StaleCopyError) {
             setChangedElsewhere(true);
             reload();
@@ -74,10 +76,11 @@ export function useStoredRecord<T>(
     [storage, write, setValue, reload],
   );
 
+  const resave = useCallback(() => void store(latest.current).catch(() => undefined), [store]);
   const dismissChangedElsewhere = useCallback(() => setChangedElsewhere(false), []);
 
   return useMemo(
-    () => ({ status, value, saveFailed, changedElsewhere, latest, store, retry, dismissChangedElsewhere }),
-    [status, value, saveFailed, changedElsewhere, store, retry, dismissChangedElsewhere],
+    () => ({ status, value, saveFailed, changedElsewhere, latest, store, resave, retry, dismissChangedElsewhere }),
+    [status, value, saveFailed, changedElsewhere, store, resave, retry, dismissChangedElsewhere],
   );
 }

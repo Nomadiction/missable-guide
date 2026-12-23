@@ -1,32 +1,30 @@
-import { useRef } from 'react';
-import { useParams, useSearchParams } from 'react-router';
+import { useDeferredValue, useMemo, useRef } from 'react';
+import { useParams } from 'react-router';
 
+import type { Region } from '../libs/bundle/bundleTypes';
 import { BundleView, type ReadyBundle } from '../libs/bundle/BundleView';
-import { readSchemeFile } from '../libs/bundle/readSchemeFile';
-import { readSchemeHeight } from '../libs/bundle/readSchemeHeight';
 import { useStrings } from '../libs/i18n/useStrings';
 import { Button } from '../libs/kit/Button';
-import { CheckboxField } from '../libs/kit/CheckboxField';
-import { ChoiceGroup } from '../libs/kit/ChoiceGroup';
 import { HintText } from '../libs/kit/HintText';
 import { Notice } from '../libs/kit/Notice';
 import { ScreenHero, toRockstarFrame } from '../libs/kit/ScreenHero';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
-import { Section } from '../libs/kit/Section';
-import { FLAG_ON, SEARCH_PARAMS } from '../libs/routing/constants/routes';
+import { SearchField } from '../libs/kit/SearchField';
+import { useFocusOnRemoval } from '../libs/kit/useFocusOnRemoval';
+import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
+import { useMovedMarks } from '../libs/progress/useMovedMarks';
+import { useProgress } from '../libs/progress/useProgress';
+import { SEARCH_PARAMS } from '../libs/routing/constants/routes';
+import { useAddressQuery } from '../libs/routing/useAddressQuery';
 import { useSetSearchParam } from '../libs/routing/useSetSearchParam';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
-import { LocationList } from '../modules/map/components/LocationList';
-import { MapPicture } from '../modules/map/components/MapPicture';
-import { PlaceList } from '../modules/map/components/PlaceList';
-import { ALL_LAYERS } from '../modules/map/constants/mapLayers';
+import { MapFilterFields } from '../modules/map/components/MapFilterFields';
+import { MapResults } from '../modules/map/components/MapResults';
 import { STATE_PLACE } from '../modules/map/constants/mapPlaces';
 import { PLACE_ART } from '../modules/map/constants/placeArt';
-import { findShownCollection } from '../modules/map/helpers/findShownCollection';
-import { findLocationPlace } from '../modules/map/helpers/findLocationPlace';
-import { isPointInPlace } from '../modules/map/helpers/isPointInPlace';
-import { selectMapPoints } from '../modules/map/helpers/selectMapPoints';
+import { useMapFilters } from '../modules/map/hooks/useMapFilters';
+import { useMapPoints } from '../modules/map/hooks/useMapPoints';
 import { NotFoundScreen } from './NotFoundScreen';
 
 // Leonida by levels: the state, a county, a region, a district. Each level draws the points inside it that have
@@ -41,11 +39,9 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
   const strings = useStrings();
   const settings = useChosenSettings();
   const { placeId = STATE_PLACE } = useParams();
-  const [searchParams] = useSearchParams();
-  const setSearchParam = useSetSearchParam();
-  const contentRef = useRef<HTMLDivElement>(null);
   const { data, manifest } = bundle;
-  const regionsById = new Map(data.regions.map((region) => [region.id, region]));
+  useMovedMarks(manifest.replacements);
+  const regionsById = useMemo(() => new Map(data.regions.map((region) => [region.id, region])), [data]);
   const place = regionsById.get(placeId);
   if (placeId !== STATE_PLACE && !place) {
     return <NotFoundScreen />;
@@ -59,16 +55,35 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
       </>
     );
   }
-  const layers = [...new Set(data.locations.map((location) => location.layer))];
-  const chosenLayer = searchParams.get(SEARCH_PARAMS.layer) ?? ALL_LAYERS;
-  const layer = layers.includes(chosenLayer) ? chosenLayer : ALL_LAYERS;
-  const collection = findShownCollection(data.collectibles, searchParams.get(SEARCH_PARAMS.collection), settings);
-  const onlyTakeable = searchParams.get(SEARCH_PARAMS.onlyTakeable) === FLAG_ON;
-  const filters = { placeId, layer, collection, onlyTakeable, chapter: settings.chapter };
-  const { points, canHideVehicles } = selectMapPoints(data, filters);
-  const children = data.regions.filter((region) => region.parent === place?.id);
-  const here = points.filter((location) => findLocationPlace(location) === placeId);
-  const placePoints = points.filter((location) => isPointInPlace(placeId, location, regionsById));
+  return <MapLevel bundle={bundle} place={place} regionsById={regionsById} />;
+}
+
+interface MapLevelProps {
+  bundle: ReadyBundle;
+  // None for the whole state.
+  place: Region | undefined;
+  regionsById: Map<string, Region>;
+}
+
+function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
+  const strings = useStrings();
+  const settings = useChosenSettings();
+  const setSearchParam = useSetSearchParam();
+  const contentRef = useRef<HTMLDivElement>(null);
+  const { statuses, doneLocations } = useProgress();
+  const [query, changeQuery] = useAddressQuery();
+  // The map follows a beat behind the field, so a slow phone still shows every letter as it is typed.
+  const shownQuery = useDeferredValue(query);
+  const { data, manifest } = bundle;
+  const placeId = place?.id ?? STATE_PLACE;
+  const filters = useMapFilters(data, settings);
+  const { collection, onlyLeft } = filters;
+  const { points, ...canHide } = useMapPoints(data, placeId, filters, settings, doneLocations);
+  const focusContent = () => contentRef.current?.focus({ preventScroll: true });
+  // With ticked points hidden, the card goes with the tick pressed on it. Points still to visit are counted, not those
+  // on screen, since a filter shortens the list without taking the pressed button away.
+  const leftCount = onlyLeft && statuses.locations === 'ready' ? data.locations.length - doneLocations.size : null;
+  useFocusOnRemoval(leftCount, contentRef, { preventScroll: true });
   const showAllPoints = () => {
     setSearchParam(SEARCH_PARAMS.collection, null);
     // The pressed button goes with its notice, so focus moves to the places it widened instead of the page.
@@ -79,23 +94,12 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
       <ScreenHero picture={toRockstarFrame(PLACE_ART[placeId], strings.rockstarFrameCredit)}>
         <ScreenTitle text={place ? place.title : strings.mapTitle} />
       </ScreenHero>
-      <ChoiceGroup
-        legend={strings.mapLayerLegend}
-        choices={[ALL_LAYERS, ...layers].map((value) => ({
-          value,
-          label: value === ALL_LAYERS ? strings.allLayers : strings.layerName(value),
-        }))}
-        value={layer}
-        onChange={(next) => setSearchParam(SEARCH_PARAMS.layer, next)}
-        look="chips"
-      />
-      {canHideVehicles && (
-        <CheckboxField
-          label={strings.hideUntakeableVehicles}
-          checked={onlyTakeable}
-          onChange={(on) => setSearchParam(SEARCH_PARAMS.onlyTakeable, on ? FLAG_ON : null)}
-        />
+      {/* The field is on the map of the whole state only, since it searches all of it. */}
+      {!place && (
+        <SearchField label={strings.mapSearchLabel} hint={strings.mapSearchHint} value={query} onChange={changeQuery} />
       )}
+      <MapFilterFields filters={filters} canHide={canHide} onBoxGone={focusContent} />
+      <ProgressReadNotice records={['locations']} />
       {collection && (
         <Notice>
           <p>{strings.mapCollectionFilter(collection.title)}</p>
@@ -105,32 +109,15 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
         </Notice>
       )}
       <div ref={contentRef} tabIndex={-1}>
-        {/* A new level is a new picture, so a pick or a tile failure of the last level does not carry over. */}
-        <MapPicture
-          key={placeId}
-          points={placePoints}
-          framePoints={data.locations.filter((location) => isPointInPlace(placeId, location, regionsById))}
-          settings={settings}
-          schemeFile={readSchemeFile(manifest, settings.language, placeId)}
-          schemeHeight={readSchemeHeight(manifest, placeId)}
-          attribution={manifest.attribution}
+        <MapResults
+          data={data}
+          manifest={manifest}
+          placeId={placeId}
+          regionsById={regionsById}
+          points={points}
+          isFiltered={filters.isFiltered}
+          query={place ? '' : shownQuery}
         />
-        {children.length > 0 && (
-          <Section title={strings.mapPlacesTitle}>
-            <PlaceList
-              label={strings.mapPlacesTitle}
-              places={children}
-              points={points}
-              regionsById={regionsById}
-              settings={settings}
-            />
-          </Section>
-        )}
-        {here.length > 0 && (
-          <Section title={strings.mapPointsTitle}>
-            <LocationList label={strings.mapPointsTitle} locations={here} settings={settings} />
-          </Section>
-        )}
       </div>
     </>
   );

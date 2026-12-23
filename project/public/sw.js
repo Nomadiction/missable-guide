@@ -1,7 +1,7 @@
 // Keeps the guide readable without a network once it has been opened. The page and the bundle manifest go to the
-// network first and fall back to the copy kept here; files with a content hash in their name never change, so the
+// network first and fall back to the copy kept here. Files with a content hash in their name never change, so the
 // kept copy answers them first. After every fresh manifest the worker keeps all files it names and drops the ones it
-// no longer names, so the cache holds one release, not every release since the first visit.
+// no longer names, so the cache holds one release.
 const CACHE_NAME = 'guide-v1';
 const ASSETS_FOLDER = 'assets/';
 const BUNDLE_FOLDER = 'bundle/';
@@ -62,7 +62,7 @@ function isHashedFile(url) {
   return url.startsWith(toScopeUrl(ASSETS_FOLDER)) || url.startsWith(toScopeUrl(BUNDLE_FOLDER));
 }
 
-// One key for the page whatever query Telegram adds, so the newest page is the one kept, not an old deep link.
+// One key for the page whatever query Telegram adds, so an old deep link never stays beside the newest page.
 async function fetchPage(request) {
   const cache = await caches.open(CACHE_NAME);
   const kept = await cache.match(self.registration.scope);
@@ -109,7 +109,7 @@ function listLinkedAssets(page) {
   return [...new Set([...page.matchAll(/assets\/[\w.-]+/g)].map((match) => toScopeUrl(match[0])))];
 }
 
-// The fresh manifest goes to the page at once; keeping the files it names (about 2 MB) goes on behind it.
+// The fresh manifest goes to the page at once, and the files it names (about 2 MB) are kept behind it.
 // A failed answer counts as no answer here too, when a kept manifest can stand in for it.
 async function fetchManifest(request) {
   const kept = () => caches.open(CACHE_NAME).then((cache) => cache.match(toScopeUrl(MANIFEST_FILE)));
@@ -140,7 +140,7 @@ async function refreshManifest() {
 let keepingRelease = null;
 
 function keepRelease(response) {
-  // The second waits for the first and then finds its files kept; a failed first does not stop the second.
+  // The second waits for the first and then finds its files kept. A failed first does not stop the second.
   keepingRelease = (keepingRelease ?? Promise.resolve()).catch(() => undefined).then(() => keepReleaseFiles(response));
   return keepingRelease;
 }
@@ -169,7 +169,7 @@ function listBundleFiles(manifest) {
   return names;
 }
 
-// Pictures are named only inside the scripts, so they are never dropped here; they change rarely and weigh little.
+// Pictures are named only inside the scripts, so they are never dropped here. They change rarely and weigh little.
 async function dropOldAssets(cache, page) {
   const linked = new Set(listLinkedAssets(page));
   await dropUnlisted(cache, ASSETS_FOLDER, (url) => linked.has(url) || !SCRIPT_OR_STYLE.test(url));
@@ -181,7 +181,7 @@ async function dropUnlisted(cache, folder, isListed) {
 }
 
 // Module scripts go with an Origin header and the server may answer "Vary: Origin", so a copy kept without that
-// header would never match; a file with a hash in its name is the same for every origin.
+// header would never match. A file with a hash in its name is the same for every origin.
 async function fetchCacheFirst(request) {
   const cache = await caches.open(CACHE_NAME);
   const kept = await cache.match(request, { ignoreVary: true });

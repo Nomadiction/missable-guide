@@ -24,6 +24,7 @@ import {
 } from './constants/tileGrid';
 import { findGroupZoom } from './findGroupZoom';
 import { groupNearPoints, type PointGroup } from './groupNearPoints';
+import { isGroupDone } from './isGroupDone';
 import { shouldRefit } from './shouldRefit';
 import type { LeafletTileMapProps, TileMapSpot } from './tileMapTypes';
 
@@ -65,8 +66,9 @@ export default function LeafletTileMap({
   const elementRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<L.Map | null>(null);
   const markersRef = useRef<L.LayerGroup | null>(null);
-  // Whether the current map has had its first fit; a new map, as in a StrictMode remount, starts unfitted.
+  // Whether the current map has had its first fit. A new map, as in a StrictMode remount, starts unfitted.
   const hasFittedRef = useRef(false);
+  const fittedIdsRef = useRef<ReadonlySet<string>>(new Set());
   // Leaflet keeps the listeners it was given, so they read the screen's latest handlers through these.
   const pickPoints = useEffectEvent(onPick);
   const failTiles = useEffectEvent(onFail);
@@ -126,9 +128,13 @@ export default function LeafletTileMap({
       // view jumps there, since Leaflet drops the taps made while it moves.
       fitSpots(map, points.length > 0 ? points : frame, { animate: false });
       hasFittedRef.current = true;
-    } else if (shouldRefit(map.getBounds(), points.map(toLatLng))) {
-      fitSpots(map, points, readPanMotion());
+    } else {
+      const newPoints = points.filter(({ id }) => !fittedIdsRef.current.has(id));
+      if (shouldRefit(map.getBounds(), points.map(toLatLng), newPoints.map(toLatLng))) {
+        fitSpots(map, points, readPanMotion());
+      }
     }
+    fittedIdsRef.current = new Set(points.map(({ id }) => id));
     // The view may move when the set of points changes, never when a point is picked.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pointKey]);
@@ -259,12 +265,13 @@ function buildMarker(group: PointGroup, isPicked: boolean): L.Marker {
 // Leaflet takes markup, so the kit's Icon component cannot draw here.
 function buildMarkerMarkup({ points }: PointGroup, isPicked: boolean): string {
   const picked = isPicked ? ' data-picked' : '';
+  const done = isGroupDone(points) ? ' data-done' : '';
   const [point] = points;
   if (points.length > 1 || !point) {
-    return `<span class="tile-map-group"${picked}>${points.length}</span>`;
+    return `<span class="tile-map-group"${picked}${done}>${points.length}</span>`;
   }
   const icon = `<svg class="kit-icon" viewBox="${ICON_VIEW_BOX}"><path d="${ICON_PATHS[point.icon]}"/></svg>`;
-  return `<span class="tile-map-dot" data-tone="${point.tone}"${picked}>${icon}</span>`;
+  return `<span class="tile-map-dot" data-tone="${point.tone}"${picked}${done}>${icon}</span>`;
 }
 
 function toLatLng(spot: TileMapSpot): L.LatLng {

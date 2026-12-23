@@ -23,7 +23,7 @@ a {
   color: var(--color-link);
 }
 
-/* Plain paragraphs keep the item gap of the kit; the browser's own 1em on both sides would sit off the scale. */
+/* Plain paragraphs keep the item gap of the kit, since the browser's own 1em on both sides is off the scale. */
 p {
   margin: 0 0 var(--space-item);
 }
@@ -122,6 +122,11 @@ p {
   position: relative;
 }
 
+/* Inline padding makes a link in a row easier to tap and moves nothing around it. */
+.kit-text-row a {
+  padding-block: var(--space-tight);
+}
+
 /* The line starts under the words, after the icon plate if there is one, as Telegram draws its own lists. */
 .kit-row-list > li + li::before {
   content: '';
@@ -136,7 +141,16 @@ p {
   left: calc(2 * var(--space-item) + var(--icon-tile-size));
 }
 
+/* A control beside the link takes its own width, and the link the rest of the line. */
+.kit-row-list > li:has(> .kit-link-row + *) {
+  display: flex;
+  align-items: center;
+  padding-inline-end: var(--space-tight);
+}
+
 .kit-link-row {
+  flex: 1;
+  min-width: 0;
   display: flex;
   align-items: center;
   gap: var(--space-item);
@@ -144,6 +158,16 @@ p {
   padding: var(--space-item);
   color: var(--color-text);
   text-decoration: none;
+}
+
+/* Looks like a link row and keeps none of the browser's own button look. */
+.kit-button-row {
+  width: 100%;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
 }
 
 .kit-link-row-title {
@@ -286,11 +310,11 @@ p {
   text-decoration: none;
 }
 
-/* The solid base keeps the words readable while the picture loads or when it is not kept offline. */
 .kit-link-tile:active {
   transform: scale(var(--motion-press-scale));
 }
 
+/* The solid base keeps the words readable while the picture loads or when it is not kept offline. */
 .kit-link-tile-pictured {
   background: var(--color-picture-base);
   color: var(--color-on-scrim);
@@ -315,7 +339,7 @@ p {
   border-radius: inherit;
 }
 
-/* Solid behind every line the words take, white on it stays above 10:1 over any picture; it fades only above them. */
+/* Solid behind the words, so white on it stays above 10:1 over any picture. It fades only above them. */
 .kit-link-tile-pictured .kit-link-tile-words {
   padding-top: var(--space-section);
   background: linear-gradient(to top, var(--color-scrim) calc(100% - var(--space-section)), transparent);
@@ -359,6 +383,11 @@ p {
   margin: 0 0 var(--space-tight);
 }
 
+/* A row has the card's inset of its own, so a list in a card takes the card's back and its words line up with the rest. */
+.kit-card .kit-row-list {
+  margin-inline: calc(-1 * var(--space-item));
+}
+
 /* The action keeps a column of its own on the right, so the text never runs under it or moves when it loads. */
 .kit-card:has(> .kit-card-action) {
   display: flex;
@@ -372,6 +401,8 @@ p {
 }
 
 .kit-card-action {
+  display: grid;
+  align-content: start;
   min-width: var(--target-control);
   margin-block-start: calc(-1 * var(--space-tight));
   margin-inline-end: calc(-1 * var(--space-tight));
@@ -506,7 +537,7 @@ p {
   min-height: var(--target-control);
 }
 
-/* The label fills the row, so the whole row toggles the control, not only the line of text. */
+/* The label fills the row, so a tap anywhere on it toggles the control. */
 .kit-choice label {
   display: flex;
   flex: 1;
@@ -575,6 +606,11 @@ p {
 .kit-fieldset[data-look='chips'] .kit-choice input:focus-visible + label {
   outline: var(--focus-ring);
   outline-offset: 2px;
+}
+
+/* A search field over filters is its own block, since it asks a question of its own. */
+.kit-field + .kit-fieldset {
+  margin-top: var(--space-section);
 }
 
 .kit-field label {
@@ -702,7 +738,7 @@ p {
   margin: 0 0 var(--space-section);
 }
 
-/* A button keeps the width of its words; the rows around it fill the line, so a whole row toggles its control. */
+/* A button keeps the width of its words, while the rows around it fill the line. */
 .kit-record-actions > .kit-button {
   justify-self: start;
 }
@@ -712,12 +748,12 @@ p {
   display: none;
 }
 
-/* An empty live region waits for its message out of the flow, so it adds no gap; it stays in the page to be heard. */
+/* An empty live region stays in the page to be heard, but out of the flow, so it adds no gap. */
 .kit-record-actions > .kit-live-region:empty {
   position: absolute;
 }
 
-/* A checkbox on its own stands one item gap above the content it changes; in a group the group spaces it. */
+/* A checkbox on its own stands one item gap above the content it changes. In a group the group spaces it. */
 .kit-checkbox-field {
   margin: 0 0 var(--space-item);
 }
@@ -843,8 +879,13 @@ p {
   stroke-linejoin: round;
 }
 
-.kit-card-list .kit-card {
+/* The list sets the gap between its cards, and a closed item is a notice in place of a card. */
+.kit-card-list :is(.kit-card, .kit-notice) {
   margin: 0;
+}
+
+.kit-card-list + .kit-card {
+  margin-top: var(--space-item);
 }
 
 .kit-card-list {
@@ -961,7 +1002,7 @@ p {
   cursor: pointer;
 }
 
-/* An opened panel rises into place as it fades in; a new screen does the same through riseIn. */
+/* An opened panel rises into place as it fades in, as a new screen does through riseIn. */
 @keyframes kit-rise {
   from {
     opacity: 0;

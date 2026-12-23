@@ -1,16 +1,16 @@
 import { describe, expect, it } from 'vitest';
 
-import { applyMissionReplacements } from './applyMissionReplacements';
+import { applyMarkReplacements } from './applyMarkReplacements';
 
-describe('applyMissionReplacements', () => {
+describe('applyMarkReplacements', () => {
   it('moves the mark of a renamed mission to its new id', () => {
     const replacements = [{ kind: 'missions', old: 'old-job', new: 'side-job' }];
-    expect(applyMissionReplacements(['opening', 'old-job'], replacements)).toEqual(['opening', 'side-job']);
+    expect(applyMarkReplacements(['opening', 'old-job'], 'missions', replacements)).toEqual(['opening', 'side-job']);
   });
 
   it('keeps one mark when the new id is already marked', () => {
     const replacements = [{ kind: 'missions', old: 'old-job', new: 'side-job' }];
-    expect(applyMissionReplacements(['old-job', 'side-job'], replacements)).toEqual(['side-job']);
+    expect(applyMarkReplacements(['old-job', 'side-job'], 'missions', replacements)).toEqual(['side-job']);
   });
 
   it('leaves the marks as they are when no replacement of a mission touches them', () => {
@@ -19,6 +19,6 @@ describe('applyMissionReplacements', () => {
       { kind: 'missions', old: 'gone', new: 'opening' },
     ];
     const missionIds = ['old-job'];
-    expect(applyMissionReplacements(missionIds, replacements)).toBe(missionIds);
+    expect(applyMarkReplacements(missionIds, 'missions', replacements)).toBe(missionIds);
   });
 });

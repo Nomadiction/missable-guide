@@ -3,11 +3,11 @@ import { describe, expect, it } from 'vitest';
 import { groupNearPoints } from './groupNearPoints';
 import type { TileMapPoint } from './tileMapTypes';
 
-// At level 0 a pixel is 32 game metres, so markers 34 pixels wide touch when closer than 1088 metres.
+// At level 0 a pixel is 32 game metres, so the 34 pixel gap under which markers join is 1088 metres.
 const TOUCH_METRES = 1088;
 
 function buildPoint(id: string, x: number, y = 0): TileMapPoint {
-  return { id, x, y, icon: 'map', tone: 'gray' };
+  return { id, x, y, icon: 'map', tone: 'gray', isDone: false };
 }
 
 function listIds(points: TileMapPoint[], zoom: number): string[][] {

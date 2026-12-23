@@ -13,15 +13,17 @@ export interface TileMapPoint extends TileMapSpot {
   id: string;
   icon: IconName;
   tone: IconTileTone;
+  // Drawn faded: the player has been there, and the points still to visit stand out.
+  isDone: boolean;
 }
 
-// What the screen gives the map; the figure adds a caption and an overlay to it.
+// What the screen gives the map. The figure adds a caption and an overlay to it.
 export interface TileMapBaseProps {
   points: TileMapPoint[];
   // Spots the first view frames when no point is drawn, such as the other layers of the same place.
   frame: TileMapSpot[];
   pickedIds: string[];
-  // A tap on a marker gives its point; a tap on points no zoom can part gives them all.
+  // A tap on a marker gives its point, a tap on points no zoom can part gives them all.
   onPick: (ids: string[]) => void;
   // A tap on the map away from the points lets the picked ones go.
   onClearPick: () => void;

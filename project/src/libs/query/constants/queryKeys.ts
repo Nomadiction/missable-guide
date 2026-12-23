@@ -1,4 +1,4 @@
-// The only roots a query key may start from. Invalidation uses these and nothing else.
+// Every query key of the app, so invalidation never spells one by hand.
 const BUNDLE_ROOT = ['bundle'] as const;
 
 export const QUERY_KEYS = {

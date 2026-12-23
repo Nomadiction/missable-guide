@@ -1,4 +1,4 @@
-// The groups of TopicGroup in scripts/fact_dataset.py, in the same order. The bundle lists them, the interface names them.
+// The groups of TopicGroup in scripts/fact_dataset.py, in the same order. The interface names each one.
 export const TOPIC_GROUPS = [
   'story',
   'money',

@@ -116,7 +116,7 @@ export interface Vehicle {
   type: string;
   unique: boolean;
   registrable: boolean;
-  // Dollars, 0 is free; only when registrable, and left out when the sources do not give it.
+  // Dollars, 0 is free. Present only when registrable and when the sources give it.
   registration_price?: number;
   edition?: string;
   // Chapter ids.
@@ -162,7 +162,7 @@ export interface Tip {
   text: string;
   // 1 comes first.
   priority: number;
-  // The tip's own level, or its topic's when the data gives none. The chapter is always its topic's.
+  // The tip's own level and chapter, or its topic's for whichever the data does not give.
   spoiler: SpoilerLevel;
   chapter_min: number;
   facts: string[];
@@ -242,7 +242,7 @@ export interface Location {
   collectible?: string;
   vehicle?: string;
   coord_source?: string;
-  // Game metres, present with coord_source; the gtadb landmark the spot was taken from, for coord_source gtadb-anchor.
+  // Game metres, present with coord_source. The anchor is the gtadb landmark they come from, for gtadb-anchor only.
   x?: number;
   y?: number;
   anchor?: string;

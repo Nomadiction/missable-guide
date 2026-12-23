@@ -4,6 +4,7 @@ import { Badge } from '../../../libs/kit/Badge';
 import { BadgeList } from '../../../libs/kit/BadgeList';
 import { Card } from '../../../libs/kit/Card';
 import { CardList } from '../../../libs/kit/CardList';
+import { DoneMarkToggle } from '../../../libs/progress/DoneMarkToggle';
 import type { AppSettings } from '../../../libs/settings/settingsTypes';
 import { classifyFactVisibility } from '../../../libs/spoilers/classifyFactVisibility';
 import { GTADB_ANCHOR } from '../constants/mapPlaces';
@@ -22,7 +23,10 @@ export function LocationList({ label, locations, settings }: LocationListProps) 
     <CardList label={label}>
       {locations.map((location) =>
         classifyFactVisibility(location, settings) === 'shown' ? (
-          <Card key={location.id}>
+          <Card
+            key={location.id}
+            action={<DoneMarkToggle kind="locations" id={location.id} label={strings.doneNamed(location.title)} />}
+          >
             <p>
               <strong>{location.title}</strong>
             </p>

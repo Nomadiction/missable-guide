@@ -15,7 +15,7 @@ export interface CountFieldProps {
 }
 
 // A whole number from 0 to max, typed or raised by one. A typed number is sent on Enter or when the field loses
-// focus, so "125" is one change and not three.
+// focus, so "125" is saved once.
 export function CountField({ label, value, max, addOneLabel, rangeHint, onChange }: CountFieldProps) {
   const inputId = useId();
   const hintId = `${inputId}-hint`;

@@ -4,7 +4,8 @@ import { ErrorState } from '../kit/ErrorState';
 import { Notice } from '../kit/Notice';
 import { useProgress } from './useProgress';
 
-// An unsaved mark offers a retry. A mark dropped for another device's marks has nothing to retry, only a note.
+// One notice for the whole app, since done marks sit on many screens. An unsaved mark offers a retry, while a mark
+// dropped for another device's marks has nothing to retry.
 export function ProgressSaveNotice() {
   const strings = useStrings();
   const progress = useProgress();

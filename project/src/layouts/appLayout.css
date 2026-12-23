@@ -1,10 +1,12 @@
 /* Keyboard focus scrolls clear of the sticky header and tabs instead of stopping under them (WCAG 2.4.11). */
 html {
-  /* Each bar plus its 1px border and room for the focus ring and its offset (kit.css). */
-  scroll-padding-top: calc(
-    var(--target-control) + 2 * var(--space-item) + 1px + var(--space-tight) +
-      var(--tg-viewport-safe-area-inset-top, 0px) + var(--tg-viewport-content-safe-area-inset-top, 0px)
+  /* A button, its padding, the border and the insets on top. */
+  --layout-header-height: calc(
+    var(--target-control) + 2 * var(--space-item) + 1px + var(--tg-viewport-safe-area-inset-top, 0px) +
+      var(--tg-viewport-content-safe-area-inset-top, 0px)
   );
+  /* Each bar plus room for the focus ring and its offset (kit.css). */
+  scroll-padding-top: calc(var(--layout-header-height) + var(--space-tight));
   scroll-padding-bottom: calc(
     var(--target-row) + 1px + var(--space-tight) +
       var(--tg-viewport-safe-area-inset-bottom, env(safe-area-inset-bottom, 0px)) +
@@ -83,6 +85,12 @@ html {
   max-width: var(--layout-max-width);
   margin: 0 auto;
   padding: var(--space-screen);
+}
+
+.app-layout-notices {
+  position: sticky;
+  top: var(--layout-header-height);
+  z-index: var(--layer-header);
 }
 
 .app-layout-footer {

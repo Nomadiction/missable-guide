@@ -5,6 +5,8 @@ import { RecordActions } from '../libs/kit/RecordActions';
 import { BadgeList } from '../libs/kit/BadgeList';
 import { Button } from '../libs/kit/Button';
 import { Card } from '../libs/kit/Card';
+import { ButtonRow } from '../libs/kit/ButtonRow';
+import { DoneToggle } from '../libs/kit/DoneToggle';
 import { CountField } from '../libs/kit/CountField';
 import { CardList } from '../libs/kit/CardList';
 import { CheckboxField } from '../libs/kit/CheckboxField';
@@ -192,6 +194,18 @@ export function KitScreen() {
           <LinkRow to={buildPath('kit')} title={strings.endingTopicTitle} />
           <LinkRow to={buildPath('kit')} title="Topic" meta="Topic" hiddenContext="(for the Trust trophy)" />
           <LinkRow to={buildPath('kit')} title="Topic section" subtitle="The topic it belongs to" />
+          <LinkRow
+            to={buildPath('kit')}
+            title="Thing to do in time"
+            action={<DoneToggle label={strings.doneNamed('Thing to do in time')} done={false} onChange={NOOP} />}
+          />
+          <LinkRow
+            to={buildPath('kit')}
+            title="Thing done"
+            meta={strings.missionDone}
+            action={<DoneToggle label={strings.doneNamed('Thing done')} done onChange={NOOP} />}
+          />
+          <ButtonRow title="Acts on this screen" meta={strings.distance(380)} onClick={NOOP} />
           <TextRow>{strings.lockedTopic(3)}</TextRow>
         </RowList>
         <HintText>

@@ -1,4 +1,4 @@
-import { type RefObject, useEffect, useRef } from 'react';
+import { type RefObject, useRef } from 'react';
 
 import { selectBookmarkedRecords } from '../libs/bookmarks/selectBookmarkedRecords';
 import { useBookmarks } from '../libs/bookmarks/useBookmarks';
@@ -11,6 +11,7 @@ import { HintText } from '../libs/kit/HintText';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
 import { ScreenSkeleton } from '../libs/kit/ScreenSkeleton';
+import { useFocusOnRemoval } from '../libs/kit/useFocusOnRemoval';
 import { useProgress } from '../libs/progress/useProgress';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { FactList } from '../modules/facts/components/FactList';
@@ -46,7 +47,7 @@ function BookmarksContent({
   const progress = useProgress();
   useMovedBookmarks(bundle.manifest.replacements);
   const { missions, facts, gone } = selectBookmarkedRecords(bookmarks.bookmarks, bundle.data);
-  useFocusTitleOnRemoval(missions.length + facts.length, titleRef);
+  useFocusOnRemoval(missions.length + facts.length, titleRef);
   if (bookmarks.status === 'loading') {
     return <ScreenSkeleton label={strings.loadingProgress} />;
   }
@@ -89,16 +90,4 @@ function BookmarksContent({
       )}
     </>
   );
-}
-
-// A removed row takes the focused button with it, so the title takes focus and a screen reader stays on the screen.
-function useFocusTitleOnRemoval(shownCount: number, titleRef: RefObject<HTMLHeadingElement | null>) {
-  const previousCount = useRef(shownCount);
-  useEffect(() => {
-    const isFocusLost = document.activeElement === null || document.activeElement === document.body;
-    if (shownCount < previousCount.current && isFocusLost) {
-      titleRef.current?.focus();
-    }
-    previousCount.current = shownCount;
-  }, [shownCount, titleRef]);
 }

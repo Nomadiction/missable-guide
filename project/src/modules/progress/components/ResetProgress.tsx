@@ -4,6 +4,8 @@ import { useStrings } from '../../../libs/i18n/useStrings';
 import { Button } from '../../../libs/kit/Button';
 import { LiveRegion } from '../../../libs/kit/LiveRegion';
 import { Notice } from '../../../libs/kit/Notice';
+import { combineStatus } from '../../../libs/progress/combineStatus';
+import { PROGRESS_RECORDS } from '../../../libs/progress/constants/progressRecords';
 import { useProgress } from '../../../libs/progress/useProgress';
 import { useSettings } from '../../../libs/settings/useSettings';
 
@@ -54,7 +56,7 @@ export function ResetProgress() {
         <Button
           ref={resetButton}
           variant="secondary"
-          disabled={progress.status !== 'ready'}
+          disabled={combineStatus(progress.statuses, PROGRESS_RECORDS) !== 'ready'}
           onClick={() => setStep('confirm')}
         >
           {strings.resetProgress}

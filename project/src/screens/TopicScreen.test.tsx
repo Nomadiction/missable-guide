@@ -19,7 +19,7 @@ describe('topic', () => {
     renderAppAt('/topic/money-ch2');
     expect(await screen.findByRole('heading', { level: 1, name: 'Деньги во второй главе' })).toBeInTheDocument();
     expect(readFactTexts()).toHaveLength(3);
-    // The stub names the spoiler chapter, not the lower chapter of the card's badge.
+    // The stub names the spoiler chapter, though the card's badge has a lower one.
     expect(screen.getByText('Сюжетное, откроется с главы 3.')).toBeInTheDocument();
     expect(screen.queryByText('Сюжетный поворот третьей главы.')).not.toBeInTheDocument();
   });
@@ -102,7 +102,7 @@ describe('topic', () => {
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Тема о финале, закрыта от спойлеров');
     await user.click(screen.getByRole('button', { name: 'Показать спойлер 1' }));
     const revealed = screen.getByText('Судьба героя в финале.');
-    // The pressed button is gone, so focus lands on what it opened, not on the page.
+    // The pressed button is gone, so focus lands on what it opened.
     await waitFor(() => expect(revealed.closest('[tabindex="-1"]')).toHaveFocus());
   });
 

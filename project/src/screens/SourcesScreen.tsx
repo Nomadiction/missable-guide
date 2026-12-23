@@ -14,7 +14,7 @@ import { FanDatabaseList } from '../modules/about/components/FanDatabaseList';
 import { SourceTierList } from '../modules/about/components/SourceTierList';
 import { CC_BY_URL, GTADB_URL } from '../modules/about/constants/mapDataLinks';
 
-// About as many rows as the tier list and the fan bases fill.
+// Loading bars, one per source tier.
 const SKELETON_LINES = 4;
 
 // How facts are checked, what the source tiers mean and which fan bases the guide stands on.

@@ -1,7 +1,7 @@
 import { screen, waitFor } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 
-import { MISSIONS_KEY, PROGRESS_KEY } from '../../../libs/progress/constants/progressKey';
+import { FACTS_KEY, LOCATIONS_KEY, MISSIONS_KEY, PROGRESS_KEY } from '../../../libs/progress/constants/progressKey';
 import { SETTINGS_KEY } from '../../../libs/settings/constants/settingsKey';
 import { installFakeBundleServer } from '../../../test/fakeBundleServer';
 import { CHAPTER_TWO } from '../../../test/fixtures/settingsFixture';
@@ -13,6 +13,8 @@ const createStorageWithMarks = () =>
     [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO),
     [PROGRESS_KEY]: JSON.stringify({ flamingos: 7 }),
     [MISSIONS_KEY]: JSON.stringify(['side-job']),
+    [FACTS_KEY]: JSON.stringify(['ch2-gone']),
+    [LOCATIONS_KEY]: JSON.stringify(['pier-card']),
   });
 
 describe('ResetProgress', () => {
@@ -30,6 +32,8 @@ describe('ResetProgress', () => {
     await waitFor(() => expect(router.state.location.pathname).toBe('/welcome'));
     expect(storage.values.get(PROGRESS_KEY)).toBe('{}');
     expect(storage.values.get(MISSIONS_KEY)).toBe('[]');
+    expect(storage.values.get(FACTS_KEY)).toBe('[]');
+    expect(storage.values.get(LOCATIONS_KEY)).toBe('[]');
     expect(storage.values.get(SETTINGS_KEY)).toBe('');
   });
 
@@ -69,7 +73,7 @@ describe('ResetProgress', () => {
     );
     expect(screen.getByRole('button', { name: 'Сбросить прогресс' })).toHaveFocus();
     expect(stored.values.get(PROGRESS_KEY)).toBe('{"flamingos":7}');
-    // The missions went through: a retry finishes the reset the player asked for, it does not bring them back.
+    // The missions went through, and a retry finishes the reset without bringing them back.
     expect(stored.values.get(MISSIONS_KEY)).toBe('[]');
     expect(stored.values.get(SETTINGS_KEY)).toBe(JSON.stringify(CHAPTER_TWO));
   });

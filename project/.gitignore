@@ -1,5 +1,6 @@
 node_modules/
 dist/
+*.tsbuildinfo
 # The end-to-end build, made by npm run e2e.
 dist-e2e/
 # Copied from build/bundle/ and build/tiles/ before every dev run and build, see tools/copyBundle.mjs.

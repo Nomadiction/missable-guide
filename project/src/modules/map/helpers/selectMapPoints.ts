@@ -20,7 +20,7 @@ export interface MapPoints {
   canHideVehicles: boolean;
 }
 
-// The points the scheme counts under the layer, collection and vehicle filters of the address.
+// The points of the whole state under the filters of the address, and whether the vehicle one would hide one here.
 export function selectMapPoints(data: MainFile, filters: MapPointFilters): MapPoints {
   const collectiblesById = new Map(data.collectibles.map((record) => [record.id, record]));
   const vehiclesById = new Map(data.vehicles.map((vehicle) => [vehicle.id, vehicle]));
@@ -37,6 +37,8 @@ export function selectMapPoints(data: MainFile, filters: MapPointFilters): MapPo
       (!collection || isPointOfCollection(location, collection.id, collectiblesById)),
   );
   const untakeable = chosenPoints.filter((location) => !isTakeable(location));
-  const canHideVehicles = countPointsIn(placeId, untakeable, regionsById) > 0;
-  return { points: onlyTakeable ? chosenPoints.filter(isTakeable) : chosenPoints, canHideVehicles };
+  return {
+    points: onlyTakeable ? chosenPoints.filter(isTakeable) : chosenPoints,
+    canHideVehicles: countPointsIn(placeId, untakeable, regionsById) > 0,
+  };
 }

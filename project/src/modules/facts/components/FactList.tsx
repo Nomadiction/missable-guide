@@ -13,18 +13,25 @@ export interface FactListProps {
   settings: AppSettings;
   patchTitles: Map<string, string>;
   sourcesFile: string;
+  // Lets the player tick facts off, for a list of things to do in time. A fact opened as a spoiler gets no tick.
+  hasTicks?: boolean;
 }
 
 // A fact hidden by spoilers keeps its place as a stub, so the player knows there is more without reading it.
-export function FactList({ facts, settings, patchTitles, sourcesFile }: FactListProps) {
+export function FactList({ facts, settings, patchTitles, sourcesFile, hasTicks = false }: FactListProps) {
   const strings = useStrings();
   const visibilities = facts.map((fact) => classifyFactVisibility(fact, settings));
   const endingIndexes = visibilities.flatMap((visibility, index) => (visibility === 'ending' ? [index] : []));
   return facts.map((fact, index) => {
-    const card = (
-      <FactCard fact={fact} patchTitle={patchTitles.get(fact.patch) ?? fact.patch} sourcesFile={sourcesFile} />
-    );
     const visibility = visibilities[index];
+    const card = (
+      <FactCard
+        fact={fact}
+        patchTitle={patchTitles.get(fact.patch) ?? fact.patch}
+        sourcesFile={sourcesFile}
+        hasTick={hasTicks && visibility === 'shown'}
+      />
+    );
     if (visibility === 'until-chapter') {
       return (
         <Notice key={fact.id}>

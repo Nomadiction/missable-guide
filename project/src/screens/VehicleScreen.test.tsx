@@ -1,7 +1,11 @@
 import { screen, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 
+import { LOCATIONS_KEY } from '../libs/progress/constants/progressKey';
+import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
 import { installFakeBundleServer } from '../test/fakeBundleServer';
+import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
+import { createMemoryStorage } from '../test/memoryStorage';
 import { renderAppAt } from '../test/renderAppAt';
 
 describe('vehicles', () => {
@@ -29,7 +33,7 @@ describe('vehicles', () => {
   it('shows what is known of a vehicle, where it stands and its facts', async () => {
     renderAppAt('/vehicle/dock-runner');
     expect(await screen.findByRole('heading', { level: 1, name: 'Declasse Runner' })).toBeInTheDocument();
-    expect(screen.getByText('$5000')).toBeInTheDocument();
+    expect(screen.getByText('$5 000')).toBeInTheDocument();
     const places = screen.getByRole('list', { name: 'Где стоит' });
     expect(within(places).getByText('Машина у дока')).toBeInTheDocument();
     expect(screen.getByText('Машина из миссии пропадает после главы.')).toBeInTheDocument();
@@ -61,5 +65,15 @@ describe('vehicles', () => {
   it('says a vehicle id it does not know is not found', async () => {
     renderAppAt('/vehicle/nowhere');
     expect(await screen.findByRole('heading', { level: 1, name: 'Такой страницы нет' })).toBeInTheDocument();
+  });
+
+  it('says why its points have no ticks when the marks could not be read', async () => {
+    const stored = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) });
+    const storage = {
+      ...stored,
+      getItem: (key: string) => (key === LOCATIONS_KEY ? Promise.reject(new Error('offline')) : stored.getItem(key)),
+    };
+    renderAppAt('/vehicle/dock-runner', CHAPTER_TWO, storage);
+    expect(await screen.findByText(/Не удалось прочитать ваши отметки/)).toBeInTheDocument();
   });
 });

@@ -22,7 +22,7 @@ export function toRockstarFrame(imageUrl: string | undefined, credit: string): H
   return imageUrl ? { imageUrl, credit } : undefined;
 }
 
-// The head of a main screen. With a picture the title sits on its darkened lower edge; without one, on a band tinted
+// The head of a main screen. With a picture the title sits on its darkened lower edge, without one on a band tinted
 // with the theme's accent. The picture is decorative: the title says the same in words.
 export function ScreenHero({ children, picture }: ScreenHeroProps) {
   if (!picture) {

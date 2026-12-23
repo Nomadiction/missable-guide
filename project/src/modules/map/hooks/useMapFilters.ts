@@ -1,0 +1,31 @@
+import { useSearchParams } from 'react-router';
+
+import type { Collectible, MainFile } from '../../../libs/bundle/bundleTypes';
+import { FLAG_ON, SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
+import type { AppSettings } from '../../../libs/settings/settingsTypes';
+import { ALL_LAYERS } from '../constants/mapLayers';
+import { findShownCollection } from '../helpers/findShownCollection';
+
+export interface MapFilters {
+  // Every layer that has points, to choose from.
+  layers: string[];
+  // A layer name, or ALL_LAYERS.
+  layer: string;
+  collection: Collectible | undefined;
+  onlyTakeable: boolean;
+  onlyLeft: boolean;
+  isFiltered: boolean;
+}
+
+// The filters of the map as the address keeps them. A value this build does not know counts as no filter.
+export function useMapFilters(data: MainFile, settings: AppSettings): MapFilters {
+  const [searchParams] = useSearchParams();
+  const layers = [...new Set(data.locations.map((location) => location.layer))];
+  const chosenLayer = searchParams.get(SEARCH_PARAMS.layer) ?? ALL_LAYERS;
+  const layer = layers.includes(chosenLayer) ? chosenLayer : ALL_LAYERS;
+  const collection = findShownCollection(data.collectibles, searchParams.get(SEARCH_PARAMS.collection), settings);
+  const onlyTakeable = searchParams.get(SEARCH_PARAMS.onlyTakeable) === FLAG_ON;
+  const onlyLeft = searchParams.get(SEARCH_PARAMS.onlyLeft) === FLAG_ON;
+  const isFiltered = layer !== ALL_LAYERS || collection !== undefined || onlyTakeable || onlyLeft;
+  return { layers, layer, collection, onlyTakeable, onlyLeft, isFiltered };
+}

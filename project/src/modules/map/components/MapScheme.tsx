@@ -12,14 +12,14 @@ import { usePlacePath } from '../hooks/usePlacePath';
 // Stands in only when the manifest has no height for the drawing, which an older manifest lacks.
 const SCHEME_SKELETON_LINES = 3;
 
-// The scheme of one grid, built at bundle time. A tap on a plate opens that place; the list below it does the same
-// for a keyboard and a screen reader, so the picture itself is hidden from them.
 export interface MapSchemeProps {
   fileName: string;
   caption: string;
   height: number | undefined;
 }
 
+// The scheme of one grid, built at bundle time. A tap on a plate opens that place. The list below does the same
+// for a keyboard and a screen reader, so the picture itself is hidden from them.
 export function MapScheme({ fileName, caption, height }: MapSchemeProps) {
   const strings = useStrings();
   const navigate = useNavigate();

@@ -14,7 +14,7 @@ export interface VehicleListProps {
   settings: AppSettings;
 }
 
-// A later chapter's vehicle keeps its place without its name; an ending one links under a numbered neutral name.
+// A later chapter's vehicle keeps its place without its name. An ending one links under a numbered neutral name.
 export function VehicleList({ label, vehicles, settings }: VehicleListProps) {
   const strings = useStrings();
   const endingIds = vehicles
@@ -28,7 +28,7 @@ export function VehicleList({ label, vehicles, settings }: VehicleListProps) {
           return <TextRow key={vehicle.id}>{strings.lockedVehicle(vehicle.chapter_min)}</TextRow>;
         }
         if (visibility === 'ending') {
-          // Its screen opens by a tap; the number keeps the names of two such links apart.
+          // The number keeps the names of two such links apart.
           return (
             <LinkRow
               key={vehicle.id}

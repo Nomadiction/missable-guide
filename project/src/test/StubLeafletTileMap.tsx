@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 
 import type { LeafletTileMapProps } from '../libs/tileMap/tileMapTypes';
 
-// Whether the stubbed map's tiles load; off, the map reports a failure at once, as offline.
+// Whether the stubbed map's tiles load. When off, the map reports a failure at once, as offline.
 export const stubTiles = { load: false };
 
 // jsdom draws no tiles, so the stub lays each point out as a button the test can press.

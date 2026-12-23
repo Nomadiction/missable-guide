@@ -92,7 +92,7 @@ interface SetCounterProps {
   onCount: (collectionId: string, count: number) => void;
 }
 
-// A closed set keeps its place without its name; a set without a size has nothing to count.
+// A closed set keeps its place without its name. A set without a size has nothing to count.
 function SetCounter({ counter, label, closed, counts, onCount }: SetCounterProps) {
   const strings = useStrings();
   if (closed) {

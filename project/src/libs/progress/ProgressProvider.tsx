@@ -2,14 +2,16 @@ import { useCallback, useMemo, type ReactNode } from 'react';
 
 import type { IdReplacement } from '../bundle/bundleTypes';
 import type { KeyValueStorage } from '../storage/keyValueStorage';
+import { useStoredRecord, type StoredRecord } from '../storage/useStoredRecord';
 import { applyCountReplacements } from './applyCountReplacements';
-import { applyMissionReplacements } from './applyMissionReplacements';
-import { readDoneMissions, writeDoneMissions } from './missionStore';
+import { applyMarkReplacements } from './applyMarkReplacements';
+import { LOCATION_KIND, MISSION_KIND } from './constants/replacementKinds';
+import { FACTS_KEY, LOCATIONS_KEY, MISSIONS_KEY } from './constants/progressKey';
+import { createDoneMarkStore } from './createDoneMarkStore';
 import { ProgressContext } from './ProgressContext';
 import { readProgress, writeProgress } from './progressStore';
-import type { CollectedCounts } from './progressTypes';
-import type { RecordStatus } from '../storage/recordStatus';
-import { useStoredRecord, type StoredRecord } from '../storage/useStoredRecord';
+import type { CollectedCounts, ProgressStatuses } from './progressTypes';
+import { NO_MARKS, useDoneMarks } from './useDoneMarks';
 
 interface ProgressProviderProps {
   storage: KeyValueStorage;
@@ -17,12 +19,35 @@ interface ProgressProviderProps {
 }
 
 const NO_COUNTS: CollectedCounts = {};
-const NO_MISSIONS: string[] = [];
+// Made once, since a new store on every render would read the storage again.
+const MISSION_STORE = createDoneMarkStore(MISSIONS_KEY);
+const FACT_STORE = createDoneMarkStore(FACTS_KEY);
+const LOCATION_STORE = createDoneMarkStore(LOCATIONS_KEY);
+
+// What every record offers whatever it holds, so the notices and retries treat counts and marks alike.
+type AnyRecord = Pick<
+  StoredRecord<unknown>,
+  'status' | 'saveFailed' | 'changedElsewhere' | 'resave' | 'retry' | 'dismissChangedElsewhere'
+>;
 
 export function ProgressProvider({ storage, children }: ProgressProviderProps) {
   const counts = useStoredRecord(storage, readProgress, writeProgress, NO_COUNTS);
-  const missions = useStoredRecord(storage, readDoneMissions, writeDoneMissions, NO_MISSIONS);
-  const status = combineStatus(counts.status, missions.status);
+  const missions = useDoneMarks(storage, MISSION_STORE);
+  const facts = useDoneMarks(storage, FACT_STORE);
+  const locations = useDoneMarks(storage, LOCATION_STORE);
+  const records = useMemo<AnyRecord[]>(
+    () => [counts, missions.record, facts.record, locations.record],
+    [counts, missions, facts, locations],
+  );
+  const statuses = useMemo<ProgressStatuses>(
+    () => ({
+      counts: counts.status,
+      missions: missions.record.status,
+      facts: facts.record.status,
+      locations: locations.record.status,
+    }),
+    [counts.status, missions.record.status, facts.record.status, locations.record.status],
+  );
 
   const saveCount = useCallback(
     (collectionId: string, count: number) => {
@@ -33,81 +58,59 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
     },
     [counts],
   );
-  const markMission = useCallback(
-    (missionId: string, done: boolean) => {
-      // A write after a failed read would erase the marks that could not be read.
-      if (missions.status !== 'ready') {
-        return;
-      }
-      const rest = missions.latest.current.filter((doneId) => doneId !== missionId);
-      void missions.store(done ? [...rest, missionId] : rest);
-    },
-    [missions],
-  );
   const retrySave = useCallback(() => {
-    resaveFailed(counts);
-    resaveFailed(missions);
-  }, [counts, missions]);
+    records.filter((record) => record.saveFailed).forEach((record) => record.resave());
+  }, [records]);
   const dismissChangedElsewhere = useCallback(() => {
-    counts.dismissChangedElsewhere();
-    missions.dismissChangedElsewhere();
-  }, [counts, missions]);
+    records.forEach((record) => record.dismissChangedElsewhere());
+  }, [records]);
   const retry = useCallback(() => {
-    for (const record of [counts, missions]) {
-      if (record.status === 'failed') {
-        record.retry();
-      }
-    }
-  }, [counts, missions]);
-  const reset = useCallback(
-    () => Promise.all([counts.store(NO_COUNTS), missions.store(NO_MISSIONS)]).then(() => undefined),
-    [counts, missions],
-  );
+    records.filter((record) => record.status === 'failed').forEach((record) => record.retry());
+  }, [records]);
+  const reset = useCallback(async () => {
+    const marks = [missions, facts, locations].map(({ record }) => record.store(NO_MARKS));
+    await Promise.all([counts.store(NO_COUNTS), ...marks]);
+  }, [counts, missions, facts, locations]);
   const applyReplacements = useCallback(
     (replacements: IdReplacement[]) => {
-      // Marks that were not read cannot be moved, and a write after a failed read would erase the stored ones.
-      if (status !== 'ready') {
-        return;
-      }
-      const movedCounts = applyCountReplacements(counts.latest.current, replacements);
-      if (movedCounts !== counts.latest.current) {
-        void counts.store(movedCounts);
-      }
-      const movedMissions = applyMissionReplacements(missions.latest.current, replacements);
-      if (movedMissions !== missions.latest.current) {
-        void missions.store(movedMissions);
-      }
+      moveRecord(counts, (value) => applyCountReplacements(value, replacements));
+      moveRecord(missions.record, (ids) => applyMarkReplacements(ids, MISSION_KIND, replacements));
+      moveRecord(locations.record, (ids) => applyMarkReplacements(ids, LOCATION_KIND, replacements));
     },
-    [status, counts, missions],
+    [counts, missions, locations],
   );
 
-  const doneMissions = useMemo(() => new Set(missions.value), [missions.value]);
-  const saveFailed = counts.saveFailed || missions.saveFailed;
-  const changedElsewhere = counts.changedElsewhere || missions.changedElsewhere;
+  const saveFailed = records.some((record) => record.saveFailed);
+  const changedElsewhere = records.some((record) => record.changedElsewhere);
   const value = useMemo(
     () => ({
-      status,
+      statuses,
       counts: counts.value,
-      doneMissions,
+      doneMissions: missions.ids,
+      doneFacts: facts.ids,
+      doneLocations: locations.ids,
       saveFailed,
       changedElsewhere,
       dismissChangedElsewhere,
       saveCount,
-      markMission,
+      markMission: missions.mark,
+      markFact: facts.mark,
+      markLocation: locations.mark,
       retrySave,
       retry,
       reset,
       applyReplacements,
     }),
     [
-      status,
+      statuses,
       counts.value,
-      doneMissions,
+      missions,
+      facts,
+      locations,
       saveFailed,
       changedElsewhere,
       dismissChangedElsewhere,
       saveCount,
-      markMission,
       retrySave,
       retry,
       reset,
@@ -117,16 +120,10 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
   return <ProgressContext value={value}>{children}</ProgressContext>;
 }
 
-function resaveFailed<T>(record: StoredRecord<T>): void {
-  if (record.saveFailed) {
-    void record.store(record.latest.current);
+// A record that was not read holds nothing to move, so nothing is written over the stored one.
+function moveRecord<T>(record: StoredRecord<T>, move: (value: T) => T): void {
+  const moved = move(record.latest.current);
+  if (moved !== record.latest.current) {
+    void record.store(moved);
   }
-}
-
-// The screen waits for both records and offers a retry when either could not be read.
-function combineStatus(...statuses: RecordStatus[]): RecordStatus {
-  if (statuses.includes('failed')) {
-    return 'failed';
-  }
-  return statuses.includes('loading') ? 'loading' : 'ready';
 }

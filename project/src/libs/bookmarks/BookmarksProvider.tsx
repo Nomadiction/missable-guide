@@ -1,7 +1,8 @@
 import { useCallback, useMemo, type ReactNode } from 'react';
 
 import type { IdReplacement } from '../bundle/bundleTypes';
-import { applyMissionReplacements } from '../progress/applyMissionReplacements';
+import { applyMarkReplacements } from '../progress/applyMarkReplacements';
+import { MISSION_KIND } from '../progress/constants/replacementKinds';
 import { useStoredRecord } from '../storage/useStoredRecord';
 import type { KeyValueStorage } from '../storage/keyValueStorage';
 import { readBookmarks, writeBookmarks } from './bookmarkStore';
@@ -49,17 +50,13 @@ export function BookmarksProvider({ storage, children }: { storage: KeyValueStor
   const moveBookmarks = useCallback(
     (replacements: IdReplacement[]) => {
       const current = latest.current;
-      const missions = applyMissionReplacements(current.missions, replacements);
+      const missions = applyMarkReplacements(current.missions, MISSION_KIND, replacements);
       if (missions !== current.missions) {
         save({ ...current, missions });
       }
     },
     [latest, save],
   );
-
-  const retrySave = useCallback(() => {
-    void store(latest.current).catch(() => undefined);
-  }, [store, latest]);
 
   const contextValue = useMemo<BookmarksContextValue>(
     () => ({
@@ -72,7 +69,7 @@ export function BookmarksProvider({ storage, children }: { storage: KeyValueStor
       toggleBookmark,
       forgetBookmarks,
       moveBookmarks,
-      retrySave,
+      retrySave: record.resave,
       retry: record.retry,
     }),
     [
@@ -81,11 +78,11 @@ export function BookmarksProvider({ storage, children }: { storage: KeyValueStor
       record.saveFailed,
       record.changedElsewhere,
       record.dismissChangedElsewhere,
+      record.resave,
       record.retry,
       toggleBookmark,
       forgetBookmarks,
       moveBookmarks,
-      retrySave,
     ],
   );
   return <BookmarksContext value={contextValue}>{children}</BookmarksContext>;

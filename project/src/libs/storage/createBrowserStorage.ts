@@ -1,6 +1,6 @@
 import type { KeyValueStorage } from './keyValueStorage';
 
-// Settings must outlive the tab, as they do in CloudStorage, so they go to localStorage and not sessionStorage.
+// Settings, marks and bookmarks must outlive the tab, as they do in CloudStorage, so they go to localStorage.
 export function createBrowserStorage(storage: Storage = window.localStorage): KeyValueStorage {
   return {
     getItem: (key) => Promise.resolve(storage.getItem(key)),

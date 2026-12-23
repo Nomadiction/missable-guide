@@ -9,7 +9,6 @@ export interface SchemeSkeletonProps {
 export function SchemeSkeleton({ label, caption, height }: SchemeSkeletonProps) {
   return (
     <figure className="kit-scheme">
-      {/* The height is the drawing's own, read from the bundle, so it is set where it is known. */}
       <div className="kit-scheme-placeholder" role="status" aria-label={label} style={{ height }} />
       <figcaption className="kit-text-hint">{caption}</figcaption>
     </figure>

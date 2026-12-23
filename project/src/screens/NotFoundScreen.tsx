@@ -4,7 +4,7 @@ import { RowList } from '../libs/kit/RowList';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { buildPath } from '../libs/routing/buildPath';
 
-// A missing page offers a way on, not a retry that cannot succeed.
+// A missing page offers a way on, since a retry cannot succeed.
 export function NotFoundScreen() {
   const strings = useStrings();
   return (

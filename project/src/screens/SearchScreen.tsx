@@ -1,5 +1,4 @@
-import { memo, useDeferredValue, useState } from 'react';
-import { NavigationType, useLocation, useNavigationType, useSearchParams } from 'react-router';
+import { memo, useDeferredValue, useMemo } from 'react';
 
 import type { BundleManifest, MainFile } from '../libs/bundle/bundleTypes';
 import { BundleView } from '../libs/bundle/BundleView';
@@ -12,45 +11,32 @@ import { RowList } from '../libs/kit/RowList';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { SearchField } from '../libs/kit/SearchField';
 import { Section } from '../libs/kit/Section';
+import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
 import { buildPath } from '../libs/routing/buildPath';
 import { SEARCH_PARAMS } from '../libs/routing/constants/routes';
+import { useAddressQuery } from '../libs/routing/useAddressQuery';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
+import { describeFound } from '../libs/textSearch/describeFound';
+import { isQueryTooShort } from '../libs/textSearch/isQueryTooShort';
 import { FactList } from '../modules/facts/components/FactList';
 import { LocationList } from '../modules/map/components/LocationList';
 import { PlaceList } from '../modules/map/components/PlaceList';
 import { MissionList } from '../modules/missions/components/MissionList';
 import { ReferenceTopicList } from '../modules/reference/components/ReferenceTopicList';
-import { MIN_QUERY_LENGTH, STARTER_TOPIC_IDS } from '../modules/search/constants/search';
+import { STARTER_TOPIC_IDS } from '../modules/search/constants/search';
+import { buildSearchIndex } from '../modules/search/helpers/buildSearchIndex';
 import { searchGuide } from '../modules/search/helpers/searchGuide';
 import { VehicleList } from '../modules/vehicles/components/VehicleList';
 
 export function SearchScreen() {
   const strings = useStrings();
   const settings = useChosenSettings();
-  const [searchParams, setSearchParams] = useSearchParams();
-  const location = useLocation();
-  const navigationType = useNavigationType();
-  const addressQuery = searchParams.get(SEARCH_PARAMS.query) ?? '';
-  // The field keeps what is typed itself: read back from the address it lags a key behind and drops letters.
-  const [query, setQuery] = useState(addressQuery);
-  // The field's own writes replace the entry; a push or a back step to a search entry brings that entry's query.
-  const [seenLocationKey, setSeenLocationKey] = useState(location.key);
-  if (location.key !== seenLocationKey) {
-    setSeenLocationKey(location.key);
-    if (navigationType !== NavigationType.Replace) {
-      setQuery(addressQuery);
-    }
-  }
+  const [query, changeQuery] = useAddressQuery();
   // Results follow a beat behind the field, so a slow phone still shows every letter as it is typed.
   const shownQuery = useDeferredValue(query);
-  const changeQuery = (value: string) => {
-    setQuery(value);
-    // Drawn at once: a link drawn with the older address takes a tap for a repeat and replaces the entry.
-    setSearchParams(value ? { [SEARCH_PARAMS.query]: value } : {}, { replace: true, flushSync: true });
-  };
   return (
     <>
       <ScreenTitle text={strings.search} />
@@ -74,11 +60,11 @@ const SearchResults = memo(function SearchResults({ data, manifest, query }: Sea
   const settings = useChosenSettings();
   const progress = useProgress();
   useMovedMarks(manifest.replacements);
-  const results = searchGuide(query, data, settings, strings);
+  const index = useMemo(() => buildSearchIndex(data, settings, strings), [data, settings, strings]);
+  const { isExact, results } = useMemo(() => searchGuide(query, index), [query, index]);
   const found = Object.values(results).reduce((total, records) => total + records.length, 0);
-  const isTooShort = query.trim().length < MIN_QUERY_LENGTH;
-  const foundStatus = found === 0 ? strings.searchNothing(query.trim()) : strings.searchFound(found);
-  const status = isTooShort ? strings.searchTooShort : foundStatus;
+  const isTooShort = isQueryTooShort(query);
+  const status = isTooShort ? strings.searchTooShort : describeFound(found, isExact, query, strings);
   const starterTopics = data.topics.filter(
     (topic) => STARTER_TOPIC_IDS.includes(topic.id) && classifyFactVisibility(topic, settings) === 'shown',
   );
@@ -90,6 +76,9 @@ const SearchResults = memo(function SearchResults({ data, manifest, query }: Sea
         <Section title={strings.searchStartersTitle}>
           <ReferenceTopicList label={strings.searchStartersTitle} topics={starterTopics} settings={settings} />
         </Section>
+      )}
+      {(results.missions.length > 0 || results.points.length > 0) && (
+        <ProgressReadNotice records={['missions', 'locations']} />
       )}
       {results.topics.length > 0 && (
         <Section title={strings.searchTopics}>

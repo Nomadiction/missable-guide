@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useEffectEvent, useRef, type ComponentType, type ReactNode } from 'react';
+import { lazy, Suspense, useEffect, useEffectEvent, type ComponentType, type ReactNode, type RefObject } from 'react';
 
 import type { LeafletTileMapProps, TileMapBaseProps } from './tileMapTypes';
 import './tileMap.css';
@@ -19,6 +19,7 @@ export interface TileMapProps extends TileMapBaseProps {
   caption: string;
   // Laid over the bottom of the map, where the eye already is after a tap: the cards of the picked points.
   overlay: ReactNode;
+  overlayRef: RefObject<HTMLElement | null>;
   // Names the overlay, and is shown above the cards of several points, where only the first ones fit.
   overlayTitle: string;
   // Under the map and over its caption: what the marker icons mean.
@@ -26,10 +27,8 @@ export interface TileMapProps extends TileMapBaseProps {
 }
 
 // The map over the gtadb tiles with our points. The screen lists the same points as cards, so the picture is hidden
-// from a screen reader, as the scheme is. Its frame stays beside Leaflet, which it only ever wraps, so the kit keeps
-// no map library; KitScreen lists its tokens.
-export function TileMap({ caption, overlay, overlayTitle, legend, ...mapProps }: TileMapProps) {
-  const overlayRef = useRef<HTMLElement>(null);
+// from a screen reader, as the scheme is. The frame stays beside Leaflet, so the kit keeps no map library.
+export function TileMap({ caption, overlay, overlayRef, overlayTitle, legend, ...mapProps }: TileMapProps) {
   return (
     <figure className="tile-map-figure">
       <div className="tile-map">

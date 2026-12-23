@@ -92,7 +92,7 @@ describe('withDeviceCopy', () => {
     let answerFirstRead: (() => void) | undefined;
     let reads = 0;
     const cloud: KeyValueStorage = {
-      // The first read takes the value of its moment and answers late; later reads answer at once.
+      // The first read takes the value of its moment and answers late, later ones answer at once.
       getItem: async (key) => {
         reads += 1;
         if (reads > 1) {

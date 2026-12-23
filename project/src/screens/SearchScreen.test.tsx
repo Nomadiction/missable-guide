@@ -1,7 +1,7 @@
 import { screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 
-import { MISSIONS_KEY } from '../libs/progress/constants/progressKey';
+import { LOCATIONS_KEY, MISSIONS_KEY } from '../libs/progress/constants/progressKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
@@ -62,13 +62,21 @@ describe('search', () => {
   });
 
   it('keeps the sections of a closed topic out of the results', async () => {
-    renderAppAt('/search?q=первая выплата');
-    expect(await screen.findByText('По запросу "первая выплата" ничего нет.')).toBeInTheDocument();
+    renderAppAt('/search?q=выплата');
+    expect(await screen.findByText('По запросу "выплата" ничего нет.')).toBeInTheDocument();
   });
 
   it('says plainly when nothing matches and never shows what spoilers hide', async () => {
     renderAppAt('/search?q=поворот');
     expect(await screen.findByText('По запросу "поворот" ничего нет.')).toHaveAttribute('role', 'status');
+  });
+
+  it('says that a guessed match is not exact', async () => {
+    renderAppAt('/search?q=квортира');
+    expect(await screen.findByText(/^Точного совпадения нет\. Похожее: \d+ результат/)).toHaveAttribute(
+      'role',
+      'status',
+    );
   });
 
   it('groups found missions under their own heading, each row leading to the mission', async () => {
@@ -117,5 +125,25 @@ describe('search', () => {
   it('shows a matching fact as the same card as everywhere else', async () => {
     renderAppAt('/search?q=квартир');
     expect(await screen.findByRole('article')).toHaveTextContent('Квартиру лучше купить до третьей главы.');
+  });
+
+  it('says why a found mission shows no done mark when the marks could not be read', async () => {
+    const stored = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) });
+    const storage = {
+      ...stored,
+      getItem: (key: string) => (key === MISSIONS_KEY ? Promise.reject(new Error('offline')) : stored.getItem(key)),
+    };
+    renderAppAt('/search?q=кирка', CHAPTER_TWO, storage);
+    expect(await screen.findByText(/Не удалось прочитать ваши отметки/)).toBeInTheDocument();
+  });
+
+  it('says why its points have no ticks when the marks could not be read', async () => {
+    const stored = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) });
+    const storage = {
+      ...stored,
+      getItem: (key: string) => (key === LOCATIONS_KEY ? Promise.reject(new Error('offline')) : stored.getItem(key)),
+    };
+    renderAppAt('/search?q=дока', CHAPTER_TWO, storage);
+    expect(await screen.findByText(/Не удалось прочитать ваши отметки/)).toBeInTheDocument();
   });
 });

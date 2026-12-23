@@ -6,7 +6,7 @@ import { RevealNotice } from '../../../libs/kit/RevealNotice';
 export interface EndingSpoilerProps {
   // Position among the closed endings of the list, so every button has its own name for a screen reader.
   number: number;
-  // The button's words; an ending card says "open the ending" so its button differs from a fact's.
+  // The button's words. An ending card says "open the ending", so its button differs from a fact's.
   label?: string;
   children: ReactNode;
 }

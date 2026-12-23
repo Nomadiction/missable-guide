@@ -9,6 +9,8 @@ import type { SourceTier } from '../../bundle/constants/sourceTiers';
 
 const RU_PLURAL = new Intl.PluralRules('ru');
 const EN_PLURAL = new Intl.PluralRules('en');
+const RU_NUMBER = new Intl.NumberFormat('ru');
+const EN_NUMBER = new Intl.NumberFormat('en');
 
 // The layers of the data model (docs/research/04-data-model.md). A layer a newer model adds shows its id until a
 // build names it.
@@ -43,6 +45,44 @@ function formatCountEn(count: number, one: string, other: string): string {
   return `${count} ${EN_PLURAL.select(count) === 'one' ? one : other}`;
 }
 
+const METRES_IN_KM = 1000;
+// The spots are approximate, so metres are told in tens.
+const METRE_STEP = 10;
+const ONE_DECIMAL = { minimumFractionDigits: 1, maximumFractionDigits: 1 };
+
+interface DistanceWords {
+  same: string;
+  metres: string;
+  kilometres: string;
+  decimal: Intl.NumberFormat;
+}
+
+const DISTANCE_RU: DistanceWords = {
+  same: 'тут же',
+  metres: 'м',
+  kilometres: 'км',
+  decimal: new Intl.NumberFormat('ru', ONE_DECIMAL),
+};
+const DISTANCE_EN: DistanceWords = {
+  same: 'same spot',
+  metres: 'm',
+  kilometres: 'km',
+  decimal: new Intl.NumberFormat('en', ONE_DECIMAL),
+};
+
+function formatDistance(metres: number, words: DistanceWords): string {
+  if (metres < METRE_STEP) {
+    return words.same;
+  }
+  return metres < METRES_IN_KM - METRE_STEP / 2
+    ? `${roundMetres(metres)} ${words.metres}`
+    : `${words.decimal.format(metres / METRES_IN_KM)} ${words.kilometres}`;
+}
+
+function roundMetres(metres: number): number {
+  return Math.round(metres / METRE_STEP) * METRE_STEP;
+}
+
 function countPointsRu(count: number): string {
   return formatCountRu(count, 'точка', 'точки', 'точек');
 }
@@ -51,11 +91,11 @@ function countPointsEn(count: number): string {
   return formatCountEn(count, 'marker', 'markers');
 }
 
-// Read as UTC, so the shown day never shifts with the time zone; a Russian date ends in "г.", closing its sentence.
+// Read as UTC, so the shown day never shifts with the time zone. A Russian date ends in "г.", closing its sentence.
 const RU_DAY = new Intl.DateTimeFormat('ru', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const EN_DAY = new Intl.DateTimeFormat('en', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
-// The validator lets only ISO days into the bundle; a day it missed still shows as written instead of breaking.
+// The validator lets only ISO days into the bundle, and a day it missed still shows as written.
 function formatDay(format: Intl.DateTimeFormat, isoDay: string): string {
   const day = new Date(`${isoDay}T00:00:00Z`);
   return Number.isNaN(day.getTime()) ? isoDay : format.format(day);
@@ -166,6 +206,8 @@ const RU = {
   searchTips: 'Советы',
   searchFacts: 'Факты',
   searchFound: (count: number) => `Нашлось: ${formatCountRu(count, 'результат', 'результата', 'результатов')}.`,
+  searchFoundSimilar: (count: number) =>
+    `Точного совпадения нет. Похожее: ${formatCountRu(count, 'результат', 'результата', 'результатов')}.`,
   searchNothing: (query: string) => `По запросу "${query}" ничего нет.`,
   notFound: 'Такой страницы нет',
   toHome: 'На главную',
@@ -232,7 +274,7 @@ const RU = {
   ],
   resetProgress: 'Сбросить прогресс',
   resetProgressConfirm:
-    'Удалятся все отметки собранного и пройденных миссий и ваши ответы о языке, главе и спойлерах. Вернуть их будет нельзя, справочник спросит всё заново.',
+    'Удалятся все отметки собранного, пройденных миссий, дел по главам и точек карты, а ещё ваши ответы о языке, главе и спойлерах. Вернуть их будет нельзя, справочник спросит всё заново.',
   resetProgressYes: 'Да, сбросить',
   cancel: 'Отмена',
   resetProgressFailed: 'Не удалось сбросить прогресс, попробуйте ещё раз.',
@@ -250,6 +292,12 @@ const RU = {
   hideUntakeableVehicles: 'Скрыть машины, недоступные в моей главе',
   layerName: (layer: string) => LAYER_NAMES_RU[layer] ?? layer,
   layerOnMap: (layer: string) => `${LAYER_NAMES_RU[layer] ?? layer} на карте`,
+  mapSearchLabel: 'Найти на карте',
+  mapSearchHint: 'Место, гараж, магазин, коллекция. Ищет по всей Леониде.',
+  mapSearchNothingLeft: (query: string) => `По запросу "${query}" с выбранными фильтрами ничего нет.`,
+  hideDonePoints: 'Скрыть отмеченные точки',
+  mapNearTitle: 'Ближайшие точки',
+  distance: (metres: number) => formatDistance(metres, DISTANCE_RU),
   mapPlacesTitle: 'Места',
   mapPointsTitle: 'Точки здесь',
   pointCount: countPointsRu,
@@ -401,6 +449,9 @@ const RU = {
   buttonsTogether: (names: string[]) => `${names.join(' и ')} вместе`,
   chapterSwitch: 'Другие главы',
   chapterGoneTitle: 'Пропадёт с концом главы',
+  chapterGoneProgress: 'Сделано из списка',
+  done: 'Готово',
+  doneNamed: (name: string) => `Готово: ${name}`,
   chapterFirstTitle: 'Сделать в первую очередь',
   chapterTopicsTitle: 'Темы главы',
   chapterMissionsTitle: 'Миссии',
@@ -437,7 +488,6 @@ const RU = {
     timed: 'Через ограниченное время',
   } satisfies Record<ClosingEvent, string>,
   closesWithMission: 'С началом миссии',
-  endingLocked: 'Финал игры, закрыто от спойлеров.',
   vehiclesTitle: 'Машины',
   vehiclesHint: 'Машины, о которых есть проверенный факт: где стоит, когда доступна, можно ли зарегистрировать.',
   lockedVehicle: (number: number) => `Машина из сюжета, откроется с главы ${number}.`,
@@ -460,7 +510,7 @@ const RU = {
   vehicleNotRegistrable: 'Нельзя',
   vehicleRegistrationFree: 'Бесплатно',
   vehicleRegistrationUnknown: 'Можно, цену источники не называют',
-  vehicleRegistrationPrice: (price: number) => `$${price}`,
+  vehicleRegistrationPrice: (price: number) => `$${RU_NUMBER.format(price)}`,
   vehicleEditionTerm: 'Издание',
   vehicleEditions: {
     ultimate: 'Только Ultimate Edition',
@@ -559,14 +609,14 @@ const EN: Strings = {
   onlyMissable: 'Only what can be missed',
   onlyMyChapter: 'Only my chapter',
   noFactsForFilters: 'No facts match these filters.',
-  noFactsInTopic: 'No checked facts in this topic yet.',
+  noFactsInTopic: 'No verified facts in this topic yet.',
   closedTopicFacts: (count: number, chapter: number) =>
-    `Facts in this topic: ${count}. The first unlock in chapter ${chapter}.`,
+    `Facts in this topic: ${count}. They start unlocking in Chapter ${chapter}.`,
   topicTipsTitle: 'Tips',
   topicSectionLegend: 'Section',
   allSections: 'All',
   factTags: 'Fact tags',
-  fromChapter: (number: number) => `From chapter ${number}`,
+  fromChapter: (number: number) => `From Chapter ${number}`,
   missable: 'Can be missed',
   disputed: 'Disputed',
   disputedIntro: (count: number): string =>
@@ -579,8 +629,8 @@ const EN: Strings = {
   sourceTier: (tier: string) => `, tier ${tier}`,
   loadingSources: 'Loading sources',
   sourcesFailed: 'Sources did not load.',
-  lockedUntilChapter: (number: number) => `Story detail, unlocks in chapter ${number}.`,
-  lockedTopic: (number: number) => `Story topic, unlocks in chapter ${number}.`,
+  lockedUntilChapter: (number: number) => `Story detail, unlocks in Chapter ${number}.`,
+  lockedTopic: (number: number) => `Story topic, unlocks in Chapter ${number}.`,
   lockedTopicTitle: 'Story topic',
   endingTopicTitle: 'Ending topic, hidden to avoid spoilers',
   lockedEnding: 'An ending or a character fate.',
@@ -601,6 +651,7 @@ const EN: Strings = {
   searchTips: 'Tips',
   searchFacts: 'Facts',
   searchFound: (count: number) => `Found ${formatCountEn(count, 'result', 'results')}.`,
+  searchFoundSimilar: (count: number) => `No exact match. Similar: ${formatCountEn(count, 'result', 'results')}.`,
   searchNothing: (query: string) => `Nothing found for "${query}".`,
   notFound: 'This page does not exist',
   toHome: 'Main page',
@@ -613,7 +664,7 @@ const EN: Strings = {
   howWeCheck: [
     'A fact gets into the guide when at least two independent sources confirm it, and one of them is tier A or B or a recording of the game.',
     "Rockstar's own update notes are enough on their own, since they are Rockstar's words.",
-    "So are Rockstar's words in an interview, a letter to the press or the game credits: such a fact says plainly that Rockstar said it.",
+    "So are Rockstar's words in an interview, a statement to the press or the game credits: such a fact says plainly that Rockstar said it.",
     'Without a tier A or B source a fact needs three independent sources, and its confidence is low.',
     'When sources disagree, both versions are shown with the "Disputed" tag.',
     'What we could not confirm stays out of the guide.',
@@ -629,14 +680,14 @@ const EN: Strings = {
   sourceCount: (count: number) => formatCountEn(count, 'source', 'sources'),
   fanDatabasesTitle: 'Fan databases',
   mapDataTitle: 'Map data',
-  mapDataAttribution: (attribution: string) => `Marker anchors on the map come from gtadb.org: ${attribution}.`,
+  mapDataAttribution: (attribution: string) => `Marker spots on the map come from gtadb.org landmarks: ${attribution}.`,
   mapTilesAttribution: 'Map tiles: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org.',
-  licenceCcBy: 'CC BY 4.0 licence',
+  licenceCcBy: 'CC BY 4.0 license',
   patchesTitle: 'Game updates',
   patchesIntro: "The only news in the guide: game updates from Rockstar's official notes.",
   checkedOnPatch: (patchName: string, date: string) =>
     `Facts were checked against update ${patchName} (${formatDay(EN_DAY, date)}).`,
-  noCheckedPatch: 'No checked facts yet.',
+  noCheckedPatch: 'No verified facts yet.',
   patchListTitle: 'All updates',
   day: (isoDay: string) => formatDay(EN_DAY, isoDay),
   patchName: (patchName: string) => `Update ${patchName}`,
@@ -648,8 +699,8 @@ const EN: Strings = {
     "Unofficial fan guide. Not affiliated with or endorsed by Rockstar Games or Take\u2011Two Interactive. Grand Theft Auto and the game's names, characters and places belong to their owners.",
   privacyTitle: 'Privacy policy',
   privacyPolicy: (account: string, revisedAt: string) => [
-    'This guide does not collect or store user data on its own servers: it has none.',
-    'Your settings (language, chapter, spoiler mode), progress marks and bookmarks are kept in Telegram cloud storage (CloudStorage), tied to your account and this bot. We cannot see them and do not share them. Inside Telegram a copy is also kept on your device, so the guide opens without a network. The "Reset progress" button in settings deletes the settings and marks; bookmarks are removed one by one on the bookmarks screen. If you open the guide in a browser outside Telegram, the same data stays only in that browser.',
+    'The guide does not collect or store user data: it has no servers of its own.',
+    'Your settings (language, chapter, spoiler mode), progress marks and bookmarks are kept in Telegram cloud storage (CloudStorage), tied to your account and this bot. We cannot see them and do not share them. Inside Telegram a copy is also kept on your device, so the guide opens offline. The "Reset progress" button in settings deletes the settings and marks; bookmarks are removed one by one on the bookmarks screen. If you open the guide in a browser outside Telegram, the same data stays only in that browser.',
     'The guide is hosted on GitHub Pages. Like any host, GitHub may log technical request data (such as IP address) under its own privacy policy. There are no ads, analytics or third-party trackers.',
     `If you write to us via "Report an inaccuracy", the message goes to the Telegram account ${account} and is used only to fix the guide.`,
     `Questions: ${account}. Last updated: ${formatDay(EN_DAY, revisedAt)}.`,
@@ -657,15 +708,15 @@ const EN: Strings = {
   contactTitle: 'Contact',
   contactText: 'Mistakes, questions and ideas:',
   rightsHolderText: 'Rights holders: write to the same account, and disputed material leaves the guide within a day.',
-  licencesTitle: 'Licences',
+  licencesTitle: 'Licenses',
   licences: [
-    "The guide's code is open under the MIT licence.",
+    "The guide's code is open under the MIT license.",
     "The guide's data and texts are open under CC BY 4.0: you may reuse them with credit.",
-    "The licences do not cover the game's names, characters, places and trademarks: they belong to Rockstar Games and Take\u2011Two Interactive.",
+    "The licenses do not cover the game's names, characters, places and trademarks: they belong to Rockstar Games and Take\u2011Two Interactive.",
   ],
   resetProgress: 'Reset progress',
   resetProgressConfirm:
-    'Every collection and mission mark and your language, chapter and spoiler answers will be deleted. They cannot be brought back, and the guide will ask again.',
+    "Every collection, mission, chapter and map mark and your language, chapter and spoiler answers will be deleted. They can't be restored, and the guide will ask again.",
   resetProgressYes: 'Yes, reset',
   cancel: 'Cancel',
   resetProgressFailed: 'Progress was not reset, try again.',
@@ -683,18 +734,24 @@ const EN: Strings = {
   hideUntakeableVehicles: "Hide vehicles I can't get yet",
   layerName: (layer: string) => LAYER_NAMES_EN[layer] ?? layer,
   layerOnMap: (layer: string) => `${LAYER_NAMES_EN[layer] ?? layer} on the map`,
+  mapSearchLabel: 'Find on the map',
+  mapSearchHint: 'A place, garage, shop or collection. Searches all of Leonida.',
+  mapSearchNothingLeft: (query: string) => `Nothing found for "${query}" with the chosen filters.`,
+  hideDonePoints: 'Hide markers marked done',
+  mapNearTitle: 'Nearest markers',
+  distance: (metres: number) => formatDistance(metres, DISTANCE_EN),
   mapPlacesTitle: 'Places',
   mapPointsTitle: 'Markers here',
   pointCount: countPointsEn,
   approximatePlace: 'Approximate spot',
-  lockedPoint: (number: number) => `This marker unlocks in chapter ${number}.`,
-  lockedPlace: (number: number) => `This place unlocks in chapter ${number}.`,
+  lockedPoint: (number: number) => `This marker unlocks in Chapter ${number}.`,
+  lockedPlace: (number: number) => `This place unlocks in Chapter ${number}.`,
   mapAttribution: (attribution: string) =>
-    `Our own rough map, not to scale. Markers tagged "Approximate spot" come from gtadb.org anchors (${attribution}).`,
-  schemeWiderHint: 'The scheme is wider than the screen; scroll it sideways.',
+    `Our own rough map, not to scale. Markers tagged "Approximate spot" come from gtadb.org landmarks (${attribution}).`,
+  schemeWiderHint: 'The map is wider than the screen. Scroll it sideways.',
   mapTilesCaption: (attribution: string, drawn: number, total: number) =>
     `Map: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. Markers on the map: ${drawn} of ${total}. Their spots come from gtadb.org landmarks (${attribution}) and are approximate. Markers without an exact spot are only in the lists below.`,
-  mapPickedTitle: (count: number): string => (count === 1 ? 'Picked marker' : `${countPointsEn(count)} in this spot`),
+  mapPickedTitle: (count: number): string => (count === 1 ? 'Selected marker' : `${countPointsEn(count)} at this spot`),
   mapLegendTitle: 'Marker icons',
   mapGroupHint: 'A circle with a number stands for several markers close together. Tap it to see them.',
   rockstarFrameCredit: 'Official screenshot, © Rockstar Games.',
@@ -722,8 +779,8 @@ const EN: Strings = {
   rewardTerm: 'Reward',
   addOne: (title: string) => `to the "${title}" counter`,
   countRange: (max: number) => `A number from 0 to ${max}.`,
-  lockedCollection: (number: number) => `One more collection unlocks in chapter ${number}.`,
-  lockedSet: (number: number) => `One more set unlocks in chapter ${number}.`,
+  lockedCollection: (number: number) => `One more collection unlocks in Chapter ${number}.`,
+  lockedSet: (number: number) => `One more set unlocks in Chapter ${number}.`,
   recordTags: 'Tags',
   groupScreensTitle: 'Tables and lists',
   controlsTitle: 'Controls',
@@ -757,7 +814,7 @@ const EN: Strings = {
   settingAudiences: { all: 'Everyone', classic_gta_player: 'Players used to earlier GTA games', newcomer: 'Newcomers' },
   cheatsHowTitle: 'How to enter',
   cheatsListTitle: 'Codes',
-  cheatUnlock: (condition: string) => `Unlocked by: ${condition}`,
+  cheatUnlock: (condition: string) => `How to unlock: ${condition}`,
   cheatSequence: (names: string[]) => `Buttons: ${names.join(', ')}`,
   cheatsOffTrophies: 'An active cheat disables trophies until the session ends.',
   cheatsOffSaves: 'An active cheat disables saving until the session ends; progress from that session is lost.',
@@ -830,6 +887,9 @@ const EN: Strings = {
   buttonsTogether: (names: string[]) => `${names.join(' and ')} together`,
   chapterSwitch: 'Other chapters',
   chapterGoneTitle: 'Gone when the chapter ends',
+  chapterGoneProgress: 'Done so far',
+  done: 'Done',
+  doneNamed: (name: string) => `Done: ${name}`,
   chapterFirstTitle: 'Do first',
   chapterTopicsTitle: 'Chapter topics',
   chapterMissionsTitle: 'Missions',
@@ -848,21 +908,20 @@ const EN: Strings = {
   recordFactsTitle: 'What is known',
   missionTypeTerm: 'Type',
   missionGiverTerm: 'Given by',
-  missionHeroTerm: 'Played as',
+  missionHeroTerm: 'Play as',
   missionBeforeTerm: 'Finish first',
-  missionGoneTerm: 'Gone',
+  missionGoneTerm: 'Disappears',
   missionTypes: { main: 'Story', optional: 'Optional', stranger: 'Strangers & Freaks', heist: 'Heist' },
-  heroes: { jason: 'Jason', lucia: 'Lucia', both: 'Both heroes' },
-  missableUnknown: 'Sources do not say',
+  heroes: { jason: 'Jason', lucia: 'Lucia', both: 'Both characters' },
+  missableUnknown: "Sources don't say",
   missableNo: 'No',
   missableYes: "Yes, but sources don't say when",
   closingEvents: { end_of_chapter: 'When its chapter ends', timed: 'After a limited time' },
   closesWithMission: 'When the mission starts',
-  endingLocked: "The game's ending, hidden to avoid spoilers.",
   vehiclesTitle: 'Vehicles',
   vehiclesHint:
     'Vehicles with a checked fact: where to find them, when you can take them, whether they can be registered.',
-  lockedVehicle: (number: number) => `Story vehicle, unlocks in chapter ${number}.`,
+  lockedVehicle: (number: number) => `Story vehicle, unlocks in Chapter ${number}.`,
   lockedVehicleTitle: 'Story vehicle',
   endingVehicleTitle: (number: number) => `Finale vehicle ${number}`,
   vehicleTypeTerm: 'Type',
@@ -876,13 +935,13 @@ const EN: Strings = {
     helicopter: 'Helicopter',
   } satisfies Record<VehicleType, string>,
   vehicleAvailableTerm: 'When',
-  vehicleFromChapter: (number: number) => `from chapter ${number}`,
-  vehicleUntilChapter: (number: number) => `until the end of chapter ${number}`,
+  vehicleFromChapter: (number: number) => `from Chapter ${number}`,
+  vehicleUntilChapter: (number: number) => `until the end of Chapter ${number}`,
   vehicleRegistrationTerm: 'Registration',
   vehicleNotRegistrable: 'Not possible',
   vehicleRegistrationFree: 'Free',
   vehicleRegistrationUnknown: 'Yes, price unknown',
-  vehicleRegistrationPrice: (price: number) => `$${price}`,
+  vehicleRegistrationPrice: (price: number) => `$${EN_NUMBER.format(price)}`,
   vehicleEditionTerm: 'Edition',
   vehicleEditions: {
     ultimate: 'Ultimate Edition only',
@@ -900,7 +959,7 @@ const EN: Strings = {
     silver: 'Silver',
     bronze: 'Bronze',
   },
-  lockedTrophy: (number: number) => `Trophy, unlocks in chapter ${number}.`,
+  lockedTrophy: (number: number) => `Trophy, unlocks in Chapter ${number}.`,
   hiddenTrophy: 'Hidden trophy: the game shows its name only once it is earned.',
   revealTrophy: 'Reveal trophy',
   trophyLinksOf: (title: string) => `Links: ${title}`,

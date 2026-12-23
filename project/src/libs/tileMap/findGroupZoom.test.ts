@@ -4,7 +4,7 @@ import { findGroupZoom } from './findGroupZoom';
 import type { TileMapPoint } from './tileMapTypes';
 
 function buildPoint(id: string, x: number): TileMapPoint {
-  return { id, x, y: 0, icon: 'map', tone: 'gray' };
+  return { id, x, y: 0, icon: 'map', tone: 'gray', isDone: false };
 }
 
 describe('findGroupZoom', () => {

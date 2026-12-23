@@ -35,6 +35,12 @@
   stroke-width: var(--icon-tile-stroke);
 }
 
+/* Been there: it steps back behind the points still to visit, and stays in sight to tap. */
+.tile-map-dot[data-done],
+.tile-map-group[data-done] {
+  opacity: 0.5;
+}
+
 /* Several points too close to draw apart: a number on a colour no layer has. */
 .tile-map-group {
   background: var(--color-marker-group);

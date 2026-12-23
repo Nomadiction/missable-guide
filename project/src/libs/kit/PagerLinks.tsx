@@ -17,7 +17,7 @@ export function PagerLinks({ label, previous, next }: PagerLinksProps) {
     <nav className="kit-pager" aria-label={label}>
       {previous && (
         <Link to={previous.to}>
-          {/* The arrow only points; a screen reader would read it as "left arrow" before the name. */}
+          {/* A screen reader would read the arrow as "left arrow" before the name. */}
           <span aria-hidden="true">←</span>
           {previous.text}
         </Link>

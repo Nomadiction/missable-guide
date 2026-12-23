@@ -1,7 +1,7 @@
 import { screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { MISSIONS_KEY } from '../libs/progress/constants/progressKey';
+import { FACTS_KEY, MISSIONS_KEY } from '../libs/progress/constants/progressKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
@@ -37,6 +37,58 @@ describe('chapter home', () => {
     expect(screen.getByText('Пройдено 1 из 6')).toBeInTheDocument();
   });
 
+  it('ticks a mission and a fact off the list of what is gone, counts both and stores the marks', async () => {
+    const storage = buildStorage([]);
+    const { user } = renderAppAt('/', CHAPTER_TWO, storage);
+    const gone = await screen.findByRole('region', { name: 'Пропадёт с концом главы' });
+    const progress = await within(gone).findByRole('list', { name: 'Сделано из списка' });
+    // Two missions and one fact: the point of no return and the fact closed as an ending have no tick.
+    expect(progress).toHaveTextContent('0 из 3');
+    await user.click(within(gone).getByRole('button', { name: 'Готово: Звонок' }));
+    await user.click(within(gone).getByRole('button', { name: 'Готово' }));
+    expect(progress).toHaveTextContent('2 из 3');
+    expect(within(gone).getByRole('button', { name: 'Готово' })).toHaveAttribute('aria-pressed', 'true');
+    await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('["ch2-gone"]'));
+    expect(JSON.parse(storage.values.get(MISSIONS_KEY) ?? '')).toHaveLength(1);
+    await user.click(within(gone).getByRole('button', { name: 'Готово' }));
+    expect(progress).toHaveTextContent('1 из 3');
+  });
+
+  it('gives no tick to the facts whose marks could not be read, and keeps the ticks of the missions', async () => {
+    const stored = buildStorage([]);
+    const storage = {
+      ...stored,
+      getItem: (key: string) => (key === FACTS_KEY ? Promise.reject(new Error('offline')) : stored.getItem(key)),
+    };
+    renderAppAt('/', CHAPTER_TWO, storage);
+    const gone = await screen.findByRole('region', { name: 'Пропадёт с концом главы' });
+    expect(await screen.findByText(/Не удалось прочитать ваши отметки/)).toBeInTheDocument();
+    expect(within(gone).queryByRole('button', { name: 'Готово' })).not.toBeInTheDocument();
+    expect(within(gone).getAllByRole('button', { name: /^Готово: / })).not.toHaveLength(0);
+  });
+
+  it('gives no tick to a fact opened as a spoiler, as the count leaves it out', async () => {
+    const settings = { ...CHAPTER_TWO, spoilerMode: 'all' as const };
+    const { user } = renderAppAt('/', settings, createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(settings) }));
+    const gone = await screen.findByRole('region', { name: 'Пропадёт с концом главы' });
+    await user.click(within(gone).getByRole('button', { name: /Показать спойлер/ }));
+    expect(within(gone).getByText('Кирка не спасти, если не успеть до конца главы.')).toBeInTheDocument();
+    expect(within(gone).getAllByRole('button', { name: 'Готово' })).toHaveLength(1);
+  });
+
+  it('says a tick of the list was not saved', async () => {
+    const stored = buildStorage([]);
+    const storage = {
+      ...stored,
+      setItem: (key: string, value: string) =>
+        key === FACTS_KEY ? Promise.reject(new Error('offline')) : stored.setItem(key, value),
+    };
+    const { user } = renderAppAt('/', CHAPTER_TWO, storage);
+    const gone = await screen.findByRole('region', { name: 'Пропадёт с концом главы' });
+    await user.click(await within(gone).findByRole('button', { name: 'Готово' }));
+    expect(await screen.findByText('Отметка не сохранилась, попробуйте ещё раз.')).toBeInTheDocument();
+  });
+
   it('offers a retry when the marks could not be read, instead of showing done missions as missable', async () => {
     const stored = buildStorage(['side-job']);
     const storage = {
@@ -60,8 +112,8 @@ describe('chapter home', () => {
     expect(await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' })).toBeInTheDocument();
     expect(readRows('Пропадёт с концом главы')).toEqual([
       'Конец второй главы Точка невозврата',
-      'Подработка у Кирка Можно упустить',
-      'Звонок Можно упустить',
+      'Подработка у Кирка Можно упуститьГотово: Подработка у Кирка',
+      'Звонок Можно упуститьГотово: Звонок',
     ]);
     const gone = screen.getByRole('region', { name: 'Пропадёт с концом главы' });
     expect(within(gone).getByText('Дробовик в номере надо забрать до конца главы.')).toBeInTheDocument();

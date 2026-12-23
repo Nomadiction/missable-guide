@@ -9,26 +9,30 @@ import { mapPatchTitles } from '../libs/bundle/mapPatchTitles';
 import { useStrings } from '../libs/i18n/useStrings';
 import { AccentBlock } from '../libs/kit/AccentBlock';
 import { BulletList } from '../libs/kit/BulletList';
-import { ErrorState } from '../libs/kit/ErrorState';
 import { HintText } from '../libs/kit/HintText';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { Notice } from '../libs/kit/Notice';
+import { ProgressLine } from '../libs/kit/ProgressLine';
 import { RowList } from '../libs/kit/RowList';
 import { ScreenHero, ScreenHeroText, toRockstarFrame } from '../libs/kit/ScreenHero';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
+import { TextRow } from '../libs/kit/TextRow';
+import { combineStatus } from '../libs/progress/combineStatus';
+import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
 import { buildPath } from '../libs/routing/buildPath';
 import { BEFORE_STORY } from '../libs/bundle/constants/chapters';
 import { STORY_DONE } from '../libs/settings/constants/storyDone';
+import { readStoryChapter } from '../libs/settings/readStoryChapter';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
 import { ChapterSwitch } from '../modules/chapters/components/ChapterSwitch';
 import { CHAPTER_ART } from '../modules/chapters/constants/chapterArt';
 import { POSTGAME_TOPIC_IDS, PREGAME_TOPIC_GROUP } from '../modules/chapters/constants/chapterBlocks';
+import { countGoneItems } from '../modules/chapters/helpers/countGoneItems';
 import { selectChapterView } from '../modules/chapters/helpers/selectChapterView';
-import { selectHomeChapter } from '../modules/chapters/helpers/selectHomeChapter';
 import type { ChapterView } from '../modules/chapters/helpers/selectChapterView';
 import { SOLE_SPOILER_NUMBER } from '../modules/facts/constants/soleSpoiler';
 import { EndingSpoiler } from '../modules/facts/components/EndingSpoiler';
@@ -58,7 +62,7 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
   const { chapterNumber } = useParams();
   useMovedMarks(bundle.manifest.replacements);
   const isHome = chapterNumber === undefined;
-  const number = isHome ? selectHomeChapter(settings.chapter) : readChapterNumber(chapterNumber);
+  const number = isHome ? readStoryChapter(settings.chapter) : readChapterNumber(chapterNumber);
   const view = number === null ? null : selectChapterView(bundle.data, number, settings);
   if (!view || number === null) {
     // Home without a chapter to show (before or after the story, or a newer bundle dropped the chapter) lists them all.
@@ -114,30 +118,10 @@ function ChapterBody({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
   const strings = useStrings();
   const settings = useChosenSettings();
   const progress = useProgress();
-  const urgent = view.pointOfNoReturn ? [view.pointOfNoReturn, ...view.missable] : view.missable;
   return (
     <>
-      {(urgent.length > 0 || view.missableFacts.length > 0) && (
-        <Section title={strings.chapterGoneTitle}>
-          <AccentBlock>
-            {urgent.length > 0 && (
-              <MissionList
-                label={strings.chapterGoneTitle}
-                missions={urgent}
-                settings={settings}
-                pointOfNoReturn={view.pointOfNoReturn}
-                doneMissionIds={progress.doneMissions}
-              />
-            )}
-            <FactList
-              facts={view.missableFacts}
-              settings={settings}
-              patchTitles={mapPatchTitles(bundle.data.patches)}
-              sourcesFile={bundle.manifest.sources}
-            />
-          </AccentBlock>
-        </Section>
-      )}
+      <ProgressReadNotice records={['missions', 'facts']} />
+      <GoneSection view={view} bundle={bundle} />
       {view.tips.length > 0 && (
         <Section title={strings.chapterFirstTitle}>
           <BulletList label={strings.chapterFirstTitle} items={view.tips} />
@@ -149,10 +133,7 @@ function ChapterBody({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
         </Section>
       )}
       <Section title={strings.chapterMissionsTitle}>
-        {progress.status === 'failed' && (
-          <ErrorState message={strings.progressReadFailed} retryLabel={strings.retry} onRetry={progress.retry} />
-        )}
-        {progress.status === 'ready' && view.missions.length > 0 && (
+        {progress.statuses.missions === 'ready' && view.missions.length > 0 && (
           <HintText>
             {strings.missionsDoneOf(
               view.missions.filter((mission) => progress.doneMissions.has(mission.id)).length,
@@ -169,6 +150,52 @@ function ChapterBody({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
         />
       </Section>
     </>
+  );
+}
+
+// What is lost once the chapter ends, as a list to tick off before going on.
+function GoneSection({ view, bundle }: { view: ChapterView; bundle: ReadyBundle }) {
+  const strings = useStrings();
+  const settings = useChosenSettings();
+  const progress = useProgress();
+  const missions = view.pointOfNoReturn ? [view.pointOfNoReturn, ...view.missable] : view.missable;
+  if (missions.length === 0 && view.missableFacts.length === 0) {
+    return null;
+  }
+  const count = countGoneItems(view, settings, progress.doneMissions, progress.doneFacts);
+  return (
+    <Section title={strings.chapterGoneTitle}>
+      <AccentBlock>
+        {combineStatus(progress.statuses, ['missions', 'facts']) === 'ready' && count.total > 0 && (
+          <RowList label={strings.chapterGoneProgress}>
+            <TextRow>
+              <ProgressLine
+                title={strings.chapterGoneProgress}
+                value={strings.collectedOf(count.done, count.total)}
+                share={count.done / count.total}
+              />
+            </TextRow>
+          </RowList>
+        )}
+        {missions.length > 0 && (
+          <MissionList
+            label={strings.chapterGoneTitle}
+            missions={missions}
+            settings={settings}
+            pointOfNoReturn={view.pointOfNoReturn}
+            doneMissionIds={progress.doneMissions}
+            hasTicks
+          />
+        )}
+        <FactList
+          facts={view.missableFacts}
+          settings={settings}
+          patchTitles={mapPatchTitles(bundle.data.patches)}
+          sourcesFile={bundle.manifest.sources}
+          hasTicks
+        />
+      </AccentBlock>
+    </Section>
   );
 }
 

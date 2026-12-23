@@ -1,15 +1,18 @@
-import { useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 
 import type { Location } from '../../../libs/bundle/bundleTypes';
 import { useStrings } from '../../../libs/i18n/useStrings';
 import { HintText } from '../../../libs/kit/HintText';
 import { LegendList } from '../../../libs/kit/LegendList';
+import { useProgress } from '../../../libs/progress/useProgress';
 import type { AppSettings } from '../../../libs/settings/settingsTypes';
 import { TileMap } from '../../../libs/tileMap/TileMap';
-import { selectDrawnPoints } from '../helpers/selectDrawnPoints';
+import { selectDrawnLocations } from '../helpers/selectDrawnLocations';
 import { selectLegend } from '../helpers/selectLegend';
-import { LocationList } from './LocationList';
+import { toMapPoint } from '../helpers/toMapPoint';
 import { MapScheme } from './MapScheme';
+import { PickedPoints } from './PickedPoints';
 
 export interface MapPictureProps {
   // The points of the level on screen after the filters, those without a spot included, so the caption counts them.
@@ -27,42 +30,49 @@ export interface MapPictureProps {
 // and a tapped spot with several points shows all of theirs.
 export function MapPicture({ points, framePoints, settings, schemeFile, schemeHeight, attribution }: MapPictureProps) {
   const strings = useStrings();
+  const { doneLocations } = useProgress();
   const [tilesFailed, setTilesFailed] = useState(false);
   const [pickedIds, setPickedIds] = useState<string[]>([]);
+  const overlayRef = useRef<HTMLElement>(null);
+  // The map draws its markers again for a new list, so the lists change only with what they hold.
+  const drawn = useMemo(() => selectDrawnLocations(points, settings), [points, settings]);
+  const mapPoints = useMemo(() => drawn.map((location) => toMapPoint(location, doneLocations)), [drawn, doneLocations]);
   if (tilesFailed) {
     return schemeFile ? (
       <MapScheme fileName={schemeFile} caption={strings.mapAttribution(attribution)} height={schemeHeight} />
     ) : null;
   }
-  const drawnPoints = selectDrawnPoints(points, settings);
-  const drawnIds = new Set(drawnPoints.map(({ id }) => id));
+  const drawnIds = new Set(drawn.map(({ id }) => id));
   // A point a filter hides is let go, so its card does not come back on its own with the filter off.
   if (pickedIds.some((id) => !drawnIds.has(id))) {
     setPickedIds(pickedIds.filter((id) => drawnIds.has(id)));
   }
-  const drawnLocations = points.filter(({ id }) => drawnIds.has(id));
-  const picked = drawnLocations.filter(({ id }) => pickedIds.includes(id));
-  const legend = selectLegend(drawnLocations, strings.layerName);
+  const picked = drawn.filter(({ id }) => pickedIds.includes(id));
+  const legend = selectLegend(drawn, strings.layerName);
+  const pickNear = (id: string) => {
+    // The pressed row goes with the old cards, so focus moves to the new ones once they are drawn.
+    flushSync(() => setPickedIds([id]));
+    overlayRef.current?.focus({ preventScroll: true });
+  };
   return (
     <TileMap
-      points={drawnPoints}
-      frame={selectDrawnPoints(framePoints, settings)}
-      pickedIds={picked.map(({ id }) => id)}
+      points={mapPoints}
+      frame={selectDrawnLocations(framePoints, settings)}
+      pickedIds={pickedIds}
       onPick={setPickedIds}
       onClearPick={() => setPickedIds([])}
       onFail={() => setTilesFailed(true)}
-      caption={strings.mapTilesCaption(attribution, drawnPoints.length, points.length)}
+      caption={strings.mapTilesCaption(attribution, drawn.length, points.length)}
       overlay={
-        picked.length > 0 && (
-          <LocationList label={strings.mapPickedTitle(picked.length)} locations={picked} settings={settings} />
-        )
+        picked.length > 0 && <PickedPoints picked={picked} drawn={drawn} settings={settings} onPickNear={pickNear} />
       }
+      overlayRef={overlayRef}
       overlayTitle={strings.mapPickedTitle(picked.length)}
       legend={
         legend.length > 0 && (
           <>
             <LegendList label={strings.mapLegendTitle} entries={legend} />
-            {drawnPoints.length > 1 && <HintText>{strings.mapGroupHint}</HintText>}
+            {drawn.length > 1 && <HintText>{strings.mapGroupHint}</HintText>}
           </>
         )
       }

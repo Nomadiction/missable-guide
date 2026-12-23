@@ -1,4 +1,5 @@
 import { render, waitFor } from '@testing-library/react';
+import { createRef } from 'react';
 import { describe, expect, it, vi } from 'vitest';
 
 import { TileMap } from './TileMap';
@@ -22,6 +23,7 @@ describe('tile map', () => {
         onFail={onFail}
         caption="Карта"
         overlay={null}
+        overlayRef={createRef()}
         overlayTitle=""
       />,
     );

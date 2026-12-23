@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest';
 
 import { createMemoryStorage } from '../../test/memoryStorage';
 import { StaleCopyError } from '../storage/StaleCopyError';
-import { MISSIONS_KEY, PROGRESS_KEY } from './constants/progressKey';
+import { FACTS_KEY, MISSIONS_KEY, PROGRESS_KEY } from './constants/progressKey';
 import type { ProgressContextValue } from './ProgressContext';
 import { ProgressProvider } from './ProgressProvider';
 import { useProgress } from './useProgress';
@@ -31,7 +31,7 @@ function renderProvider(failingKey?: string) {
 describe('ProgressProvider', () => {
   it('writes no mission mark while the stored missions could not be read, so they are not erased', async () => {
     const { storage, seen } = renderProvider(MISSIONS_KEY);
-    await waitFor(() => expect(seen.current?.status).toBe('failed'));
+    await waitFor(() => expect(seen.current?.statuses.missions).toBe('failed'));
     seen.current?.markMission('side-job', true);
     seen.current?.applyReplacements([{ kind: 'missions', old: 'opening', new: 'side-job' }]);
     // A macrotask lets every queued write run, however many awaits the queue takes.
@@ -41,16 +41,25 @@ describe('ProgressProvider', () => {
 
   it('writes no count while the stored counts could not be read, so they are not erased', async () => {
     const { storage, seen } = renderProvider(PROGRESS_KEY);
-    await waitFor(() => expect(seen.current?.status).toBe('failed'));
+    await waitFor(() => expect(seen.current?.statuses.counts).toBe('failed'));
     seen.current?.saveCount('cards', 4);
     // A macrotask lets every queued write run, however many awaits the queue takes.
     await new Promise((resolve) => setTimeout(resolve, 0));
     expect(storage.setItem).not.toHaveBeenCalled();
   });
 
+  it('marks missions while another record could not be read', async () => {
+    const { storage, seen } = renderProvider(FACTS_KEY);
+    await waitFor(() => expect(seen.current?.statuses).toMatchObject({ missions: 'ready', facts: 'failed' }));
+    seen.current?.markMission('side-job', true);
+    seen.current?.markFact('motel-shotgun', true);
+    await waitFor(() => expect(storage.setItem).toHaveBeenCalledWith(MISSIONS_KEY, '["opening","side-job"]'));
+    expect(storage.setItem).toHaveBeenCalledTimes(1);
+  });
+
   it('keeps the two records apart: a count is written without touching the missions', async () => {
     const { storage, seen } = renderProvider();
-    await waitFor(() => expect(seen.current?.status).toBe('ready'));
+    await waitFor(() => expect(seen.current?.statuses.counts).toBe('ready'));
     seen.current?.saveCount('cards', 4);
     await waitFor(() => expect(storage.setItem).toHaveBeenCalledWith(PROGRESS_KEY, '{"cards":4}'));
     expect(storage.setItem).toHaveBeenCalledTimes(1);
@@ -76,10 +85,10 @@ describe('ProgressProvider', () => {
         <Probe />
       </ProgressProvider>,
     );
-    await waitFor(() => expect(seen.current?.status).toBe('ready'));
+    await waitFor(() => expect(seen.current?.statuses.counts).toBe('ready'));
     seen.current?.saveCount('cards', 4);
     await waitFor(() => expect(seen.current?.counts).toEqual({ cards: 7 }));
-    expect(seen.current?.status).toBe('ready');
+    expect(seen.current?.statuses.counts).toBe('ready');
     expect(seen.current?.saveFailed).toBe(false);
   });
 });

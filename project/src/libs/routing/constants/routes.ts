@@ -37,6 +37,7 @@ export const SEARCH_PARAMS = {
   layer: 'layer',
   collection: 'collection',
   onlyTakeable: 'takeable',
+  onlyLeft: 'left',
   section: 'section',
 } as const;
 

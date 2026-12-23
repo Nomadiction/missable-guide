@@ -10,6 +10,18 @@ async function answerFirstLaunch(page: Page, chapter: string) {
   await expect(page.getByRole('heading', { level: 1, name: 'Темы', exact: true })).toBeVisible();
 }
 
+// Which topic holds a disputed fact changes with the data, so the bundle is asked.
+async function findDisputedTopic(page: Page): Promise<string> {
+  const manifest = await (await page.request.get('./bundle/manifest.json')).json();
+  const data = await (await page.request.get(`./bundle/${manifest.files.ru}`)).json();
+  const facts: { topic: string; spoiler: number; variants: unknown[] }[] = data.facts;
+  const disputed = facts.find((fact) => fact.spoiler === 1 && fact.variants.length > 0);
+  if (!disputed) {
+    throw new Error('The bundle has no open fact with another version.');
+  }
+  return disputed.topic;
+}
+
 test('later chapters stay closed and a topic keeps its filter on reload', async ({ page }) => {
   await answerFirstLaunch(page, 'Глава 1');
   await page.getByRole('link', { name: /Сюжет и главы/ }).click();
@@ -32,17 +44,13 @@ test('later chapters stay closed and a topic keeps its filter on reload', async 
 
 test('a disputed fact shows the other version and its sources on demand', async ({ page }) => {
   await answerFirstLaunch(page, 'Сюжет пройден');
-  await page
-    .getByRole('link', { name: /Деньги/ })
-    .first()
-    .click();
-  await page.getByRole('link').filter({ hasText: /факт/ }).first().click();
+  await page.goto(`./#/topic/${await findDisputedTopic(page)}`);
   const disputed = page
     .getByRole('article')
     .filter({ has: page.getByText('Спорный', { exact: true }) })
     .first();
   const otherVersion = disputed.getByText(/^Источники расходятся\. Друг(ой вариант|ие варианты):$/).locator('xpath=..');
-  // The intro line is the first paragraph of the note; the other version is the next one.
+  // The intro line is the first paragraph of the note, the other version is the next one.
   await expect(otherVersion.locator('p').nth(1)).toBeVisible();
 
   await disputed.getByRole('button', { name: /источник/ }).click();

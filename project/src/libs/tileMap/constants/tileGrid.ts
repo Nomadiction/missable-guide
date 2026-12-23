@@ -1,6 +1,6 @@
 // The gtadb tile grid the map is drawn on (scripts/fetch_map_tiles.py fetches it, tools/copyBundle.mjs serves it).
 
-// Where a tile is served; gtadb names its files by level, row, column.
+// Where a tile is served. gtadb names its files by level, row, column.
 export const TILE_URL_TEMPLATE = 'tiles/day/{z}/{z},{y},{x}.jpg';
 // Game metres per screen pixel at level 0, where gtadb's 32 768 m grid fits in 1024 px.
 export const METRES_PER_PIXEL_AT_LEVEL_ZERO = 32;
@@ -22,7 +22,7 @@ export const MIN_ZOOM = -1;
 // Zoom steps a fitted view rounds to, fine enough for the state to fill a phone screen.
 export const ZOOM_SNAP = 0.25;
 // Closest zoom a fitted view opens at, so a single point shows a few kilometres around it and the player sees
-// where it is; level 2 is 8 game metres per pixel.
+// where it is. Level 2 is 8 game metres per pixel.
 export const POINT_ZOOM = 2;
 // Land of the state in game metres, west, south, east, north: the view a screen without points opens at.
 export const STATE_BOUNDS_M = { west: -10300, south: -9200, east: 4100, north: 10600 };

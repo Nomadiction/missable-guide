@@ -18,17 +18,20 @@ async function readLooks(elements: Locator): Promise<string[]> {
   );
 }
 
-async function findSouthernmostGroup(page: Page, count: number): Promise<Locator> {
-  const groups = await page
-    .locator('.tile-map-group')
-    .filter({ hasText: new RegExp(`^${count}$`) })
-    .all();
-  const placed = await Promise.all(groups.map(async (group) => ({ group, top: (await group.boundingBox())?.y ?? 0 })));
-  const [southernmost] = placed.sort((first, second) => second.top - first.top);
-  if (!southernmost) {
-    throw new Error(`No marker of ${count} points is on the map.`);
+// Groups of points from the top of the map down, all of them or those of `count` points.
+async function findGroups(page: Page, count?: number): Promise<Locator[]> {
+  const groups = page.locator('.tile-map-group');
+  const chosen = await (count ? groups.filter({ hasText: new RegExp(`^${count}$`) }) : groups).all();
+  const placed = await Promise.all(chosen.map(async (group) => ({ group, top: (await group.boundingBox())?.y ?? 0 })));
+  return placed.sort((first, second) => first.top - second.top).map(({ group }) => group);
+}
+
+function pickGroup(groups: Locator[], position: number): Locator {
+  const group = groups.at(position);
+  if (!group) {
+    throw new Error('No such marker of several points is on the map.');
   }
-  return southernmost.group;
+  return group;
 }
 
 test('the map draws the tiles with our points, opens a point and a place, and filters by layer', async ({ page }) => {
@@ -54,6 +57,38 @@ test('the map draws the tiles with our points, opens a point and a place, and fi
   await page.getByRole('radio', { name: 'Машины', exact: true }).click();
   await expect(page).toHaveURL(/layer=vehicle/);
   await page.screenshot({ path: 'e2e/screenshots/11-map-place.png', fullPage: true });
+});
+
+test('the map finds a place by a misspelled name, keeps a tick after a reload and hides ticked points', async ({
+  page,
+}) => {
+  await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+    key: SETTINGS_KEY,
+    value: buildStoredSettings('ru', 'done', 'all'),
+  });
+  await page.goto('./#/map');
+  await waitForStillMap(page);
+  await page.getByLabel('Найти на карте').fill('мидитация');
+  const points = page.getByRole('region', { name: 'Точки', exact: true }).getByRole('article');
+  await expect(points.first()).toContainText('Медитация');
+  await expect(page.getByRole('list', { name: 'Места' })).toHaveCount(0);
+  // The full name leaves one point, so its marker stands alone on the map of the whole state.
+  await page.getByLabel('Найти на карте').fill('Медитация Waterfall');
+  await expect(points).toHaveCount(1);
+  const tick = points.first().getByRole('button', { name: /^Готово: / });
+  await tick.click();
+  await expect(tick).toHaveAttribute('aria-pressed', 'true');
+  await page.reload();
+  await waitForStillMap(page);
+  await expect(page.locator('.tile-map-dot[data-done]')).toHaveCount(1);
+  await expect(tick).toHaveAttribute('aria-pressed', 'true');
+  await page.getByLabel('Найти на карте').fill('мидитация');
+  await expect(points).not.toHaveCount(1);
+  const found = await points.count();
+  // The box follows the address, which changes a frame after the click, so check() would read it too early.
+  await page.getByLabel('Скрыть отмеченные точки').click();
+  await expect(points).toHaveCount(found - 1);
+  await page.screenshot({ path: 'e2e/screenshots/11b-map-search.png', fullPage: true });
 });
 
 test.describe('numbered markers', () => {
@@ -86,26 +121,29 @@ test.describe('numbered markers', () => {
     await waitForStillMap(page);
     const markers = page.locator('.tile-map-marker');
     const farCount = await markers.count();
-    // Markers follow the order of the points, so the first one still stands for a point of the tapped group after it.
-    await expect(markers.first()).toHaveText(/^\d+$/);
-    await markers.first().click();
+    // The cards of the first pick lie over the bottom of the map, so the topmost group is the one free to tap.
+    await pickGroup(await findGroups(page), 0).click();
     await expect.poll(() => markers.count()).toBeGreaterThan(farCount);
-    await expect(markers.first()).toBeInViewport();
+    await waitForStillMap(page);
+    const map = await page.locator('.tile-map').boundingBox();
+    const placed = await Promise.all((await markers.all()).map((marker) => marker.boundingBox()));
+    const inside = placed.filter((box) => map && box && box.y >= map.y && box.y + box.height <= map.y + map.height);
+    expect(inside.length).toBeGreaterThan(1);
     await expect(page.getByRole('region', { name: 'Выбранная точка' })).toHaveCount(0);
   });
 
   // Points that stand on one spot, so no zoom parts them: two aircraft in the far south of the state, where the state
-  // map has the least room to lift them, and three records of Jason's house, whose cards are taller than the map.
+  // map has the least room to lift them, and three records of Jason's house, whose cards are taller than the map. The
+  // layer and the query leave out the points nearby, which would join their marker.
   for (const { path, count, title } of [
-    { path: 'map', count: 2, title: 'В этом месте 2 точки' },
-    { path: 'map/southwind', count: 2, title: 'В этом месте 2 точки' },
-    { path: 'map/leonida-keys', count: 3, title: 'В этом месте 3 точки' },
+    { path: 'map?layer=vehicle', count: 2, title: 'В этом месте 2 точки' },
+    { path: 'map/southwind?layer=vehicle', count: 2, title: 'В этом месте 2 точки' },
+    { path: `map?q=${encodeURIComponent('дом джейсона')}`, count: 3, title: 'В этом месте 3 точки' },
   ]) {
     test(`${count} points of one spot show their cards under their marker on #/${path}`, async ({ page }) => {
       await page.goto(`./#/${path}`);
       await waitForStillMap(page);
-      const group = await findSouthernmostGroup(page, count);
-      await group.click();
+      await pickGroup(await findGroups(page, count), -1).click();
       await expect(page.getByRole('list', { name: title }).getByRole('article')).toHaveCount(count);
       const panel = page.getByRole('region', { name: title });
       await expect
@@ -116,11 +154,42 @@ test.describe('numbered markers', () => {
           return map && marker && cards && marker.y >= map.y && marker.y + marker.height <= cards.y;
         })
         .toBe(true);
-      await page.screenshot({ path: `e2e/screenshots/16-${path.replace('/', '-')}-group.png` });
+      await page.screenshot({ path: `e2e/screenshots/16-group-${count}-${path.split('?')[0]?.replace('/', '-')}.png` });
       const { violations } = await new AxeBuilder({ page }).include('.tile-map').analyze();
       expect(violations).toEqual([]);
     });
   }
+});
+
+test('a tick that hides a point leaves the map where the player moved it', async ({ page }) => {
+  // Without motion a moved map shows its new view at once, so the check cannot pass while the map is still on its way.
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+    key: SETTINGS_KEY,
+    value: buildStoredSettings('ru', 'done', 'all'),
+  });
+  await page.goto('./#/map?left=1');
+  await waitForStillMap(page);
+  await page.locator('.tile-map-dot').first().click();
+  for (let step = 0; step < 2; step += 1) {
+    await page.locator('.leaflet-control-zoom-in').click();
+    await waitForStillMap(page);
+  }
+  // Leaflet moves the pane when the map is dragged and every marker when it is zoomed.
+  const readPlaces = (elements: Locator) =>
+    elements.evaluateAll((found) => found.map((element) => (element as HTMLElement).style.transform));
+  const pane = page.locator('.leaflet-map-pane');
+  const markers = page.locator('.tile-map-marker');
+  const panePlace = await readPlaces(pane);
+  const markerPlaces = await readPlaces(markers);
+  await page
+    .getByRole('region', { name: 'Выбранная точка' })
+    .getByRole('button', { name: /^Готово: / })
+    .click();
+  await expect(page.getByRole('region', { name: 'Выбранная точка' })).toHaveCount(0);
+  await expect(markers).toHaveCount(markerPlaces.length - 1);
+  expect(await readPlaces(pane)).toEqual(panePlace);
+  expect(markerPlaces).toEqual(expect.arrayContaining(await readPlaces(markers)));
 });
 
 test.describe('without the tiles', () => {
@@ -162,6 +231,21 @@ test('progress keeps a mark after the app is opened again', async ({ page }) => 
   await page.screenshot({ path: 'e2e/screenshots/12-progress.png' });
   await page.reload();
   await expect(page.getByRole('region', { name: 'Медитации' }).getByRole('spinbutton')).toHaveValue('1');
+});
+
+test('a tick in the list of what a chapter takes away is there after the app is opened again', async ({ page }) => {
+  await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+    key: SETTINGS_KEY,
+    value: buildStoredSettings('ru', 1, 'my-chapter'),
+  });
+  await page.goto('./#/');
+  const gone = page.getByRole('region', { name: 'Пропадёт с концом главы' });
+  const tick = gone.getByRole('button', { name: /^Готово/ }).first();
+  await tick.click();
+  await expect(gone.getByRole('list', { name: 'Сделано из списка' })).toContainText(/1 из \d+/);
+  await page.reload();
+  await expect(tick).toHaveAttribute('aria-pressed', 'true');
+  await page.screenshot({ path: 'e2e/screenshots/17-chapter-ticks.png' });
 });
 
 test('progress fits a 320 px screen with the longest counter name', async ({ page }) => {

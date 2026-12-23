@@ -8,7 +8,8 @@
   Icon plates carry a white icon at 3.6:1 or more (orange 3.61, teal 3.80, green 3.96, blue 3.98, gray 4.08,
   violet 4.56, red 4.66), above the 3:1 floor for graphics, and are the same in both themes as in Telegram.
   Inside Telegram the theme wins even where its hint colour is below 4.5:1 (some built-in themes are), since the
-  hint then matches the rest of the client the player chose. Main text and links never use the hint colour.
+  hint then matches the rest of the client the player chose. Main text and the links inside a screen never use the
+  hint colour, only the tabs that are not open do.
 */
 :root {
   --color-page: var(--tg-theme-secondary-bg-color, #f2f2f6);
@@ -76,12 +77,12 @@
   /* A chip in a sideways row: above the 1.5rem floor, lower than a control so the row stays one line of the screen. */
   --target-chip: 2rem;
 
-  /* Icons: drawn at the text size of a row, and the plate around a section icon. */
   /* A legend dot is the height of its line of small text, the least its icon stays readable at. */
   --legend-dot-size: 1.25rem;
   --legend-dot-glyph: 0.875rem;
   /* The icon inside a marker on the map. */
   --marker-glyph: 0.9375rem;
+  /* Icons: drawn at the text size of a row, and the plate around a section icon. */
   --icon-size: 1.375rem;
   --icon-tile-size: 1.875rem;
   --icon-tile-glyph: 1.125rem;
@@ -103,7 +104,7 @@
   --radius-tile: 0.5rem;
   --radius-chip: 999px;
 
-  /* Motion: a press answers at once, a new screen settles a little slower; both only move or fade. */
+  /* Motion: a press answers at once, a new screen settles a little slower. Both only move or fade. */
   --motion-press: 120ms;
   --motion-screen: 180ms;
   --motion-ease: cubic-bezier(0.2, 0, 0, 1);

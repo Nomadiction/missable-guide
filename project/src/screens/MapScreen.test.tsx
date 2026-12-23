@@ -1,16 +1,20 @@
 import { act, cleanup, fireEvent, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
+import { LOCATIONS_KEY } from '../libs/progress/constants/progressKey';
+import { FLAG_ON, SEARCH_PARAMS } from '../libs/routing/constants/routes';
+import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
 import { FakeResizeObserver } from '../test/FakeResizeObserver';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
 import { MAP_STATE_FILE, MAP_STATE_FILE_EN } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
+import { createMemoryStorage } from '../test/memoryStorage';
 import { renderAppAt } from '../test/renderAppAt';
 import { stubTiles } from '../test/StubLeafletTileMap';
 
 // The test bundle has its own places, so one of them gets a frame here instead of the real files.
 vi.mock('../modules/map/constants/placeArt', () => ({ PLACE_ART: { harbor: '/harbor.webp' } }));
-// jsdom has no layout for Leaflet, so a stub stands in; its tiles fail unless a test lets them load.
+// jsdom has no layout for Leaflet, so a stub stands in. Its tiles fail unless a test lets them load.
 vi.mock('../libs/tileMap/LeafletTileMap', () => import('../test/StubLeafletTileMap'));
 
 // The caption shows while the drawing loads too, so a test of the drawing waits for its picture.
@@ -98,6 +102,144 @@ describe('map', () => {
     stubTiles.load = true;
     renderAppAt('/map/east', CHAPTER_TWO);
     expect(await screen.findByText(/GTA VI Map Tiles/)).toHaveTextContent('Точек на карте: 1 из 4');
+  });
+
+  it('finds a place of any level and a point, and shows only them', async () => {
+    stubTiles.load = true;
+    const { router, user } = renderAppAt('/map', CHAPTER_TWO);
+    await user.type(await screen.findByLabelText('Найти на карте'), 'пирса');
+    expect(await screen.findByRole('list', { name: 'Точки' })).toHaveTextContent('Карта у пирса');
+    expect(screen.queryByRole('list', { name: 'Места' })).not.toBeInTheDocument();
+    await user.clear(screen.getByLabelText('Найти на карте'));
+    await user.type(screen.getByLabelText('Найти на карте'), 'harbor');
+    const place = within(await screen.findByRole('list', { name: 'Места' })).getByRole('link', { name: /Harbor/ });
+    await user.click(place);
+    // The place opens without the typed name, and has no field: it searches the whole state.
+    expect(router.state.location.search).toBe('');
+    expect(screen.queryByLabelText('Найти на карте')).not.toBeInTheDocument();
+  });
+
+  it('says so when nothing on the map has the typed name', async () => {
+    renderAppAt('/map?q=ыыыыы', CHAPTER_TWO);
+    expect(await screen.findByText('По запросу "ыыыыы" ничего нет.')).toHaveAttribute('role', 'status');
+  });
+
+  it('says that a guessed name is not exact, and that a filter may hide what is asked', async () => {
+    const { user } = renderAppAt('/map?q=мирса', CHAPTER_TWO);
+    expect(await screen.findByText('Точного совпадения нет. Похожее: 1 результат.')).toBeInTheDocument();
+    await user.click(screen.getByRole('radio', { name: 'Машины' }));
+    expect(await screen.findByText('По запросу "мирса" с выбранными фильтрами ничего нет.')).toBeInTheDocument();
+  });
+
+  it('ticks a point, keeps the tick and hides ticked points on request', async () => {
+    const storage = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) });
+    const { user } = renderAppAt('/map/old-town', CHAPTER_TWO, storage);
+    expect(await screen.findByText('Карта у пирса')).toBeInTheDocument();
+    expect(screen.queryByLabelText('Скрыть отмеченные точки')).not.toBeInTheDocument();
+    await user.click(await screen.findByRole('button', { name: 'Готово: Карта у пирса' }));
+    await waitFor(() => expect(storage.values.get(LOCATIONS_KEY)).toBe('["pier-card"]'));
+    await user.click(screen.getByLabelText('Скрыть отмеченные точки'));
+    expect(screen.queryByText('Карта у пирса')).not.toBeInTheDocument();
+    await user.click(screen.getByLabelText('Скрыть отмеченные точки'));
+    expect(screen.getByText('Карта у пирса')).toBeInTheDocument();
+  });
+
+  it('moves focus to the lists when a ticked point leaves the screen with its button', async () => {
+    const { user } = renderAppAt(`/map/old-town?${SEARCH_PARAMS.onlyLeft}=${FLAG_ON}`);
+    await user.click(await screen.findByRole('button', { name: 'Готово: Карта у пирса' }));
+    expect(screen.queryByText('Карта у пирса')).not.toBeInTheDocument();
+    expect(screen.getByText('Площадка').closest('[tabindex="-1"]')).toHaveFocus();
+  });
+
+  it('takes no focus when a filter tapped without focus, as on an iPhone, shortens the list', async () => {
+    const { user } = renderAppAt(`/map?${SEARCH_PARAMS.onlyLeft}=${FLAG_ON}`);
+    const collectibles = await screen.findByRole('radio', { name: 'Коллекции' });
+    await screen.findByLabelText('Скрыть отмеченные точки');
+    collectibles.addEventListener('click', () => collectibles.blur());
+    await user.click(collectibles);
+    expect(collectibles).toBeChecked();
+    expect(document.body).toHaveFocus();
+  });
+
+  it('takes no focus when the marks read at the start hide a point', async () => {
+    const storage = createMemoryStorage({
+      [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO),
+      [LOCATIONS_KEY]: JSON.stringify(['pier-card']),
+    });
+    let answer = () => {};
+    const slowRead = new Promise<void>((resolve) => {
+      answer = resolve;
+    });
+    const slowStorage = {
+      ...storage,
+      getItem: (key: string) =>
+        key === LOCATIONS_KEY ? slowRead.then(() => storage.getItem(key)) : storage.getItem(key),
+    };
+    renderAppAt(`/map/old-town?${SEARCH_PARAMS.onlyLeft}=${FLAG_ON}`, CHAPTER_TWO, slowStorage);
+    expect(await screen.findByText('Карта у пирса')).toBeInTheDocument();
+    // A tap on plain text lets go of the title that took focus at the start.
+    screen.getByRole('heading', { level: 1 }).blur();
+    answer();
+    await waitFor(() => expect(screen.queryByText('Карта у пирса')).not.toBeInTheDocument());
+    expect(screen.getByText('Площадка').closest('[tabindex="-1"]')).not.toHaveFocus();
+  });
+
+  it('moves focus to the lists when the box that hides ticked points goes with its last use', async () => {
+    const { user } = renderAppAt(`/map/old-town?${SEARCH_PARAMS.onlyLeft}=${FLAG_ON}`);
+    await user.click(await screen.findByLabelText('Скрыть отмеченные точки'));
+    expect(screen.queryByLabelText('Скрыть отмеченные точки')).not.toBeInTheDocument();
+    expect(screen.getByText('Карта у пирса').closest('[tabindex="-1"]')).toHaveFocus();
+  });
+
+  it('says a tick of a point was not saved and saves it on retry', async () => {
+    const stored = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) });
+    let writeFails = true;
+    const storage = {
+      ...stored,
+      setItem: (key: string, value: string) =>
+        key === LOCATIONS_KEY && writeFails ? Promise.reject(new Error('offline')) : stored.setItem(key, value),
+    };
+    const { user } = renderAppAt('/map/old-town', CHAPTER_TWO, storage);
+    await user.click(await screen.findByRole('button', { name: 'Готово: Карта у пирса' }));
+    expect(await screen.findByText('Отметка не сохранилась, попробуйте ещё раз.')).toBeInTheDocument();
+    writeFails = false;
+    await user.click(screen.getByRole('button', { name: 'Повторить' }));
+    await waitFor(() => expect(stored.values.get(LOCATIONS_KEY)).toBe('["pier-card"]'));
+  });
+
+  it('offers to read the ticks again when they could not be read', async () => {
+    const stored = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) });
+    const storage = {
+      ...stored,
+      getItem: (key: string) => (key === LOCATIONS_KEY ? Promise.reject(new Error('offline')) : stored.getItem(key)),
+    };
+    renderAppAt('/map/old-town', CHAPTER_TWO, storage);
+    expect(await screen.findByText(/Не удалось прочитать ваши отметки/)).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Готово/ })).not.toBeInTheDocument();
+  });
+
+  it('moves the tick of a renamed point to its new id', async () => {
+    server.manifest = { ...server.manifest, replacements: [{ kind: 'locations', old: 'old-card', new: 'pier-card' }] };
+    const storage = createMemoryStorage({
+      [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO),
+      [LOCATIONS_KEY]: JSON.stringify(['old-card']),
+    });
+    renderAppAt('/map/old-town', CHAPTER_TWO, storage);
+    await waitFor(() => expect(storage.values.get(LOCATIONS_KEY)).toBe('["pier-card"]'));
+    expect(screen.getByRole('button', { name: 'Готово: Карта у пирса' })).toHaveAttribute('aria-pressed', 'true');
+  });
+
+  it('offers the points near a picked one and moves on to the pressed one', async () => {
+    stubTiles.load = true;
+    const { user } = renderAppAt('/map', { ...CHAPTER_TWO, chapter: 3 });
+    fireEvent.click(await screen.findByRole('button', { name: /^pier-card/, hidden: true }));
+    await user.click(screen.getByRole('button', { name: 'Ближайшие точки' }));
+    await user.click(screen.getByRole('button', { name: 'Машина третьей главы 1,6 км' }));
+    expect(
+      within(screen.getByRole('list', { name: 'Выбранная точка' })).getByText('Машина третьей главы'),
+    ).toBeVisible();
+    // The pressed row left with the old card, so focus sits on the panel of the new one.
+    expect(screen.getByRole('region', { name: 'Выбранная точка' })).toHaveFocus();
   });
 
   it('keeps the tile map on a layer without spots and frames the place by its other points', async () => {
@@ -193,7 +335,10 @@ describe('map', () => {
     expect(await screen.findByRole('heading', { level: 1, name: 'Harbor' })).toBeInTheDocument();
     expect(readRows('Места')).toEqual(['Old Town 2 точки']);
     const points = screen.getAllByRole('article').map((card) => card.textContent);
-    expect(points).toEqual(['Машина у докаОриентир: Машина у дока.Машины', 'Точка откроется с главы 3.']);
+    expect(points).toEqual([
+      'Машина у докаОриентир: Машина у дока.МашиныГотово: Машина у дока',
+      'Точка откроется с главы 3.',
+    ]);
     expect(screen.queryByText('Машина третьей главы')).not.toBeInTheDocument();
   });
 
