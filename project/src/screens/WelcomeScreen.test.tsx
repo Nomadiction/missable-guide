@@ -24,11 +24,14 @@ describe('first launch', () => {
     // Search and settings would only lead back here before the first answers.
     expect(screen.queryByRole('navigation')).not.toBeInTheDocument();
     expect(screen.getByText('Step 1 of 3')).toBeInTheDocument();
-    expect(screen.queryByRole('group', { name: 'Where are you in the story?' })).not.toBeInTheDocument();
+    // The next question is drawn beside this one, out of reach until its turn.
+    const nextQuestion = await screen.findByRole('group', { name: 'Where are you in the story?' });
+    expect(nextQuestion.closest('[inert]')).not.toBeNull();
     expect(screen.queryByRole('button', { name: 'Back' })).not.toBeInTheDocument();
 
     await user.click(screen.getByRole('button', { name: 'Next' }));
     expect(screen.getByRole('heading', { level: 1, name: 'Where are you in the story?' })).toHaveFocus();
+    expect(nextQuestion.closest('[inert]')).toBeNull();
     await user.click(await screen.findByLabelText('Chapter 3'));
     await user.click(screen.getByRole('button', { name: 'Next' }));
     expect(screen.getByText('Step 3 of 3')).toBeInTheDocument();
