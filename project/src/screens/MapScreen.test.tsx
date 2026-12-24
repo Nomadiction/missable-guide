@@ -21,9 +21,9 @@ vi.mock('../modules/map/constants/placeArt', () => ({ PLACE_ART: { harbor: '/har
 vi.mock('../libs/tileMap/LeafletTileMap', () => import('../test/StubLeafletTileMap'));
 
 // The caption shows while the drawing loads too, so a test of the drawing waits for its picture.
-async function findDrawnSchemeCaption(): Promise<HTMLElement> {
+async function findDrawnSchemeCaption(words = /Схема своя и условная/): Promise<HTMLElement> {
   return waitFor(() => {
-    const caption = screen.getByText(/Схема своя и условная/);
+    const caption = screen.getByText(words);
     if (!caption.closest('figure')?.querySelector('svg')) {
       throw new Error('The scheme is still loading.');
     }
@@ -572,14 +572,14 @@ describe('map', () => {
 
   it('shows the scheme instead of the map when the tiles do not load', async () => {
     renderAppAt('/map', CHAPTER_TWO);
-    expect(await screen.findByText(/Схема своя и условная/)).toBeInTheDocument();
+    expect(await findDrawnSchemeCaption()).toBeInTheDocument();
     expect(document.querySelector('.tile-map')).not.toBeInTheDocument();
   });
 
   it('shows the state as counties with the points in each, under our own scheme and its caption', async () => {
     renderAppAt('/map');
     expect(await screen.findByRole('heading', { level: 1, name: 'Карта' })).toBeInTheDocument();
-    expect(await screen.findByText(/Схема своя и условная/)).toBeInTheDocument();
+    expect(await findDrawnSchemeCaption()).toBeInTheDocument();
     expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 1 точка']);
   });
 
@@ -594,9 +594,8 @@ describe('map', () => {
 
   it('draws the scheme in the language of the guide', async () => {
     renderAppAt('/map', { ...CHAPTER_TWO, language: 'en' });
-    expect(await screen.findByText(/Our own rough map/)).toBeInTheDocument();
-    // The skeleton already carries the caption, so the drawing may be asked for a moment later.
-    await waitFor(() => expect(server.requests).toContain(MAP_STATE_FILE_EN));
+    expect(await findDrawnSchemeCaption(/Our own rough map/)).toBeInTheDocument();
+    expect(server.requests).toContain(MAP_STATE_FILE_EN);
     expect(server.requests).not.toContain(MAP_STATE_FILE);
   });
 
