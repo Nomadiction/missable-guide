@@ -4,8 +4,8 @@
 - id: steal-a-tank
   topic: trophies
   title:
-    ru: "Угоните танк для трофея Challenging Tank"
-    en: "Steal a tank for the Challenging Tank trophy"
+    ru: "Угоните танк для скрытого трофея"
+    en: "Steal a tank for a hidden trophy"
   steps:
     - n: 1
       ru: "Сохраните игру вручную: на базе вас сразу начнут искать минимум с 4 звёзд."
@@ -47,8 +47,8 @@
 - id: see-the-ufo
   topic: trophies
   title:
-    ru: "Увидьте НЛО для трофея The Truth Is Out There"
-    en: "See the UFO for The Truth Is Out There trophy"
+    ru: "Увидьте НЛО для скрытого трофея"
+    en: "See the UFO for a hidden trophy"
   steps:
     - n: 1
       ru: "Около 2 часов ночи приезжайте на дорогу у мотеля Starlet, без напарника."
@@ -114,6 +114,7 @@
     ru: "Richardson Jewelry & Diamonds в Downtown, вход с переулка."
     en: "Richardson Jewelry & Diamonds in Downtown, entrance from the alley."
     claims: [trophy-sneakthief-store]
+    location: landmark-richardson
   when:
     ru: "С главы 3, когда у вас есть Snap Gun."
     en: "From Chapter 3, once you have the Snap Gun."
@@ -168,3 +169,407 @@
       - gang-ops-progress-gangs
   spoiler: 2
   chapter_min: 2
+
+- id: steal-kingpin-valuables
+  topic: trophies
+  title:
+    ru: "Обчистите Kingpin Bowling для скрытого трофея"
+    en: "Clean out Kingpin Bowling for a hidden trophy"
+  steps:
+    - n: 1
+      ru: "Приезжайте в Kingpin Bowling в Port Gellhorn. Это точка банды Kolt & Associates, поэтому возьмите оружие."
+      en: "Go to Kingpin Bowling in Port Gellhorn. It's a Kolt & Associates site, so bring a gun."
+      claims: [trophy-lets-go-bowling]
+    - n: 2
+      ru: "Заберите часы Crowex Octane \"Orca\" на угловом столике в юго-восточной комнате."
+      en: "Take the Crowex Octane \"Orca\" watch from the small corner table in the southeast room."
+      claims: [gang-op-kingpin-orca-watch]
+    - n: 3
+      ru: "Откройте сейф в маленьком кабинете на северо-востоке кодом 0300."
+      en: "Open the safe in the small northeast office with 0300."
+      claims: [safe-kingpin-bowling]
+    - n: 4
+      ru: "Найдите третью ключевую ценность: её точное место источники не называют. Потом уйдите от полиции."
+      en: "Find the third Key Valuable: sources don't name its exact spot. Then lose the police."
+      claims: [trophy-lets-go-bowling]
+  where:
+    ru: "Kingpin Bowling в Port Gellhorn."
+    en: "Kingpin Bowling in Port Gellhorn."
+    claims: [trophy-lets-go-bowling]
+    location: activity-kingpin-bowling
+  when:
+    ru: "С главы 2."
+    en: "From Chapter 2."
+    claims: [trophy-lets-go-bowling]
+  if_missed:
+    ru: "Не успели до Checking Out, приезжайте примерно в главе 3: боулинг снова можно ограбить."
+    en: "If you didn't make it before Checking Out, come back around Chapter 3: you can rob the bowling alley again."
+    claims: [bowling-robbery-returns]
+  mark:
+    fact: trophy-lets-go-bowling
+  covers:
+    facts:
+      - gang-op-kingpin-orca-watch
+      - safe-kingpin-bowling
+      - bowling-robbery-returns
+  spoiler: 2
+  chapter_min: 2
+
+- id: rob-payday-as-lucia
+  topic: trophies
+  title:
+    ru: "Ограбьте Payday Loans за Люсию для Bad Luck, I Guess"
+    en: "Rob Payday Loans as Lucia for Bad Luck, I Guess"
+  steps:
+    - n: 1
+      ru: "Пройдите Credit Check."
+      en: "Finish Credit Check."
+      claims: [bad-luck-trophy]
+    - n: 2
+      ru: "Приезжайте к Payday Loans в Little Cuba за Люсию и без Джейсона."
+      en: "Go to Payday Loans in Little Cuba as Lucia, without Jason."
+      claims: [bad-luck-trophy]
+    - n: 3
+      ru: "Зайдите сзади, через гараж, и будьте готовы к охране."
+      en: "Go in from the back, through the garage, and be ready for guards."
+      claims: [bad-luck-back-garage]
+    - n: 4
+      ru: "Заберите деньги у стойки и в сейфе."
+      en: "Take the money from the counter and the safe."
+      claims: [payday-loans-seven]
+    - n: 5
+      ru: "Уйдите от полиции пешком: в машину не садитесь."
+      en: "Lose the police on foot: don't get into a car."
+      claims: [bad-luck-trophy]
+  where:
+    ru: "Payday Loans в Little Cuba."
+    en: "Payday Loans in Little Cuba."
+    claims: [bad-luck-trophy]
+    location: landmark-payday-little-cuba
+  when:
+    ru: "С главы 3, после Credit Check."
+    en: "From Chapter 3, after Credit Check."
+    claims: [bad-luck-trophy]
+  mark:
+    fact: bad-luck-trophy
+  covers:
+    facts:
+      - bad-luck-back-garage
+  spoiler: 2
+  chapter_min: 3
+
+- id: drive-banshee-through-window
+  topic: trophies
+  title:
+    ru: "Вылетите на Banshee через витрину для скрытого трофея"
+    en: "Drive the Banshee through the window for a hidden trophy"
+  steps:
+    - n: 1
+      ru: "Получите Key Cloner в миссии Clonin' Keys, Makin' Gs в главе 3."
+      en: "Get the Key Cloner in the Chapter 3 mission Clonin' Keys, Makin' Gs."
+      claims: [trophy-capital-offense, ch3-randys-wish-list]
+    - n: 2
+      ru: "Зайдите в Sunrise Premium Autos на El Joven Boulevard в Southside и откройте синюю Bravado Banshee."
+      en: "Go into Sunrise Premium Autos on El Joven Boulevard in Southside and unlock the blue Bravado Banshee."
+      claims: [trophy-capital-offense]
+    - n: 3
+      ru: "Садитесь и выезжайте прямо через витрину."
+      en: "Get in and drive straight out through the window."
+      claims: [trophy-capital-offense]
+  where:
+    ru: "Sunrise Premium Autos в Southside."
+    en: "Sunrise Premium Autos in Southside."
+    claims: [trophy-capital-offense]
+    location: landmark-sunrise-autos
+  when:
+    ru: "С главы 3, когда у вас есть Key Cloner."
+    en: "From Chapter 3, once you have the Key Cloner."
+    claims: [trophy-capital-offense]
+  tip:
+    ru: "Banshee с улицы не подойдёт, нужна та, что стоит в салоне."
+    en: "A Banshee off the street doesn't count, you need the one in the showroom."
+    claims: [trophy-capital-offense]
+  mark:
+    fact: trophy-capital-offense
+  spoiler: 2
+  chapter_min: 3
+
+- id: drink-rooftop-cocktail
+  topic: trophies
+  title:
+    ru: "Выпейте коктейль на крыше для скрытого трофея"
+    en: "Drink a rooftop cocktail for a hidden trophy"
+  steps:
+    - n: 1
+      ru: "Поднимитесь в бар на крыше отеля Ocean View в Ocean Beach."
+      en: "Go up to the rooftop bar of the Ocean View hotel in Ocean Beach."
+      claims: [trophy-in-the-beginning]
+    - n: 2
+      ru: "Купите коктейль и выпейте его там же."
+      en: "Buy a cocktail and drink it there."
+      claims: [trophy-in-the-beginning]
+  where:
+    ru: "Отель Ocean View в Ocean Beach."
+    en: "The Ocean View hotel in Ocean Beach."
+    claims: [trophy-in-the-beginning]
+    location: landmark-ocean-view
+  mark:
+    fact: trophy-in-the-beginning
+  spoiler: 2
+  chapter_min: 1
+
+- id: steal-an-airliner
+  topic: trophies
+  title:
+    ru: "Угоните пассажирский самолёт для скрытого трофея"
+    en: "Steal an airliner for a hidden trophy"
+  steps:
+    - n: 1
+      ru: "Приезжайте в аэропорт VCIA и найдите самолёт у выхода на посадку, а не на полосе."
+      en: "Go to VCIA airport and find a plane at a departure gate, not on the runway."
+      claims: [trophy-catch-me-if-you-can, trophy-catch-me-gate]
+    - n: 2
+      ru: "Поднимитесь на борт и взлетайте."
+      en: "Get on board and take off."
+      claims: [trophy-catch-me-if-you-can]
+    - n: 3
+      ru: "Улетайте подальше от VCIA, пока не дадут трофей."
+      en: "Fly away from VCIA until you get the trophy."
+      claims: [trophy-catch-me-gate]
+  where:
+    ru: "Аэропорт VCIA."
+    en: "VCIA airport."
+    claims: [trophy-catch-me-if-you-can]
+  mark:
+    fact: trophy-catch-me-if-you-can
+  covers:
+    facts:
+      - trophy-catch-me-gate
+  spoiler: 2
+  chapter_min: 1
+
+- id: kick-ten-pedestrians
+  topic: trophies
+  title:
+    ru: "Пните 10 прохожих с мотоцикла для скрытого трофея"
+    en: "Kick 10 pedestrians from a motorcycle for a hidden trophy"
+  steps:
+    - n: 1
+      ru: "Сохраните игру вручную, чтобы потом можно было откатиться."
+      en: "Save manually so you can go back afterwards."
+      claims: [save-menu-path]
+    - n: 2
+      ru: "Приезжайте на мотоцикле в людный Ocean Beach."
+      en: "Ride a motorcycle to busy Ocean Beach."
+      claims: [trophy-ten-pin]
+    - n: 3
+      ru: "Езжайте вдоль прохожих и пинайте их квадратом: нужно 10 за 60 секунд."
+      en: "Ride past pedestrians and kick them with Square: you need 10 within 60 seconds."
+      claims: [trophy-ten-pin]
+  where:
+    ru: "Ocean Beach."
+    en: "Ocean Beach."
+    claims: [trophy-ten-pin]
+  mark:
+    fact: trophy-ten-pin
+  spoiler: 2
+  chapter_min: 1
+
+- id: clear-the-map-fog
+  topic: trophies
+  title:
+    ru: "Откройте всю карту для The Goodtime State"
+    en: "Clear the whole map for The Goodtime State"
+  steps:
+    - n: 1
+      ru: "Возьмите кукурузник Bottcher Duster на небольшой полосе у дома Джейсона в Key Lento, он доступен после Gone Fishing. Топлива у него больше, чем у истребителя, и за ним никто не гонится."
+      en: "Take the Bottcher Duster crop duster from the small airstrip near Jason's house in Key Lento, available after Gone Fishing. It has more fuel than a fighter jet, and nobody chases you for it."
+      claims: [map-fog-duster-not-jet, trophy-goodtime-state, duster-near-key-lento]
+    - n: 2
+      ru: "Летите над тёмными участками карты. Облетать каждый угол не нужно: участок открывается целиком."
+      en: "Fly over the dark areas of the map. You don't have to cover every corner: a segment opens all at once."
+      claims: [trophy-goodtime-state, map-fog-segments]
+    - n: 3
+      ru: "Откройте карту и проверьте, что тёмных участков не осталось."
+      en: "Open the map and check that no dark areas are left."
+      claims: [trophy-goodtime-state]
+  when:
+    ru: "С главы 1: сюжет не закрывает ни один регион."
+    en: "From Chapter 1: the story doesn't lock any region."
+    claims: [map-fog-no-lock]
+  mark:
+    fact: trophy-goodtime-state
+  covers:
+    facts:
+      - map-fog-duster-not-jet
+      - map-fog-segments
+      - map-fog-no-lock
+  spoiler: 2
+  chapter_min: 1
+
+- id: max-out-strength
+  topic: trophies
+  title:
+    ru: "Прокачайте силу обоих героев до 4 из 4"
+    en: "Max out both characters' Strength"
+  steps:
+    - n: 1
+      ru: "Возьмите Джейсона и Люсию в зал вместе. Бесплатный зал Muscle Sands стоит на пляже в Ocean Beach."
+      en: "Take Jason and Lucia to a gym together. Muscle Sands, on the beach in Ocean Beach, is free."
+      claims: [trophy-personal-best, gyms-nine-total]
+    - n: 2
+      ru: "Не начинайте уставшими: с низкой выносливостью подход сорвётся."
+      en: "Don't start tired: with low stamina the set fails."
+      claims: [workout-low-stamina-fails]
+    - n: 3
+      ru: "Сделайте три упражнения и каждый раз доводите полосу до белой линии."
+      en: "Do three exercises and bring the bar to the white line each time."
+      claims: [strength-workout-three-exercises, workout-white-line]
+    - n: 4
+      ru: "Дождитесь Workout Complete: если уйти раньше, прогресс пропадёт."
+      en: "Wait for Workout Complete: if you quit early, the gains are lost."
+      claims: [strength-workout-three-exercises]
+    - n: 5
+      ru: "Возвращайтесь каждый игровой день, пока у обоих сила не станет 4 из 4."
+      en: "Come back every in-game day until both have Strength 4 of 4."
+      claims: [trophy-personal-best, workout-one-per-day]
+  where:
+    ru: "Muscle Sands в Ocean Beach или любой другой зал."
+    en: "Muscle Sands in Ocean Beach or any other gym."
+    claims: [gyms-nine-total]
+    location: activity-muscle-sands
+  if_missed:
+    ru: "Пропустите тренировки надолго, и сила упадёт на уровень."
+    en: "Skip workouts for too long and Strength can drop a level."
+    claims: [strength-cardio-decay]
+  tip:
+    ru: "Сколько тренировок засчитывают в день, источники спорят. Надёжнее одна полная в день."
+    en: "Sources disagree on how many workouts count per day. One full workout a day is the safe choice."
+    claims: [workout-one-per-day]
+  mark:
+    fact: trophy-personal-best
+  covers:
+    facts:
+      - strength-workout-three-exercises
+      - workout-white-line
+      - workout-low-stamina-fails
+      - workout-one-per-day
+      - strength-cardio-decay
+      - gyms-nine-total
+  spoiler: 2
+  chapter_min: 1
+
+- id: try-nine-activities
+  topic: trophies
+  title:
+    ru: "Попробуйте девять занятий для Master of None"
+    en: "Try nine activities for Master of None"
+  steps:
+    - n: 1
+      ru: "Сыграйте по разу в гольф, бильярд и баскетбол."
+      en: "Play golf, pool and basketball once each."
+      claims: [trophy-master-of-none-types]
+    - n: 2
+      ru: "Запустите любую видеоигру и сходите в тир."
+      en: "Play any video game and visit a shooting range."
+      claims: [trophy-master-of-none-types]
+    - n: 3
+      ru: "Поймайте рыбу. Удочка лежит на причале за домом Джейсона."
+      en: "Catch a fish. The rod is at the dock behind Jason's house."
+      claims: [trophy-master-of-none-types, fishing-from-start]
+    - n: 4
+      ru: "Примите участие в гонке и сделайте один трюк."
+      en: "Enter a race and do one stunt."
+      claims: [trophy-master-of-none-types]
+    - n: 5
+      ru: "Поохотьтесь: охота открывается в главе 2 заданием Брета Veteran Hunted."
+      en: "Go hunting: it opens in Chapter 2 with Bret's job Veteran Hunted."
+      claims: [trophy-master-of-none-types, hunting-veteran-hunted]
+  when:
+    ru: "Закончить можно с главы 2: раньше охоты нет."
+    en: "You can finish it from Chapter 2: there's no hunting before that."
+    claims: [hunting-veteran-hunted]
+  tip:
+    ru: "Занятия в сюжетных миссиях не считаются, сделайте их отдельно."
+    en: "Activities inside story missions don't count, so do them separately."
+    claims: [master-of-none]
+  mark:
+    fact: master-of-none
+  covers:
+    facts:
+      - trophy-master-of-none-types
+  spoiler: 2
+  chapter_min: 2
+
+- id: rob-armored-truck
+  topic: trophies
+  title:
+    ru: "Ограбьте инкассаторов для A Classic Blitz Play"
+    en: "Rob an armored truck for A Classic Blitz Play"
+  steps:
+    - n: 1
+      ru: "Ищите инкассаторский фургон между банками с хранилищами в Downtown и Ocean Beach."
+      en: "Look for an armored truck between the vault banks in Downtown and Ocean Beach."
+      claims: [armored-truck-street]
+    - n: 2
+      ru: "Остановите фургон и взорвите задние двери."
+      en: "Stop the truck and blow up its rear doors."
+      claims: [armored-truck-street]
+    - n: 3
+      ru: "Заберите деньги и уйдите от полиции."
+      en: "Take the money and get away."
+      claims: [trophy-classic-blitz]
+  where:
+    ru: "Downtown и Ocean Beach."
+    en: "Downtown and Ocean Beach."
+    claims: [armored-truck-street]
+  tip:
+    ru: "Ограбление в миссии Билли и чужие налёты не засчитываются."
+    en: "The robbery in Billy's mission and other robbers' raids don't count."
+    claims: [trophy-classic-blitz]
+  mark:
+    fact: trophy-classic-blitz
+  covers:
+    facts:
+      - armored-truck-street
+  spoiler: 2
+  chapter_min: 4
+
+- id: launder-marked-bills
+  topic: trophies
+  title:
+    ru: "Отмойте $250 000 для Dime on the Dollar"
+    en: "Launder $250,000 for Dime on the Dollar"
+  steps:
+    - n: 1
+      ru: "Получите Dye Pack Jammer в миссии Credit Check: без него помеченные купюры испортит краска."
+      en: "Get the Dye Pack Jammer in the mission Credit Check: without it, dye ruins marked bills."
+      claims: [trophy-dime-on-the-dollar, marked-bills-jammer]
+    - n: 2
+      ru: "Грабьте Payday Loans и небольшие банки: в Payday Loans платят как раз помеченными купюрами."
+      en: "Rob Payday Loans and small banks: Payday Loans pay out in marked bills."
+      claims: [payday-marked-bills, banks-open-credit-check]
+    - n: 3
+      ru: "Сдавайте помеченные купюры Ясмани в Little Cuba: он платит больше всех."
+      en: "Sell the marked bills to Yasmani in Little Cuba: he pays the most."
+      claims: [trophy-dime-on-the-dollar, fence-tyrone-yasmani-places]
+    - n: 4
+      ru: "Продолжайте, пока не наберётся $250 000: считаются все ограбления вместе."
+      en: "Keep going until you reach $250,000: all robberies count together."
+      claims: [trophy-dime-on-the-dollar]
+  where:
+    ru: "Лавка Ясмани в Little Cuba."
+    en: "Yasmani's shop in Little Cuba."
+    claims: [fence-tyrone-yasmani-places]
+    location: shop-yasmani
+  when:
+    ru: "С главы 3, после Credit Check."
+    en: "From Chapter 3, after Credit Check."
+    claims: [trophy-dime-on-the-dollar]
+  mark:
+    fact: trophy-dime-on-the-dollar
+  covers:
+    facts:
+      - banks-open-credit-check
+  spoiler: 2
+  chapter_min: 3

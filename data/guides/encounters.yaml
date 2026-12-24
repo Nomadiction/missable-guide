@@ -1,0 +1,790 @@
+# Карточки случайных встреч и постоянных улучшений: как найти, что делать, что дадут.
+# Каждая строка опирается на проверенные утверждения из data/claims/ (поле claims).
+
+- id: survive-manhunt
+  topic: random-events
+  title:
+    ru: "Переживите охоту на Hyde Island"
+    en: "Survive the manhunt on Hyde Island"
+  reward:
+    ru: "$30 000 и винтовка Island Poacher FF-50"
+    en: "$30,000 and the Island Poacher FF-50 rifle"
+    claims: [re-manhunt-reward]
+  steps:
+    - n: 1
+      ru: "Помогите женщине в Vice City погрузить диван в пикап: вас оглушат и увезут на Hyde Island. Можно приплыть и самим, на лодке."
+      en: "Help the woman in Vice City load a couch into a pickup: you get knocked out and taken to Hyde Island. You can also sail there yourself."
+      claims: [re-manhunt-couch]
+    - n: 2
+      ru: "Если приплыли сами, ходите по острову, пока в вас не попадёт дротик."
+      en: "If you sailed there, walk around the island until a dart hits you."
+      claims: [re-manhunt-island]
+    - n: 3
+      ru: "Возьмите пистолет с двумя патронами под навесом с фонарём, потом заберитесь на составленные контейнеры за дробовиком."
+      en: "Take the pistol with two bullets in the lit shelter, then climb the stacked containers for the shotgun."
+      claims: [re-manhunt-weapons]
+    - n: 4
+      ru: "Убейте собаку первой: ищите в темноте красный огонёк ошейника и включите Focus."
+      en: "Kill the dog first: look for the red collar light in the dark and use Focus."
+      claims: [re-manhunt-dog]
+    - n: 5
+      ru: "Ждите Охотника в укрытии, его выдаёт зелёное свечение очков. Стреляйте из дробовика вблизи, возьмите хотя бы пять-шесть патронов."
+      en: "Wait for the Hunter in cover: his green goggles give him away. Use the shotgun up close, and have at least five or six shells."
+      claims: [re-manhunt-hunter]
+    - n: 6
+      ru: "Обыщите тело и заберите винтовку Island Poacher FF-50 и Hunter's Knife."
+      en: "Search the body and take the Island Poacher FF-50 rifle and the Hunter's Knife."
+      claims: [re-manhunt-reward, re-manhunt-hunter-knife]
+    - n: 7
+      ru: "Возьмите сумку в лодке у сарая на западе острова: в ней ваши вещи и деньги, и она снимет ошейник. Теперь можно уплывать."
+      en: "Take the bag in the boat at the boathouse in the west: it has your gear and the money, and it takes the collar off. Now you can leave."
+      claims: [re-manhunt-boathouse]
+  where:
+    ru: "Hyde Island на севере округа Lummox, у устья реки Moreau."
+    en: "Hyde Island in northern Lummox County, near the mouth of the Moreau River."
+    claims: [re-manhunt-island]
+  if_missed:
+    ru: "Погибнете на острове, и очнётесь на материке: придётся плыть обратно."
+    en: "Die on the island and you wake up on the mainland: you have to sail back."
+    claims: [re-manhunt-death]
+  mark:
+    fact: re-manhunt-reward
+  covers:
+    facts:
+      - re-manhunt-couch
+      - re-manhunt-island
+      - re-manhunt-weapons
+      - re-manhunt-dog
+      - re-manhunt-hunter
+      - re-manhunt-hunter-knife
+      - re-manhunt-boathouse
+      - re-manhunt-death
+  spoiler: 1
+  chapter_min: 1
+
+- id: find-russo-bunkers
+  topic: random-events
+  title:
+    ru: "Найдите бункеры президента Руссо"
+    en: "Find President Russo's bunkers"
+  reward:
+    ru: "Пистолет Russo's 1922, винтовка Cold War 556 и танк"
+    en: "The Russo's 1922 pistol, the Cold War 556 rifle and a tank"
+    claims: [re-russo-codes, re-russo-tank]
+  steps:
+    - n: 1
+      ru: "Подойдите к Хосе Бермудесу у мемориала Friends of Freedom в Downtown и спросите, что было на самом деле."
+      en: "Go up to Jose Bermudez at the Friends of Freedom memorial in Downtown and ask him what really happened."
+      claims: [re-russo-start]
+    - n: 2
+      ru: "Осмотрите его квартиру на NW 4th Avenue в Little Cuba."
+      en: "Search his apartment on NW 4th Avenue in Little Cuba."
+      claims: [re-russo-start]
+    - n: 3
+      ru: "Приплывите на Sharktooth Island и откройте дверь бункера кодом 010317."
+      en: "Go to Sharktooth Island and open the bunker door with 010317."
+      claims: [re-russo-codes]
+    - n: 4
+      ru: "Включите электричество рубильником и откройте сейф кодом 2975: внутри пистолет Russo's 1922."
+      en: "Turn the power on at the switch and open the safe with 2975: the Russo's 1922 pistol is inside."
+      claims: [re-russo-power, re-russo-codes]
+    - n: 5
+      ru: "Найдите в лесу у Big Pine, к северу от Grassrivers, люк в земле. Клавиатура висит на дереве, код 085355."
+      en: "Find the hatch in the woods near Big Pine, north of Grassrivers. The keypad is on a tree, the code is 085355."
+      claims: [re-russo-hatch-place, re-russo-codes]
+    - n: 6
+      ru: "Включите электричество, проползите под заслонкой в комнату управления и нажмите красную кнопку: откроется ангар."
+      en: "Turn the power on, crouch under the shutter into the control room and press the red button: the hangar opens."
+      claims: [re-russo-power, re-russo-shutter]
+    - n: 7
+      ru: "Заберите в ангаре винтовку Cold War 556 и танк Hauners Ridgway."
+      en: "Take the Cold War 556 rifle and the Hauners Ridgway tank from the hangar."
+      claims: [re-russo-tank]
+  where:
+    ru: "Мемориал Friends of Freedom в Downtown."
+    en: "The Friends of Freedom memorial in Downtown."
+    claims: [re-russo-start]
+    location: landmark-russo-memorial
+  tip:
+    ru: "Появится ли танк в ангаре ещё раз, источники спорят. Не бросайте его зря."
+    en: "Sources disagree on whether the tank comes back to the hangar. Don't waste it."
+    claims: [re-russo-tank-respawn]
+  mark:
+    fact: re-russo-start
+  covers:
+    facts:
+      - re-russo-codes
+      - re-russo-power
+      - re-russo-hatch-place
+      - re-russo-shutter
+      - re-russo-tank
+      - re-russo-tank-respawn
+  spoiler: 1
+  chapter_min: 1
+
+- id: break-brainwash-loop
+  topic: combat-health
+  title:
+    ru: "Пройдите промывку мозгов ради Focus"
+    en: "Beat the brainwashing for a Focus boost"
+  reward:
+    ru: "Focus навсегда и пистолет Brainwasher 1922"
+    en: "A permanent Focus boost and the Brainwasher 1922 pistol"
+    claims: [boost-brainwashing]
+  steps:
+    - n: 1
+      ru: "Сначала найдите второй бункер президента Руссо у Big Pine и включите в нём электричество."
+      en: "First find the second President Russo bunker near Big Pine and turn its power on."
+      claims: [boost-brainwashing, re-russo-hatch-place, re-russo-power]
+    - n: 2
+      ru: "Нажмите в комнате управления обе красные кнопки и сядьте в кресло перед телевизором."
+      en: "Press both red buttons in the control room and sit in the chair in front of the TV."
+      claims: [boost-brainwash-chair]
+    - n: 3
+      ru: "Дойдите до стойки и посмотрите на часы за ней, зажав L2: вы попадёте в разрушенную версию здания."
+      en: "Walk to the reception desk and hold L2 to look at the clock behind it: you move to the ruined version of the building."
+      claims: [boost-brainwash-clock]
+    - n: 4
+      ru: "Пролезьте там через разбитое окно и ответьте на телефон."
+      en: "Climb through the broken window there and answer the phone."
+      claims: [boost-brainwash-phone]
+    - n: 5
+      ru: "Вернитесь через часы и откройте дверь справа от стойки кодом 090607."
+      en: "Go back through the clock and open the door to the right of the desk with 090607."
+      claims: [boost-brainwash-clock, boost-brainwash-code]
+    - n: 6
+      ru: "Выберите на компьютере President, Russo, 0612 и Find the Source."
+      en: "On the computer, choose President, Russo, 0612 and Find the Source."
+      claims: [boost-brainwash-login]
+    - n: 7
+      ru: "Перейдите через часы в разрушенную версию, зайдите в лабораторию, ответьте на звонок, вглядитесь в фото героя и возьмите Duke 1922."
+      en: "Use the clock to reach the ruined version, enter the lab, answer the phone, look closely at the photo of your character and take the Duke 1922."
+      claims: [boost-brainwash-clock, boost-brainwash-pistol]
+    - n: 8
+      ru: "Вернитесь к компьютеру, выберите Break the Cycle, идите за президентом и выстрелите в него."
+      en: "Return to the computer, choose Break the Cycle, follow the president and shoot him."
+      claims: [boost-brainwash-exit]
+    - n: 9
+      ru: "Заберите Brainwasher 1922 у телевизора."
+      en: "Take the Brainwasher 1922 next to the TV."
+      claims: [boost-brainwash-tv]
+  where:
+    ru: "Второй бункер президента Руссо, в лесу у Big Pine."
+    en: "The second President Russo bunker, in the woods near Big Pine."
+    claims: [re-russo-hatch-place, boost-brainwashing]
+  when:
+    ru: "После цепочки бункеров президента Руссо."
+    en: "After the President Russo bunker chain."
+    claims: [boost-brainwashing]
+  mark:
+    fact: boost-brainwashing
+  covers:
+    facts:
+      - boost-brainwash-chair
+      - boost-brainwash-clock
+      - boost-brainwash-phone
+      - boost-brainwash-code
+      - boost-brainwash-login
+      - boost-brainwash-pistol
+      - boost-brainwash-exit
+      - boost-brainwash-tv
+  spoiler: 1
+  chapter_min: 1
+
+- id: beat-satan
+  topic: combat-health
+  title:
+    ru: "Победите Сатану в Circles of Hell"
+    en: "Beat Satan in Circles of Hell"
+  reward:
+    ru: "Максимум здоровья навсегда, дробовик Hellspawn Comshot 12, кофта и тату"
+    en: "Permanently higher max health, the Hellspawn Comshot 12 shotgun, a top and tattoos"
+    claims: [boost-circles-of-hell]
+  steps:
+    - n: 1
+      ru: "Приезжайте в одиночку между полуночью и 04:00 к гаражу с красным светом на севере Port Gellhorn."
+      en: "Come alone between midnight and 4 AM to the red-lit garage in north Port Gellhorn."
+      claims: [boost-circles-of-hell, boost-circles-of-hell-hours]
+    - n: 2
+      ru: "Заговорите с двумя металлистами: выберите Having Fun?, выпейте пива и похвалите музыку."
+      en: "Talk to the two metalheads: choose Having Fun?, have a beer and praise the music."
+      claims: [boost-hell-invite]
+    - n: 3
+      ru: "Когда приедет фургон, выберите Get In."
+      en: "When the van arrives, choose Get In."
+      claims: [boost-hell-invite]
+    - n: 4
+      ru: "В лагере подойдите к костру и держите L2, глядя в огонь."
+      en: "At the campsite, go up to the bonfire and hold L2 to stare into it."
+      claims: [boost-hell-fire]
+    - n: 5
+      ru: "Пока полоса здоровья Сатаны чёрная, убивайте тех, кого он призывает."
+      en: "While Satan's health bar is black, kill whatever he summons."
+      claims: [boost-hell-satan]
+    - n: 6
+      ru: "Когда полоса станет красной, стреляйте в него из дробовика. Повторяйте, пока он не падёт."
+      en: "When the bar turns red, hit him with the shotgun. Repeat until he falls."
+      claims: [boost-hell-satan]
+    - n: 7
+      ru: "Заберите Hellspawn Comshot 12 у деревянного трона до того, как уйдёте из лагеря."
+      en: "Take the Hellspawn Comshot 12 by the wooden throne before you leave the campsite."
+      claims: [boost-hell-shotgun]
+  where:
+    ru: "Гараж с красным светом на севере Port Gellhorn."
+    en: "The red-lit garage in north Port Gellhorn."
+    claims: [boost-circles-of-hell]
+    location: activity-circles-of-hell
+  when:
+    ru: "С главы 2, с полуночи до 04:00."
+    en: "From Chapter 2, between midnight and 4 AM."
+    claims: [boost-circles-of-hell, boost-circles-of-hell-hours]
+  tip:
+    ru: "Если погибнете, вы окажетесь в лагере. Выберите Eat у деревянного трона и попробуйте снова."
+    en: "If you die, you're back at the campsite. Choose Eat at the wooden throne to try again."
+    claims: [boost-hell-fire]
+  mark:
+    fact: boost-circles-of-hell
+  covers:
+    facts:
+      - boost-circles-of-hell-hours
+      - boost-hell-invite
+      - boost-hell-fire
+      - boost-hell-satan
+      - boost-hell-shotgun
+  spoiler: 2
+  chapter_min: 2
+
+- id: rescue-alien
+  topic: combat-health
+  title:
+    ru: "Спасите пришельца из лаборатории"
+    en: "Rescue the alien from the lab"
+  reward:
+    ru: "Здоровье, выносливость и Focus навсегда"
+    en: "Permanent health, stamina and Focus"
+    claims: [boost-alien-rescue]
+  steps:
+    - n: 1
+      ru: "Дождитесь похищения: с главы 2 около 02:00 приезжайте в одиночку на дорогу у мотеля Starlet. Найдите машину с мигающими фарами, помогите женщине, которую высадит НЛО, и вернитесь к её машине. Бывает не каждую ночь."
+      en: "Get abducted first: from Chapter 2, drive alone to the road near the Starlet Motel at about 2 AM. Find the car with flashing lights, help the woman the UFO drops and return to her car. It doesn't happen every night."
+      claims: [boost-alien-rescue, trophy-truth-is-out-there, trophy-ufo-alone]
+    - n: 2
+      ru: "Потом ложитесь спать за того же героя, пока ему не приснится корабль."
+      en: "Then sleep as the same character until they dream of the ship."
+      claims: [boost-alien-dream]
+    - n: 3
+      ru: "Во сне поверните модель Солнечной системы к Земле: увидите здание, которое потом надо найти."
+      en: "In the dream, turn the model of the solar system to Earth: you see the building you'll have to find."
+      claims: [boost-alien-orb]
+    - n: 4
+      ru: "Сосчитайте горизонтальные полоски над клавишами: каждая группа это цифра. Запишите код."
+      en: "Count the horizontal bars above the keypad: each group is one digit. Write the code down."
+      claims: [boost-alien-code]
+    - n: 5
+      ru: "Нажимайте кнопки на пульте, пока все четыре лампы не станут синими."
+      en: "Press the buttons on the panel until all four lights are blue."
+      claims: [boost-alien-lights]
+    - n: 6
+      ru: "Возьмите молоко в левой комнате и поставьте в аппарат в правой. В среднюю не заходите."
+      en: "Take the milk from the left room and put it in the machine in the right one. Stay out of the middle room."
+      claims: [boost-alien-milk]
+    - n: 7
+      ru: "Найдите лабораторию в болотах к югу от Hamlet, к западу от главной дороги из Key Lento."
+      en: "Find the lab in the swamps south of Hamlet, west of the main road from Key Lento."
+      claims: [boost-alien-lab-place]
+    - n: 8
+      ru: "Подгоните большую машину к задней стороне и перелезьте через забор с её крыши."
+      en: "Drive a big vehicle to the back and climb over the fence from its roof."
+      claims: [boost-alien-lab-entry]
+    - n: 9
+      ru: "Повторите всё, что делали во сне, заберите пришельца и поднимитесь с ним на лифте."
+      en: "Repeat everything from the dream, take the alien and ride the elevator up with it."
+      claims: [boost-alien-finale]
+  where:
+    ru: "Мотель Starlet, потом лаборатория в болотах к югу от Hamlet."
+    en: "The Starlet Motel, then the lab in the swamps south of Hamlet."
+    claims: [boost-alien-rescue, boost-alien-lab-place]
+    location: safehouse-starlet-motel
+  when:
+    ru: "С главы 2, поздно ночью."
+    en: "From Chapter 2, late at night."
+    claims: [boost-alien-rescue]
+  tip:
+    ru: "Кому достанется прибавка, источники спорят: одни пишут про обоих героев, другие только про похищенного."
+    en: "Sources disagree on who gets the boost: some say both characters, others only the one who was abducted."
+    claims: [boost-alien-who]
+  mark:
+    fact: boost-alien-rescue
+  covers:
+    facts:
+      - boost-alien-dream
+      - boost-alien-orb
+      - boost-alien-code
+      - boost-alien-lights
+      - boost-alien-milk
+      - boost-alien-lab-place
+      - boost-alien-lab-entry
+      - boost-alien-finale
+      - boost-alien-who
+  spoiler: 2
+  chapter_min: 2
+
+- id: run-mushroom-course
+  topic: combat-health
+  title:
+    ru: "Пройдите грибную полосу препятствий"
+    en: "Run the mushroom obstacle course"
+  reward:
+    ru: "Выносливость навсегда и тату"
+    en: "Permanent stamina and a tattoo"
+    claims: [boost-mushroom-course, re-mushroom-one-hero]
+  steps:
+    - n: 1
+      ru: "Решите, кому нужна выносливость: прибавку получит только тот, кто съест грибы."
+      en: "Decide who needs the stamina: only the character who eats the mushrooms gets the boost."
+      claims: [re-mushroom-one-hero]
+    - n: 2
+      ru: "Найдите открытый контейнер на стройплощадке у озера Tallaloko, к северу от Millport, и съешьте грибы из коробки ???."
+      en: "Find the open container at the Lake Tallaloko work site, north of Millport, and eat the mushrooms from the ??? box."
+      claims: [boost-mushroom-course, re-mushroom-one-hero]
+    - n: 3
+      ru: "Добегите до тупика, дёрните рычаг слева на стене и поверните обратно."
+      en: "Run to the dead end, pull the lever on the left of the wall and turn back."
+      claims: [boost-mushroom-lever]
+    - n: 4
+      ru: "Забирайтесь по парящим контейнерам к синему свету, потом бегите к знаку EXIT."
+      en: "Climb the floating containers to the blue light, then run for the EXIT sign."
+      claims: [boost-mushroom-containers]
+    - n: 5
+      ru: "В затопленном туннеле ныряйте и плывите на свет, воздуха хватит."
+      en: "In the flooded tunnel, dive and swim toward the lights: you won't run out of air."
+      claims: [boost-mushroom-water]
+    - n: 6
+      ru: "У обрыва подождите, пока двойник внизу закончит танец, и прыгайте."
+      en: "At the drop, wait for your double below to finish dancing, then jump."
+      claims: [boost-mushroom-jump]
+  where:
+    ru: "Стройплощадка у озера Tallaloko, к северу от Millport."
+    en: "The work site at Lake Tallaloko, north of Millport."
+    claims: [boost-mushroom-course]
+  mark:
+    fact: boost-mushroom-course
+  covers:
+    facts:
+      - re-mushroom-one-hero
+      - boost-mushroom-lever
+      - boost-mushroom-containers
+      - boost-mushroom-water
+      - boost-mushroom-jump
+  spoiler: 1
+  chapter_min: 1
+
+- id: win-iguana-wager
+  topic: combat-health
+  title:
+    ru: "Выиграйте пари на игуан"
+    en: "Win the iguana wager"
+  reward:
+    ru: "Focus навсегда"
+    en: "A permanent Focus boost"
+    claims: [boost-iguana-focus]
+  steps:
+    - n: 1
+      ru: "Идите на голоса и выстрелы в лесу к востоку от Port Gellhorn, рядом с дорожными работами."
+      en: "Follow the voices and gunshots in the woods east of Port Gellhorn, near the road works."
+      claims: [boost-iguana-place]
+    - n: 2
+      ru: "Возьмите винтовку рядом с компанией и постреляйте на пробу."
+      en: "Take the rifle next to the group and shoot a practice round."
+      claims: [boost-iguana-steps]
+    - n: 3
+      ru: "Примите ставку. Сколько поставят, источники спорят: называют $100 и $250."
+      en: "Accept the wager. Sources disagree on the stake: they give $100 and $250."
+      claims: [boost-iguana-steps, boost-iguana-wager]
+    - n: 4
+      ru: "Застрелите больше игуан, чем соперники: Focus вырастет только за победу."
+      en: "Shoot more iguanas than they do: only a win raises Focus."
+      claims: [boost-iguana-steps, boost-iguana-focus]
+  where:
+    ru: "Лес к востоку от Port Gellhorn, метки на карте нет."
+    en: "The woods east of Port Gellhorn, there's no map marker."
+    claims: [boost-iguana-place]
+  mark:
+    fact: boost-iguana-focus
+  covers:
+    facts:
+      - boost-iguana-place
+      - boost-iguana-steps
+      - boost-iguana-wager
+  spoiler: 1
+  chapter_min: 1
+
+- id: take-cursed-knife
+  topic: random-events
+  title:
+    ru: "Достаньте Cursed Knife у маяка с призраками"
+    en: "Get the Cursed Knife at the ghost lighthouse"
+  reward:
+    ru: "Cursed Knife"
+    en: "The Cursed Knife"
+    claims: [re-ghost-ship-cursed-knife]
+  steps:
+    - n: 1
+      ru: "Возьмите металлоискатель и лодку со снаряжением для дайвинга, оно уже есть на лодке Кентона. Плывите ночью к Little Hardin Island."
+      en: "Take the metal detector and a boat with scuba gear: Kenton's boat already has it. Sail to Little Hardin Island at night."
+      claims: [re-ghost-ship-gear, kenton-gear]
+    - n: 2
+      ru: "Прочитайте журнал у камина в разрушенном доме на островке к северо-западу от маяка."
+      en: "Read the journal by the fireplace in the ruined house on the islet northwest of the lighthouse."
+      claims: [re-ghost-ship-cursed-knife]
+    - n: 3
+      ru: "Плывите на восток от маяка, пока не сгустится туман и не заглохнет мотор."
+      en: "Sail east of the lighthouse until fog rolls in and the engine dies."
+      claims: [re-ghost-ship-wreck]
+    - n: 4
+      ru: "Нырните, найдите по металлоискателю затонувшую лодку и заберите нож со дна."
+      en: "Dive, find the sunken boat with the metal detector and take the knife from the seabed."
+      claims: [re-ghost-ship-wreck, re-ghost-ship-cursed-knife]
+    - n: 5
+      ru: "Поднимитесь до рассвета на маяк и посмотрите в бинокль на северо-восток: увидите корабль-призрак."
+      en: "Climb the lighthouse before dawn and look northeast through binoculars: you see the ghost ship."
+      claims: [re-ghost-ship-sight]
+  where:
+    ru: "Маяк на Little Hardin Island."
+    en: "The lighthouse on Little Hardin Island."
+    claims: [re-ghost-ship-gear]
+    location: landmark-ghost-lighthouse
+  when:
+    ru: "Поздно вечером или ночью."
+    en: "Late in the evening or at night."
+    claims: [re-ghost-ship-gear]
+  tip:
+    ru: "Следите за металлоискателем: чем ближе находка, тем чаще он пищит, а огонёк из красного становится зелёным."
+    en: "Watch the metal detector: it beeps faster as you get closer, and its light turns from red to green."
+    claims: [kenton-detector]
+  mark:
+    fact: re-ghost-ship-cursed-knife
+  covers:
+    facts:
+      - re-ghost-ship-gear
+      - re-ghost-ship-wreck
+      - re-ghost-ship-sight
+  spoiler: 1
+  chapter_min: 1
+
+- id: open-marbelle-safe
+  topic: random-events
+  title:
+    ru: "Откройте сейф в отеле Marbelle"
+    en: "Open the safe in the Marbelle Hotel"
+  reward:
+    ru: "Часы Crowex Ambassador 'Breakfast' и деньги"
+    en: "A Crowex Ambassador 'Breakfast' watch and cash"
+    claims: [re-marbelle-hotel-safe]
+  steps:
+    - n: 1
+      ru: "Зайдите в заброшенный отель на NW 8th Street сзади и включите фонарик."
+      en: "Enter the abandoned hotel on NW 8th Street from the back and turn on the flashlight."
+      claims: [re-marbelle-hotel-safe]
+    - n: 2
+      ru: "Поднимитесь наверх, пройдите в открытую дверь справа и переживите встречу с призраком."
+      en: "Go upstairs, through the open door on the right, and survive the supernatural encounter."
+      claims: [re-marbelle-hotel-safe]
+    - n: 3
+      ru: "Найдите наверху записку с кодом 955214."
+      en: "Find the note with the code 955214 up there."
+      claims: [re-marbelle-hotel-safe]
+    - n: 4
+      ru: "Спуститесь и откройте сейф: внутри часы и деньги."
+      en: "Go back down and open the safe: it has a watch and cash."
+      claims: [re-marbelle-hotel-safe]
+  where:
+    ru: "Отель Marbelle на юге Crosstown."
+    en: "The Marbelle Hotel in southern Crosstown."
+    claims: [re-marbelle-hotel-safe]
+    location: landmark-marbelle
+  when:
+    ru: "С главы 3."
+    en: "From Chapter 3."
+    claims: [re-marbelle-hotel-safe]
+  mark:
+    fact: re-marbelle-hotel-safe
+  spoiler: 2
+  chapter_min: 3
+
+- id: open-evergreen-cabin
+  topic: random-events
+  title:
+    ru: "Откройте тайную комнату в Evergreen Cabin"
+    en: "Open the secret room in Evergreen Cabin"
+  reward:
+    ru: "Tallaloko Knife и украшения на $67 200"
+    en: "The Tallaloko Knife and jewelry worth $67,200"
+    claims: [re-evergreen-cabin]
+  steps:
+    - n: 1
+      ru: "После главы 2 зайдите в магазин Poppers в Watson Bay и сфотографируйте письмо Маркуса Филдинга."
+      en: "After Chapter 2, go into the Poppers store in Watson Bay and photograph Marcus Fielding's email."
+      claims: [re-evergreen-cabin]
+    - n: 2
+      ru: "Приезжайте к Evergreen Cabin на озере Tallaloko и поднимитесь на второй этаж."
+      en: "Go to Evergreen Cabin on Lake Tallaloko and climb to the second floor."
+      claims: [re-evergreen-cabin]
+    - n: 3
+      ru: "Введите на двери код 7304."
+      en: "Enter 7304 on the door."
+      claims: [re-evergreen-cabin]
+    - n: 4
+      ru: "Заберите Tallaloko Knife и украшения на $67 200."
+      en: "Take the Tallaloko Knife and jewelry worth $67,200."
+      claims: [re-evergreen-cabin]
+    - n: 5
+      ru: "Продайте украшения скупщику."
+      en: "Sell the jewelry to a fence."
+      claims: [fence-goods-types]
+  where:
+    ru: "Озеро Tallaloko в округе Lummox."
+    en: "Lake Tallaloko in Lummox County."
+    claims: [re-evergreen-cabin]
+    location: landmark-evergreen-cabin
+  when:
+    ru: "С главы 3."
+    en: "From Chapter 3."
+    claims: [re-evergreen-cabin]
+  tip:
+    ru: "Если код не сработает, сфотографируйте ещё письмо Занды Бург на подводной базе BURG: одно из руководств требует и его."
+    en: "If the code doesn't work, also photograph Zanda Burg's email at the underwater BURG base: one guide says you need it too."
+    claims: [re-evergreen-cabin]
+  mark:
+    fact: re-evergreen-cabin
+  spoiler: 2
+  chapter_min: 3
+
+- id: find-killer-karen
+  topic: random-events
+  title:
+    ru: "Найдите убийцу у озера Lake Bonner"
+    en: "Find the killer at Lake Bonner"
+  steps:
+    - n: 1
+      ru: "Получите Cut-off Tool в миссии Meet the Heders: без него не открыть контейнер."
+      en: "Get the Cut-off Tool in the mission Meet the Heders: you need it for the container."
+      claims: [ch3-meet-the-heders-cutoff-tool, re-karen-container]
+    - n: 2
+      ru: "Приезжайте к Lake Bonner в Waning Sands после полуночи."
+      en: "Go to Lake Bonner in Waning Sands after midnight."
+      claims: [re-karen-start]
+    - n: 3
+      ru: "Прочитайте записки у трёх жертв в посёлке: у стены за домом на южном краю, в гараже дома на севере и у бассейна на юго-западе."
+      en: "Read the notes at three victims in the neighborhood: by the wall behind a house at the south end, in the garage of a house in the north and by a pool in the southwest."
+      claims: [re-karen-start, re-karen-three]
+    - n: 4
+      ru: "Вскройте контейнер SCOOP на стройке рядом и прочитайте четвёртую записку."
+      en: "Cut open the SCOOP container at the construction site nearby and read the fourth note."
+      claims: [re-karen-container, re-karen-start]
+    - n: 5
+      ru: "Зайдите в дом в конце улицы на северо-западе через боковую дверь."
+      en: "Enter the house at the end of the street in the northwest through the side door."
+      claims: [re-karen-house]
+    - n: 6
+      ru: "Достаньте оружие, потом возьмите со стола правила посёлка. Не подпускайте убийцу близко: у неё баллончик и нож."
+      en: "Draw a weapon, then pick up the community rules. Keep the killer at a distance: she has pepper spray and a knife."
+      claims: [re-karen-house]
+    - n: 7
+      ru: "Заберите её мотоцикл."
+      en: "Take her motorcycle."
+      claims: [re-karen-bike]
+  where:
+    ru: "Посёлок у озера Lake Bonner в Waning Sands."
+    en: "The neighborhood by Lake Bonner in Waning Sands."
+    claims: [re-karen-start]
+    location: landmark-lake-bonner
+  when:
+    ru: "С главы 3, после полуночи."
+    en: "From Chapter 3, after midnight."
+    claims: [re-karen-start, ch3-meet-the-heders-cutoff-tool]
+  mark:
+    fact: re-karen-start
+  covers:
+    facts:
+      - re-karen-three
+      - re-karen-container
+      - re-karen-house
+      - re-karen-bike
+  spoiler: 2
+  chapter_min: 3
+
+- id: testify-after-crash
+  topic: random-events
+  title:
+    ru: "Заработайте на аварии с грузовиком Sahara"
+    en: "Make money from the Sahara truck crash"
+  reward:
+    ru: "До $18 750"
+    en: "Up to $18,750"
+    claims: [re-burned-man-payout]
+  steps:
+    - n: 1
+      ru: "Когда грузовик Sahara врежется в машину на перекрёстке в Vice City, вытащите водителя."
+      en: "When a Sahara truck rams a car at an intersection in Vice City, pull the driver out."
+      claims: [re-burned-man]
+    - n: 2
+      ru: "Согласитесь дать ложные показания."
+      en: "Agree to give false testimony."
+      claims: [re-burned-man]
+    - n: 3
+      ru: "Выберите сумму: взятка принесёт $10 000-12 000, а шантаж $18 750."
+      en: "Choose your price: the bribe pays $10,000 to $12,000, blackmail pays $18,750."
+      claims: [re-burned-man-payout]
+    - n: 4
+      ru: "Ждите перевод в BuckMe через несколько игровых дней."
+      en: "Wait a few in-game days for the BuckMe transfer."
+      claims: [re-burned-man]
+  where:
+    ru: "Перекрёсток в Vice City, встреча случайная."
+    en: "An intersection in Vice City, the encounter is random."
+    claims: [re-burned-man]
+  mark:
+    fact: re-burned-man
+  covers:
+    facts:
+      - re-burned-man-payout
+  spoiler: 1
+  chapter_min: 1
+
+- id: cover-for-gene
+  topic: random-events
+  title:
+    ru: "Подвезите голого Джина и получите часы"
+    en: "Drive naked Gene home and get a watch"
+  reward:
+    ru: "Часы Haute Grandeur"
+    en: "A Haute Grandeur watch"
+    claims: [re-naked-gene-watch]
+  steps:
+    - n: 1
+      ru: "Найдите голого мужчину по имени Джин в районе Ocean Beach и согласитесь его подвезти."
+      en: "Find a naked man named Gene around Ocean Beach and agree to drive him home."
+      claims: [re-naked-gene-watch]
+    - n: 2
+      ru: "По дороге оторвитесь от погони."
+      en: "Lose the people chasing you on the way."
+      claims: [re-naked-gene-watch]
+    - n: 3
+      ru: "У дома прикройте Джина перед женой и заберите часы Haute Grandeur."
+      en: "At the house, cover for Gene with his wife and take the Haute Grandeur watch."
+      claims: [re-naked-gene-watch]
+  where:
+    ru: "Ocean Beach."
+    en: "Ocean Beach."
+    claims: [re-naked-gene-watch]
+  when:
+    ru: "С главы 3."
+    en: "From Chapter 3."
+    claims: [re-naked-gene-watch]
+  if_missed:
+    ru: "Скажете жене правду, и часов не будет."
+    en: "Tell his wife the truth and you don't get the watch."
+    claims: [re-naked-gene-watch]
+  mark:
+    fact: re-naked-gene-watch
+  spoiler: 2
+  chapter_min: 3
+
+- id: save-wounded-hunter
+  topic: random-events
+  title:
+    ru: "Отвезите раненого охотника в больницу"
+    en: "Drive the wounded hunter to the hospital"
+  reward:
+    ru: "Винтовка Hunter's Laird 350 и прибавка Focus"
+    en: "The Hunter's Laird 350 rifle and a Focus boost"
+    claims: [re-hunter-laird]
+  steps:
+    - n: 1
+      ru: "Проезжая по болотам, ищите на грунтовке раненого охотника в костюме оленя."
+      en: "When you drive through the swamps, look for a wounded hunter in a deer costume on a dirt road."
+      claims: [re-hunter-laird]
+    - n: 2
+      ru: "Согласитесь помочь и довезите его до больницы."
+      en: "Agree to help and drive him to the hospital."
+      claims: [re-hunter-laird]
+    - n: 3
+      ru: "Заберите снайперскую винтовку Hunter's Laird 350."
+      en: "Take the Hunter's Laird 350 sniper rifle."
+      claims: [re-hunter-laird]
+  where:
+    ru: "Грунтовка в болотах. Точное место источники называют по-разному."
+    en: "A dirt road in the swamps. Sources name different spots."
+    claims: [re-hunter-laird]
+  mark:
+    fact: re-hunter-laird
+  spoiler: 1
+  chapter_min: 1
+
+- id: help-alan-find-janet
+  topic: random-events
+  title:
+    ru: "Помогите Алану найти Джанет"
+    en: "Help Alan find Janet"
+  reward:
+    ru: "$300"
+    en: "$300"
+    claims: [re-alan-janet]
+  steps:
+    - n: 1
+      ru: "Поговорите с Аланом на Sunbelt Highway в Key Lento, у Billie's Gift Shop. Он появляется там не всегда."
+      en: "Talk to Alan on Sunbelt Highway in Key Lento, by Billie's Gift Shop. He isn't always there."
+      claims: [re-alan-janet]
+    - n: 2
+      ru: "Отвезите его в бар La Medusa."
+      en: "Drive him to the La Medusa bar."
+      claims: [re-alan-janet]
+    - n: 3
+      ru: "Отвезите его к дому на Dolphin Drive и заберите $300."
+      en: "Drive him to the house on Dolphin Drive and collect $300."
+      claims: [re-alan-janet]
+  where:
+    ru: "Sunbelt Highway в Key Lento, у Billie's Gift Shop."
+    en: "Sunbelt Highway in Key Lento, by Billie's Gift Shop."
+    claims: [re-alan-janet]
+    location: landmark-billies-gifts
+  mark:
+    fact: re-alan-janet
+  spoiler: 1
+  chapter_min: 1
+
+- id: find-vr-gamer-watch
+  topic: random-events
+  title:
+    ru: "Заберите часы из дома у Key Lento Marina"
+    en: "Take the watch from the house by Key Lento Marina"
+  reward:
+    ru: "Часы B&G Ark Royal Quantum"
+    en: "A B&G Ark Royal Quantum watch"
+    claims: [re-vr-gamer-house-safe]
+  steps:
+    - n: 1
+      ru: "Загляните в дом у Key Lento Marina и проверьте, кто внутри."
+      en: "Look into the house by Key Lento Marina and see who's inside."
+      claims: [re-vr-gamer-house-safe]
+    - n: 2
+      ru: "Если там не игрок в VR-шлеме, уезжайте и вернитесь позже или загрузите сохранение."
+      en: "If it isn't a gamer in a VR headset, leave and come back later or reload a save."
+      claims: [re-vr-gamer-house-safe]
+    - n: 3
+      ru: "Когда застанете игрока, откройте сейф и заберите часы. Код источники не называют."
+      en: "Once the gamer is there, open the safe and take the watch. Sources don't give the code."
+      claims: [re-vr-gamer-house-safe]
+  where:
+    ru: "Дом у Key Lento Marina."
+    en: "The house by Key Lento Marina."
+    claims: [re-vr-gamer-house-safe]
+  when:
+    ru: "С главы 2."
+    en: "From Chapter 2."
+    claims: [re-vr-gamer-house-safe]
+  mark:
+    fact: re-vr-gamer-house-safe
+  spoiler: 2
+  chapter_min: 2

@@ -662,16 +662,18 @@ claims:
 
   - id: ch5-bridge-buttons
     statement:
-      ru: "На мосту выбор на PS5: треугольник Swim For It, R2 No Surrender; после Swim For It выйти из машины тоже треугольником."
-      en: "On the bridge on PS5: Triangle is Swim For It, R2 is No Surrender; after Swim For It, Triangle again gets you out of the car."
-    status: unverified
+      ru: "На мосту на PS5 треугольник выбирает Swim For It. Потом тем же треугольником выйдите из машины."
+      en: "On the bridge on PS5, Triangle picks Swim For It. Then press Triangle again to get out of the car."
+    status: verified
     confidence: low
     spoiler: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: gtaboom-end-of-the-road
-        note: "Треугольник и R2"
+        note: "Треугольник; R2 для No Surrender, но без источника уровня A или B"
       - source: meowdb-endings
-        note: "То же"
+        note: "То же, что у GTA BOOM"
+      - source: keengamer-end-of-the-road
+        note: "Треугольник и ещё раз треугольник, чтобы выйти"

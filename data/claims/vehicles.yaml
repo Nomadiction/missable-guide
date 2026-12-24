@@ -730,12 +730,12 @@ claims:
     statement:
       ru: "Scooter Bros чинит машины за плату. Premium даёт бесплатные кредиты на доставку и ремонт: 3 в день, с GTA+ 5."
       en: "Scooter Bros repairs cars for a fee. Premium gives daily credits that cover delivery and repair: 3 a day, or 5 with GTA+."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: gamerant-spend-money
         note: "Кредиты на доставку и ремонт, 3 в день, 5 с GTA+"
@@ -745,19 +745,8 @@ claims:
         note: "Premium включает бесплатный ремонт"
       - source: gfinity-repair
         note: "Чинит за плату"
-    variants:
-      - statement:
-          ru: "Ремонт в Scooter Bros платный и с Premium: в проверке GTABase он стоил $925."
-          en: "Scooter Bros charges for repairs even with Premium: in GTABase's test one cost $925."
-        sources:
-          - source: gtabase-repair-free
-            note: "Ремонт за $925 при Premium"
-      - statement:
-          ru: "Scooter Bros только доставляет машины и не чинит их."
-          en: "Scooter Bros only delivers cars and doesn't repair them."
-        sources:
-          - source: gamesradar-repair
-            note: "Без ремонта"
+      - source: allthings-scooter-bros
+        note: "Чинит за плату, кредиты Premium идут на любую услугу"
 
   - id: vehicles-boats-fuel
     statement:

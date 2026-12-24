@@ -10,6 +10,7 @@ import card_badges
 import datamodel
 import fact_chapters
 import guide_reference
+import hidden_trophies
 import source_checks
 from fact_dataset import Dataset, RecordVisibility, ShownRecord, TopicGroup
 from map_layout import COLUMN, ROW
@@ -26,6 +27,8 @@ from record_fields import (
 FACTS_KEY = "facts"
 # Key that holds the text when a bilingual field carries other keys, such as an ending requirement's claim.
 TEXT_KEY = "text"
+# Flag of a fact whose text names a trophy the game hides until it is earned.
+NAMES_HIDDEN_TROPHY_KEY = "names_hidden_trophy"
 # Fields of a source the app shows in the "Where from" block of a card.
 SOURCE_FIELDS = ("id", "name", "url", "tier")
 # Fields for the project's own bookkeeping, which never reach players whatever record carries them.
@@ -36,13 +39,14 @@ def build_main_file(dataset: Dataset, lang: str) -> dict:
     """Return the main file of one language from a dataset that passed datamodel.validate_dataset."""
     claims = _select_publishable_claims(dataset)
     records = _select_shown_records(dataset)
+    trophy_names = hidden_trophies.HiddenTrophyNames(dataset)
     badges = _collect_badges(dataset, claims, records)
     return {
         "lang": lang,
         "groups": [group.value for group in TopicGroup],
         "patches": _select_checked_patches(dataset, claims),
         "topics": [_build_topic(topic, claims, lang) for topic in dataset.topics.values()],
-        "facts": _build_facts(claims, dataset, badges, lang),
+        "facts": _build_facts(claims, dataset, badges, trophy_names, lang),
         "tips": [_build_tip(tip, visibility, dataset, lang) for tip, visibility in _select_shown_tips(dataset)],
         "guides": [_build_guide(guide, visibility, lang) for guide, visibility in _select_shown_guides(dataset)],
         **_build_record_lists(records, lang),
@@ -169,10 +173,19 @@ def _build_sections(sections: list[dict], claims: dict[str, dict], lang: str) ->
 
 
 def _build_facts(
-    claims: dict[str, dict], dataset: Dataset, badges: dict[str, card_badges.CardBadges], lang: str
+    claims: dict[str, dict],
+    dataset: Dataset,
+    badges: dict[str, card_badges.CardBadges],
+    trophy_names: hidden_trophies.HiddenTrophyNames,
+    lang: str,
 ) -> list[dict]:
     return [
-        _build_fact(claim, dataset.topics[claim["topic"]], badges[claim_id], lang) for claim_id, claim in claims.items()
+        {
+            **_build_fact(claim, dataset.topics[claim["topic"]], badges[claim_id], lang),
+            # Only on the few facts it is true for, since every fact carries the rest.
+            **({NAMES_HIDDEN_TROPHY_KEY: True} if trophy_names.find_in_claim(claim) else {}),
+        }
+        for claim_id, claim in claims.items()
     ]
 
 

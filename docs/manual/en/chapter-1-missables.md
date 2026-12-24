@@ -108,7 +108,6 @@ Sources disagree, so every variant is shown.
 
 - Variant 1: The game has eight optional missions you can miss: four in Chapter 1, two in Chapter 3 and two in Chapter 4. Sources: [GTABase, Missions List](https://www.gtabase.com/gta-6/missions/), [gta6pocket, Missions](https://gta6pocket.com/en/missions/), [ComicBook.com, Every Major Missable Mission Reward by Chapter](https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/).
 - Variant 2: The game has six optional missions you can miss. Sources: [GTABase, Missions List](https://www.gtabase.com/gta-6/missions/).
-- Variant 3: The game has five optional missions you can miss: two in Chapter 1, one in Chapter 3 and two in Chapter 4. Sources: [GameTrek, All Missable Missions](https://gmtreks.com/gta6/page/01M860AYMS5HQNQ9WTS1A0M4Q5).
 
 - Variant 1: Donnie's trailer is in the south of Key Lento. Sources: [PowerPyx, GTA 6 All Fence Locations](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/), [libertycity.net, Donnie's Trailer](https://libertycity.net/map/gta6/1437-donnies-trailer.html).
 - Variant 2: Donnie's trailer is in the middle of Key Lento. Sources: [gta.wiki, Fences](https://gta.wiki/w/Fences), [Gaming Deputy (France), GTA 6 Donnie's Trailer](https://www.gamingdeputy.com/france/gta-6-caravane-donnie-emplacement/).

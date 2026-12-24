@@ -89,6 +89,10 @@
   landmark_hint:
     ru: "Центр Key Lento, у полицейского участка, напротив банка Fleeca."
     en: "Central Key Lento, by the police station, across from Fleeca bank."
+  coord_source: gtadb-anchor
+  anchor: L1190
+  x: -2776.7
+  y: -6232.9
 
 - id: landmark-impound-hamlet
   title:
@@ -121,6 +125,10 @@
   landmark_hint:
     ru: "Butternut Road на юге города, у полицейского участка."
     en: "Butternut Road in the south of town, by the police station."
+  coord_source: gtadb-anchor
+  anchor: L411
+  x: -6239
+  y: 3120.5
 
 - id: landmark-impound-ocean-beach
   title:
@@ -136,6 +144,10 @@
   landmark_hint:
     ru: "У полицейского управления, напротив Harrison Harbor Rooftop Bar."
     en: "By the police department, opposite the Harrison Harbor Rooftop Bar."
+  coord_source: gtadb-anchor
+  anchor: L1293
+  x: 1483.4
+  y: 404.6
 
 - id: landmark-ghost-lighthouse
   title:
@@ -203,6 +215,10 @@
     ru: "Watson Bay. Здесь Андреа ждёт Люсию в начале The Missing Link."
     en: "Watson Bay. Andrea waits for Lucia here at the start of The Missing Link."
   available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L4585
+  x: -5270.6
+  y: -2959.2
 
 - id: landmark-venture-apartments
   title:
@@ -220,6 +236,10 @@
     ru: "Rockridge. Дом из миссии Bricked Up."
     en: "Rockridge. The building from the mission Bricked Up."
   available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L193
+  x: -1324.6
+  y: 638.7
 
 - id: landmark-raul-compound
   title:
@@ -236,3 +256,463 @@
     ru: "Stockyard. Здесь даёт задания Николь и стоит тренировочный сейф."
     en: "Stockyard. Nicole gives jobs here, and the practice safe is here too."
   available_from: chapter-3
+
+- id: landmark-mckittrick-farm
+  title:
+    ru: "Ферма Кайла Маккиттрика"
+    en: "Kyle McKittrick's farm"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sf-kyle-farm-pay
+  - sf-kyle-order
+  layer: landmark
+  region: ambrosia
+  landmark_hint:
+    ru: "Округ Kelly, к западу от Ambrosia. Здесь Кайл даёт задания."
+    en: "Kelly County, west of Ambrosia. Kyle gives his jobs here."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L4397
+  x: -3984.8
+  y: 4023.8
+
+- id: landmark-killtelligence
+  title:
+    ru: "Killtelligence Provisions"
+    en: "Killtelligence Provisions"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - hunting-veteran-hunted
+  layer: landmark
+  region: mount-kalaga
+  landmark_hint:
+    ru: "Магазин Брета в парке Mount Kalaga. Сюда везут добычу с охоты."
+    en: "Bret's shop in Mount Kalaga park. Bring your hunting kills here."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L4780
+  x: -2788.5
+  y: 7370.5
+
+- id: landmark-rusty-anchor
+  title:
+    ru: "Бар Rusty Anchor"
+    en: "Rusty Anchor bar"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - ch1-rusty-anchor-place
+  layer: landmark
+  region: leonida-keys
+  landmark_hint:
+    ru: "Север Key Lento, у воды."
+    en: "The north of Key Lento, by the water."
+  coord_source: gtadb-anchor
+  anchor: L325
+  x: -2259.0
+  y: -5270.0
+
+- id: landmark-community-center
+  title:
+    ru: "Общественный центр Key Lento"
+    en: "Key Lento Community Center"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - ch1-clock-out-place
+  layer: landmark
+  region: leonida-keys
+  landmark_hint:
+    ru: "Key Lento. Отсюда забирают Люсию с работы."
+    en: "Key Lento. This is where you pick Lucia up from work."
+  coord_source: gtadb-anchor
+  anchor: L761
+  x: -2123.9
+  y: -5359.9
+
+- id: landmark-skeeters
+  title:
+    ru: "Бар Skeeter's"
+    en: "Skeeter's bar"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - sf-kirk-start
+  layer: landmark
+  region: hamlet
+  landmark_hint:
+    ru: "Бар в Hamlet. Здесь висит листовка Кирка."
+    en: "A bar in Hamlet. Kirk's flyer is here."
+  coord_source: gtadb-anchor
+  anchor: L4719
+  x: -2590.9
+  y: -3875.4
+
+- id: landmark-franks-waffles
+  title:
+    ru: "Кафе Frank's Waffles"
+    en: "Frank's Waffles"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - sf-dr-merle
+  - sf-merle-meeting
+  layer: landmark
+  region: vice-city
+  district: tequesta
+  landmark_hint:
+    ru: "Tequesta. В кафе ждёт доктор Мерл."
+    en: "Tequesta. Dr. Merle waits inside."
+  coord_source: gtadb-anchor
+  anchor: L5809
+  x: -1207.5
+  y: -1222.3
+
+- id: landmark-delights
+  title:
+    ru: "Клуб Delights Cabaret"
+    en: "Delights Cabaret"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - ch2-delights-harley-card
+  - vicki-performance
+  layer: landmark
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Клуб в Port Gellhorn."
+    en: "A club in Port Gellhorn."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L629
+  x: -6373.0
+  y: 3576.8
+
+- id: landmark-avery-pawn
+  title:
+    ru: "Ломбард с сейфом: Avery Pawn"
+    en: "Pawn shop with a safe: Avery Pawn"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - ch2-avery-open
+  layer: landmark
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Ломбард в Port Gellhorn, сейф в заднем кабинете."
+    en: "A pawn shop in Port Gellhorn, the safe is in the back office."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L1104
+  x: -6370.0
+  y: 3838.7
+
+- id: landmark-capri-police
+  title:
+    ru: "Полиция Capri"
+    en: "Capri police station"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - re-capri-cage
+  - re-capri-start
+  layer: landmark
+  region: grassrivers
+  landmark_hint:
+    ru: "Участок в Capri."
+    en: "The police station in Capri."
+  coord_source: gtadb-anchor
+  anchor: L3685
+  x: -7040.5
+  y: 196.1
+
+- id: landmark-russo-memorial
+  title:
+    ru: "Мемориал Friends of Freedom"
+    en: "Friends of Freedom memorial"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - re-russo-start
+  layer: landmark
+  region: vice-city
+  district: downtown
+  landmark_hint:
+    ru: "Downtown. Здесь стоит Хосе Бермудес."
+    en: "Downtown. Jose Bermudez stands here."
+  coord_source: gtadb-anchor
+  anchor: L6556
+  x: -366.2
+  y: -85.3
+
+- id: landmark-marbelle
+  title:
+    ru: "Отель Marbelle"
+    en: "Marbelle Hotel"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - re-marbelle-hotel-safe
+  layer: landmark
+  region: vice-city
+  district: crosstown
+  landmark_hint:
+    ru: "Заброшенный отель на NW 8th Street, на юге Crosstown."
+    en: "An abandoned hotel on NW 8th Street, in the south of Crosstown."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L1690
+  x: -648.3
+  y: 664.6
+
+- id: landmark-ocean-view
+  title:
+    ru: "Отель Ocean View"
+    en: "Ocean View hotel"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-in-the-beginning
+  layer: landmark
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Ocean Beach. Бар на крыше."
+    en: "Ocean Beach. The bar is on the roof."
+  coord_source: gtadb-anchor
+  anchor: L36
+  x: 1945.7
+  y: 653.6
+
+- id: landmark-el-rincon
+  title:
+    ru: "Ресторан El Rincón Notorio"
+    en: "El Rincón Notorio restaurant"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - sf-yago-bumper
+  - sf-yago-finale-fate
+  layer: landmark
+  region: vice-city
+  district: little-cuba
+  landmark_hint:
+    ru: "Little Cuba. Задания Яго, вход в финал через заднюю дверь."
+    en: "Little Cuba. Yago's jobs, the finale starts at the back door."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L2824
+  x: -1166.9
+  y: 16.9
+
+- id: landmark-richardson
+  title:
+    ru: "Richardson Jewelry & Diamonds"
+    en: "Richardson Jewelry & Diamonds"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - trophy-sneakthief-store
+  - jewelry-job-codes
+  layer: landmark
+  region: vice-city
+  district: downtown
+  landmark_hint:
+    ru: "Downtown, задняя дверь в переулке."
+    en: "Downtown, the back door is in the alley."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L7163
+  x: -684.8
+  y: -98.6
+
+- id: landmark-payday-little-cuba
+  title:
+    ru: "Payday Loans в Little Cuba"
+    en: "Payday Loans in Little Cuba"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - bad-luck-trophy
+  - bad-luck-back-garage
+  layer: landmark
+  region: vice-city
+  district: little-cuba
+  landmark_hint:
+    ru: "Little Cuba, сзади вход через гараж."
+    en: "Little Cuba, you can get in through the garage at the back."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L6315
+  x: -1292.8
+  y: 443.9
+
+- id: landmark-sunrise-autos
+  title:
+    ru: "Салон Sunrise Premium Autos"
+    en: "Sunrise Premium Autos"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - trophy-capital-offense
+  layer: landmark
+  region: vice-city
+  district: southside
+  landmark_hint:
+    ru: "El Joven Boulevard в Southside. Синяя Banshee стоит в зале."
+    en: "El Joven Boulevard in Southside. The blue Banshee is in the showroom."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L1593
+  x: -1618.1
+  y: -1810.4
+
+- id: landmark-lake-bonner
+  title:
+    ru: "Озеро Lake Bonner"
+    en: "Lake Bonner"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - re-karen-start
+  layer: landmark
+  region: waning-sands
+  landmark_hint:
+    ru: "Посёлок у озера в Waning Sands, приезжайте после полуночи."
+    en: "A neighborhood by the lake in Waning Sands, come after midnight."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L1235
+  x: 44.3
+  y: 3525.2
+
+- id: landmark-evergreen-cabin
+  title:
+    ru: "Evergreen Cabin"
+    en: "Evergreen Cabin"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - re-evergreen-cabin
+  layer: landmark
+  region: mount-kalaga
+  landmark_hint:
+    ru: "Озеро Tallaloko. Дверь на втором этаже с кодом."
+    en: "Lake Tallaloko. The upstairs door has a keypad."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L5380
+  x: -2022.9
+  y: 7286.0
+
+- id: landmark-oceanarium
+  title:
+    ru: "Океанариум"
+    en: "Oceanarium"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - sf-dodos-order
+  layer: landmark
+  region: vice-city
+  landmark_hint:
+    ru: "Остров Catalan Key. Здесь начинается цепочка Dodos Rising."
+    en: "Catalan Key. The Dodos Rising chain can start here."
+  coord_source: gtadb-anchor
+  anchor: L2026
+  x: -0.9
+  y: -1751.4
+
+- id: landmark-sundown
+  title:
+    ru: "Аэродром Sundown"
+    en: "Sundown Private Airfield"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - vehicles-aircraft-not-owned
+  layer: landmark
+  region: waning-sands
+  landmark_hint:
+    ru: "Частный аэродром в округе Leonard."
+    en: "A private airfield in Leonard County."
+  coord_source: gtadb-anchor
+  anchor: L1566
+  x: -817.3
+  y: 4359.7
+
+- id: landmark-heathcliff
+  title:
+    ru: "Дом на Catalan Island: Heathcliff Heights"
+    en: "Building on Catalan Island: Heathcliff Heights"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - ch4-eddie-building-place
+  layer: landmark
+  region: vice-city
+  landmark_hint:
+    ru: "Дом на Catalan Island. Эдди ждёт у лифта."
+    en: "A building on Catalan Island. Eddie waits by the elevator."
+  available_from: chapter-4
+  coord_source: gtadb-anchor
+  anchor: L150
+  x: 305.6
+  y: 1125.2
+
+- id: landmark-vyb
+  title:
+    ru: "Клуб VYB"
+    en: "Club VYB"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - ch4-vyb-place
+  layer: landmark
+  region: vice-beach
+  landmark_hint:
+    ru: "Клуб внутри отеля Doigt d'Or в Vice Beach."
+    en: "The club inside the Doigt d'Or hotel in Vice Beach."
+  available_from: chapter-4
+  coord_source: gtadb-anchor
+  anchor: L5242
+  x: 1925.4
+  y: 1162.5
+
+- id: landmark-hamlet-pawn
+  title:
+    ru: "Ломбард в Hamlet"
+    en: "Hamlet pawn shop"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - unique-marabunta-hobo
+  layer: landmark
+  region: hamlet
+  landmark_hint:
+    ru: "Hamlet. За ломбардом стоит склад."
+    en: "Hamlet. The warehouse is behind the pawn shop."
+  coord_source: gtadb-anchor
+  anchor: L6097
+  x: -2545.1
+  y: -3629.2
+
+- id: landmark-billies-gifts
+  title:
+    ru: "Billie's Gift Shop"
+    en: "Billie's Gift Shop"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - re-alan-janet
+  layer: landmark
+  region: leonida-keys
+  landmark_hint:
+    ru: "Sunbelt Highway в Key Lento."
+    en: "Sunbelt Highway in Key Lento."
+  coord_source: gtadb-anchor
+  anchor: L1186
+  x: -2378.7
+  y: -5861.9

@@ -432,19 +432,23 @@ claims:
 
   - id: joey-call-repair
     statement:
-      ru: "Если позвонить Джоуи, он бесплатно починит Ganado Джейсона и пригонит его."
-      en: "If you call Joey, he repairs Jason's Ganado for free and brings it to you."
-    status: unverified
+      ru: "Позвоните Джоуи, и он починит Ganado Джейсона и пригонит его."
+      en: "Call Joey, and he repairs Jason's Ganado and brings it to you."
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: meowdb-joey
         note: "Звонок для ремонта и доставки"
       - source: clutchpoints-repair
         note: "Джоуи можно вызвать по телефону"
+      - source: keengamer-phone-contacts
+        note: "Чинит и пригоняет Ganado"
+      - source: gtaboom-just-a-scratch
+        note: "Джоуи чинит Ganado по звонку"
 
   - id: standout-registration
     statement:

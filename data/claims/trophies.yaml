@@ -51,6 +51,7 @@ sections:
       - trophy-tank-place
       - trophy-sneakthief-store
       - trophy-sneakthief-code
+      - trophy-catch-me-gate
   - id: misc
     title:
       ru: "За занятия и находки"
@@ -714,3 +715,19 @@ claims:
         note: "Без напарника"
       - source: stealthygaming-ufo
         note: "То же"
+
+  - id: trophy-catch-me-gate
+    statement:
+      ru: "Для Catch Me If You Can берите самолёт, который стоит у выхода на посадку, а не на полосе, и улетите от VCIA подальше: одни пишут про километр, другие про несколько миль."
+      en: "For Catch Me If You Can, take a plane parked at a departure gate, not one on the runway, and fly well away from VCIA: some say about a kilometer, others a few miles."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-trophy
+        note: "Самолёт с телетрапом, несколько миль"
+      - source: thegamer-trophy-guide
+        note: "У выхода, около километра"

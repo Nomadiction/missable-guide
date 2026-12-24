@@ -35,6 +35,7 @@
     ru: "Дом Heathcliff Heights на острове Catalan Island в Vice City."
     en: "The Heathcliff Heights building on Catalan Island in Vice City."
     claims: [ch4-eddie-building-place]
+    location: landmark-heathcliff
   when:
     ru: "Приглашение придёт через несколько игровых дней после Pool Day. Успейте до Sunset."
     en: "The invitation comes a few in-game days after Pool Day. Go before Sunset."
@@ -86,6 +87,7 @@
     ru: "Аэродром Sundown Private Airfield в Leonard County, комната за красной дверью в ангаре."
     en: "Sundown Private Airfield in Leonard County, the room behind the red door in the hangar."
     claims: [sf-pilot-pete, ch4-kz59]
+    location: landmark-sundown
   when:
     ru: "Только в миссии Passing the Torch, пока вы не сели в самолёт."
     en: "Only in the mission Passing the Torch, before you board the plane."
@@ -236,6 +238,7 @@
     ru: "Club VYB в отеле Doigt d'Or в Vice Beach, студия за комнатой Storage Room."
     en: "Club VYB in the Doigt d'Or hotel in Vice Beach, the studio behind the Storage Room."
     claims: [ch4-vyb-place, ch4-k17-route]
+    location: landmark-vyb
   when:
     ru: "В самом конце миссии Headliners, пока вы не ушли из клуба."
     en: "At the very end of the mission Headliners, before you leave the club."

@@ -169,6 +169,8 @@
     en: "Spin On This!"
   spoiler: 2
   chapter_min: 3
+  # The same words name Tyrone's job and the laundry, so only "the Spin On This! trophy" names the trophy.
+  title_is_common: true
   claims:
   - trophy-spin-on-this
   - sf-tyrone
@@ -288,7 +290,9 @@
   chapter_min: 1
   claims:
   - trophy-personal-best
+  - trophies-hidden-count
   grade: bronze
+  hidden: true
 - id: actions-speak-louder
   title:
     ru: "Actions Speak Louder"

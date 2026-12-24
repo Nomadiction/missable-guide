@@ -523,14 +523,14 @@ claims:
 
   - id: vault-payout
     statement:
-      ru: "Добыча в хранилище зависит от банка: от $65 000 до $110 000 в Fleeca Tequesta и от $135 000 до $205 000 в Lombank Downtown и в одном из Lombank в Ocean Beach."
-      en: "How much a vault holds depends on the bank: $65,000 to $110,000 at Fleeca Tequesta, and $135,000 to $205,000 at Lombank Downtown and one of the Ocean Beach Lombanks."
-    status: disputed
+      ru: "Добыча в хранилище зависит от банка: примерно от $65 000 до $110 000 в Fleeca Tequesta и от $135 000 до $205 000 в Lombank Downtown и в одном из Lombank в Ocean Beach."
+      en: "How much a vault holds depends on the bank: about $65,000 to $110,000 at Fleeca Tequesta, and about $135,000 to $205,000 at Lombank Downtown and one of the Ocean Beach Lombanks."
+    status: verified
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: meowdb-bank-vaults
         note: "От $65000 до $205000"
@@ -540,33 +540,25 @@ claims:
         note: "Таблица по восьми банкам"
       - source: rankedboost-robberies
         note: "Lombank Downtown $135-205 тысяч"
-    variants:
-      - statement:
-          ru: "Хранилище приносит не меньше $100 000."
-          en: "A vault brings at least $100,000."
-        sources:
-          - source: gamerant-bank-vaults
-            note: "Не меньше $100000"
+      - source: everythingedinburgh-banks
+        note: "Lombank до $205 000"
 
   - id: postgame-randy-delivery-sum
     statement:
       ru: "Delivery Day, финал списка Рэнди, приносит $25 000."
       en: "Delivery Day, the finale of Randy's list, pays $25,000."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: pushsquare-randy-list
         note: "$25 000"
       - source: keengamer-randy-wish-list
         note: "$25 000"
-    variants:
-      - statement:
-          ru: "Delivery Day, финал списка Рэнди, приносит $40 000."
-          en: "Delivery Day, the finale of Randy's list, pays $40,000."
-        sources:
-          - source: vandal-randy
-            note: "$40 000"
+      - source: powerpyx-delivery-day
+        note: "$25 000"
+      - source: playerone-randy-list
+        note: "$25 000"

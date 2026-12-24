@@ -180,21 +180,65 @@ claims:
 
   - id: leonard-places
     statement:
-      ru: "В округе Leonard нет ни одного из шести мест, которые называли в анонсах. Главные места там Waning Sands и Lake Leonida."
-      en: "Leonard County has none of the six places named in the reveals. Its main places are Waning Sands and Lake Leonida."
+      ru: "В округе Leonard нет ни одного из шести мест, которые называли в анонсах. Там лежат озеро Lake Leonida и городки Waning Sands и Belville."
+      en: "Leonard County has none of the six places named in the reveals. It holds Lake Leonida and the towns of Waning Sands and Belville."
     status: verified
     confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-24
     sources:
       - source: beebom-map
-        note: "Leonard: Lake Leonida, Waning Sands"
+        note: "Leonard: Lake Leonida, Waning Sands, Belville"
       - source: svg-map-guide
-        note: "Waning Sands у Lake Leonida"
+        note: "Waning Sands у Lake Leonida, Belville второй город округа"
       - source: keengamer-impound
         note: "Стоянка шерифа в Waning Sands"
+
+  - id: belville-county
+    statement:
+      ru: "Belville это жилой городок на юге округа Leonard, недалеко от Lake Leonida."
+      en: "Belville is a residential town in the south of Leonard County, near Lake Leonida."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: svg-map-guide
+        note: "Жилой город в Leonard у озера"
+      - source: beebom-garages
+        note: "Гараж на западе Belville, юг округа Leonard"
+      - source: gtawiki-belville
+        note: "Город на юге Leonard, рядом с озером"
+      - source: beebom-map
+        note: "Belville под Leonard"
+      - source: vgc-property
+        note: "Гараж Persistence Road в Belville, Leonard County"
+
+  - id: millport-county
+    statement:
+      ru: "Millport это небольшой промышленный городок в округе Lummox, недалеко от озера Tallaloko."
+      en: "Millport is a small industrial town in Lummox County, near Lake Tallaloko."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: svg-map-guide
+        note: "Промышленный город в Lummox у озера Tallaloko"
+      - source: gtawiki-millport
+        note: "Небольшой портовый город с бумажной фабрикой, Lummox"
+      - source: vice-stat-boosts
+        note: "Стройка у озера Tallaloko севернее города"
+      - source: keengamer-ch4-guide
+        note: "Бар Jacob's Tavern в Millport, Lummox County"
+      - source: powerpyx-bad-driver
+        note: "Millport в Lummox County"
 
   - id: hamlet-county
     statement:

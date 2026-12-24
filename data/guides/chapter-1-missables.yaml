@@ -533,6 +533,7 @@
     ru: "Key Lento Community Center в Key Lento."
     en: "The Key Lento Community Center in Key Lento."
     claims: [ch1-clock-out-place]
+    location: landmark-community-center
   when:
     ru: "На следующий игровой день после Day Release, строго до 16:00. Время видно у миникарты и в телефоне."
     en: "The in-game day after Day Release, strictly before 4 PM. The time shows by the minimap and on the phone."
@@ -591,6 +592,7 @@
     ru: "Бар Rusty Anchor на севере Key Lento, у воды."
     en: "The Rusty Anchor bar in the north of Key Lento, by the water."
     claims: [ch1-rusty-anchor-place]
+    location: landmark-rusty-anchor
   when:
     ru: "После Day Release и до встречи с Брайаном в миссии Swamped. Футболку и кепку заберите до Tourist Trap."
     en: "After Day Release and before you meet Brian for the mission Swamped. Collect the T-shirt and cap before Tourist Trap."

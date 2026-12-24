@@ -1,0 +1,174 @@
+# Карточки уникального и бесплатного оружия: где лежит и как забрать.
+# Каждая строка опирается на проверенные утверждения из data/claims/ (поле claims).
+
+- id: take-swamp-guns
+  topic: weapons-unique
+  title:
+    ru: "Заберите два ружья в хижинах Pelican Valley"
+    en: "Take two guns from the Pelican Valley cabins"
+  reward:
+    ru: "Swamp Bait Akulus и Cruel Huntsman's SM-69"
+    en: "The Swamp Bait Akulus and the Cruel Huntsman's SM-69"
+    claims: [unique-hunter-cabin-pair]
+  steps:
+    - n: 1
+      ru: "Приплывите на лодке в болота Pelican Valley: в воде аллигаторы."
+      en: "Go to the Pelican Valley swamps by boat: there are alligators in the water."
+      claims: [unique-hunter-cabin-pair, ch1-crab-outpost-loot]
+    - n: 2
+      ru: "Возьмите Swamp Bait Akulus в разрушенной хижине у воды."
+      en: "Take the Swamp Bait Akulus in the ruined cabin by the water."
+      claims: [unique-hunter-cabin-pair]
+    - n: 3
+      ru: "Возьмите Cruel Huntsman's SM-69 на мостках охотничьей хижины."
+      en: "Take the Cruel Huntsman's SM-69 on the walkway of the hunting cabin."
+      claims: [unique-hunter-cabin-pair]
+  where:
+    ru: "Болота Pelican Valley."
+    en: "The Pelican Valley swamps."
+    claims: [unique-hunter-cabin-pair]
+  when:
+    ru: "С главы 1."
+    en: "From Chapter 1."
+    claims: [unique-hunter-cabin-pair]
+  mark:
+    fact: unique-hunter-cabin-pair
+  spoiler: 2
+  chapter_min: 1
+
+- id: loot-crab-outpost
+  topic: weapons-unique
+  title:
+    ru: "Обчистите заброшенную станцию в Gullet Marsh"
+    en: "Loot the abandoned outpost in Gullet Marsh"
+  reward:
+    ru: "Crabshack VF5, около $1 100 и гидроцикл"
+    en: "The Crabshack VF5, about $1,100 and a jet ski"
+    claims: [ch1-crab-outpost-loot]
+  steps:
+    - n: 1
+      ru: "Плывите на лодке к станции в Gullet Marsh: к юго-западу от надписи Pelican Valley на карте, к северу от островов Keys."
+      en: "Take a boat to the outpost in Gullet Marsh: southwest of the Pelican Valley label on the map, north of the Keys."
+      claims: [ch1-crab-outpost-loot]
+    - n: 2
+      ru: "Введите на компьютере пароль CLEAVES."
+      en: "Enter the password CLEAVES on the computer."
+      claims: [ch1-crab-outpost-codes]
+    - n: 3
+      ru: "Откройте сейф кодом 0072: внутри около $1 100."
+      en: "Open the safe with 0072: it has about $1,100."
+      claims: [ch1-crab-outpost-codes, ch1-crab-outpost-loot]
+    - n: 4
+      ru: "Откройте дверь лодочного сарая кодом 0212."
+      en: "Open the boathouse door with 0212."
+      claims: [ch1-crab-outpost-codes]
+    - n: 5
+      ru: "Заберите Crabshack VF5, сумку с помеченными купюрами и гидроцикл."
+      en: "Take the Crabshack VF5, the bag of marked bills and the jet ski."
+      claims: [ch1-crab-outpost-loot, unique-crabshack-vf5]
+  where:
+    ru: "Gullet Marsh в Pelican Valley."
+    en: "Gullet Marsh in Pelican Valley."
+    claims: [ch1-crab-outpost-loot, unique-crabshack-vf5]
+  when:
+    ru: "С главы 1."
+    en: "From Chapter 1."
+    claims: [ch1-crab-outpost-loot]
+  mark:
+    fact: unique-crabshack-vf5
+  covers:
+    facts:
+      - ch1-crab-outpost-loot
+      - ch1-crab-outpost-codes
+  spoiler: 2
+  chapter_min: 1
+
+- id: pick-free-hamlet-shotgun
+  topic: weapons-unique
+  title:
+    ru: "Заберите Marabunta Grande Hobo в Hamlet"
+    en: "Take the Marabunta Grande Hobo in Hamlet"
+  reward:
+    ru: "Marabunta Grande Hobo"
+    en: "The Marabunta Grande Hobo"
+    claims: [unique-marabunta-hobo]
+  steps:
+    - n: 1
+      ru: "Обойдите ломбард в Hamlet и зайдите на склад за ним."
+      en: "Go around the pawn shop in Hamlet and into the warehouse behind it."
+      claims: [unique-marabunta-hobo]
+    - n: 2
+      ru: "Найдите на складе Marabunta Grande Hobo и заберите бесплатно."
+      en: "Find the Marabunta Grande Hobo in the warehouse and take it for free."
+      claims: [unique-marabunta-hobo]
+  where:
+    ru: "Склад за ломбардом в Hamlet."
+    en: "The warehouse behind the pawn shop in Hamlet."
+    claims: [unique-marabunta-hobo]
+    location: landmark-hamlet-pawn
+  mark:
+    fact: unique-marabunta-hobo
+  spoiler: 2
+  chapter_min: 1
+
+- id: drop-couch-for-mustang
+  topic: weapons-unique
+  title:
+    ru: "Спустите диван с дерева и получите Mustang"
+    en: "Bring down the couch and get the Mustang"
+  reward:
+    ru: "Couch Potato Mustang .357"
+    en: "The Couch Potato Mustang .357"
+    claims: [unique-couch-potato-mustang]
+  steps:
+    - n: 1
+      ru: "Найдите трейлер на Tanglewood Lane в Port Gellhorn: рядом на дереве висит диван."
+      en: "Find the trailer on Tanglewood Lane in Port Gellhorn: a couch hangs in the tree next to it."
+      claims: [unique-couch-potato-mustang]
+    - n: 2
+      ru: "Спустите диван с дерева. Чем именно, источники не уточняют."
+      en: "Get the couch down from the tree. Sources don't say how."
+      claims: [unique-couch-potato-mustang]
+    - n: 3
+      ru: "Сядьте на диван и заберите Couch Potato Mustang .357."
+      en: "Sit on the couch and take the Couch Potato Mustang .357."
+      claims: [unique-couch-potato-mustang]
+  where:
+    ru: "Tanglewood Lane в Port Gellhorn."
+    en: "Tanglewood Lane in Port Gellhorn."
+    claims: [unique-couch-potato-mustang]
+  mark:
+    fact: unique-couch-potato-mustang
+  spoiler: 2
+  chapter_min: 1
+
+- id: take-gun-nut-rifle
+  topic: weapons
+  title:
+    ru: "Заберите снайперскую винтовку в Key Lento"
+    en: "Take the sniper rifle in Key Lento"
+  reward:
+    ru: "Снайперская винтовка Gun Nut SMS-01"
+    en: "The Gun Nut SMS-01 sniper rifle"
+    claims: [crime-gun-nut-house]
+  steps:
+    - n: 1
+      ru: "Достаньте оружие до того, как зайдёте в дом на юго-востоке Key Lento: хозяин вооружён и нападёт."
+      en: "Draw a weapon before you enter the house in southeast Key Lento: the owner is armed and attacks."
+      claims: [crime-gun-nut-house]
+    - n: 2
+      ru: "Разберитесь с хозяином и заберите Gun Nut SMS-01."
+      en: "Deal with the owner and take the Gun Nut SMS-01."
+      claims: [crime-gun-nut-house]
+  where:
+    ru: "Дом на юго-востоке Key Lento."
+    en: "A house in southeast Key Lento."
+    claims: [crime-gun-nut-house]
+  when:
+    ru: "С главы 1."
+    en: "From Chapter 1."
+    claims: [crime-gun-nut-house]
+  mark:
+    fact: crime-gun-nut-house
+  spoiler: 1
+  chapter_min: 1

@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 3.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-18.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
 ## Советы
 
@@ -48,6 +48,7 @@
 - The End of the Road начинается сама в ангаре Брайана в Key Lento. На шаге выбора оружия возьмите оружие, бронежилеты и взрывчатку: это последний шанс перед долгим боем. Источники: [VGC, GTA 6 The End of the Road walkthrough](https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/), [PowerPyx, GTA 6 The End of the Road Walkthrough](https://www.powerpyx.com/?p=369873), [GTA BOOM, GTA 6 End of the Road walkthrough](https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2), [games.gg, The End of the Road walkthrough (bridge choice)](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-end-of-the-road-walkthrough-bridge-choice/). Уверенность: средняя.
 - В The End of the Road Люсия прикрывает с вертолёта, а Джейсон пробивается через пентхаус Джорджо к жёсткому диску. Потом Люсия уходит с падающего крана, и Джейсон вытаскивает её из-под завала в гараже. Оба уезжают от вертолёта: в прыжке стреляйте по его экипажу. Источники: [VGC, GTA 6 The End of the Road walkthrough](https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/), [PowerPyx, GTA 6 The End of the Road Walkthrough](https://www.powerpyx.com/?p=369873), [GTA BOOM, GTA 6 End of the Road walkthrough](https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2). Уверенность: средняя.
 - В The End of the Road после башни пара едет к Кэлу на Keys, но там небезопасно. Дальше они едут на Fleming Key, где полиция перекрывает мост и появляется последний выбор. Источники: [PowerPyx, GTA 6 The End of the Road Walkthrough](https://www.powerpyx.com/?p=369873), [GTA BOOM, GTA 6 End of the Road walkthrough](https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2), [VGC, GTA 6 The End of the Road walkthrough](https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/). Уверенность: средняя.
+- На мосту на PS5 треугольник выбирает Swim For It. Потом тем же треугольником выйдите из машины. Источники: [GTA BOOM, GTA 6 End of the Road walkthrough](https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2), [NiaDB, GTA 6 Endings](https://meowdb.com/gta6/endings), [KeenGamer, The End of the Road walkthrough](https://www.keengamer.com/articles/guides/gta-6-the-end-of-the-road-walkthrough/). Уверенность: низкая.
 
 ## Спорное
 

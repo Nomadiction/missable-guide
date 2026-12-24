@@ -721,3 +721,461 @@ claims:
         note: "Бить по клетке, пока не откроется, машина справа от выхода"
       - source: vgc-capri-secret
         note: "Выбить клетку или забрать ключи, машина снаружи"
+
+  - id: re-karen-start
+    statement:
+      ru: "У озера Lake Bonner в Waning Sands соседка убивает жильцов за нарушение правил посёлка. Тела видно только после полуночи, метки на карте нет. У каждой жертвы прочитайте записку."
+      en: "At Lake Bonner in Waning Sands, a neighbor kills residents for breaking the community rules. The bodies only appear after midnight, and there's no map marker. Read the note at each victim."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-karen
+        note: "После полуночи, четыре жертвы"
+      - source: keengamer-karen
+        note: "То же, записку читать у каждой"
+
+  - id: re-karen-three
+    statement:
+      ru: "Первые три жертвы у Lake Bonner лежат в самом посёлке: у стены за домом на южном краю, в гараже дома на севере и у бассейна на юго-западе."
+      en: "The first three victims at Lake Bonner are inside the neighborhood: by the wall behind a house at the south end, in the garage of a house in the north and by a pool in the southwest."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-karen
+        note: "Юг, север, юго-запад"
+      - source: keengamer-karen
+        note: "Те же три дома"
+
+  - id: re-karen-container
+    statement:
+      ru: "Четвёртая жертва у Lake Bonner лежит в контейнере SCOOP на стройке рядом с посёлком. Вскройте его Cut-off Tool."
+      en: "The fourth victim at Lake Bonner is in a SCOOP container at the construction site next to the neighborhood. Open it with the Cut-off Tool."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-karen
+        note: "Контейнер SCOOP на стройке, Cut-Off Tool"
+      - source: keengamer-karen
+        note: "То же, рядом бульдозер"
+
+  - id: re-karen-house
+    statement:
+      ru: "Дом убийцы у Lake Bonner стоит на северо-западе посёлка, в конце улицы. Парадная дверь заперта, вход сбоку. Достаньте оружие до того, как возьмёте со стола правила посёлка: тогда она нападёт с перцовым баллончиком и ножом."
+      en: "The killer's house at Lake Bonner is in the northwest of the neighborhood, at the end of the street. The front door is locked, so use the side one. Draw a weapon before you pick up the community rules: that's when she attacks with pepper spray and a knife."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-karen
+        note: "Боковая дверь, оружие заранее"
+      - source: keengamer-karen
+        note: "То же"
+
+  - id: re-karen-bike
+    statement:
+      ru: "После боя в доме у Lake Bonner можно забрать мотоцикл убийцы."
+      en: "After the fight in the house at Lake Bonner, you can take the killer's motorcycle."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-karen
+        note: "Мотоцикл можно угнать"
+      - source: keengamer-karen
+        note: "Maibatsu Memorial Sanchez в гараже"
+
+  - id: re-manhunt-island
+    statement:
+      ru: "Hyde Island лежит на севере Lummox County, у устья реки Moreau. Если вы приплыли сами, ходите по острову пешком, пока в вас не попадёт дротик со снотворным."
+      en: "Hyde Island is in northern Lummox County, near the mouth of the Moreau River. If you sail there yourself, walk around the island until a tranquilizer dart hits you."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-manhunt
+        note: "Устье Moreau, дротик"
+      - source: screenrant-couch-manhunt
+        note: "То же"
+      - source: keengamer-manhunt
+        note: "То же"
+
+  - id: re-manhunt-weapons
+    statement:
+      ru: "На Hyde Island вы без оружия. Пистолет с двумя патронами лежит под навесом с фонарём прямо перед вами, дробовик наверху составленных контейнеров."
+      en: "On Hyde Island you start unarmed. A pistol with two bullets is in the lit shelter right ahead, and a shotgun is on top of the stacked containers."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-manhunt
+        note: "Пистолет, потом дробовик наверху"
+      - source: screenrant-couch-manhunt
+        note: "То же"
+      - source: keengamer-manhunt
+        note: "То же"
+
+  - id: re-manhunt-dog
+    statement:
+      ru: "На Hyde Island вас ищет собака Охотника. Убейте её первой: в темноте её выдаёт красный огонёк на ошейнике, а попасть поможет Focus."
+      en: "On Hyde Island the Hunter's dog tracks you. Kill it first: a red light on its collar gives it away in the dark, and Focus helps you hit it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-manhunt
+        note: "Красный огонёк, Focus"
+      - source: screenrant-couch-manhunt
+        note: "То же"
+      - source: keengamer-manhunt
+        note: "Сначала собака"
+
+  - id: re-manhunt-hunter
+    statement:
+      ru: "Охотник на Hyde Island в тяжёлой броне, в темноте видно зелёное свечение его очков. Ждите его в укрытии и стреляйте из дробовика, когда подойдёт. Возьмите с собой хотя бы пять или шесть патронов."
+      en: "The Hunter on Hyde Island wears heavy armor, and his goggles glow green in the dark. Wait for him in cover and use the shotgun when he gets close. Have at least five or six shells."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-manhunt
+        note: "Дробовик вблизи, 5-6 патронов"
+      - source: screenrant-couch-manhunt
+        note: "То же"
+
+  - id: re-manhunt-boathouse
+    statement:
+      ru: "После Охотника идите к лодочному сараю на западе Hyde Island. В лодке лежит сумка: в ней ваши вещи и деньги, и она снимает взрывной ошейник. До этого с острова не уплыть."
+      en: "After the Hunter, go to the boathouse in the west of Hyde Island. A bag in the boat has your gear and the money, and it takes the explosive collar off. You can't leave the island before that."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-manhunt
+        note: "Сумка в лодке, ошейник"
+      - source: screenrant-couch-manhunt
+        note: "Западный сарай, ошейник не даёт уплыть"
+      - source: keengamer-manhunt
+        note: "То же"
+
+  - id: re-ghost-ship-gear
+    statement:
+      ru: "К маяку с призраками на Little Hardin Island плывите поздно вечером или ночью на лодке со снаряжением для дайвинга. Возьмите металлоискатель: под водой темно."
+      en: "Sail to the ghost lighthouse on Little Hardin Island late in the evening or at night, in a boat with scuba gear. Bring the metal detector: it's dark underwater."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-ghost-ship
+        note: "После 22:00, лодка с аквалангом"
+      - source: keengamer-ghost-ship
+        note: "Около полуночи, то же снаряжение"
+
+  - id: re-ghost-ship-wreck
+    statement:
+      ru: "За Cursed Knife плывите на восток от маяка, пока не сгустится туман и не заглохнет мотор. Там ныряйте и ищите затонувшую лодку по металлоискателю."
+      en: "For the Cursed Knife, sail east of the lighthouse until fog rolls in and the engine dies. Dive there and find the sunken boat with the metal detector."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-ghost-ship
+        note: "Туман, мотор глохнет, металлоискатель"
+      - source: keengamer-ghost-ship
+        note: "То же"
+
+  - id: re-ghost-ship-sight
+    statement:
+      ru: "С ножом вернитесь к маяку до рассвета, поднимитесь наверх и посмотрите в бинокль на северо-восток: там появится корабль-призрак."
+      en: "With the knife, return to the lighthouse before dawn, climb to the top and look northeast through binoculars: the ghost ship appears there."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-ghost-ship
+        note: "После часа ночи, северо-восток"
+      - source: keengamer-ghost-ship
+        note: "До рассвета, северо-восток"
+
+  - id: re-russo-power
+    statement:
+      ru: "В обоих бункерах президента Руссо сначала включите электричество рубильником, потом ищите остальное."
+      en: "In both President Russo bunkers, turn the power on at the switch first, then look for everything else."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-russo-bunker
+        note: "Щиток в обоих бункерах"
+      - source: powerpyx-brainwash
+        note: "Рубильник в обоих бункерах"
+
+  - id: re-russo-hatch-place
+    statement:
+      ru: "Второй бункер президента Руссо спрятан в лесу у Big Pine, к северу от Grassrivers: ищите люк в земле, клавиатура висит на дереве рядом."
+      en: "The second President Russo bunker is hidden in the woods near Big Pine, north of Grassrivers: look for a hatch in the ground, with the keypad on a tree next to it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-russo-bunker
+        note: "Лес у Big Pine, клавиатура на дереве"
+      - source: powerpyx-brainwash
+        note: "То же"
+
+  - id: re-russo-shutter
+    statement:
+      ru: "Во втором бункере президента Руссо проползите под приоткрытой заслонкой в комнату управления: красная кнопка открывает ангар."
+      en: "In the second President Russo bunker, crouch under the half-open shutter into the control room: the red button opens the hangar."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-russo-bunker
+        note: "Пролезть, красная кнопка"
+      - source: powerpyx-brainwash
+        note: "То же"
+
+  - id: re-russo-tank-respawn
+    statement:
+      ru: "Танк Hauners Ridgway из бункера президента Руссо появляется там снова."
+      en: "The Hauners Ridgway tank from the President Russo bunker respawns there."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-russo-bunker
+        note: "Появляется снова"
+    variants:
+      - statement:
+          ru: "Танк Hauners Ridgway из бункера президента Руссо пропадает насовсем после первой поездки."
+          en: "The Hauners Ridgway tank from the President Russo bunker is gone for good after the first drive."
+        sources:
+          - source: powerpyx-brainwash
+            note: "Похоже, больше не появляется"
+
+  - id: re-ufo-snipers
+    statement:
+      ru: "Поздно вечером, ближе к полуночи, поднимитесь без напарника на верхний этаж парковки на севере Washington Beach. Снайпер застрелит там мужчину в синем кабриолете. Проверьте багажник: в нём наркотики."
+      en: "Late in the evening, close to midnight, go up to the top floor of the parking garage in northern Washington Beach without your partner. A sniper shoots a man in a blue convertible there. Check the trunk: it has narcotics."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-snipers
+        note: "Около полуночи, в одиночку, наркотики в багажнике"
+      - source: gtaboom-snipers
+        note: "После 21:00, верхний этаж парковки"
+      - source: gamesgg-snipers
+        note: "После 22:00, без напарника"
+      - source: xboxplay-snipers
+        note: "Полночь, верхний уровень парковки"
+
+  - id: re-portal-start
+    statement:
+      ru: "Секретный портал в Vice City 2002 года начинается на радиобашне Badger R&D в Key Lento. Поднимитесь в комнату с телевизором наверху, включите рубильник и нажмите кнопку: на экране появится логотип Malibu Club."
+      en: "The secret portal to the Vice City of 2002 starts at the Badger R&D radio tower in Key Lento. Climb to the room with a TV at the top, flip the power switch and press the button: the Malibu Club logo appears on the screen."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-vice-city-portal
+        note: "Рубильник, кнопка, Malibu"
+      - source: keengamer-vice-city-portal
+        note: "То же"
+      - source: pushsquare-vice-city-portal
+        note: "То же"
+      - source: beebom-vice-city-portal
+        note: "То же"
+      - source: gamerant-substations
+        note: "То же"
+
+  - id: re-portal-stations-first
+    statement:
+      ru: "Для портала обойдите 12 подстанций LPL по порядку и на каждой нажмите нужную букву. Первые шесть: Downtown (D), Balsero (D), Key Lento (точка), Penmarch Isle на севере Washington Beach (A), Crosstown (точка), Port Gellhorn (A)."
+      en: "For the portal, visit 12 LPL substations in order and press the right letter at each. The first six: Downtown (D), Balsero (D), Key Lento (dot), Penmarch Isle in northern Washington Beach (A), Crosstown (dot), Port Gellhorn (A)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-vice-city-portal
+        note: "Подстанции 1-6"
+      - source: keengamer-vice-city-portal
+        note: "Те же буквы"
+      - source: pushsquare-vice-city-portal
+        note: "Те же места и буквы"
+      - source: beebom-vice-city-portal
+        note: "Те же буквы"
+      - source: gamerant-substations
+        note: "Те же буквы"
+
+  - id: re-portal-stations-last
+    statement:
+      ru: "Последние шесть подстанций для портала: восток Hamlet (A), Gloriana Key (A), запад Hamlet (точка), юг Port Gellhorn (W), юг Hamlet (D), Breakwater Quarry в North Mariana County (W)."
+      en: "The last six substations for the portal: eastern Hamlet (A), Gloriana Key (A), western Hamlet (dot), southern Port Gellhorn (W), southern Hamlet (D), Breakwater Quarry in North Mariana County (W)."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-vice-city-portal
+        note: "Подстанции 7-12"
+      - source: keengamer-vice-city-portal
+        note: "Те же буквы"
+      - source: pushsquare-vice-city-portal
+        note: "Те же места и буквы"
+      - source: beebom-vice-city-portal
+        note: "Те же буквы"
+      - source: gamerant-substations
+        note: "Те же буквы"
+
+  - id: re-portal-reset
+    statement:
+      ru: "Пока обходите подстанции, не пользуйтесь быстрым перемещением: прогресс портала сбросится. Быстрее всего облететь их на вертолёте."
+      en: "While you visit the substations, don't use fast travel: it resets the portal progress. A helicopter is a quick way around them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-vice-city-portal
+        note: "RydeMe и автопилот сбрасывают"
+      - source: keengamer-vice-city-portal
+        note: "Быстрое перемещение сбрасывает"
+      - source: beebom-vice-city-portal
+        note: "То же, советует вертолёт"
+      - source: gamerant-substations
+        note: "Проходить без быстрого перемещения"
+
+  - id: re-portal-reactor
+    statement:
+      ru: "После двенадцатой подстанции придёт сообщение U-235 REACTOR2 19-06. С 19:00 до 6:00 проберитесь на Turtle Head Power Station к востоку от Hamlet и потяните рычаг у портала возле Reactor 2."
+      en: "After the twelfth substation you get the text U-235 REACTOR2 19-06. Between 7 PM and 6 AM, get into the Turtle Head Power Station east of Hamlet and pull the lever by the portal at Reactor 2."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-vice-city-portal
+        note: "Сообщение, часы, рычаг слева от двери"
+      - source: keengamer-vice-city-portal
+        note: "Сообщение и часы"
+      - source: pushsquare-vice-city-portal
+        note: "Часы и рычаг у портала"
+      - source: beebom-vice-city-portal
+        note: "Часы и место"
+      - source: gamerant-substations
+        note: "Часы и рычаг"
+
+  - id: re-portal-reward
+    statement:
+      ru: "За портал дают гавайскую рубашку Томми Версетти и его мотоцикл. Зарегистрируйте мотоцикл в Pay 'n' Spray, чтобы не потерять."
+      en: "The portal gives you Tommy Vercetti's Hawaiian shirt and his motorcycle. Register the motorcycle at a Pay 'n' Spray so you don't lose it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-vice-city-portal
+        note: "Рубашка, мотоцикл, регистрация"
+      - source: pushsquare-vice-city-portal
+        note: "Рубашка, мотоцикл, регистрация или гараж"
+      - source: keengamer-vice-city-portal
+        note: "Рубашка и мотоцикл"
+      - source: beebom-vice-city-portal
+        note: "Рубашка и мотоцикл"
+      - source: gamerant-substations
+        note: "Мотоцикл и одежда"
+
+  - id: re-tower-egg
+    statement:
+      ru: "На вершине самой высокой радиобашни к северу от Hamlet лежит гнездо с яйцами. Возьмите яйцо и бросьте вниз со всей силы: увидите секретную сценку. Награды за неё нет."
+      en: "A nest of eggs sits at the top of the tallest radio tower north of Hamlet. Take an egg and throw it down at full power to see a secret scene. There's no reward for it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: playerone-tower-egg
+        note: "Башня Bluegrass Antenna Mast, бросок с набором силы, наград нет"
+      - source: redbull-easter-eggs
+        note: "Бросок в полную силу, наград нет"
+      - source: beebom-easter-eggs
+        note: "Башня к северу от Hamlet, без награды"

@@ -260,3 +260,43 @@
     ru: "Юг Salton, сразу к северу от Slator Towing. Одно место, код 1010."
     en: "South Salton, right north of Slator Towing. One space, code 1010."
   available_from: chapter-3
+
+- id: garage-vela-rota-drive
+  title:
+    ru: "Гараж Vela Rota Drive"
+    en: "Vela Rota Drive Garage"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - garage-price-list
+  - garage-locations
+  layer: garage
+  region: grassrivers
+  landmark_hint:
+    ru: "Capri, покупается в приложении за $30 000."
+    en: "Capri, bought in the app for $30,000."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L5923
+  x: -6842.8
+  y: 15.0
+
+- id: garage-bonita-court
+  title:
+    ru: "Гараж Bonita Court"
+    en: "Bonita Court Garage"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - garage-price-list
+  - garage-bonita-district
+  layer: garage
+  region: vice-beach
+  landmark_hint:
+    ru: "Washington Island, покупается в приложении за $42 500."
+    en: "Washington Island, bought in the app for $42,500."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L5920
+  x: 1509.8
+  y: 2053.5

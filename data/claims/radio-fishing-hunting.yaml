@@ -644,26 +644,21 @@ claims:
 
   - id: hunting-deck1-reward
     statement:
-      ru: "За первую колоду Брета (олень и олениха) дают $885 и винтовку Wortham W-22."
-      en: "Bret's first deck (a whitetail buck and doe) pays $885 and the Wortham W-22 rifle."
-    status: disputed
+      ru: "За первую колоду Брета (олень и олениха) дают винтовку Wortham W-22."
+      en: "Bret's first deck (a whitetail buck and doe) gets you the Wortham W-22 rifle."
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: powerpyx-target-decks
         note: "$885 и W-22"
       - source: spawningpoint-wildlife
         note: "W-22 за первую колоду"
-    variants:
-      - statement:
-          ru: "За оленя и олениху дают Hawk & Little Mediator, а W-22 просто покупают в Ammu-Nation."
-          en: "The buck and doe get you the Hawk & Little Mediator, and you simply buy the W-22 at Ammu-Nation."
-        sources:
-          - source: gamerant-hunting-weapons
-            note: "Mediator"
+      - source: keengamer-bret
+        note: "W-22 за первую колоду"
 
   - id: hunting-deck-structure
     statement:

@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 1.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
 ## Советы
 
@@ -53,4 +53,4 @@
 Источники расходятся, поэтому показаны все варианты.
 
 - Вариант 1: Магазины открыты круглосуточно. В Rockstar объяснили, что так удобнее игроку. Источники: [Shazoo, Почему в GTA 6 можно подстричься в три часа ночи](https://shazoo.ru/2026/11/22/194384/pocemu-v-gta-6-mozno-podstricsia-v-tri-casa-noci), [Kotaku, Here's why you can get a haircut at 3 AM in GTA 6](https://kotaku.com/heres-why-you-can-get-a-haircut-at-3-am-in-gta-6-2000757815).
-- Вариант 2: Часть магазинов ночью закрыта. Источники: [Red Bull, GTA 6 beginner's guide: Essential tips and hidden mechanics](https://www.redbull.com/us-en/gta-6-beginners-guide).
+- Вариант 2: Часть магазинов ночью закрыта. Источники: [Red Bull, GTA 6 beginner's guide: Essential tips and hidden mechanics](https://www.redbull.com/us-en/gta-6-beginners-guide), [AllThings.How, GTA 6 malls](https://allthings.how/gta-6-malls/).

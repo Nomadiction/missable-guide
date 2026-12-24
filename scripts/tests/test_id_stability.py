@@ -1,6 +1,7 @@
 import contextlib
 import io
 import json
+import re
 import sys
 import types
 import unittest
@@ -143,6 +144,25 @@ class MarkStorage(unittest.TestCase):
         self.assertEqual(len(errors), 1)
         self.assertIn(f"map points take {size} characters", errors[0])
 
+    def test_map_points_may_fill_all_their_parts_and_no_more(self):
+        # 59 characters with the quotes and 60 with the comma, so a part of 4096 is sure of 4030.
+        for points, count in ((268, 0), (269, 1)):
+            locations = {f"{number:p>57}": {} for number in range(points)}
+            dataset = types.SimpleNamespace(
+                missions={}, collectibles={}, claims={}, locations=locations, chapters={}, guides={}
+            )
+            with self.subTest(points=points):
+                self.assertEqual(len(id_stability.check_mark_storage(dataset)), count)
+
+    def test_the_app_and_the_check_split_map_points_alike(self):
+        progress = Path(__file__).parents[2] / "project" / "src" / "libs" / "progress"
+        for name, file_name, expected in (
+            ("LOCATIONS_MAX_PARTS", "constants/progressKey.ts", id_stability.MAP_POINT_PARTS),
+            ("COUNT_ROOM", "createDoneMarkStore.ts", id_stability.PART_COUNT_ROOM),
+        ):
+            with self.subTest(name=name):
+                found = re.search(rf"const {name} = (\d+);", (progress / file_name).read_text(encoding="utf-8"))
+                self.assertEqual(int(found.group(1)), expected)
 
     def test_fact_that_marks_a_guide_is_counted_with_the_missable_ones_once(self):
         claims = {"motel-shotgun": {"missable": True}, "bike-taken": {}, "gun-price": {}}

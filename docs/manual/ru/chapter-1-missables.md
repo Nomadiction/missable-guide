@@ -108,7 +108,6 @@
 
 - Вариант 1: Необязательных миссий, которые можно упустить, в игре восемь: четыре в главе 1, две в главе 3 и две в главе 4. Источники: [GTABase, Missions List](https://www.gtabase.com/gta-6/missions/), [gta6pocket, Missions](https://gta6pocket.com/en/missions/), [ComicBook.com, Every Major Missable Mission Reward by Chapter](https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/).
 - Вариант 2: Необязательных миссий, которые можно упустить, шесть. Источники: [GTABase, Missions List](https://www.gtabase.com/gta-6/missions/).
-- Вариант 3: Необязательных миссий, которые можно упустить, пять: две в главе 1, одна в главе 3 и две в главе 4. Источники: [GameTrek, All Missable Missions](https://gmtreks.com/gta6/page/01M860AYMS5HQNQ9WTS1A0M4Q5).
 
 - Вариант 1: Трейлер Донни стоит на юге Key Lento. Источники: [PowerPyx, GTA 6 All Fence Locations](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/), [libertycity.net, Donnie's Trailer](https://libertycity.net/map/gta6/1437-donnies-trailer.html).
 - Вариант 2: Трейлер Донни стоит в середине острова Key Lento. Источники: [gta.wiki, Fences](https://gta.wiki/w/Fences), [Gaming Deputy (France), GTA 6 Donnie's Trailer](https://www.gamingdeputy.com/france/gta-6-caravane-donnie-emplacement/).

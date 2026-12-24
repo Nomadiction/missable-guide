@@ -26,8 +26,14 @@ TRACKED_KINDS = ("missions", "collectibles", "locations", "guides")
 REPLACEMENTS_KEY = "replacements"
 # Fields every replacement carries, all of them text.
 REPLACEMENT_FIELDS = ("kind", "old", "new")
-# Characters one CloudStorage value holds. The app keeps every done id of one kind in one value.
+# Characters one CloudStorage value holds. The app keeps every done id of one kind in one value, map points in up to
+# MAP_POINT_PARTS of them: LOCATIONS_MAX_PARTS of project/src/libs/progress/constants/progressKey.ts.
 CLOUD_VALUE_LIMIT = 4096
+MAP_POINT_PARTS = 4
+# Room the app leaves in a part for the number of parts: COUNT_ROOM of project/src/libs/progress/createDoneMarkStore.ts.
+PART_COUNT_ROOM = 4
+# Two brackets of a list and a comma.
+PART_PUNCTUATION = 3
 # Header of the registry, so whoever opens it knows the file is rewritten by a script and what to add by hand.
 REGISTRY_HEADER = (
     "# Id, выпущенные в приложении: по ним у игроков хранятся отметки прогресса. Списки дописывает\n"
@@ -69,11 +75,11 @@ def check_released_ids(registry: dict, dataset: Dataset) -> list[str]:
 
 
 def check_mark_storage(dataset: Dataset) -> list[str]:
-    """Return a line for each kind of done marks that would not fit the one CloudStorage value it is kept in."""
+    """Return a line for each kind of done marks that would not fit the CloudStorage values it is kept in."""
     return [
         *_check_mark_size("missions", list(dataset.missions)),
         *_check_mark_size("missable and guide facts", _collect_markable_fact_ids(dataset)),
-        *_check_mark_size("map points", list(dataset.locations)),
+        *_check_mark_size("map points", list(dataset.locations), MAP_POINT_PARTS),
         *_check_mark_size("guide steps", _build_full_step_masks(dataset)),
     ]
 
@@ -97,15 +103,24 @@ def _build_full_step_masks(dataset: Dataset) -> dict[str, int]:
     }
 
 
-def _check_mark_size(subject: str, marks: list[str] | dict[str, int]) -> list[str]:
-    # Counted as the app stores it, with JSON.stringify.
-    size = len(json.dumps(marks, ensure_ascii=False, separators=COMPACT_SEPARATORS))
-    if size <= CLOUD_VALUE_LIMIT:
+def _check_mark_size(subject: str, marks: list[str] | dict[str, int], parts: int = 1) -> list[str]:
+    size = _measure_stored(marks)
+    capacity = CLOUD_VALUE_LIMIT
+    if parts > 1:
+        # An id stays whole in its part, so a part may end short by the longest id with its comma and the brackets.
+        longest = max((_measure_stored(mark) for mark in marks), default=0)
+        capacity = max(capacity, parts * (CLOUD_VALUE_LIMIT - PART_COUNT_ROOM - longest - PART_PUNCTUATION))
+    if size <= capacity:
         return []
     return [
-        f"done marks of all {subject} take {size} characters, more than one CloudStorage value holds "
-        f"({CLOUD_VALUE_LIMIT}): the app must split them by chapter first"
+        f"done marks of all {subject} take {size} characters, more than the app keeps for them ({capacity}): "
+        "it must split them over more CloudStorage values first"
     ]
+
+
+def _measure_stored(value: object) -> int:
+    """Characters of a value as the app stores it, with JSON.stringify."""
+    return len(json.dumps(value, ensure_ascii=False, separators=COMPACT_SEPARATORS))
 
 
 def add_released_ids(registry: dict, dataset: Dataset) -> dict:

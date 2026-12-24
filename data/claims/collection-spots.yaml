@@ -326,7 +326,7 @@ claims:
 
   - id: peewees-puzzle-belville
     statement:
-      ru: "На снимке каждого отсканированного билборда Peewees открываются две буквы. Из восьми букв складывается Belville: приз выдают в Peewees этого района."
+      ru: "На снимке каждого отсканированного билборда Peewees открываются две буквы. Из восьми букв складывается Belville: приз выдают в Peewees этого города."
       en: "Each Peewees billboard you scan reveals two letters on the photo. The eight letters spell Belville: the Peewees there hands out the prize."
     status: verified
     confidence: medium

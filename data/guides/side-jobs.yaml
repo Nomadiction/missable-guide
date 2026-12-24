@@ -90,6 +90,7 @@
     ru: "Плакат в кемпинге у Watson Bay в Mariana County, встреча в Frank's Waffles в Tequesta."
     en: "The poster is at the campground by Watson Bay in Mariana County, the meeting at Frank's Waffles in Tequesta."
     claims: [sf-merle-sure-poster, sf-dr-merle]
+    location: landmark-franks-waffles
   tip:
     ru: "Выносливость вырастет только у героя, за которого вы играли, так что выберите заранее."
     en: "Only the character you played gets the stamina boost, so choose beforehand."
@@ -262,6 +263,7 @@
     ru: "Центр Capri."
     en: "The center of Capri."
     claims: [re-capri-start]
+    location: landmark-capri-police
   if_missed:
     ru: "Уедете без дробовика, и он пропадёт навсегда. Сама игра о нём не подскажет."
     en: "Leave without the shotgun and it's gone for good. The game won't remind you."
@@ -315,6 +317,7 @@
     ru: "Болотистые места: Pelican River, Gullet Marsh и Cottonmouth Lake."
     en: "The wetlands: Pelican River, Gullet Marsh and Cottonmouth Lake."
     claims: [sf-kirk-truck, sf-kirk-effigies, sf-kirk-finale-place]
+    location: landmark-skeeters
   when:
     ru: "Начать можно в главе 1, финал открывается с главы 2."
     en: "You can start in Chapter 1. The finale opens from Chapter 2."

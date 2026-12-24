@@ -445,6 +445,27 @@
   - meditation-seaside
   kind: region
   parent: leonard
+- id: belville
+  title:
+    ru: Belville
+    en: Belville
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - belville-county
+  kind: region
+  parent: leonard
+  direction: south
+- id: millport
+  title:
+    ru: Millport
+    en: Millport
+  spoiler: 0
+  chapter_min: 0
+  claims:
+  - millport-county
+  kind: region
+  parent: lummox
 - id: hamlet
   title:
     ru: Hamlet

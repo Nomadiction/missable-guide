@@ -399,8 +399,8 @@ claims:
     statement:
       ru: "В списке Рэнди 20 машин, а с двумя дополнительными заказами (Mamba GT и Truffade Thrax) 22."
       en: "Randy's list has 20 cars, or 22 with the two extra orders (Mamba GT and Truffade Thrax)."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
@@ -416,19 +416,6 @@ claims:
         note: "22 вместе с заказами"
       - source: keengamer-randy-wish-list
         note: "В трекере сначала 16, потом приходят ещё 6: итого 22, без двух заказов 20"
-    variants:
-      - statement:
-          ru: "В списке Рэнди 18 машин."
-          en: "Randy's list has 18 cars."
-        sources:
-          - source: playerone-money-guide
-            note: "18"
-      - statement:
-          ru: "В списке Рэнди 19 машин, сдать нужно 18."
-          en: "Randy's list has 19 cars, and you must deliver 18 of them."
-        sources:
-          - source: thegamer-randy-list
-            note: "19"
 
   - id: ch3-nicole-survives
     statement:

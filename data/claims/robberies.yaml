@@ -38,6 +38,8 @@ sections:
       - smash-n-grab
       - smash-unlock
       - snap-gun
+      - jewelry-job-codes
+      - jewelry-job-security
   - id: banks
     title:
       ru: "Банки и банкоматы"
@@ -46,6 +48,7 @@ sections:
       - atm-winch
       - bank-small-drawer-safe
       - banks-open-credit-check
+      - atm-winch-how
   - id: payday
     title:
       ru: "Payday Loans"
@@ -69,6 +72,7 @@ sections:
     claims:
       - gang-op-key-valuables
       - gang-op-disbanded
+      - gang-op-police-clear
       - postgame-unique-loot-once
       - gang-ops-gradual
   - id: fences
@@ -577,17 +581,32 @@ claims:
       - source: redbull-money-fast
         note: "Банда возвращается"
 
-  - id: gang-ops-gradual
+  - id: gang-op-police-clear
     statement:
-      ru: "Точки банд открываются постепенно, по ходу сюжета. Первые, Kolt & Associates и Kingfishers, появляются в главе 2."
-      en: "Gang operations unlock gradually as the story moves on. The first ones, Kolt & Associates and Kingfishers, appear in Chapter 2."
-    status: disputed
+      ru: "Полиция может разобраться с точкой банды за вас: поднимите там шум, спрячьтесь и войдите за добычей, когда всё стихнет. Срабатывает не всегда: бывает, что полиция опечатывает место."
+      en: "The police can deal with a gang operation for you: cause trouble there, hide and go in for the loot once it's quiet. It doesn't always work: sometimes the police seal the place off."
+    status: verified
     confidence: low
     spoiler: 2
-    chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-23
+    sources:
+      - source: gamerant-police-hideouts
+        note: "Короткая стычка с укрытия, потом добыча"
+      - source: gamepro-police-hideouts
+        note: "Взрыв на территории; часть игроков пишет, что место опечатали"
+
+  - id: gang-ops-gradual
+    statement:
+      ru: "Точки банд открываются постепенно, по ходу сюжета. Fishing Shacks банды Kingfishers можно ограбить уже в главе 1, Kolt & Associates и Sunrise RV Park появляются в главе 2."
+      en: "Gang operations unlock gradually as the story moves on. You can rob the Kingfishers' Fishing Shacks as early as Chapter 1, while Kolt & Associates and Sunrise RV Park appear in Chapter 2."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
     sources:
       - source: insidergaming-illegal-ops
         note: "Постепенно"
@@ -595,13 +614,12 @@ claims:
         note: "Kingpin Bowling в главе 2"
       - source: meowdb-gangs
         note: "По главам"
-    variants:
-      - statement:
-          ru: "Первая точка банды вне сюжета открыта уже в главе 1. Это Kingfishers: Fishing Shacks к северо-западу от Key Lento, там почти $2 000 и уникальное оружие."
-          en: "The first gang operation outside the story is already open in Chapter 1. It's Kingfishers: Fishing Shacks northwest of Key Lento, with close to $2,000 and a unique weapon."
-        sources:
-          - source: redbull-money-fast
-            note: "Fishing Shacks в таблице как глава 1, первая операция вне сюжета"
+      - source: keengamer-fishing-shacks
+        note: "Fishing Shacks открыты в главе 1"
+      - source: keengamer-kingfishers
+        note: "Fishing Shacks в главе 1, Sunrise RV Park в главе 2"
+      - source: redbull-money-fast
+        note: "Fishing Shacks в таблице как глава 1"
 
   - id: bank-small-drawer-safe
     statement:
@@ -786,3 +804,56 @@ claims:
         note: "После двух Payday Loans, за отдельную плату"
       - source: powerpyx-chapter-1-fences
         note: "С главы 3, когда откроется Ясмани"
+
+  - id: jewelry-job-codes
+    statement:
+      ru: "Коды сейфов в заданиях Ясмани: Casa de Empeño в Ocean Beach 1680, Richardson Jewelry в Downtown 6815, Donovan Banks & Co. 0104, ноль в начале обязателен."
+      en: "Safe codes in Yasmani's jobs: Casa de Empeño in Ocean Beach 1680, Richardson Jewelry in Downtown 6815, Donovan Banks & Co. 0104, leading zero included."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-jewelry-jobs
+        note: "1680, 6815, 0104"
+      - source: allthings-yasmani-jewelry
+        note: "Те же коды"
+      - source: finalboss-yasmani
+        note: "Те же коды"
+
+  - id: jewelry-job-security
+    statement:
+      ru: "В Richardson Jewelry и Donovan Banks & Co. сначала отключите сигнализацию на щитке и сотрите запись с камер, потом открывайте сейф."
+      en: "At Richardson Jewelry and Donovan Banks & Co., first disarm the alarm at the panel and wipe the camera footage, then open the safe."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-jewelry-jobs
+        note: "Щиток, запись, сейф"
+      - source: finalboss-yasmani
+        note: "То же"
+
+  - id: atm-winch-how
+    statement:
+      ru: "Банкомат вырывают так: подъезжайте задом, зацепите его лебёдкой и езжайте вперёд. Тащите его, пока не разобьётся, или взорвите липкой бомбой, и соберите деньги."
+      en: "To pull out an ATM, back up to it, hook it with the winch and drive forward. Drag it until it breaks or blow it up with a sticky bomb, then collect the cash."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-atm
+        note: "Задом, лебёдка, рывок"
+      - source: powerpyx-yasmani-atm
+        note: "То же"

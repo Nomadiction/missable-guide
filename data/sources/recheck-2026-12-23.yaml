@@ -1,0 +1,433 @@
+# Источники перепроверки спорных и непроверенных фактов от 2026-12-23. Страницы не раньше 2026-11-19: дата видна на самой странице.
+
+- id: powerpyx-delivery-day
+  name: "PowerPyx, GTA 6 Delivery Day"
+  url: https://www.powerpyx.com/gta-6-delivery-day/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-bret
+  name: "KeenGamer, All Bret Vogel hunting target decks and missions"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtawiki-veteran-hunted
+  name: "GTA Wiki, Veteran Hunted"
+  url: https://gta.wiki/w/Veteran_Hunted
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: giga-kingpin-bowling
+  name: "GIGA, Kingpin Bowling Überfall"
+  url: https://www.giga.de/games/gta-6-kingpin-bowling-ueberfall-code-alle-wertvollen-gegenstaende--01M8VHDB2TJACCF26D9YDH65NR
+  tier: D
+  kind: guide
+  origin: giga
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-kingpin-bowling
+  name: "TheClick, GTA 6 Kingpin Bowling"
+  url: https://www.theclick.gg/?p=128822
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: neonlights-kenton
+  name: "Neon Lights Media, GTA 6 Kenton's Treasures"
+  url: https://www.neonlightsmedia.com/blog/gta-6-kentons-treasures
+  tier: D
+  kind: guide
+  origin: neonlights
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtawiki-body-armor
+  name: "GTA Wiki, Body armor"
+  url: https://gta.wiki/w/Body_armor
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamingdeputy-scooter-premium
+  name: "Gaming Deputy, GTA 6 Scooter Bros Premium"
+  url: https://www.gamingdeputy.com/france/gta-6-scooter-bros-premium/
+  tier: D
+  kind: guide
+  origin: gamingdeputy
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: everythingedinburgh-banks
+  name: "Everything Edinburgh, GTA 6 Bank Robbery Locations"
+  url: https://everythingedinburgh.com/games/gaming/gta-6-bank-robbery-locations/
+  tier: D
+  kind: guide
+  origin: everythingedinburgh
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-fishing-shacks
+  name: "KeenGamer, Fishing Shacks walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-fishing-shacks-walkthrough-all-valuables/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-kingfishers
+  name: "KeenGamer, All Kingfishers robbery locations"
+  url: https://www.keengamer.com/articles/guides/gta-6-all-kingfishers-robbery-locations-safe-code-and-loot/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-end-of-the-road
+  name: "KeenGamer, The End of the Road walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-the-end-of-the-road-walkthrough/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: thegamer-jacking
+  name: "TheGamer, Complete guide to jacking cars"
+  url: https://www.thegamer.com/grand-theft-auto-6-complete-guide-to-jacking-cars/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamerant-steal-cars
+  name: "Game Rant, GTA 6 Steal Cars Guide"
+  url: https://gamerant.com/gta-6-steal-cars-guide/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: pushsquare-money
+  name: "Push Square, GTA 6 Money Guide"
+  url: https://www.pushsquare.com/guides/gta-6-money-guide
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamerant-conceal-identity
+  name: "Game Rant, How to Conceal Your Identity"
+  url: https://gamerant.com/gta-6-how-conceal-your-identity-grand-theft-auto/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-just-a-scratch
+  name: "GTA BOOM, Just a Scratch walkthrough"
+  url: https://www.gtaboom.com/gta-6-just-a-scratch-mission-walkthrough-da82
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: thegamer-atm
+  name: "TheGamer, How to tow and steal ATMs"
+  url: https://www.thegamer.com/grand-theft-auto-6-tow-steal-atms-winch-dye-pack-rob-guide/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: ofzen-tourist-trap
+  name: "Of Zen and Computing, Tourist Trap mission guide"
+  url: https://www.ofzenandcomputing.com/gta-6-tourist-trap-mission-guide-chapter-1-point/
+  tier: D
+  kind: guide
+  origin: ofzenandcomputing
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: alucare-tourist-trap
+  name: "Alucare, GTA 6 Tourist Trap"
+  url: https://www.alucare.fr/en/gta-6-soluce-mission-tourist-trap/
+  tier: D
+  kind: guide
+  origin: alucare
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-team-building
+  name: "GTA BOOM, Team Building walkthrough"
+  url: https://www.gtaboom.com/gta-6-team-building-walkthrough-696d
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: allthings-team-building
+  name: "AllThings.How, GTA 6 Team Building walkthrough"
+  url: https://allthings.how/gta-6-team-building-walkthrough/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: screenrant-eddie
+  name: "Screen Rant, Eddie Acosta rooftop party"
+  url: https://screenrant.com/gta-6-eddie-acosta-rooftop-party-nft-buy-kill-choice/
+  tier: B
+  kind: guide
+  origin: screenrant
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamerant-eddie
+  name: "Game Rant, How to escape the roof at Eddie Acosta's party"
+  url: https://gamerant.com/gta-6-how-to-escape-the-roof-eddie-acostas-party/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtawiki-eddie
+  name: "GTA Wiki, Eddie Acosta"
+  url: https://gta.wiki/w/Eddie_Acosta
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-no-paws
+  name: "PowerPyx, No Paws Clause walkthrough"
+  url: https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough-furry-easter-egg-mission/
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: theclick-iguana
+  name: "TheClick, GTA 6 Iguana Shooting Challenge"
+  url: https://www.theclick.gg/gta-6-iguana-shooting-challenge/
+  tier: D
+  kind: guide
+  origin: theclick
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-ocean-beach
+  name: "GTA BOOM, Ocean Beach walkthrough"
+  url: https://www.gtaboom.com/gta-6-ocean-beach-walkthrough-2468
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: xboxplay-buy-garage
+  name: "XboxPlay, How to buy a garage"
+  url: https://xboxplay.games/gta-6/gta-6-how-to-buy-a-garage-to-store-cars-locations-77521
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-raul-1922
+  name: "GTA BOOM, Raul's 1922 pistol location"
+  url: https://www.gtaboom.com/gta-6-raul-1922-pistol-location-5ef6
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: allthings-malls
+  name: "AllThings.How, GTA 6 malls"
+  url: https://allthings.how/gta-6-malls/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: thegamer-controls
+  name: "TheGamer, GTA 6 combat and driving controls"
+  url: https://www.thegamer.com/grand-theft-auto-6-gta6-controls-combat-driving-guide/
+  tier: B
+  kind: guide
+  origin: thegamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamerant-car-controls
+  name: "Game Rant, Hidden car controls and mechanics"
+  url: https://gamerant.com/gta-6-hidden-car-controls-mechanics-features/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-snipers
+  name: "PowerPyx, Drug deal sniper random encounter"
+  url: https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gtaboom-snipers
+  name: "GTA BOOM, Sniper alien abduction easter egg"
+  url: https://www.gtaboom.com/gta-6-sniper-alien-abduction-easter-egg-cc23
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamesgg-snipers
+  name: "games.gg, Alien abduction and three sniper rifles"
+  url: https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alien-abduction-get-three-sniper-rifles/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: xboxplay-snipers
+  name: "XboxPlay, How to find the Vice Beach snipers"
+  url: https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896
+  tier: D
+  kind: guide
+  origin: xboxplay
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: vgc-vice-city-portal
+  name: "VGC, Vice City retro easter egg walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-vice-city-portal
+  name: "KeenGamer, How to open the Vice City portal"
+  url: https://www.keengamer.com/articles/guides/how-to-open-the-vice-city-portal-in-gta-6-and-get-tommy-vercettis-shirt/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: pushsquare-vice-city-portal
+  name: "Push Square, Vice City easter egg walkthrough"
+  url: https://www.pushsquare.com/guides/gta-6-vice-city-easter-egg-walkthrough
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: beebom-vice-city-portal
+  name: "Beebom, How to find the secret 2002 Vice City portal"
+  url: https://beebom.com/gta-6-old-vice-city-portal-easter-egg/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamerant-substations
+  name: "Game Rant, Substation locations and button presses"
+  url: https://gamerant.com/gta-6-substation-locations-button-presses-tommy-vice-city/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: playerone-tower-egg
+  name: "Player.One, Radio tower easter egg"
+  url: https://www.player.one/gta-6-hides-secret-easter-egg-radio-tower-that-unlocks-hidden-cutscene-164776
+  tier: B
+  kind: guide
+  origin: playerone
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: redbull-easter-eggs
+  name: "Red Bull, GTA 6 easter eggs"
+  url: https://www.redbull.com/us-en/gta-6-easter-eggs
+  tier: B
+  kind: guide
+  origin: redbull
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-christmas-house
+  name: "KeenGamer, Christmas House easter egg"
+  url: https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-christmas-house-easter-egg/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamesgg-christmas-house
+  name: "games.gg, Where to find Christmas House"
+  url: https://games.gg/grand-theft-auto-vi/guides/where-to-find-christmas-house-in-gta-6/
+  tier: D
+  kind: guide
+  origin: gamesgg-network
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamerant-police-hideouts
+  name: "Game Rant, How to have cops clear hideouts"
+  url: https://gamerant.com/gta-6-how-have-cops-police-clear-hideouts/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: gamepro-police-hideouts
+  name: "GamePro, Wie die Cops in GTA 6 euch beim Ausrauben helfen"
+  url: https://www.gamepro.de/artikel/wie-die-cops-in-gta-6-euch-beim-ausrauben-helfen,3464592.html
+  tier: B
+  kind: guide
+  origin: gamepro
+  licence: all rights reserved
+  accessed_at: 2026-12-23

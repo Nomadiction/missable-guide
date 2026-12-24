@@ -39,6 +39,14 @@ sections:
       - controls-default-sticks
       - control-default-yell
       - control-default-exit-engine-running
+      - control-default-first-person-look
+      - control-default-rude-gesture
+      - control-default-hood-slide
+      - control-default-flip-car
+      - control-default-partner-wheel
+      - control-default-boat-helm
+      - control-default-motorcycle
+      - control-default-vehicle-menu
   - id: sticks-aim
     title:
       ru: "Настройки стиков и прицела"
@@ -441,6 +449,156 @@ claims:
         note: "То же"
       - source: beebom-secret-controls
         note: "То же в таблице"
+
+  - id: control-default-first-person-look
+    statement:
+      ru: "Чтобы осмотреться от первого лица, пешком и без оружия в руках удерживайте L2 и нажмите R3. R2 приближает."
+      en: "To look around in first person, on foot with no weapon in hand, hold L2 and press R3. R2 zooms in."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-hidden-controls
+        note: "L2 и R3, R2 приближает"
+      - source: pushsquare-secret-controls
+        note: "То же"
+      - source: beebom-secret-controls
+        note: "То же"
+      - source: thegamer-controls
+        note: "То же"
+
+  - id: control-default-rude-gesture
+    statement:
+      ru: "Неприличный жест: пешком без оружия удерживайте L2 и нажмите R1, за рулём без оружия нажмите R1."
+      en: "Rude gesture: on foot and unarmed, hold L2 and press R1; at the wheel and unarmed, press R1."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-hidden-controls
+        note: "Пешком и в машине"
+      - source: pushsquare-secret-controls
+        note: "Пешком и в машине"
+      - source: thegamer-controls
+        note: "Пешком"
+      - source: gamerant-car-controls
+        note: "В машине"
+
+  - id: control-default-hood-slide
+    statement:
+      ru: "Чтобы проскользнуть по капоту, бегите прямо на машину и нажмите крест."
+      en: "To slide over a car's hood, sprint straight at the car and press Cross."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-hidden-controls
+        note: "Бег и крест"
+      - source: beebom-secret-controls
+        note: "То же"
+      - source: thegamer-controls
+        note: "То же"
+
+  - id: control-default-flip-car
+    statement:
+      ru: "Перевернувшуюся машину можно поставить на колёса: упритесь в неё и удерживайте квадрат."
+      en: "You can put an overturned car back on its wheels: lean into it and hold Square."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-hidden-controls
+        note: "Упереться и держать квадрат"
+      - source: beebom-secret-controls
+        note: "То же"
+      - source: gamerant-car-controls
+        note: "То же"
+
+  - id: control-default-partner-wheel
+    statement:
+      ru: "Чтобы пустить напарника за руль, нажмите вправо на крестовине, потом крест."
+      en: "To let your partner take the wheel, press right on the D-pad, then Cross."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-secret-controls
+        note: "Крестовина вправо, потом крест"
+      - source: beebom-secret-controls
+        note: "То же"
+      - source: gamerant-car-controls
+        note: "То же"
+
+  - id: control-default-boat-helm
+    statement:
+      ru: "Нажмите треугольник дважды, чтобы отойти от штурвала лодки, пока она идёт дальше."
+      en: "Double-tap Triangle to leave a boat's helm while it keeps moving."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-hidden-controls
+        note: "Двойной треугольник"
+      - source: beebom-secret-controls
+        note: "То же"
+      - source: thegamer-controls
+        note: "То же"
+
+  - id: control-default-motorcycle
+    statement:
+      ru: "На мотоцикле квадрат бьёт ногой вбок. Стик назад поднимает переднее колесо, стик вперёд поднимает заднее."
+      en: "On a motorcycle, Square kicks sideways. Pull the stick back for a wheelie, push it forward for a stoppie."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-hidden-controls
+        note: "Удар ногой"
+      - source: pushsquare-secret-controls
+        note: "Удар ногой"
+      - source: gamerant-car-controls
+        note: "Удар ногой"
+      - source: beebom-secret-controls
+        note: "Езда на одном колесе"
+      - source: thegamer-controls
+        note: "Езда на одном колесе"
+
+  - id: control-default-vehicle-menu
+    statement:
+      ru: "В меню машины (удерживайте влево на крестовине) есть аварийка, двигатель, багажник, окна и крыша."
+      en: "The vehicle menu (hold left on the D-pad) has the hazard lights, engine, trunk, windows and roof."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-hidden-controls
+        note: "Состав меню"
+      - source: gamerant-car-controls
+        note: "Состав меню"
 
   - id: controls-classic-on-foot
     statement:

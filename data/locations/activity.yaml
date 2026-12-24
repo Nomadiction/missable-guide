@@ -329,3 +329,41 @@
     ru: "Salton. Гонки предлагает Сантьяго, во время задания место отмечено на карте."
     en: "Salton. Santiago offers the races, and the spot is marked on the map during the job."
   available_from: chapter-3
+
+- id: activity-mud-club
+  title:
+    ru: "Thrillbilly Mud Club"
+    en: "Thrillbilly Mud Club"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - golf-mini-places
+  layer: activity
+  region: ambrosia
+  landmark_hint:
+    ru: "Округ Kelly, к западу от Ambrosia. Рядом поле Dino Golf."
+    en: "Kelly County, west of Ambrosia. The Dino Golf course is next to it."
+  coord_source: gtadb-anchor
+  anchor: L512
+  x: -4006.6
+  y: 4756.3
+
+- id: activity-kingpin-bowling
+  title:
+    ru: "Боулинг банды: Kingpin Bowling"
+    en: "Gang bowling alley: Kingpin Bowling"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - safe-kingpin-bowling
+  - trophy-lets-go-bowling
+  layer: activity
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Боулинг банды Kolt & Associates в Port Gellhorn."
+    en: "The Kolt & Associates bowling alley in Port Gellhorn."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L297
+  x: -6387.4
+  y: 3218.0

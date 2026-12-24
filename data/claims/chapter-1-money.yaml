@@ -197,10 +197,6 @@ claims:
             note: "Одежда переходит в главу 2"
           - source: thegamer-ch1-ponr
             note: "Одежда не теряется"
-      - statement:
-          ru: "Одежда из главы 1 не пропадает."
-          en: "Clothes from Chapter 1 are not lost."
-        sources:
           - source: movieweb-ch1
             note: "Не пропадает"
 

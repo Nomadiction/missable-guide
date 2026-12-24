@@ -30,12 +30,15 @@
 - {id: ambrosia, col: 1, row: 1}
 - {id: buckskin, col: 2, row: 1}
 
-# Lummox. Moreau к северу от парка Mount Kalaga.
+# Lummox. Moreau к северу от парка Mount Kalaga. Где Millport внутри округа, источники пишут по-разному, поэтому он
+# стоит сбоку без direction.
 - {id: moreau, col: 0, row: 0}
 - {id: mount-kalaga, col: 0, row: 1}
+- {id: millport, col: 1, row: 1}
 
-# Leonard.
+# Leonard. Belville на юге округа.
 - {id: waning-sands, col: 0, row: 0}
+- {id: belville, col: 0, row: 1}
 
 # Районы Vice City. Кроме соседей и направлений раскладка держит факты о взаимном положении: Decor District прямо
 # над Stockyard, Stockyard прямо к востоку от La Perle, Rockridge к юго-западу от La Perle, Little Cuba к югу от

@@ -111,6 +111,10 @@
     ru: Развалины бумажной фабрики Lawton Co., тропа на север от заправки West Kalaga
       24/7.
     en: Lawton Co. paper mill ruins, trail north from the West Kalaga 24/7 gas station.
+  coord_source: gtadb-anchor
+  anchor: L3640
+  x: -4078.0
+  y: 7392.6
 
 - id: meditation-jutting-cliff
   title:
@@ -302,6 +306,10 @@
   landmark_hint:
     ru: Между полосами US-82 на северном краю Grassrivers, у Richardson Hunting Supplies.
     en: In the US-82 median on the northern edge of Grassrivers, by Richardson Hunting Supplies.
+  coord_source: gtadb-anchor
+  anchor: L6069
+  x: -5563.5
+  y: -1445.8
 
 - id: peewees-billboard-vice-dale
   title:

@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 ## Facts
 
@@ -19,6 +19,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - At the end of Chapter 1, Jason's house in Key Lento burns down. Sources: [Insider Gaming, What Happens If You Go Back to Jason's House](https://insider-gaming.com/jasons-house-gta-6-what-happens-return/), [Beebom, GTA 6 Safehouse Locations](https://beebom.com/gta-6-safehouse-locations/). Confidence: medium.
 - Sinfrontera National Bank is in Tequesta. It's the one you rob in The Cartel Heist at the end of Chapter 3. Sources: [VGC, GTA 6 Sinfrontera](https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough-how-to-scope-out-the-bank/), [gta.wiki, Sinfrontera National Bank](https://gta.wiki/w/Sinfrontera_National_Bank). Confidence: medium.
 - The Chapter 4 missions Too Much Baggage and VCIA Takedown take place at the Vice City airport (VCIA). Sources: [Beebom, GTA 6 Missions List and Walkthrough](https://beebom.com/gta-6-missions-list-walkthrough/), [KeenGamer, All Chapters and Story Missions in Order](https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/). Confidence: medium.
+- Jason picks Lucia up from Hamlet Correctional and takes her to the Rusty Anchor bar in Key Lento. Sources: [Beebom, GTA 6 Coming Home Mission Guide](https://beebom.com/gta-6-coming-home-mission/), [All Things How, GTA 6 Prison Location](https://allthings.how/gta-6-prison-location/), [gta.wiki, Coming Home](https://gta.wiki/w/Coming_Home). Confidence: low.
 - The Chapter 3 mission Dubious Provenance takes place in Capri: first the Evelyn Andrews Antiques shop, then a house where the chase starts. Sources: [KeenGamer, Benedict Halifax Dubious Provenance Walkthrough](https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/), [VGC, Dubious Provenance walkthrough: Should you trust Halifax?](https://www.videogameschronicle.com/guide/gta-6-dubious-provenance-walkthrough-should-you-trust-halifax/), [Screen Rant, GTA 6: Should You Give Halifax The Statue In Dubious Provenance](https://screenrant.com/gta-6-should-halifax-statue-dubious-provenance/). Confidence: medium.
 - In Discharge Time, the last Chapter 1 mission, Lucia looks for Jason at Vice City Hospital. He's in Room 203 on the second floor. Sources: [Beebom, GTA 6 Discharge Time Mission Guide](https://beebom.com/gta-6-discharge-time-mission/), [GTA BOOM, GTA 6 Discharge Time Walkthrough and Hospital Escape Guide](https://www.gtaboom.com/gta-6-discharge-time-walkthrough-05d7), [gta.wiki, Discharge Time](https://gta.wiki/w/Discharge_Time). Confidence: medium.
 - In the Meet the Heders mission Jason and Lucia have dinner with Brian and Lori at Effluvia, a rooftop bar in Vice City. Sources: [Game Rant, GTA 6 Meet the Heders: What Happens If You Don't Choose Surf & Turf?](https://gamerant.com/gta-6-meet-the-heders-choose-surf-turf/), [gta.wiki, GTA 6 Meet The Heders](https://gta.wiki/w/Meet_the_Heders), [GTA BOOM, How to Complete Meet the Heders and Keep the SCOOP Tool in GTA 6](https://www.gtaboom.com/gta-6-meet-the-heders-walkthrough-4c06). Confidence: low.
@@ -29,7 +30,4 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 Sources disagree, so every variant is shown.
 
 - Variant 1: The Y Hotel, the Chapter 4 safehouse (Room 701), is in Washington Beach. Sources: [Beebom, GTA 6 Safehouse Locations](https://beebom.com/gta-6-safehouse-locations/), [VGC, GTA 6 Company Cars walkthrough](https://www.videogameschronicle.com/guide/gta-6-company-cars-walkthrough-how-to-get-free-cars-for-jason-and-lucia/), [gta.wiki, Ocean Beach (mission)](https://gta.wiki/w/Ocean_Beach_(mission)).
-- Variant 2: The Y Hotel is in Ocean Beach. Sources: [Red Bull, Garages](https://www.redbull.com/us-en/gta-6-garages), [AllThings.How, GTA 6 Y Hotel Guide: Suite 701](https://allthings.how/gta-6-y-hotel-guide/).
-
-- Variant 1: Jason picks Lucia up from Hamlet Correctional and takes her to the Rusty Anchor bar in Key Lento. Sources: [Beebom, GTA 6 Coming Home Mission Guide](https://beebom.com/gta-6-coming-home-mission/), [All Things How, GTA 6 Prison Location](https://allthings.how/gta-6-prison-location/).
-- Variant 2: Jason picks Lucia up from Leonida State Prison in Kelly County. Sources: [Beebom, All GTA 6 Locations in Leonida](https://beebom.com/gta-6-locations/).
+- Variant 2: The Y Hotel is in Ocean Beach. Sources: [Red Bull, Garages](https://www.redbull.com/us-en/gta-6-garages), [AllThings.How, GTA 6 Y Hotel Guide: Suite 701](https://allthings.how/gta-6-y-hotel-guide/), [GTA BOOM, Ocean Beach walkthrough](https://www.gtaboom.com/gta-6-ocean-beach-walkthrough-2468).

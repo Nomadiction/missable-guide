@@ -68,3 +68,21 @@
   anchor: L943
   x: -6559.7
   y: 4334.6
+
+- id: stash-candy-lure
+  title:
+    ru: "Блесна Candy Cane"
+    en: "Candy Cane Lure"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - fishing-candy-cane
+  layer: stash
+  region: ambrosia
+  landmark_hint:
+    ru: "Гараж Anti Sugar Residence, к юго-западу от Ambrosia. Блесна на верстаке."
+    en: "The garage of the Anti Sugar Residence, southwest of Ambrosia. The lure is on the workbench."
+  coord_source: gtadb-anchor
+  anchor: L1056
+  x: -3189.4
+  y: 3741.6

@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
 ## Категории
 
@@ -59,10 +59,10 @@
 | Urca de Cinco Torres | 6 | 1 |
 | Lujuriosa | 6 | 1 |
 | Urca de Santa Sierra | 6 | 1 |
-| Belpoint Strait (спорно) | 5 | 1 |
-| Bobcat Dive Site (спорно) | 6 | 1 |
+| Belpoint Strait | 5 | 1 |
+| Bobcat Dive Site | 6 | 1 |
 
-Источники: [KeenGamer, All 7 Kenton's Treasure Sets](https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/), [PowerPyx, GTA 6 All Kenton Sets Locations](https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/), [Player.One, GTA 6 Underwater Treasure Guide](https://www.player.one/gta-6-underwater-treasure-guide-reveals-how-find-hidden-wrecks-complete-all-33-discoveries-164733), [Game Rant, All Bobcat Dive Site Treasure Locations In GTA 6](https://gamerant.com/gta-6-bobcat-dive-site-treasure-location-where-find/).
+Источники: [KeenGamer, All 7 Kenton's Treasure Sets](https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/), [PowerPyx, GTA 6 All Kenton Sets Locations](https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/), [Player.One, GTA 6 Underwater Treasure Guide](https://www.player.one/gta-6-underwater-treasure-guide-reveals-how-find-hidden-wrecks-complete-all-33-discoveries-164733), [Game Rant, All Bobcat Dive Site Treasure Locations In GTA 6](https://gamerant.com/gta-6-bobcat-dive-site-treasure-location-where-find/), [Neon Lights Media, GTA 6 Kenton's Treasures](https://www.neonlightsmedia.com/blog/gta-6-kentons-treasures).
 
 ## Наборы: Точки WAiNK
 
@@ -99,5 +99,3 @@
 | Рептилии и амфибии | 6 | 0 |
 
 Источники: [Player.One, GTA 6 Has 255 Animal Entries but Players Only Need to Study 100](https://www.player.one/gta-6-has-255-animal-entries-players-only-need-study-100-100-completion-checklist-164655), [KeenGamer, GTA 6 Hunting Guide: All 61 Hunting Animals](https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/), [NiaDB, GTA 6 Animals](https://meowdb.com/gta6/wildlife), [Red Bull, GTA 6 wildlife](https://www.redbull.com/int-en/gta-6-wildlife).
-
-Пометка "(спорно)" значит, что запись опирается на спорный факт: оба варианта есть на странице темы.

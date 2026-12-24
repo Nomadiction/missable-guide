@@ -52,3 +52,6 @@
 
 - Вариант 1: Платье, которое вы выберете Люсии в Day Release, останется у неё навсегда. Источники: [VGC, GTA 6 Day Release walkthrough](https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/).
 - Вариант 2: Платье из Day Release Люсия носит только до конца миссии. Источники: [PowerPyx, GTA 6 Day Release walkthrough](https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/).
+
+- Вариант 1: Убитые полицейские в Tourist Trap на Criminal Profile не влияют. Источники: [PowerPyx, GTA 6 Tourist Trap walkthrough](https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/).
+- Вариант 2: Убитые полицейские в Tourist Trap портят Criminal Profile. Источники: [Of Zen and Computing, Tourist Trap mission guide](https://www.ofzenandcomputing.com/gta-6-tourist-trap-mission-guide-chapter-1-point/), [Alucare, GTA 6 Tourist Trap](https://www.alucare.fr/en/gta-6-soluce-mission-tourist-trap/).

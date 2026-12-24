@@ -44,12 +44,6 @@ claims:
         note: "В заголовке 26, в списке 25 названий"
     variants:
       - statement:
-          ru: "В главе 4 сюжетных миссий 27."
-          en: "Chapter 4 has 27 story missions."
-        sources:
-          - source: insidergaming-ch4-missions
-            note: "27, Watch It дважды"
-      - statement:
           ru: "Pool Day тоже сюжетная миссия, она идёт после Another Life."
           en: "Pool Day is a story mission too, after Another Life."
         sources:

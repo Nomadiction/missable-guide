@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 3.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-18.
+Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 ## Tips
 
@@ -48,6 +48,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-18.
 - The End of the Road starts by itself at Brian's hangar in Key Lento. Take guns, armor and explosives at the weapon step: it is your last chance before a long fight. Sources: [VGC, GTA 6 The End of the Road walkthrough](https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/), [PowerPyx, GTA 6 The End of the Road Walkthrough](https://www.powerpyx.com/?p=369873), [GTA BOOM, GTA 6 End of the Road walkthrough](https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2), [games.gg, The End of the Road walkthrough (bridge choice)](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-end-of-the-road-walkthrough-bridge-choice/). Confidence: medium.
 - In The End of the Road, Lucia provides cover from a helicopter while Jason fights through Giorgio's penthouse to the hard drive. Then Lucia escapes from a falling crane, and Jason pulls her from the rubble in the garage. Both drive off chased by a helicopter: shoot its crew during the jump. Sources: [VGC, GTA 6 The End of the Road walkthrough](https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/), [PowerPyx, GTA 6 The End of the Road Walkthrough](https://www.powerpyx.com/?p=369873), [GTA BOOM, GTA 6 End of the Road walkthrough](https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2). Confidence: medium.
 - In The End of the Road, after the tower the couple drives to Cal's in the Keys, but it isn't safe there. They go on to Fleming Key, where police block the bridge and the final choice appears. Sources: [PowerPyx, GTA 6 The End of the Road Walkthrough](https://www.powerpyx.com/?p=369873), [GTA BOOM, GTA 6 End of the Road walkthrough](https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2), [VGC, GTA 6 The End of the Road walkthrough](https://www.videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough/). Confidence: medium.
+- On the bridge on PS5, Triangle picks Swim For It. Then press Triangle again to get out of the car. Sources: [GTA BOOM, GTA 6 End of the Road walkthrough](https://gtaboom.com/gta-6-end-of-the-road-walkthrough-18a2), [NiaDB, GTA 6 Endings](https://meowdb.com/gta6/endings), [KeenGamer, The End of the Road walkthrough](https://www.keengamer.com/articles/guides/gta-6-the-end-of-the-road-walkthrough/). Confidence: low.
 
 ## Disputed
 

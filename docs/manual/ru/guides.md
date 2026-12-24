@@ -6,6 +6,87 @@
 
 Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
 
+## Активности
+
+### Соберите золото в тирах для трофея The Shootist
+
+- Награда: Трофей The Shootist за все 42 золота и три отделки оружия
+
+1. Купите у кассира в тире Griffin в Balsero пропуск за $5. Аренда оружия стоит $10.
+2. Возьмите золото на всех трёх уровнях шести испытаний: здесь их 18.
+3. С главы 2 сделайте то же в тире Rodgers Ranch у Port Gellhorn: там четыре уровня и 24 золота.
+
+- Где: Тир Griffin в Balsero и Rodgers Ranch у Port Gellhorn. Точка на карте: Тир Griffin Shooting Range.
+- Когда успеть: Griffin с главы 1, Rodgers Ranch с главы 2.
+- Совет: За медаль в обоих тирах за один игровой день засчитают задачу Marksman.
+
+Источники: [KeenGamer, GTA 6 All Shooting Range Locations and Gold Medals](https://www.keengamer.com/articles/guides/gta-6-all-shooting-range-locations-and-gold-medals/), [Insider Gaming, Gold Medals in GTA 6 Shooting Challenges](https://insider-gaming.com/gold-medals-gta-6-shooting-challenges/), [NiaDB, GTA 6 Shooting Range Challenges and Locations](https://meowdb.com/gta6/collectibles/shooting-ranges), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [VGC, GTA 6 Activities: Master of None trophy guide](https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/), [Gfinity, GTA 6: How to Complete All Shooting Range Challenges](https://www.gfinityesports.com/article/gta-6-how-to-complete-all-shooting-range-challenges), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [Game Rant, How to Complete All Challenges in GTA 6](https://gamerant.com/gta-6-all-challenges/).
+
+### Пройдите Bang For Your Buck для трофея Stick Fiddler
+
+- Награда: Трофей Stick Fiddler
+
+1. Найдите игровой автомат у входа в Bargain World в Port Gellhorn.
+2. Пройдите все уровни Bang For Your Buck: уйдёт 10-15 минут.
+
+- Где: Bargain World в Port Gellhorn. Точка на карте: Автомат Bang For Your Buck у Bargain World.
+- Совет: Для 100% хватит один раз запустить каждую из четырёх видеоигр.
+
+Источники: [Game Rant, How to Easily Get the Stick Fiddler Trophy in GTA 6](https://gamerant.com/gta-6-all-arcade-games-stick-fiddler-guide/), [Pro-Gamer.gg, GTA 6 Playable Video Games Guide](https://pro-gamer.gg/gta-6-playable-video-games-guide-all-4-joysystem-arcade-locations-stick-fiddler/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [gta.wiki, Stick Fiddler](https://gta.wiki/w/Stick_Fiddler), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [VGC, GTA 6 Activities: Master of None trophy guide](https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/), [StealthyGaming, GTA 6 100% Completion Checklist](https://stealthygaming.com/gta-6-100-percent-checklist/), [GTA Bites, GTA 6 100% Completion Guide](https://www.gtabites.com/guides/gta-6-100-percent-completion), [GameDaily, You Don't Need to Finish GTA 6 Mini-Games for 100% Completion](https://tech.yahoo.com/gaming/articles/dont-finish-gta-6-mini-072435088.html), [Insider Gaming, Every GTA 6 Arcade Game](https://insider-gaming.com/gta-6-arcade-game/).
+
+### Поймайте рыбу для Кэла
+
+- Награда: Трофей Baited My Tackle
+
+1. Возьмите удочку на причале за домом Джейсона.
+2. После миссии Feng Shui дождитесь просьбы Кэла и плывите в Gambit Bay.
+3. Выберите удочку в колесе снаряжения (L1), прицельтесь на L2, зажмите и отпустите R2 для заброса.
+4. По подсказке Hook Fish нажмите R2. Тяните левым стиком против рыбы, а когда она устанет, быстро крутите правый.
+5. Поймайте Stoplight Parrotfish тяжелее 2 фунтов, хватит стартовой приманки.
+
+- Где: Gambit Bay.
+- Когда успеть: С главы 1, после Feng Shui.
+- Совет: Потом Кэл попросит Atlantic Spadefish тяжелее 6 фунтов: возьмите среднюю морскую приманку и ловите к югу от Key Lento.
+
+Источники: [Red Bull, GTA 6 fishing guide: Bait, spots and tips](https://www.redbull.com/us-en/gta-6-fishing-guide), [KeenGamer, GTA 6 Fishing Guide](https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Player.One, GTA 6 Fishing Guide](https://www.player.one/gta-6-fishing-guide-shows-how-permanently-increase-focus-unlock-baited-my-tackle-trophy-164687), [PowerPyx, Catch A Bigger Fish Walkthrough](https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/), [Screen Rant, GTA 6 Complete Fishing Guide](https://screenrant.com/gta-6-complete-fishing-guide-all-lures-fish-locations/), [FinalBoss, How to Fish in GTA 6](https://finalboss.io/gta-6-fishing-guide), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [gta.wiki, Baited My Tackle](https://gta.wiki/w/Baited_My_Tackle), [PowerPyx, GTA 6 Catch a Bigger Fish Walkthrough](https://powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough), [Game Rant, Atlantic Spadefish larger than 6 pounds for Cal](https://gamerant.com/gta-6-atlantic-spadefish-cal-6-pounds-get-medium-saltwater/).
+
+### Выиграйте гонки дронов для трофея Top Fun
+
+- Награда: Трофей Top Fun и до $5 250 в каждом месте
+
+1. Найдите фургон Top Fun Drones и заплатите $250 за участие.
+2. Пройдите первый заезд быстрее норматива: откроется следующий.
+3. Выиграйте все три заезда: за них дают $750, $1 500 и $3 000.
+4. Повторите в остальных из 14 мест.
+
+Источники: [TheGamer, How To Fly Drones In Grand Theft Auto 6](https://www.thegamer.com/grand-theft-auto-6-complete-guide-drone-races/), [gta.wiki, Top Fun Drone](https://gta.wiki/w/Top_Fun_Drone), [The Click, GTA 6 Drone Races: All 14 Top Fun Locations](https://www.theclick.gg/gta-6-drone-races/), [Game Rant, All Top Fun Drones Races in GTA 6](https://gamerant.com/gta-6-all-top-fun-drones-locations-races/), [Insider Gaming, How to Win Drone Races in GTA 6](https://insider-gaming.com/drone-races-gta-6/), [Vandal, GTA 6: Todas las carreras de Drones Top Fun](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/drones-top-fun), [AllThings.How, GTA 6 Top Fun Drones Locations](https://allthings.how/?p=373238), [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [gta.wiki, Top Fun (achievement)](https://gta.wiki/w/Top_Fun_(achievement)).
+
+### Выиграйте 20 разных гонок для трофея Earn Cash, Not Kudos
+
+- Награда: Трофей Earn Cash, Not Kudos
+
+1. Возьмите с собой деньги: перед гонкой платят взнос и аренду машины, победа покроет оба расхода.
+2. Выиграйте первую гонку на любой точке: откроется следующая на том же месте.
+3. Не повторяйте выигранные гонки: второй раз победа не засчитается.
+4. Переходите на другие точки, пока не наберёте 20 разных побед. Всего гонок 40.
+
+- Совет: Победы в Mud Club открывают внедорожные диски, а топ-3 во всех девяти гонках Hit 'n' Run VC неоновую подсветку.
+
+Источники: [gta.wiki, Unique Races](https://gta.wiki/w/Unique_Races), [TheGamer, Racing Guide For GTA 6](https://www.thegamer.com/grand-theft-auto-6-complete-racing-guide/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [KeenGamer, GTA 6 Best Car Customization and Upgrades Guide](https://www.keengamer.com/articles/guides/gta-6-best-car-customization-and-upgrades-guide/), [Spawning Point, GTA 6 Car Customisation Guide](https://spawningpoint.com/article/gta-6-car-customization-mod-shops-tuning-builds-guide-2026), [NiaDB, mod shops](https://meowdb.com/gta6/mod-shops).
+
+### Соберите трюки для трофея Cunning Stunts
+
+- Награда: Трофей Cunning Stunts
+
+1. Выберите, что проще: прыжки с трамплинов, полёты под мостами, полёты боком между зданиями или BASE-прыжки. Нужно 250 трюков в любом сочетании.
+2. Для полётов между зданиями поставьте самолёт на бок: иначе не засчитают.
+3. Для BASE-прыжков возьмите парашют и летите через контрольные точки. Укладываться в норматив не нужно.
+4. Следите за счётом в Progress > Activities > Stunts.
+
+- Совет: Бесплатный парашют лежит на крыше Badger R&D Tower в Key Lento.
+
+Источники: [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [The Click, GTA 6 Stunt Jumps Not Registering](https://www.theclick.gg/gta-6-stunt-jumps-not-registering/), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [PowerPyx, GTA 6 All Knife Flight Locations](https://www.powerpyx.com/?p=376969), [AllThings.How, Knife Flight Locations: All 40 Gaps](https://allthings.how/?p=373244), [games.gg, All 40 Knife Flight Locations](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-all-knife-flight-locations/), [PowerPyx, All BASE jump locations](https://powerpyx.com/gta-6-all-base-jump-locations), [allthings.how, BASE jump locations](https://allthings.how/gta-6-base-jump-locations/), [gta.wiki, Cunning Stunts (achievement)](https://gta.wiki/w/Cunning_Stunts_(achievement)), [Shacknews, How to get a parachute in GTA 6](https://www.shacknews.com/article/151460/how-to-get-a-parachute-in-gta-6), [Insider Gaming, parachute in GTA 6](https://insider-gaming.com/parachute-gta-6/).
+
 ## Деньги: наличные, счёт и потери
 
 ### Положите наличные на счёт BuckMe
@@ -55,6 +136,20 @@
 
 Источники: [Player.One, GTA 6 Car Theft Guide: How to Scan Trackers With WAiNK](https://www.player.one/gta-6-car-theft-guide-how-scan-trackers-waink-register-stolen-cars-stop-them-disappearing-164631), [KeenGamer, GTA 6 Standout Vehicles: How to Find, Register, and Respawn](https://www.keengamer.com/articles/guides/gta-6-standout-vehicles-how-to-find-register-and-respawn-rare-cars/), [GamesRadar+, How to Sell Cars and Bikes](https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/), [GTABase, How to Sell Cars and Other Vehicles](https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6), [Game Rant, Advanced Trackers Guide](https://gamerant.com/gta-6-advanced-trackers-guide/), [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/), [NiaDB, GTA 6 owning cars](https://meowdb.com/gta6/owning-cars), [Beebom, How to Sell Cars and Bikes in GTA 6](https://beebom.com/gta-6-sell-cars-bikes/), [gameta, How to Sell Stolen Cars to Moses in GTA 6](https://gameta.gg/gta6/guides/selling-cars-to-moses/), [GTA Bites, Most Expensive Cars to Sell in GTA 6](https://www.gtabites.com/guides/gta-6-most-expensive-cars-to-sell), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [Game Rant, 100% Checklist](https://gamerant.com/gta-6-100-percent-checklist/), [Gaming Bible, Complete Game Achievement](https://www.gamingbible.com/news/gta-6-complete-game-mythic-achievement-115049-20261129), [Push Square, GTA 6: 100% Completion Checklist](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist), [gta.wiki, Watkins Auto Parts](https://gta.wiki/Watkins_Auto_Parts), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/).
 
+## Оружие: магазины, снаряжение, потери
+
+### Заберите снайперскую винтовку в Key Lento
+
+- Награда: Снайперская винтовка Gun Nut SMS-01
+
+1. Достаньте оружие до того, как зайдёте в дом на юго-востоке Key Lento: хозяин вооружён и нападёт.
+2. Разберитесь с хозяином и заберите Gun Nut SMS-01.
+
+- Где: Дом на юго-востоке Key Lento.
+- Когда успеть: С главы 1.
+
+Источники: [KeenGamer, How to Get the Gun Nut SMS-01 Sniper Rifle Early in GTA 6](https://www.keengamer.com/articles/guides/how-to-get-the-gun-nut-sms-01-sniper-rifle-early-in-gta-6/), [Bloxodes, GTA 6 How to Break Into Houses](https://bloxodes.com/articles/gta-6-how-to-break-into-houses), [Critical Hits, GTA 6: Como Fazer Roubos a Casas](https://criticalhits.com.br/dicas/gta-6-como-fazer-roubos-a-casas).
+
 ## Strangers & Freaks: побочные цепочки
 
 ### Помогите доктору Мерлу: The Final Flush
@@ -69,7 +164,7 @@
 6. Поднимитесь к пульту, нажмите слева среднюю и нижнюю кнопки до зелёных ламп и потяните рычаг: в полу откроется спуск.
 7. Когда Мерл встанет в камеру, нажмите кнопку, а потом зайдите сами. Вы очнётесь в убежище.
 
-- Где: Плакат в кемпинге у Watson Bay в Mariana County, встреча в Frank's Waffles в Tequesta.
+- Где: Плакат в кемпинге у Watson Bay в Mariana County, встреча в Frank's Waffles в Tequesta. Точка на карте: Кафе Frank's Waffles.
 - Совет: Выносливость вырастет только у героя, за которого вы играли, так что выберите заранее.
 
 Источники: [VGC, The Final Flush Guide](https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/), [Beebom, The Final Flush Side Mission](https://beebom.com/gta-6-the-final-flush-side-mission/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [NiaDB, GTA 6 Permanent Stat Boosts](https://meowdb.com/gta6/stat-boosts), [Push Square, The Final Flush](https://www.pushsquare.com/guides/gta-6-the-final-flush-dr-merle-meet-at-franks-waffles-walkthrough), [Vandal, Misiones del Dr. Merle](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-del-dr-merle), [Push Square, GTA 6 WAiNK Sculpture Locations](https://www.pushsquare.com/guides/guides/gta-6-waink-sculpture-locations), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [FinalBoss, GTA 6 WAiNK Scan Locations](https://finalboss.io/gta-6-waink-scan-locations).
@@ -118,7 +213,7 @@
 4. Через несколько игровых дней Кирк напишет. Переключитесь на Люсию и приезжайте ночью к Cottonmouth Lake.
 5. Сначала договоритесь с Кирком, потом усыпите Mr. Mangrove: это $10 000. Если усыпить сразу, будет $5 000.
 
-- Где: Болотистые места: Pelican River, Gullet Marsh и Cottonmouth Lake.
+- Где: Болотистые места: Pelican River, Gullet Marsh и Cottonmouth Lake. Точка на карте: Бар Skeeter's.
 - Когда успеть: Начать можно в главе 1, финал открывается с главы 2.
 - Если пропустить: Если выстрелить в Кирка или ни в кого не стрелять, денег не будет. Винтовку Mister Mangrove Laird 350 дадут в любом случае.
 
@@ -142,9 +237,204 @@
 
 Источники: [VGC, This Is a Free Call From Walkthrough](https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough-how-to-pick-up-shayna/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [KeenGamer, GTA 6 Pick Up Shayna Walkthrough](https://www.keengamer.com/articles/guides/gta-6-pick-up-shayna-walkthrough-this-is-a-free-call-from-choices-and-max-reward/), [PPE.pl, GTA 6 darmowe połączenie od Shayny](https://www.ppe.pl/poradniki/432031/gta-6-darmowe-polaczenie-dzwoni-odbierz-shayne-powrot-do-wiezienia-raph-zastrzelic-czy-nie.html), [PowerPyx, GTA 6 Shayna (Character)](https://www.powerpyx.com/gta-6-shayna-character/), [PowerPyx, This is a Free Call From... Walkthrough](https://powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough), [TheClick, GTA 6 This Is a Free Call From Walkthrough](https://www.theclick.gg/?p=127367), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI), [PowerPyx, GTA 6 All Strangers & Freaks Side Missions](https://powerpyx.com/gta-6-all-strangers-freaks-side-missions), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [games.gg, GTA 6 Stash Bags: Where to Sell Them](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stash-bags-where-to-sell-avoid-dye-packs/).
 
+### Помогите Кайлу с фермой и клубникой
+
+- Награда: Выносливость навсегда, Focus или $5 000
+
+1. В главе 2 прочитайте листовку Pilot Wanted у ресепшена мотеля Starlet и поезжайте на ферму Кайла.
+2. Сядьте в кукурузник и опрыскайте три отмеченных участка поля.
+3. Дождитесь сообщения Кайла и привезите ему фургон с химикатами. Выгоднее угнать: Кайл заплатит только $1 000.
+4. Если угоняете, сначала откройте ворота базы кнопкой у будки охранника: они закроются, как только вы тронетесь.
+5. После второго задания выберите Eat, чтобы съесть клубнику Кайла: выносливость вырастет навсегда.
+6. Когда Кайл напишет снова, приезжайте на Buddy?. Скажите полиции, что вы его друг, наденьте костюм химзащиты и зайдите в сарай.
+7. Решите, что делать с Кайлом. Поможете полиции, получите $5 000. Чтобы пощадить его, не стреляйте, а потом поговорите с ним и согласитесь на объятия: вырастет Focus.
+
+- Где: Листовка в мотеле Starlet, задания на ферме Кайла в округе Kelly. Точка на карте: Ферма Кайла Маккиттрика.
+- Когда успеть: С главы 2. Между заданиями ждите сообщений Кайла.
+- Если пропустить: Объятия Кайла предлагают один раз: откажетесь, и прибавки Focus не будет.
+- Совет: Если пощадили Кайла, позже загляните в лабораторию Farm Fix к северу от Belville: там встреча с добычей.
+
+Источники: [KeenGamer, Kyle McKittrick Questline](https://www.keengamer.com/articles/guides/gta-6-kyle-mckittrick-red-hulk-questline-walkthrough/), [Screen Rant, Buddy: Kill or Spare Kyle](https://screenrant.com/gta-6-buddy-kyle-kill-spare-choice/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [ConquestCapped, Strangers and Freaks](https://conquestcapped.com/guides/gta-6/strangers-and-freaks/), [Push Square, Collect Chemicals for Kyle](https://www.pushsquare.com/guides/gta-6-collect-chemicals-for-kyle-walkthrough), [Vandal, Misiones de Kyle](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-kyle), [KeenGamer, GTA 6 All Strangers and Freaks Missions List](https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/), [Push Square, Check Out McKittrick Farm](https://www.pushsquare.com/guides/gta-6-check-out-mckittrick-farm-kyle-walkthrough), [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/), [Insider Gaming, All GTA 6 Permanent Stat Boosts](https://insider-gaming.com/gta-6-permanent-stat-boost/), [NiaDB, GTA 6 Permanent Stat Boosts](https://meowdb.com/gta6/stat-boosts), [gta.wiki, Buddy?](https://gta.wiki/w/Buddy%3F).
+
+### Пригоните Мозесу шесть машин и заберите Sultan
+
+- Награда: Уникальный Emperor Sultan
+
+1. После Daily Driver приезжайте к Мозесу в Watkins Auto Parts и возьмите у него список из шести машин.
+2. Declasse Yosemite 1500: заберите пикап с крюка эвакуатора на Bastion Street в Port Gellhorn.
+3. Karin Futo: зайдите на склад на южном краю Draper Island через дверь офиса у рельсов и откройте ворота изнутри.
+4. Annis Hellion: отвлеките собаку у бунгало на Orchard Avenue, к югу от мастерской, и угоните машину.
+5. BF Bandito: поймайте багги на дорогах северо-востока Buckskin Swamp.
+6. Declasse Vamos: откройте гараж на Rockledge Road рядом с Grayson, код 2727.
+7. Western Nightblade: в клубе Final Chapter на Birch Street в Ambrosia сначала откройте ворота двора, потом садитесь на мотоцикл на первом этаже.
+8. Заберите Sultan из малого гаража у мастерской и зарегистрируйте его, иначе он не останется вашим.
+
+- Где: Мастерская Мозеса в Port Gellhorn, угол US-9 и Cavalry Street. Точка на карте: Мозес, Watkins Auto Parts.
+- Когда успеть: С главы 2, после Daily Driver.
+
+Источники: [KeenGamer, All 7 Moses Vehicle Drop-Off Locations](https://www.keengamer.com/articles/guides/gta-6-all-7-moses-vehicle-drop-off-locations/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [FinalBoss, GTA 6 Moses Vehicle Locations](https://finalboss.io/gta-6-moses-vehicle-deliveries), [gta.wiki, Watkins Auto Parts](https://gta.wiki/Watkins_Auto_Parts), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [Push Square, Moses Vehicle Drop Off Locations](https://www.pushsquare.com/guides/gta-6-moses-vehicle-drop-off-locations), [GTABoom, Moses vehicle theft guide](https://www.gtaboom.com/gta-6-moses-vehicle-theft-guide-2d3f), [Vandal, Misiones de Moses](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-moses), [GTABase, Strangers Missions](https://www.gtabase.com/gta-6/strangers-missions/).
+
+### Пройдите пять заданий Билли
+
+- Награда: $12 000 и $10 000, мотоцикл Sanchez, скрытый трофей
+
+1. После Coffee Break приезжайте в Thrillbilly Mud Club и пройдите Thrillbillies. Выигрывать гонку не нужно.
+2. Дождитесь сообщения Билли и приезжайте в Port Gellhorn на Twist Wrist, Smash, Grab: догоните инкассаторский фургон, взорвите задние двери и уйдите от полиции. Мотоцикл Sanchez останется вам.
+3. В главе 3 по его сообщению ограбьте с ним ювелирный в торговом центре в Ocean Beach: дадут $12 000.
+4. Для The Impaler заберитесь по клетке с газовыми баллонами на крышу участка в Ambrosia и спуститесь на штрафстоянку.
+5. Угоните чёрно-белую машину шерифа в дальней восточной части стоянки и уходите от погони на север.
+6. Когда Билли напишет, пройдите Hometown Heroes: протараньте гоночные машины, ограбьте сейф и отбейтесь.
+
+- Где: Thrillbilly Mud Club в округе Kelly. Точка на карте: Thrillbilly Mud Club.
+- Когда успеть: С главы 2, после Coffee Break. Последние три задания открываются в главе 3.
+- Совет: Checking Out эти задания не закрывает: цепочка идёт дальше в главе 3.
+
+Источники: [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [GTABase, Strangers Missions](https://www.gtabase.com/gta-6/strangers-missions/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI), [Push Square, GTA 6 Thrillbillies Walkthrough](https://www.pushsquare.com/guides/gta-6-check-out-the-mud-club-billy-thrillbillies-walkthrough), [GTABoom, GTA 6 Thrillbillies Walkthrough](https://www.gtaboom.com/gta-6-thrillbillies-walkthrough-billy-1acc), [games.gg, Thrillbillies Mud Club Race Guide](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/), [KeenGamer, GTA 6 All Strangers and Freaks Missions List](https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/), [Vandal, Misiones de Billy](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-billy), [VGC, GTA 6 Twist Wrist, Smash, Grab Walkthrough](https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/), [Push Square, Twist Wrist, Smash, Grab](https://www.pushsquare.com/guides/gta-6-twist-wrist-smash-grab-billy-walkthrough), [GTABoom, GTA 6 Twist Wrist, Smash, Grab Walkthrough](https://www.gtaboom.com/gta-6-twist-wrist-smash-grab-walkthrough-billy-716d), [Push Square, Mall Rats](https://www.pushsquare.com/guides/gta-6-mall-rats-billy-walkthrough), [GTABoom, Mall Rats walkthrough](https://www.gtaboom.com/gta-6-mall-rats-walkthrough-billy-0f91), [GTABoom, The Impaler walkthrough](https://www.gtaboom.com/gta-6-the-impaler-walkthrough-billy-befa), [gta.wiki, The Impaler](https://gta.wiki/w/The_Impaler), [GTABoom, Hometown Heroes walkthrough](https://www.gtaboom.com/gta-6-hometown-heroes-walkthrough-billy-13ab), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/), [Rare Thief, Find Cars for Wyman](https://rarethief.com/gta-vi-find-cars-for-wyman-guide/), [Beebom, GTA 6 Chapter 2 Missables](https://beebom.com/gta-6-chapter-2-missables-items/), [FinalBoss, GTA 6 Billy Questline Guide](https://finalboss.io/gta-6-billy-questline), [Of Zen and Computing, Chapter 2 Missables](https://www.ofzenandcomputing.com/gta-6-chapter-2-missables-and-items-to-get-before-it-ends/).
+
+### Пройдите цепочку Cellerica за Люсию
+
+- Награда: $10 000, взнос $5 000 назад и скрытый трофей
+
+1. За Люсию приезжайте к Энди в дом в Belville и развезите три заказа в Climbing the Cellerichain.
+2. Заплатите взнос $5 000 через BuckMe: ехать к Энди не нужно, а в конце деньги вернут.
+3. Пройдите Peach! и дождитесь сообщения от Сесилии.
+4. В Read the Label побейте двоих у фургона Cellerica и отгоните его на склад в Belville.
+5. Дождитесь сообщения Сесилии и вернитесь на этот склад: там начинается Puff Puff Pass.
+6. Идите за Феликсом по складу, пробейтесь наружу и поезжайте в особняк Сесилии.
+
+- Где: Дом и склад в Belville.
+- Когда успеть: С главы 3, после Mami Knows Best и Car Service, только за Люсию.
+
+Источники: [KeenGamer, All Andy's Cellerica Missions](https://www.keengamer.com/articles/guides/gta-6-all-andys-cellerica-missions-walkthrough/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [PowerPyx, GTA 6 All Strangers & Freaks Side Missions](https://powerpyx.com/gta-6-all-strangers-freaks-side-missions), [FinalBoss, GTA 6 Andy Questline Walkthrough](https://finalboss.io/gta-6-andy-cellerica), [GTABase, Strangers Missions](https://www.gtabase.com/gta-6/strangers-missions/), [PowerPyx, Read the Label](https://powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough), [Vandal, Misiones de Andy](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-andy), [Push Square, Puff Puff Pass](https://www.pushsquare.com/guides/gta-6-puff-puff-pass-andy-meet-at-the-warehouse-walkthrough).
+
+### Пройдите трюки Papa Audacity и продайте DacityCoin на пике
+
+- Награда: Около $25 250 за DacityCoin и AudaCity Sandking
+
+1. Прочитайте плакат на доске у выхода из вестибюля дома в Bayside и приезжайте в парк на юге Ocean Beach.
+2. Решите, кем начать The Unknown Stuntman: второе задание сможет пройти только тот же герой.
+3. Проверьте газовый баллон на трамплине, подожгите фитиль на мотоцикле и после трюка расспросите инженера о работе.
+4. Тем же героем пройдите Trial by Tire в La Perle.
+5. На Quit Your Job, Sell Your House приезжайте к Peacock Bay Condominiums вдвоём. Sandking после задания ваш.
+6. Сделайте семь трюков AudaCity: сначала пять прыжков, потом два посложнее.
+7. Приезжайте на аэродром Sundown и пройдите Catching a Whale.
+8. На вечеринке в Neo Paloma Apartments поднимитесь к трамплину и продайте 5 000 DacityCoin до прыжка: выйдет около $25 250.
+9. После прыжка уйдите от полиции и позвоните Papa Audacity: звонок закроет цепочку.
+
+- Где: Парк на юге Ocean Beach, дальше по меткам.
+- Когда успеть: С главы 3.
+- Если пропустить: Прыгнете с непроданными монетами, и они обесценятся до нуля.
+
+Источники: [KeenGamer, Papa Audacity Missions](https://www.keengamer.com/articles/guides/gta-6-papa-audacity-missions-and-best-time-to-sell-dacitycoin/), [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [ConquestCapped, Strangers and Freaks](https://conquestcapped.com/guides/gta-6/strangers-and-freaks/), [Push Square, GTA 6: The Unknown Stuntman (Papa) Walkthrough](https://www.pushsquare.com/guides/gta-6-the-unknown-stuntman-papa-walkthrough), [PowerPyx, GTA 6 Papa Audacity Walkthrough](https://www.powerpyx.com/?p=378660), [Push Square, Trial by Tire](https://www.pushsquare.com/guides/gta-6-trial-by-tire-papa-audacity-meet-the-audacity-engineer-walkthrough), [GamePro, DacityCoin wann verkaufen](https://www.gamepro.de/artikel/gta-6-audacity-dacity-coin-wann-verkaufen,3464396.html), [Vandal, Misiones de Papa Audacity](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-papa-audacity), [Push Square, Quit Your Job, Sell Your House](https://www.pushsquare.com/guides/gta-6-quit-your-job-sell-your-house-papa-audacity-help-papa-audacity-walkthrough), [PowerPyx, Quit Your Job, Sell Your House](https://www.powerpyx.com/?p=379526), [PowerPyx, AudaCity Stunts walkthrough](https://powerpyx.com/gta-6-audacity-stunts-walkthrough), [Push Square, Catching a Whale](https://www.pushsquare.com/guides/gta-6-catching-a-whale-papa-audacity-help-papa-audacity-walkthrough), [Push Square, The Audacity](https://www.pushsquare.com/guides/gta-6-the-audacity-papa-audacity-attend-the-launch-party-walkthrough).
+
+### Пройдите цепочку Яго и заберите Elegy (спорно)
+
+- Награда: Машина Elegy
+
+1. После Dealer's Choice за Джейсона приезжайте на первую уличную гонку Яго в Salton.
+2. Через несколько дней зайдите к Яго в ресторан в Little Cuba. Метка закрыта: приезжайте в другое время суток.
+3. Поставьте на машину Яго Custom Street Racing Build и Nitrous Boost, детали для вас бесплатны. Потом приезжайте на гонку, уйдите от полиции и встретьтесь с Яго.
+4. Когда откроется Race Against Yago, сразу поезжайте на гонку и придите первым: победа открывает Brother to Brother, а время гонки ограничено.
+5. Приезжайте к задней двери ресторана на Brother to Brother. Сделка кончится стрельбой: пробейтесь к машине и езжайте за Яго.
+6. Зарегистрируйте Elegy за $4 250.
+
+- Где: Ресторан в Little Cuba, гонки в Salton. Точка на карте: Ресторан El Rincón Notorio.
+- Когда успеть: С главы 3, после Dealer's Choice, только за Джейсона.
+- Если пропустить: Гонка пропадёт навсегда. Откроется ли потом Brother to Brother, источники спорят.
+- Совет: От ваших решений в финале судьба Яго не зависит, так что перезагружаться незачем.
+
+Источники: [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [ConquestCapped, Strangers and Freaks](https://conquestcapped.com/guides/gta-6/strangers-and-freaks/), [KeenGamer, GTA 6 All Yago Missions Walkthrough](https://www.keengamer.com/articles/guides/gta-6-all-yago-missions-walkthrough/), [Push Square, Race Against Yago](https://www.pushsquare.com/guides/gta-6-race-against-yago-walkthrough), [Vandal, Misiones de Yago](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-yago), [Push Square, Bumper to Bumper](https://www.pushsquare.com/guides/gta-6-bumper-to-bumper-yago-mentor-yago-walkthrough), [KeenGamer, All Chapters and Story Missions in Order](https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/), [GTABase, Strangers Missions](https://www.gtabase.com/gta-6/strangers-missions/), [KeenGamer, Chapter 3 Missables Before The Cartel Heist](https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/), [Beebom, GTA 6 Chapter 3 Missables](https://beebom.com/gta-6-chapter-3-missables-items/), [VGC, GTA 6 Chapter 3 Mission List](https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/), [Push Square, Brother to Brother](https://www.pushsquare.com/guides/gta-6-brother-to-brother-yago-back-up-yago-walkthrough), [GTABoom, Brother to Brother walkthrough](https://www.gtaboom.com/gta-6-brother-to-brother-walkthrough-e395).
+
+### Спасите животных с активистами Dodos Rising
+
+- Награда: $5 000 после финала
+
+1. Подойдите к протестующим на дороге к югу от VCIA или начните с океанариума на Catalan Key.
+2. От протестующих уезжайте и ждите сообщения: Bring Out the Chimp откроется на новой метке.
+3. Сфотографируйте обезьян в клетках, оглушите охрану и отвезите клетку к лодке на погрузчике.
+4. В океанариуме идите за Роузбад, оглушайте охрану и выпустите косатку.
+5. После обезьян и косатки откроется Twin Flames. Пройдите её и дождитесь сообщения о Dodo, Rise! в Emerald Springs.
+6. Идите по зелёным стрелкам к стеклянному зданию, заберите яйцо, выбейте запертую дверь и уплывайте на лодке.
+7. На фруктовом рынке купите в автомате Sprunk и напоите додо.
+8. Съездите к ветеринару в Capri, отбейтесь от агентов на стоянке у башни и отнесите додо Ивонн наверх.
+
+- Где: Протест к югу от VCIA или океанариум на Catalan Key. Точка на карте: Океанариум.
+- Когда успеть: В любой главе.
+- Совет: Цепочка идёт в счёт трофея Strangers & Freaks.
+
+Источники: [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [KeenGamer, GTA 6 Dodos Rising Questline Walkthrough](https://www.keengamer.com/articles/guides/gta-6-dodos-rising-questline-walkthrough/), [PowerPyx, Dodo, Rise!](https://powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI), [Vandal, Misiones de Dodos Rising](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-dodos-rising), [PowerPyx, GTA 6 All Strangers & Freaks Side Missions](https://powerpyx.com/gta-6-all-strangers-freaks-side-missions), [Fextralife, Strangers & Freaks](https://gta6.wiki.fextralife.com/Strangers_&_Freaks).
+
+### Уничтожьте лаборатории Kitty Litter для Тайрона
+
+- Награда: $10 000, золотой W-10 и скрытый трофей
+
+1. За Джейсона пройдите Here, Kitty Kitty: после неё откроется работа Take Out Kitty Litter.
+2. Обыщите фиолетовые зоны на карте. Лабораторию выдают фиолетовый дым, фургоны прачечной Spin On This и граффити с кошками.
+3. Выстрелите в колбы и сразу уходите. За каждую лабораторию Тайрон платит через BuckMe.
+4. Уничтожьте 15 лабораторий из 20 и дождитесь звонка Тайрона.
+5. Приезжайте в закусочную у Grayson в округе Lummox на Spin On This.
+6. Обыщите портье мотеля, откройте его ключом люк на нижнем этаже и уничтожьте лабораторию.
+7. Дождитесь сообщения Тайрона и заберите золотой W-10 в его квартире в La Perle.
+
+- Где: Лаборатории по всей карте, финал у закусочной рядом с Grayson.
+- Когда успеть: С главы 3, только за Джейсона.
+
+Источники: [PowerPyx, GTA 6 All Kitty Litter Lab Locations](https://powerpyx.com/gta-6-all-kitty-litter-lab-locations), [FinalBoss, GTA 6 Kitty Litter Lab Locations and Spin On This](https://finalboss.io/gta-6-kitty-litter-labs), [VGC, GTA 6 All Kitty Litter lab locations](https://www.videogameschronicle.com/guide/gta-6-kitty-litter-lab-locations/), [KeenGamer, All 20 Kitty Litter Lab Locations](https://www.keengamer.com/articles/guides/gta-6-all-20-kitty-litter-lab-locations-and-how-to-destroy-them/), [Shacknews, How to unlock the Kitty Litter missions in GTA 6](https://www.shacknews.com/article/151495/unlock-kitty-litter-missions-gta6), [VGC, Spin On This walkthrough](https://www.videogameschronicle.com/guide/gta-6-spin-on-this-walkthrough-tyrones-final-kitty-litter-mission/), [Vandal, Misiones de Tyrone](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-tyrone), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [The Click GG, Collect Tyrone's gift](https://www.theclick.gg/gta-6-collect-tyrones-gift/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [GTABase, Strangers Missions](https://www.gtabase.com/gta-6/strangers-missions/), [PowerPyx, GTA 6 All Strangers & Freaks Side Missions](https://powerpyx.com/gta-6-all-strangers-freaks-side-missions), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI), [Fextralife, Strangers & Freaks](https://gta6.wiki.fextralife.com/Strangers_&_Freaks).
+
+### Развезите грузы Пита к сроку (спорно)
+
+- Награда: $12 000 за первое задание и $20 000 за рейс, если доставить все семь грузов, а после цепочки самолёт Dodo и ангар на Sundown
+
+1. Дождитесь звонка Пита и за Джейсона приезжайте на аэродром Sundown.
+2. В Passing the Torch до посадки в самолёт заберите винтовку KZ-59 со стола за красной дверью ангара: потом её не взять. Затем сбросьте три груза и сядьте на полосу к югу от Port Gellhorn.
+3. На Backseat Pilot приезжайте на Wild Hog Airfield в округе Kelly, сбросьте семь грузов и верните самолёт в ангар. Срок источники называют разный: два игровых часа или до полуночи.
+4. Дождитесь звонка и выберите рейс: Southpoint Airfield или Avery Allen & Co. Порядок любой.
+5. Доставьте семь грузов в Southpoint до 20:00.
+6. Доставьте семь грузов для Avery Allen & Co. до 14:00.
+7. В последнем рейсе Deliver Packages успейте до 08:00.
+
+- Где: Аэродром Sundown в округе Leonard. Точка на карте: Аэродром Sundown.
+- Когда успеть: Глава 4, только за Джейсона. Когда звонит Пит, источники спорят: вскоре после Pool Day или ещё в конце главы 3.
+- Если пропустить: Опоздаете хоть с одним грузом, и $20 000 за рейс не заплатят.
+- Совет: Код от сейфа в ангаре Пита: 3718. Сейф в задней комнате за красной дверью.
+
+Источники: [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [ConquestCapped, Strangers and Freaks](https://conquestcapped.com/guides/gta-6/strangers-and-freaks/), [PowerPyx, Pete: The Last Mile: Passing the Torch](https://www.powerpyx.com/?p=372374), [games.gg, The Last Mile Missions (Pilot Pete)](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-the-last-mile-missions-pilot-pete-walkthrough/), [FinalBoss, GTA 6 Pilot Pete Guide](https://finalboss.io/gta-6-pilot-pete-the-last-mile), [Screen Rant, Chapter 4 Missable Weapons, Vehicles and Missions](https://screenrant.com/gta-6-chapter-4-missable-weapons-vehicles-missions-collectibles/), [ComicBook.com, Every Major Missable Mission Reward by Chapter](https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/), [GameRiv, All Points of No Return](https://gameriv.com/gta-6-all-points-of-no-return/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [AlcastHQ, GTA 6 Strangers and Freaks](https://alcasthq.com/gta-6-strangers-and-freaks/), [KeenGamer, GTA 6 Chapter 4 Guide: All Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/), [PowerPyx, GTA 6 All Weapon Variants Locations](https://www.powerpyx.com/gta-6-all-weapon-variants-locations/), [PowerPyx, GTA 6 The Last Mile: Backseat Pilot Walkthrough](https://www.powerpyx.com/?p=372375), [GTA BOOM, GTA 6 Backseat Pilot walkthrough](https://www.gtaboom.com/gta-6-backseat-pilot-walkthrough-a3d0), [PowerPyx, Pete's Deliveries](https://www.powerpyx.com/?p=372376), [GTABase, Can You Buy Cars in GTA 6](https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles), [Spawning Point, GTA 6 planes, helicopters, boats guide](https://spawningpoint.com/article/gta-6-planes-helicopters-boats-military-base-guide-2026), [Xbox Play, GTA 6 How to Keep Planes: Hangars and Storage](https://xboxplay.games/gta-6/gta-6-how-to-keep-planes-hangars-pegasus-storage-guide-77756), [Game Rant, How to Keep Planes in GTA 6](https://gamerant.com/gta-6-keep-planes-hangar-location/), [GTA BOOM, GTA 6 Over and Out walkthrough](https://www.gtaboom.com/gta-6-over-and-out-walkthrough-b9e5), [KeenGamer, GTA 6 All Safe Codes and Locations](https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/).
+
+### Спасите Чейза в костюме лиса (спорно)
+
+1. Приезжайте ночью, с 21:00 до 04:00, на Miramar Drive в Crosstown. Чейз появляется не каждый раз, метки на карте нет.
+2. Сразу предложите ему подвезти: если тянуть, полиция может его убить.
+3. Вы получите три звезды. Езжайте, куда показывает Чейз, на парковку: там розыск снимется.
+4. Садитесь в белый фургон: он отвезёт вас в особняк на севере Starfish Island.
+5. Выберите награду: Furry DW-9 или деньги. Сумму источники называют разную: $12 500 или до $15 000.
+
+- Где: Miramar Drive в Crosstown.
+- Когда успеть: С главы 3, ночью с 21:00 до 04:00.
+- Если пропустить: Если уедете, полиция может убить Чейза, и награды не будет.
+
+Источники: [Beebom, GTA 6 Furry Mission](https://beebom.com/gta-6-furry-mission-location-furry-dw-9-reward/), [Power Up Gaming, How to rescue the man in the furry costume](https://powerupgaming.co.uk/2026/12/07/gta-6-how-to-rescue-the-man-in-the-furry-costume-from-the-police/), [The Click, GTA 6 No Paws Clause](https://www.theclick.gg/gta-6-no-paws-clause/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/).
+
+### Соберите машины для Рэнди и получите Tempesta
+
+- Награда: Деньги за каждую машину, Pegassi Tempesta, гараж Domestic Timbers и трофей Supply & Demand
+
+1. После Clonin' Keys, Makin' Gs в главе 3 возьмите у Рэнди список машин.
+2. Пригоняйте машины целыми: за идеальное состояние Рэнди добавит до $10 000.
+3. Угоните Coquette D10 с охраняемой базы на Waxman Island.
+4. Угоните Mamba GT из охраняемого особняка в Leaf Links: задание откроется, когда вы сдадите несколько машин.
+5. Приплывите к Dalton Island Club и угоните Truffade Thrax: на остров можно попасть только по воде.
+6. Пройдите Delivery Day.
+7. Заберите Pegassi Tempesta в гараже Domestic Timbers в Balsero.
+
+- Где: Автосалон Рэнди Leonida Auto World в Balsero. Точка на карте: Рэнди, Leonida Auto World.
+- Когда успеть: Список с главы 3, финал в главе 4.
+- Совет: Tempesta достаётся бесплатно, но регистрация стоит $11 600.
+
+Источники: [KeenGamer, All Randy's Wish List Car Locations](https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/), [Player.One, Randy's Wish List Guide](https://www.player.one/gta-6-randys-wish-list-guide-reveals-how-earn-over-190000-unlock-supply-demand-trophy-164690), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [AllThings.How, Randy's Wish List: Every Car Location and What Randy Pays](https://allthings.how/?p=370147), [GTA Boss, Randy's Wish List: Car Locations, Payouts, and Rewards](https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list), [Push Square, Randy's Wish List Vehicle Locations](https://pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations), [Vandal, Misiones de Randy](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-randy), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_&_Freaks_in_GTA_VI), [KeenGamer, GTA 6 All Strangers and Freaks Missions List](https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/), [PowerPyx, GTA 6 Collect the Tempesta Walkthrough](https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/), [KeenGamer, GTA 6 All Garage Locations and Prices](https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/), [PowerPyx, Randy's Wish List](https://www.powerpyx.com/?p=380576), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [gtadb.org, landmarks of the GTA VI map (gtadb.org and all contributors)](https://github.com/rolux/gtadb.org/blob/main/map/data/6/landmarks.json), [PowerPyx, GTA 6 Collect the Tempesta Walkthrough](https://www.powerpyx.com/?p=380708).
+
 ## Трофеи PS5
 
-### Угоните танк для трофея Challenging Tank
+### Угоните танк для скрытого трофея
 
 1. Сохраните игру вручную: на базе вас сразу начнут искать минимум с 4 звёзд.
 2. Приезжайте на машине, разгонитесь на трамплине у юго-восточного въезда и перелетите через забор.
@@ -157,7 +447,7 @@
 
 Источники: [KeenGamer, How to Save](https://www.keengamer.com/articles/guides/how-to-save-in-gta-6-manual-saves-autosave-and-safehouses/), [PowerPyx, GTA 6 How to Save](https://www.powerpyx.com/?p=370484), [IBTimes AU, How to Save in GTA 6: 15 Manual Slots, Autosave Rules](https://www.ibtimes.com.au/gta-6-how-save-game-manual-autosave-1878933), [Engadget, Why you shouldn't depend on GTA 6 to auto-save](https://engadget.com/2323929/why-you-shouldnt-rely-on-gta-6-auto-save), [Screen Rant, Escape Cops and Clear Heat](https://screenrant.com/gta-6-escape-cops-clear-heat-wanted-system/), [Red Bull, Wanted and Heat Levels](https://www.redbull.com/us-en/gta-6-wanted-heat-levels), [Push Square, Wanted Level and Heat Explained](https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [KeenGamer, GTA 6: How to Get a Fighter Jet, Plane and Helicopter](https://www.keengamer.com/articles/guides/gta-6-how-to-get-a-fighter-jet-plane-and-helicopter/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [Beebom, How to Get Jets in GTA 6](https://beebom.com/how-to-get-jets-in-gta-6/), [Spawning Point, GTA 6 planes, helicopters, boats guide](https://spawningpoint.com/article/gta-6-planes-helicopters-boats-military-base-guide-2026), [Beebom, How to Get a Plane Early in GTA 6](https://beebom.com/how-to-get-plane-in-gta-6/).
 
-### Увидьте НЛО для трофея The Truth Is Out There
+### Увидьте НЛО для скрытого трофея
 
 1. Около 2 часов ночи приезжайте на дорогу у мотеля Starlet, без напарника.
 2. Найдите машину с мигающими фарами. Если её нет, вернитесь в другую ночь: событие бывает не каждую.
@@ -167,7 +457,7 @@
 - Где: Дорога у мотеля Starlet в округе Kelly. Точка на карте: Номер в мотеле Starlet.
 - Когда успеть: С главы 2, около 2 часов ночи.
 
-Источники: [Beebom, GTA 6 UFO Location: The Truth Is Out There Trophy](https://beebom.com/gta-6-ufo-location-trophy-guide/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [StealthyGaming, GTA 6 UFO Location](https://stealthygaming.com/gta-6-ufo-location/).
+Источники: [Beebom, GTA 6 UFO Location](https://beebom.com/gta-6-ufo-location-trophy-guide/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [StealthyGaming, GTA 6 UFO Location](https://stealthygaming.com/gta-6-ufo-location/).
 
 ### Ограбьте ювелирный магазин незаметно для трофея Sneakthief
 
@@ -177,7 +467,7 @@
 4. Внутри отключите сигнализацию и уберите запись камер. Никому не попадайтесь на глаза.
 5. Найдите в подсобке бумажку с кодом и откройте сейф. Взрывать его нельзя: вас заметят.
 
-- Где: Richardson Jewelry & Diamonds в Downtown, вход с переулка.
+- Где: Richardson Jewelry & Diamonds в Downtown, вход с переулка. Точка на карте: Richardson Jewelry & Diamonds.
 - Когда успеть: С главы 3, когда у вас есть Snap Gun.
 
 Источники: [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Screen Rant, GTA 6 Snap Gun and Alarm Robbery](https://screenrant.com/gta-6-snap-gun-alarm-robbery/), [Player.One, GTA 6 Money Guide by Chapter](https://www.player.one/gta-6-money-guide-chapter-25000-jewelry-stores-30000-cars-205000-bank-vaults-164633), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [VGC, GTA 6 Sneakthief Trophy and Achievement Guide](https://www.videogameschronicle.com/guide/gta-6-sneakthief-trophy-achievement-guide/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [AltChar, Grand Theft Auto 6: How to Open Locked Doors Without Triggering the Alarm](https://www.altchar.com/guides/grand-theft-auto-6-how-to-open-locked-doors-without-triggering-the-alarm-aSQsl8P20XQr), [Insider Gaming, Where To Find the Snap Gun in GTA 6: Lockpick Doors and Avoid Alarms](https://insider-gaming.com/gta-6-snap-gun-how-to-lockpick-doors/).
@@ -194,6 +484,133 @@
 
 Источники: [PowerPyx, GTA 6 All Illegal Gang Operations Locations](https://powerpyx.com/gta-6-all-illegal-gang-operations-locations), [KeenGamer, How to Rob Illegal Operations in GTA 6: All 9 Gangs](https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/), [FinalBoss, GTA 6 Gang Operations: 39 Locations](https://finalboss.io/gta-6-gang-operations), [Insider Gaming, All Illegal Operations Locations & Key Valuables](https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/), [Game Rant, All Illegal Operations in GTA 6](https://gamerant.com/gta-6-all-illegal-gang-operations-locations-key-valuables/), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [KeenGamer, Kingpin Bowling Alley](https://www.keengamer.com/articles/guides/gta-6-kingpin-bowling-alley-safe-code-and-all-loot-locations/), [VGC, Every safe combination](https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/), [meowdb, Safe codes](https://meowdb.com/gta6/safe-codes), [KeenGamer, GTA 6 All Safe Codes and Locations](https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/).
 
+### Обчистите Kingpin Bowling для скрытого трофея
+
+1. Приезжайте в Kingpin Bowling в Port Gellhorn. Это точка банды Kolt & Associates, поэтому возьмите оружие.
+2. Заберите часы Crowex Octane "Orca" на угловом столике в юго-восточной комнате.
+3. Откройте сейф в маленьком кабинете на северо-востоке кодом 0300.
+4. Найдите третью ключевую ценность: её точное место источники не называют. Потом уйдите от полиции.
+
+- Где: Kingpin Bowling в Port Gellhorn. Точка на карте: Боулинг банды: Kingpin Bowling.
+- Когда успеть: С главы 2.
+- Если пропустить: Не успели до Checking Out, приезжайте примерно в главе 3: боулинг снова можно ограбить.
+
+Источники: [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [KeenGamer, Kingpin Bowling Alley](https://www.keengamer.com/articles/guides/gta-6-kingpin-bowling-alley-safe-code-and-all-loot-locations/), [games.gg, Kingpin Bowling safe code](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-kingpin-bowling-safe-code-and-location/), [VGC, Every safe combination](https://www.videogameschronicle.com/guide/gta-6-safe-codes-every-safe-combination-location/), [meowdb, Safe codes](https://meowdb.com/gta6/safe-codes), [KeenGamer, Chapter 2 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/), [KeenGamer, Chapter 3 Missables Before The Cartel Heist](https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/), [Leonida Hub, Chapter 2 Missables](https://leonidahub.org/en/news/gta-6-chapter-2-missables-point-of-no-return-and-everything-to-do-before-leaving-the-starlet-motel), [Of Zen and Computing, GTA 6 Chapter 3 Missables](https://www.ofzenandcomputing.com/gta-6-chapter-3-missables-and-items-to-get-before-it-ends/).
+
+### Ограбьте Payday Loans за Люсию для Bad Luck, I Guess
+
+1. Пройдите Credit Check.
+2. Приезжайте к Payday Loans в Little Cuba за Люсию и без Джейсона.
+3. Зайдите сзади, через гараж, и будьте готовы к охране.
+4. Заберите деньги у стойки и в сейфе.
+5. Уйдите от полиции пешком: в машину не садитесь.
+
+- Где: Payday Loans в Little Cuba. Точка на карте: Payday Loans в Little Cuba.
+- Когда успеть: С главы 3, после Credit Check.
+
+Источники: [VGC, GTA 6 Bad Luck, I Guess trophy guide](https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/), [Insider Gaming, Bad Luck, I Guess Trophy Walkthrough](https://insider-gaming.com/bad-luck-i-guess-gta-6-trophy/), [Game Rant, How to Rob Little Cuba Loans Store](https://gamerant.com/gta-6-bad-luck-i-guess-trophy-achievement-little-cuba-payday-loans/), [Push Square, GTA 6: 100% Completion Checklist](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [NiaDB, GTA 6 Robberies: Bank Jobs, Vaults and Fences](https://meowdb.com/gta6/robberies).
+
+### Вылетите на Banshee через витрину для скрытого трофея
+
+1. Получите Key Cloner в миссии Clonin' Keys, Makin' Gs в главе 3.
+2. Зайдите в Sunrise Premium Autos на El Joven Boulevard в Southside и откройте синюю Bravado Banshee.
+3. Садитесь и выезжайте прямо через витрину.
+
+- Где: Sunrise Premium Autos в Southside. Точка на карте: Салон Sunrise Premium Autos.
+- Когда успеть: С главы 3, когда у вас есть Key Cloner.
+- Совет: Banshee с улицы не подойдёт, нужна та, что стоит в салоне.
+
+Источники: [Player.One, Capital Offense Trophy Guide](https://www.player.one/gta-6-capital-offense-trophy-guide-shows-where-find-blue-bravado-banshee-gta-3-throwback-164691), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [KeenGamer, All Randy's Wish List Car Locations](https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/), [Player.One, GTA 6 Money Guide by Chapter](https://www.player.one/gta-6-money-guide-chapter-25000-jewelry-stores-30000-cars-205000-bank-vaults-164633).
+
+### Выпейте коктейль на крыше для скрытого трофея
+
+1. Поднимитесь в бар на крыше отеля Ocean View в Ocean Beach.
+2. Купите коктейль и выпейте его там же.
+
+- Где: Отель Ocean View в Ocean Beach. Точка на карте: Отель Ocean View.
+
+Источники: [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/).
+
+### Угоните пассажирский самолёт для скрытого трофея
+
+1. Приезжайте в аэропорт VCIA и найдите самолёт у выхода на посадку, а не на полосе.
+2. Поднимитесь на борт и взлетайте.
+3. Улетайте подальше от VCIA, пока не дадут трофей.
+
+- Где: Аэропорт VCIA.
+
+Источники: [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/).
+
+### Пните 10 прохожих с мотоцикла для скрытого трофея
+
+1. Сохраните игру вручную, чтобы потом можно было откатиться.
+2. Приезжайте на мотоцикле в людный Ocean Beach.
+3. Езжайте вдоль прохожих и пинайте их квадратом: нужно 10 за 60 секунд.
+
+- Где: Ocean Beach.
+
+Источники: [KeenGamer, How to Save](https://www.keengamer.com/articles/guides/how-to-save-in-gta-6-manual-saves-autosave-and-safehouses/), [PowerPyx, GTA 6 How to Save](https://www.powerpyx.com/?p=370484), [IBTimes AU, How to Save in GTA 6: 15 Manual Slots, Autosave Rules](https://www.ibtimes.com.au/gta-6-how-save-game-manual-autosave-1878933), [Engadget, Why you shouldn't depend on GTA 6 to auto-save](https://engadget.com/2323929/why-you-shouldnt-rely-on-gta-6-auto-save), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [VGC, GTA 6 Ten Pin Trophy Guide](https://www.videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide/).
+
+### Откройте всю карту для The Goodtime State
+
+1. Возьмите кукурузник Bottcher Duster на небольшой полосе у дома Джейсона в Key Lento, он доступен после Gone Fishing. Топлива у него больше, чем у истребителя, и за ним никто не гонится.
+2. Летите над тёмными участками карты. Облетать каждый угол не нужно: участок открывается целиком.
+3. Откройте карту и проверьте, что тёмных участков не осталось.
+
+- Когда успеть: С главы 1: сюжет не закрывает ни один регион.
+
+Источники: [Beebom, How to Unfog GTA 6 Map and Reveal It](https://beebom.com/how-to-remove-map-fog-in-gta-6/), [GamesFuze, Best early plane location](https://gamesfuze.com/locations/best-early-plane-location-in-gta-6-unlock-map-fast/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [Beebom, How to Get a Plane Early in GTA 6](https://beebom.com/how-to-get-plane-in-gta-6/), [Push Square, GTA 6: Map Fog Explained & How to Clear It](https://www.pushsquare.com/guides/gta-6-map-fog-explained-and-how-to-clear-it), [BGR, Here's How To Unlock The Full Map In GTA 6](https://www.bgr.com/2322660/how-to-unlock-full-gta-6-map-guide/), [SVG, GTA 6 Map Guide: Key Locations And Secrets Across Leonida](https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/).
+
+### Прокачайте силу обоих героев до 4 из 4 (спорно)
+
+1. Возьмите Джейсона и Люсию в зал вместе. Бесплатный зал Muscle Sands стоит на пляже в Ocean Beach.
+2. Не начинайте уставшими: с низкой выносливостью подход сорвётся.
+3. Сделайте три упражнения и каждый раз доводите полосу до белой линии.
+4. Дождитесь Workout Complete: если уйти раньше, прогресс пропадёт.
+5. Возвращайтесь каждый игровой день, пока у обоих сила не станет 4 из 4.
+
+- Где: Muscle Sands в Ocean Beach или любой другой зал. Точка на карте: Muscle Sands.
+- Если пропустить: Пропустите тренировки надолго, и сила упадёт на уровень.
+- Совет: Сколько тренировок засчитывают в день, источники спорят. Надёжнее одна полная в день.
+
+Источники: [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [PowerPyx, GTA 6 All Gym Locations (Fitness Centers)](https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/), [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide), [Spawning Point, Secret Upgrades and Permanent Stats](https://spawningpoint.com/article/gta-6-secret-upgrades-permanent-stats-gym-guide-2026), [TheGamer, How To Reach Max Health In GTA 6](https://www.thegamer.com/grand-theft-auto-6-increase-health-guide/), [KeenGamer, GTA 6 Stamina Guide: How to Work Out and Increase Cardio](https://www.keengamer.com/articles/guides/gta-6-stamina-guide-how-to-work-out-and-increase-cardio/), [GAMES.GG, GTA 6 fitness guide](https://games.gg/grand-theft-auto-vi/guides/gta-6-fitness-guide/), [GTABase, GTA 6 Workout Guide](https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6), [Beebom, How to Increase Stats in GTA 6](https://beebom.com/how-to-increase-stats-in-gta-6/), [ComicBook.com, GTA 6: How To Improve Your Health and Stats Fast](https://comicbook.com/gaming/feature/gta-6-how-to-improve-your-health-stats-fast-explained/), [Tech4Gamers, GTA 6 Fitness Rings and Workout Windows Explained](https://gta.tech4gamers.com/gta-6/guides/fitness-rings-explained/), [gta.wiki, Weightlifting](https://gta.wiki/w/Weightlifting), [Screen Rant, Permanent Stat Increases](https://screenrant.com/gta-6-permanent-stat-strength-cardio-focus-increase/), [PowerPyx, How to Increase Character Stats](https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus).
+
+### Попробуйте девять занятий для Master of None
+
+1. Сыграйте по разу в гольф, бильярд и баскетбол.
+2. Запустите любую видеоигру и сходите в тир.
+3. Поймайте рыбу. Удочка лежит на причале за домом Джейсона.
+4. Примите участие в гонке и сделайте один трюк.
+5. Поохотьтесь: охота открывается в главе 2 заданием Брета Veteran Hunted.
+
+- Когда успеть: Закончить можно с главы 2: раньше охоты нет.
+- Совет: Занятия в сюжетных миссиях не считаются, сделайте их отдельно.
+
+Источники: [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [Red Bull, GTA 6 fishing guide: Bait, spots and tips](https://www.redbull.com/us-en/gta-6-fishing-guide), [KeenGamer, GTA 6 Fishing Guide](https://www.keengamer.com/articles/guides/gta-6-fishing-guide-how-to-fish-and-catch-bigger-fish/), [PowerPyx, GTA 6 All Bret's Target Decks Locations](https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/), [gta.wiki, Bret's Hunting Decks](https://gta.wiki/wiki/Bret%27s_Hunting_Decks), [Red Bull, GTA 6 wildlife](https://www.redbull.com/int-en/gta-6-wildlife), [Game Rant, Best Hunting Weapons in GTA 6](https://gamerant.com/gta-6-best-hunting-weapons-animal-conditions/), [KeenGamer, GTA 6 Hunting Guide: All 61 Hunting Animals](https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [gta.wiki, Master of None](https://gta.wiki/w/Master_of_None), [VGC, GTA 6 Activities: Master of None trophy guide](https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/).
+
+### Ограбьте инкассаторов для A Classic Blitz Play
+
+1. Ищите инкассаторский фургон между банками с хранилищами в Downtown и Ocean Beach.
+2. Остановите фургон и взорвите задние двери.
+3. Заберите деньги и уйдите от полиции.
+
+- Где: Downtown и Ocean Beach.
+- Совет: Ограбление в миссии Билли и чужие налёты не засчитываются.
+
+Источники: [Insider Gaming, Where To Find Armored Trucks](https://insider-gaming.com/where-to-find-armored-trucks-gta-6-classic-blitz/), [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap).
+
+### Отмойте $250 000 для Dime on the Dollar
+
+1. Получите Dye Pack Jammer в миссии Credit Check: без него помеченные купюры испортит краска.
+2. Грабьте Payday Loans и небольшие банки: в Payday Loans платят как раз помеченными купюрами.
+3. Сдавайте помеченные купюры Ясмани в Little Cuba: он платит больше всех.
+4. Продолжайте, пока не наберётся $250 000: считаются все ограбления вместе.
+
+- Где: Лавка Ясмани в Little Cuba. Точка на карте: Скупщик Ясмани.
+- Когда успеть: С главы 3, после Credit Check.
+
+Источники: [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [PC Gamer, How to steal an ATM and get a winched vehicle](https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/), [Game Rant, How to Rob Little Cuba Loans Store](https://gamerant.com/gta-6-bad-luck-i-guess-trophy-achievement-little-cuba-payday-loans/), [Screen Rant, GTA 6: How To Rob Banks & Not Get Caught](https://screenrant.com/gta-6-rob-banks-most-money-not-get-caught/), [PowerPyx, GTA 6 All Payday Loans Jobs Locations](https://powerpyx.com/gta-6-all-payday-loans-jobs-locations), [KeenGamer, GTA 6 All 7 Payday Loan Locations and Payouts](https://www.keengamer.com/articles/guides/gta-6-all-7-payday-loan-locations-and-payouts/), [gta.wiki, Payday Loans](https://gta.wiki/w/Payday_Loans), [VGC, GTA 6 Bad Luck, I Guess trophy guide](https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [GamesRadar+, How to get the most money in Credit Check](https://www.gamesradar.com/games/grand-theft-auto/gta-6-credit-check/), [Game Rant, Payday Loans Store Southside Robbery Guide](https://gamerant.com/gta-6-payday-loans-store-southside-safe-location-robbery/), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/).
+
 ## Розыск и полиция
 
 ### Уйдите от полиции
@@ -207,6 +624,59 @@
 - Совет: Не доводите до шести звёзд: от них не уйти, погоня кончится только арестом или смертью. Если узнали в лицо, поможет аксессуар или новая причёска.
 
 Источники: [KeenGamer, How to Lose the Cops](https://www.keengamer.com/articles/guides/gta-6-how-to-lose-the-cops-and-clear-your-wanted-level/), [Red Bull, Wanted System Explained](https://www.redbull.com/gb-en/fahndungssystem-erklaert-gta-6), [Push Square, Wanted Level and Heat Explained](https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained), [Screen Rant, Escape Cops and Clear Heat](https://screenrant.com/gta-6-escape-cops-clear-heat-wanted-system/), [Game Rant, Wanted Level Colors](https://gamerant.com/gta-6-wanted-levels-colors/), [GTA BOOM, How to Lose the Cops](https://gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9), [Game Rant, Focus Unlock and Upgrade Guide](https://gamerant.com/gta-6-focus-unlock-upgrade-guide/), [Red Bull, Focus Mode Guide](https://www.redbull.com/int-en/gta-6-focus-mode-guide), [PowerPyx, How to Increase Character Stats](https://powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus), [GamesRadar+, How to Respray Cars](https://www.gamesradar.com/games/grand-theft-auto/gta-6-respray-cars-how-to/), [gta.wiki, Wanted Level in GTA VI](https://gta.wiki/w/Wanted_Level_in_GTA_VI), [Gfinity, GTA 6 Heat Icons Explained](https://www.gfinityesports.com/article/gta-6-heat-icons-explained-what-they-mean-how-to-lose-them), [GamesRadar+, GTA 6 Wanted Levels and Heat system explained](https://www.gamesradar.com/games/grand-theft-auto/gta-6-wanted-levels-heat/), [GamesRadar+, How to Get a Six-Star Wanted Level](https://www.gamesradar.com/games/grand-theft-auto/how-to-get-a-six-star-wanted-level-gta-6/), [Red Bull, Wanted and Heat Levels](https://www.redbull.com/us-en/gta-6-wanted-heat-levels).
+
+## Уникальное оружие и что не пропустить
+
+### Заберите два ружья в хижинах Pelican Valley
+
+- Награда: Swamp Bait Akulus и Cruel Huntsman's SM-69
+
+1. Приплывите на лодке в болота Pelican Valley: в воде аллигаторы.
+2. Возьмите Swamp Bait Akulus в разрушенной хижине у воды.
+3. Возьмите Cruel Huntsman's SM-69 на мостках охотничьей хижины.
+
+- Где: Болота Pelican Valley.
+- Когда успеть: С главы 1.
+
+Источники: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/), [KeenGamer, GTA 6 Giant Crab Location and Safe Code](https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/), [Player.One, GTA 6 Giant Crab Easter Egg Guide Shows How to Find $10,000 in Loot and Unlock a Unique Weapon](https://www.player.one/gta-6-giant-crab-easter-egg-guide-shows-how-find-10000-loot-unlock-unique-weapon-164689).
+
+### Обчистите заброшенную станцию в Gullet Marsh
+
+- Награда: Crabshack VF5, около $1 100 и гидроцикл
+
+1. Плывите на лодке к станции в Gullet Marsh: к юго-западу от надписи Pelican Valley на карте, к северу от островов Keys.
+2. Введите на компьютере пароль CLEAVES.
+3. Откройте сейф кодом 0072: внутри около $1 100.
+4. Откройте дверь лодочного сарая кодом 0212.
+5. Заберите Crabshack VF5, сумку с помеченными купюрами и гидроцикл.
+
+- Где: Gullet Marsh в Pelican Valley.
+- Когда успеть: С главы 1.
+
+Источники: [KeenGamer, GTA 6 Giant Crab Location and Safe Code](https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/), [Player.One, GTA 6 Giant Crab Easter Egg Guide Shows How to Find $10,000 in Loot and Unlock a Unique Weapon](https://www.player.one/gta-6-giant-crab-easter-egg-guide-shows-how-find-10000-loot-unlock-unique-weapon-164689), [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/).
+
+### Заберите Marabunta Grande Hobo в Hamlet
+
+- Награда: Marabunta Grande Hobo
+
+1. Обойдите ломбард в Hamlet и зайдите на склад за ним.
+2. Найдите на складе Marabunta Grande Hobo и заберите бесплатно.
+
+- Где: Склад за ломбардом в Hamlet. Точка на карте: Ломбард в Hamlet.
+
+Источники: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/).
+
+### Спустите диван с дерева и получите Mustang
+
+- Награда: Couch Potato Mustang .357
+
+1. Найдите трейлер на Tanglewood Lane в Port Gellhorn: рядом на дереве висит диван.
+2. Спустите диван с дерева. Чем именно, источники не уточняют.
+3. Сядьте на диван и заберите Couch Potato Mustang .357.
+
+- Где: Tanglewood Lane в Port Gellhorn.
+
+Источники: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/).
 
 ## Глава 1: что не пропустить до Tourist Trap
 
@@ -362,7 +832,7 @@
 2. Приезжайте на машине к Key Lento Community Center, она ждёт там. Пешком она не пойдёт, но годится любая машина, даже угнанная.
 3. Отвезите её к дому Джейсона. Она выйдет сама, и миссия закончится.
 
-- Где: Key Lento Community Center в Key Lento.
+- Где: Key Lento Community Center в Key Lento. Точка на карте: Общественный центр Key Lento.
 - Когда успеть: На следующий игровой день после Day Release, строго до 16:00. Время видно у миникарты и в телефоне.
 - Если пропустить: Миссия провалится. Сюжет пойдёт дальше без неё.
 - Совет: Возможно, звонок приходит только при отношениях 3 из 4.
@@ -379,7 +849,7 @@
 3. Когда Кэл попросит подвезти, согласитесь и довезите его до дома.
 4. Позже вернитесь в бар и заберите белую футболку и кепку Rusty Anchor.
 
-- Где: Бар Rusty Anchor на севере Key Lento, у воды.
+- Где: Бар Rusty Anchor на севере Key Lento, у воды. Точка на карте: Бар Rusty Anchor.
 - Когда успеть: После Day Release и до встречи с Брайаном в миссии Swamped. Футболку и кепку заберите до Tourist Trap. Срок: до миссии Swamped.
 - Если пропустить: Миссия пропадёт, и белая футболка с кепкой не откроются.
 - Совет: Платить ли за футболку и кепку, источники спорят: одни пишут, что они бесплатные, другие, что их надо купить.
@@ -505,7 +975,253 @@
 
 Источники: [PowerPyx, GTA 6 All Styles Locations](https://www.powerpyx.com/gta-6-all-styles-locations/), [KeenGamer, GTA 6: All Tattoo Magazine Locations](https://www.keengamer.com/articles/guides/gta-6-all-tattoo-magazine-locations/), [Game Rant, Lucia Magazine Style Locations In GTA 6](https://gamerant.com/gta-6-all-lucia-magazine-styles-locations-where-find/), [Push Square, Magazine Style Locations](https://www.pushsquare.com/guides/gta-6-magazine-style-locations), [Beebom, All GTA 6 Jason Magazine Styles](https://beebom.com/gta-6-jason-magazine-styles-locations/), [KeenGamer, GTA 6 All Magazine Style Locations](https://www.keengamer.com/articles/guides/gta-6-all-magazine-style-locations/), [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/), [Beebom, All GTA 6 Luxury Watches and Where to Find Them](https://beebom.com/gta-6-luxury-watches-locations/), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [Game Rant, 100% Checklist](https://gamerant.com/gta-6-100-percent-checklist/), [Screen Rant, GTA 6: All Missables In Chapter 3](https://screenrant.com/gta-6-chapter-3-missable-items-quests-weapons/).
 
+## Бой и здоровье
+
+### Пройдите промывку мозгов ради Focus
+
+- Награда: Focus навсегда и пистолет Brainwasher 1922
+
+1. Сначала найдите второй бункер президента Руссо у Big Pine и включите в нём электричество.
+2. Нажмите в комнате управления обе красные кнопки и сядьте в кресло перед телевизором.
+3. Дойдите до стойки и посмотрите на часы за ней, зажав L2: вы попадёте в разрушенную версию здания.
+4. Пролезьте там через разбитое окно и ответьте на телефон.
+5. Вернитесь через часы и откройте дверь справа от стойки кодом 090607.
+6. Выберите на компьютере President, Russo, 0612 и Find the Source.
+7. Перейдите через часы в разрушенную версию, зайдите в лабораторию, ответьте на звонок, вглядитесь в фото героя и возьмите Duke 1922.
+8. Вернитесь к компьютеру, выберите Break the Cycle, идите за президентом и выстрелите в него.
+9. Заберите Brainwasher 1922 у телевизора.
+
+- Где: Второй бункер президента Руссо, в лесу у Big Pine.
+- Когда успеть: После цепочки бункеров президента Руссо.
+
+Источники: [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/), [Insider Gaming, All GTA 6 Permanent Stat Boosts](https://insider-gaming.com/gta-6-permanent-stat-boost/), [NiaDB, GTA 6 Permanent Stat Boosts](https://meowdb.com/gta6/stat-boosts), [VGC, GTA 6 permanent stat boosts](https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/), [VGC, President's bunker questline](https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/), [PowerPyx, GTA 6 President Russo Brainwashing Easter Egg Walkthrough](https://www.powerpyx.com/gta-6-president-russo-brainwashing-easter-egg-walkthrough), [VGC, GTA 6 Brainwashing Questline Walkthrough](https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/), [Beebom, GTA 6 Project Rumba (Brainwashing) Mission Guide](https://beebom.com/gta-6-project-rumba-brainwashing-side-mission/).
+
+### Победите Сатану в Circles of Hell
+
+- Награда: Максимум здоровья навсегда, дробовик Hellspawn Comshot 12, кофта и тату
+
+1. Приезжайте в одиночку между полуночью и 04:00 к гаражу с красным светом на севере Port Gellhorn.
+2. Заговорите с двумя металлистами: выберите Having Fun?, выпейте пива и похвалите музыку.
+3. Когда приедет фургон, выберите Get In.
+4. В лагере подойдите к костру и держите L2, глядя в огонь.
+5. Пока полоса здоровья Сатаны чёрная, убивайте тех, кого он призывает.
+6. Когда полоса станет красной, стреляйте в него из дробовика. Повторяйте, пока он не падёт.
+7. Заберите Hellspawn Comshot 12 у деревянного трона до того, как уйдёте из лагеря.
+
+- Где: Гараж с красным светом на севере Port Gellhorn. Точка на карте: Circles of Hell.
+- Когда успеть: С главы 2, с полуночи до 04:00.
+- Совет: Если погибнете, вы окажетесь в лагере. Выберите Eat у деревянного трона и попробуйте снова.
+
+Источники: [VGC, GTA 6 Hell Mission Guide](https://www.videogameschronicle.com/guide/gta-6-hell-mission-guide-how-to-get-a-permanent-health-boost/), [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/), [Insider Gaming, All GTA 6 Permanent Stat Boosts](https://insider-gaming.com/gta-6-permanent-stat-boost/), [NiaDB, GTA 6 Permanent Stat Boosts](https://meowdb.com/gta6/stat-boosts), [Game Rant, GTA 6 permanent stat upgrades](https://gamerant.com/gta-6-all-permanent-stat-upgrades-health-stamina-focus-boosts-grand-theft-auto-6/), [Beebom, GTA 6 Defeat Satan: Circles of Hell Side Mission](https://beebom.com/gta-6-defeat-satan-circles-of-hell-side-mission/), [PC Games, GTA 6: Satan-Mission](https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Satan-Mission-1561705/).
+
+### Спасите пришельца из лаборатории (спорно)
+
+- Награда: Здоровье, выносливость и Focus навсегда
+
+1. Дождитесь похищения: с главы 2 около 02:00 приезжайте в одиночку на дорогу у мотеля Starlet. Найдите машину с мигающими фарами, помогите женщине, которую высадит НЛО, и вернитесь к её машине. Бывает не каждую ночь.
+2. Потом ложитесь спать за того же героя, пока ему не приснится корабль.
+3. Во сне поверните модель Солнечной системы к Земле: увидите здание, которое потом надо найти.
+4. Сосчитайте горизонтальные полоски над клавишами: каждая группа это цифра. Запишите код.
+5. Нажимайте кнопки на пульте, пока все четыре лампы не станут синими.
+6. Возьмите молоко в левой комнате и поставьте в аппарат в правой. В среднюю не заходите.
+7. Найдите лабораторию в болотах к югу от Hamlet, к западу от главной дороги из Key Lento.
+8. Подгоните большую машину к задней стороне и перелезьте через забор с её крыши.
+9. Повторите всё, что делали во сне, заберите пришельца и поднимитесь с ним на лифте.
+
+- Где: Мотель Starlet, потом лаборатория в болотах к югу от Hamlet. Точка на карте: Номер в мотеле Starlet.
+- Когда успеть: С главы 2, поздно ночью.
+- Совет: Кому достанется прибавка, источники спорят: одни пишут про обоих героев, другие только про похищенного.
+
+Источники: [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/), [Insider Gaming, All GTA 6 Permanent Stat Boosts](https://insider-gaming.com/gta-6-permanent-stat-boost/), [NiaDB, GTA 6 Permanent Stat Boosts](https://meowdb.com/gta6/stat-boosts), [VGC, GTA 6 permanent stat boosts](https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/), [Beebom, GTA 6 UFO Location](https://beebom.com/gta-6-ufo-location-trophy-guide/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [StealthyGaming, GTA 6 UFO Location](https://stealthygaming.com/gta-6-ufo-location/), [VGC, GTA 6 Full Alien UFO Questline Walkthrough](https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/), [KeenGamer, GTA 6 Alien Dreams Walkthrough](https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/), [Beebom, GTA 6 easter eggs](https://beebom.com/gta-6-easter-eggs/).
+
+### Пройдите грибную полосу препятствий
+
+- Награда: Выносливость навсегда и тату
+
+1. Решите, кому нужна выносливость: прибавку получит только тот, кто съест грибы.
+2. Найдите открытый контейнер на стройплощадке у озера Tallaloko, к северу от Millport, и съешьте грибы из коробки ???.
+3. Добегите до тупика, дёрните рычаг слева на стене и поверните обратно.
+4. Забирайтесь по парящим контейнерам к синему свету, потом бегите к знаку EXIT.
+5. В затопленном туннеле ныряйте и плывите на свет, воздуха хватит.
+6. У обрыва подождите, пока двойник внизу закончит танец, и прыгайте.
+
+- Где: Стройплощадка у озера Tallaloko, к северу от Millport.
+
+Источники: [VGC, Mushroom Trip](https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/), [Beebom, Mushroom Trip](https://beebom.com/gta-6-mushroom-trip-side-mission/), [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/), [Insider Gaming, All GTA 6 Permanent Stat Boosts](https://insider-gaming.com/gta-6-permanent-stat-boost/), [NiaDB, GTA 6 Permanent Stat Boosts](https://meowdb.com/gta6/stat-boosts), [VGC, GTA 6 permanent stat boosts](https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/).
+
+### Выиграйте пари на игуан (спорно)
+
+- Награда: Focus навсегда
+
+1. Идите на голоса и выстрелы в лесу к востоку от Port Gellhorn, рядом с дорожными работами.
+2. Возьмите винтовку рядом с компанией и постреляйте на пробу.
+3. Примите ставку. Сколько поставят, источники спорят: называют $100 и $250.
+4. Застрелите больше игуан, чем соперники: Focus вырастет только за победу.
+
+- Где: Лес к востоку от Port Gellhorn, метки на карте нет.
+
+Источники: [Beebom, GTA 6 Iguana Shooting Challenge](https://beebom.com/gta-6-iguana-shooting-challenge/), [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/), [Game Rant, GTA 6 Iguana Shooting Challenge (Ecologists 101)](https://gamerant.com/gta-6-iguana-shooting-challenge-ecologists-101/), [games.gg, GTA 6 Iguana Shooting Challenge](https://games.gg/grand-theft-auto-vi/guides/how-to-complete-iguana-shooting-challenge-gta-6/), [iGeeksBlog, GTA 6 Iguana Shooting Challenge](https://www.igeeksblog.com/gta-6-iguana-shooting-challenge/), [Screen Rant, Permanent Stat Increases](https://screenrant.com/gta-6-permanent-stat-strength-cardio-focus-increase/), [Game Rant, GTA 6 permanent stat upgrades](https://gamerant.com/gta-6-all-permanent-stat-upgrades-health-stamina-focus-boosts-grand-theft-auto-6/).
+
 ## Случайные события и встречи
+
+### Переживите охоту на Hyde Island
+
+- Награда: $30 000 и винтовка Island Poacher FF-50
+
+1. Помогите женщине в Vice City погрузить диван в пикап: вас оглушат и увезут на Hyde Island. Можно приплыть и самим, на лодке.
+2. Если приплыли сами, ходите по острову, пока в вас не попадёт дротик.
+3. Возьмите пистолет с двумя патронами под навесом с фонарём, потом заберитесь на составленные контейнеры за дробовиком.
+4. Убейте собаку первой: ищите в темноте красный огонёк ошейника и включите Focus.
+5. Ждите Охотника в укрытии, его выдаёт зелёное свечение очков. Стреляйте из дробовика вблизи, возьмите хотя бы пять-шесть патронов.
+6. Обыщите тело и заберите винтовку Island Poacher FF-50 и Hunter's Knife.
+7. Возьмите сумку в лодке у сарая на западе острова: в ней ваши вещи и деньги, и она снимет ошейник. Теперь можно уплывать.
+
+- Где: Hyde Island на севере округа Lummox, у устья реки Moreau.
+- Если пропустить: Погибнете на острове, и очнётесь на материке: придётся плыть обратно.
+
+Источники: [KeenGamer, GTA 6: Manhunt Mission Walkthrough](https://www.keengamer.com/articles/guides/gta-6-manhunt-mission-walkthrough/), [gta.wiki, Random Events in GTA VI](https://gta.wiki/w/Random_Events_in_GTA_VI), [VGC, All Paranormal, Hidden and Secret missions in GTA 6](https://www.videogameschronicle.com/guide/all-paranormal-and-creepy-missions-in-gta-6/), [VGC, GTA 6 Manhunt mission: How to find Hyde Island and kill the Hunter](https://www.videogameschronicle.com/guide/gta-6-manhunt-mission-how-to-find-hyde-island-and-kill-the-hunter/), [Screen Rant, GTA 6: Should You Help The Stranger Move Her Couch?](https://screenrant.com/gta-6-stranger-couch-hyde-island-manhunt/), [GTA Rocks, GTA 6 Random Events: 41 Locations](https://gtarocks.com/en/random-events).
+
+### Найдите бункеры президента Руссо (спорно)
+
+- Награда: Пистолет Russo's 1922, винтовка Cold War 556 и танк
+
+1. Подойдите к Хосе Бермудесу у мемориала Friends of Freedom в Downtown и спросите, что было на самом деле.
+2. Осмотрите его квартиру на NW 4th Avenue в Little Cuba.
+3. Приплывите на Sharktooth Island и откройте дверь бункера кодом 010317.
+4. Включите электричество рубильником и откройте сейф кодом 2975: внутри пистолет Russo's 1922.
+5. Найдите в лесу у Big Pine, к северу от Grassrivers, люк в земле. Клавиатура висит на дереве, код 085355.
+6. Включите электричество, проползите под заслонкой в комнату управления и нажмите красную кнопку: откроется ангар.
+7. Заберите в ангаре винтовку Cold War 556 и танк Hauners Ridgway.
+
+- Где: Мемориал Friends of Freedom в Downtown. Точка на карте: Мемориал Friends of Freedom.
+- Совет: Появится ли танк в ангаре ещё раз, источники спорят. Не бросайте его зря.
+
+Источники: [VGC, President's bunker questline](https://www.videogameschronicle.com/guide/gta-6-presidents-bunker-questline-walkthrough-all-locations-codes-puzzles-and-rewards/), [GTABoom, Russo bunker](https://www.gtaboom.com/gta-6-russo-bunker-easter-egg-jose-bermudez-17ac), [Shacknews, President Russo assassination conspiracy](https://www.shacknews.com/article/151727/president-russo-assassination-conspiracy-gta6), [KeenGamer, GTA 6 All Safe Codes and Locations](https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/), [PowerPyx, GTA 6 President Russo Brainwashing Easter Egg Walkthrough](https://www.powerpyx.com/gta-6-president-russo-brainwashing-easter-egg-walkthrough).
+
+### Достаньте Cursed Knife у маяка с призраками
+
+- Награда: Cursed Knife
+
+1. Возьмите металлоискатель и лодку со снаряжением для дайвинга, оно уже есть на лодке Кентона. Плывите ночью к Little Hardin Island.
+2. Прочитайте журнал у камина в разрушенном доме на островке к северо-западу от маяка.
+3. Плывите на восток от маяка, пока не сгустится туман и не заглохнет мотор.
+4. Нырните, найдите по металлоискателю затонувшую лодку и заберите нож со дна.
+5. Поднимитесь до рассвета на маяк и посмотрите в бинокль на северо-восток: увидите корабль-призрак.
+
+- Где: Маяк на Little Hardin Island. Точка на карте: Маяк с призраками.
+- Когда успеть: Поздно вечером или ночью.
+- Совет: Следите за металлоискателем: чем ближе находка, тем чаще он пищит, а огонёк из красного становится зелёным.
+
+Источники: [VGC, GTA 6: Find the Cursed Knife and Ghost Ship easter egg walkthrough](https://www.videogameschronicle.com/guide/gta-6-cursed-knife-ghost-ship-easter-egg-walkthrough/), [KeenGamer, GTA 6: Ghost Ship Walkthrough and Cursed Knife Location](https://www.keengamer.com/articles/guides/gta-6-ghost-ship-walkthrough-and-cursed-knife-location/), [KeenGamer, All 7 Kenton's Treasure Sets](https://www.keengamer.com/articles/guides/gta-6-all-7-kentons-treasure-set-locations-and-rewards/), [PowerPyx, GTA 6 All Kenton Sets Locations](https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/), [Game Rant, All Bobcat Dive Site Treasure Locations In GTA 6](https://gamerant.com/gta-6-bobcat-dive-site-treasure-location-where-find/).
+
+### Откройте сейф в отеле Marbelle
+
+- Награда: Часы Crowex Ambassador 'Breakfast' и деньги
+
+1. Зайдите в заброшенный отель на NW 8th Street сзади и включите фонарик.
+2. Поднимитесь наверх, пройдите в открытую дверь справа и переживите встречу с призраком.
+3. Найдите наверху записку с кодом 955214.
+4. Спуститесь и откройте сейф: внутри часы и деньги.
+
+- Где: Отель Marbelle на юге Crosstown. Точка на карте: Отель Marbelle.
+- Когда успеть: С главы 3.
+
+Источники: [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/), [Beebom, All GTA 6 Luxury Watches and Where to Find Them](https://beebom.com/gta-6-luxury-watches-locations/).
+
+### Откройте тайную комнату в Evergreen Cabin
+
+- Награда: Tallaloko Knife и украшения на $67 200
+
+1. После главы 2 зайдите в магазин Poppers в Watson Bay и сфотографируйте письмо Маркуса Филдинга.
+2. Приезжайте к Evergreen Cabin на озере Tallaloko и поднимитесь на второй этаж.
+3. Введите на двери код 7304.
+4. Заберите Tallaloko Knife и украшения на $67 200.
+5. Продайте украшения скупщику.
+
+- Где: Озеро Tallaloko в округе Lummox. Точка на карте: Evergreen Cabin.
+- Когда успеть: С главы 3.
+- Совет: Если код не сработает, сфотографируйте ещё письмо Занды Бург на подводной базе BURG: одно из руководств требует и его.
+
+Источники: [Beebom, Secret cabin and Tallaloko Knife](https://beebom.com/gta-6-secret-cabin-location-70k-loot-tallaloko-knife/), [KeenGamer, Tallaloko Knife](https://www.keengamer.com/articles/guides/gta-6-how-to-get-the-tallaloko-knife/), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [NiaDB, GTA 6 Robberies: Bank Jobs, Vaults and Fences](https://meowdb.com/gta6/robberies).
+
+### Найдите убийцу у озера Lake Bonner
+
+1. Получите Cut-off Tool в миссии Meet the Heders: без него не открыть контейнер.
+2. Приезжайте к Lake Bonner в Waning Sands после полуночи.
+3. Прочитайте записки у трёх жертв в посёлке: у стены за домом на южном краю, в гараже дома на севере и у бассейна на юго-западе.
+4. Вскройте контейнер SCOOP на стройке рядом и прочитайте четвёртую записку.
+5. Зайдите в дом в конце улицы на северо-западе через боковую дверь.
+6. Достаньте оружие, потом возьмите со стола правила посёлка. Не подпускайте убийцу близко: у неё баллончик и нож.
+7. Заберите её мотоцикл.
+
+- Где: Посёлок у озера Lake Bonner в Waning Sands. Точка на карте: Озеро Lake Bonner.
+- Когда успеть: С главы 3, после полуночи.
+
+Источники: [VGC, GTA 6 Meet The Heders](https://www.videogameschronicle.com/guide/gta-6-meet-the-heders-walkthrough-find-and-open-the-scoop-container/), [gta.wiki, GTA 6 Meet The Heders](https://gta.wiki/w/Meet_the_Heders), [GAMES.GG, GTA 6 Meet The Heders](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-meet-the-heders-walkthrough-scoop-container-guide/), [VGC, GTA 6 Killer Karen Mission Guide](https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/), [KeenGamer, GTA 6 Killer Karen Mission Walkthrough](https://www.keengamer.com/articles/guides/gta-6-killer-karen-mission-walkthrough-all-4-victim-locations/).
+
+### Заработайте на аварии с грузовиком Sahara
+
+- Награда: До $18 750
+
+1. Когда грузовик Sahara врежется в машину на перекрёстке в Vice City, вытащите водителя.
+2. Согласитесь дать ложные показания.
+3. Выберите сумму: взятка принесёт $10 000-12 000, а шантаж $18 750.
+4. Ждите перевод в BuckMe через несколько игровых дней.
+
+- Где: Перекрёсток в Vice City, встреча случайная.
+
+Источники: [TheGamer, How To Complete The Burned Man Encounter](https://www.thegamer.com/grand-theft-auto-6-burned-man-bribe-blackmail-guide/), [Game Rant, Burned Man bribe in GTA 6](https://gamerant.com/gta-6-burned-man-should-you-accept-decline-bribe-blackmail-sue-sahara/), [gta.wiki, Random Events in GTA VI](https://gta.wiki/w/Random_Events_in_GTA_VI), [GTA Rocks, GTA 6 Random Events: 41 Locations](https://gtarocks.com/en/random-events).
+
+### Подвезите голого Джина и получите часы
+
+- Награда: Часы Haute Grandeur
+
+1. Найдите голого мужчину по имени Джин в районе Ocean Beach и согласитесь его подвезти.
+2. По дороге оторвитесь от погони.
+3. У дома прикройте Джина перед женой и заберите часы Haute Grandeur.
+
+- Где: Ocean Beach.
+- Когда успеть: С главы 3.
+- Если пропустить: Скажете жене правду, и часов не будет.
+
+Источники: [Game Rant, Should You Cover For Gene](https://gamerant.com/gta-6-cover-snitch-gene-choice/), [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/).
+
+### Отвезите раненого охотника в больницу
+
+- Награда: Винтовка Hunter's Laird 350 и прибавка Focus
+
+1. Проезжая по болотам, ищите на грунтовке раненого охотника в костюме оленя.
+2. Согласитесь помочь и довезите его до больницы.
+3. Заберите снайперскую винтовку Hunter's Laird 350.
+
+- Где: Грунтовка в болотах. Точное место источники называют по-разному.
+
+Источники: [GTA BOOM, Free Hunter's Laird 350 Sniper Rifle](https://www.gtaboom.com/gta-6-hunters-laird-350-random-event-c87a), [gta.wiki, Random Events in GTA VI](https://gta.wiki/w/Random_Events_in_GTA_VI), [GameRiv, Hunter's Secret Sniper Rifle](https://gameriv.com/gta-6-how-to-get-the-hunters-secret-sniper-rifle-by-saving-an-injured-npc/).
+
+### Помогите Алану найти Джанет
+
+- Награда: $300
+
+1. Поговорите с Аланом на Sunbelt Highway в Key Lento, у Billie's Gift Shop. Он появляется там не всегда.
+2. Отвезите его в бар La Medusa.
+3. Отвезите его к дому на Dolphin Drive и заберите $300.
+
+- Где: Sunbelt Highway в Key Lento, у Billie's Gift Shop. Точка на карте: Billie's Gift Shop.
+
+Источники: [Game Rant, Alan's red truck request](https://gamerant.com/gta-6-search-area-red-truck-where-find-location-alan-quest/), [Neon Lights Media, GTA 6 random encounters](https://www.neonlightsmedia.com/blog/gta-6-random-encounters).
+
+### Заберите часы из дома у Key Lento Marina
+
+- Награда: Часы B&G Ark Royal Quantum
+
+1. Загляните в дом у Key Lento Marina и проверьте, кто внутри.
+2. Если там не игрок в VR-шлеме, уезжайте и вернитесь позже или загрузите сохранение.
+3. Когда застанете игрока, откройте сейф и заберите часы. Код источники не называют.
+
+- Где: Дом у Key Lento Marina.
+- Когда успеть: С главы 2.
+
+Источники: [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/guides/gta-6-all-34-luxury-watches-locations/), [Beebom, All GTA 6 Luxury Watches and Where to Find Them](https://beebom.com/gta-6-luxury-watches-locations/).
 
 ### Сбегите от продажных полицейских в Capri
 
@@ -517,7 +1233,7 @@
 4. Вы очнётесь в клетке. Бейте по дверце, пока она не откроется, и выходите.
 5. Прежде чем уезжать, откройте багажник полицейской машины снаружи: там ваше снаряжение и дробовик.
 
-- Где: Центр Capri.
+- Где: Центр Capri. Точка на карте: Полиция Capri.
 - Если пропустить: Уедете без дробовика, и он пропадёт навсегда. Сама игра о нём не подскажет.
 - Совет: С профилем Psycho или Irredeemable сдаться нельзя: полиция сразу стреляет.
 
@@ -568,6 +1284,34 @@
 - Когда успеть: С миссии Gone Fishing в главе 1.
 
 Источники: [Game Rant, How to Study Animals in GTA 6](https://gamerant.com/gta-6-how-to-study-animals/), [KeenGamer, GTA 6 Hunting Guide: All 61 Hunting Animals](https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/), [Player.One, GTA 6 Has 255 Animal Entries but Players Only Need to Study 100](https://www.player.one/gta-6-has-255-animal-entries-players-only-need-study-100-100-completion-checklist-164655), [PowerPyx, GTA 6 All Equipment](https://www.powerpyx.com/?p=375611), [NiaDB, GTA 6 How To](https://meowdb.com/gta6/how-to), [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Output Lag, GTA 6 Controls](https://outputlag.com/guides/gta-6-controls/), [NiaDB, GTA 6 Animals](https://meowdb.com/gta6/wildlife), [Red Bull, GTA 6 wildlife](https://www.redbull.com/int-en/gta-6-wildlife), [Game Rant, 100% Checklist](https://gamerant.com/gta-6-100-percent-checklist/).
+
+## Радио, рыбалка и охота
+
+### Поймайте Candy Fish
+
+1. Приезжайте к Anti Sugar Residence к юго-западу от Ambrosia и пролезьте в гараж сзади через узкий проход.
+2. Возьмите блесну Candy Cane на верстаке.
+3. Порыбачьте с ней в Lake Leonida: на другие приманки Candy Fish не клюёт.
+
+- Где: Anti Sugar Residence к юго-западу от Ambrosia, рыба в Lake Leonida. Точка на карте: Блесна Candy Cane.
+
+Источники: [Screen Rant, Where To Find The Candy Cane Lure](https://screenrant.com/gta-6-candy-cane-lure-location-guide/), [Critical Hits, Onde encontrar a Candy Cane Lure](https://criticalhits.com.br/dicas/grand-theft-auto-6-onde-encontrar-a-candy-cane-lure/).
+
+### Начните охотиться для Брета
+
+- Награда: Деньги за каждую тушу и трофей Fair Game
+
+1. После Coffee Break дождитесь сообщения Брета и за Джейсона пройдите Veteran Hunted: в нём вам дадут винтовку SM-69.
+2. Возьмите оружие под зверя: SM-69 на оленя, кабана и медведя, Hawk & Little Mediator на койота и лису, Wortham W-22 на птиц и мелких.
+3. Включите Focus (L3 и R3 вместе) и попадите одним выстрелом в красную точку, в голову или сердце: туша будет Pristine.
+4. Мелкую и среднюю добычу привезите Брету в пикапе. Крупного зверя сфотографируйте и отправьте снимок: Брет заберёт его сам.
+5. Дождитесь наводки Брета на уникального зверя и убейте его: дадут трофей Fair Game.
+
+- Где: Магазин Брета Killtelligence Provisions в парке Mount Kalaga. Точка на карте: Killtelligence Provisions.
+- Когда успеть: С главы 2, после Coffee Break, только за Джейсона и без Люсии.
+- Совет: Не стреляйте лишний раз и не давите зверя машиной: Брет не берёт туши Ruined.
+
+Источники: [PowerPyx, GTA 6 All Bret's Target Decks Locations](https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/), [gta.wiki, Bret's Hunting Decks](https://gta.wiki/wiki/Bret%27s_Hunting_Decks), [Red Bull, GTA 6 wildlife](https://www.redbull.com/int-en/gta-6-wildlife), [Game Rant, Best Hunting Weapons in GTA 6](https://gamerant.com/gta-6-best-hunting-weapons-animal-conditions/), [KeenGamer, GTA 6 Hunting Guide: All 61 Hunting Animals](https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_&_Freaks_in_GTA_VI), [KeenGamer, All Bret Vogel hunting target decks and missions](https://www.keengamer.com/articles/guides/gta-6-all-bret-vogel-hunting-target-decks-missions-walkthrough/), [GTA Wiki, Veteran Hunted](https://gta.wiki/w/Veteran_Hunted), [VGC, All Unique Snapmatic Animal locations for Bret](https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/), [PowerPyx, All Unique Snapmatic Animal Locations](https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/), [Insider Gaming, Every Snapmatic Animal Location In GTA 6](https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [NiaDB, GTA 6 Trophies](https://meowdb.com/gta6/trophies), [Game Rant, All Bret's Target Decks Locations](https://gamerant.com/gta-6-bret-target-decks-animals-locations/).
 
 ## Глава 2: что не пропустить и мотель
 
@@ -638,7 +1382,7 @@
 2. Будьте в клубе примерно с 15:00 до 18:00 игрового времени.
 3. Сядьте у главной сцены и ждите, пока диджей не объявит Вики.
 
-- Где: Клуб Delights Cabaret в Port Gellhorn, у главной сцены.
+- Где: Клуб Delights Cabaret в Port Gellhorn, у главной сцены. Точка на карте: Клуб Delights Cabaret.
 - Когда успеть: Лучше в тот же игровой день, что и Girls' Trip. Крайний срок: до Afternoon Delight. Срок: до миссии Afternoon Delight.
 - Если пропустить: После Afternoon Delight выступления уже не будет.
 
@@ -680,7 +1424,7 @@
 4. Витрины с украшениями бейте в последнюю очередь: разбитое стекло вызывает полицию.
 5. Уйдите от полиции и сдайте добычу Данку, его трейлер в Port Gellhorn.
 
-- Где: Ломбард Avery Pawn в Port Gellhorn, отмечен на карте после Coffee Break.
+- Где: Ломбард Avery Pawn в Port Gellhorn, отмечен на карте после Coffee Break. Точка на карте: Ломбард с сейфом: Avery Pawn.
 - Когда успеть: После Coffee Break и до Checking Out. Срок: до миссии Checking Out.
 - Если пропустить: Задание Hit Avery Pawn пропадёт.
 
@@ -710,7 +1454,7 @@
 3. Люсию поймают у сейфа: выручите её и уходите. Потом купите Джейсону одежду и отвезите деньги Вики.
 4. В главе 3, когда клуб снова откроется, возьмите карточку в туалете, у раковин.
 
-- Где: Клуб Delights Cabaret в Port Gellhorn.
+- Где: Клуб Delights Cabaret в Port Gellhorn. Точка на карте: Клуб Delights Cabaret.
 - Когда успеть: Выбор делают один раз, в Afternoon Delight. Карточку забирают в главе 3.
 - Если пропустить: Карточка не появится. Трофеям и 100% это не мешает.
 
@@ -762,6 +1506,54 @@
 - Совет: После заданий Ясмани в главе 3 добычу можно оставить в своём гараже, и её заберёт скупщик.
 
 Источники: [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [NiaDB, GTA 6 Robberies: Bank Jobs, Vaults and Fences](https://meowdb.com/gta6/robberies), [games.gg, GTA 6 Stash Bags: Where to Sell Them](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stash-bags-where-to-sell-avoid-dye-packs/), [PC Gamer, How to steal an ATM and get a winched vehicle](https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/), [Game Rant, How to Rob Little Cuba Loans Store](https://gamerant.com/gta-6-bad-luck-i-guess-trophy-achievement-little-cuba-payday-loans/), [Screen Rant, GTA 6: How To Rob Banks & Not Get Caught](https://screenrant.com/gta-6-rob-banks-most-money-not-get-caught/), [PowerPyx, GTA 6 All Fence Locations](https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/), [KeenGamer, How to Fence Stolen Goods in GTA 6: All Fence Locations and Marked Bills](https://www.keengamer.com/articles/guides/how-to-fence-stolen-goods-in-gta-6-all-fence-locations-and-marked-bills/), [Rockstar Support, GTA VI Launch Updates](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s), [Red Bull, Wanted and Heat Levels](https://www.redbull.com/us-en/gta-6-wanted-heat-levels), [Game Rant, What Happens When You Get Arrested](https://gamerant.com/gta-6-arrested-busted-what-happens/), [Push Square, Wanted Level and Heat Explained](https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained), [GTABase, How To Make Money In GTA 6](https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide).
+
+### Ограбьте три ювелирных магазина для Ясмани
+
+- Награда: $20 000 и Snap Gun
+
+1. После Boobie Time приезжайте к Ясмани в Little Cuba и возьмите ювелирное задание.
+2. Приезжайте в магазин, который назвал Ясмани. Коды сейфов постоянные: Casa de Empeño 1680, Richardson Jewelry 6815, Donovan Banks & Co. 0104.
+3. Отвезите первую вещь Ясмани и получите Snap Gun.
+4. В остальных магазинах откройте Snap Gun заднюю дверь: сигнализация не сработает.
+5. Отключите сигнализацию на щитке, сотрите запись с камер и только потом открывайте сейф.
+6. Отдайте Ясмани все три вещи, остальную добычу продайте сами.
+
+- Где: Ясмани в Little Cuba, магазины в Ocean Beach и Downtown, третий Donovan Banks & Co. Точка на карте: Скупщик Ясмани.
+- Когда успеть: С главы 3, после Boobie Time.
+
+Источники: [Screen Rant, GTA 6 Snap Gun and Alarm Robbery](https://screenrant.com/gta-6-snap-gun-alarm-robbery/), [Player.One, GTA 6 Money Guide by Chapter](https://www.player.one/gta-6-money-guide-chapter-25000-jewelry-stores-30000-cars-205000-bank-vaults-164633), [KeenGamer, Yasmani's Jewelry Jobs](https://www.keengamer.com/articles/guides/gta-6-yasmanis-jewelry-jobs-all-3-safe-codes-and-snap-gun-walkthrough/), [AllThings.How, GTA 6 Yasmani Jewelry Jobs](https://allthings.how/gta-6-yasmani-jewelry-jobs/), [FinalBoss, GTA 6 Yasmani Jobs](https://finalboss.io/gta-6-yasmani-jobs), [NiaDB, GTA 6 Robberies: Bank Jobs, Vaults and Fences](https://meowdb.com/gta6/robberies), [PC Gamer, How to find the Avery Pawn Shop safe code](https://www.pcgamer.com/games/grand-theft-auto/gta-6-pawn-shop-safe-code/), [VGC, GTA 6 Avery Pawn Shop Safe Code](https://www.videogameschronicle.com/guide/gta-6-avery-pawn-shop-safe-code-how-to-find-and-open-the-safe/), [games.gg, GTA 6 safe codes list](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-safe-codes-list/), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [Screen Rant, GTA 6: How To Rob Banks & Not Get Caught](https://screenrant.com/gta-6-rob-banks-most-money-not-get-caught/), [GTABoom, Side job payouts by employer](https://www.gtaboom.com/gta-6-side-job-payouts-by-employer-6468).
+
+### Ограбьте Payday Loans по наводке Ясмани
+
+- Награда: Примерно вдвое больше денег, чем без наводки
+
+1. Пройдите Credit Check и ювелирные задания Ясмани: без Dye Pack Jammer деньги испортит краска.
+2. Купите у Ясмани в Little Cuba наводку за $1 000.
+3. Зайдите в отмеченный Payday Loans. Если найдёте заднюю дверь, Snap Gun откроет её без сигнализации.
+4. Соберите деньги у стойки и из сейфа в задней комнате. По наводке лишние деньги лежат в маленьком сейфе на высокой полке.
+5. Уйдите от полиции и сдайте помеченные купюры Ясмани.
+6. Повторите во втором отмеченном отделении: после двух откроются наводки на инкассаторов.
+
+- Где: Payday Loans в Rockridge и Southside, наводка у Ясмани. Точка на карте: Скупщик Ясмани.
+- Когда успеть: С главы 3, после Credit Check и ювелирных заданий.
+
+Источники: [PowerPyx, Yasmani's Payday Loan Jobs Walkthrough](https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/), [KeenGamer, GTA 6 All 7 Payday Loan Locations and Payouts](https://www.keengamer.com/articles/guides/gta-6-all-7-payday-loan-locations-and-payouts/), [gta.wiki, Payday Loans](https://gta.wiki/w/Payday_Loans), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [PC Gamer, How to steal an ATM and get a winched vehicle](https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/), [Game Rant, How to Rob Little Cuba Loans Store](https://gamerant.com/gta-6-bad-luck-i-guess-trophy-achievement-little-cuba-payday-loans/), [Screen Rant, GTA 6: How To Rob Banks & Not Get Caught](https://screenrant.com/gta-6-rob-banks-most-money-not-get-caught/), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [Game Rant, How to Rob Payday Loans Store Rockridge in GTA 6 (Safe Location)](https://gamerant.com/gta-6-payday-loans-store-rockridge-safe-location-robbery/), [Push Square, GTA 6: 100% Completion Checklist](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [NiaDB, GTA 6 Robberies: Bank Jobs, Vaults and Fences](https://meowdb.com/gta6/robberies), [PowerPyx, GTA 6 All Payday Loans Jobs Locations](https://powerpyx.com/gta-6-all-payday-loans-jobs-locations), [VGC, GTA 6 Bad Luck, I Guess trophy guide](https://www.videogameschronicle.com/guide/gta-6-bad-luck-i-guess-trophy-guide-how-to-rob-the-payday-loans-store/), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/).
+
+### Вырвите три банкомата по наводке Ясмани
+
+- Награда: Около $30 000-40 000 за три банкомата
+
+1. Поставьте лебёдку на пикап или внедорожник: в автомастерской откройте Bodywork, затем Towing.
+2. Возьмите у Ясмани ATM Jobs после ювелирных заданий и Credit Check: он отметит три банкомата.
+3. Подъезжайте к банкомату задом, зацепите его лебёдкой и езжайте вперёд.
+4. Тащите банкомат, пока не разобьётся, или взорвите липкой бомбой, и соберите деньги.
+5. Объедьте все три за один игровой день.
+
+- Где: Банкоматы Ясмани отметит на карте. Точка на карте: Скупщик Ясмани.
+- Когда успеть: С главы 3, после ювелирных заданий и Credit Check.
+- Если пропустить: Через один игровой день банкоматы уже не будут полными.
+
+Источники: [NiaDB, GTA 6 owning cars](https://meowdb.com/gta6/owning-cars), [gta.wiki, Caracara 4x4](https://gta.wiki/w/Caracara_4x4), [GamerTweak, How to get and use a winch in GTA 6](https://gamertweak.com/get-use-winch-in-gta-6/), [GTABoss, GTA 6 Car Customization](https://www.gtaboss.gg/gta-6/guides/gta-6-car-customization), [PC Gamer, How to steal an ATM and get a winched vehicle](https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [games.gg, GTA 6 Stash Bags: Where to Sell Them](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stash-bags-where-to-sell-avoid-dye-packs/), [PowerPyx, GTA 6 Yasmani's ATM Jobs Walkthrough](https://www.powerpyx.com/?p=381219), [KeenGamer, GTA 6 ATM Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-atm-robbery-guide-how-to-make-100k-fast/).
 
 ## Убежища и гаражи
 
@@ -821,6 +1613,22 @@
 - Совет: Меченые купюры везите Ясмани: он платит за них дорого.
 
 Источники: [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/), [KeenGamer, Best Bank Robbery Guide](https://www.keengamer.com/articles/guides/gta-6-best-bank-robbery-guide/), [PC Gamer, How to Open a Vault](https://www.pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open/), [gta.wiki, Bank Jobs (правка 2331954)](https://gta.wiki/?diff=2331954), [Dexerto, How to Make Money Fast](https://www.dexerto.com/wikis/gta-6/how-to-make-money-fast/), [PowerPyx, Yasmani Tail the Security Van Walkthrough](https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/), [Game Rant, How to Open Bank Vaults in GTA 6](https://gamerant.com/gta-6-bank-vaults-how-to-open-rob/), [NiaDB, GTA 6 Robberies: Bank Jobs, Vaults and Fences](https://meowdb.com/gta6/robberies), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [Game Rant, How to Rob Banks in Stealth](https://gamerant.com/gta-6-bank-robbery-stealth-guide-vault-safe-cash-drawers/), [KeenGamer, How to Lose the Cops](https://www.keengamer.com/articles/guides/gta-6-how-to-lose-the-cops-and-clear-your-wanted-level/), [Red Bull, Wanted System Explained](https://www.redbull.com/gb-en/fahndungssystem-erklaert-gta-6), [Push Square, Wanted Level and Heat Explained](https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained), [Screen Rant, Escape Cops and Clear Heat](https://screenrant.com/gta-6-escape-cops-clear-heat-wanted-system/), [GTA BOOM, How to Lose the Cops](https://gtaboom.com/how-to-lose-the-cops-in-gta-6-every-way-to-shake-the-police-4ff9), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Push Square, GTA 6: 100% Completion Checklist](https://www.pushsquare.com/guides/gta-6-100percent-completion-checklist), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [FinalBoss, Bank Jobs and Vaults](https://finalboss.io/gta-6-bank-jobs-vaults), [Beebom, Free Roam After the Ending](https://beebom.com/gta-6-free-roam-after-ending/), [games.gg, GTA 6 Stash Bags: Where to Sell Them](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-stash-bags-where-to-sell-avoid-dye-packs/).
+
+## Отношения и напарник
+
+### Поднимите отношения Джейсона и Люсии
+
+1. Проверьте уровень в меню Jason & Lucia на сенсорной панели.
+2. Грабьте магазины вдвоём, ходите вместе в зал и покупайте напарнику одежду.
+3. Держитесь за руки (R2), отдавайте напарнику еду и спите рядом в убежище.
+4. Играйте то за Джейсона, то за Люсию.
+5. Когда вы порознь, зажмите крестовину вправо и отправьте напарнику короткое сообщение.
+
+- Когда успеть: С главы 2, в любое время.
+- Если пропустить: Отношения падают, если не отвечать на звонки, долго жить порознь или бросить напарника на дороге. Их можно восстановить.
+- Совет: Четвёртый уровень сразу после получения легко падает до третьего.
+
+Источники: [GTABase, GTA 6 Relationship Guide](https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained), [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [NiaDB, Jason and Lucia's Relationship in GTA 6](https://meowdb.com/gta6/relationship), [VGC, GTA 6 Jason & Lucia Relationship Levels explained](https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/), [GamesRadar+, GTA 6 romance guide](https://www.gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance/), [Insider Gaming, How to Get Jason & Lucia's Relationship to Max Level](https://insider-gaming.com/jason-lucia-relationship-max-gta-6/), [GamesRadar+, How to change between Jason and Lucia](https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/).
 
 ## Глава 3: что не пропустить и деньги
 
@@ -978,12 +1786,12 @@
 4. На крыше он потребует денег. Не платите: взамен дадут только картинку NFT.
 5. Возьмите велосипед под аркой из воздушных шаров, разгонитесь по солнечным панелям и перелетите на соседнюю крышу. Там есть лифт вниз.
 
-- Где: Дом Heathcliff Heights на острове Catalan Island в Vice City.
+- Где: Дом Heathcliff Heights на острове Catalan Island в Vice City. Точка на карте: Дом на Catalan Island: Heathcliff Heights.
 - Когда успеть: Приглашение придёт через несколько игровых дней после Pool Day. Успейте до Sunset. Срок: до миссии Sunset.
 - Если пропустить: Если уйти от Эдди посреди разговора, приглашения может не быть. На трофей Strangers & Freaks это не влияет.
 - Совет: Сколько он просит, источники спорят: $50 000 или $20 000.
 
-Источники: [PowerPyx, GTA 6 Pool Day Walkthrough](https://www.powerpyx.com/gta-6-pool-day-walkthrough/), [Push Square, GTA 6 Say Yes to Yield Walkthrough](https://www.pushsquare.com/guides/gta-6-say-yes-to-yield-attend-eddie-acostas-party-walkthrough), [GTA BOOM, Pool Day Walkthrough](https://www.gtaboom.com/gta-6-pool-day-walkthrough-a87b), [KeenGamer, All Chapters and Story Missions in Order](https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/), [PowerPyx, GTA 6 Attend Eddie Acosta's Party](https://www.powerpyx.com/gta-6-attend-eddie-acostas-party/), [GamePro.de, GTA 6 Eddie Acosta: bezahlen oder nicht](https://www.gamepro.de/artikel/gta-6-eddie-acosta-bezahlen-oder-nicht,3464682.html), [Screen Rant, Chapter 4 Missable Weapons, Vehicles and Missions](https://screenrant.com/gta-6-chapter-4-missable-weapons-vehicles-missions-collectibles/), [games.gg, Chapter 4 missables and items](https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/), [Gaming Deputy, GTA 6 Pool Day](https://www.gamingdeputy.com/france/gta-6-pool-day-soluce/), [TheClick, GTA 6 Pool Day Walkthrough](https://www.theclick.gg/?p=119988), [games.gg, Grand Theft Auto 6 Pool Day Walkthrough](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-pool-day-walkthrough/), [GTA BOOM, GTA 6 Attend Eddie Acosta's Party Walkthrough](https://gtaboom.com/gta-6-attend-eddie-acostas-party-walkthrough-b28f), [PPE.pl, GTA 6 impreza Eddiego Acosty](https://www.ppe.pl/poradniki/432031/gta-6-impreza-eddiego-acosty-20-tysiecy-dolarow-kryptowaluty-nft-kupic-czy-nie.html), [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [KeenGamer, GTA 6 Chapter 4 Guide: All Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/), [Game Rant, Missables and Points of No Return](https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/), [VGC, GTA 6 Sunset](https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough-psa-for-gta-6-chapter-4-point-of-no-return/), [ComicBook.com, Every Major Missable Mission Reward by Chapter](https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/), [GTABase, Strangers Missions](https://www.gtabase.com/gta-6/strangers-missions/), [Sixlore, Strangers and Freaks](https://sixlore.com/guides/gta-6-strangers-and-freaks), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [AlcastHQ, GTA 6 Strangers and Freaks](https://alcasthq.com/gta-6-strangers-and-freaks/), [GamesHorizon, How to get the Strangers & Freaks trophy in GTA 6](https://gameshorizon.com/guides/how-to-get-the-strangers-freaks-trophy-in-gta-6/), [KeenGamer, GTA 6 All Strangers and Freaks Missions List](https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/).
+Источники: [PowerPyx, GTA 6 Pool Day Walkthrough](https://www.powerpyx.com/gta-6-pool-day-walkthrough/), [Push Square, GTA 6 Say Yes to Yield Walkthrough](https://www.pushsquare.com/guides/gta-6-say-yes-to-yield-attend-eddie-acostas-party-walkthrough), [GTA BOOM, Pool Day Walkthrough](https://www.gtaboom.com/gta-6-pool-day-walkthrough-a87b), [KeenGamer, All Chapters and Story Missions in Order](https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/), [PowerPyx, GTA 6 Attend Eddie Acosta's Party](https://www.powerpyx.com/gta-6-attend-eddie-acostas-party/), [GamePro.de, GTA 6 Eddie Acosta: bezahlen oder nicht](https://www.gamepro.de/artikel/gta-6-eddie-acosta-bezahlen-oder-nicht,3464682.html), [Screen Rant, Chapter 4 Missable Weapons, Vehicles and Missions](https://screenrant.com/gta-6-chapter-4-missable-weapons-vehicles-missions-collectibles/), [games.gg, Chapter 4 missables and items](https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/), [Gaming Deputy, GTA 6 Pool Day](https://www.gamingdeputy.com/france/gta-6-pool-day-soluce/), [TheClick, GTA 6 Pool Day Walkthrough](https://www.theclick.gg/?p=119988), [games.gg, Grand Theft Auto 6 Pool Day Walkthrough](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-pool-day-walkthrough/), [GTA BOOM, GTA 6 Attend Eddie Acosta's Party Walkthrough](https://gtaboom.com/gta-6-attend-eddie-acostas-party-walkthrough-b28f), [GTA Wiki, Eddie Acosta](https://gta.wiki/w/Eddie_Acosta), [PPE.pl, GTA 6 impreza Eddiego Acosty](https://www.ppe.pl/poradniki/432031/gta-6-impreza-eddiego-acosty-20-tysiecy-dolarow-kryptowaluty-nft-kupic-czy-nie.html), [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [KeenGamer, GTA 6 Chapter 4 Guide: All Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/), [Game Rant, Missables and Points of No Return](https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/), [VGC, GTA 6 Sunset](https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough-psa-for-gta-6-chapter-4-point-of-no-return/), [ComicBook.com, Every Major Missable Mission Reward by Chapter](https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/), [GTABase, Strangers Missions](https://www.gtabase.com/gta-6/strangers-missions/), [Sixlore, Strangers and Freaks](https://sixlore.com/guides/gta-6-strangers-and-freaks), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_%26_Freaks_in_GTA_VI), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [AlcastHQ, GTA 6 Strangers and Freaks](https://alcasthq.com/gta-6-strangers-and-freaks/), [GamesHorizon, How to get the Strangers & Freaks trophy in GTA 6](https://gameshorizon.com/guides/how-to-get-the-strangers-freaks-trophy-in-gta-6/), [KeenGamer, GTA 6 All Strangers and Freaks Missions List](https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/).
 
 ### Возьмите винтовку KZ-59 в ангаре Пита (спорно)
 
@@ -992,7 +1800,7 @@
 3. В той же комнате откройте сейф, код 3718.
 4. Теперь садитесь в самолёт и летите.
 
-- Где: Аэродром Sundown Private Airfield в Leonard County, комната за красной дверью в ангаре.
+- Где: Аэродром Sundown Private Airfield в Leonard County, комната за красной дверью в ангаре. Точка на карте: Аэродром Sundown.
 - Когда успеть: Только в миссии Passing the Torch, пока вы не сели в самолёт.
 - Если пропустить: Винтовку уже не взять. Остальные задания Пита не пропадут.
 - Совет: Когда Пит звонит, источники спорят: одни пишут, что вскоре после Pool Day, другие, что ещё в главе 3.
@@ -1037,7 +1845,7 @@
 3. От диджейского пульта идите налево мимо первой лестницы. Не доходя до второй, откройте дверь справа: это Storage Room.
 4. За следующей дверью студия. Поднимите пистолет с пола.
 
-- Где: Club VYB в отеле Doigt d'Or в Vice Beach, студия за комнатой Storage Room.
+- Где: Club VYB в отеле Doigt d'Or в Vice Beach, студия за комнатой Storage Room. Точка на карте: Клуб VYB.
 - Когда успеть: В самом конце миссии Headliners, пока вы не ушли из клуба.
 - Если пропустить: Если уйти из клуба, пистолета в этом сохранении уже не будет: миссию не переиграть.
 

@@ -66,6 +66,7 @@ sections:
       - unique-unpacked-comshot
       - unique-killtelligence-sm69
       - unique-turnt-nipper
+      - unique-ufo-snipers
 
 claims:
   - id: unique-weapons-per-store
@@ -276,7 +277,7 @@ claims:
     chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-23
     sources:
       - source: gamespot-unique-weapons
         note: "Глава 5"
@@ -289,6 +290,8 @@ claims:
         sources:
           - source: outputlag-unique-weapons
             note: "После VCIA Takedown"
+          - source: gtaboom-raul-1922
+            note: "После VCIA Takedown в главе 4"
 
   - id: unique-mahi-nipper
     statement:
@@ -358,24 +361,21 @@ claims:
     statement:
       ru: "В нескольких операциях банд лежит уникальное оружие: Kingfishers W-22 (Fishing Shacks, Wetman Bay), Kingfishers Akulus (Sunrise RV Park), Ride Free H&L .38 (Biker Hideout), Gutterball Moreland 850 (Kingpin Bowling в Port Gellhorn)."
       en: "Several gang operations hide a unique weapon: the Kingfishers W-22 (Fishing Shacks, Wetman Bay), the Kingfishers Akulus (Sunrise RV Park), the Ride Free H&L .38 (Biker Hideout) and the Gutterball Moreland 850 (Kingpin Bowling, Port Gellhorn)."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-12
+    checked_at: 2026-12-23
     sources:
       - source: keengamer-weapons-list
         note: "Все четыре"
       - source: screenrant-unique-weapons
         note: "Все четыре"
-    variants:
-      - statement:
-          ru: "Дробовик Gutterball Moreland 850 лежит на кровати в номере мотеля."
-          en: "The Gutterball Moreland 850 is the shotgun on the bed in the motel room."
-        sources:
-          - source: beebom-ch2-missables
-            note: "Дробовик на кровати назван Gutterball Moreland 850"
+      - source: giga-kingpin-bowling
+        note: "Gutterball Moreland 850 в Kingpin Bowling"
+      - source: theclick-kingpin-bowling
+        note: "Gutterball Moreland 850 в Kingpin Bowling"
 
   - id: unique-couch-potato-mustang
     statement:
@@ -716,27 +716,24 @@ claims:
 
   - id: unique-killtelligence-sm69
     statement:
-      ru: "Killtelligence SM-69 Брет отдаст Джейсону в главе 2, когда начнутся охотничьи задания."
-      en: "Bret gives Jason the Killtelligence SM-69 in Chapter 2, when the hunting jobs start."
-    status: disputed
+      ru: "Killtelligence SM-69 Джейсон получает от Брета в главе 2, в первом охотничьем задании, Veteran Hunted."
+      en: "Jason gets the Killtelligence SM-69 from Bret in Chapter 2, in the first hunting job, Veteran Hunted."
+    status: verified
     confidence: low
     spoiler: 2
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: keengamer-weapons-list
         note: "Даёт Брет в начале охоты, глава 2"
       - source: vandal-bret
         note: "Глава 2, но как награда за миссию"
-    variants:
-      - statement:
-          ru: "Killtelligence SM-69 дают в награду за охоту на оленя на Mount Kalaga: это задание Брета после главы 3."
-          en: "The Killtelligence SM-69 is the reward for Bret's deer-hunting job on Mount Kalaga, after Chapter 3."
-        sources:
-          - source: screenrant-unique-weapons
-            note: "Награда за охоту на оленя после главы 3"
+      - source: gtawiki-veteran-hunted
+        note: "Получают в Veteran Hunted, миссия после Coffee Break"
+      - source: keengamer-bret
+        note: "Брет даёт её в Veteran Hunted"
 
   - id: unique-turnt-nipper
     statement:
@@ -753,3 +750,23 @@ claims:
         note: "Bobcat Bight, стропы"
       - source: beebom-easter-eggs
         note: "Край Bobcat Key, параплан"
+
+  - id: unique-ufo-snipers
+    statement:
+      ru: "После убийства на парковке в Washington Beach на трёх крышах рядом лежат уникальные снайперские винтовки: IAA SMS-01 на Aichi Condominiums, Internal Affairs FF-SR с глушителем на Crimson Palms Condominiums и FIB SM-69 на башне южнее."
+      en: "After the shooting at the Washington Beach parking garage, three nearby rooftops hold unique sniper rifles: the IAA SMS-01 on Aichi Condominiums, the suppressed Internal Affairs FF-SR on Crimson Palms Condominiums and the FIB SM-69 on a tower further south."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-snipers
+        note: "Три крыши, после события"
+      - source: gtaboom-snipers
+        note: "Aichi, красная башня, южная башня"
+      - source: gamesgg-snipers
+        note: "Aichi, Crimson Palms, Wash Haus"
+      - source: xboxplay-snipers
+        note: "Aichi, Crimson Palms, здание южнее"

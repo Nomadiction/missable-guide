@@ -229,6 +229,10 @@
     ru: "Лавка в Little Cuba. Улицу источники не называют."
     en: "His shop in Little Cuba. The sources give no street."
   available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L3131
+  x: -1216.5
+  y: 82.4
 
 - id: shop-brian-lockup
   title:
@@ -246,6 +250,10 @@
     en: "Southern end of Key Lento, open only in Chapter 1."
   available_from: chapter-1
   available_until: chapter-1
+  coord_source: gtadb-anchor
+  anchor: L4395
+  x: -3256.8
+  y: -6557.1
 
 - id: shop-donnie-trailer
   title:
@@ -263,6 +271,10 @@
     en: "Key Lento, next to Badger R&D Tower. Buys only until the mission Swamped."
   available_from: chapter-1
   available_until: chapter-1
+  coord_source: gtadb-anchor
+  anchor: L6550
+  x: -2682.2
+  y: -6052.5
 
 - id: shop-chucks-tackle
   title:
@@ -843,6 +855,10 @@
   landmark_hint:
     ru: "Мастерская у северной части Lake Leonida, только в Ultimate Edition."
     en: "Mod shop by northern Lake Leonida, Ultimate Edition only."
+  coord_source: gtadb-anchor
+  anchor: L3912
+  x: -1839.2
+  y: 5649.0
 
 - id: shop-inked-mermaid
   title:

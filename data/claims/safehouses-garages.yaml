@@ -525,7 +525,7 @@ claims:
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: vgc-property
         note: "Открываются по ходу сюжета"
@@ -541,6 +541,8 @@ claims:
           - source: gtabase-garages
             note: "Все сразу"
           - source: keengamer-garages
+            note: "Все восемь после Daily Driver"
+          - source: xboxplay-buy-garage
             note: "Все восемь после Daily Driver"
 
   - id: garage-price-list
@@ -777,24 +779,19 @@ claims:
     statement:
       ru: "Scooter Bros Premium каждый день даёт три бесплатные доставки и один бесплатный возврат машины со штрафстоянки."
       en: "Scooter Bros Premium gives you three free deliveries and one free impound retrieval a day."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-18
+    checked_at: 2026-12-23
     sources:
       - source: keengamer-impound
         note: "Три доставки и одна стоянка"
       - source: beebom-impound
         note: "Три доставки и одна со штрафстоянки"
-    variants:
-      - statement:
-          ru: "Premium не покрывает возврат со штрафстоянки: за него придётся доплатить."
-          en: "Premium doesn't cover impound retrieval: you pay extra for it."
-        sources:
-          - source: gamerant-spend-money
-            note: "Три кредита в день (пять с GTA+) на доставки и ремонт, возврат со штрафстоянки за отдельную плату"
+      - source: gamingdeputy-scooter-premium
+        note: "Три кредита в день, возврат со стоянки бесплатный"
 
   - id: registered-car-recover
     statement:

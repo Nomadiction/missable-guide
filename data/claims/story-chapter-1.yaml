@@ -617,15 +617,24 @@ claims:
     statement:
       ru: "Убитые полицейские в Tourist Trap на Criminal Profile не влияют."
       en: "Killing police in Tourist Trap does not affect the Criminal Profile."
-    status: unverified
+    status: disputed
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: powerpyx-tourist-trap
         note: "Профиль не меняется"
+    variants:
+      - statement:
+          ru: "Убитые полицейские в Tourist Trap портят Criminal Profile."
+          en: "Killing police in Tourist Trap makes the Criminal Profile worse."
+        sources:
+          - source: ofzen-tourist-trap
+            note: "Убийства идут в профиль"
+          - source: alucare-tourist-trap
+            note: "Выстрелы в голову сдвигают профиль к насилию"
 
   - id: ch1-home-sweet-home-escape
     statement:

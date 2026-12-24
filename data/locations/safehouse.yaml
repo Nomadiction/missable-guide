@@ -37,6 +37,10 @@
     en: "The Starlet Motel, east of Port Gellhorn; you leave the room for good in the mission Checking Out."
   available_from: chapter-2
   available_until: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L304
+  x: -5366.4
+  y: 3479.7
 
 - id: safehouse-bayside-apartments
   title:
@@ -73,6 +77,10 @@
     en: "The seventh floor of the Y Hotel; sources disagree on which neighborhood the hotel is in."
   available_from: chapter-4
   available_until: chapter-4
+  coord_source: gtadb-anchor
+  anchor: L6275
+  x: 1991.8
+  y: 1582.7
 
 - id: safehouse-pegassi-penthouse
   title:

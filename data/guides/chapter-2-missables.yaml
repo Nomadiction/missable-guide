@@ -235,6 +235,7 @@
     ru: "Клуб Delights Cabaret в Port Gellhorn, у главной сцены."
     en: "The Delights Cabaret club in Port Gellhorn, by the main stage."
     claims: [ch2-delights-harley-card, ch2-vicki-show-watch]
+    location: landmark-delights
   when:
     ru: "Лучше в тот же игровой день, что и Girls' Trip. Крайний срок: до Afternoon Delight."
     en: "Best on the same in-game day as Girls' Trip. The final deadline is Afternoon Delight."
@@ -373,6 +374,7 @@
     ru: "Ломбард Avery Pawn в Port Gellhorn, отмечен на карте после Coffee Break."
     en: "Avery Pawn in Port Gellhorn, marked on the map after Coffee Break."
     claims: [ch2-avery-open]
+    location: landmark-avery-pawn
   when:
     ru: "После Coffee Break и до Checking Out."
     en: "After Coffee Break and before Checking Out."
@@ -474,6 +476,7 @@
     ru: "Клуб Delights Cabaret в Port Gellhorn."
     en: "The Delights Cabaret club in Port Gellhorn."
     claims: [ch2-delights-harley-card]
+    location: landmark-delights
   when:
     ru: "Выбор делают один раз, в Afternoon Delight. Карточку забирают в главе 3."
     en: "You make the choice once, in Afternoon Delight. You pick up the card in Chapter 3."

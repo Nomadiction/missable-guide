@@ -67,6 +67,11 @@ sections:
       - sf-alvan-tip-line
       - sf-alvan-report-body
       - sf-alvan-mine
+      - sf-kyle-gate
+      - sf-kyle-barn
+      - sf-kyle-spare
+      - sf-moses-futo-door
+      - sf-moses-nightblade-gate
   - id: chapter-3
     title:
       ru: "С главы 3"
@@ -113,6 +118,15 @@ sections:
       - sf-tyrone-tips
       - sf-yasmani-jewelry-pay
       - sf-yasmani-gold-blammer
+      - sf-andy-van
+      - sf-andy-puff-steps
+      - sf-papa-unknown-steps
+      - sf-papa-last-call
+      - sf-yago-build
+      - sf-yago-deal
+      - sf-billy-impaler-car
+      - sf-tyrone-motel
+      - sf-tyrone-lab-signs
   - id: chapter-4
     title:
       ru: "С главы 4"
@@ -170,6 +184,11 @@ sections:
       - sf-freddie-any-chapter
       - sf-freddie-tower
       - sf-freddie-drones
+      - sf-dodos-chimp
+      - sf-dodos-orca
+      - sf-dodos-egg
+      - sf-dodos-sprunk
+      - sf-dodos-tower
 
 claims:
   - id: sf-kirk-start
@@ -1009,12 +1028,14 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: powerpyx-eddie
         note: "$50000, NFT, панели"
       - source: gamepro-eddie
         note: "$50000, NFT"
+      - source: gtawiki-eddie
+        note: "$50 000"
     variants:
       - statement:
           ru: "Эдди требует $20 000."
@@ -1024,6 +1045,10 @@ claims:
             note: "$20000"
           - source: xboxplay-eddie
             note: "$20000"
+          - source: screenrant-eddie
+            note: "$20 000"
+          - source: gamerant-eddie
+            note: "$20 000"
 
   - id: sf-eddie-no-followup
     statement:
@@ -1415,7 +1440,7 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-23
     sources:
       - source: beebom-no-paws
         note: "DW-9 или $12500"
@@ -1432,6 +1457,12 @@ claims:
             note: "$12500 или $15000"
           - source: svg-no-paws
             note: "$15000 или Furry DW-9"
+      - statement:
+          ru: "Сумма за No Paws Clause зависит от того, когда вы его прошли: до $15 000."
+          en: "The No Paws Clause cash depends on when you do the mission: up to $15,000."
+        sources:
+          - source: powerpyx-no-paws
+            note: "Зависит от времени прохождения, до $15 000"
 
   - id: sf-no-paws-missable
     statement:
@@ -1860,25 +1891,22 @@ claims:
     statement:
       ru: "Брет пишет Джейсону после миссии Coffee Break."
       en: "Bret texts Jason after the mission Coffee Break."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 2
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: gamerant-strangers-freaks
         note: "После Coffee Break"
       - source: gtawiki-strangers-freaks
         note: "После Coffee Break"
-    variants:
-      - statement:
-          ru: "Брет пишет Джейсону сразу после Breakfast Run."
-          en: "Bret texts Jason right after Breakfast Run."
-        sources:
-          - source: pushsquare-bret
-            note: "После Breakfast Run"
+      - source: keengamer-bret
+        note: "После Coffee Break"
+      - source: gtawiki-veteran-hunted
+        note: "Veteran Hunted открывается после Coffee Break"
 
   - id: sf-kirk-order
     statement:
@@ -2662,3 +2690,321 @@ claims:
         note: "Шахта у Dawson Dam, камни, погоня"
       - source: pushsquare-alvan
         note: "То же, округ Lummox"
+
+  - id: sf-kyle-gate
+    statement:
+      ru: "Когда вы угоняете фургон для Кайла, ворота базы закрываются. Откройте их кнопкой у будки охранника и только потом выезжайте."
+      en: "When you steal the van for Kyle, the compound's gate closes. Open it with the button at the guard booth before you drive out."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-kyle-chemicals
+        note: "Кнопка у поста слева от ворот"
+      - source: keengamer-kyle
+        note: "Выйти из машины и открыть ворота"
+
+  - id: sf-kyle-barn
+    statement:
+      ru: "В Buddy? скажите полиции на ферме, что вы друг Кайла, наденьте костюм химзащиты и зайдите в сарай."
+      en: "In Buddy?, tell the police at the farm that you're Kyle's friend, put on the hazmat suit and go into the barn."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-kyle
+        note: "Kyle's Friend, костюм, сарай"
+      - source: screenrant-kyle
+        note: "То же"
+
+  - id: sf-kyle-spare
+    statement:
+      ru: "Чтобы пощадить Кайла, не стреляйте в него: он сам разберётся с полицией. Потом подойдите и поговорите с ним."
+      en: "To spare Kyle, don't shoot him: he deals with the police himself. Then walk up and talk to him."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-kyle
+        note: "Дождаться конца и подойти"
+      - source: screenrant-kyle
+        note: "Не стрелять, иначе нападёт"
+
+  - id: sf-moses-futo-door
+    statement:
+      ru: "На склад с Karin Futo заходите через дверь офиса на северо-западе, у рельсов. Машина стоит перед закрытыми воротами: откройте их изнутри."
+      en: "Enter the Karin Futo warehouse through the office door in the northwest, by the railway tracks. The car faces closed shutters: open them from inside."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-moses-dropoffs
+        note: "Северо-западная дверь у рельсов"
+      - source: keengamer-moses-dropoffs
+        note: "То же, кнопка у ворот"
+
+  - id: sf-moses-nightblade-gate
+    statement:
+      ru: "В клубе Final Chapter сначала откройте ворота двора, потом садитесь на Western Nightblade."
+      en: "At the Final Chapter club, open the compound gate first, then get on the Western Nightblade."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: pushsquare-moses-dropoffs
+        note: "Открыть ворота заранее"
+      - source: keengamer-moses-dropoffs
+        note: "То же"
+
+  - id: sf-andy-van
+    statement:
+      ru: "В Read the Label фургон Cellerica стерегут двое. Побейте их и отгоните фургон на склад в Belville."
+      en: "In Read the Label, two people are guarding the Cellerica van. Beat them up and drive the van to the warehouse in Belville."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-andy
+        note: "Двое, склад в Belville"
+      - source: vandal-andy
+        note: "Двое бродяг у фургона"
+
+  - id: sf-andy-puff-steps
+    statement:
+      ru: "В Puff Puff Pass идите за Феликсом по складу, потом с боем выбирайтесь наружу и поезжайте в особняк Сесилии."
+      en: "In Puff Puff Pass, follow Felix through the warehouse, then fight your way out and drive to Cecilia's mansion."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-andy
+        note: "Склад, бой, особняк"
+      - source: vandal-andy
+        note: "То же"
+
+  - id: sf-papa-unknown-steps
+    statement:
+      ru: "В The Unknown Stuntman проверьте газовый баллон на трамплине, подожгите фитиль на мотоцикле Papa Audacity, а после трюка расспросите инженера о работе."
+      en: "In The Unknown Stuntman, check the gas canister on the ramp, light the fuse on Papa Audacity's motorcycle, and after the stunt ask the engineer about the job."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-papa-audacity
+        note: "Баллон, фитиль, Give Details"
+      - source: vandal-papa-audacity
+        note: "Баллон, мотоцикл, инженер"
+
+  - id: sf-papa-last-call
+    statement:
+      ru: "После последнего трюка Papa Audacity уйдите от полиции и позвоните ему: звонок закрывает цепочку."
+      en: "After Papa Audacity's last stunt, lose the police and call him: the call closes the chain."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-papa-audacity
+        note: "Позвонить после розыска"
+      - source: vandal-papa-audacity
+        note: "То же"
+
+  - id: sf-yago-build
+    statement:
+      ru: "В Bumper to Bumper поставьте на машину Яго набор Custom Street Racing Build и Nitrous Boost. Потом приезжайте на гонку, уйдите от полиции и встретьтесь с Яго."
+      en: "In Bumper to Bumper, fit Yago's car with the Custom Street Racing Build and the Nitrous Boost. Then go to the race, lose the police and meet Yago."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-yago
+        note: "Полный набор и нитро"
+      - source: pushsquare-yago-bumper
+        note: "То же"
+
+  - id: sf-yago-deal
+    statement:
+      ru: "В Brother to Brother сделка с братьями Гуардия кончается стрельбой. Пробейтесь к машине и поезжайте за Яго."
+      en: "In Brother to Brother, the deal with the Guardia Brothers ends in a shootout. Fight your way to the car and follow Yago."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-yago
+        note: "Перестрелка, ехать за Яго"
+      - source: pushsquare-yago-brother
+        note: "То же"
+
+  - id: sf-dodos-chimp
+    statement:
+      ru: "В Bring Out the Chimp сфотографируйте обезьян в клетках, оглушите охрану и отвезите клетку к лодке на погрузчике."
+      en: "In Bring Out the Chimp, photograph the caged monkeys, knock out the guards and take the cage to the boat with the forklift."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-dodos
+        note: "Фото, охрана, погрузчик"
+      - source: vandal-dodos
+        note: "То же"
+
+  - id: sf-dodos-orca
+    statement:
+      ru: "В Sisters of the Sea идите за Роузбад по океанариуму, оглушайте охрану и выпустите косатку."
+      en: "In Sisters of the Sea, follow Rosebud through the oceanarium, knock out the guards and free the orca."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-dodos
+        note: "Косатку увозят на грузовике"
+      - source: vandal-dodos
+        note: "То же"
+
+  - id: sf-dodos-egg
+    statement:
+      ru: "В Dodo, Rise! идите по зелёным стрелкам к стеклянному зданию в парке Emerald Springs и заберите яйцо. Дверь запрётся: выбейте её и уплывайте на лодке к Джеффу."
+      en: "In Dodo, Rise!, follow the green arrows to the glass building in the Emerald Springs park and take the egg. The door locks behind you: break it open and take the boat to Jeff."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-dodos
+        note: "Стрелки, яйцо, лодка"
+      - source: powerpyx-dodo-rise
+        note: "То же"
+
+  - id: sf-dodos-sprunk
+    statement:
+      ru: "На фруктовом рынке в Dodo, Rise! додо откажется от еды. Купите в автомате Sprunk и напоите его."
+      en: "At the fruit market in Dodo, Rise!, the dodo turns down the food. Buy a Sprunk from the machine and give it that."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-dodos
+        note: "Sprunk из автомата"
+      - source: powerpyx-dodo-rise
+        note: "То же"
+
+  - id: sf-dodos-tower
+    statement:
+      ru: "В конце Dodo, Rise! съездите к ветеринару в Capri, отбейтесь от агентов Mutandis на стоянке у смотровой башни и отнесите додо Ивонн наверх."
+      en: "At the end of Dodo, Rise!, go to the vet in Capri, fight off the Mutandis agents in the parking lot by the watchtower and carry the dodo up to Yvonne."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-dodos
+        note: "Ветеринар, башня, Ивонн"
+      - source: powerpyx-dodo-rise
+        note: "То же"
+
+  - id: sf-billy-impaler-car
+    statement:
+      ru: "В The Impaler нужна чёрно-белая машина шерифа в дальней восточной части стоянки, а не белые патрульные. Заведите её без шума и уходите от погони на север."
+      en: "In The Impaler you need the black-and-white sheriff's car in the far eastern part of the lot, not the white patrol cars. Start it quietly and lose the chase to the north."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: gtaboom-impaler
+        note: "Чёрно-белая машина, на север"
+      - source: vandal-billy
+        note: "Восточная сторона, на север"
+
+  - id: sf-tyrone-motel
+    statement:
+      ru: "В Spin On This обыщите портье мотеля: у него ключ от люка в комнате на нижнем этаже. Под люком лаборатория."
+      en: "In Spin On This, search the motel clerk: he has the key to the trapdoor in a room on the lower level. The lab is under it."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-spin-on-this
+        note: "Ключ у портье, люк"
+      - source: vandal-tyrone
+        note: "Ключ от люка"
+
+  - id: sf-tyrone-lab-signs
+    statement:
+      ru: "Лабораторию с кошачьим наполнителем выдают фиолетовый дым, фургоны прачечной Spin On This и фиолетовые кошки на стенах. Чтобы её уничтожить, выстрелите в колбы и сразу уходите."
+      en: "Purple smoke, Spin On This laundry vans and purple cat graffiti give a Kitty Litter lab away. To destroy it, shoot the flasks and leave at once."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-kitty-labs
+        note: "Дым, фургоны, граффити, колбы"
+      - source: keengamer-litter-labs
+        note: "То же"

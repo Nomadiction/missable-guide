@@ -86,12 +86,12 @@ def find_names_of_later_records(dataset: Dataset) -> list[str]:
     """Return a line per shown fact, tip or guide whose text names a record the app still hides at its chapter."""
     named = list(_list_hidden_names(dataset))
     shown_claims = (
-        (f"claim {claim_id}", claim, _list_claim_texts(claim))
+        (f"claim {claim_id}", claim, list_claim_texts(claim))
         for claim_id, claim in dataset.claims.items()
         if claim.get("status") in PUBLISHABLE
     )
-    tips = ((f"tip {tip_id}", tip, _list_tip_texts(tip)) for tip_id, tip in dataset.tips.items())
-    guides = ((f"guide {guide_id}", guide, _list_guide_texts(guide)) for guide_id, guide in dataset.guides.items())
+    tips = ((f"tip {tip_id}", tip, list_tip_texts(tip)) for tip_id, tip in dataset.tips.items())
+    guides = ((f"guide {guide_id}", guide, list_guide_texts(guide)) for guide_id, guide in dataset.guides.items())
     problems = []
     for label, record, texts in (*shown_claims, *tips, *guides):
         if record.get("topic") not in dataset.topics:
@@ -115,10 +115,10 @@ def _list_hidden_names(dataset: Dataset) -> Iterator[NamedRecord]:
             if not (is_whole_number(spoiler) and spoiler >= MIN_GATED_SPOILER):
                 continue
             if is_whole_number(chapter) and all(titles.get(lang) for lang in LANGUAGES):
-                yield NamedRecord(kind, record_id, _compile_names(record, named_kind), chapter)
+                yield NamedRecord(kind, record_id, compile_names(record, named_kind), chapter)
 
 
-def _compile_names(record: dict, named_kind: NamedKind) -> dict[str, re.Pattern[str]]:
+def compile_names(record: dict, named_kind: NamedKind) -> dict[str, re.Pattern[str]]:
     """A text names a record however it cases the title, but only as whole words: "Trust" is not inside
     "Trustworthy". A common title names it only next to its kind's word, before it or after it."""
     patterns = {}
@@ -131,12 +131,12 @@ def _compile_names(record: dict, named_kind: NamedKind) -> dict[str, re.Pattern[
     return patterns
 
 
-def _list_tip_texts(tip: dict) -> dict[str, str]:
+def list_tip_texts(tip: dict) -> dict[str, str]:
     advice = tip.get("advice") or {}
     return {lang: advice.get(lang, "") for lang in LANGUAGES}
 
 
-def _list_guide_texts(guide: dict) -> dict[str, str]:
+def list_guide_texts(guide: dict) -> dict[str, str]:
     """The title and every line of the card, since any of them may name a later record."""
     title = guide.get("title")
     # A title that is plain text is reported by check_guide, so here it is only passed over.
@@ -144,7 +144,7 @@ def _list_guide_texts(guide: dict) -> dict[str, str]:
     return {lang: "\n".join(str(text.get(lang, "")) for text in texts) for lang in LANGUAGES}
 
 
-def _list_claim_texts(claim: dict) -> dict[str, str]:
+def list_claim_texts(claim: dict) -> dict[str, str]:
     """Every version a card shows, joined per language: a disputed fact names what its variants name too."""
     variants = claim.get("variants") or []
     statements = [claim.get("statement") or {}, *(variant.get("statement") or {} for variant in variants)]

@@ -165,7 +165,7 @@ claims:
     chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-23
     sources:
       - source: beebom-safehouses
         note: "Washington Beach"
@@ -182,6 +182,8 @@ claims:
             note: "Ocean Beach"
           - source: allthings-y-hotel
             note: "То же"
+          - source: gtaboom-ocean-beach
+            note: "Ocean Beach"
 
   - id: story-ch1-house-burns
     statement:
@@ -238,25 +240,20 @@ claims:
     statement:
       ru: "Джейсон забирает Люсию из тюрьмы Hamlet Correctional и везёт в бар Rusty Anchor в Key Lento."
       en: "Jason picks Lucia up from Hamlet Correctional and takes her to the Rusty Anchor bar in Key Lento."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 2
     chapter_min: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: beebom-coming-home
         note: "Тюрьма Hamlet Correctional, потом Rusty Anchor в Key Lento"
       - source: allthings-prison
         note: "Hamlet Correctional, потом Rusty Anchor в Key Lento; миссию называет Pick Up Lucia, а не Coming Home"
-    variants:
-      - statement:
-          ru: "Джейсон забирает Люсию из тюрьмы Leonida State Prison в округе Kelly."
-          en: "Jason picks Lucia up from Leonida State Prison in Kelly County."
-        sources:
-          - source: beebom-locations
-            note: "Leonida State Prison, Kelly County"
+      - source: gtawiki-coming-home
+        note: "Hamlet Correctional"
 
   - id: story-dubious-provenance-capri
     statement:

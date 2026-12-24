@@ -275,27 +275,20 @@ claims:
     statement:
       ru: "Последние два места, Belpoint Strait и Bobcat Dive Site, открываются в главе 3 после миссии Кентона Maritime Disputes."
       en: "The last two sites, Belpoint Strait and Bobcat Dive Site, open in Chapter 3 after Kenton's mission Maritime Disputes."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 2
     chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: powerpyx-kenton
         note: "Последние два после Maritime Dispute"
       - source: gamerant-bobcat
         note: "Bobcat после Maritime Disputes"
-    variants:
-      - statement:
-          ru: "Belpoint Strait и Bobcat Dive Site открываются после сюжетной миссии главы 3 Meet the Heders. Сдать находки Кентону можно после Maritime Disputes."
-          en: "Belpoint Strait and Bobcat Dive Site open after the Chapter 3 story mission Meet the Heders. You can hand the finds to Kenton after Maritime Disputes."
-        sources:
-          - source: gtaboom-belpoint
-            note: "Belpoint после Meet the Heders"
-          - source: gtaboom-bobcat
-            note: "Bobcat после Meet the Heders"
+      - source: neonlights-kenton
+        note: "Последние два после Maritime Disputes"
 
   - id: kenton-gear
     statement:

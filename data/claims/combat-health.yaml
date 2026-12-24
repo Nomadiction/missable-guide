@@ -77,6 +77,33 @@ sections:
       - boost-experimental-drug
       - boost-iguana-wager
       - boost-iguana-focus
+      - boost-hell-invite
+      - boost-hell-fire
+      - boost-hell-satan
+      - boost-hell-shotgun
+      - boost-alien-dream
+      - boost-alien-orb
+      - boost-alien-code
+      - boost-alien-lights
+      - boost-alien-milk
+      - boost-alien-lab-place
+      - boost-alien-lab-entry
+      - boost-alien-finale
+      - boost-alien-who
+      - boost-mushroom-lever
+      - boost-mushroom-containers
+      - boost-mushroom-water
+      - boost-mushroom-jump
+      - boost-iguana-place
+      - boost-iguana-steps
+      - boost-brainwash-chair
+      - boost-brainwash-clock
+      - boost-brainwash-phone
+      - boost-brainwash-code
+      - boost-brainwash-login
+      - boost-brainwash-pistol
+      - boost-brainwash-exit
+      - boost-brainwash-tv
 
 claims:
   - id: health-regen-partial
@@ -321,26 +348,23 @@ claims:
 
   - id: armor-price-by-style
     statement:
-      ru: "Бронежилет стоит около $250. Цена немного меняется в зависимости от цвета и магазина."
-      en: "Body armor costs about $250. The price changes a little with the color and the shop."
-    status: disputed
+      ru: "Бронежилет стоит около $250. Цена немного меняется в зависимости от цвета."
+      en: "Body armor costs about $250. The price changes a little with the color."
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: beebom-body-armor
         note: "От $250, зависит от дизайна"
       - source: allthings-body-armor
         note: "$225-275 по цвету и магазину"
-    variants:
-      - statement:
-          ru: "Все фасоны бронежилета стоят одинаково."
-          en: "Every body armor style costs the same."
-        sources:
-          - source: insider-armor
-            note: "Защита и цена одинаковы"
+      - source: gtawiki-body-armor
+        note: "$250, камуфляж $275; во всех магазинах одинаково"
+      - source: ofzen-armor
+        note: "От $250, цена зависит от дизайна и цвета"
 
   - id: armor-equip-steps
     statement:
@@ -773,7 +797,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: gamerant-iguana
         note: "$100"
@@ -793,11 +817,11 @@ claims:
           - source: screenrant-stats
             note: "$250"
       - statement:
-          ru: "Ставка в пари на стрельбу по игуанам $500."
-          en: "The stake in the iguana shooting wager is $500."
+          ru: "Ставка в пари на стрельбу по игуанам меняется от $100 до $250."
+          en: "The stake in the iguana shooting wager varies from $100 to $250."
         sources:
-          - source: insider-stat-boosts
-            note: "$500"
+          - source: theclick-iguana
+            note: "От $100 до $250"
 
   - id: boost-iguana-focus
     statement:
@@ -816,3 +840,463 @@ claims:
         note: "Постоянная прибавка Focus"
       - source: gamerant-stat-boosts
         note: "Постоянная прибавка Focus"
+
+  - id: boost-hell-invite
+    statement:
+      ru: "В доме, где начинается Circles of Hell, заговорите с двумя металлистами и выберите Having Fun?. Выпейте с ними пива и похвалите музыку, а когда приедет фургон, выберите Get In."
+      en: "At the house where Circles of Hell starts, talk to the two metalheads and choose Having Fun?. Have a beer with them and praise the music, and when the van arrives, choose Get In."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-hell-mission
+        note: "Having Fun?, пиво, музыка, фургон Стива"
+      - source: beebom-circles-of-hell
+        note: "Те же реплики и Get in у фургона"
+
+  - id: boost-hell-fire
+    statement:
+      ru: "Из фургона вы попадёте в лагерь. Подойдите к костру и держите L2, глядя в огонь: так начинается ад. Если погибнете, вы снова в лагере, а обратно ведёт подсказка Eat у деревянного трона."
+      en: "The van takes you to a campsite. Go up to the bonfire and hold L2 to stare into it: that's how Hell starts. If you die, you're back at the campsite, and the Eat prompt at the wooden throne takes you in again."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-hell-mission
+        note: "L2 у костра, Eat у трона"
+      - source: beebom-circles-of-hell
+        note: "То же"
+
+  - id: boost-hell-satan
+    statement:
+      ru: "Пока полоса здоровья Сатаны чёрная, его не ранить. Убивайте тех, кого он призывает, и когда полоса станет красной, стреляйте в него из дробовика. Повторяйте, пока он не падёт."
+      en: "While Satan's health bar is black, you can't hurt him. Kill whatever he summons, and once the bar turns red, hit him with the shotgun. Repeat until he falls."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-hell-mission
+        note: "Чёрная полоса, потом красная"
+      - source: beebom-circles-of-hell
+        note: "Тот же приём"
+
+  - id: boost-hell-shotgun
+    statement:
+      ru: "Hellspawn Comshot 12 лежит в лагере у деревянного трона. Заберите дробовик после боя с Сатаной, пока не ушли из лагеря."
+      en: "The Hellspawn Comshot 12 is at the campsite by the wooden throne. Take it after the fight with Satan, before you leave the campsite."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-hell-mission
+        note: "У трона, взять до ухода"
+      - source: beebom-circles-of-hell
+        note: "То же место"
+
+  - id: boost-alien-dream
+    statement:
+      ru: "После похищения у мотеля Starlet ложитесь спать за того же героя. Ему приснится корабль пришельцев: сон показывает, где лаборатория, и даёт код от её двери."
+      en: "After the abduction near the Starlet Motel, sleep as the same character. They dream of the alien ship: the dream shows where the lab is and gives you its door code."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-alien-questline
+        note: "Сон похищенного героя, место и код"
+      - source: keengamer-alien-dreams
+        note: "То же"
+      - source: vice-stat-boosts
+        note: "Сон за того же героя"
+
+  - id: boost-alien-orb
+    statement:
+      ru: "Во сне на корабле поверните модель Солнечной системы к Земле: она покажет огороженное здание с большой башней. Это и есть лаборатория."
+      en: "In the dream on the ship, turn the model of the solar system to Earth: it shows a fenced building with a big tower. That's the lab."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-alien-questline
+        note: "Земля, здание за забором и башня"
+      - source: keengamer-alien-dreams
+        note: "Шар, Земля, радиобашня"
+
+  - id: boost-alien-code
+    statement:
+      ru: "Код двери во сне считайте по горизонтальным полоскам над клавишами: сколько полосок в группе, такая и цифра. Запишите его: в настоящей лаборатории он тот же, а у других игроков может быть другим."
+      en: "Read the door code in the dream from the horizontal bars above the keypad: the number of bars in a group is the digit. Write it down: the real lab uses the same code, and other players' codes may differ."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-alien-questline
+        note: "Полоски это цифры, код может меняться"
+      - source: keengamer-alien-dreams
+        note: "Свой код в каждом прохождении"
+
+  - id: boost-alien-lights
+    statement:
+      ru: "На пульте со световой головоломкой нажимайте кнопки, пока все четыре лампы не станут синими. Во сне и в лаборатории головоломка одна и та же."
+      en: "At the light puzzle panel, press the buttons until all four lights are blue. The puzzle is the same in the dream and in the lab."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-alien-questline
+        note: "Четыре лампы, все синие"
+      - source: keengamer-alien-dreams
+        note: "То же, потом рычаг"
+
+  - id: boost-alien-milk
+    statement:
+      ru: "За световой головоломкой три двери. Возьмите молоко в левой комнате и поставьте его в аппарат в правой. В среднюю не заходите: там радиация."
+      en: "Behind the light puzzle there are three doors. Take the milk from the left room and put it in the machine in the right one. Stay out of the middle room: it's radioactive."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-alien-questline
+        note: "Молоко слева, аппарат справа"
+      - source: keengamer-alien-dreams
+        note: "То же, в середине радиация"
+
+  - id: boost-alien-lab-place
+    statement:
+      ru: "Лаборатория из сна стоит в болотах к югу от Hamlet, сразу к западу от главной дороги, которая идёт на север из Key Lento. Ищите забор с колючей проволокой и большую башню."
+      en: "The lab from the dream is in the swamps south of Hamlet, just west of the main road north from Key Lento. Look for a barbed-wire fence and a big tower."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-alien-questline
+        note: "К югу от Hamlet, к западу от дороги"
+      - source: keengamer-alien-dreams
+        note: "То же место и радиобашня"
+      - source: beebom-easter-eggs
+        note: "Подземная база к югу от Hamlet"
+
+  - id: boost-alien-lab-entry
+    statement:
+      ru: "Чтобы попасть за забор лаборатории, подгоните большую машину к задней стороне здания и заберитесь с её крыши."
+      en: "To get over the lab's fence, drive a big vehicle to the back of the building and climb over from its roof."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-alien-questline
+        note: "Большая машина у задней стороны"
+      - source: keengamer-alien-dreams
+        note: "То же, или протаранить ворота"
+
+  - id: boost-alien-finale
+    statement:
+      ru: "В лаборатории повторите то же, что во сне: код, лампы, молоко. Потом заберите пришельца и поднимитесь с ним на лифте: наверху его заберёт НЛО."
+      en: "In the lab, repeat what you did in the dream: the code, the lights, the milk. Then take the alien and ride the elevator up with it: outside, the UFO picks it up."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-alien-questline
+        note: "Те же шаги, пришельца наверх"
+      - source: keengamer-alien-dreams
+        note: "То же, при тревоге сразу к лифту"
+
+  - id: boost-alien-who
+    statement:
+      ru: "За спасение пришельца здоровье, выносливость и Focus растут и у Джейсона, и у Люсии."
+      en: "Rescuing the alien raises health, stamina and Focus for both Jason and Lucia."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-alien-questline
+        note: "Награда у обоих"
+    variants:
+      - statement:
+          ru: "За спасение пришельца здоровье, выносливость и Focus растут только у того героя, которого похитили."
+          en: "Rescuing the alien raises health, stamina and Focus only for the character who was abducted."
+        sources:
+          - source: keengamer-alien-dreams
+            note: "Только похищенный герой"
+
+  - id: boost-mushroom-lever
+    statement:
+      ru: "На полосе препятствий из контейнера с ??? добегите до тупика, дёрните рычаг слева на стене и поверните обратно: коридор изменится и пустит дальше."
+      en: "On the obstacle course from the ??? container, run to the dead end, pull the lever on the left of the wall and turn back: the corridor changes and lets you through."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-mushroom-trip
+        note: "Рычаг в тупике, иначе коридоры по кругу"
+      - source: beebom-mushroom-trip
+        note: "Левый щиток, потом назад"
+
+  - id: boost-mushroom-containers
+    statement:
+      ru: "В комнате с парящими контейнерами забирайтесь наверх и прыгайте к проходу с синим светом, а дальше держите путь на знак EXIT."
+      en: "In the room of floating containers, climb up and jump to the blue-lit opening, then head for the EXIT sign."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-mushroom-trip
+        note: "Синий проход, потом знак выхода"
+      - source: beebom-mushroom-trip
+        note: "То же"
+
+  - id: boost-mushroom-water
+    statement:
+      ru: "В затопленном туннеле полосы препятствий ныряйте и плывите на свет: воздух там не тратится."
+      en: "In the flooded tunnel of the obstacle course, dive and swim toward the lights: your air doesn't run out there."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-mushroom-trip
+        note: "Дыхание не тратится"
+      - source: beebom-mushroom-trip
+        note: "Кислород не тратится, нырять на R1"
+
+  - id: boost-mushroom-jump
+    statement:
+      ru: "В конце полосы препятствий, у обрыва, подождите, пока двойник внизу закончит танец, и прыгайте."
+      en: "At the end of the obstacle course, at the drop, wait for your double below to finish dancing, then jump."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-mushroom-trip
+        note: "Дождаться конца танца"
+      - source: beebom-mushroom-trip
+        note: "Дождаться, пока двойник раскинет руки"
+
+  - id: boost-iguana-place
+    statement:
+      ru: "Пари на игуан ищите в лесу к востоку от Port Gellhorn, рядом с дорожными работами. Метки на карте нет: идите на голоса и выстрелы."
+      en: "Look for the iguana wager in the woods east of Port Gellhorn, near the road works. There's no map marker: follow the voices and gunshots."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-iguana
+        note: "Лес к востоку, стройка дороги"
+      - source: vice-stat-boosts
+        note: "То же место"
+
+  - id: boost-iguana-steps
+    statement:
+      ru: "Сначала вам дадут пострелять на пробу: возьмите винтовку рядом с компанией. Потом примите ставку и застрелите больше игуан, чем соперники."
+      en: "First you get a practice round: take the rifle next to the group. Then accept the wager and shoot more iguanas than they do."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-iguana
+        note: "Пробный раунд, потом ставка"
+      - source: vice-stat-boosts
+        note: "То же"
+
+  - id: boost-brainwash-chair
+    statement:
+      ru: "Чтобы начать промывку мозгов на базе IAA, нажмите в комнате управления обе красные кнопки: вторая открывает комнату с телевизором. Сядьте там в кресло перед экраном."
+      en: "To start the brainwashing at the IAA black site, press both red buttons in the control room: the second one opens the TV room. Sit in the chair in front of the screen there."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: powerpyx-brainwash
+        note: "Вторая красная кнопка, кресло"
+      - source: vice-stat-boosts
+        note: "Обе кнопки, кресло перед ТВ"
+
+  - id: boost-brainwash-clock
+    statement:
+      ru: "В коридорах промывки мозгов смотрите на часы за стойкой, зажав L2: они переносят из обычной версии здания в разрушенную и обратно."
+      en: "In the brainwashing corridors, hold L2 to look at the clock behind the reception desk: it moves you between the normal building and the ruined one."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-brainwash
+        note: "Часы на L2 меняют время"
+      - source: beebom-brainwash
+        note: "То же"
+      - source: powerpyx-brainwash
+        note: "То же"
+
+  - id: boost-brainwash-phone
+    statement:
+      ru: "В разрушенной версии здания пролезьте через разбитое окно и ответьте на звонящий телефон."
+      en: "In the ruined version of the building, climb through the broken window and answer the ringing phone."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-brainwash
+        note: "Разбитое окно и телефон"
+      - source: beebom-brainwash
+        note: "То же"
+      - source: powerpyx-brainwash
+        note: "То же"
+
+  - id: boost-brainwash-code
+    statement:
+      ru: "Дверь с клавиатурой справа от стойки в обычной версии здания открывает код 090607."
+      en: "The keypad door to the right of the desk in the normal building opens with 090607."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-brainwash
+        note: "090607"
+      - source: beebom-brainwash
+        note: "09-06-07"
+      - source: powerpyx-brainwash
+        note: "090607"
+
+  - id: boost-brainwash-login
+    statement:
+      ru: "На компьютере за дверью с кодом выберите President, Russo и 0612, а потом Find the Source. Break the Cycle оставьте на конец."
+      en: "On the computer behind the keypad door, choose President, Russo and 0612, then Find the Source. Leave Break the Cycle for the end."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-brainwash
+        note: "President, Russo, 0612, Find the Source"
+      - source: beebom-brainwash
+        note: "То же, Break the Cycle в конце"
+      - source: powerpyx-brainwash
+        note: "То же"
+
+  - id: boost-brainwash-pistol
+    statement:
+      ru: "После Find the Source в разрушенной версии здания открыта лаборатория. Ответьте там на звонок, вглядитесь в фото своего героя и возьмите пистолет Duke 1922."
+      en: "After Find the Source, the lab in the ruined building is open. Answer the phone there, look closely at the photo of your character and take the Duke 1922 pistol."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-brainwash
+        note: "Лаборатория, фото, Duke 1922"
+      - source: beebom-brainwash
+        note: "То же"
+      - source: powerpyx-brainwash
+        note: "То же"
+
+  - id: boost-brainwash-exit
+    statement:
+      ru: "С пистолетом Duke 1922 вернитесь через часы, выберите на компьютере Break the Cycle, пройдите в открывшуюся дверь за президентом и выстрелите в него."
+      en: "With the Duke 1922 in hand, go back through the clock, choose Break the Cycle on the computer, follow the president through the door that opens and shoot him."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: beebom-brainwash
+        note: "Break the Cycle, красный коридор, выстрел"
+      - source: powerpyx-brainwash
+        note: "То же"
+
+  - id: boost-brainwash-tv
+    statement:
+      ru: "Когда промывка мозгов закончится, возьмите пистолет Brainwasher 1922 рядом с телевизором."
+      en: "When the brainwashing ends, take the Brainwasher 1922 pistol next to the TV."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: vgc-brainwash
+        note: "Рядом с телевизором"
+      - source: powerpyx-brainwash
+        note: "То же"

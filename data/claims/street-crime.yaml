@@ -252,17 +252,21 @@ claims:
 
   - id: crime-carjack-qte
     statement:
-      ru: "Сопротивление при угоне решается короткой кнопочной сценой: если полоска опустеет или кончится выносливость, водитель затащит героя и собьёт с ног, а пассажир может оттолкнуть его."
-      en: "Resistance during a carjacking is a quick button prompt: if the bar empties or stamina runs out, the driver pulls your character in and knocks them down, and a passenger can push them off."
-    status: unverified
-    confidence: low
+      ru: "Водитель может сопротивляться угону. Тогда быстро нажимайте кнопку с экрана, чтобы вытащить его из машины."
+      en: "A driver may fight back when you take their car. Then rapidly tap the button shown on screen to pull them out."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: gtawiki-carjacking
-        note: "Полоска, выносливость, пассажиры"
+        note: "Сопротивление и быстрое нажатие; полоску, выносливость и пассажиров пишет только этот источник"
+      - source: thegamer-jacking
+        note: "Водитель сопротивляется, быстро нажимать квадрат"
+      - source: gamerant-steal-cars
+        note: "Водитель сопротивляется, быстро нажимать круг"
 
   - id: crime-carjack-gunpoint
     statement:
@@ -375,31 +379,39 @@ claims:
 
   - id: crime-mug-mask-tip
     statement:
-      ru: "В справке (Help > MONEY > Earning Money > Muggings) советуют грабить прохожих в маске и снимать её, когда никто не видит: так полиции труднее узнать героя."
-      en: "The Help page (Help > MONEY > Earning Money > Muggings) suggests mugging in a mask and taking it off out of sight, so the police find it harder to recognize you."
-    status: unverified
-    confidence: low
+      ru: "Грабьте прохожих в маске и снимайте её, когда никто не видит: так полиции труднее узнать героя."
+      en: "Wear a mask when you mug someone and take it off out of sight, so the police find it harder to recognize you."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: allthings-mugging
         note: "Совет из справки"
+      - source: gamerant-conceal-identity
+        note: "Маска на время преступления, снимать, когда не преследуют"
+      - source: pushsquare-money
+        note: "Советует грабить, скрыв внешность"
 
   - id: crime-mug-take
     statement:
-      ru: "Ограбление прохожего приносит мало, примерно $10-20 за раз, зато доступно с главы 1."
-      en: "Mugging a pedestrian pays little, roughly $10-20 a time, but it is available from Chapter 1."
-    status: unverified
-    confidence: low
+      ru: "Ограбление прохожего приносит мало, а полицию привлекает."
+      en: "Mugging a pedestrian pays little and draws the police."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: gamewith-mugging
         note: "$10-20, с главы 1"
+      - source: pushsquare-money
+        note: "Легко, но мало; жертва и свидетели могут ответить"
+      - source: redbull-money-fast
+        note: "Много внимания полиции за малые деньги"
 
   - id: crime-being-mugged
     statement:

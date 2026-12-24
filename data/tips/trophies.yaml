@@ -4,8 +4,8 @@
   chapter_min: 3
   priority: 1
   advice:
-    ru: "Танк для Challenging Tank и Banshee для Capital Offense угоняйте сами: машина из чит-кода отключит трофеи до конца сессии."
-    en: "Steal the tank for Challenging Tank and the Banshee for Capital Offense yourself: a cheat-spawned vehicle turns trophies off for the session."
+    ru: "Танк на авиабазе и синий Banshee в салоне угоняйте сами: машина из чит-кода отключит трофеи до конца сессии."
+    en: "Steal the air base tank and the blue Banshee at the dealership yourself: a cheat-spawned vehicle turns trophies off for the session."
   based_on: [trophy-challenging-tank, trophy-capital-offense, cheats-session-trophies-saves]
 
 - id: tip-trophies-deliberate-trips
@@ -14,8 +14,8 @@
   chapter_min: 3
   priority: 2
   advice:
-    ru: "Большинство скрытых трофеев придёт само, а за пятью надо съездить специально: НЛО у мотеля Starlet, Ten Pin, Capital Offense, коктейль на крыше Ocean View и самолёт в VCIA."
-    en: "Most hidden trophies come on their own, but five need a deliberate trip: the UFO near the Starlet Motel, Ten Pin, Capital Offense, the Ocean View rooftop cocktail and the VCIA plane."
+    ru: "Большинство скрытых трофеев придёт само, а за пятью надо съездить специально: НЛО у мотеля Starlet, пинки прохожим с мотоцикла, Banshee сквозь витрину салона, коктейль на крыше Ocean View и самолёт в VCIA."
+    en: "Most hidden trophies come on their own, but five need a deliberate trip: the UFO near the Starlet Motel, kicking passers-by from a motorcycle, a Banshee through a showroom window, the Ocean View rooftop cocktail and the VCIA plane."
   based_on: [trophy-truth-is-out-there, trophy-ten-pin, trophy-capital-offense, trophy-in-the-beginning, trophy-catch-me-if-you-can]
 
 - id: tip-trophies-gang-run

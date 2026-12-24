@@ -312,7 +312,7 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: shazoo-24h-shops
         note: "Первый источник"
@@ -325,6 +325,8 @@ claims:
         sources:
           - source: redbull-beginners
             note: "Some shops close at night"
+          - source: allthings-malls
+            note: "У магазинов Gator Plaza есть часы работы, вечером они закрыты"
 
   - id: salon-count
     statement:

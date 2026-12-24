@@ -1,0 +1,335 @@
+# Карточки занятий и отношений напарников: тиры, рыбалка, гонки, трюки.
+# Каждая строка опирается на проверенные утверждения из data/claims/ (поле claims).
+
+- id: win-all-range-golds
+  topic: activities
+  title:
+    ru: "Соберите золото в тирах для трофея The Shootist"
+    en: "Win gold at the ranges for The Shootist trophy"
+  reward:
+    ru: "Трофей The Shootist за все 42 золота и три отделки оружия"
+    en: "The Shootist trophy for all 42 golds and three weapon finishes"
+    claims: [trophies-activities, range-rewards]
+  steps:
+    - n: 1
+      ru: "Купите у кассира в тире Griffin в Balsero пропуск за $5. Аренда оружия стоит $10."
+      en: "Buy a $5 pass from the clerk at the Griffin range in Balsero. Renting a weapon costs $10."
+      claims: [range-waiver, range-venues]
+    - n: 2
+      ru: "Возьмите золото на всех трёх уровнях шести испытаний: здесь их 18."
+      en: "Win gold on all three levels of the six challenges: there are 18 here."
+      claims: [range-medals, range-venues]
+    - n: 3
+      ru: "С главы 2 сделайте то же в тире Rodgers Ranch у Port Gellhorn: там четыре уровня и 24 золота."
+      en: "From Chapter 2, do the same at Rodgers Ranch near Port Gellhorn: it has four levels and 24 golds."
+      claims: [range-medals, range-rodgers-ch2]
+  where:
+    ru: "Тир Griffin в Balsero и Rodgers Ranch у Port Gellhorn."
+    en: "The Griffin range in Balsero and Rodgers Ranch near Port Gellhorn."
+    claims: [range-venues]
+    location: activity-griffin-shooting-range
+  when:
+    ru: "Griffin с главы 1, Rodgers Ranch с главы 2."
+    en: "Griffin from Chapter 1, Rodgers Ranch from Chapter 2."
+    claims: [range-venues, range-rodgers-ch2]
+  tip:
+    ru: "За медаль в обоих тирах за один игровой день засчитают задачу Marksman."
+    en: "A medal at both ranges in one in-game day completes the Marksman challenge."
+    claims: [range-challenge-list]
+  mark:
+    fact: shootist-grade
+  covers:
+    facts:
+      - range-waiver
+      - range-medals
+      - range-rodgers-ch2
+      - range-rewards
+      - range-both-heroes
+  spoiler: 1
+  chapter_min: 1
+
+- id: finish-bang-for-your-buck
+  topic: activities
+  title:
+    ru: "Пройдите Bang For Your Buck для трофея Stick Fiddler"
+    en: "Finish Bang For Your Buck for the Stick Fiddler trophy"
+  reward:
+    ru: "Трофей Stick Fiddler"
+    en: "The Stick Fiddler trophy"
+    claims: [stick-fiddler]
+  steps:
+    - n: 1
+      ru: "Найдите игровой автомат у входа в Bargain World в Port Gellhorn."
+      en: "Find the arcade cabinet outside Bargain World in Port Gellhorn."
+      claims: [stick-fiddler-bang]
+    - n: 2
+      ru: "Пройдите все уровни Bang For Your Buck: уйдёт 10-15 минут."
+      en: "Finish every level of Bang For Your Buck: it takes 10 to 15 minutes."
+      claims: [stick-fiddler, stick-fiddler-bang]
+  where:
+    ru: "Bargain World в Port Gellhorn."
+    en: "Bargain World in Port Gellhorn."
+    claims: [stick-fiddler-bang]
+    location: activity-bargain-world-arcade
+  tip:
+    ru: "Для 100% хватит один раз запустить каждую из четырёх видеоигр."
+    en: "For 100% you only have to launch each of the four video games once."
+    claims: [videogames-launch-enough, videogames-four]
+  mark:
+    fact: stick-fiddler
+  covers:
+    facts:
+      - stick-fiddler-bang
+  spoiler: 1
+  chapter_min: 1
+
+- id: catch-cal-fish
+  topic: activities
+  title:
+    ru: "Поймайте рыбу для Кэла"
+    en: "Catch Cal's fish"
+  reward:
+    ru: "Трофей Baited My Tackle"
+    en: "The Baited My Tackle trophy"
+    claims: [baited-my-tackle]
+  steps:
+    - n: 1
+      ru: "Возьмите удочку на причале за домом Джейсона."
+      en: "Take the rod at the dock behind Jason's house."
+      claims: [fishing-from-start]
+    - n: 2
+      ru: "После миссии Feng Shui дождитесь просьбы Кэла и плывите в Gambit Bay."
+      en: "After the mission Feng Shui, wait for Cal's request and go to Gambit Bay."
+      claims: [cal-fishing-challenge]
+    - n: 3
+      ru: "Выберите удочку в колесе снаряжения (L1), прицельтесь на L2, зажмите и отпустите R2 для заброса."
+      en: "Pick the rod from the equipment wheel (L1), aim with L2, then hold and release R2 to cast."
+      claims: [fishing-controls]
+    - n: 4
+      ru: "По подсказке Hook Fish нажмите R2. Тяните левым стиком против рыбы, а когда она устанет, быстро крутите правый."
+      en: "Press R2 at Hook Fish. Pull against the fish with the left stick, and once it tires, reel fast with the right."
+      claims: [fishing-controls]
+    - n: 5
+      ru: "Поймайте Stoplight Parrotfish тяжелее 2 фунтов, хватит стартовой приманки."
+      en: "Catch a Stoplight Parrotfish over 2 lb. The starting lure is enough."
+      claims: [cal-fishing-challenge]
+  where:
+    ru: "Gambit Bay."
+    en: "Gambit Bay."
+    claims: [cal-fishing-challenge]
+  when:
+    ru: "С главы 1, после Feng Shui."
+    en: "From Chapter 1, after Feng Shui."
+    claims: [cal-fishing-challenge]
+  tip:
+    ru: "Потом Кэл попросит Atlantic Spadefish тяжелее 6 фунтов: возьмите среднюю морскую приманку и ловите к югу от Key Lento."
+    en: "Next, Cal asks for an Atlantic Spadefish over 6 lb: take the Medium Saltwater lure and fish south of Key Lento."
+    claims: [fishing-cal-chain]
+  mark:
+    fact: baited-my-tackle
+  covers:
+    facts:
+      - cal-fishing-challenge
+      - fishing-from-start
+      - fishing-controls
+      - fishing-cal-chain
+  spoiler: 1
+  chapter_min: 1
+
+- id: catch-candy-fish
+  topic: radio-fishing-hunting
+  title:
+    ru: "Поймайте Candy Fish"
+    en: "Catch the Candy Fish"
+  steps:
+    - n: 1
+      ru: "Приезжайте к Anti Sugar Residence к юго-западу от Ambrosia и пролезьте в гараж сзади через узкий проход."
+      en: "Go to the Anti Sugar Residence southwest of Ambrosia and get into the garage from the back through a narrow gap."
+      claims: [fishing-candy-cane]
+    - n: 2
+      ru: "Возьмите блесну Candy Cane на верстаке."
+      en: "Take the Candy Cane Lure from the workbench."
+      claims: [fishing-candy-cane]
+    - n: 3
+      ru: "Порыбачьте с ней в Lake Leonida: на другие приманки Candy Fish не клюёт."
+      en: "Fish with it in Lake Leonida: the Candy Fish won't take any other lure."
+      claims: [fishing-candy-cane]
+  where:
+    ru: "Anti Sugar Residence к юго-западу от Ambrosia, рыба в Lake Leonida."
+    en: "The Anti Sugar Residence southwest of Ambrosia, the fish is in Lake Leonida."
+    claims: [fishing-candy-cane]
+    location: stash-candy-lure
+  mark:
+    fact: fishing-candy-cane
+  spoiler: 1
+  chapter_min: 1
+
+- id: win-drone-races
+  topic: activities
+  title:
+    ru: "Выиграйте гонки дронов для трофея Top Fun"
+    en: "Win the drone races for the Top Fun trophy"
+  reward:
+    ru: "Трофей Top Fun и до $5 250 в каждом месте"
+    en: "The Top Fun trophy and up to $5,250 at each location"
+    claims: [top-fun-grade, drones-payouts]
+  steps:
+    - n: 1
+      ru: "Найдите фургон Top Fun Drones и заплатите $250 за участие."
+      en: "Find a Top Fun Drones van and pay the $250 entry fee."
+      claims: [drones-three-trials, drones-fee]
+    - n: 2
+      ru: "Пройдите первый заезд быстрее норматива: откроется следующий."
+      en: "Beat the par time in the first trial: the next one opens."
+      claims: [drones-three-trials]
+    - n: 3
+      ru: "Выиграйте все три заезда: за них дают $750, $1 500 и $3 000."
+      en: "Win all three trials: they pay $750, $1,500 and $3,000."
+      claims: [drones-payouts]
+    - n: 4
+      ru: "Повторите в остальных из 14 мест."
+      en: "Do the same at the rest of the 14 locations."
+      claims: [drones-fee, top-fun-grade]
+  mark:
+    fact: top-fun-grade
+  covers:
+    facts:
+      - drones-three-trials
+      - drones-fee
+      - drones-payouts
+  spoiler: 1
+  chapter_min: 1
+
+- id: win-20-races
+  topic: activities
+  title:
+    ru: "Выиграйте 20 разных гонок для трофея Earn Cash, Not Kudos"
+    en: "Win 20 different races for Earn Cash, Not Kudos"
+  reward:
+    ru: "Трофей Earn Cash, Not Kudos"
+    en: "The Earn Cash, Not Kudos trophy"
+    claims: [races-unique-trophy]
+  steps:
+    - n: 1
+      ru: "Возьмите с собой деньги: перед гонкой платят взнос и аренду машины, победа покроет оба расхода."
+      en: "Bring cash: each race has an entry fee and a car rental fee, and a win covers both."
+      claims: [races-fees]
+    - n: 2
+      ru: "Выиграйте первую гонку на любой точке: откроется следующая на том же месте."
+      en: "Win the first race at any venue: the next one there opens."
+      claims: [races-chain]
+    - n: 3
+      ru: "Не повторяйте выигранные гонки: второй раз победа не засчитается."
+      en: "Don't rerun races you've won: a repeat win doesn't count."
+      claims: [races-chain]
+    - n: 4
+      ru: "Переходите на другие точки, пока не наберёте 20 разных побед. Всего гонок 40."
+      en: "Move on to other venues until you have 20 different wins. There are 40 races in total."
+      claims: [races-unique-trophy]
+  tip:
+    ru: "Победы в Mud Club открывают внедорожные диски, а топ-3 во всех девяти гонках Hit 'n' Run VC неоновую подсветку."
+    en: "Wins at the Mud Club unlock off-road rims, and a top-three finish in all nine Hit 'n' Run VC races unlocks neon underglow."
+    claims: [race-unlock-parts]
+  mark:
+    fact: races-unique-trophy
+  covers:
+    facts:
+      - races-fees
+      - races-chain
+      - races-both-heroes
+      - race-unlock-parts
+  spoiler: 1
+  chapter_min: 1
+
+- id: do-the-stunts
+  topic: activities
+  title:
+    ru: "Соберите трюки для трофея Cunning Stunts"
+    en: "Collect stunts for the Cunning Stunts trophy"
+  reward:
+    ru: "Трофей Cunning Stunts"
+    en: "The Cunning Stunts trophy"
+    claims: [cunning-stunts-grade]
+  steps:
+    - n: 1
+      ru: "Выберите, что проще: прыжки с трамплинов, полёты под мостами, полёты боком между зданиями или BASE-прыжки. Нужно 250 трюков в любом сочетании."
+      en: "Choose what's easiest: stunt jumps, under-bridge flights, knife flights between buildings or BASE jumps. You need 250 stunts in any mix."
+      claims: [stunts-four-types, trophies-activities]
+    - n: 2
+      ru: "Для полётов между зданиями поставьте самолёт на бок: иначе не засчитают."
+      en: "For the flights between buildings, turn the plane on its side, or it won't count."
+      claims: [knife-flight-sideways]
+    - n: 3
+      ru: "Для BASE-прыжков возьмите парашют и летите через контрольные точки. Укладываться в норматив не нужно."
+      en: "For BASE jumps, bring a parachute and fly through the checkpoints. You don't have to beat the par time."
+      claims: [base-jump-par-not-needed]
+    - n: 4
+      ru: "Следите за счётом в Progress > Activities > Stunts."
+      en: "Check your count in Progress > Activities > Stunts."
+      claims: [stunts-progress]
+  tip:
+    ru: "Бесплатный парашют лежит на крыше Badger R&D Tower в Key Lento."
+    en: "There's a free parachute at the top of Badger R&D Tower in Key Lento."
+    claims: [parachute-free-badger-tower]
+  mark:
+    fact: cunning-stunts-grade
+  covers:
+    facts:
+      - stunts-four-types
+      - stunts-progress
+      - knife-flight-sideways
+      - base-jump-par-not-needed
+  spoiler: 1
+  chapter_min: 1
+
+- id: raise-relationship
+  topic: relationship-partner
+  title:
+    ru: "Поднимите отношения Джейсона и Люсии"
+    en: "Raise Jason and Lucia's relationship"
+  steps:
+    - n: 1
+      ru: "Проверьте уровень в меню Jason & Lucia на сенсорной панели."
+      en: "Check the level in the Jason & Lucia menu on the touchpad."
+      claims: [rel-where-shown]
+    - n: 2
+      ru: "Грабьте магазины вдвоём, ходите вместе в зал и покупайте напарнику одежду."
+      en: "Rob stores together, go to the gym as a pair and buy your partner clothes."
+      claims: [rel-shared-activities]
+    - n: 3
+      ru: "Держитесь за руки (R2), отдавайте напарнику еду и спите рядом в убежище."
+      en: "Hold hands (R2), hand over food and sleep side by side at the safehouse."
+      claims: [rel-small-gestures]
+    - n: 4
+      ru: "Играйте то за Джейсона, то за Люсию."
+      en: "Switch between Jason and Lucia."
+      claims: [rel-play-both]
+    - n: 5
+      ru: "Когда вы порознь, зажмите крестовину вправо и отправьте напарнику короткое сообщение."
+      en: "When you're apart, hold D-pad right and send your partner a quick message."
+      claims: [rel-check-in]
+  when:
+    ru: "С главы 2, в любое время."
+    en: "From Chapter 2, at any time."
+    claims: [rel-shared-activities]
+  if_missed:
+    ru: "Отношения падают, если не отвечать на звонки, долго жить порознь или бросить напарника на дороге. Их можно восстановить."
+    en: "The relationship drops if you ignore calls, stay apart too long or leave your partner on the road. You can rebuild it."
+    claims: [rel-what-lowers, rel-recoverable]
+  tip:
+    ru: "Четвёртый уровень сразу после получения легко падает до третьего."
+    en: "Right after you reach level four, it easily drops back to three."
+    claims: [rel-level4-decays]
+  mark:
+    fact: rel-shared-activities
+  covers:
+    facts:
+      - rel-where-shown
+      - rel-small-gestures
+      - rel-play-both
+      - rel-check-in
+      - rel-what-lowers
+      - rel-recoverable
+      - rel-level4-decays
+  spoiler: 2
+  chapter_min: 2

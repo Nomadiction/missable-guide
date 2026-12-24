@@ -52,3 +52,6 @@ Sources disagree, so every variant is shown.
 
 - Variant 1: The dress you choose for Lucia in Day Release stays unlocked for her for good. Sources: [VGC, GTA 6 Day Release walkthrough](https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/).
 - Variant 2: Lucia wears the Day Release dress only until the mission ends. Sources: [PowerPyx, GTA 6 Day Release walkthrough](https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/).
+
+- Variant 1: Killing police in Tourist Trap does not affect the Criminal Profile. Sources: [PowerPyx, GTA 6 Tourist Trap walkthrough](https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/).
+- Variant 2: Killing police in Tourist Trap makes the Criminal Profile worse. Sources: [Of Zen and Computing, Tourist Trap mission guide](https://www.ofzenandcomputing.com/gta-6-tourist-trap-mission-guide-chapter-1-point/), [Alucare, GTA 6 Tourist Trap](https://www.alucare.fr/en/gta-6-soluce-mission-tourist-trap/).

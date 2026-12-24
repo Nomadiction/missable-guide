@@ -20,6 +20,7 @@ import collectible_reference
 import fact_chapters
 import game_reference
 import guide_reference
+import hidden_trophies
 import location_reference
 import map_layout
 import region_reference
@@ -254,6 +255,7 @@ def validate_dataset(dataset: Dataset) -> list[str]:
         *guide_reference.check_guide_overlaps(dataset.guides),
         *map_layout.check_map_layout(dataset.map_cells, dataset.regions),
         *fact_chapters.find_names_of_later_records(dataset),
+        *hidden_trophies.find_names_in_advice(dataset),
         *russian_text.find_ungrouped_amounts(_list_texts_by_kind(dataset)),
         *_check_topic_order(dataset.topics),
     ]

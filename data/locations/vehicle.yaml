@@ -53,6 +53,10 @@
   landmark_hint:
     ru: В огороженном дворе у June Warehouse в Port Gellhorn.
     en: In a fenced yard by June Warehouse in Port Gellhorn.
+  coord_source: gtadb-anchor
+  anchor: L3573
+  x: -6498.6
+  y: 3557.1
 
 - id: vehicle-kamacho-leonida-carrier
   title:
@@ -120,6 +124,10 @@
   landmark_hint:
     ru: Маленький гараж у мастерской Мозеса в Port Gellhorn, после всех его заказов.
     en: The small garage beside Moses' shop in Port Gellhorn, after all his requests.
+  coord_source: gtadb-anchor
+  anchor: L348
+  x: -6442.4
+  y: 3272.0
 
 - id: vehicle-buggy-paradise-garage
   title:

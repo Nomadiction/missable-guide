@@ -322,16 +322,22 @@ claims:
     spoiler: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-23
     sources:
       - source: vgc-team-building
         note: "После двух подготовок"
+      - source: allthings-team-building
+        note: "После Delivery Method"
     variants:
       - statement:
           ru: "Team Building открывается после Power Play."
           en: "Team Building unlocks after Power Play."
         sources:
           - source: powerpyx-team-building
+            note: "После Power Play"
+          - source: gtaboom-team-building
+            note: "После Power Play"
+          - source: gtawiki-team-building
             note: "После Power Play"
 
   - id: ch4-headliners-vip

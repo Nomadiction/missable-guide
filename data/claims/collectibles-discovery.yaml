@@ -417,12 +417,6 @@ claims:
         note: "18 медитаций, 10 мест"
     variants:
       - statement:
-          ru: "Отдельных мест для медитации девять. Первая медитация у дома Джейсона только открывает механику и местом не считается."
-          en: "There are nine dedicated meditation spots. The first session at Jason's house only unlocks meditation and doesn't count as a spot."
-        sources:
-          - source: vgc-meditation
-            note: "Девять мест"
-      - statement:
           ru: "Мест для медитации одиннадцать: обе обучающие сессии считаются отдельными местами."
           en: "There are eleven meditation spots: both tutorial sessions count as separate ones."
         sources:
@@ -432,7 +426,6 @@ claims:
             note: "То же"
           - source: dexerto-meditation-map
             note: "То же"
-
 
   - id: meditation-map-icons
     statement:

@@ -467,7 +467,7 @@ class BundleWrite(unittest.TestCase):
         with mock.patch.object(id_stability, "CLOUD_VALUE_LIMIT", 1):
             exit_code, names, report = self.run_main([build_claim("v")])
         self.assertEqual((exit_code, names), (EXIT_INVALID_DATA, []))
-        self.assertIn("more than one CloudStorage value holds", report)
+        self.assertIn("more than the app keeps for them", report)
 
     def test_released_id_gone_from_data_stops_the_build(self):
         exit_code, names, report = self.run_main([build_claim("v")], registry={"missions": ["old-name"]})

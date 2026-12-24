@@ -1,0 +1,83 @@
+# Источники вторых подробных карточек (data/guides/: странности, случайные события, оружие, трофеи) от 2026-12-23.
+# Каждая страница открыта в этот день. Остальные источники этих карточек уже были в файлах своих тем.
+
+- id: vgc-alien-questline
+  name: "VGC, GTA 6 Full Alien UFO Questline Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-full-alien-ufo-questline-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-alien-dreams
+  name: "KeenGamer, GTA 6 Alien Dreams Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-alien-dreams-walkthrough-ufo-abduction/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: vgc-karen
+  name: "VGC, GTA 6 Killer Karen Mission Guide"
+  url: https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: keengamer-karen
+  name: "KeenGamer, GTA 6 Killer Karen Mission Walkthrough"
+  url: https://www.keengamer.com/articles/guides/gta-6-killer-karen-mission-walkthrough-all-4-victim-locations/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: vgc-brainwash
+  name: "VGC, GTA 6 Brainwashing Questline Walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: beebom-brainwash
+  name: "Beebom, GTA 6 Project Rumba (Brainwashing) Mission Guide"
+  url: https://beebom.com/gta-6-project-rumba-brainwashing-side-mission/
+  tier: B
+  kind: guide
+  origin: beebom
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: powerpyx-brainwash
+  name: "PowerPyx, GTA 6 President Russo Brainwashing Easter Egg Walkthrough"
+  url: https://www.powerpyx.com/gta-6-president-russo-brainwashing-easter-egg-walkthrough
+  tier: B
+  kind: guide
+  origin: powerpyx
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: finalboss-yasmani
+  name: "FinalBoss, GTA 6 Yasmani Jobs"
+  url: https://finalboss.io/gta-6-yasmani-jobs
+  tier: D
+  kind: guide
+  origin: finalboss
+  licence: all rights reserved
+  accessed_at: 2026-12-23
+
+- id: allthings-yasmani-jewelry
+  name: "AllThings.How, GTA 6 Yasmani Jewelry Jobs"
+  url: https://allthings.how/gta-6-yasmani-jewelry-jobs/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-23

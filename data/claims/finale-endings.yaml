@@ -299,12 +299,6 @@ claims:
             note: "То же"
           - source: keengamer-best-ending
             note: "Professional или Hardened"
-      - statement:
-          ru: "Для лучшей концовки хватает любого профиля ниже Psycho."
-          en: "For the best ending any profile below Psycho is enough."
-        sources:
-          - source: comicbook-endings
-            note: "Профиль ниже Psycho"
 
   - id: ending-savings-reach-family
     statement:

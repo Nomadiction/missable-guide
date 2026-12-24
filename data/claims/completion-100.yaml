@@ -39,6 +39,7 @@ sections:
       - collect-flamingos
       - collect-wainK
       - collect-wainK-total
+      - collect-christmas-house
       - collect-meditations
       - collect-styles
       - collect-magazine-styles
@@ -468,6 +469,22 @@ claims:
         note: "Счётчик в игре: диковинок 35"
       - source: gfinity-waink
         note: "108 и те же разряды"
+
+  - id: collect-christmas-house
+    statement:
+      ru: "Christmas House у воды в Key Lento, к юго-западу от первого дома Джейсона, украшен круглый год и даёт три записи: отсканируйте в WAiNK дом и катер Nagasaki Rudolph Tao рядом с ним, а праздничного пуделя во дворе изучите."
+      en: "The Christmas House by the water in Key Lento, southwest of Jason's first home, is decorated all year and gives three entries: scan the house and the Nagasaki Rudolph Tao boat next to it with WAiNK, and study the festive poodle in the yard."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-23
+    sources:
+      - source: keengamer-christmas-house
+        note: "Дом, катер, пудель; украшен не только в декабре"
+      - source: gamesgg-christmas-house
+        note: "Те же три записи"
 
   - id: collect-meditations
     statement:

@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 1.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 ## Tips
 
@@ -53,4 +53,4 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 Sources disagree, so every variant is shown.
 
 - Variant 1: Stores are open around the clock. Rockstar said this is for the player's convenience. Sources: [Shazoo, Почему в GTA 6 можно подстричься в три часа ночи](https://shazoo.ru/2026/11/22/194384/pocemu-v-gta-6-mozno-podstricsia-v-tri-casa-noci), [Kotaku, Here's why you can get a haircut at 3 AM in GTA 6](https://kotaku.com/heres-why-you-can-get-a-haircut-at-3-am-in-gta-6-2000757815).
-- Variant 2: Some shops are closed at night. Sources: [Red Bull, GTA 6 beginner's guide: Essential tips and hidden mechanics](https://www.redbull.com/us-en/gta-6-beginners-guide).
+- Variant 2: Some shops are closed at night. Sources: [Red Bull, GTA 6 beginner's guide: Essential tips and hidden mechanics](https://www.redbull.com/us-en/gta-6-beginners-guide), [AllThings.How, GTA 6 malls](https://allthings.how/gta-6-malls/).

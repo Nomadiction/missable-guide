@@ -51,6 +51,7 @@ sections:
     claims:
       - yasmani-atm-one-day
       - yasmani-atm-payout
+      - atm-street-payout
   - id: labs
     title:
       ru: "Лаборатории"
@@ -443,17 +444,19 @@ claims:
 
   - id: atm-street-payout
     statement:
-      ru: "Обычный уличный банкомат даёт около $6 000 до $10 000 и сразу повторно не грабится."
-      en: "A regular street ATM gives about $6,000 to $10,000 and cannot be robbed again right away."
-    status: unverified
+      ru: "Обычный уличный банкомат, если вытащить его лебёдкой, даёт примерно от $6 000 до $10 000."
+      en: "A regular street ATM pulled out with a winch gives about $6,000 to $10,000."
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-23
     sources:
       - source: keengamer-atm
-        note: "Суммы, не сразу"
+        note: "От $6 000 до $10 000"
+      - source: thegamer-atm
+        note: "В среднем около $8 000"
 
   - id: kitty-labs-activity
     statement:

@@ -526,12 +526,6 @@ claims:
         sources:
           - source: gtabase-missions
             note: "В тексте той же страницы сказано шесть, то есть страница расходится сама с собой"
-      - statement:
-          ru: "Необязательных миссий, которые можно упустить, пять: две в главе 1, одна в главе 3 и две в главе 4."
-          en: "The game has five optional missions you can miss: two in Chapter 1, one in Chapter 3 and two in Chapter 4."
-        sources:
-          - source: gmtreks-missables
-            note: "Пять миссий, которые можно пропустить навсегда"
 
   - id: ch1-day-release-lucia-sunglasses
     statement:
