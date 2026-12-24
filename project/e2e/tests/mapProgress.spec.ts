@@ -302,7 +302,8 @@ test('no control over the map covers another, with a panel open as well', async 
               .map(({ selector }) => `${first.selector} and ${selector}`),
           );
         });
-      expect(await findCovered(), `${path}, panel ${String(panel)}`).toEqual([]);
+      // The controls of another map are measured before the browser paints them, which a check may come ahead of.
+      await expect.poll(findCovered, `${path}, panel ${String(panel)}`).toEqual([]);
     }
   }
 });
@@ -408,6 +409,9 @@ test.describe('without the tiles', () => {
     await page.route('**/tiles/**', (route) => route.abort());
     await page.goto('./#/map/vespucci-island');
     await expect(page.getByRole('heading', { level: 1, name: 'Vespucci Island' })).toBeVisible();
+    // The tools of the scheme come without the legend, so the map has given way to it for good.
+    await expect(page.getByRole('button', { name: /^Фильтры карты/ })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Значки точек' })).toBeHidden();
     await expect(page.locator('.tile-map')).toHaveCount(0);
     const nameRight = await page.getByRole('heading', { level: 1 }).evaluate((heading) => {
       const words = document.createRange();
