@@ -225,6 +225,8 @@ export interface Region {
   facts: string[];
   kind: string;
   parent?: string;
+  // Guides whose "where" line names the place. A bundle saved on the device before 2026-12-24 has none.
+  guides?: string[];
   disputed: boolean;
 }
 

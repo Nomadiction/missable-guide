@@ -1,10 +1,12 @@
 import { useDeferredValue, useMemo, useRef } from 'react';
 import { useParams } from 'react-router';
 
-import type { Region } from '../libs/bundle/bundleTypes';
+import type { Location, Region } from '../libs/bundle/bundleTypes';
 import { BundleView, type ReadyBundle } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
 import { HintText } from '../libs/kit/HintText';
+import { LinkRow } from '../libs/kit/LinkRow';
+import { RowList } from '../libs/kit/RowList';
 import { ScreenHero } from '../libs/kit/ScreenHero';
 import { toRockstarFrame } from '../libs/art/toRockstarFrame';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
@@ -27,16 +29,21 @@ import { MapResults } from '../modules/map/components/MapResults';
 import { MapStage } from '../modules/map/components/MapStage';
 import { STATE_PLACE } from '../modules/map/constants/mapPlaces';
 import { PLACE_ART } from '../modules/map/constants/placeArt';
+import { countPointsIn } from '../modules/map/helpers/countPointsIn';
 import { useMapFilters } from '../modules/map/hooks/useMapFilters';
 import { useMapPoints } from '../modules/map/hooks/useMapPoints';
 import { useMapRoute } from '../modules/map/hooks/useMapRoute';
+import { usePlacePath } from '../modules/map/hooks/usePlacePath';
 import { NotFoundScreen } from './NotFoundScreen';
+import { PlaceDetails } from './PlaceDetails';
 
 // One list for every render without a route, since a new one would start a route again.
+const NO_POINTS: Location[] = [];
 const NO_ROUTE: DrawnLocation[] = [];
 
 // Leonida by levels: the state, a county, a region, a district. Each level draws the points inside it that have
-// coordinates on the map, lists its places with the number of points in them, and the points known right there.
+// coordinates on the map, lists its places with the number of points in them, and the points known right there. A
+// place also tells what the guide knows about it.
 // Without the map's tiles the level shows its scheme of plates instead.
 export function MapScreen() {
   const settings = useChosenSettings();
@@ -63,7 +70,44 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
       </>
     );
   }
+  const isEmpty = place && countPointsIn(place.id, data.locations, regionsById) === 0;
+  // An empty map would only say that nothing is on it. Places inside still need their list, which the map level has.
+  if (isEmpty && !data.regions.some((region) => region.parent === place.id)) {
+    return <PlaceWithoutPoints bundle={bundle} place={place} parent={regionsById.get(place.parent ?? '')} />;
+  }
   return <MapLevel bundle={bundle} place={place} regionsById={regionsById} />;
+}
+
+interface PlaceWithoutPointsProps {
+  bundle: ReadyBundle;
+  place: Region;
+  parent: Region | undefined;
+}
+
+function PlaceWithoutPoints({ bundle, place, parent }: PlaceWithoutPointsProps) {
+  const strings = useStrings();
+  const buildPlacePath = usePlacePath();
+  return (
+    <>
+      <PlaceHero place={place} />
+      <HintText>{strings.placeWithoutPoints}</HintText>
+      {parent && (
+        <RowList label={strings.mapPlacesTitle}>
+          <LinkRow to={buildPlacePath(parent.id)} title={strings.placeOnMap(parent.title)} />
+        </RowList>
+      )}
+      <PlaceDetails bundle={bundle} place={place} points={NO_POINTS} />
+    </>
+  );
+}
+
+function PlaceHero({ place }: { place: Region }) {
+  const strings = useStrings();
+  return (
+    <ScreenHero picture={toRockstarFrame(PLACE_ART[place.id], strings.rockstarFrameCredit)} size="short">
+      <ScreenTitle text={place.title} />
+    </ScreenHero>
+  );
 }
 
 interface MapLevelProps {
@@ -100,11 +144,7 @@ function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
   };
   return (
     <>
-      {place && (
-        <ScreenHero picture={toRockstarFrame(PLACE_ART[placeId], strings.rockstarFrameCredit)} size="short">
-          <ScreenTitle text={place.title} />
-        </ScreenHero>
-      )}
+      {place && <PlaceHero place={place} />}
       <MapStage
         covers={place ? 'width' : 'screen'}
         isSearching={!place && !isQueryTooShort(shownQuery)}
@@ -156,6 +196,7 @@ function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
           query={place ? '' : shownQuery}
         />
       </MapStage>
+      {place && <PlaceDetails bundle={bundle} place={place} points={shown.points} />}
     </>
   );
 }

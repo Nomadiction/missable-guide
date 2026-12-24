@@ -79,6 +79,24 @@ test('a long topic narrows to one section and keeps it on reload', async ({ page
   await expect(page.getByRole('region', { name: 'Гонки' }).getByRole('article').first()).toBeVisible();
 });
 
+test('a place without points tells what is known about it and leads on to the search and the map around it', async ({
+  page,
+}) => {
+  const settings = buildStoredSettings('ru', 'done', 'all');
+  await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [SETTINGS_KEY, settings] as const);
+  await page.goto('./#/map/belville');
+  await expect(page.getByRole('region', { name: 'Что известно' }).getByRole('article').first()).toBeVisible();
+  await expect(page.getByRole('region', { name: 'По шагам' }).getByRole('article').first()).toBeVisible();
+  await expect(page.locator('.tile-map')).toHaveCount(0);
+  await page.getByRole('link', { name: 'Искать "Belville"' }).click();
+  await expect(page.getByRole('heading', { level: 1, name: 'Поиск' })).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Факты' }).getByText('Belville').first()).toBeVisible();
+  await page.goBack();
+  await page.getByRole('link', { name: 'Округ Leonard на карте' }).click();
+  await expect(page.getByRole('heading', { level: 1, name: 'Округ Leonard' })).toBeVisible();
+  await expect(page.locator('.tile-map-marker').first()).toBeVisible();
+});
+
 test('the trophies topic names no hidden trophy until its spoiler is opened', async ({ page }) => {
   const settings = buildStoredSettings('ru', 'done', 'all');
   await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [SETTINGS_KEY, settings] as const);

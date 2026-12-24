@@ -1,12 +1,13 @@
 import { act, cleanup, fireEvent, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
+import type { Location, Region } from '../libs/bundle/bundleTypes';
 import { LOCATIONS_KEY } from '../libs/progress/constants/progressKey';
 import { FLAG_ON, SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
 import { FakeResizeObserver } from '../test/FakeResizeObserver';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
-import { MAIN_FILE, MAP_STATE_FILE, MAP_STATE_FILE_EN } from '../test/fixtures/bundleFixture';
+import { buildGuide, MAIN_FILE, MAP_STATE_FILE, MAP_STATE_FILE_EN } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { pickById } from '../test/pickById';
 import { createMemoryStorage } from '../test/memoryStorage';
@@ -252,6 +253,93 @@ describe('map', () => {
     stubTiles.load = true;
     renderAppAt('/map/east', CHAPTER_TWO);
     expect(await screen.findByText(/GTA VI Map Tiles/)).toHaveTextContent('Точек на карте: 1 из 4');
+  });
+
+  describe('what the guide knows about a place', () => {
+    const quiet: Region = { ...pickById(MAIN_FILE.regions, 'harbor'), id: 'quiet', title: 'Quiet Bay' };
+
+    beforeEach(() => {
+      server.guides = [buildGuide({ id: 'open-door', title: 'Откройте дверь' }), buildGuide({ id: 'elsewhere' })];
+    });
+
+    it('stands in for an empty map: its facts, its guides, the map around it and a search by its name', async () => {
+      server.extraRegions = [{ ...quiet, facts: ['safe-buy'], guides: ['open-door'] }];
+      renderAppAt('/map/quiet?layer=vehicle', CHAPTER_TWO);
+      expect(await screen.findByRole('heading', { level: 1, name: 'Quiet Bay' })).toBeInTheDocument();
+      expect(screen.getByText('Точек на карте здесь пока нет.')).toBeInTheDocument();
+      expect(screen.queryByRole('button', { name: /^Фильтры карты/ })).not.toBeInTheDocument();
+      expect(screen.getByRole('link', { name: 'East County на карте' })).toHaveAttribute(
+        'href',
+        '/map/east?layer=vehicle',
+      );
+      const facts = within(screen.getByRole('region', { name: 'Что известно' }));
+      expect(facts.getAllByRole('article')).toHaveLength(1);
+      const guides = within(screen.getByRole('region', { name: 'По шагам' }));
+      expect(guides.getByRole('heading', { name: 'Откройте дверь' })).toBeInTheDocument();
+      expect(guides.queryAllByRole('article')).toHaveLength(1);
+      expect(screen.getByRole('link', { name: 'Искать "Quiet Bay"' })).toHaveAttribute('href', '/search?q=Quiet+Bay');
+    });
+
+    it('stands under the map of a place with points, and nowhere on the whole map', async () => {
+      server.extraRegions = [{ ...pickById(MAIN_FILE.regions, 'harbor'), facts: ['safe-buy'], guides: ['open-door'] }];
+      renderAppAt('/map/harbor', CHAPTER_TWO);
+      expect(await screen.findByRole('region', { name: 'Что известно' })).toBeInTheDocument();
+      expect(screen.getByRole('region', { name: 'По шагам' })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: /^Фильтры карты/ })).toBeInTheDocument();
+      cleanup();
+      renderAppAt('/map', CHAPTER_TWO);
+      await screen.findByRole('list', { name: 'Места' });
+      expect(screen.queryByRole('region', { name: 'Что известно' })).not.toBeInTheDocument();
+      expect(screen.queryByRole('region', { name: 'Ещё об этом месте' })).not.toBeInTheDocument();
+    });
+
+    // A shed whose card carries a fact and a guide of the place it stands in.
+    function putShedInWest(change: Partial<Location> = {}): void {
+      const base = pickById(MAIN_FILE.locations, 'dock-car');
+      server.extraLocations = [{ ...base, id: 'shed', title: 'Сарай', region: 'west', facts: ['safe-buy'], ...change }];
+      server.guides = [
+        buildGuide({ id: 'at-shed', title: 'Откройте сарай', where: { text: 'West.', facts: [], location: 'shed' } }),
+        buildGuide({ id: 'open-door', title: 'Откройте дверь' }),
+      ];
+      const west = pickById(MAIN_FILE.regions, 'west');
+      server.extraRegions = [{ ...west, facts: ['safe-buy', 'lost-car'], guides: ['at-shed', 'open-door'] }];
+    }
+
+    it('leaves to the card of a point what that card tells', async () => {
+      putShedInWest();
+      renderAppAt('/map/west', CHAPTER_TWO);
+      const facts = within(await screen.findByRole('region', { name: 'Что известно' }));
+      expect(facts.getAllByRole('article')).toHaveLength(1);
+      const guides = within(screen.getByRole('region', { name: 'По шагам' }));
+      expect(guides.queryByRole('heading', { name: 'Откройте сарай' })).not.toBeInTheDocument();
+      expect(guides.getByRole('heading', { name: 'Откройте дверь' })).toBeInTheDocument();
+    });
+
+    it.each<{ name: string; change: Partial<Location>; address: string }>([
+      { name: 'a filter hides', change: {}, address: '/map/west?layer=collectible' },
+      { name: 'a later chapter closes', change: { spoiler: 2, chapter_min: 3 }, address: '/map/west' },
+    ])('tells itself what the card of a point tells when $name the card', async ({ change, address }) => {
+      putShedInWest(change);
+      renderAppAt(address, CHAPTER_TWO);
+      const facts = within(await screen.findByRole('region', { name: 'Что известно' }));
+      expect(facts.getAllByRole('article')).toHaveLength(2);
+      const guides = within(screen.getByRole('region', { name: 'По шагам' }));
+      expect(guides.getByRole('heading', { name: 'Откройте сарай' })).toBeInTheDocument();
+    });
+
+    it('keeps the list of places inside when no point is on the map yet', async () => {
+      server.extraRegions = [quiet, { ...quiet, id: 'quiet-pier', title: 'Quiet Pier', parent: 'quiet' }];
+      renderAppAt('/map/quiet', CHAPTER_TWO);
+      expect(await screen.findByRole('link', { name: /^Quiet Pier/ })).toBeInTheDocument();
+    });
+
+    it('has no empty sections, also from a bundle saved before places had guides', async () => {
+      server.extraRegions = [quiet];
+      renderAppAt('/map/quiet', CHAPTER_TWO);
+      expect(await screen.findByText('Точек на карте здесь пока нет.')).toBeInTheDocument();
+      expect(screen.queryByRole('region', { name: 'По шагам' })).not.toBeInTheDocument();
+      expect(screen.queryByRole('region', { name: 'Что известно' })).not.toBeInTheDocument();
+    });
   });
 
   it('finds a place of any level and a point, and shows only them', async () => {

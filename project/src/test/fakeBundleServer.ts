@@ -1,6 +1,6 @@
 import { vi } from 'vitest';
 
-import type { BundleManifest, Guide, Location } from '../libs/bundle/bundleTypes';
+import type { BundleManifest, Guide, Location, Region } from '../libs/bundle/bundleTypes';
 import {
   MAIN_FILE,
   MAIN_FILE_EN,
@@ -43,6 +43,8 @@ export interface FakeBundleServer {
   hiddenTrophyFacts: Set<string>;
   // Points over those of the fixture, for a test that needs several on the map.
   extraLocations: Location[];
+  // Places over those of the fixture. One with an id of the fixture takes its place.
+  extraRegions: Region[];
 }
 
 // The one network double of the suite: answers bundle requests by file name.
@@ -59,6 +61,7 @@ export function installFakeBundleServer(): FakeBundleServer {
     guides: [],
     hiddenTrophyFacts: new Set(),
     extraLocations: [],
+    extraRegions: [],
   };
   vi.spyOn(globalThis, 'fetch').mockImplementation(async (input, init) => {
     const fileName = String(input).split('/').pop() ?? '';
@@ -81,10 +84,13 @@ export function installFakeBundleServer(): FakeBundleServer {
     }
     const isMainFile = contentName === MAIN_FILE_RU || contentName === MAIN_FILE_EN;
     const locations = [...MAIN_FILE.locations, ...server.extraLocations];
+    const regions = [
+      ...new Map([...MAIN_FILE.regions, ...server.extraRegions].map((place) => [place.id, place])).values(),
+    ];
     const facts = MAIN_FILE.facts.map((fact) =>
       server.hiddenTrophyFacts.has(fact.id) ? { ...fact, names_hidden_trophy: true } : fact,
     );
-    return Response.json(isMainFile ? { ...body, facts, guides: server.guides, locations } : body);
+    return Response.json(isMainFile ? { ...body, facts, guides: server.guides, locations, regions } : body);
   });
   return server;
 }
