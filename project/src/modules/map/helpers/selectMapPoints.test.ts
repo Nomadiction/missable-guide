@@ -12,6 +12,7 @@ const NO_FILTERS: MapPointFilters = {
   layer: ALL_LAYERS,
   collection: undefined,
   onlyTakeable: false,
+  linkedPointId: null,
   chapter: 2,
 };
 

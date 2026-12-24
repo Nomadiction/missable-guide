@@ -1,6 +1,13 @@
-import { expect, test } from '@playwright/test';
+import { expect, type Locator, test } from '@playwright/test';
 
 import { buildStoredSettings, SETTINGS_KEY } from './storedSettings';
+
+// How much of a bar is painted, from 0 to 1: the fill slides, so its right edge is what the player sees.
+async function measureFilledShare(bar: Locator): Promise<number> {
+  const track = await bar.boundingBox();
+  const fill = await bar.locator('.kit-progress-bar-fill').boundingBox();
+  return track && fill ? (fill.x + fill.width - track.x) / track.width : -1;
+}
 
 test('a guide opens from the chapter, keeps its ticked steps and shows its place on the map', async ({ page }) => {
   await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
@@ -18,6 +25,9 @@ test('a guide opens from the chapter, keeps its ticked steps and shows its place
   await steps.first().click();
   await expect(steps.first()).toHaveAttribute('aria-pressed', 'true');
   await expect(page.getByText(/^1 из \d+ шаг/)).toBeVisible();
+  const bar = page.getByRole('region', { name: 'Что делать' }).locator('.kit-progress-bar');
+  const stepCount = await steps.count();
+  await expect.poll(() => measureFilledShare(bar)).toBeCloseTo(1 / stepCount, 2);
   await page.screenshot({ path: 'e2e/screenshots/18-guide.png', fullPage: true });
   await page.reload();
   await expect(steps.first()).toHaveAttribute('aria-pressed', 'true');
@@ -29,6 +39,8 @@ test('a guide opens from the chapter, keeps its ticked steps and shows its place
 });
 
 test('every guide of the bundle fits a narrow phone', async ({ page, request }) => {
+  // It opens more than a hundred screens, and the list grows with the data.
+  test.slow();
   await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
     key: SETTINGS_KEY,
     value: buildStoredSettings('ru', 'done', 'all'),

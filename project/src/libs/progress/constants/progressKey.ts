@@ -5,7 +5,9 @@ export const PROGRESS_KEY = 'progress_v1';
 export const MISSIONS_KEY = 'missions_v1';
 // Missable facts ticked off on the chapter screen.
 export const FACTS_KEY = 'facts_v1';
-// Map points the player has been to.
+// Map points the player has been to. All of them ticked take more than one value holds, so they may go on in up to
+// LOCATIONS_MAX_PARTS values. scripts/id_stability.py measures them by the same number.
 export const LOCATIONS_KEY = 'locations_v1';
+export const LOCATIONS_MAX_PARTS = 4;
 // Steps ticked in the guides that are started and not finished yet.
 export const STEPS_KEY = 'steps_v1';

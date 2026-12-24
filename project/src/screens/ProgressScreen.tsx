@@ -5,7 +5,6 @@ import type { BundleManifest, MainFile } from '../libs/bundle/bundleTypes';
 import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
 import { HintText } from '../libs/kit/HintText';
-import { ProgressLine } from '../libs/kit/ProgressLine';
 import { RingLine } from '../libs/kit/RingLine';
 import { RowList } from '../libs/kit/RowList';
 import { LinkRow } from '../libs/kit/LinkRow';
@@ -19,7 +18,7 @@ import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
 import { buildPath } from '../libs/routing/buildPath';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
-import { CollectionCard } from '../modules/progress/components/CollectionCard';
+import { CollectionList } from '../modules/progress/components/CollectionList';
 import { calcHundredPercent } from '../modules/progress/helpers/calcHundredPercent';
 import { selectHundredRows, type HundredRow } from '../modules/progress/helpers/selectHundredRows';
 import { selectProgressCollections } from '../modules/progress/helpers/selectProgressCollections';
@@ -54,36 +53,26 @@ function ProgressContent({ data, manifest }: { data: MainFile; manifest: BundleM
   }
   const { categories, lockedCategories, closedSetIds } = selectProgressCollections(data, settings);
   const hundredRows = selectHundredRows(categories, progress.counts);
+  const neededIds = new Set(hundredRows.map(({ category }) => category.id));
+  const needed = categories.filter(({ category }) => neededIds.has(category.id));
+  const extra = categories.filter(({ category }) => !neededIds.has(category.id));
   return (
     <>
       {hundredRows.length > 0 && <HundredTotal rows={hundredRows} />}
-      <BookmarksLink data={data} />
+      <RowList label={strings.progressMoreTitle}>
+        <LinkRow to={buildPath('plan')} title={strings.planTitle} />
+        <BookmarksLink data={data} />
+      </RowList>
       {hundredRows.length > 0 && (
         <Section title={strings.hundredRowsTitle}>
-          <RowList label={strings.hundredRowsTitle}>
-            {hundredRows.map(({ category, unit, have, target }) => (
-              <TextRow key={category.id}>
-                <ProgressLine
-                  title={category.title}
-                  value={unit === 'sets' ? strings.fullSetsOf(have, target) : strings.collectedOf(have, target)}
-                  share={have / target}
-                />
-              </TextRow>
-            ))}
-          </RowList>
+          <CollectionList label={strings.hundredRowsTitle} categories={needed} closedSetIds={closedSetIds} />
         </Section>
       )}
-      {categories.map(({ category, sets, pointCount }) => (
-        <CollectionCard
-          key={category.id}
-          category={category}
-          sets={sets}
-          closedSetIds={closedSetIds}
-          counts={progress.counts}
-          pointCount={pointCount}
-          onCount={progress.saveCount}
-        />
-      ))}
+      {extra.length > 0 && (
+        <Section title={strings.extraCollectionsTitle}>
+          <CollectionList label={strings.extraCollectionsTitle} categories={extra} closedSetIds={closedSetIds} />
+        </Section>
+      )}
       {lockedCategories.map((category) => (
         <HintText key={category.id}>{strings.lockedCollection(category.chapter_min)}</HintText>
       ))}
@@ -115,12 +104,10 @@ function BookmarksLink({ data }: { data: MainFile }) {
   const { missions, facts } = selectBookmarkedRecords(bookmarks, data);
   const count = missions.length + facts.length;
   return (
-    <RowList label={strings.bookmarksTitle}>
-      <LinkRow
-        to={buildPath('bookmarks')}
-        title={strings.bookmarksTitle}
-        {...(status === 'ready' ? { meta: String(count) } : {})}
-      />
-    </RowList>
+    <LinkRow
+      to={buildPath('bookmarks')}
+      title={strings.bookmarksTitle}
+      {...(status === 'ready' ? { meta: String(count) } : {})}
+    />
   );
 }

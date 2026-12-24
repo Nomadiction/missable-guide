@@ -14,7 +14,10 @@ export interface HundredRow {
 }
 
 // The collections the game's 100% checklist asks for, each with how far the player's marks reach.
-export function selectHundredRows(categories: ProgressCategory[], counts: CollectedCounts): HundredRow[] {
+export function selectHundredRows(
+  categories: Pick<ProgressCategory, 'category' | 'sets'>[],
+  counts: CollectedCounts,
+): HundredRow[] {
   return categories.flatMap(({ category, sets }): HundredRow[] => {
     if (category.required_sets !== undefined) {
       const target = category.required_sets;

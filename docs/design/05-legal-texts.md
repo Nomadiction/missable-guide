@@ -47,11 +47,14 @@ ru:
 
 > Справочник не собирает и не хранит данные пользователей на своих серверах: своих серверов у него нет.
 >
-> Ваши настройки (язык, глава, режим спойлеров), отметки прогресса и закладки хранятся в облачном хранилище Telegram
-> (CloudStorage) и привязаны к вашему аккаунту и этому боту. Мы их не видим и никуда не передаём. Внутри Telegram их
-> копия хранится ещё и на вашем устройстве, чтобы справочник открывался без сети. Настройки и отметки удаляет кнопка
+> Ваши настройки (язык, глава, режим спойлеров, размер текста), отметки прогресса и закладки хранятся в облачном
+> хранилище Telegram (CloudStorage) и привязаны к вашему аккаунту и этому боту. Мы их не видим и никуда не передаём.
+> Внутри Telegram их копия хранится ещё и на вашем устройстве, чтобы справочник открывался без сети. Настройки и отметки удаляет кнопка
 > "Сбросить прогресс" в настройках, закладки убираются по одной на экране закладок. Если открыть справочник в браузере
 > вне Telegram, те же данные хранятся только в этом браузере.
+>
+> Код для переноса отметок собирается на вашем устройстве. В нём только отметки, без имени и аккаунта, и мы его не
+> получаем.
 >
 > Справочник размещён на GitHub Pages. Как любой хостинг, GitHub может записывать технические данные запросов
 > (например IP-адрес) по своей политике конфиденциальности. Рекламы, аналитики и сторонних счётчиков в справочнике
@@ -60,17 +63,20 @@ ru:
 > Если вы пишете нам через кнопку "Сообщить о неточности", сообщение приходит в Telegram аккаунту @stashowner
 > и используется только для правки справочника.
 >
-> Вопросы: @stashowner. Дата редакции: 18 декабря 2026 г.
+> Вопросы: @stashowner. Дата редакции: 24 декабря 2026 г.
 
 en:
 
 > This guide does not collect or store user data on its own servers: it has none.
 >
-> Your settings (language, chapter, spoiler mode), progress marks and bookmarks are kept in Telegram cloud storage
-> (CloudStorage), tied to your account and this bot. We cannot see them and do not share them. Inside Telegram a copy
+> Your settings (language, chapter, spoiler mode, text size), progress marks and bookmarks are kept in Telegram cloud
+> storage (CloudStorage), tied to your account and this bot. We cannot see them and do not share them. Inside Telegram a copy
 > is also kept on your device, so the guide opens without a network. The "Reset progress" button in settings deletes
 > the settings and marks; bookmarks are removed one by one on the bookmarks screen. If you open the guide in a browser
 > outside Telegram, the same data stays only in that browser.
+>
+> The code that moves your marks is made on your device. It holds only the marks, without your name or account, and we
+> never receive it.
 >
 > The guide is hosted on GitHub Pages. Like any host, GitHub may log technical request data (such as IP address)
 > under its own privacy policy. There are no ads, analytics or third-party trackers.
@@ -78,7 +84,7 @@ en:
 > If you write to us via "Report an inaccuracy", the message goes to the Telegram account @stashowner and is
 > used only to fix the guide.
 >
-> Questions: @stashowner. Last updated: 18 December 2026.
+> Questions: @stashowner. Last updated: 24 December 2026.
 
 ## Обратная связь
 

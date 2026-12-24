@@ -13,3 +13,7 @@ afterEach(() => {
 configure({ asyncUtilTimeout: 5000 });
 
 vi.stubGlobal('ResizeObserver', FakeResizeObserver);
+
+// jsdom lays nothing out, so it has no scrolling to call.
+window.scrollTo = () => {};
+Element.prototype.scrollIntoView = () => {};

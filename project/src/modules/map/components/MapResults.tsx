@@ -1,4 +1,4 @@
-import { memo, type RefObject, useMemo } from 'react';
+import { memo, type RefObject, useMemo, useState } from 'react';
 
 import type { BundleManifest, Location, MainFile, Region } from '../../../libs/bundle/bundleTypes';
 import { readSchemeFile } from '../../../libs/bundle/readSchemeFile';
@@ -6,15 +6,21 @@ import { readSchemeHeight } from '../../../libs/bundle/readSchemeHeight';
 import { useStrings } from '../../../libs/i18n/useStrings';
 import { LiveRegion } from '../../../libs/kit/LiveRegion';
 import { Section } from '../../../libs/kit/Section';
+import { useFocusOnRemoval } from '../../../libs/kit/useFocusOnRemoval';
+import { useProgress } from '../../../libs/progress/useProgress';
 import { useChosenSettings } from '../../../libs/settings/useChosenSettings';
 import { describeFound } from '../../../libs/textSearch/describeFound';
 import { isQueryTooShort } from '../../../libs/textSearch/isQueryTooShort';
 import { STATE_PLACE } from '../constants/mapPlaces';
 import { buildMapIndex, findOnMap } from '../helpers/findOnMap';
 import { findLocationPlace } from '../helpers/findLocationPlace';
+import { findNextStop } from '../helpers/findNextStop';
 import { isPointInPlace } from '../helpers/isPointInPlace';
+import { type DrawnLocation, selectDrawnLocations } from '../../../libs/spoilers/selectDrawnLocations';
+import { usePickedPoints } from '../hooks/usePickedPoints';
 import { LocationList } from './LocationList';
 import { MapPicture } from './MapPicture';
+import { MapScheme } from './MapScheme';
 import { PlaceList } from './PlaceList';
 
 export interface MapResultsProps {
@@ -26,13 +32,15 @@ export interface MapResultsProps {
   points: Location[];
   hiddenVehicles: Location[];
   isFiltered: boolean;
+  // The points to lead the player through one after another. Empty without a route.
+  route: DrawnLocation[];
   query: string;
   // The lists under the picture, for the screen to move focus to.
   listsRef: RefObject<HTMLDivElement | null>;
 }
 
-// The picture and the lists of a map level, narrowed to what the query finds. Memoized, so a key press that has not
-// reached them yet redraws no marker.
+// The picture and the lists of a map level, narrowed to what the query finds. When the tiles cannot be loaded the
+// scheme of plates stands in for the picture. Memoized, so a key press that has not reached them yet redraws no marker.
 export const MapResults = memo(function MapResults({
   data,
   manifest,
@@ -41,6 +49,7 @@ export const MapResults = memo(function MapResults({
   points,
   hiddenVehicles,
   isFiltered,
+  route,
   query,
   listsRef,
 }: MapResultsProps) {
@@ -57,6 +66,31 @@ export const MapResults = memo(function MapResults({
     () => foundPoints.filter((location) => isPointInPlace(placeId, location, regionsById)),
     [foundPoints, placeId, regionsById],
   );
+  // The map draws its markers again for a new list, so the list changes only with what it holds.
+  const drawn = useMemo(() => selectDrawnLocations(placePoints, settings), [placePoints, settings]);
+  const [tilesFailed, setTilesFailed] = useState(false);
+  const { doneLocations, statuses } = useProgress();
+  // With ticked points hidden, a stop leaves the map on its tick, and the route goes on by itself.
+  const pickedPoints = usePickedPoints(drawn, (goneId) => {
+    const drawnIds = new Set(drawn.map(({ id }) => id));
+    const hiddenIds = new Set(route.map(({ id }) => id).filter((id) => !drawnIds.has(id)));
+    return doneLocations.has(goneId) ? findNextStop(route, goneId, hiddenIds)?.next?.location.id : undefined;
+  });
+  const [ledRoute, setLedRoute] = useState<DrawnLocation[]>();
+  // Before the marks are read every point looks unticked, and the route would start from a ticked one.
+  if (route !== ledRoute && statuses.locations !== 'loading') {
+    setLedRoute(route);
+    // The route starts by itself, unless the player has already picked a point to start from.
+    const first = route.find(({ id }) => !doneLocations.has(id));
+    if (first && pickedPoints.pickedIds.length === 0) {
+      pickedPoints.pick([first.id]);
+    }
+  }
+  // The button that closed the card is gone with it.
+  useFocusOnRemoval(pickedPoints.picked.length, listsRef, { preventScroll: true });
+  const showOnMap = ({ id }: Location) =>
+    tilesFailed || !drawn.some((location) => location.id === id) ? undefined : () => pickedPoints.pickAndFocus(id);
+  const schemeFile = readSchemeFile(manifest, settings.language, placeId);
   const parentId = placeId === STATE_PLACE ? undefined : placeId;
   const listedPlaces = matches?.results.places ?? data.regions.filter((region) => region.parent === parentId);
   const listedPoints = matches?.results.points ?? points.filter((location) => findLocationPlace(location) === placeId);
@@ -80,16 +114,27 @@ export const MapResults = memo(function MapResults({
   };
   return (
     <>
-      {/* A new level is a new picture, so a pick or a tile failure of the last level does not carry over. */}
-      <MapPicture
-        key={placeId}
-        points={placePoints}
-        framePoints={data.locations.filter((location) => isPointInPlace(placeId, location, regionsById))}
-        settings={settings}
-        schemeFile={readSchemeFile(manifest, settings.language, placeId)}
-        schemeHeight={readSchemeHeight(manifest, placeId)}
-        attribution={manifest.attribution}
-      />
+      {tilesFailed ? (
+        schemeFile && (
+          <MapScheme
+            fileName={schemeFile}
+            caption={strings.mapAttribution(manifest.attribution)}
+            height={readSchemeHeight(manifest, placeId)}
+          />
+        )
+      ) : (
+        <MapPicture
+          drawn={drawn}
+          pointCount={placePoints.length}
+          framePoints={data.locations.filter((location) => isPointInPlace(placeId, location, regionsById))}
+          pickedPoints={pickedPoints}
+          route={route}
+          guides={data.guides}
+          settings={settings}
+          attribution={manifest.attribution}
+          onFail={() => setTilesFailed(true)}
+        />
+      )}
       <div className="map-lists" ref={listsRef} tabIndex={-1}>
         <LiveRegion>{matches && describeSearch()}</LiveRegion>
         {listedPlaces.length > 0 && (
@@ -105,7 +150,13 @@ export const MapResults = memo(function MapResults({
         )}
         {listedPoints.length > 0 && (
           <Section title={pointsTitle}>
-            <LocationList label={pointsTitle} locations={listedPoints} settings={settings} />
+            <LocationList
+              label={pointsTitle}
+              locations={listedPoints}
+              guides={data.guides}
+              settings={settings}
+              leadToMap={showOnMap}
+            />
           </Section>
         )}
       </div>

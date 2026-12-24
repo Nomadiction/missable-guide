@@ -5,15 +5,19 @@ import { BOOKMARKS_KEY } from '../libs/bookmarks/constants/bookmarksKey';
 import { FACTS_KEY, MISSIONS_KEY, STEPS_KEY } from '../libs/progress/constants/progressKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
 import type { AppSettings } from '../libs/settings/settingsTypes';
+import { successFeedback } from '../libs/telegram/successFeedback';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
 import { buildGuide } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
+import { readSharedPath } from '../test/readSharedPath';
 import { renderAppAt } from '../test/renderAppAt';
 import { stubTiles } from '../test/StubLeafletTileMap';
 
 vi.mock('../modules/chapters/constants/chapterArt', () => ({ CHAPTER_ART: { 'chapter-2': '/chapter-2.webp' } }));
 vi.mock('../libs/tileMap/LeafletTileMap', () => import('../test/StubLeafletTileMap'));
+// jsdom has no haptics, so the tests check that Telegram is asked for them.
+vi.mock('../libs/telegram/successFeedback', () => ({ successFeedback: vi.fn() }));
 
 const PATH = '/guide/grab-shotgun';
 
@@ -29,6 +33,7 @@ describe('guide', () => {
   let server: FakeBundleServer;
 
   beforeEach(() => {
+    vi.clearAllMocks();
     server = installFakeBundleServer();
     server.guides = [buildGuide()];
     stubTiles.load = false;
@@ -38,7 +43,8 @@ describe('guide', () => {
     const { user } = openGuide();
     expect(await screen.findByRole('heading', { level: 1, name: 'Заберите дробовик' })).toBeInTheDocument();
     expect((await findSteps()).map((step) => step.textContent)).toEqual([
-      '1Поднимитесь в номер.',
+      // The step to do now says how to tick it.
+      '1Поднимитесь в номер.Сделали? Нажмите, чтобы отметить.',
       '2Откройте шкаф.',
       '3Заберите дробовик.',
     ]);
@@ -54,16 +60,21 @@ describe('guide', () => {
   it('stores each ticked step under its lasting number, and the last one marks the fact done', async () => {
     const { storage, user } = openGuide();
     const [first, second, third] = await findSteps();
+    expect(first).toHaveAttribute('aria-current', 'step');
     await user.click(second as HTMLElement);
     // The second step on screen has number 3, the third bit.
     await waitFor(() => expect(storage.values.get(STEPS_KEY)).toBe('{"grab-shotgun":4}'));
     expect(screen.getByText('1 из 3 шагов')).toBeInTheDocument();
     await user.click(first as HTMLElement);
+    expect(first).not.toHaveAttribute('aria-current');
+    expect(third).toHaveAttribute('aria-current', 'step');
+    expect(screen.queryByRole('link', { name: 'Что делать дальше' })).not.toBeInTheDocument();
     await user.click(third as HTMLElement);
     await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('["ch2-gone"]'));
-    // A finished guide is told by its mark alone.
-    await waitFor(() => expect(storage.values.get(STEPS_KEY)).toBe('{}'));
+    // A finished guide is told by its mark, and the steps before the last tick wait in case it is taken back.
+    expect(storage.values.get(STEPS_KEY)).toBe('{"grab-shotgun":5}');
     expect(screen.getByRole('button', { name: 'Сделано, снять отметку' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Что делать дальше' })).toHaveAttribute('href', '/');
   });
 
   it('opens a finished guide again when a step is taken back, and keeps the other steps', async () => {
@@ -84,6 +95,22 @@ describe('guide', () => {
     await user.click(screen.getByRole('button', { name: 'Сделано, снять отметку' }));
     expect(readPressed(await findSteps())).toEqual(['true', 'false', 'false']);
     await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('[]'));
+  });
+
+  it('takes the mark back from the toast with the steps ticked before it', async () => {
+    const { storage, user } = openGuide({ [STEPS_KEY]: '{"grab-shotgun":1}' });
+    await user.click(await screen.findByRole('button', { name: 'Отметить сделанным' }));
+    await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('["ch2-gone"]'));
+    expect(successFeedback).toHaveBeenCalledTimes(1);
+    await user.click(screen.getByRole('button', { name: 'Отменить' }));
+    await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('[]'));
+    expect(readPressed(await findSteps())).toEqual(['true', 'false', 'false']);
+  });
+
+  it('shares a link that opens the same guide', async () => {
+    openGuide();
+    await findSteps();
+    expect(readSharedPath()).toBe(PATH);
   });
 
   it('marks the mission of a guide about a mission', async () => {

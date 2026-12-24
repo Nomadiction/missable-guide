@@ -2,6 +2,7 @@ import type { KeyValueStorage } from '../storage/keyValueStorage';
 import { type AppSettings } from './settingsTypes';
 import { SETTINGS_KEY } from './constants/settingsKey';
 import { STORY_DONE } from './constants/storyDone';
+import { TEXT_SIZES } from './constants/textSizes';
 
 const LANGUAGES = ['ru', 'en'];
 const SPOILER_MODES = ['my-chapter', 'all'];
@@ -37,5 +38,7 @@ function parseSettings(value: unknown): AppSettings | null {
   if (!LANGUAGES.includes(String(language)) || !SPOILER_MODES.includes(String(spoilerMode)) || !isChapter) {
     return null;
   }
-  return value as AppSettings;
+  const { textSize, ...answers } = value as AppSettings;
+  // A size this build does not know falls back to the normal one, since it is no reason to ask the questions again.
+  return textSize && TEXT_SIZES.includes(textSize) ? { ...answers, textSize } : answers;
 }

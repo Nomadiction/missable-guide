@@ -1,4 +1,4 @@
-import { screen, waitFor, within } from '@testing-library/react';
+import { cleanup, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
@@ -106,6 +106,28 @@ describe('topic', () => {
     await waitFor(() => expect(revealed.closest('[tabindex="-1"]')).toHaveFocus());
   });
 
+  it('numbers the closed facts on through the sections, so no two buttons share a name', async () => {
+    server.hiddenTrophyFacts = new Set(['cheats-toggle-off', 'cheats-entry-method']);
+    renderAppAt('/topic/pad-and-codes');
+    const buttons = await screen.findAllByRole('button', { name: /^Показать спойлер/ });
+    expect(buttons.map((button) => button.textContent)).toEqual(['Показать спойлер 1', 'Показать спойлер 2']);
+  });
+
+  it('keeps a fact that names a hidden trophy closed until it is tapped, in every spoiler mode', async () => {
+    server.hiddenTrophyFacts = new Set(['safe-buy', 'heist-cut', 'late-twist']);
+    const { user } = renderAppAt('/topic/money-ch2', { language: 'ru', chapter: 2, spoilerMode: 'my-chapter' });
+    // A later chapter's fact stays the stub that names its chapter.
+    expect(await screen.findAllByText(/^Называет скрытый трофей/)).toHaveLength(2);
+    expect(screen.getByText('Сюжетное, откроется с главы 3.')).toBeInTheDocument();
+    expect(readFactTexts()).toEqual(['Машина из миссии пропадает после главы.']);
+    await user.click(screen.getByRole('button', { name: 'Показать спойлер 2' }));
+    expect(screen.getByText('Доля в ограблении зависит от команды.')).toBeInTheDocument();
+    expect(screen.queryByText('Квартиру лучше купить до третьей главы.')).not.toBeInTheDocument();
+    cleanup();
+    renderAppAt('/topic/money-ch2', { language: 'ru', chapter: 'done', spoilerMode: 'all' });
+    expect(await screen.findAllByText(/^Называет скрытый трофей/)).toHaveLength(3);
+  });
+
   it('says once when every fact of a topic waits for a later chapter, with no filters to use', async () => {
     renderAppAt('/topic/late-money', { language: 'ru', chapter: 2, spoilerMode: 'my-chapter' });
     expect(await screen.findByText('Фактов в теме: 2. Первые откроются с главы 3.')).toBeInTheDocument();
@@ -127,7 +149,7 @@ describe('topic', () => {
   it('says so when the filters leave nothing', async () => {
     const { user } = renderAppAt('/topic/money-ch2?mine=1', { language: 'ru', chapter: 1, spoilerMode: 'my-chapter' });
     await user.click(await screen.findByLabelText('Только то, что можно упустить'));
-    expect(screen.getByRole('status')).toHaveTextContent('Под эти фильтры фактов нет.');
+    expect(screen.getByText('Под эти фильтры фактов нет.')).toHaveAttribute('role', 'status');
   });
 
   it('says the topic has no facts yet, not that the filters hide them, when no filter is on', async () => {

@@ -1,16 +1,26 @@
 import { useCallback, useMemo, type ReactNode } from 'react';
 
-import type { IdReplacement } from '../bundle/bundleTypes';
+import type { Guide, IdReplacement } from '../bundle/bundleTypes';
 import type { KeyValueStorage } from '../storage/keyValueStorage';
 import { useStoredRecord, type StoredRecord } from '../storage/useStoredRecord';
 import { applyCountReplacements } from './applyCountReplacements';
 import { applyMarkReplacements } from './applyMarkReplacements';
 import { COLLECTIBLE_KIND, GUIDE_KIND, LOCATION_KIND, MISSION_KIND } from './constants/replacementKinds';
-import { FACTS_KEY, LOCATIONS_KEY, MISSIONS_KEY, PROGRESS_KEY, STEPS_KEY } from './constants/progressKey';
+import {
+  FACTS_KEY,
+  LOCATIONS_KEY,
+  LOCATIONS_MAX_PARTS,
+  MISSIONS_KEY,
+  PROGRESS_KEY,
+  STEPS_KEY,
+} from './constants/progressKey';
 import { createCountStore } from './createCountStore';
 import { createDoneMarkStore } from './createDoneMarkStore';
 import { ProgressContext } from './ProgressContext';
 import type { CollectedCounts, ProgressStatuses, StepMasks } from './progressTypes';
+import { finishFullGuides } from './transfer/finishFullGuides';
+import { mergeMarks } from './transfer/mergeMarks';
+import type { SavedMarks } from './transfer/savedMarks';
 import { NO_MARKS, useDoneMarks } from './useDoneMarks';
 
 interface ProgressProviderProps {
@@ -25,7 +35,7 @@ const COUNT_STORE = createCountStore(PROGRESS_KEY);
 const STEP_STORE = createCountStore(STEPS_KEY);
 const MISSION_STORE = createDoneMarkStore(MISSIONS_KEY);
 const FACT_STORE = createDoneMarkStore(FACTS_KEY);
-const LOCATION_STORE = createDoneMarkStore(LOCATIONS_KEY);
+const LOCATION_STORE = createDoneMarkStore(LOCATIONS_KEY, LOCATIONS_MAX_PARTS);
 
 // What every record offers whatever it holds, so the notices and retries treat counts and marks alike.
 type AnyRecord = Pick<
@@ -88,6 +98,26 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
     const marks = [missions, facts, locations].map(({ record }) => record.store(NO_MARKS));
     await Promise.all([counts.store(NO_COUNTS), steps.store(NO_STEPS), ...marks]);
   }, [counts, missions, facts, locations, steps]);
+  const addMarks = useCallback(
+    async (added: SavedMarks, guides: readonly Guide[]) => {
+      const own: SavedMarks = {
+        counts: counts.latest.current,
+        missions: missions.record.latest.current,
+        facts: facts.record.latest.current,
+        locations: locations.record.latest.current,
+        steps: steps.latest.current,
+      };
+      const both = finishFullGuides(mergeMarks(own, added), guides);
+      await Promise.all([
+        storeRead(counts, both.counts),
+        storeRead(missions.record, both.missions),
+        storeRead(facts.record, both.facts),
+        storeRead(locations.record, both.locations),
+        storeRead(steps, both.steps),
+      ]);
+    },
+    [counts, missions, facts, locations, steps],
+  );
   const applyReplacements = useCallback(
     (replacements: IdReplacement[]) => {
       moveRecord(counts, (value) => applyCountReplacements(value, COLLECTIBLE_KIND, replacements));
@@ -119,6 +149,7 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       retrySave,
       retry,
       reset,
+      addMarks,
       applyReplacements,
     }),
     [
@@ -136,10 +167,18 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       retrySave,
       retry,
       reset,
+      addMarks,
       applyReplacements,
     ],
   );
   return <ProgressContext value={value}>{children}</ProgressContext>;
+}
+
+// A record that was not read may hold marks this value lacks, so nothing is written over it.
+async function storeRead<T>(record: StoredRecord<T>, value: T): Promise<void> {
+  if (record.status === 'ready') {
+    await record.store(value);
+  }
 }
 
 // A record that was not read holds nothing to move, so nothing is written over the stored one.

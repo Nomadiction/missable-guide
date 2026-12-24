@@ -15,10 +15,12 @@ import { ChoiceGroup } from '../libs/kit/ChoiceGroup';
 import { Disclosure } from '../libs/kit/Disclosure';
 import { ErrorState } from '../libs/kit/ErrorState';
 import { ExternalLink } from '../libs/telegram/ExternalLink';
+import { ExpandableCard } from '../libs/kit/ExpandableCard';
 import { FieldList } from '../libs/kit/FieldList';
 import { HintText } from '../libs/kit/HintText';
 import { ICON_PATHS, ICON_TILE_TONES, type IconName, type TileIconName } from '../libs/kit/constants/icons';
 import { Icon } from '../libs/kit/Icon';
+import { IconButton } from '../libs/kit/IconButton';
 import { IconToggle } from '../libs/kit/IconToggle';
 import { KeyCap } from '../libs/kit/KeyCap';
 import { KeyCombo } from '../libs/kit/KeyCombo';
@@ -44,9 +46,15 @@ import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { SearchField } from '../libs/kit/SearchField';
 import { Section } from '../libs/kit/Section';
 import { Skeleton } from '../libs/kit/Skeleton';
+import { StepBars } from '../libs/kit/StepBars';
+import { StepPanel } from '../libs/kit/StepPanel';
+import { SwitchField } from '../libs/kit/SwitchField';
+import { TextAreaField } from '../libs/kit/TextAreaField';
+import { TextButton } from '../libs/kit/TextButton';
 import { TextRow } from '../libs/kit/TextRow';
 import { TickRow } from '../libs/kit/TickRow';
 import { TileGrid } from '../libs/kit/TileGrid';
+import { Toast } from '../libs/kit/Toast';
 import { TokenSwatch } from '../libs/kit/TokenSwatch';
 import { VisuallyHidden } from '../libs/kit/VisuallyHidden';
 import { buildPath } from '../libs/routing/buildPath';
@@ -149,6 +157,7 @@ const SCALE_TOKENS = [
   '--motion-press',
   '--motion-quick',
   '--motion-fill',
+  '--motion-stagger',
   '--motion-spring',
   '--motion-slide',
   '--motion-screen',
@@ -211,6 +220,15 @@ export function KitScreen() {
         </ul>
         <IconToggle label={strings.bookmarkToggle} icon="bookmark" pressed={false} onClick={NOOP} />
         <IconToggle label={strings.bookmarkToggle} icon="bookmark" pressed onClick={NOOP} />
+        <HintText>
+          An icon button floats over a map or stands beside a search field. A dot on it says the panel behind it holds a
+          changed setting. A text button acts on this screen where a link would lead away.
+        </HintText>
+        <IconButton label={strings.filters} icon="filters" onClick={NOOP} />{' '}
+        <IconButton label={strings.filters} icon="filters" hasDot onClick={NOOP} />{' '}
+        <TextButton icon="place" onClick={NOOP}>
+          {strings.guideOpenMap}
+        </TextButton>
       </Section>
       <Section title="Rows">
         <HintText>
@@ -305,6 +323,31 @@ export function KitScreen() {
           <ScreenHeroText text="Mission" />
         </ScreenHero>
       </Section>
+      <Section title="Step of a sequence">
+        <HintText>
+          One question a screen: the frame takes the height the question leaves, the bars say how far it is, and the
+          button that leads on never moves.
+        </HintText>
+        <ScreenHero
+          picture={{ imageUrl: SAMPLE_PICTURE, credit: strings.rockstarFrameCredit }}
+          eyebrow={strings.stepOf(2, 3)}
+          size="fill"
+          overlay={<StepBars count={3} done={2} />}
+        >
+          <ScreenHeroText text="Question" />
+        </ScreenHero>
+        <StepPanel
+          onSubmit={NOOP}
+          actions={
+            <>
+              <Button variant="secondary">{strings.stepBack}</Button>
+              <Button wide>{strings.stepNext}</Button>
+            </>
+          }
+        >
+          <HintText>Why it is asked, in one line.</HintText>
+        </StepPanel>
+      </Section>
       <Section title="External link">
         <HintText>
           Every link to another site opens through Telegram in the app, in a new tab elsewhere, says so to a screen
@@ -365,10 +408,26 @@ export function KitScreen() {
               action={<IconToggle label={strings.bookmarkToggle} icon="bookmark" pressed={done} onClick={NOOP} />}
             />
           ))}
+          <LinkCard
+            title="The next thing to do"
+            titleId="kit-link-card-accent"
+            to={buildPath('kit')}
+            text="One card a screen in the accent colour: where to go on."
+            meta={strings.guideStepCount(3)}
+            share={0.4}
+            tone="accent"
+          />
         </CardList>
         <HintText>A step is ticked by a tap anywhere on its row. Without its tick loaded it is only read.</HintText>
         <TickRow number={1} text="A step done." done onChange={NOOP} />
-        <TickRow number={2} text="The next step." done={false} onChange={NOOP} />
+        <TickRow
+          number={2}
+          text="The step to do now."
+          done={false}
+          isCurrent
+          hint={strings.guideTapStep}
+          onChange={NOOP}
+        />
         <TickRow number={3} text="A step to read." done={false} />
       </Section>
       <Section title="Notices">
@@ -398,6 +457,8 @@ export function KitScreen() {
           nothing, settings saved. Visually hidden text tells apart buttons with one visible label.
         </HintText>
         <LiveRegion>{strings.searchFound(4)}</LiveRegion>
+        <HintText>A toast offers to take back what was just done, over the bottom of any screen.</HintText>
+        <Toast text={strings.markedDone} actionLabel={strings.undo} onAction={NOOP} onHold={NOOP} />
       </Section>
       <Section title="Form controls">
         <HintText>
@@ -416,7 +477,7 @@ export function KitScreen() {
           legend={strings.mapLayerLegend}
           choices={[
             { value: 'all', label: strings.allLayers },
-            { value: 'garage', label: strings.layerName('garage') },
+            { value: 'garage', label: strings.layerName('garage'), mark: { icon: 'garage', tone: 'teal' }, count: 12 },
           ]}
           value="all"
           onChange={NOOP}
@@ -433,6 +494,29 @@ export function KitScreen() {
           onChange={NOOP}
           look="segments"
         />
+        <HintText>
+          A grid for up to a dozen short answers. The first one, such as the state before any of them, takes a whole
+          row.
+        </HintText>
+        <ChoiceGroup
+          legend={strings.chapterQuestion}
+          choices={[
+            { value: 'none', label: strings.notStarted },
+            ...[1, 2, 3].map((number) => ({ value: String(number), label: strings.chapter(number) })),
+          ]}
+          value="none"
+          onChange={NOOP}
+          look="grid"
+        />
+        <HintText>A switch for a setting that works at once, with a line on what it does.</HintText>
+        <SwitchField
+          label={strings.hideDonePoints}
+          hint="Points you have ticked leave the map."
+          checked
+          onChange={NOOP}
+        />
+        <HintText>A text area for a code to paste in or to copy out, never for prose.</HintText>
+        <TextAreaField label="Example code" value="GP1.example" />
         <ToggleRow label={strings.filters}>
           <CheckboxField label={strings.onlyMissable} checked={false} onChange={NOOP} />
         </ToggleRow>
@@ -525,7 +609,23 @@ export function KitScreen() {
           <TextRow>
             <ProgressLine title="Example finished collection" value={strings.fullSetsOf(5, 5)} share={1} />
           </TextRow>
+          <LinkRow to={buildPath('kit')} title="Leads to what is measured" meta={strings.percent(42)} share={0.42} />
         </RowList>
+        <HintText>A card that opens in place, for a long list where only one thing at a time is of interest.</HintText>
+        <CardList label="Example expandable cards">
+          <ExpandableCard
+            title="Closed"
+            value={strings.collectedOf(3, 24)}
+            share={0.125}
+            isOpen={false}
+            onToggle={NOOP}
+          >
+            {null}
+          </ExpandableCard>
+          <ExpandableCard title="Open" value={strings.collectedOf(24, 24)} share={1} isOpen onToggle={NOOP}>
+            <p>What the card holds.</p>
+          </ExpandableCard>
+        </CardList>
       </Section>
       <Section title="Lists of text">
         <HintText>

@@ -15,6 +15,7 @@ export const ROUTES = {
   map: '/map',
   mapPlace: '/map/:placeId',
   progress: '/progress',
+  plan: '/plan',
   bookmarks: '/bookmarks',
   sources: '/settings/sources',
   patches: '/settings/patches',
@@ -37,10 +38,13 @@ export const SEARCH_PARAMS = {
   scheme: 'scheme',
   layer: 'layer',
   collection: 'collection',
+  route: 'route',
   onlyTakeable: 'takeable',
   onlyLeft: 'left',
   section: 'section',
   point: 'point',
+  allMissions: 'missions',
+  openCollection: 'open',
 } as const;
 
 // Value of a filter parameter that is on. An off filter leaves the address.

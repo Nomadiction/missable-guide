@@ -6,11 +6,13 @@ import type { Guide } from '../libs/bundle/bundleTypes';
 import type { ReadyBundle } from '../libs/bundle/BundleView';
 import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
+import { ActionRow } from '../libs/kit/ActionRow';
 import { Disclosure } from '../libs/kit/Disclosure';
 import { GUIDE_MARK_RECORDS } from '../libs/progress/constants/guideMarkRecords';
 import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
+import { ShareLink } from '../libs/share/ShareLink';
 import { GatedRecord } from '../modules/facts/components/GatedRecord';
 import { RecordFacts } from '../modules/facts/components/RecordFacts';
 import { GuideBadges } from '../modules/guides/components/GuideBadges';
@@ -68,7 +70,10 @@ function GuideContents({ bundle, guide }: { bundle: ReadyBundle; guide: Guide })
         dueMission={findDueMission(guide, data.missions, settings)}
         mapLink={location && buildPointLink(location, settings)}
       />
-      <BookmarkToggle kind={record} id={guide.mark.id} />
+      <ActionRow>
+        <BookmarkToggle kind={record} id={guide.mark.id} />
+        <ShareLink kind="guide" id={guide.id} text={guide.title} />
+      </ActionRow>
       <Disclosure label={strings.guideSources(guide.facts.length)}>
         <RecordFacts
           factIds={guide.facts}

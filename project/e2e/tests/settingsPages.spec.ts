@@ -1,8 +1,10 @@
 import { expect, test } from '@playwright/test';
 
+import { startGuide } from './startGuide';
+
 test('settings lead to the sources, patches and about pages', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.goto('./#/settings');
   const pages = page.getByRole('list', { name: 'О справочнике' });
   await pages.getByRole('link', { name: 'Источники' }).click();
@@ -20,7 +22,7 @@ test('settings lead to the sources, patches and about pages', async ({ page }) =
 
 test('reset deletes the answers and the guide asks again after a reload', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.goto('./#/settings');
   await page.getByRole('button', { name: 'Сбросить прогресс' }).click();
   await page.getByRole('button', { name: 'Да, сбросить' }).click();

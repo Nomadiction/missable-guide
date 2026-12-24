@@ -11,10 +11,14 @@ export interface MapFilters {
   layers: string[];
   // A layer name, or ALL_LAYERS.
   layer: string;
+  // The point a link opened the map on, shown whatever the vehicle filter says.
+  linkedPointId: string | null;
   collection: Collectible | undefined;
   // On by default: a vehicle of another chapter on the map only sends the player to an empty spot.
   onlyTakeable: boolean;
   onlyLeft: boolean;
+  // A route through the points of the collection. Without a collection there is nothing to go through.
+  isRouteOn: boolean;
   // Whether the player narrowed the map. The vehicle filter is on by itself, and a search answers for it separately.
   isFiltered: boolean;
 }
@@ -28,6 +32,8 @@ export function useMapFilters(data: MainFile, settings: AppSettings): MapFilters
   const collection = findShownCollection(data.collectibles, searchParams.get(SEARCH_PARAMS.collection), settings);
   const onlyTakeable = searchParams.get(SEARCH_PARAMS.onlyTakeable) !== FLAG_OFF;
   const onlyLeft = searchParams.get(SEARCH_PARAMS.onlyLeft) === FLAG_ON;
+  const isRouteOn = collection !== undefined && searchParams.get(SEARCH_PARAMS.route) === FLAG_ON;
+  const linkedPointId = searchParams.get(SEARCH_PARAMS.point);
   const isFiltered = layer !== ALL_LAYERS || collection !== undefined || onlyLeft;
-  return { layers, layer, collection, onlyTakeable, onlyLeft, isFiltered };
+  return { layers, layer, linkedPointId, collection, onlyTakeable, onlyLeft, isRouteOn, isFiltered };
 }

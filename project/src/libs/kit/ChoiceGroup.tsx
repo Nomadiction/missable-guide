@@ -1,5 +1,7 @@
 import { useId, useLayoutEffect, useRef } from 'react';
 
+import type { IconName, IconTileTone } from './constants/icons';
+import { Icon } from './Icon';
 import { scrollToCheckedChoice } from './scrollToCheckedChoice';
 import { useSidewaysWheel } from './useSidewaysWheel';
 
@@ -8,21 +10,28 @@ export interface Choice<T extends string> {
   label: string;
   // Language of a label written in another language than the screen, so a screen reader says it right.
   lang?: string;
+  // For chips: the marker this choice stands for, and how many things it leaves in sight.
+  mark?: { icon: IconName; tone: IconTileTone } | undefined;
+  count?: number;
 }
 
 export interface ChoiceGroupProps<T extends string> {
   legend: string;
-  choices: Choice<T>[];
+  // For a screen whose title already says the legend.
+  isLegendHidden?: boolean;
+  choices: readonly Choice<T>[];
   value: T;
   onChange: (value: T) => void;
   hint?: string;
   // Chips fit a long list, such as the map's layers, into one line a finger or a wheel scrolls. For a mouse they wrap
-  // where they cover nothing. Segments are for two or three short answers.
-  look?: 'list' | 'chips' | 'segments';
+  // where they cover nothing. Segments are for two or three short answers, a grid for up to a dozen short ones, the
+  // first of them across the whole row.
+  look?: 'list' | 'chips' | 'segments' | 'grid';
 }
 
 export function ChoiceGroup<T extends string>({
   legend,
+  isLegendHidden = false,
   choices,
   value,
   onChange,
@@ -41,7 +50,7 @@ export function ChoiceGroup<T extends string>({
   }, [value]);
   return (
     <fieldset className="kit-fieldset" data-look={look} aria-describedby={hint ? hintId : undefined}>
-      <legend>{legend}</legend>
+      <legend className={isLegendHidden ? 'kit-visually-hidden' : undefined}>{legend}</legend>
       {hint && (
         <p className="kit-text-hint" id={hintId}>
           {hint}
@@ -50,6 +59,8 @@ export function ChoiceGroup<T extends string>({
       <div className="kit-choice-list" ref={listRef}>
         {choices.map((choice) => {
           const inputId = `${name}-${choice.value}`;
+          const labelId = `${inputId}-label`;
+          const countId = `${inputId}-count`;
           return (
             <div className="kit-choice" key={choice.value}>
               <input
@@ -58,10 +69,23 @@ export function ChoiceGroup<T extends string>({
                 name={name}
                 value={choice.value}
                 checked={choice.value === value}
+                // The count describes the choice, so its name stays the word a player says to a voice control.
+                aria-labelledby={labelId}
+                aria-describedby={choice.count === undefined ? undefined : countId}
                 onChange={() => onChange(choice.value)}
               />
               <label htmlFor={inputId} lang={choice.lang}>
-                {choice.label}
+                {choice.mark && (
+                  <span className="kit-legend-dot" data-tone={choice.mark.tone} aria-hidden="true">
+                    <Icon name={choice.mark.icon} />
+                  </span>
+                )}
+                <span id={labelId}>{choice.label}</span>
+                {choice.count !== undefined && (
+                  <span className="kit-choice-count" id={countId}>
+                    {choice.count}
+                  </span>
+                )}
               </label>
             </div>
           );

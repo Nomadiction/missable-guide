@@ -1,4 +1,4 @@
-import { screen, waitFor, within } from '@testing-library/react';
+import { act, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { FACTS_KEY, MISSIONS_KEY } from '../libs/progress/constants/progressKey';
@@ -32,8 +32,12 @@ describe('chapter home', () => {
   });
 
   it('says on its row that a mission is done, in place of the warning, and counts the done ones', async () => {
-    renderAppAt('/', CHAPTER_TWO, buildStorage(['side-job']));
-    const missions = await screen.findByRole('list', { name: 'Миссии' });
+    const { router, user } = renderAppAt('/', CHAPTER_TWO, buildStorage(['side-job']));
+    const missions = await screen.findByRole('region', { name: 'Миссии' });
+    // The digest names the next ones only, so a done one shows with the whole list.
+    expect(within(missions).queryByText('Подработка у Кирка')).not.toBeInTheDocument();
+    await user.click(within(missions).getByRole('button', { name: 'Показать все миссии: 6' }));
+    expect(router.state.location.search).toBe('?missions=1');
     expect(within(missions).getByRole('link', { name: 'Подработка у Кирка Пройдена' })).toBeInTheDocument();
     expect(screen.getByText('Пройдено 1 из 6')).toBeInTheDocument();
   });
@@ -55,7 +59,16 @@ describe('chapter home', () => {
   });
 
   it('puts a guide in place of what it covers, counts it once and ticks it from its card', async () => {
-    server.guides = [buildGuide({ covers: { facts: ['ch2-gone'], missions: ['side-job'] } })];
+    server.guides = [
+      // The first one stands above the list as what to do next, so the second is the one under test.
+      buildGuide({
+        id: 'answer-call',
+        title: 'Ответьте на звонок',
+        mark: { kind: 'mission', id: 'call-back' },
+        covers: { facts: [], missions: ['call-back'] },
+      }),
+      buildGuide({ covers: { facts: ['ch2-gone'], missions: ['side-job'] } }),
+    ];
     const storage = buildStorage([]);
     const { user } = renderAppAt('/', CHAPTER_TWO, storage);
     const gone = await screen.findByRole('region', { name: 'Успеть до конца главы' });
@@ -68,6 +81,55 @@ describe('chapter home', () => {
     await user.click(card.getByRole('button', { name: 'Готово' }));
     expect(screen.getByText('Осталось 1 из 2')).toBeInTheDocument();
     await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('["ch2-gone"]'));
+  });
+
+  it('puts the next step first and follows the ticks of the player', async () => {
+    server.guides = [buildGuide()];
+    const { router, user } = renderAppAt('/', CHAPTER_TWO, buildStorage([]));
+    const next = await screen.findByRole('region', { name: 'Что дальше' });
+    expect(next).toHaveTextContent('Шаг 1. Поднимитесь в номер.');
+    await user.click(within(next).getByRole('link', { name: 'Заберите дробовик' }));
+    await user.click(await screen.findByRole('button', { name: /Поднимитесь в номер/ }));
+    await act(() => router.navigate('/'));
+    const going = await screen.findByRole('region', { name: 'Продолжить' });
+    expect(going).toHaveTextContent('Шаг 2. Откройте шкаф.');
+    expect(going).toHaveTextContent('1 из 3 шагов');
+  });
+
+  it('shows no next step in a chapter the player has left', async () => {
+    renderAppAt('/chapter/1', CHAPTER_TWO, buildStorage([]));
+    expect(await screen.findByRole('heading', { level: 1, name: 'Глава 1: название' })).toBeInTheDocument();
+    expect(await screen.findByRole('region', { name: 'Миссии' })).toBeInTheDocument();
+    expect(screen.queryByRole('region', { name: 'Глава пройдена' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('region', { name: 'Что дальше' })).not.toBeInTheDocument();
+  });
+
+  it('moves the player on to the next chapter once the last mission is done, and says when it could not', async () => {
+    const stored = buildStorage(['finale-2']);
+    let writeFails = true;
+    const storage = {
+      ...stored,
+      setItem: (key: string, value: string) =>
+        key === SETTINGS_KEY && writeFails ? Promise.reject(new Error('offline')) : stored.setItem(key, value),
+    };
+    const { user } = renderAppAt('/', CHAPTER_TWO, storage);
+    const moveOn = await screen.findByRole('button', { name: 'Перейти к главе 3' });
+    await user.click(moveOn);
+    expect(await screen.findByText('Не удалось сохранить настройки.')).toBeInTheDocument();
+    writeFails = false;
+    await user.click(moveOn);
+    expect(await screen.findByRole('heading', { level: 1, name: 'Глава 3: название' })).toBeInTheDocument();
+    expect(JSON.parse(stored.values.get(SETTINGS_KEY) ?? '{}')).toMatchObject({ chapter: 3 });
+  });
+
+  it('moves the player on to life after the story at the end of the last chapter', async () => {
+    const settings = { ...CHAPTER_TWO, chapter: 4, spoilerMode: 'all' } as const;
+    const storage = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(settings) });
+    const { user } = renderAppAt('/', settings, storage);
+    await user.click(await screen.findByRole('button', { name: /Показать спойлер/ }));
+    await user.click(await screen.findByRole('button', { name: 'Отметить сюжет пройденным' }));
+    expect(await screen.findByRole('heading', { level: 1, name: 'После сюжета' })).toBeInTheDocument();
+    expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '{}')).toMatchObject({ chapter: 'done' });
   });
 
   it('opens from a bundle kept offline since before there were guides', async () => {
@@ -137,10 +199,11 @@ describe('chapter home', () => {
   });
 
   it('opens on the player chapter with what is gone first, then tips, topics and missions', async () => {
-    renderAppAt('/');
+    renderAppAt('/?missions=1');
     expect(await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' })).toBeInTheDocument();
+    // The first of them is the next thing to do, so the list goes on from the second.
+    expect(screen.getByRole('region', { name: 'Что дальше' })).toHaveTextContent('Подработка у Кирка');
     expect(readRows('Успеть до конца главы')).toEqual([
-      'Подработка у Кирка Можно упуститьГотово: Подработка у Кирка',
       'Звонок Можно упуститьГотово: Звонок',
       'Конец второй главы Точка невозврата',
     ]);
@@ -218,6 +281,7 @@ describe('chapter home', () => {
     renderAppAt('/', { language: 'ru', chapter: 'done', spoilerMode: 'my-chapter' });
     expect(await screen.findByRole('heading', { level: 1, name: 'После сюжета' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Деньги после сюжета 0 фактов' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'План на 100% и платину' })).toHaveAttribute('href', '/plan');
     // The ending chapter is listed by its number only, its title would spoil the end.
     expect(readRows('Главы')).toEqual(['Глава 1: название', 'Глава 2: название', 'Глава 3: название', 'Глава 4']);
   });

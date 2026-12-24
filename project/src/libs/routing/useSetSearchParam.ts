@@ -20,6 +20,7 @@ export function useSetSearchParam(): (name: string, value: string | null, option
         }
         return next;
       },
-      { ...options, replace: true },
+      // The screen stays the same, so it stays where the player scrolled it.
+      { ...options, replace: true, preventScrollReset: true },
     );
 }

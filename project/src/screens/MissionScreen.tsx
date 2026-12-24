@@ -7,6 +7,7 @@ import type { Mission } from '../libs/bundle/bundleTypes';
 import type { ReadyBundle } from '../libs/bundle/BundleView';
 import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
+import { ActionRow } from '../libs/kit/ActionRow';
 import { FieldList } from '../libs/kit/FieldList';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { RecordActions } from '../libs/kit/RecordActions';
@@ -15,6 +16,7 @@ import { toRockstarFrame } from '../libs/art/toRockstarFrame';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { buildPath } from '../libs/routing/buildPath';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
+import { ShareLink } from '../libs/share/ShareLink';
 import { keepShown } from '../libs/spoilers/keepShown';
 import { CHAPTER_ART } from '../modules/chapters/constants/chapterArt';
 import { GatedRecord } from '../modules/facts/components/GatedRecord';
@@ -73,7 +75,10 @@ function MissionDetails({ bundle, mission, missionsById }: MissionDetailsProps) 
     <>
       <RecordActions>
         <MissionDoneField missionId={mission.id} />
-        <BookmarkToggle kind="missions" id={mission.id} />
+        <ActionRow>
+          <BookmarkToggle kind="missions" id={mission.id} />
+          <ShareLink kind="mission" id={mission.id} text={nameMission(mission, settings, strings)} />
+        </ActionRow>
       </RecordActions>
       {guide && (
         <RowList label={strings.guidesTitle}>

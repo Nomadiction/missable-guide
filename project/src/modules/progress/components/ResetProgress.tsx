@@ -8,6 +8,7 @@ import { combineStatus } from '../../../libs/progress/combineStatus';
 import { PROGRESS_RECORDS } from '../../../libs/progress/constants/progressRecords';
 import { useProgress } from '../../../libs/progress/useProgress';
 import { useSettings } from '../../../libs/settings/useSettings';
+import { useUndo } from '../../../libs/undo/useUndo';
 
 type ResetStep = 'idle' | 'confirm' | 'running' | 'failed';
 
@@ -17,6 +18,7 @@ export function ResetProgress() {
   const strings = useStrings();
   const progress = useProgress();
   const { clear } = useSettings();
+  const { dismissUndo } = useUndo();
   const [step, setStep] = useState<ResetStep>('idle');
   const resetButton = useRef<HTMLButtonElement>(null);
   const yesButton = useRef<HTMLButtonElement>(null);
@@ -34,6 +36,8 @@ export function ResetProgress() {
   }, [step]);
   const deleteEverything = () => {
     setStep('running');
+    // An undo offered a moment ago would write a deleted count again.
+    dismissUndo();
     progress
       .reset()
       .then(clear)

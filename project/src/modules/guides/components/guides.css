@@ -35,8 +35,38 @@
   font-variant-numeric: tabular-nums;
 }
 
+.guide-progress {
+  margin-block: var(--space-section);
+}
+
+.guide-progress > .kit-progress-bar {
+  margin-bottom: var(--space-item);
+}
+
 .guide-steps {
+  display: grid;
+  gap: var(--space-snug);
   margin: 0 0 var(--space-item);
   padding: 0;
   list-style: none;
+}
+
+.guide-steps .kit-tick-row {
+  padding: var(--space-item);
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  transition:
+    transform var(--motion-press) var(--motion-ease),
+    opacity var(--motion-screen) var(--motion-ease);
+}
+
+.guide-steps button.kit-tick-row:active {
+  transform: scale(var(--motion-press-scale));
+}
+
+/* The step to do now: the eye finds it after a look at the game. */
+.guide-steps .kit-tick-row[aria-current='step'] {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
 }

@@ -4,9 +4,7 @@ import { useParams } from 'react-router';
 import type { Region } from '../libs/bundle/bundleTypes';
 import { BundleView, type ReadyBundle } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
-import { Button } from '../libs/kit/Button';
 import { HintText } from '../libs/kit/HintText';
-import { Notice } from '../libs/kit/Notice';
 import { ScreenHero } from '../libs/kit/ScreenHero';
 import { toRockstarFrame } from '../libs/art/toRockstarFrame';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
@@ -15,12 +13,15 @@ import { useFocusOnRemoval } from '../libs/kit/useFocusOnRemoval';
 import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
-import { SEARCH_PARAMS } from '../libs/routing/constants/routes';
+import { FLAG_ON, SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { useAddressQuery } from '../libs/routing/useAddressQuery';
 import { isQueryTooShort } from '../libs/textSearch/isQueryTooShort';
 import { useSetSearchParam } from '../libs/routing/useSetSearchParam';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
+import type { DrawnLocation } from '../libs/spoilers/selectDrawnLocations';
+import { ClosedPointNotice } from '../modules/map/components/ClosedPointNotice';
+import { CollectionBar } from '../modules/map/components/CollectionBar';
 import { MapFilterFields } from '../modules/map/components/MapFilterFields';
 import { MapResults } from '../modules/map/components/MapResults';
 import { MapStage } from '../modules/map/components/MapStage';
@@ -28,7 +29,11 @@ import { STATE_PLACE } from '../modules/map/constants/mapPlaces';
 import { PLACE_ART } from '../modules/map/constants/placeArt';
 import { useMapFilters } from '../modules/map/hooks/useMapFilters';
 import { useMapPoints } from '../modules/map/hooks/useMapPoints';
+import { useMapRoute } from '../modules/map/hooks/useMapRoute';
 import { NotFoundScreen } from './NotFoundScreen';
+
+// One list for every render without a route, since a new one would start a route again.
+const NO_ROUTE: DrawnLocation[] = [];
 
 // Leonida by levels: the state, a county, a region, a district. Each level draws the points inside it that have
 // coordinates on the map, lists its places with the number of points in them, and the points known right there.
@@ -81,8 +86,9 @@ function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
   const placeId = place?.id ?? STATE_PLACE;
   const filters = useMapFilters(data, settings);
   const { collection, onlyLeft } = filters;
-  const { points, hiddenVehicles, ...canHide } = useMapPoints(data, placeId, filters, settings, doneLocations);
-  const focusLists = () => listsRef.current?.focus({ preventScroll: true });
+  const stops = useMapRoute({ data, placeId, regionsById, collection, settings });
+  const linkedPoint = data.locations.find(({ id }) => id === filters.linkedPointId);
+  const shown = useMapPoints(data, placeId, filters, settings, doneLocations);
   // With ticked points hidden, the card goes with the tick pressed on it. Points still to visit are counted, not those
   // on screen, since a filter shortens the list without taking the pressed button away.
   const leftCount = onlyLeft && statuses.locations === 'ready' ? data.locations.length - doneLocations.size : null;
@@ -90,7 +96,7 @@ function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
   const showAllPoints = () => {
     setSearchParam(SEARCH_PARAMS.collection, null);
     // The pressed button goes with its notice, so focus moves to the places it widened instead of the page.
-    listsRef.current?.focus();
+    listsRef.current?.focus({ preventScroll: true });
   };
   return (
     <>
@@ -114,28 +120,39 @@ function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
                 onChange={changeQuery}
               />
             )}
-            <MapFilterFields filters={filters} canHide={canHide} onBoxGone={focusLists} />
+            <MapFilterFields filters={filters} shown={shown} />
             <ProgressReadNotice records={['locations']} />
+            {linkedPoint && (
+              <ClosedPointNotice
+                location={linkedPoint}
+                settings={settings}
+                onDismiss={() => setSearchParam(SEARCH_PARAMS.point, null)}
+              />
+            )}
             {collection && (
-              <Notice>
-                <p>{strings.mapCollectionFilter(collection.title)}</p>
-                <Button variant="secondary" onClick={showAllPoints}>
-                  {strings.mapShowAllPoints}
-                </Button>
-              </Notice>
+              <CollectionBar
+                collection={collection}
+                hasRoute={stops.length > 1}
+                isRouteOn={filters.isRouteOn}
+                onRouteChange={(isOn) => setSearchParam(SEARCH_PARAMS.route, isOn ? FLAG_ON : null)}
+                onClose={showAllPoints}
+              />
             )}
           </>
         }
       >
+        {/* A new level is a new map, so a pick or a tile failure of the last level does not carry over. */}
         <MapResults
+          key={placeId}
           listsRef={listsRef}
           data={data}
           manifest={manifest}
           placeId={placeId}
           regionsById={regionsById}
-          points={points}
-          hiddenVehicles={hiddenVehicles}
+          points={shown.points}
+          hiddenVehicles={shown.hiddenVehicles}
           isFiltered={filters.isFiltered}
+          route={filters.isRouteOn ? stops : NO_ROUTE}
           query={place ? '' : shownQuery}
         />
       </MapStage>

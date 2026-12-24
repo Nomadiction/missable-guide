@@ -8,7 +8,8 @@ import { buildTextIndex, indexRecords } from '../../../libs/textSearch/indexReco
 
 export type SearchIndex = ReturnType<typeof buildSearchIndex>;
 
-// Holds only what the player may read, so a hidden record is never found.
+// Holds only what the player may read, so a hidden record is never found. A fact that names a hidden trophy is found by
+// the name, for a player who knows it, and its card stays closed in the results.
 export function buildSearchIndex(data: MainFile, settings: AppSettings, strings: Strings) {
   const shownTopics = keepShown(data.topics, settings);
   const shownCollectibles = keepShown(data.collectibles, settings);

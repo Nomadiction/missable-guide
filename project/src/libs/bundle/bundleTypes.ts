@@ -47,6 +47,8 @@ export interface Fact {
   chapter_min: number;
   from_chapter: number;
   missable: boolean;
+  // The text names a trophy the game hides until it is earned.
+  names_hidden_trophy?: boolean;
   checked_at: string;
   patch: string;
   sources: string[];

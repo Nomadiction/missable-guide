@@ -1,0 +1,13 @@
+.progress-transfer {
+  margin-bottom: var(--space-item);
+}
+
+/* What copies the code comes first, what takes one in second, each a step apart. */
+.progress-transfer-stack {
+  display: grid;
+  gap: var(--space-item);
+}
+
+.progress-transfer-stack p {
+  margin: 0;
+}

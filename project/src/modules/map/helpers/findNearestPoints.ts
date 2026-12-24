@@ -1,4 +1,5 @@
-import type { DrawnLocation } from './selectDrawnLocations';
+import type { DrawnLocation } from '../../../libs/spoilers/selectDrawnLocations';
+import { measureDistance } from './measureDistance';
 
 export interface NearPoint {
   location: DrawnLocation;
@@ -13,7 +14,7 @@ const NEAR_LIMIT_M = 2000;
 export function findNearestPoints(from: DrawnLocation, drawn: DrawnLocation[]): NearPoint[] {
   return drawn
     .filter((location) => location.id !== from.id)
-    .map((location) => ({ location, distanceM: Math.hypot(location.x - from.x, location.y - from.y) }))
+    .map((location) => ({ location, distanceM: measureDistance(from, location) }))
     .filter(({ distanceM }) => distanceM <= NEAR_LIMIT_M)
     .sort((one, other) => one.distanceM - other.distanceM)
     .slice(0, MAX_NEAR_POINTS);

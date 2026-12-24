@@ -32,8 +32,12 @@ export function useStoredRecord<T>(
   const [saveFailed, setSaveFailed] = useState(false);
   const [changedElsewhere, setChangedElsewhere] = useState(false);
   const latest = useRef<T>(empty);
+  // True from a change found on another device until its value is read. A record of several parts is read part by part,
+  // so a save in between would put the old list over the fresh one.
+  const isOutdatedRef = useRef(false);
   const { status, value, setValue, retry, reload } = useStoredRead(storage, read, empty, (stored) => {
     latest.current = stored;
+    isOutdatedRef.current = false;
     // What is on screen now is what the storage holds, even after a save that failed.
     setSaveFailed(false);
   });
@@ -47,6 +51,9 @@ export function useStoredRecord<T>(
       versionRef.current += 1;
       const version = versionRef.current;
       const queued = queueRef.current.then(async () => {
+        if (isOutdatedRef.current) {
+          throw new StaleCopyError('the record');
+        }
         // A later change is queued behind this one and stores this value too.
         if (version === versionRef.current) {
           await write(storage, latest.current);
@@ -64,6 +71,7 @@ export function useStoredRecord<T>(
           // Another device changed the record after an offline read. The fresh one replaces it on screen in place, so
           // the control just pressed keeps its focus.
           if (error instanceof StaleCopyError) {
+            isOutdatedRef.current = true;
             setChangedElsewhere(true);
             reload();
             return;

@@ -33,7 +33,7 @@ describe('search', () => {
     expect(router.state.location.search).toBe('?q=%D0%B4%D0%B5%D0%BD%D1%8C%D0%B3');
     expect(await screen.findByRole('link', { name: /Деньги во второй главе/ })).toBeInTheDocument();
     // The count is read out, and a topic of a later chapter is neither counted nor shown.
-    expect(screen.getByRole('status')).toHaveTextContent(/^Нашлось: \d+ результат/);
+    expect(screen.getByText(/^Нашлось: \d+ результат/)).toHaveAttribute('role', 'status');
     expect(screen.queryByText(/Деньги третьей главы/)).not.toBeInTheDocument();
   });
 
@@ -71,6 +71,13 @@ describe('search', () => {
     expect(await screen.findByText('По запросу "поворот" ничего нет.')).toHaveAttribute('role', 'status');
   });
 
+  it('finds a fact that names a hidden trophy and keeps it closed until it is tapped', async () => {
+    server.hiddenTrophyFacts = new Set(['safe-buy']);
+    const { user } = renderAppAt('/search?q=квартиру');
+    await user.click(await screen.findByRole('button', { name: 'Показать спойлер 1' }));
+    expect(screen.getByText('Квартиру лучше купить до третьей главы.')).toBeInTheDocument();
+  });
+
   it('says that a guessed match is not exact', async () => {
     renderAppAt('/search?q=квортира');
     expect(await screen.findByText(/^Точного совпадения нет\. Похожее: \d+ результат/)).toHaveAttribute(
@@ -92,7 +99,10 @@ describe('search', () => {
   it('leads a found collection to the progress screen', async () => {
     renderAppAt('/search?q=фламинго');
     const collections = await screen.findByRole('list', { name: 'Коллекции' });
-    expect(within(collections).getByRole('link', { name: 'Фламинго' })).toHaveAttribute('href', '/progress');
+    expect(within(collections).getByRole('link', { name: 'Фламинго' })).toHaveAttribute(
+      'href',
+      '/progress?open=flamingos',
+    );
   });
 
   it('lists found places under their own heading', async () => {

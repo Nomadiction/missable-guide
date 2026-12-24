@@ -20,6 +20,8 @@ describe('selectProgressCollections', () => {
 
   it('counts the map points of a category through its sets', () => {
     expect(findCards()?.pointCount).toBe(1);
+    // One point is no route.
+    expect(findCards()?.hasRoute).toBe(false);
   });
 
   it('opens a later category and set once the spoiler mode shows everything', () => {

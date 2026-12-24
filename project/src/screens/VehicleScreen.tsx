@@ -11,6 +11,7 @@ import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { GatedRecord } from '../modules/facts/components/GatedRecord';
 import { RecordFacts } from '../modules/facts/components/RecordFacts';
 import { LocationList } from '../modules/map/components/LocationList';
+import { buildPointPath } from '../modules/map/helpers/buildPointPath';
 import { describeVehicle } from '../modules/vehicles/helpers/describeVehicle';
 import { NotFoundScreen } from './NotFoundScreen';
 
@@ -53,7 +54,13 @@ function VehicleDetails({ bundle, vehicle }: { bundle: ReadyBundle; vehicle: Veh
       {points.length > 0 && (
         <Section title={strings.vehiclePlacesTitle}>
           <ProgressReadNotice records={['locations']} />
-          <LocationList label={strings.vehiclePlacesTitle} locations={points} settings={settings} />
+          <LocationList
+            label={strings.vehiclePlacesTitle}
+            locations={points}
+            guides={bundle.data.guides}
+            settings={settings}
+            leadToMap={(location) => buildPointPath(location, settings)}
+          />
         </Section>
       )}
       <RecordFacts

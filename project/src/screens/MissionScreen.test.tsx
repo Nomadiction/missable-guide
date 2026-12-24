@@ -7,6 +7,7 @@ import { StaleCopyError } from '../libs/storage/StaleCopyError';
 import { installFakeBundleServer } from '../test/fakeBundleServer';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
+import { readSharedPath } from '../test/readSharedPath';
 import { renderAppAt } from '../test/renderAppAt';
 import { tapFeedback } from '../libs/telegram/tapFeedback';
 
@@ -37,6 +38,12 @@ describe('mission', () => {
       'Квартиру лучше купить до третьей главы.',
       'Подработку Кирка закрывает конец главы.',
     ]);
+  });
+
+  it('shares a link that opens the same mission', async () => {
+    renderAppAt('/mission/side-job', CHAPTER_TWO);
+    await screen.findByRole('link', { name: /^Поделиться/ });
+    expect(readSharedPath()).toBe('/mission/side-job');
   });
 
   it('marks the mission done and stores the mark', async () => {

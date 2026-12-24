@@ -1,6 +1,6 @@
 import { vi } from 'vitest';
 
-import type { BundleManifest, Guide } from '../libs/bundle/bundleTypes';
+import type { BundleManifest, Guide, Location } from '../libs/bundle/bundleTypes';
 import {
   MAIN_FILE,
   MAIN_FILE_EN,
@@ -39,6 +39,10 @@ export interface FakeBundleServer {
   renamed: Map<string, string>;
   // Guides of the main file in either language, or none at all as in a bundle built before there were guides.
   guides: Guide[] | undefined;
+  // Ids of the facts that name a hidden trophy; none in the fixture.
+  hiddenTrophyFacts: Set<string>;
+  // Points over those of the fixture, for a test that needs several on the map.
+  extraLocations: Location[];
 }
 
 // The one network double of the suite: answers bundle requests by file name.
@@ -53,6 +57,8 @@ export function installFakeBundleServer(): FakeBundleServer {
     manifest: MANIFEST,
     renamed: new Map(),
     guides: [],
+    hiddenTrophyFacts: new Set(),
+    extraLocations: [],
   };
   vi.spyOn(globalThis, 'fetch').mockImplementation(async (input, init) => {
     const fileName = String(input).split('/').pop() ?? '';
@@ -74,7 +80,11 @@ export function installFakeBundleServer(): FakeBundleServer {
       return new Response(body);
     }
     const isMainFile = contentName === MAIN_FILE_RU || contentName === MAIN_FILE_EN;
-    return Response.json(isMainFile ? { ...body, guides: server.guides } : body);
+    const locations = [...MAIN_FILE.locations, ...server.extraLocations];
+    const facts = MAIN_FILE.facts.map((fact) =>
+      server.hiddenTrophyFacts.has(fact.id) ? { ...fact, names_hidden_trophy: true } : fact,
+    );
+    return Response.json(isMainFile ? { ...body, facts, guides: server.guides, locations } : body);
   });
   return server;
 }

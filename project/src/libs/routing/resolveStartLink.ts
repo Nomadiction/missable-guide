@@ -13,8 +13,13 @@ export function resolveStartLink(startParam: string): string | null {
     return null;
   }
   const link = START_LINKS[kind as keyof typeof START_LINKS];
-  if (!('param' in link)) {
+  if (!('param' in link || 'query' in link)) {
     return id === '' ? buildPath(link.route) : null;
   }
-  return ID_PATTERN.test(id) ? buildPath(link.route, { [link.param]: id }) : null;
+  if (!ID_PATTERN.test(id)) {
+    return null;
+  }
+  return 'query' in link
+    ? buildPath(link.route, {}, { [link.query]: id })
+    : buildPath(link.route, { [link.param]: id });
 }

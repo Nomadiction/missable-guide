@@ -74,6 +74,17 @@ html {
   padding: calc(var(--layout-inset-top) + var(--space-screen)) var(--space-screen) var(--space-screen);
 }
 
+/* The first launch has no tabs and no scrolling: its frame takes the height the question leaves. */
+.app-layout[data-tabs='false'] .app-layout-main {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 0;
+}
+
+.app-layout[data-tabs='false'] .app-layout-footer {
+  padding-block: var(--space-item);
+}
+
 /* A title without a frame stands level with the round buttons and never runs under them. */
 .app-layout[data-tabs='true'] .app-layout-main > .kit-screen-title,
 .app-layout[data-tabs='true'] .app-layout-main > .kit-screen-hero:not([data-picture]) {
@@ -155,7 +166,7 @@ html {
   transform: scale(0.94);
 }
 
-/* The open tab lifts its icon onto a plate, so it reads by more than colour. */
+/* The icon of the open tab stands on a plate, so it reads by more than colour. */
 .app-layout-tab-icon {
   position: relative;
   display: grid;
@@ -164,17 +175,24 @@ html {
   height: 1.75rem;
 }
 
-.app-layout-tab-icon::before {
+/* One plate for all tabs, so it slides from the last one to the next. */
+.app-layout-tabs::before {
   content: '';
   position: absolute;
-  inset: 0;
-  border-radius: var(--radius-chip);
+  top: calc(
+    (var(--tabs-height) - 2px - 1.75rem - var(--space-hairline) - var(--font-size-tab) * var(--line-height-tight)) / 2
+  );
+  left: 0;
+  width: 25%;
+  height: 1.75rem;
   background: var(--color-accent-soft);
+  clip-path: inset(0 calc(50% - 1.5rem) round var(--radius-chip));
+  transform: translateX(calc(100% * var(--tab-index)));
+  transition: transform var(--motion-screen) var(--motion-ease);
+}
+
+.app-layout-tabs:not(:has([aria-current='page']))::before {
   opacity: 0;
-  transform: scaleX(0.6);
-  transition:
-    opacity var(--motion-quick) var(--motion-ease),
-    transform var(--motion-screen) var(--motion-ease);
 }
 
 .app-layout-tab-icon > * {
@@ -186,7 +204,20 @@ html {
   font-weight: 600;
 }
 
-.app-layout-tabs a[aria-current='page'] .app-layout-tab-icon::before {
-  opacity: 1;
-  transform: none;
+/* Over the tabs, where the thumb is. Only the note itself takes taps, the rest of its line belongs to the screen. */
+.app-layout > .kit-toast-region {
+  position: fixed;
+  right: var(--space-screen);
+  bottom: var(--layout-tabs-room);
+  left: var(--space-screen);
+  z-index: calc(var(--layer-header) + 1);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+/* The card of a point lies there on the map, and the note would cover the button at its foot. */
+.app-layout:has(.tile-map-overlay) > .kit-toast-region {
+  top: calc(var(--layout-inset-top) + var(--space-item));
+  bottom: auto;
 }

@@ -1,6 +1,6 @@
-import type { Location } from '../../../libs/bundle/bundleTypes';
-import type { AppSettings } from '../../../libs/settings/settingsTypes';
-import { keepShown } from '../../../libs/spoilers/keepShown';
+import type { Location } from '../bundle/bundleTypes';
+import type { AppSettings } from '../settings/settingsTypes';
+import { keepShown } from './keepShown';
 
 export interface DrawnLocation extends Location {
   x: number;

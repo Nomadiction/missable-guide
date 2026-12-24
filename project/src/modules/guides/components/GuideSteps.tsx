@@ -1,4 +1,5 @@
 import type { GuideStep } from '../../../libs/bundle/bundleTypes';
+import { useStrings } from '../../../libs/i18n/useStrings';
 import { TickRow } from '../../../libs/kit/TickRow';
 import type { GuideMarks } from '../hooks/useGuideMarks';
 
@@ -9,8 +10,10 @@ export interface GuideStepsProps {
   marks: GuideMarks | null;
 }
 
-// The steps in order, counted by their place in the list, since the number a step is stored under may skip.
+// The first step not ticked stands out. Steps are counted by place, since the number one is stored under may skip.
 export function GuideSteps({ label, steps, marks }: GuideStepsProps) {
+  const strings = useStrings();
+  const current = marks && steps.find((step) => !marks.doneSteps.has(step.n));
   return (
     <ol className="guide-steps" aria-label={label}>
       {steps.map((step, index) => (
@@ -19,6 +22,8 @@ export function GuideSteps({ label, steps, marks }: GuideStepsProps) {
             number={index + 1}
             text={step.text}
             done={marks?.doneSteps.has(step.n) ?? false}
+            isCurrent={step === current}
+            {...(step === current ? { hint: strings.guideTapStep } : {})}
             onChange={marks ? (done) => marks.markStep(step.n, done) : undefined}
           />
         </li>

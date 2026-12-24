@@ -35,6 +35,11 @@ describe('ResetProgress', () => {
     expect(storage.values.get(FACTS_KEY)).toBe('[]');
     expect(storage.values.get(LOCATIONS_KEY)).toBe('[]');
     expect(storage.values.get(SETTINGS_KEY)).toBe('');
+    // The questions lead home as on the very first launch, not back to the settings.
+    await user.click(await screen.findByRole('button', { name: 'Next' }));
+    await user.click(await screen.findByRole('button', { name: 'Next' }));
+    await user.click(await screen.findByRole('button', { name: 'Start' }));
+    await waitFor(() => expect(router.state.location.pathname).toBe('/'));
   });
 
   it('keeps the marks on cancel', async () => {

@@ -1,13 +1,14 @@
 import { expect, test } from '@playwright/test';
 
+import { startGuide } from './startGuide';
+
 test('a new player answers three questions and lands on their chapter', async ({ page }) => {
   await page.goto('./');
   await expect(page).toHaveURL(/#\/welcome$/);
   await expect(page.getByRole('heading', { level: 1, name: 'Настроим справочник', exact: true })).toBeVisible();
-  await page.getByRole('group', { name: 'Где вы сейчас в сюжете' }).getByLabel('Глава 2').check();
   await page.screenshot({ path: 'e2e/screenshots/01-welcome.png', fullPage: true });
 
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page, 'ru', 'Глава 2');
   await expect(page.getByRole('heading', { level: 1, name: /^Глава 2/ })).toBeVisible();
   const gone = page.getByRole('region', { name: 'Успеть до конца главы' });
   await expect(gone.getByRole('link', { name: /Точка невозврата$/ })).toBeVisible();
@@ -29,18 +30,17 @@ test('a new player answers three questions and lands on their chapter', async ({
 
 test('a new player who picks another language reads the questions in it at once', async ({ page }) => {
   await page.goto('./');
-  await page.getByRole('group', { name: 'Где вы сейчас в сюжете' }).getByLabel('Глава 2').check();
   await page.getByLabel('English').check();
   await expect(page.getByRole('heading', { level: 1, name: 'Set up the guide' })).toBeVisible();
-  await expect(page.getByLabel('Chapter 2')).toBeChecked();
-  await page.getByRole('button', { name: 'Start' }).click();
+  await startGuide(page, 'en', 'Chapter 2');
   await expect(page.getByRole('heading', { level: 1, name: /^Chapter 2/ })).toBeVisible();
 });
 
 test('a mission of the chapter says when it is gone and what is known about it', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('group', { name: 'Где вы сейчас в сюжете' }).getByLabel('Глава 1').check();
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page, 'ru', 'Глава 1');
+  // Only the next few missions stand on home until the player asks for all.
+  await page.getByRole('button', { name: /^Показать все миссии/ }).click();
   await page
     .getByRole('list', { name: 'Миссии' })
     .getByRole('link', { name: /Можно упустить$/ })
@@ -62,11 +62,44 @@ test('a launch from Telegram with its parameters in the hash opens the app, not 
 
 test('after the story home leads to money after the story, the way to 100% and every chapter', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('group', { name: 'Где вы сейчас в сюжете' }).getByLabel('Сюжет пройден').check();
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page, 'ru', 'Сюжет пройден');
   await expect(page.getByRole('heading', { level: 1, name: 'После сюжета' })).toBeVisible();
   // Both topics are named in the app by id, so a renamed topic would vanish from here without this check.
   await expect(page.getByRole('link', { name: /^Деньги после сюжета/ })).toBeVisible();
   await expect(page.getByRole('link', { name: /^100%/ })).toBeVisible();
   await expect(page.getByRole('list', { name: 'Главы' }).getByRole('listitem')).toHaveCount(5);
 });
+
+// What a phone leaves the app inside Telegram, from the smallest one still in use to a tall one, and a desktop window.
+for (const size of [
+  { width: 320, height: 568 },
+  { width: 360, height: 560 },
+  { width: 390, height: 664 },
+  { width: 412, height: 839 },
+  { width: 440, height: 740 },
+]) {
+  for (const [language, chapter] of [
+    ['ru', 'Глава 5'],
+    ['en', 'Chapter 5'],
+  ] as const) {
+    test(`every first question fits ${size.width}x${size.height} without scrolling, in ${language}`, async ({
+      page,
+    }) => {
+      await page.setViewportSize(size);
+      await page.goto('./#/welcome');
+      await page.getByLabel(language === 'ru' ? 'Русский' : 'English').check();
+      const next = page.getByRole('button', { name: /^(Дальше|Next|Начать|Start)$/ });
+      for (const step of [1, 2, 3]) {
+        await expect(page.getByText(new RegExp(`(Шаг|Step) ${step} `))).toBeVisible();
+        if (step === 2) await expect(page.getByLabel(chapter)).toBeAttached();
+        const hiddenHeight = await page.evaluate(() => {
+          const { scrollHeight, clientHeight } = document.documentElement;
+          return scrollHeight - clientHeight;
+        });
+        expect(hiddenHeight, `step ${step}`).toBe(0);
+        await expect(next).toBeInViewport({ ratio: 1 });
+        if (step < 3) await next.click();
+      }
+    });
+  }
+}

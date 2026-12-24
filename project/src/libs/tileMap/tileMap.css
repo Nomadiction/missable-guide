@@ -35,13 +35,68 @@
   inset-inline: var(--space-item);
   bottom: calc(var(--map-cover-bottom, 0px) + var(--space-item));
   z-index: var(--layer-map-overlay);
-  /* The cards of several points scroll here, so the map above them stays in sight. */
-  max-height: 60%;
+  /* The cards scroll here, so the map above them keeps room for a marker. On a low screen, where both do not fit, the
+     card keeps its 10rem. */
+  max-height: max(
+    min(10rem, calc(100% - var(--map-cover-bottom, 0px) - 1.5rem)),
+    min(50%, calc(100% - var(--map-cover-top, 0px) - var(--map-cover-bottom, 0px) - 4.5rem))
+  );
   overflow-y: auto;
   overscroll-behavior: contain;
   border-radius: var(--radius-card);
   background: var(--color-surface);
   box-shadow: var(--shadow-float);
+  animation: tile-map-overlay-rise var(--motion-screen) var(--motion-ease);
+}
+
+/* From under the foot of the map, so the eye follows it from there to the card. */
+@keyframes tile-map-overlay-rise {
+  from {
+    opacity: 0;
+    transform: translateY(40%);
+  }
+}
+
+/* It stays in sight while the cards under it scroll, and a finger pulls the whole panel down by it. */
+.tile-map-overlay-bar {
+  position: sticky;
+  top: 0;
+  z-index: var(--layer-raised);
+  min-height: var(--space-screen);
+  background: var(--color-surface);
+  touch-action: none;
+  cursor: grab;
+  /* WebKit takes a pull by the mouse for a drag of selected text and stops telling the panel where it is. */
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.tile-map-overlay-bar::before {
+  content: '';
+  position: absolute;
+  top: var(--space-snug);
+  left: 50%;
+  width: 2.25rem;
+  height: 0.25rem;
+  border-radius: var(--radius-chip);
+  background: var(--color-progress-track);
+  transform: translateX(-50%);
+}
+
+/* Takes no height of its own, so the card starts right under the bar. */
+.tile-map-overlay-close {
+  position: sticky;
+  top: var(--space-snug);
+  /* Over whatever else sticks inside the panel. */
+  z-index: calc(var(--layer-raised) + 1);
+  float: right;
+  height: 0;
+  margin-inline-end: var(--space-snug);
+}
+
+.tile-map-overlay .kit-card-list > li:first-child .kit-card-body > :first-child,
+.tile-map-overlay .kit-card-list > li:first-child .kit-card > :first-child {
+  padding-inline-end: var(--target-control);
 }
 
 /* The picked cards and what is near them share the one panel, so lines part them instead of gaps. */
@@ -56,12 +111,21 @@
 }
 
 .tile-map-overlay .kit-card-list + .kit-card {
-  padding-block: 0;
+  padding-block: 0 var(--space-snug);
 }
 
 .tile-map-overlay-title {
   margin: 0;
-  padding: var(--space-item) var(--space-screen) 0;
+  padding: var(--space-screen) var(--space-block) 0 var(--space-screen);
   font-size: var(--font-size-small);
   font-weight: 600;
+}
+
+/* A route under the markers. White dots with a dark edge stand off both the sea and the roads. */
+.tile-map-line {
+  stroke: var(--color-on-tile);
+  stroke-width: 4;
+  stroke-dasharray: 2 9;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 1px rgb(0 0 0 / 80%));
 }

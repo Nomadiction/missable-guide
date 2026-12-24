@@ -6,9 +6,11 @@ import { FLAG_ON, SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
 import { FakeResizeObserver } from '../test/FakeResizeObserver';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
-import { MAP_STATE_FILE, MAP_STATE_FILE_EN } from '../test/fixtures/bundleFixture';
+import { MAIN_FILE, MAP_STATE_FILE, MAP_STATE_FILE_EN } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
+import { pickById } from '../test/pickById';
 import { createMemoryStorage } from '../test/memoryStorage';
+import { readSharedPath } from '../test/readSharedPath';
 import { renderAppAt } from '../test/renderAppAt';
 import { stubTiles } from '../test/StubLeafletTileMap';
 
@@ -34,6 +36,11 @@ const readRows = (name: string) =>
     .filter((item) => item.parentElement?.getAttribute('aria-label') === name)
     .map((item) => item.textContent);
 
+// The filters set once stand behind a button.
+async function openFilters(user: ReturnType<typeof renderAppAt>['user']): Promise<void> {
+  await user.click(await screen.findByRole('button', { name: /^Фильтры карты/ }));
+}
+
 describe('map', () => {
   let server: FakeBundleServer;
 
@@ -48,6 +55,134 @@ describe('map', () => {
     await user.click(await screen.findByRole('button', { name: 'Списком' }));
     const lists = document.activeElement as HTMLElement;
     expect(within(lists).getByRole('list', { name: 'Места' })).toBeInTheDocument();
+  });
+
+  it('leads through the points of a collection from the first one not ticked', async () => {
+    stubTiles.load = true;
+    const pier = pickById(MAIN_FILE.locations, 'pier-card');
+    server.extraLocations = [
+      { ...pier, id: 'far-card', title: 'Карта у маяка', x: -1200.5, y: 2840 },
+      { ...pier, id: 'near-card', title: 'Карта у склада', x: -1200.5, y: 1840 },
+    ];
+    const storage = createMemoryStorage({
+      [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO),
+      [LOCATIONS_KEY]: '["pier-card"]',
+    });
+    const { router, user } = renderAppAt('/map?collection=cards', CHAPTER_TWO, storage);
+    const routeButton = await screen.findByRole('button', { name: 'Маршрут' });
+    expect(routeButton).toHaveAttribute('aria-pressed', 'false');
+    await user.click(routeButton);
+    expect(router.state.location.search).toContain(`${SEARCH_PARAMS.route}=${FLAG_ON}`);
+    // The ticked end of the way keeps its number, and the way starts past it.
+    const card = within(await screen.findByRole('list', { name: 'Выбранная точка' }));
+    expect(card.getByText('Карта у склада')).toBeInTheDocument();
+    expect(screen.getByText('Точка 2 из 3 на маршруте')).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Следующая точка: 1,0 км по прямой' }));
+    expect(await screen.findByText('Карта у маяка')).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Показать все точки' }));
+    expect(router.state.location.search).not.toContain(SEARCH_PARAMS.collection);
+    expect(screen.queryByText(/на маршруте/)).not.toBeInTheDocument();
+  });
+
+  describe('on a route', () => {
+    const PATH = `/map?${SEARCH_PARAMS.collection}=cards&${SEARCH_PARAMS.route}=${FLAG_ON}`;
+    const openRoute = (path: string, storage = createMemoryStorage()) => {
+      stubTiles.load = true;
+      const pier = pickById(MAIN_FILE.locations, 'pier-card');
+      server.extraLocations = [
+        { ...pier, id: 'near-card', title: 'Карта у склада', y: 1840 },
+        { ...pier, id: 'far-card', title: 'Карта у маяка', y: 2840 },
+      ];
+      storage.values.set(SETTINGS_KEY, JSON.stringify(CHAPTER_TWO));
+      return renderAppAt(path, CHAPTER_TWO, storage);
+    };
+    const findCard = async () => within(await screen.findByRole('list', { name: 'Выбранная точка' }));
+
+    it('draws the way through the stops not ticked and says when none is left', async () => {
+      const { user } = openRoute(PATH, createMemoryStorage({ [LOCATIONS_KEY]: '["pier-card","near-card"]' }));
+      expect((await findCard()).getByText('Карта у маяка')).toBeInTheDocument();
+      expect(screen.getByText('line 2840')).toBeInTheDocument();
+      await user.click((await findCard()).getByRole('button', { name: 'Готово' }));
+      expect(await screen.findByText('Все точки маршрута отмечены.')).toBeInTheDocument();
+    });
+
+    it('goes on to the next stop when the tick hides this one', async () => {
+      const { user } = openRoute(`${PATH}&${SEARCH_PARAMS.onlyLeft}=${FLAG_ON}`);
+      const first = await findCard();
+      await user.click(first.getByRole('button', { name: 'Готово' }));
+      expect(await screen.findByText('Точка 2 из 3 на маршруте')).toBeInTheDocument();
+      expect((await findCard()).getByText('Карта у склада')).toBeInTheDocument();
+    });
+
+    it('waits for the ticks before it starts, so a slow read does not start it from a ticked stop', async () => {
+      const storage = createMemoryStorage({ [LOCATIONS_KEY]: '["pier-card","near-card"]' });
+      let answer = () => {};
+      const slowRead = new Promise<void>((resolve) => {
+        answer = resolve;
+      });
+      const read = storage.getItem;
+      storage.getItem = (key) => (key === LOCATIONS_KEY ? slowRead.then(() => read(key)) : read(key));
+      openRoute(PATH, storage);
+      expect(await screen.findByRole('button', { name: 'Маршрут' })).toHaveAttribute('aria-pressed', 'true');
+      expect(screen.queryByRole('list', { name: 'Выбранная точка' })).not.toBeInTheDocument();
+      answer();
+      expect((await findCard()).getByText('Карта у маяка')).toBeInTheDocument();
+    });
+  });
+
+  it('offers no route through a single point', async () => {
+    stubTiles.load = true;
+    renderAppAt('/map?collection=cards', CHAPTER_TWO);
+    expect(await screen.findByRole('group', { name: /Карты/ })).toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: 'Маршрут' })).not.toBeInTheDocument();
+  });
+
+  it('opens the card of a linked vehicle the filter would hide', async () => {
+    stubTiles.load = true;
+    const car = pickById(MAIN_FILE.locations, 'club-bike-spot');
+    server.extraLocations = [{ ...car, id: 'linked-bike', title: 'Байк по ссылке', x: 10, y: 20 }];
+    renderAppAt('/map?point=linked-bike', { ...CHAPTER_TWO, chapter: 3 });
+    const card = await screen.findByRole('list', { name: 'Выбранная точка' });
+    expect(card).toHaveTextContent('Байк по ссылке');
+  });
+
+  it('says why a link opens no card when the chapter keeps its point closed, until told it is clear', async () => {
+    stubTiles.load = true;
+    const { user } = renderAppAt('/map?point=late-car', CHAPTER_TWO);
+    expect(await screen.findByText('Точка откроется с главы 3.')).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Понятно' }));
+    expect(screen.queryByText('Точка откроется с главы 3.')).not.toBeInTheDocument();
+  });
+
+  it('gives focus back to the filters button on Escape, and to the lists when a card closes', async () => {
+    stubTiles.load = true;
+    const { user } = renderAppAt('/map?point=pier-card', CHAPTER_TWO);
+    await openFilters(user);
+    screen.getByRole('switch', { name: 'Скрыть найденное' }).focus();
+    await user.keyboard('{Escape}');
+    expect(screen.getByRole('button', { name: /^Фильтры карты/ })).toHaveFocus();
+    await user.click(screen.getByRole('button', { name: 'Закрыть карточку' }));
+    expect(screen.getByRole('list', { name: 'Места' }).closest('[tabindex="-1"]')).toHaveFocus();
+  });
+
+  it('takes a tick back from the toast, and shows no toast after a tick is taken back by hand', async () => {
+    const storage = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) });
+    const { user } = renderAppAt('/map/old-town', CHAPTER_TWO, storage);
+    const tick = await screen.findByRole('button', { name: 'Готово: Карта у пирса' });
+    await user.click(tick);
+    await waitFor(() => expect(storage.values.get(LOCATIONS_KEY)).toBe('["pier-card"]'));
+    await user.click(screen.getByRole('button', { name: 'Отменить' }));
+    await waitFor(() => expect(storage.values.get(LOCATIONS_KEY)).toBe('[]'));
+    await user.click(tick);
+    await user.click(tick);
+    expect(screen.queryByRole('button', { name: 'Отменить' })).not.toBeInTheDocument();
+  });
+
+  it('shares a point by a link that opens it on the map', async () => {
+    stubTiles.load = true;
+    renderAppAt('/map?point=pier-card', CHAPTER_TWO);
+    await screen.findByRole('list', { name: 'Выбранная точка' });
+    expect(readSharedPath()).toBe('/map?point=pier-card');
   });
 
   it('opens with no card when the address names a point that is closed or gone', async () => {
@@ -150,12 +285,17 @@ describe('map', () => {
     const storage = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) });
     const { user } = renderAppAt('/map/old-town', CHAPTER_TWO, storage);
     expect(await screen.findByText('Карта у пирса')).toBeInTheDocument();
-    expect(screen.queryByLabelText('Без отмеченных точек')).not.toBeInTheDocument();
     await user.click(await screen.findByRole('button', { name: 'Готово: Карта у пирса' }));
     await waitFor(() => expect(storage.values.get(LOCATIONS_KEY)).toBe('["pier-card"]'));
-    await user.click(screen.getByLabelText('Без отмеченных точек'));
+    await openFilters(user);
+    const box = screen.getByRole('switch', { name: 'Скрыть найденное' });
+    expect(box).toHaveAccessibleDescription(/^Отмечено 1 из 2\./);
+    await user.click(box);
     expect(screen.queryByText('Карта у пирса')).not.toBeInTheDocument();
-    await user.click(screen.getByLabelText('Без отмеченных точек'));
+    expect(screen.getByRole('radio', { name: 'Все точки' })).toHaveAccessibleDescription('1');
+    // The button says that something is hidden, since the panel is closed most of the time.
+    expect(screen.getByRole('button', { name: 'Фильтры карты, изменены' })).toBeInTheDocument();
+    await user.click(box);
     expect(screen.getByText('Карта у пирса')).toBeInTheDocument();
   });
 
@@ -169,7 +309,7 @@ describe('map', () => {
   it('takes no focus when a filter tapped without focus, as on an iPhone, shortens the list', async () => {
     const { user } = renderAppAt(`/map?${SEARCH_PARAMS.onlyLeft}=${FLAG_ON}`);
     const collectibles = await screen.findByRole('radio', { name: 'Коллекции' });
-    await screen.findByLabelText('Без отмеченных точек');
+    await screen.findByRole('button', { name: 'Фильтры карты, изменены' });
     collectibles.addEventListener('click', () => collectibles.blur());
     await user.click(collectibles);
     expect(collectibles).toBeChecked();
@@ -199,11 +339,45 @@ describe('map', () => {
     expect(screen.getByText('Площадка').closest('[tabindex="-1"]')).not.toHaveFocus();
   });
 
-  it('moves focus to the lists when the box that hides ticked points goes with its last use', async () => {
-    const { user } = renderAppAt(`/map/old-town?${SEARCH_PARAMS.onlyLeft}=${FLAG_ON}`);
-    await user.click(await screen.findByLabelText('Без отмеченных точек'));
-    expect(screen.queryByLabelText('Без отмеченных точек')).not.toBeInTheDocument();
-    expect(screen.getByText('Карта у пирса').closest('[tabindex="-1"]')).toHaveFocus();
+  it('closes the filters on Escape and on a tap past them, and not on a tap inside', async () => {
+    const { user } = renderAppAt('/map/old-town');
+    await openFilters(user);
+    await user.click(screen.getByRole('switch', { name: 'Скрыть найденное' }));
+    expect(screen.getByRole('switch', { name: 'Скрыть найденное' })).toBeChecked();
+    await user.keyboard('{Escape}');
+    expect(screen.queryByRole('switch')).not.toBeInTheDocument();
+    await openFilters(user);
+    await user.click(screen.getByRole('heading', { level: 1 }));
+    expect(screen.queryByRole('switch')).not.toBeInTheDocument();
+  });
+
+  it('counts the points of every layer of the place and offers no layer without one', async () => {
+    renderAppAt('/map/east');
+    await screen.findByRole('heading', { level: 1, name: 'East County' });
+    const layers = screen.getAllByRole('radio').map((radio) => radio.parentElement?.textContent);
+    expect(layers).toEqual(['Все точки4', 'Коллекции1', 'Машины2', 'helipad1']);
+    cleanup();
+    renderAppAt('/map/west');
+    await screen.findByRole('heading', { level: 1, name: 'West County' });
+    expect(screen.queryByRole('radio', { name: 'Коллекции' })).not.toBeInTheDocument();
+  });
+
+  it('shows a point of the list on the map and moves focus to its card', async () => {
+    stubTiles.load = true;
+    const { user } = renderAppAt('/map/old-town', CHAPTER_TWO);
+    await screen.findByRole('button', { name: /^pier-card/, hidden: true });
+    // The pad has no spot on the map, so only the card at the pier leads there.
+    await user.click(screen.getByRole('button', { name: 'Показать на карте' }));
+    expect(screen.getByRole('region', { name: 'Выбранная точка' })).toHaveFocus();
+    await user.click(screen.getByRole('button', { name: 'Закрыть карточку' }));
+    expect(screen.queryByRole('region', { name: 'Выбранная точка' })).not.toBeInTheDocument();
+  });
+
+  it('offers no point on the map while the scheme stands in for it', async () => {
+    renderAppAt('/map?q=пирса', CHAPTER_TWO);
+    await findDrawnSchemeCaption();
+    expect(screen.getByRole('list', { name: 'Точки' })).toHaveTextContent('Карта у пирса');
+    expect(screen.queryByRole('button', { name: 'Показать на карте' })).not.toBeInTheDocument();
   });
 
   it('says a tick of a point was not saved and saves it on retry', async () => {
@@ -390,7 +564,7 @@ describe('map', () => {
 
   it('narrows the points to a collection and shows them all again on request', async () => {
     const { router, user } = renderAppAt('/map/east?collection=cards');
-    expect(await screen.findByText('Показаны только точки коллекции "Карты".')).toBeInTheDocument();
+    expect(await screen.findByRole('group', { name: 'Показаны только точки коллекции "Карты".' })).toBeVisible();
     expect(readRows('Места')).toEqual(['Harbor 1 точка']);
     await user.click(screen.getByRole('button', { name: 'Показать все точки' }));
     expect(readRows('Места')).toEqual(['Harbor 4 точки']);
@@ -404,7 +578,7 @@ describe('map', () => {
     await user.click(await screen.findByRole('link', { name: /East County/ }));
     await user.click(await screen.findByRole('link', { name: /Harbor/ }));
     expect(router.state.location.search).toBe('?collection=cards&layer=collectible');
-    expect(screen.getByText('Показаны только точки коллекции "Карты".')).toBeInTheDocument();
+    expect(screen.getByRole('group', { name: 'Показаны только точки коллекции "Карты".' })).toBeVisible();
     expect(readRows('Места')).toEqual(['Old Town 1 точка']);
   });
 
@@ -417,7 +591,8 @@ describe('map', () => {
 
   it('hides vehicles the player cannot take until asked for them, and keeps that choice in the address', async () => {
     const { router, user } = renderAppAt('/map', { ...CHAPTER_TWO, chapter: 3 });
-    const box = await screen.findByRole('checkbox', { name: 'Только доступные машины' });
+    await openFilters(user);
+    const box = await screen.findByRole('switch', { name: 'Только доступные машины' });
     expect(box).toBeChecked();
     expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 0 точек']);
     await user.click(box);
@@ -433,7 +608,8 @@ describe('map', () => {
       'role',
       'status',
     );
-    await user.click(screen.getByRole('checkbox', { name: 'Только доступные машины' }));
+    await openFilters(user);
+    await user.click(screen.getByRole('switch', { name: 'Только доступные машины' }));
     expect(await screen.findByText('Байк у клуба')).toBeInTheDocument();
     expect(screen.queryByText(/^Такая машина есть/)).not.toBeInTheDocument();
     cleanup();
@@ -442,20 +618,23 @@ describe('map', () => {
   });
 
   it('reads an old address that asked to hide vehicles as the default', async () => {
-    renderAppAt('/map?takeable=1', { ...CHAPTER_TWO, chapter: 3 });
-    expect(await screen.findByRole('checkbox', { name: 'Только доступные машины' })).toBeChecked();
+    const { user } = renderAppAt('/map?takeable=1', { ...CHAPTER_TWO, chapter: 3 });
+    await openFilters(user);
+    expect(await screen.findByRole('switch', { name: 'Только доступные машины' })).toBeChecked();
   });
 
   it('offers no vehicle filter in a place without a vehicle it could hide', async () => {
-    renderAppAt('/map/east', { ...CHAPTER_TWO, chapter: 3 });
-    await screen.findByRole('heading', { level: 1, name: 'East County' });
-    expect(screen.queryByRole('checkbox', { name: /Только доступные машины/ })).not.toBeInTheDocument();
+    const { user } = renderAppAt('/map/east', { ...CHAPTER_TWO, chapter: 3 });
+    await openFilters(user);
+    expect(screen.getByRole('switch', { name: 'Скрыть найденное' })).toBeInTheDocument();
+    expect(screen.queryByRole('switch', { name: /Только доступные машины/ })).not.toBeInTheDocument();
   });
 
   it('offers no vehicle filter when every vehicle can be taken in the chapter', async () => {
-    renderAppAt('/map', CHAPTER_TWO);
-    await screen.findByRole('heading', { level: 1, name: 'Карта' });
-    expect(screen.queryByRole('checkbox', { name: /Только доступные машины/ })).not.toBeInTheDocument();
+    const { user } = renderAppAt('/map', CHAPTER_TWO);
+    await openFilters(user);
+    expect(screen.getByRole('switch', { name: 'Скрыть найденное' })).toBeInTheDocument();
+    expect(screen.queryByRole('switch', { name: /Только доступные машины/ })).not.toBeInTheDocument();
     expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 1 точка']);
   });
 

@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test';
 
 import { buildLaunchHash, CLOUD_PREFIX, installFakeTelegram, SILENT_CLOUD_KEY, UNANSWERED_KEY } from './fakeTelegram';
 import { buildStoredSettings, SETTINGS_KEY } from './storedSettings';
+import { startGuide } from './startGuide';
 
 const CHAPTER_ONE_EN = buildStoredSettings('en', 1, 'my-chapter');
 
@@ -9,8 +10,7 @@ test('a launch from an English Telegram asks in English and keeps the answers in
   await installFakeTelegram(page);
   await page.goto(`./${buildLaunchHash({ languageCode: 'en' })}`);
   await expect(page.getByRole('heading', { level: 1, name: 'Set up the guide', exact: true })).toBeVisible();
-  await page.getByRole('group', { name: 'Where are you in the story?' }).getByLabel('Chapter 1').check();
-  await page.getByRole('button', { name: 'Start' }).click();
+  await startGuide(page, 'en', 'Chapter 1');
   await expect(page.getByRole('heading', { level: 1, name: /^Chapter 1/ })).toBeVisible();
 
   const stored = await page.evaluate(

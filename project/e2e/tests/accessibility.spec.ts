@@ -29,6 +29,9 @@ const SCREENS = [
   { path: '#/map/mariana', heading: 'Округ Mariana' },
   { path: '#/map/vice-city', heading: 'Vice City' },
   { path: '#/progress', heading: 'Прогресс' },
+  { path: '#/progress?open=flamingos', heading: 'Прогресс' },
+  { path: '#/plan', heading: 'План на 100% и платину' },
+  { path: '#/map?collection=meditations&route=1', heading: 'Карта' },
   { path: '#/bookmarks', heading: 'Закладки' },
   { path: '#/search', heading: 'Поиск' },
   { path: '#/search?q=деньги', heading: 'Поиск' },
@@ -42,11 +45,11 @@ const SCREENS = [
 type Screen = (typeof SCREENS)[number];
 
 // Opens the screen as a player who sees everything (first launch aside) and waits for data to replace the skeletons.
-async function openScreen(page: Page, screen: Screen) {
+async function openScreen(page: Page, screen: Screen, settings = SEES_EVERYTHING) {
   if (!screen.fresh) {
     await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
       key: SETTINGS_KEY,
-      value: SEES_EVERYTHING,
+      value: settings,
     });
   }
   await page.goto(`./${screen.path}`);
@@ -78,6 +81,18 @@ for (const screen of SCREENS) {
     await page.setViewportSize(NARROWEST_PHONE);
     await openScreen(page, screen);
     // A phone browser stretches innerWidth to fit wide content, so the content is measured against the width set above.
+    const contentWidth = await page.evaluate(() => document.documentElement.scrollWidth);
+    expect(contentWidth).toBeLessThanOrEqual(NARROWEST_PHONE.width);
+  });
+}
+
+// The largest letters on the narrowest phone in the language with the longer words is the tightest case there is.
+for (const screen of SCREENS.filter(({ fresh }) => !fresh)) {
+  test(`nothing on ${screen.path} sticks out sideways with the largest text`, async ({ page, browserName }) => {
+    test.skip(browserName === 'webkit', 'Widths come from the same styles, so one engine is enough');
+    await page.setViewportSize(NARROWEST_PHONE);
+    await openScreen(page, screen, buildStoredSettings('ru', 'done', 'all', 'largest'));
+    await expect(page.locator('html')).toHaveCSS('font-size', '20px');
     const contentWidth = await page.evaluate(() => document.documentElement.scrollWidth);
     expect(contentWidth).toBeLessThanOrEqual(NARROWEST_PHONE.width);
   });

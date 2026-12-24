@@ -1,7 +1,8 @@
 import { createContext } from 'react';
 
-import type { IdReplacement } from '../bundle/bundleTypes';
+import type { Guide, IdReplacement } from '../bundle/bundleTypes';
 import type { CollectedCounts, ProgressStatuses, StepMasks } from './progressTypes';
+import type { SavedMarks } from './transfer/savedMarks';
 
 export interface ProgressContextValue {
   statuses: ProgressStatuses;
@@ -32,6 +33,8 @@ export interface ProgressContextValue {
   retry: () => void;
   // Clears every mark. Rejects when the storage refuses.
   reset: () => Promise<void>;
+  // Adds marks brought from another account. Leaves alone a record not read yet. Rejects when some were not stored.
+  addMarks: (marks: SavedMarks, guides: readonly Guide[]) => Promise<void>;
   // Moves marks from renamed ids to their new ids and stores them. Leaves alone a record not read yet.
   applyReplacements: (replacements: IdReplacement[]) => void;
 }

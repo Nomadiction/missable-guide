@@ -9,6 +9,7 @@ export const stubTiles = { load: false };
 export default function StubLeafletTileMap({
   points,
   frame,
+  line,
   pickedIds,
   onPick,
   onClearPick,
@@ -37,6 +38,7 @@ export default function StubLeafletTileMap({
       <button type="button" onClick={onClearPick}>
         sea
       </button>
+      <p>{`line ${(line ?? []).map((spot) => spot.y).join(' ')}`}</p>
       <p>{`frame ${frame.map((spot) => `${spot.x},${spot.y}`).join(' ')}`}</p>
     </div>
   );

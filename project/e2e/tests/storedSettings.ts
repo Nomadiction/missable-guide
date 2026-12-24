@@ -5,6 +5,7 @@ export function buildStoredSettings(
   language: 'ru' | 'en',
   chapter: number | 'done',
   spoilerMode: 'my-chapter' | 'all',
+  textSize?: 'large' | 'largest',
 ) {
-  return JSON.stringify({ language, chapter, spoilerMode });
+  return JSON.stringify({ language, chapter, spoilerMode, textSize });
 }

@@ -1,11 +1,10 @@
 import type { Guide, Mission } from '../../../libs/bundle/bundleTypes';
 import { useStrings } from '../../../libs/i18n/useStrings';
-import { Button } from '../../../libs/kit/Button';
 import { MoreLink } from '../../../libs/kit/MoreLink';
 import { buildPath } from '../../../libs/routing/buildPath';
 import { useGuideMarks } from '../hooks/useGuideMarks';
 import { GuideBlock } from './GuideBlock';
-import { GuideSteps } from './GuideSteps';
+import { GuideProgress } from './GuideProgress';
 import './guides.css';
 
 export interface GuideDetailsProps {
@@ -16,36 +15,26 @@ export interface GuideDetailsProps {
   mapLink?: { path: string; isExact: boolean } | undefined;
 }
 
-// Everything a guide says, in the order the player needs it. What the sources do not tell has no block.
+// Everything a guide says, in the order the player needs it: where to go comes before what to do there. What the
+// sources do not tell has no block.
 export function GuideDetails({ guide, dueMission, mapLink }: GuideDetailsProps) {
   const strings = useStrings();
   const marks = useGuideMarks(guide);
   return (
     <>
       {guide.why && <p className="guide-why">{guide.why.text}</p>}
-      <GuideBlock
-        icon="steps"
-        title={strings.guideStepsTitle}
-        note={marks ? strings.guideStepsDone(marks.doneSteps.size, guide.steps.length) : undefined}
-      >
-        <GuideSteps label={strings.guideStepsTitle} steps={guide.steps} marks={marks} />
-        {marks && (
-          <Button variant={marks.done ? 'secondary' : 'primary'} wide onClick={() => marks.markGuide(!marks.done)}>
-            {marks.done ? strings.guideUndo : strings.guideMarkDone}
-          </Button>
-        )}
-      </GuideBlock>
-      {guide.tip && (
-        <GuideBlock icon="tip" title={strings.guideTipTitle}>
-          <p>{guide.tip.text}</p>
-        </GuideBlock>
-      )}
       {guide.where && (
         <GuideBlock icon="place" title={strings.guideWhereTitle}>
           <p>{guide.where.text}</p>
           {mapLink && (
             <MoreLink to={mapLink.path}>{mapLink.isExact ? strings.guideOpenMap : strings.guideOpenArea}</MoreLink>
           )}
+        </GuideBlock>
+      )}
+      <GuideProgress guide={guide} marks={marks} />
+      {guide.tip && (
+        <GuideBlock icon="tip" title={strings.guideTipTitle}>
+          <p>{guide.tip.text}</p>
         </GuideBlock>
       )}
       {guide.when && (

@@ -25,6 +25,7 @@ describe('tile map', () => {
         overlay={null}
         overlayRef={createRef()}
         overlayTitle=""
+        closeLabel=""
       />,
     );
     await waitFor(() => expect(onFail).toHaveBeenCalled());

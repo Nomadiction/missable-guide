@@ -24,6 +24,10 @@ export function classifyFactVisibility(
   if (fact.spoiler >= ENDING_LEVEL) {
     return 'ending';
   }
-  const reached = settings.chapter === STORY_DONE || fact.chapter_min <= settings.chapter;
-  return settings.spoilerMode === 'all' || reached ? 'shown' : 'until-chapter';
+  return isChapterOpen(fact.chapter_min, settings) ? 'shown' : 'until-chapter';
+}
+
+// Whether the player has reached the chapter or asked to see everything.
+export function isChapterOpen(number: number, settings: Pick<AppSettings, 'chapter' | 'spoilerMode'>): boolean {
+  return settings.spoilerMode === 'all' || settings.chapter === STORY_DONE || number <= settings.chapter;
 }

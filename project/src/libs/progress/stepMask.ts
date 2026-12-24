@@ -1,4 +1,4 @@
-import type { GuideStep } from '../../../libs/bundle/bundleTypes';
+import type { GuideStep } from '../bundle/bundleTypes';
 
 // Step 1 is the lowest bit, as check_mark_storage in scripts/id_stability.py counts. Step numbers end at 30, so a mask
 // stays a positive number.

@@ -8,13 +8,14 @@ export interface ScreenTitleProps {
 }
 
 // Focus moves to the new heading when a screen opens, so a screen reader starts reading where the screen did. A new
-// title or new query parameters on the same screen (a language change, a search being typed) leave focus alone.
+// title or new query parameters on the same screen (a language change, a search being typed) leave focus alone. The
+// page keeps its scroll, or the way back would end at the top instead of the place the player left.
 export function ScreenTitle({ text, ref }: ScreenTitleProps) {
   const ownRef = useRef<HTMLHeadingElement>(null);
   const titleRef = ref ?? ownRef;
   const { pathname } = useLocation();
   useEffect(() => {
-    titleRef.current?.focus();
+    titleRef.current?.focus({ preventScroll: true });
   }, [pathname, titleRef]);
   return (
     <h1 className="kit-screen-title" ref={titleRef} tabIndex={-1}>

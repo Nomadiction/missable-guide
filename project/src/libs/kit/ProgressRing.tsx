@@ -1,3 +1,5 @@
+import type { CSSProperties } from 'react';
+
 export interface ProgressRingProps {
   // From 0 to 1.
   share: number;
@@ -17,14 +19,14 @@ export function ProgressRing({ share, size = 'small' }: ProgressRingProps) {
       focusable="false"
     >
       <circle className="kit-ring-track" cx="20" cy="20" r="17" />
-      {/* The length is counted as 1, so the offset is the share that is missing. */}
+      {/* The length is counted as 1, so the styles draw a share of it. */}
       <circle
         className="kit-ring-value"
         cx="20"
         cy="20"
         r="17"
         pathLength={1}
-        style={{ strokeDashoffset: 1 - shown }}
+        style={{ '--share': shown } as CSSProperties}
       />
     </svg>
   );

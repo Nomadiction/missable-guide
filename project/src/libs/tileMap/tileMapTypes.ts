@@ -22,6 +22,8 @@ export interface TileMapBaseProps {
   points: TileMapPoint[];
   // Spots the first view frames when no point is drawn, such as the other layers of the same place.
   frame: TileMapSpot[];
+  // A way drawn from spot to spot under the markers, such as a route. Fewer than two spots draw nothing.
+  line?: TileMapSpot[];
   pickedIds: string[];
   // A tap on a marker gives its point, a tap on points no zoom can part gives them all.
   onPick: (ids: string[]) => void;

@@ -12,6 +12,10 @@ export function useKeepFocusOutOfBars(tabs: RefObject<HTMLElement | null>) {
       if (!(target instanceof HTMLElement) || !target.matches(':focus-visible')) {
         return;
       }
+      // The app focuses a title itself when a screen opens, and the way back keeps the place the player left.
+      if (target.tabIndex < 0) {
+        return;
+      }
       const notices = document.querySelector(NOTICES_SELECTOR);
       if ([tabs.current, notices].some((bar) => bar?.contains(target))) {
         return;

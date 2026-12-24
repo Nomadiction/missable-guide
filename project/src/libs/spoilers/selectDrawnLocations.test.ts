@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 
-import { MAIN_FILE } from '../../../test/fixtures/bundleFixture';
-import { CHAPTER_TWO } from '../../../test/fixtures/settingsFixture';
-import { pickById } from '../../../test/pickById';
+import { MAIN_FILE } from '../../test/fixtures/bundleFixture';
+import { CHAPTER_TWO } from '../../test/fixtures/settingsFixture';
+import { pickById } from '../../test/pickById';
 import { selectDrawnLocations } from './selectDrawnLocations';
 
 const PIER_CARD = pickById(MAIN_FILE.locations, 'pier-card');

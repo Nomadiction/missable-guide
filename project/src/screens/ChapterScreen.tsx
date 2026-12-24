@@ -1,6 +1,6 @@
 import { useParams } from 'react-router';
 
-import type { MainFile } from '../libs/bundle/bundleTypes';
+import type { MainFile, Mission } from '../libs/bundle/bundleTypes';
 import type { Strings } from '../libs/i18n/constants/strings';
 import type { PlayerChapter } from '../libs/settings/settingsTypes';
 import type { ReadyBundle } from '../libs/bundle/BundleView';
@@ -21,6 +21,8 @@ import { combineStatus } from '../libs/progress/combineStatus';
 import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
+import { CardList } from '../libs/kit/CardList';
+import { LinkCard } from '../libs/kit/LinkCard';
 import { buildPath } from '../libs/routing/buildPath';
 import { BEFORE_STORY } from '../libs/bundle/constants/chapters';
 import { STORY_DONE } from '../libs/settings/constants/storyDone';
@@ -28,15 +30,19 @@ import { readStoryChapter } from '../libs/settings/readStoryChapter';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
 import { ChapterSwitch } from '../modules/chapters/components/ChapterSwitch';
+import { NextStepSection } from '../modules/chapters/components/NextStepSection';
 import { CHAPTER_ART } from '../modules/chapters/constants/chapterArt';
 import { POSTGAME_TOPIC_IDS, PREGAME_TOPIC_GROUP } from '../modules/chapters/constants/chapterBlocks';
 import { countGoneItems } from '../modules/chapters/helpers/countGoneItems';
+import { leaveOutNextStep } from '../modules/chapters/helpers/leaveOutNextStep';
+import { selectNextStep } from '../modules/chapters/helpers/selectNextStep';
 import { selectChapterView } from '../modules/chapters/helpers/selectChapterView';
 import type { ChapterView } from '../modules/chapters/helpers/selectChapterView';
 import { SOLE_SPOILER_NUMBER } from '../modules/facts/constants/soleSpoiler';
 import { EndingSpoiler } from '../modules/facts/components/EndingSpoiler';
 import { FactList } from '../modules/facts/components/FactList';
 import { GuideList } from '../modules/guides/components/GuideList';
+import { MissionDigest } from '../modules/missions/components/MissionDigest';
 import { MissionList } from '../modules/missions/components/MissionList';
 import { nameMission } from '../modules/missions/helpers/nameMission';
 import { ReferenceTopicList } from '../modules/reference/components/ReferenceTopicList';
@@ -120,10 +126,18 @@ function ChapterBody({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
   const strings = useStrings();
   const settings = useChosenSettings();
   const progress = useProgress();
+  // It waits for the marks, since a guess made before them would change under the finger.
+  const isAsked =
+    view.chapter.number === readStoryChapter(settings.chapter) &&
+    combineStatus(progress.statuses, ['missions', 'facts', 'steps']) === 'ready';
+  const next = isAsked ? selectNextStep(view, bundle.data.chapters, progress) : null;
+  const nameChapterMission = (mission: Mission) => nameMission(mission, settings, strings);
   return (
     <>
       <ProgressReadNotice records={['missions', 'facts', 'steps']} />
-      <GoneSection view={view} bundle={bundle} />
+      {/* Only in the player's own chapter: elsewhere they look back or ahead, and nothing there is next. */}
+      {next && <NextStepSection next={next} nameMission={nameChapterMission} />}
+      <GoneSection view={next ? leaveOutNextStep(view, next) : view} bundle={bundle} />
       {view.tips.length > 0 && (
         <Section title={strings.chapterFirstTitle}>
           <TipCarousel label={strings.chapterFirstTitle} items={view.tips} />
@@ -135,15 +149,8 @@ function ChapterBody({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
         </Section>
       )}
       <Section title={strings.chapterMissionsTitle}>
-        {progress.statuses.missions === 'ready' && view.missions.length > 0 && (
-          <HintText>
-            {strings.missionsDoneOf(
-              view.missions.filter((mission) => progress.doneMissions.has(mission.id)).length,
-              view.missions.length,
-            )}
-          </HintText>
-        )}
-        <MissionList
+        <MissionDigest
+          isRead={progress.statuses.missions === 'ready'}
           label={strings.chapterMissionsTitle}
           missions={view.missions}
           settings={settings}
@@ -255,6 +262,18 @@ function ChapterIndex({ data, stage }: { data: MainFile; stage: StoryStage }) {
         </>
       )}
       {stage === 'after' && <HintText>{strings.postgameHint}</HintText>}
+      {stage === 'after' && (
+        <CardList label={strings.planTitle}>
+          <LinkCard
+            title={strings.planTitle}
+            titleId="plan-card"
+            to={buildPath('plan')}
+            text={strings.planCardText}
+            meta={strings.planCardMeta}
+            tone="accent"
+          />
+        </CardList>
+      )}
       {stage === 'after' && postgameTopics.length > 0 && (
         <ReferenceTopicList label={strings.postgameTitle} topics={postgameTopics} settings={settings} />
       )}

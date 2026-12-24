@@ -14,7 +14,7 @@ export const SECTION_PREFIXES = {
     '/endings',
     '/trophies',
   ],
-  progress: ['/progress', '/bookmarks'],
+  progress: ['/progress', '/plan', '/bookmarks'],
 } as const;
 
 export type AppSection = keyof typeof SECTION_PREFIXES;

@@ -16,6 +16,7 @@ import { MapScreen } from '../screens/MapScreen';
 import { MissionScreen } from '../screens/MissionScreen';
 import { NotFoundScreen } from '../screens/NotFoundScreen';
 import { PatchesScreen } from '../screens/PatchesScreen';
+import { PlanScreen } from '../screens/PlanScreen';
 import { ProgressScreen } from '../screens/ProgressScreen';
 import { BookmarksScreen } from '../screens/BookmarksScreen';
 import { ReferenceScreen } from '../screens/ReferenceScreen';
@@ -65,6 +66,7 @@ export function listAppRoutes(kitScreen: ReactElement | null): RouteObject[] {
             { path: ROUTES.map, element: <MapScreen /> },
             { path: ROUTES.mapPlace, element: <MapScreen /> },
             { path: ROUTES.progress, element: <ProgressScreen /> },
+            { path: ROUTES.plan, element: <PlanScreen /> },
             { path: ROUTES.bookmarks, element: <BookmarksScreen /> },
             { path: ROUTES.sources, element: <SourcesScreen /> },
             { path: ROUTES.patches, element: <PatchesScreen /> },

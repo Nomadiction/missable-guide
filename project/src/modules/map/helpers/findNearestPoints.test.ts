@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { MAIN_FILE } from '../../../test/fixtures/bundleFixture';
 import { pickById } from '../../../test/pickById';
 import { findNearestPoints } from './findNearestPoints';
-import type { DrawnLocation } from './selectDrawnLocations';
+import type { DrawnLocation } from '../../../libs/spoilers/selectDrawnLocations';
 
 const PIER_CARD = pickById(MAIN_FILE.locations, 'pier-card');
 

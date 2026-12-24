@@ -7,6 +7,7 @@ import { BookmarksProvider } from '../libs/bookmarks/BookmarksProvider';
 import { ProgressProvider } from '../libs/progress/ProgressProvider';
 import { SettingsProvider } from '../libs/settings/SettingsProvider';
 import type { KeyValueStorage } from '../libs/storage/keyValueStorage';
+import { UndoProvider } from '../libs/undo/UndoProvider';
 
 export interface AppProps {
   router: DataRouter;
@@ -21,7 +22,9 @@ export function App({ router, queryClient, storage }: AppProps) {
       <SettingsProvider storage={storage}>
         <ProgressProvider storage={storage}>
           <BookmarksProvider storage={storage}>
-            <RouterProvider router={router} />
+            <UndoProvider>
+              <RouterProvider router={router} />
+            </UndoProvider>
           </BookmarksProvider>
         </ProgressProvider>
       </SettingsProvider>

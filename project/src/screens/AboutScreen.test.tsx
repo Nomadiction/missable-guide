@@ -13,7 +13,7 @@ describe('about page', () => {
     renderAppAt('/settings/about');
     expect(await screen.findByText(/Не связан с Rockstar Games и Take\u2011Two Interactive/)).toBeInTheDocument();
     const privacy = screen.getByRole('region', { name: 'Политика приватности' });
-    expect(privacy).toHaveTextContent('Вопросы: @stashowner. Дата редакции: 18 декабря 2026 г.');
+    expect(privacy).toHaveTextContent('Вопросы: @stashowner. Дата редакции: 24 декабря 2026 г.');
     expect(screen.getByRole('link', { name: '@stashowner' })).toHaveAttribute('href', 'https://t.me/stashowner');
     expect(screen.getByRole('region', { name: 'Лицензии' })).toHaveTextContent('MIT');
   });

@@ -1,6 +1,8 @@
 import { lazy, Suspense, useEffect, useEffectEvent, type ComponentType, type ReactNode, type RefObject } from 'react';
 
+import { IconButton } from '../kit/IconButton';
 import type { LeafletTileMapProps, TileMapBaseProps } from './tileMapTypes';
+import { useDragToDismiss } from './useDragToDismiss';
 import './tileMap.css';
 
 // Leaflet and its styles load only with the first map, so the other screens do not wait for them. Offline the file
@@ -22,13 +24,15 @@ export interface TileMapProps extends TileMapBaseProps {
   overlayRef: RefObject<HTMLElement | null>;
   // Names the overlay, and is shown above the cards of several points, where only the first ones fit.
   overlayTitle: string;
+  closeLabel: string;
   // Under the map and over its caption: what the marker icons mean.
   legend: ReactNode;
 }
 
 // The map over the gtadb tiles with our points. The screen lists the same points as cards, so the picture is hidden
 // from a screen reader, as the scheme is. The frame stays beside Leaflet, so the kit keeps no map library.
-export function TileMap({ caption, overlay, overlayRef, overlayTitle, legend, ...mapProps }: TileMapProps) {
+export function TileMap({ caption, overlay, overlayRef, overlayTitle, closeLabel, legend, ...mapProps }: TileMapProps) {
+  const drag = useDragToDismiss(overlayRef, mapProps.onClearPick);
   return (
     <figure className="tile-map-figure">
       <div className="tile-map">
@@ -46,11 +50,17 @@ export function TileMap({ caption, overlay, overlayRef, overlayTitle, legend, ..
             aria-label={overlayTitle}
             tabIndex={0}
           >
-            {mapProps.pickedIds.length > 1 && (
-              <p className="tile-map-overlay-title" aria-hidden="true">
-                {overlayTitle}
-              </p>
-            )}
+            {/* A finger pulls the panel down by this bar. The button does the same for a mouse and the keyboard. */}
+            <div className="tile-map-overlay-bar" {...drag}>
+              {mapProps.pickedIds.length > 1 && (
+                <p className="tile-map-overlay-title" aria-hidden="true">
+                  {overlayTitle}
+                </p>
+              )}
+            </div>
+            <div className="tile-map-overlay-close">
+              <IconButton label={closeLabel} icon="close" onClick={mapProps.onClearPick} />
+            </div>
             {overlay}
           </section>
         )}

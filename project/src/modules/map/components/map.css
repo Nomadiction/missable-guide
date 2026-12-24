@@ -19,7 +19,7 @@
 }
 
 .map-stage[data-covers='screen']:has(.tile-map) {
-  --map-cover-top: calc(var(--layout-inset-top, 0px) + 10.5rem);
+  --map-cover-top: calc(var(--layout-inset-top, 0px) + 7.5rem);
   /* The button that leads to the lists stands on the tabs. */
   --map-cover-bottom: calc(var(--layout-tabs-room, 0px) + var(--target-control) + var(--space-item));
 
@@ -28,8 +28,17 @@
 
 /* A place has its frame above, so its map leaves the lists below in sight. */
 .map-stage[data-covers='width'] {
-  --map-cover-top: 6.5rem;
+  --map-cover-top: 4rem;
   --map-height: clamp(20rem, 62svh, 40rem);
+}
+
+/* The line that names the chosen collection comes under the chips. */
+.map-stage[data-covers='screen']:has(.tile-map):has(.map-collection-bar) {
+  --map-cover-top: calc(var(--layout-inset-top, 0px) + 11rem);
+}
+
+.map-stage[data-covers='width']:has(.map-collection-bar) {
+  --map-cover-top: 7.5rem;
 }
 
 /* The card of a picked point takes the place of that button. */
@@ -63,6 +72,125 @@
 .map-stage .map-top > :is(div, fieldset, p) {
   min-width: 0;
   margin: 0;
+}
+
+/* One line of the search, or of the chips on the map of a place, with the button of the other filters at its end. */
+.map-stage .map-top {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.map-stage .map-top > * {
+  grid-column: 1 / -1;
+}
+
+.map-stage .map-top > .kit-field,
+.map-stage:not([data-covers='screen']) .map-top > .kit-fieldset {
+  grid-row: 1;
+  grid-column: 1;
+}
+
+.map-stage[data-covers='screen'] .map-top > .map-title {
+  grid-row: 2;
+}
+
+/* The button and its panel are placed apart, and stay one box for a tap outside it. */
+.map-stage .map-top > .map-filter-menu {
+  display: contents;
+}
+
+.map-filter-menu > .kit-icon-button {
+  grid-row: 1;
+  grid-column: 2;
+}
+
+.map-filter-panel {
+  grid-column: 1 / -1;
+  padding-inline: var(--space-screen);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-float);
+  animation: kit-rise var(--motion-quick) var(--motion-ease);
+}
+
+.map-collection-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-snug);
+  padding-inline-start: var(--space-screen);
+  border-radius: var(--radius-chip);
+  background: var(--color-surface);
+}
+
+.map-stage:has(.tile-map) .map-top > .map-collection-bar {
+  box-shadow: var(--shadow-float);
+}
+
+.map-collection-bar .kit-icon-button {
+  box-shadow: none;
+}
+
+.map-collection-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.map-route-toggle {
+  min-height: var(--target-chip);
+  padding-inline: var(--space-item);
+  border: 0;
+  border-radius: var(--radius-chip);
+  background: var(--color-accent-soft);
+  color: var(--color-link);
+  font: inherit;
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.map-route-toggle[aria-pressed='true'] {
+  background: var(--color-accent);
+  color: var(--color-accent-text);
+}
+
+.map-route-bar {
+  padding: var(--space-snug) var(--space-screen) var(--space-screen);
+  background: var(--color-surface);
+}
+
+/* The way on stays in sight while a long card scrolls under it, where the panel has the height for both. */
+@media (min-height: 35em) {
+  .map-stage[data-covers='screen'] .map-route-bar {
+    position: sticky;
+    bottom: 0;
+    z-index: var(--layer-raised);
+  }
+
+  /* The height of that bar, so a control reached by the keyboard stops above it. */
+  .map-stage[data-covers='screen'] .tile-map-overlay:has(.map-route-bar) {
+    scroll-padding-bottom: 7rem;
+  }
+}
+
+.map-route-position {
+  margin: 0 0 var(--space-snug);
+  color: var(--color-hint);
+  font-size: var(--font-size-small);
+}
+
+.map-point-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--space-screen);
+}
+
+.map-point-actions:empty {
+  display: none;
 }
 
 /* What the player typed for comes before what the icons mean. */

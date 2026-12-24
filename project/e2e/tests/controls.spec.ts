@@ -1,8 +1,10 @@
 import { expect, test } from '@playwright/test';
 
+import { startGuide } from './startGuide';
+
 test('controls, game settings and cheat codes open from the controls group', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.goto('./#/group/controls');
   await page.getByRole('list', { name: 'Таблицы' }).getByRole('link', { name: 'Управление' }).click();
   await expect(page.getByRole('heading', { level: 2, name: 'Пешком' })).toBeVisible();

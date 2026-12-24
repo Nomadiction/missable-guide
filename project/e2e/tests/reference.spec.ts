@@ -1,9 +1,11 @@
 import { expect, test, type Page } from '@playwright/test';
 
+import { startGuide } from './startGuide';
+import { buildStoredSettings, SETTINGS_KEY } from './storedSettings';
+
 async function answerFirstLaunch(page: Page, chapter: string) {
   await page.goto('./#/welcome');
-  await page.getByRole('group', { name: 'Где вы сейчас в сюжете' }).getByLabel(chapter).check();
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page, 'ru', chapter);
   // The home screen is the chapter, or life after the story once it is done.
   await expect(page.getByRole('heading', { level: 1, name: /^(Глава|После сюжета)/ })).toBeVisible();
   await page.getByRole('navigation', { name: 'Разделы' }).getByRole('link', { name: 'Темы' }).click();
@@ -70,7 +72,30 @@ test('a long topic narrows to one section and keeps it on reload', async ({ page
   await expect(page.getByRole('region', { name: 'Тир' })).toHaveCount(0);
   await page.reload();
   await expect(page.getByRole('radio', { name: 'Гонки' })).toBeChecked();
-  // The chip starts past the edge of a phone screen, so the row has to bring it into view.
+  // The chip starts past the edge of a phone screen, so the row has to bring it into view. Only the page is scrolled
+  // here, down to the row.
+  await page.getByRole('group', { name: 'Раздел' }).scrollIntoViewIfNeeded();
   await expect(page.getByRole('radio', { name: 'Гонки' })).toBeInViewport({ ratio: 1 });
   await expect(page.getByRole('region', { name: 'Гонки' }).getByRole('article').first()).toBeVisible();
+});
+
+test('the trophies topic names no hidden trophy until its spoiler is opened', async ({ page }) => {
+  const settings = buildStoredSettings('ru', 'done', 'all');
+  await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [SETTINGS_KEY, settings] as const);
+  await page.goto('./#/topic/trophies');
+  await expect(page.getByRole('heading', { level: 1, name: 'Трофеи' })).toBeVisible();
+  const topic = page.getByRole('main');
+  await expect(topic.getByText(/^Называет скрытый трофей/).first()).toBeVisible();
+  for (const name of [
+    'Personal Best',
+    'Paradise Lost',
+    'Ten Pin',
+    'Capital Offense',
+    'Challenging Tank',
+    'The Lone Rider',
+  ]) {
+    await expect(topic).not.toContainText(name);
+  }
+  await topic.getByRole('button', { name: 'Показать спойлер 1', exact: true }).click();
+  await expect(topic).toContainText('Personal Best');
 });

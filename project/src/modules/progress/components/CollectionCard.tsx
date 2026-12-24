@@ -3,17 +3,21 @@ import { joinMenuPath } from '../../../libs/bundle/joinMenuPath';
 import { useStrings } from '../../../libs/i18n/useStrings';
 import { Badge } from '../../../libs/kit/Badge';
 import { BadgeList } from '../../../libs/kit/BadgeList';
+import { Button } from '../../../libs/kit/Button';
 import { CountField } from '../../../libs/kit/CountField';
+import { ExpandableCard } from '../../../libs/kit/ExpandableCard';
 import { FieldList, type FieldListItem } from '../../../libs/kit/FieldList';
 import { HintText } from '../../../libs/kit/HintText';
 import { LinkRow } from '../../../libs/kit/LinkRow';
 import { RowList } from '../../../libs/kit/RowList';
-import { Section } from '../../../libs/kit/Section';
+import { VisuallyHidden } from '../../../libs/kit/VisuallyHidden';
 import type { CollectedCounts } from '../../../libs/progress/progressTypes';
 import { buildPath } from '../../../libs/routing/buildPath';
-import { SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
+import { FLAG_ON, SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
 import { tapFeedback } from '../../../libs/telegram/tapFeedback';
 import { countFullSets } from '../helpers/countFullSets';
+import { useUndo } from '../../../libs/undo/useUndo';
+import { summarizeCollection } from '../helpers/summarizeCollection';
 import { sumCollected } from '../helpers/sumCollected';
 
 export interface CollectionCardProps {
@@ -25,12 +29,37 @@ export interface CollectionCardProps {
   counts: CollectedCounts;
   // Points of this collection on the map. With none the link is left out.
   pointCount: number;
+  hasRoute: boolean;
   onCount: (collectionId: string, count: number) => void;
+  isOpen: boolean;
+  onToggle: () => void;
 }
 
-// One category: how much is marked, where the game counts it, what it gives, and a counter per set or for the whole.
-export function CollectionCard({ category, sets, closedSetIds, counts, pointCount, onCount }: CollectionCardProps) {
+// One category as a line with its ring. Open, it tells where the game counts it and what it gives, and holds a counter
+// per set or one for the whole.
+export function CollectionCard({
+  category,
+  sets,
+  closedSetIds,
+  counts,
+  pointCount,
+  hasRoute,
+  onCount,
+  isOpen,
+  onToggle,
+}: CollectionCardProps) {
   const strings = useStrings();
+  const { offerUndo } = useUndo();
+  const summary = summarizeCollection({ category, sets }, counts);
+  const count = counts[category.id] ?? 0;
+  const markOne = () => {
+    tapFeedback();
+    onCount(category.id, count + 1);
+    offerUndo({
+      text: strings.countChanged(category.title, count + 1),
+      undo: () => onCount(category.id, count),
+    });
+  };
   const collected = sumCollected(category, sets, counts);
   const items: FieldListItem[] = [];
   if (category.total !== undefined) {
@@ -54,7 +83,26 @@ export function CollectionCard({ category, sets, closedSetIds, counts, pointCoun
   }
   const counters = sets.length > 0 ? sets : [category];
   return (
-    <Section title={category.title}>
+    <ExpandableCard
+      title={category.title}
+      value={
+        summary.unit === 'sets'
+          ? strings.fullSetsOf(summary.have, summary.target)
+          : strings.collectedOf(summary.have, summary.target)
+      }
+      share={summary.target > 0 ? summary.have / summary.target : 0}
+      isOpen={isOpen}
+      onToggle={onToggle}
+      action={
+        // Sets are counted apart, so only a collection without them can be raised from its line.
+        sets.length === 0 &&
+        category.total !== undefined && (
+          <Button variant="secondary" disabled={count >= category.total} onClick={markOne}>
+            +1 <VisuallyHidden>{strings.addOne(category.title)}</VisuallyHidden>
+          </Button>
+        )
+      }
+    >
       {category.missable && (
         <BadgeList label={strings.recordTags}>
           <Badge text={strings.missable} tone="warning" />
@@ -68,6 +116,12 @@ export function CollectionCard({ category, sets, closedSetIds, counts, pointCoun
             title={strings.collectionOnMapLink}
             meta={strings.pointCount(pointCount)}
           />
+          {hasRoute && (
+            <LinkRow
+              to={buildPath('map', {}, { [SEARCH_PARAMS.collection]: category.id, [SEARCH_PARAMS.route]: FLAG_ON })}
+              title={strings.collectionRouteLink}
+            />
+          )}
         </RowList>
       )}
       {counters.map((counter) => (
@@ -80,7 +134,7 @@ export function CollectionCard({ category, sets, closedSetIds, counts, pointCoun
           onCount={onCount}
         />
       ))}
-    </Section>
+    </ExpandableCard>
   );
 }
 
@@ -95,6 +149,7 @@ interface SetCounterProps {
 // A closed set keeps its place without its name. A set without a size has nothing to count.
 function SetCounter({ counter, label, closed, counts, onCount }: SetCounterProps) {
   const strings = useStrings();
+  const { dismissUndo } = useUndo();
   if (closed) {
     return <HintText>{strings.lockedSet(counter.chapter_min)}</HintText>;
   }
@@ -111,6 +166,8 @@ function SetCounter({ counter, label, closed, counts, onCount }: SetCounterProps
       onChange={(value) => {
         tapFeedback();
         onCount(counter.id, value);
+        // An undo offered before would put back the count from before this one.
+        dismissUndo();
       }}
     />
   );

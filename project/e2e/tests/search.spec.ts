@@ -1,8 +1,10 @@
 import { expect, test } from '@playwright/test';
 
+import { startGuide } from './startGuide';
+
 test('search finds topics and facts and keeps the query in the address', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.getByRole('link', { name: 'Поиск' }).click();
   // Before the story every starter topic of the real guide is open, so all six are links.
   await expect(page.getByRole('list', { name: 'С чего начать' }).getByRole('link')).toHaveCount(6);
@@ -28,7 +30,7 @@ test('search finds topics and facts and keeps the query in the address', async (
 
 test('a found section opens its topic narrowed to that section', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.getByRole('link', { name: 'Поиск' }).click();
   await page.getByLabel('Что найти').fill('гонки');
   await page.getByRole('list', { name: 'Разделы тем' }).getByRole('link', { name: 'Гонки Активности' }).click();
@@ -38,7 +40,7 @@ test('a found section opens its topic narrowed to that section', async ({ page }
 
 test('search keeps every letter typed at a normal pace and an edit in the middle of a word', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.getByRole('link', { name: 'Поиск' }).click();
   const field = page.getByLabel('Что найти');
   // 80 ms a key is quick typing. WebKit dropped letters at this pace when the field read its value from the address.
@@ -57,7 +59,7 @@ test('search keeps every letter typed at a normal pace and an edit in the middle
 
 test('the header link to search from a filled search opens it empty', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.getByRole('link', { name: 'Поиск' }).click();
   const field = page.getByLabel('Что найти');
   await field.fill('деньги');
@@ -69,7 +71,7 @@ test('the header link to search from a filled search opens it empty', async ({ p
 
 test('the header link empties the field even when tapped before the typed word is drawn', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.getByRole('link', { name: 'Поиск' }).click();
   const field = page.getByLabel('Что найти');
   await expect(field).toBeVisible();

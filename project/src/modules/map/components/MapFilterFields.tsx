@@ -1,57 +1,44 @@
 import { useStrings } from '../../../libs/i18n/useStrings';
-import { CheckboxField } from '../../../libs/kit/CheckboxField';
 import { ChoiceGroup } from '../../../libs/kit/ChoiceGroup';
-import { ToggleRow } from '../../../libs/kit/ToggleRow';
-import { FLAG_OFF, FLAG_ON, SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
+import { SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
 import { useSetSearchParam } from '../../../libs/routing/useSetSearchParam';
-import { ALL_LAYERS } from '../constants/mapLayers';
+import { ALL_LAYERS, getLayerLook } from '../constants/mapLayers';
 import type { MapFilters } from '../hooks/useMapFilters';
 import type { ShownMapPoints } from '../hooks/useMapPoints';
+import { MapFilterMenu } from './MapFilterMenu';
 
 export interface MapFilterFieldsProps {
   filters: MapFilters;
-  canHide: Pick<ShownMapPoints, 'canHideVehicles' | 'canHideDone'>;
-  // Where nothing is ticked, the box that hides ticked points goes once it is off, and focus with it.
-  onBoxGone: () => void;
+  shown: ShownMapPoints;
 }
 
-export function MapFilterFields({ filters, canHide, onBoxGone }: MapFilterFieldsProps) {
+// What the map shows: the layers as chips, which also say what the marker colours mean, and the rest behind a button.
+export function MapFilterFields({ filters, shown }: MapFilterFieldsProps) {
   const strings = useStrings();
   const setSearchParam = useSetSearchParam();
-  const { layers, layer, onlyTakeable, onlyLeft } = filters;
-  const { canHideVehicles, canHideDone } = canHide;
-  const changeOnlyLeft = (on: boolean) => {
-    setSearchParam(SEARCH_PARAMS.onlyLeft, on ? FLAG_ON : null);
-    if (!on && !canHideDone) {
-      onBoxGone();
-    }
-  };
+  const { layers, layer } = filters;
+  const { layerCounts } = shown;
+  // A layer with nothing here is not offered. The chosen one stays, or nothing would say why the map is empty.
+  const offered = layers.filter((name) => layerCounts.has(name) || name === layer);
+  const countAll = [...layerCounts.values()].reduce((total, count) => total + count, 0);
   return (
     <>
+      <MapFilterMenu filters={filters} shown={shown} />
       <ChoiceGroup
         legend={strings.mapLayerLegend}
-        choices={[ALL_LAYERS, ...layers].map((value) => ({
-          value,
-          label: value === ALL_LAYERS ? strings.allLayers : strings.layerName(value),
-        }))}
+        choices={[
+          { value: ALL_LAYERS, label: strings.allLayers, count: countAll },
+          ...offered.map((name) => ({
+            value: name,
+            label: strings.layerName(name),
+            mark: getLayerLook(name),
+            count: layerCounts.get(name) ?? 0,
+          })),
+        ]}
         value={layer}
-        onChange={(next) => setSearchParam(SEARCH_PARAMS.layer, next)}
+        onChange={(next) => setSearchParam(SEARCH_PARAMS.layer, next === ALL_LAYERS ? null : next)}
         look="chips"
       />
-      {(canHideVehicles || canHideDone || onlyLeft) && (
-        <ToggleRow label={strings.filters}>
-          {canHideVehicles && (
-            <CheckboxField
-              label={strings.hideUntakeableVehicles}
-              checked={onlyTakeable}
-              onChange={(on) => setSearchParam(SEARCH_PARAMS.onlyTakeable, on ? null : FLAG_OFF)}
-            />
-          )}
-          {(canHideDone || onlyLeft) && (
-            <CheckboxField label={strings.hideDonePoints} checked={onlyLeft} onChange={changeOnlyLeft} />
-          )}
-        </ToggleRow>
-      )}
     </>
   );
 }

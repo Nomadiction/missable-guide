@@ -9,6 +9,9 @@ export interface ButtonProps {
   wide?: boolean;
   // Makes it a toggle: screen readers say whether it is on, and the label stays the same in both states.
   pressed?: boolean;
+  // Set for a button that shows more of something: whether it does now, and the id of what it changes.
+  expanded?: boolean;
+  controls?: string;
   // The id of the text the button acts on, for a screen with several buttons of the same name.
   describedBy?: string;
   onClick?: () => void;
@@ -23,6 +26,8 @@ export function Button({
   disabled = false,
   wide = false,
   pressed,
+  expanded,
+  controls,
   describedBy,
   onClick,
   ref,
@@ -36,6 +41,8 @@ export function Button({
       type={type}
       disabled={disabled}
       aria-pressed={pressed}
+      aria-expanded={expanded}
+      aria-controls={controls}
       aria-describedby={describedBy}
       onClick={onClick}
     >

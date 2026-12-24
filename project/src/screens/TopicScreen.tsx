@@ -23,6 +23,7 @@ import { FactList } from '../modules/facts/components/FactList';
 import { TopicSectionChips } from '../modules/facts/components/TopicSectionChips';
 import { filterFacts } from '../modules/facts/helpers/filterFacts';
 import { groupFactsBySection } from '../modules/facts/helpers/groupFactsBySection';
+import { opensByTap } from '../modules/facts/helpers/opensByTap';
 import { GuideSection } from '../modules/guides/components/GuideSection';
 import { nameTopic } from '../modules/reference/helpers/nameTopic';
 import { findTopicPicture } from './findTopicPicture';
@@ -114,7 +115,8 @@ function TopicFacts({ bundle, topic, facts }: TopicFactsProps) {
         onChange={(filter, on) => setSearchParam(SEARCH_PARAMS[filter], on ? FLAG_ON : null)}
       />
       <LiveRegion>{groups.length === 0 ? emptyText : ''}</LiveRegion>
-      {groups.map(({ section, facts: groupFacts }) => {
+      {groups.map(({ section, facts: groupFacts }, index) => {
+        const factsAbove = groups.slice(0, index).flatMap((group) => group.facts);
         const list = (
           <FactList
             facts={groupFacts}
@@ -122,6 +124,7 @@ function TopicFacts({ bundle, topic, facts }: TopicFactsProps) {
             patchTitles={mapPatchTitles(bundle.data.patches)}
             sourcesFile={bundle.manifest.sources}
             guides={bundle.data.guides}
+            closedBefore={factsAbove.filter((fact) => opensByTap(fact, settings)).length}
           />
         );
         return section ? (

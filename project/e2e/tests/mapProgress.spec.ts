@@ -2,6 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, type Locator, type Page, test } from '@playwright/test';
 
 import { buildStoredSettings, SETTINGS_KEY } from './storedSettings';
+import { startGuide } from './startGuide';
 
 // Place ids from data/regions that have an official frame, so a file named off its id shows up here.
 const PLACES_WITH_FRAMES = ['vice-city', 'leonida-keys', 'grassrivers', 'port-gellhorn', 'ambrosia', 'mount-kalaga'];
@@ -50,7 +51,7 @@ function pickMarker(markers: Locator[], position: number): Locator {
 
 test('the map draws the tiles with our points, opens a point and a place, and filters by layer', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.getByRole('navigation', { name: 'Разделы' }).getByRole('link', { name: 'Карта' }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Карта' })).toBeVisible();
   await expect(page.getByText(/GTA VI Map Tiles \(CC BY 4\.0\)/)).toBeVisible();
@@ -68,8 +69,8 @@ test('the map draws the tiles with our points, opens a point and a place, and fi
   await expect(page).toHaveURL(/#\/map\/[a-z-]+$/);
   await page.goto('./#/map/leonida-keys');
   await expect(page.getByRole('region', { name: 'Точки здесь' }).getByRole('article').first()).toBeVisible();
-  await page.getByRole('radio', { name: 'Машины', exact: true }).click();
-  await expect(page).toHaveURL(/layer=vehicle/);
+  await page.getByRole('radio', { name: 'Тайники', exact: true }).click();
+  await expect(page).toHaveURL(/layer=stash/);
   await page.screenshot({ path: 'e2e/screenshots/11-map-place.png', fullPage: true });
 });
 
@@ -99,8 +100,9 @@ test('the map finds a place by a misspelled name, keeps a tick after a reload an
   await page.getByLabel('Найти на карте').fill('мидитация');
   await expect(points).not.toHaveCount(1);
   const found = await points.count();
-  // The box follows the address, which changes a frame after the click, so check() would read it too early.
-  await page.getByLabel('Без отмеченных точек').click();
+  await page.getByRole('button', { name: /^Фильтры карты/ }).click();
+  // The whole row turns the switch, so the tap lands on its label.
+  await page.getByRole('group', { name: 'Фильтры карты' }).getByText('Скрыть найденное').click();
   await expect(points).toHaveCount(found - 1);
   await page.screenshot({ path: 'e2e/screenshots/11b-map-search.png', fullPage: true });
 });
@@ -254,7 +256,7 @@ test('a tick that hides a point leaves the map where the player moved it', async
   const markerPlaces = await readPlaces(markers);
   await page
     .getByRole('region', { name: 'Выбранная точка' })
-    .getByRole('button', { name: /^Готово: / })
+    .getByRole('button', { name: /^Готово/ })
     .click();
   await expect(page.getByRole('region', { name: 'Выбранная точка' })).toHaveCount(0);
   await expect(markers).toHaveCount(markerPlaces.length - 1);
@@ -269,7 +271,7 @@ test.describe('without the tiles', () => {
   test('the map gives way to the scheme of plates', async ({ page }) => {
     await page.route('**/tiles/**', (route) => route.abort());
     await page.goto('./#/welcome');
-    await page.getByRole('button', { name: 'Начать' }).click();
+    await startGuide(page);
     await page.goto('./#/map');
     await expect(page.getByText(/Схема своя и условная/)).toBeVisible();
     // The plates come from the bundle's own SVG, so a tap on one checks the scheme and the address together.
@@ -278,29 +280,22 @@ test.describe('without the tiles', () => {
   });
 });
 
-// How much of a row's bar is painted, from 0 to 1: the fill slides, so its right edge is what the player sees.
-async function measureFilledShare(row: Locator): Promise<number> {
-  const track = await row.locator('.kit-progress-bar').boundingBox();
-  const fill = await row.locator('.kit-progress-bar-fill').boundingBox();
-  return track && fill ? (fill.x + fill.width - track.x) / track.width : -1;
-}
-
 test('progress keeps a mark after the app is opened again', async ({ page }) => {
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
+  await startGuide(page);
   await page.getByRole('navigation', { name: 'Разделы' }).getByRole('link', { name: 'Прогресс' }).click();
   const hundred = page.getByRole('list', { name: 'По коллекциям' });
   await expect(hundred.getByRole('listitem').first()).toBeVisible();
   const meditations = page.getByRole('region', { name: 'Медитации' });
+  await meditations.getByRole('button', { name: /^Медитации/ }).click();
   await meditations.getByRole('button', { name: /^\+1 к счётчику/ }).click();
   await expect(meditations.getByRole('spinbutton')).toHaveValue('1');
   await expect(page.getByRole('region', { name: 'Коллекции для 100%' })).toContainText('1%');
-  const row = hundred.getByRole('listitem').filter({ hasText: 'Медитации' });
-  await expect(row).toContainText('1 из 15');
-  await expect.poll(() => measureFilledShare(row)).toBeCloseTo(1 / 15, 2);
+  await expect(meditations.getByRole('button', { name: /^Медитации/ })).toContainText('1 из 15');
   await page.screenshot({ path: 'e2e/screenshots/12-progress.png' });
+  // The open collection is in the address, so the reload keeps it as well.
   await page.reload();
-  await expect(page.getByRole('region', { name: 'Медитации' }).getByRole('spinbutton')).toHaveValue('1');
+  await expect(meditations.getByRole('spinbutton')).toHaveValue('1');
 });
 
 test('a tick in the list of what a chapter takes away is there after the app is opened again', async ({ page }) => {
@@ -323,8 +318,8 @@ test('a tick in the list of what a chapter takes away is there after the app is 
 test('progress fits a 320 px screen with the longest counter name', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 640 });
   await page.goto('./#/welcome');
-  await page.getByRole('button', { name: 'Начать' }).click();
-  await page.goto('./#/progress');
+  await startGuide(page);
+  await page.goto('./#/progress?open=waink');
   await expect(page.getByRole('spinbutton', { name: 'Достопримечательности' })).toBeVisible();
   // "Достопримечательности" is one long word: if its grid column cannot shrink, "+1" sits off the screen. The width is
   // clientWidth, as a phone browser widens innerWidth to fit wide content and would hide the overflow.
@@ -367,4 +362,105 @@ test('every chapter opens under its official frame with the credit, an ending on
     const frame = page.locator('figure').filter({ hasText: 'Официальный кадр, © Rockstar Games.' });
     await expect.poll(() => frame.locator('img').evaluate((image: HTMLImageElement) => image.naturalWidth)).toBe(720);
   }
+});
+
+test.describe('the card of a point over the map', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+      key: SETTINGS_KEY,
+      value: buildStoredSettings('ru', 'done', 'all'),
+    });
+  });
+
+  const findCard = (page: Page) => page.getByRole('region', { name: 'Выбранная точка' });
+
+  async function readBox(element: Locator) {
+    const box = await element.boundingBox();
+    if (!box) {
+      throw new Error('The element is not on the screen.');
+    }
+    return { top: box.y, bottom: box.y + box.height, middle: box.x + box.width / 2 };
+  }
+
+  // Opens the route of a collection and checks that its first two stops stand between the controls and the card.
+  async function walkTwoStops(page: Page): Promise<void> {
+    // The card stands in its place at once, so it is not measured on its way up.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('./#/map?collection=meditations&route=1');
+    await waitForStillMap(page);
+    const next = page.getByRole('button', { name: /^Следующая точка/ });
+    // The first stop is picked by the route itself, the second by the button.
+    for (const position of [1, 2]) {
+      await expect(findCard(page)).toContainText(`Точка ${position} из`);
+      await expect
+        .poll(async () => {
+          // Null while Leaflet draws the markers again.
+          const marker = await page.locator('.tile-map-marker [data-picked]').boundingBox();
+          const controls = await readBox(page.locator('.map-top'));
+          const card = await readBox(findCard(page));
+          return marker !== null && marker.y >= controls.bottom && marker.y + marker.height <= card.top;
+        })
+        .toBe(true);
+      if (position === 1) await next.click();
+    }
+  }
+
+  test('a route keeps its stop in sight in the largest text', async ({ page }) => {
+    await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+      key: SETTINGS_KEY,
+      value: buildStoredSettings('ru', 'done', 'all', 'largest'),
+    });
+    await walkTwoStops(page);
+    await expect(page.locator('html')).toHaveAttribute('data-text-size', 'largest');
+  });
+
+  test('the keyboard finds no control of a route card under the button that stays in sight', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await walkTwoStops(page);
+    const card = findCard(page);
+    const bar = page.locator('.map-route-bar');
+    const controls = await card.locator('.map-point-actions :is(a, button)').all();
+    expect(controls.length).toBeGreaterThan(1);
+    for (const control of controls) {
+      await control.focus();
+      const { bottom } = await readBox(control);
+      expect(bottom).toBeLessThanOrEqual((await readBox(bar)).top + 1);
+    }
+  });
+
+  test('a low screen leaves the card its height, and nothing covers the button that closes it', async ({ page }) => {
+    await page.setViewportSize({ width: 844, height: 390 });
+    await page.goto('./#/map?collection=meditations&route=1');
+    await waitForStillMap(page);
+    const { top, bottom } = await readBox(findCard(page));
+    expect(bottom - top).toBeGreaterThanOrEqual(150);
+    await findCard(page).getByRole('button', { name: 'Закрыть карточку' }).click();
+    await expect(findCard(page)).toHaveCount(0);
+  });
+
+  test('a route keeps its stop in sight, and the note about a tick covers no button of it', async ({ page }) => {
+    await walkTwoStops(page);
+    await findCard(page).getByRole('button', { name: 'Готово' }).click();
+    const note = await readBox(page.locator('.kit-toast'));
+    const card = await readBox(findCard(page));
+    expect(note.bottom).toBeLessThanOrEqual(card.top);
+  });
+
+  test('a pull down closes it, and a slip of the finger does not', async ({ page }) => {
+    await page.goto('./#/map');
+    await waitForStillMap(page);
+    await page.locator('.tile-map-dot').first().click();
+    const pull = async (distance: number) => {
+      const bar = await readBox(page.locator('.tile-map-overlay-bar'));
+      await page.mouse.move(bar.middle, bar.top + 6);
+      await page.mouse.down();
+      await page.mouse.move(bar.middle, bar.top + 6 + distance, { steps: 4 });
+      await page.mouse.up();
+    };
+    await expect(findCard(page)).toBeVisible();
+    await pull(30);
+    await expect(findCard(page)).toHaveCSS('translate', 'none');
+    await pull(100);
+    await expect(findCard(page)).toHaveCount(0);
+  });
 });

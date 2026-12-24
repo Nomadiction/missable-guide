@@ -24,6 +24,7 @@ import { isQueryTooShort } from '../libs/textSearch/isQueryTooShort';
 import { FactList } from '../modules/facts/components/FactList';
 import { GuideList } from '../modules/guides/components/GuideList';
 import { LocationList } from '../modules/map/components/LocationList';
+import { buildPointPath } from '../modules/map/helpers/buildPointPath';
 import { PlaceList } from '../modules/map/components/PlaceList';
 import { MissionList } from '../modules/missions/components/MissionList';
 import { ReferenceTopicList } from '../modules/reference/components/ReferenceTopicList';
@@ -129,7 +130,13 @@ const SearchResults = memo(function SearchResults({ data, manifest, query }: Sea
       )}
       {results.points.length > 0 && (
         <Section title={strings.searchPoints}>
-          <LocationList label={strings.searchPoints} locations={results.points} settings={settings} />
+          <LocationList
+            label={strings.searchPoints}
+            locations={results.points}
+            guides={data.guides}
+            settings={settings}
+            leadToMap={(location) => buildPointPath(location, settings)}
+          />
         </Section>
       )}
       {results.vehicles.length > 0 && (
@@ -141,7 +148,11 @@ const SearchResults = memo(function SearchResults({ data, manifest, query }: Sea
         <Section title={strings.searchCollections}>
           <RowList label={strings.searchCollections}>
             {results.collections.map((collection) => (
-              <LinkRow key={collection.id} to={buildPath('progress')} title={collection.title} />
+              <LinkRow
+                key={collection.id}
+                to={buildPath('progress', {}, { [SEARCH_PARAMS.openCollection]: collection.id })}
+                title={collection.title}
+              />
             ))}
           </RowList>
         </Section>

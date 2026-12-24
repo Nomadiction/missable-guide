@@ -23,6 +23,7 @@ import {
   ZOOM_SNAP,
 } from './constants/tileGrid';
 import { findGroupZoom } from './findGroupZoom';
+import { findSoloZoom } from './findSoloZoom';
 import { groupNearPoints, type PointGroup } from './groupNearPoints';
 import { isGroupDone } from './isGroupDone';
 import { shouldRefit } from './shouldRefit';
@@ -57,6 +58,7 @@ const FIT_PADDING_PX = 32;
 export default function LeafletTileMap({
   points,
   frame,
+  line,
   pickedIds,
   onPick,
   onClearPick,
@@ -142,6 +144,18 @@ export default function LeafletTileMap({
 
   useEffect(() => drawMarkers(), [points, pickedIds]);
 
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !line || line.length < 2) {
+      return undefined;
+    }
+    // Colour and dashes come from the styles, which know the theme.
+    const way = L.polyline(line.map(toLatLng), { className: 'tile-map-line', interactive: false }).addTo(map);
+    return () => {
+      way.remove();
+    };
+  }, [line]);
+
   const pickedKey = pickedIds.join(' ');
   useEffect(() => {
     const map = mapRef.current;
@@ -152,8 +166,20 @@ export default function LeafletTileMap({
     measureAgain(map);
     const mapHeight = map.getSize().y;
     const coveredHeight = mapHeight - (overlayRef.current?.offsetTop ?? mapHeight);
+    const coveredTop = readCovered(map, 'top');
+    // A point picked off the map, by a link or in a list, may be lost in a number, so the map comes closer to it.
+    const soloZoom = pickedIds.length === 1 ? findSoloZoom(picked.id, points, map.getZoom()) : null;
+    if (soloZoom !== null) {
+      const coveredShift = L.point(0, (coveredHeight - coveredTop) / 2);
+      map.setView(
+        map.unproject(map.project(toLatLng(picked), soloZoom).add(coveredShift), soloZoom),
+        soloZoom,
+        readPanMotion(),
+      );
+      return;
+    }
     map.panInside(toLatLng(picked), {
-      paddingTopLeft: [GROUP_SIZE_PX, GROUP_SIZE_PX + readCovered(map, 'top')],
+      paddingTopLeft: [GROUP_SIZE_PX, GROUP_SIZE_PX + coveredTop],
       paddingBottomRight: [GROUP_SIZE_PX, GROUP_SIZE_PX + coveredHeight],
       ...readPanMotion(),
     });
