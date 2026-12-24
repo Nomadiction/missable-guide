@@ -32,6 +32,8 @@ test('a screen opens at its top, and going back returns to the same place of the
 });
 
 test('a filter changes the list and leaves the screen where it was', async ({ page }) => {
+  // Without motion the screen stands in its place at once, so the card is not measured while it still rises.
+  await page.emulateMedia({ reducedMotion: 'reduce' });
   await openAsPlayer(page, '#/progress');
   const card = page.getByRole('button', { name: /^Фламинго с кокаином/ });
   await card.scrollIntoViewIfNeeded();

@@ -126,7 +126,7 @@ html {
 }
 
 /* Hidden while a whole screen waits: the data would push it down the screen, a footer appearing later moves nothing. */
-.app-layout-main:has(.kit-screen-skeleton) + .app-layout-footer {
+.app-layout-main:has(.kit-screen-skeleton) ~ .app-layout-footer {
   display: none;
 }
 

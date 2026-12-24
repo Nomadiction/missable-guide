@@ -86,6 +86,7 @@ test.describe('with the guide file slow to come', () => {
       // Seen first, so the check below covers the moment the data replaces it.
       const skeleton = page.getByRole('status', { name: /^Загружаем/ });
       await expect(skeleton.first()).toBeVisible();
+      await expect(page.getByRole('contentinfo')).toBeHidden();
       await expect(skeleton).toHaveCount(0);
       await expect(page.getByRole('contentinfo')).toBeVisible();
       expect(await sumLayoutShifts(page)).toBeLessThan(CLS_LIMIT);
