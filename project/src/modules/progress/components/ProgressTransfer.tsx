@@ -29,7 +29,8 @@ export function ProgressTransfer({ data, replacements }: ProgressTransferProps) 
   const [isCodeShown, setIsCodeShown] = useState(false);
   const [pasted, setPasted] = useState('');
   if (!marksCode) {
-    return null;
+    // The marks are read after the guide, and what stands below must not jump when the button comes.
+    return <div className="progress-transfer progress-transfer-waiting" />;
   }
   const copyCode = async () => {
     try {

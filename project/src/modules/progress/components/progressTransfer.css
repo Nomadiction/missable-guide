@@ -2,6 +2,11 @@
   margin-bottom: var(--space-item);
 }
 
+/* As tall as the closed button it holds the place of (.kit-disclosure-button in kit.css). */
+.progress-transfer-waiting {
+  height: calc(var(--target-control) - var(--space-snug));
+}
+
 /* What copies the code comes first, what takes one in second, each a step apart. */
 .progress-transfer-stack {
   display: grid;

@@ -97,12 +97,14 @@ test.describe('under the clock and the buttons of Telegram', () => {
 });
 
 test('a saved change of language moves nothing on the settings screen', async ({ page }) => {
+  // Without motion the screen stands in its place at once.
+  await page.emulateMedia({ reducedMotion: 'reduce' });
   await openAsReturningPlayer(page, '#/settings');
   const readPlaces = () =>
     page
       .locator('main :is(fieldset, button[type="submit"], h2)')
       .evaluateAll((found) => found.map((element) => element.getBoundingClientRect().top + window.scrollY));
-  await expect(page.getByRole('heading', { level: 2 })).toHaveCount(2);
+  await expect(page.getByRole('button', { name: 'Сохранить' })).toBeVisible();
   const places = await readPlaces();
   await page.getByLabel('English').check();
   await page.getByRole('button', { name: 'Сохранить' }).click();

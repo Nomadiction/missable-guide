@@ -52,6 +52,42 @@ test('another language moves nothing on the first question, whose button the fin
   expect(await readBoxes()).toEqual(russian);
 });
 
+test.describe('on a slow network', () => {
+  // WebKit does not route requests of a page a service worker controls, so the worker stays off for this check.
+  test.use({ serviceWorkers: 'block' });
+
+  for (const width of [320, 412]) {
+    test(`the chapters come and move nothing on the first question, ${width} px wide`, async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.setViewportSize({ width, height: 839 });
+      let letBundleThrough = () => {};
+      const isAllowed = new Promise<void>((resolve) => {
+        letBundleThrough = resolve;
+      });
+      await page.route('**/bundle/**', async (route) => {
+        await isAllowed;
+        await route.continue();
+      });
+      await page.goto('./#/welcome');
+      const readTops = () =>
+        page
+          .locator('.kit-pager :is(fieldset:first-of-type, .kit-step-actions), .app-layout-footer')
+          .evaluateAll((found) =>
+            found
+              .filter((element) => !element.closest('[inert]'))
+              .map((element) => element.getBoundingClientRect().top),
+          );
+      await expect(page.getByRole('button', { name: 'Дальше' })).toBeVisible();
+      await expect(page.getByLabel('Глава 5')).toHaveCount(0);
+      const tops = await readTops();
+      expect(tops).toHaveLength(3);
+      letBundleThrough();
+      await expect(page.getByLabel('Глава 5')).toBeAttached();
+      expect(await readTops()).toEqual(tops);
+    });
+  }
+});
+
 test('a finger turns the first questions both ways', async ({ page, browserName }) => {
   test.skip(browserName !== 'chromium', 'Only Chromium lets a test send a real drag of the finger.');
   await page.goto('./#/welcome');
