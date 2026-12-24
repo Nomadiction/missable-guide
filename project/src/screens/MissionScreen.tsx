@@ -12,7 +12,6 @@ import { FieldList } from '../libs/kit/FieldList';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { RecordActions } from '../libs/kit/RecordActions';
 import { RowList } from '../libs/kit/RowList';
-import { toRockstarFrame } from '../libs/art/toRockstarFrame';
 import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { buildPath } from '../libs/routing/buildPath';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
@@ -52,7 +51,7 @@ function MissionContent({ bundle }: { bundle: ReadyBundle }) {
       settings={settings}
       title={mission.title}
       neutralTitle={nameMission(mission, settings, strings)}
-      picture={toRockstarFrame(CHAPTER_ART[mission.chapter], strings.rockstarFrameCredit)}
+      imageUrl={CHAPTER_ART[mission.chapter]}
       eyebrow={chapter && strings.chapter(chapter.number)}
     >
       <MissionDetails bundle={bundle} mission={mission} missionsById={missionsById} />

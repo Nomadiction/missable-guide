@@ -231,17 +231,15 @@ describe('chapter home', () => {
     );
   });
 
-  it('heads an opened chapter with its official frame and credit, and a chapter without a frame with none', async () => {
+  it('heads an opened chapter with its frame, and a chapter without a frame with none', async () => {
     const { user } = renderAppAt('/');
     const heading = await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' });
-    const hero = heading.closest('figure');
-    expect(hero?.querySelector('img')).toHaveAttribute('src', '/chapter-2.webp');
-    expect(within(hero as HTMLElement).getByText('Официальный кадр, © Rockstar Games.')).toBeInTheDocument();
+    expect(heading.closest('.kit-screen-hero')?.querySelector('img')).toHaveAttribute('src', '/chapter-2.webp');
     await user.click(
       within(screen.getByRole('navigation', { name: 'Другие главы' })).getByRole('link', { name: 'Глава 1' }),
     );
     expect(await screen.findByRole('heading', { level: 1, name: 'Глава 1: название' })).toBeInTheDocument();
-    expect(screen.queryByText('Официальный кадр, © Rockstar Games.')).not.toBeInTheDocument();
+    expect(document.querySelector('.kit-screen-hero img')).not.toBeInTheDocument();
   });
 
   it('switches to a neighbouring chapter and keeps a later one closed', async () => {

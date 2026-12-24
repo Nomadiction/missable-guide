@@ -1,4 +1,4 @@
-import { act, screen, within } from '@testing-library/react';
+import { act, fireEvent, screen, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { useTelegramBackButton } from '../libs/telegram/useTelegramBackButton';
@@ -28,6 +28,59 @@ describe('Telegram back button', () => {
     act(() => lastBackButton()[1]?.());
     expect(await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' })).toBeInTheDocument();
     expect(router.state.historyAction).toBe('REPLACE');
+  });
+});
+
+describe('search and settings buttons', () => {
+  beforeEach(() => {
+    installFakeBundleServer();
+  });
+
+  it('leave out the settings on their own screen, and keep the search on its own to start it over', async () => {
+    const { router } = renderAppAt('/settings');
+    await screen.findByRole('heading', { level: 1, name: 'Настройки' });
+    const readNames = () =>
+      within(screen.getByRole('navigation', { name: 'Поиск и настройки' }))
+        .getAllByRole('link')
+        .map((link) => link.textContent);
+    expect(readNames()).toEqual(['Поиск']);
+    await act(() => router.navigate('/search'));
+    expect(readNames()).toEqual(['Поиск', 'Настройки']);
+  });
+});
+
+describe('a sideways move of the finger', () => {
+  beforeEach(() => {
+    installFakeBundleServer();
+  });
+
+  const swipe = (distance: number) => {
+    const main = screen.getByRole('main');
+    fireEvent.touchStart(main, { touches: [{ clientX: 400, clientY: 300 }] });
+    fireEvent.touchEnd(main, { changedTouches: [{ clientX: 400 + distance, clientY: 300 }] });
+  };
+
+  it('turns from topics to progress and to the map, and does nothing on the map itself', async () => {
+    const { router } = renderAppAt('/reference');
+    await screen.findByRole('heading', { level: 1, name: 'Темы' });
+    swipe(-150);
+    expect(await screen.findByRole('heading', { level: 1, name: 'Прогресс' })).toBeInTheDocument();
+    swipe(-150);
+    expect(router.state.location.pathname).toBe('/progress');
+    swipe(150);
+    expect(await screen.findByRole('heading', { level: 1, name: 'Темы' })).toBeInTheDocument();
+    swipe(150);
+    expect(await screen.findByRole('heading', { level: 1, name: 'Карта' })).toBeInTheDocument();
+    swipe(-150);
+    expect(router.state.location.pathname).toBe('/map');
+  });
+
+  it('turns the chapters at home', async () => {
+    const { router } = renderAppAt('/chapter/2');
+    await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' });
+    swipe(150);
+    expect(await screen.findByRole('heading', { level: 1, name: 'Глава 1: название' })).toBeInTheDocument();
+    expect(router.state.location.state).toEqual({ side: 'left' });
   });
 });
 

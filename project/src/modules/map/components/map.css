@@ -1,5 +1,11 @@
-/* Lengths, so the map reads them in pixels whatever they are made of. */
+/* Lengths, so the map reads them in pixels whatever they are made of. MapStage measures the upper one. */
 @property --map-cover-top {
+  syntax: '<length>';
+  inherits: true;
+  initial-value: 0px;
+}
+
+@property --map-cover-right {
   syntax: '<length>';
   inherits: true;
   initial-value: 0px;
@@ -11,105 +17,289 @@
   initial-value: 0px;
 }
 
-/* The map of the state fills the screen, and its search and filters float over it. Without tiles the same controls
-   stand in the flow over the scheme. */
+/* The map fills the screen and stands still. Its controls float over it, and the page scrolls the sheet with the lists
+   up over both, so the map is where the player left it once the sheet is down again. Without tiles the same controls
+   stand in the flow over the scheme, and the lists under it. */
 .map-stage:has(.tile-map) {
-  position: relative;
-  margin-inline: calc(-1 * var(--space-screen));
+  /* The two round buttons and the gaps around them. */
+  --map-tools-height: calc(2 * var(--target-control) + 3 * var(--space-snug));
+  /* How much of the sheet looks out from under the map: its head, clear of the tabs. */
+  --map-sheet-peek: calc(var(--layout-tabs-room, 0px) + 4rem);
+  --map-cover-bottom: var(--map-sheet-peek);
+  /* The column of round buttons and the gap beside it. */
+  --map-cover-right: calc(var(--space-screen) + var(--target-control) - var(--space-snug));
+
+  display: grid;
+  grid-template-rows: var(--map-height) auto;
+  grid-template-columns: minmax(0, 1fr);
+  margin: calc(-1 * (var(--layout-inset-top, 0px) + var(--space-screen))) calc(-1 * var(--space-screen)) 0;
 }
 
-.map-stage[data-covers='screen']:has(.tile-map) {
-  --map-cover-top: calc(var(--layout-inset-top, 0px) + 7.5rem);
-  /* The button that leads to the lists stands on the tabs. */
-  --map-cover-bottom: calc(var(--layout-tabs-room, 0px) + var(--target-control) + var(--space-item));
-
-  margin-top: calc(-1 * (var(--layout-inset-top, 0px) + var(--space-screen)));
+/* While a name is typed its matches matter as much as the map, so the sheet comes up halfway. */
+.map-stage[data-searching]:has(.tile-map):not(:has(.tile-map-overlay)) {
+  --map-sheet-peek: 48svh;
 }
 
-/* A place has its frame above, so its map leaves the lists below in sight. */
-.map-stage[data-covers='width'] {
-  --map-cover-top: 4rem;
-  --map-height: clamp(20rem, 62svh, 40rem);
-}
-
-/* The line that names the chosen collection comes under the chips. */
-.map-stage[data-covers='screen']:has(.tile-map):has(.map-collection-bar) {
-  --map-cover-top: calc(var(--layout-inset-top, 0px) + 11rem);
-}
-
-.map-stage[data-covers='width']:has(.map-collection-bar) {
-  --map-cover-top: 7.5rem;
-}
-
-/* The card of a picked point takes the place of that button. */
-.map-stage[data-covers='screen']:has(.tile-map-overlay) {
+/* The card of a picked point needs the room of the sheet. */
+.map-stage:has(.tile-map-overlay) {
+  --map-sheet-peek: 0px;
   --map-cover-bottom: var(--layout-tabs-room, 0px);
 }
 
-/* While a name is typed its matches matter as much as the map, so the map makes room for them, until a pick brings a
-   card that needs the room itself. */
-.map-stage[data-covers='screen'][data-searching]:has(.tile-map):not(:has(.tile-map-overlay)) {
-  --map-cover-bottom: 0px;
-  --map-height: clamp(20rem, 52svh, 32rem);
+/* Both lie on the first row and stick through the second, for as long as the sheet moves over them. */
+.map-stage > .tile-map,
+.map-stage:has(.tile-map) > .map-top {
+  position: sticky;
+  top: 0;
+  grid-row: 1 / -1;
+  grid-column: 1;
+  align-self: start;
 }
 
-.map-stage .tile-map {
+.map-stage > .tile-map {
   border-radius: 0;
 }
 
-/* Everything under the map keeps the reading edge the map itself runs past. */
-.map-stage:has(.tile-map) .map-lists,
-.map-stage .tile-map ~ * {
-  padding-inline: var(--space-screen);
+.map-stage > .tile-map .leaflet-top {
+  top: calc(var(--map-cover-top) + var(--map-tools-height));
+}
+
+.map-stage > .tile-map .leaflet-control-zoom {
+  margin: 0 var(--space-screen) 0 0;
 }
 
 .map-top {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-snug);
   margin-bottom: var(--space-item);
 }
 
-.map-stage .map-top > :is(div, fieldset, p) {
+.map-top > :is(div, fieldset, p) {
   min-width: 0;
   margin: 0;
 }
 
-/* One line of the search, or of the chips on the map of a place, with the button of the other filters at its end. */
-.map-stage .map-top {
-  grid-template-columns: minmax(0, 1fr) auto;
+/* The gap of the grid is enough between the search and the chips. */
+.map-top > .kit-field + .kit-fieldset {
+  margin-top: 0;
 }
 
-.map-stage .map-top > * {
-  grid-column: 1 / -1;
+.map-stage:has(.tile-map) > .map-top {
+  /* Over the map's own box, which keeps its layers to itself. */
+  z-index: var(--layer-raised);
+  margin: 0;
+  padding: calc(var(--layout-inset-top, 0px) + var(--space-item)) var(--space-screen) 0;
+  /* The gaps between the controls belong to the map under them. */
+  pointer-events: none;
 }
 
-.map-stage .map-top > .kit-field,
-.map-stage:not([data-covers='screen']) .map-top > .kit-fieldset {
-  grid-row: 1;
-  grid-column: 1;
+.map-stage:has(.tile-map) > .map-top > * {
+  pointer-events: auto;
 }
 
-.map-stage[data-covers='screen'] .map-top > .map-title {
-  grid-row: 2;
+/* Wrapped chips would cover the map itself. */
+.map-stage:has(.tile-map) .map-top .kit-choice-list {
+  flex-wrap: nowrap;
 }
 
-/* The button and its panel are placed apart, and stay one box for a tap outside it. */
-.map-stage .map-top > .map-filter-menu {
-  display: contents;
+/* The words over a floating control would lie on the map itself, so they hide as .kit-visually-hidden does (kit.css)
+   while there is a map. */
+.map-stage:has(.tile-map) .map-top :is(.map-title, legend, .kit-search + .kit-text-hint) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-.map-filter-menu > .kit-icon-button {
-  grid-row: 1;
-  grid-column: 2;
-}
-
-.map-filter-panel {
-  grid-column: 1 / -1;
-  padding-inline: var(--space-screen);
-  border-radius: var(--radius-card);
-  background: var(--color-surface);
+.map-stage:has(.tile-map)
+  .map-top
+  :is(.kit-field input, .kit-choice label, .kit-notice, .kit-icon-button, .map-collection-bar) {
   box-shadow: var(--shadow-float);
-  animation: kit-rise var(--motion-quick) var(--motion-ease);
+}
+
+.map-stage:has(.tile-map) .map-top .kit-field input {
+  border-color: transparent;
+}
+
+/* Down the right edge under the chips, where they cover neither the chips nor each other. */
+.map-tools {
+  display: flex;
+  gap: var(--space-snug);
+}
+
+.map-stage:has(.tile-map) .map-top > .map-tools {
+  position: absolute;
+  top: 100%;
+  right: var(--space-screen);
+  flex-direction: column;
+  margin-top: var(--space-snug);
+}
+
+/* Both panels hang from the top of the column and end above the sheet, however many layers the legend names. */
+.map-stage:has(.tile-map) .map-tools .kit-popover {
+  position: static;
+}
+
+.map-stage:has(.tile-map) .map-tools .kit-popover-panel {
+  max-height: calc(var(--map-height) - var(--map-cover-top) - var(--map-cover-bottom) - 2 * var(--space-snug));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* The scheme leaves the round buttons of the screen in their corner, and the title clear of them. */
+.map-stage:not(:has(.tile-map)) .map-title {
+  padding-inline-end: calc(2 * var(--target-control) + 2 * var(--space-snug));
+}
+
+.map-stage:has(.tile-map) .map-tools .kit-icon-button {
+  width: var(--target-control);
+  height: var(--target-control);
+}
+
+/* The legend explains markers, and the scheme has none. */
+.map-stage:not(:has(.tile-map)) .map-tools > :last-child {
+  display: none;
+}
+
+.map-legend {
+  display: grid;
+  gap: var(--space-snug);
+  padding-block: var(--space-screen);
+}
+
+.map-legend .kit-legend {
+  display: grid;
+  gap: var(--space-snug);
+}
+
+.map-legend .kit-text-hint {
+  margin: 0;
+}
+
+/* On a low screen the card of a point and the round buttons do not fit one under the other. */
+@media (max-height: 44em) {
+  .map-stage:has(.tile-map-overlay) .map-top > .map-tools {
+    display: none;
+  }
+
+  .map-stage > .tile-map:has(.tile-map-overlay) .leaflet-top {
+    top: var(--map-cover-top);
+  }
+}
+
+/* On a phone turned on its side the card needs the room of the other controls too, and two fingers still zoom the map.
+   The field stays while the player types, since a keyboard on the screen makes any phone as low. */
+@media (max-height: 30em) {
+  .map-stage:has(.tile-map-overlay) .map-top > :is(.kit-field, .kit-fieldset):not(:focus-within),
+  .map-stage > .tile-map:has(.tile-map-overlay) .leaflet-control-zoom {
+    display: none;
+  }
+}
+
+.map-stage:has(.tile-map) > .map-sheet {
+  position: relative;
+  /* Over the map and its controls. */
+  z-index: calc(var(--layer-raised) + 1);
+  grid-row: 2;
+  grid-column: 1;
+  /* Tall enough to cover the whole map however short the lists are. */
+  min-height: 100svh;
+  /* The sheet runs on under the footer and the tabs to the end of the page, or the map would show there. */
+  margin-top: calc(-1 * var(--map-sheet-peek));
+  margin-bottom: calc(-1 * var(--layout-foot-room, 0px));
+  padding: 0 var(--space-screen) var(--layout-foot-room, 0px);
+  /* The page already keeps a scrolled-to block a little under Telegram's controls (appLayout.css). The sheet takes that
+     little gap back, so it ends right under them. */
+  scroll-margin-top: calc(-1 * var(--space-snug));
+  border-radius: var(--radius-float) var(--radius-float) 0 0;
+  background: var(--color-page);
+  box-shadow: var(--shadow-float);
+}
+
+.map-stage:not(:has(.tile-map)) .map-sheet-head {
+  display: none;
+}
+
+/* Names the place and stays at the top of the screen while the lists scroll under it, so the way back to the map is
+   always at hand. */
+.map-sheet-head {
+  position: sticky;
+  top: var(--layout-inset-top, 0px);
+  z-index: var(--layer-raised);
+  display: flex;
+  align-items: center;
+  gap: var(--space-item);
+  min-height: 4rem;
+  margin-inline: calc(-1 * var(--space-screen));
+  padding: var(--space-snug) var(--space-screen) 0;
+  border-radius: inherit;
+  background: var(--color-page);
+}
+
+/* The handle of a sheet that can be pulled. */
+.map-sheet-head::before {
+  content: '';
+  position: absolute;
+  top: var(--space-tight);
+  left: 50%;
+  width: 2.25rem;
+  height: 0.25rem;
+  border-radius: var(--radius-chip);
+  background: var(--color-progress-track);
+  transform: translateX(-50%);
+}
+
+/* Up at the top edge the lists would show in the strip behind Telegram's own controls. */
+.map-sheet[data-place='full'] > .map-sheet-head::after {
+  content: '';
+  position: absolute;
+  inset: calc(-1 * var(--layout-inset-top, 0px)) 0 100%;
+  background: var(--color-page);
+}
+
+.map-sheet[data-place='full'] > .map-sheet-head {
+  border-radius: 0;
+}
+
+.map-sheet-title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: var(--font-size-card);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+}
+
+.map-sheet-summary {
+  display: block;
+  color: var(--color-hint);
+  font-size: var(--font-size-small);
+  font-weight: 400;
+}
+
+/* A tap anywhere on the head does what its button does. */
+.map-sheet-head .kit-icon-button {
+  position: static;
+  width: var(--target-control);
+  height: var(--target-control);
+}
+
+.map-sheet-head .kit-icon-button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.map-place-frame {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  background: var(--color-picture-base);
 }
 
 .map-collection-bar {
@@ -119,10 +309,6 @@
   padding-inline-start: var(--space-screen);
   border-radius: var(--radius-chip);
   background: var(--color-surface);
-}
-
-.map-stage:has(.tile-map) .map-top > .map-collection-bar {
-  box-shadow: var(--shadow-float);
 }
 
 .map-collection-bar .kit-icon-button {
@@ -164,14 +350,14 @@
 
 /* The way on stays in sight while a long card scrolls under it, where the panel has the height for both. */
 @media (min-height: 35em) {
-  .map-stage[data-covers='screen'] .map-route-bar {
+  .map-route-bar {
     position: sticky;
     bottom: 0;
     z-index: var(--layer-raised);
   }
 
   /* The height of that bar, so a control reached by the keyboard stops above it. */
-  .map-stage[data-covers='screen'] .tile-map-overlay:has(.map-route-bar) {
+  .tile-map-overlay:has(.map-route-bar) {
     scroll-padding-bottom: 7rem;
   }
 }
@@ -193,81 +379,14 @@
   display: none;
 }
 
-/* What the player typed for comes before what the icons mean. */
-.map-stage[data-searching] .tile-map-legend {
-  display: none;
-}
-
-.map-stage .tile-map ~ * {
-  margin-top: var(--space-snug);
-}
-
-/* Wrapped chips would cover the map itself. */
-.map-stage:has(.tile-map) .map-top .kit-choice-list {
-  flex-wrap: nowrap;
-}
-
-.map-stage:has(.tile-map) .map-top {
-  position: absolute;
-  inset: 0 0 auto;
-  /* Over the map's own box, which keeps its layers to itself. */
-  z-index: var(--layer-raised);
-  padding: var(--space-item) var(--space-screen) 0;
-  /* The gaps between the controls belong to the map under them. */
-  pointer-events: none;
-}
-
-.map-stage[data-covers='screen']:has(.tile-map) .map-top {
-  padding-top: calc(var(--layout-inset-top, 0px) + var(--space-item));
-}
-
-.map-stage:has(.tile-map) .map-top > * {
-  pointer-events: auto;
-}
-
-/* The words over a floating control would lie on the map itself, so they hide as .kit-visually-hidden does (kit.css)
-   while there is a map. */
-.map-stage:has(.tile-map) .map-top :is(.map-title, legend, .kit-search + .kit-text-hint) {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
-.map-stage:has(.tile-map) .map-top :is(.kit-field input, .kit-choice label, .kit-notice) {
-  box-shadow: var(--shadow-float);
-}
-
-.map-stage:has(.tile-map) .map-top .kit-field input {
-  border-color: transparent;
-}
-
-/* The tabs lie over the foot of the map, so nothing on the screen would tell of the lists under it. */
-.map-list-jump {
-  display: none;
-}
-
-.map-stage[data-covers='screen']:not([data-searching], :has(.tile-map-overlay)):has(.tile-map) .map-list-jump {
-  position: absolute;
-  top: calc(var(--map-height) - var(--map-cover-bottom));
-  left: var(--space-screen);
-  z-index: var(--layer-raised);
-  display: block;
-}
-
-.map-list-jump .kit-button[data-variant] {
-  border-radius: var(--radius-chip);
-  background: var(--color-surface);
-  box-shadow: var(--shadow-float);
-  font-size: var(--font-size-small);
-}
-
-.map-lists {
-  scroll-margin-top: calc(var(--layout-inset-top, 0px) + var(--space-screen));
-}
-
 .map-lists:focus {
   outline: none;
+}
+
+.map-stage:has(.tile-map) .map-lists {
+  padding-top: var(--space-snug);
+}
+
+.map-lists > .kit-section:first-of-type {
+  margin-top: var(--space-screen);
 }

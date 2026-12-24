@@ -126,6 +126,8 @@ const RU = {
   bookmarksTitle: 'Закладки',
   bookmarksHint: 'Факты и миссии, отмеченные кнопкой "В закладки". Хранятся в Telegram отдельно от прогресса.',
   bookmarksEmpty: 'Закладок пока нет.',
+  bookmarksEmptyHint: 'Нажмите значок закладки на любой карточке, и она появится здесь.',
+  bookmarksEmptyLink: 'Открыть темы',
   bookmarksMissions: 'Миссии',
   bookmarksFacts: 'Факты',
   bookmarksGone: (count: number) =>
@@ -159,6 +161,7 @@ const RU = {
   save: 'Сохранить',
   saving: 'Сохраняем',
   saved: 'Настройки сохранены.',
+  savedShort: 'Сохранено',
   saveFailed: 'Не удалось сохранить настройки.',
   settingsReadFailed: 'Не удалось прочитать ваши настройки. Они не потеряны, попробуйте ещё раз.',
   referenceTitle: 'Темы',
@@ -254,8 +257,11 @@ const RU = {
   sourceCount: (count: number) => formatCountRu(count, 'источник', 'источника', 'источников'),
   fanDatabasesTitle: 'Фанатские базы',
   mapDataTitle: 'Данные карты',
-  mapDataAttribution: (attribution: string) => `Ориентиры точек на схеме взяты из gtadb.org: ${attribution}.`,
+  mapDataAttribution: (attribution: string) => `Места точек на карте взяты у ориентиров gtadb.org: ${attribution}.`,
   mapTilesAttribution: 'Подложка карты: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org.',
+  picturesTitle: 'Картинки',
+  picturesAttribution:
+    'Кадры мест, глав и первого запуска: официальные скриншоты с сайта Rockstar Games, © Rockstar Games.',
   licenceCcBy: 'лицензия CC BY 4.0',
   patchesTitle: 'Обновления игры',
   patchesIntro: 'Новости в справочнике только одни: обновления игры из официальных заметок Rockstar.',
@@ -336,6 +342,8 @@ const RU = {
   mapSearchVehicleHidden:
     'Такая машина есть, но в вашей главе её не взять, поэтому она скрыта. Чтобы увидеть её, выключите "Только доступные машины" в фильтрах карты.',
   mapOpenList: 'Списком',
+  mapCloseList: 'На карту',
+  mapListTitle: 'Места и точки',
   mapFilters: 'Фильтры карты',
   mapFiltersChanged: 'Фильтры карты, изменены',
   hideDonePoints: 'Скрыть найденное',
@@ -357,15 +365,17 @@ const RU = {
   approximatePlace: 'Место приблизительное',
   lockedPoint: (number: number) => `Точка откроется с главы ${number}.`,
   lockedPlace: (number: number) => `Место откроется с главы ${number}.`,
-  mapAttribution: (attribution: string) =>
-    `Схема своя и условная, не в масштабе. Места с пометкой "Место приблизительное" взяты у ориентиров gtadb.org (${attribution}).`,
+  mapSchemeCaption: 'Схема своя и условная, не в масштабе.',
   schemeWiderHint: 'Схема шире экрана, её можно листать вбок.',
-  mapTilesCaption: (attribution: string, drawn: number, total: number) =>
-    `Карта: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. Точек на карте: ${drawn} из ${total}. Их место взято у ориентиров gtadb.org (${attribution}) и приблизительное. Точки без точного места есть только в списках ниже.`,
+  mapDrawnHint: (drawn: number, total: number) =>
+    drawn === total
+      ? 'Места на карте приблизительные.'
+      : `На карте ${drawn} из ${total}, места приблизительные. Остальные точки есть в списке.`,
+  mapDoneHint: 'Бледный значок: точка уже отмечена.',
+  mapSourcesLink: 'Откуда карта и точки',
   mapPickedTitle: (count: number): string => (count === 1 ? 'Выбранная точка' : `В этом месте ${countPointsRu(count)}`),
   mapLegendTitle: 'Значки точек',
   mapGroupHint: 'Кружок с числом: рядом несколько точек. Нажмите на него, чтобы их увидеть.',
-  rockstarFrameCredit: 'Официальный кадр, © Rockstar Games.',
   mapSchemeFailed: 'Не удалось загрузить схему. Места ниже доступны и без неё.',
   loadingMap: 'Загружаем схему',
   progressTitle: 'Прогресс',
@@ -640,7 +650,7 @@ const RU = {
     bronze: 'Бронза',
   } satisfies Record<TrophyGrade, string>,
   lockedTrophy: (number: number) => `Трофей, откроется с главы ${number}.`,
-  hiddenTrophy: 'Скрытый трофей: игра показывает его название только после получения.',
+  hiddenTrophy: 'Скрытый трофей',
   revealTrophy: 'Показать трофей',
   trophyLinksOf: (title: string) => `Ссылки: ${title}`,
   trophyMissionMeta: 'Миссия',
@@ -681,6 +691,8 @@ const EN: Strings = {
   bookmarksTitle: 'Bookmarks',
   bookmarksHint: 'Facts and missions you bookmarked. Stored in Telegram separately from your progress.',
   bookmarksEmpty: 'No bookmarks yet.',
+  bookmarksEmptyHint: 'Tap the bookmark icon on any card and it will show up here.',
+  bookmarksEmptyLink: 'Open topics',
   bookmarksMissions: 'Missions',
   bookmarksFacts: 'Facts',
   bookmarksGone: (count: number) =>
@@ -714,6 +726,7 @@ const EN: Strings = {
   save: 'Save',
   saving: 'Saving',
   saved: 'Settings saved.',
+  savedShort: 'Saved',
   saveFailed: 'Settings were not saved.',
   settingsReadFailed: 'Your settings could not be read. They are not lost, try again.',
   referenceTitle: 'Topics',
@@ -810,6 +823,9 @@ const EN: Strings = {
   mapDataTitle: 'Map data',
   mapDataAttribution: (attribution: string) => `Marker spots on the map come from gtadb.org landmarks: ${attribution}.`,
   mapTilesAttribution: 'Map tiles: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org.',
+  picturesTitle: 'Pictures',
+  picturesAttribution:
+    'Pictures of places, chapters and the first launch: official screenshots from the Rockstar Games site, © Rockstar Games.',
   licenceCcBy: 'CC BY 4.0 license',
   patchesTitle: 'Game updates',
   patchesIntro: "The only news in the guide: game updates from Rockstar's official notes.",
@@ -888,6 +904,8 @@ const EN: Strings = {
   mapSearchVehicleHidden:
     "You can't get this vehicle in your chapter, so it's hidden. To see it, turn off 'Only vehicles I can get' in the map filters.",
   mapOpenList: 'As a list',
+  mapCloseList: 'Back to the map',
+  mapListTitle: 'Places and markers',
   mapFilters: 'Map filters',
   mapFiltersChanged: 'Map filters, changed',
   hideDonePoints: 'Hide what I found',
@@ -909,15 +927,17 @@ const EN: Strings = {
   approximatePlace: 'Approximate spot',
   lockedPoint: (number: number) => `This marker unlocks in Chapter ${number}.`,
   lockedPlace: (number: number) => `This place unlocks in Chapter ${number}.`,
-  mapAttribution: (attribution: string) =>
-    `Our own rough map, not to scale. Markers tagged "Approximate spot" come from gtadb.org landmarks (${attribution}).`,
+  mapSchemeCaption: 'Our own rough map, not to scale.',
   schemeWiderHint: 'The map is wider than the screen. Scroll it sideways.',
-  mapTilesCaption: (attribution: string, drawn: number, total: number) =>
-    `Map: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org. Markers on the map: ${drawn} of ${total}. Their spots come from gtadb.org landmarks (${attribution}) and are approximate. Markers without an exact spot are only in the lists below.`,
+  mapDrawnHint: (drawn: number, total: number) =>
+    drawn === total
+      ? 'Spots on the map are approximate.'
+      : `${drawn} of ${total} are on the map, at approximate spots. The rest are in the list.`,
+  mapDoneHint: 'A pale icon: you have ticked this marker.',
+  mapSourcesLink: 'Where the map comes from',
   mapPickedTitle: (count: number): string => (count === 1 ? 'Selected marker' : `${countPointsEn(count)} at this spot`),
   mapLegendTitle: 'Marker icons',
   mapGroupHint: 'A circle with a number stands for several markers close together. Tap it to see them.',
-  rockstarFrameCredit: 'Official screenshot, © Rockstar Games.',
   mapSchemeFailed: 'The map did not load. The places below work without it.',
   loadingMap: 'Loading the map',
   progressTitle: 'Progress',
@@ -1179,7 +1199,7 @@ const EN: Strings = {
     bronze: 'Bronze',
   },
   lockedTrophy: (number: number) => `Trophy, unlocks in Chapter ${number}.`,
-  hiddenTrophy: 'Hidden trophy: the game shows its name only once it is earned.',
+  hiddenTrophy: 'Hidden trophy',
   revealTrophy: 'Reveal trophy',
   trophyLinksOf: (title: string) => `Links: ${title}`,
   trophyMissionMeta: 'Mission',

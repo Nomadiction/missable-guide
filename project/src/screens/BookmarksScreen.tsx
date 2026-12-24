@@ -8,13 +8,16 @@ import { BundleView, type ReadyBundle } from '../libs/bundle/BundleView';
 import { mapPatchTitles } from '../libs/bundle/mapPatchTitles';
 import { useStrings } from '../libs/i18n/useStrings';
 import { Button } from '../libs/kit/Button';
+import { EmptyState } from '../libs/kit/EmptyState';
 import { HintText } from '../libs/kit/HintText';
+import { MoreLink } from '../libs/kit/MoreLink';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
 import { ScreenSkeleton } from '../libs/kit/ScreenSkeleton';
 import { useFocusOnRemoval } from '../libs/kit/useFocusOnRemoval';
 import { GUIDE_MARK_RECORDS } from '../libs/progress/constants/guideMarkRecords';
 import { useProgress } from '../libs/progress/useProgress';
+import { buildPath } from '../libs/routing/buildPath';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { keepShown } from '../libs/spoilers/keepShown';
 import { FactList } from '../modules/facts/components/FactList';
@@ -70,7 +73,14 @@ function BookmarksContent({
   const goneCount = gone.missions.length + gone.facts.length;
   return (
     <>
-      {missions.length === 0 && facts.length === 0 && <HintText>{strings.bookmarksEmpty}</HintText>}
+      {missions.length === 0 && facts.length === 0 && (
+        <EmptyState
+          icon="bookmark"
+          title={strings.bookmarksEmpty}
+          hint={strings.bookmarksEmptyHint}
+          action={<MoreLink to={buildPath('reference')}>{strings.bookmarksEmptyLink}</MoreLink>}
+        />
+      )}
       <GuideSection bundle={bundle} guides={guides} />
       {plainMissions.length > 0 && (
         <Section title={strings.bookmarksMissions}>

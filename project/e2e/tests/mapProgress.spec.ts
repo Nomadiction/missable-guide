@@ -2,6 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, type Locator, type Page, test } from '@playwright/test';
 
 import { buildStoredSettings, SETTINGS_KEY } from './storedSettings';
+import { setTopInset } from './setTopInset';
 import { startGuide } from './startGuide';
 
 // Place ids from data/regions that have an official frame, so a file named off its id shows up here.
@@ -11,6 +12,14 @@ const PLACES_WITH_FRAMES = ['vice-city', 'leonida-keys', 'grassrivers', 'port-ge
 async function waitForStillMap(page: Page): Promise<void> {
   await expect(page.locator('.tile-map-marker').first()).toBeVisible();
   await expect(page.locator('.leaflet-zoom-anim, .leaflet-pan-anim')).toHaveCount(0);
+}
+
+// Whether a finger on the middle of an element lands on it and not on what lies over it.
+async function isOnTop(element: Locator): Promise<boolean> {
+  return element.evaluate((found) => {
+    const { left, top, width, height } = found.getBoundingClientRect();
+    return found.contains(document.elementFromPoint(left + width / 2, top + height / 2));
+  });
 }
 
 async function readLooks(elements: Locator): Promise<string[]> {
@@ -54,7 +63,6 @@ test('the map draws the tiles with our points, opens a point and a place, and fi
   await startGuide(page);
   await page.getByRole('navigation', { name: 'Разделы' }).getByRole('link', { name: 'Карта' }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Карта' })).toBeVisible();
-  await expect(page.getByText(/GTA VI Map Tiles \(CC BY 4\.0\)/)).toBeVisible();
   // A tile Leaflet marks loaded came from public/tiles, so the copy and the address template are both right.
   await expect(page.locator('.leaflet-tile-loaded').first()).toBeVisible();
   await page.locator('.tile-map-dot').first().click();
@@ -119,10 +127,8 @@ test.describe('numbered markers', () => {
     await page.goto('./#/map');
     await waitForStillMap(page);
     const markers = await readLooks(page.locator('.tile-map-dot'));
-    // The legend is hidden from a screen reader with the picture, so its list is found among hidden elements.
-    const legend = await readLooks(
-      page.getByRole('list', { name: 'Значки точек', includeHidden: true }).locator('[data-tone]'),
-    );
+    await page.getByRole('button', { name: 'Значки точек' }).click();
+    const legend = await readLooks(page.getByRole('list', { name: 'Значки точек' }).locator('[data-tone]'));
     expect(markers.length).toBeGreaterThan(0);
     for (const look of markers) {
       expect(legend).toContain(look);
@@ -208,29 +214,143 @@ test.describe('the first view of the state', () => {
       );
       await page.goto('./#/map');
       await waitForStillMap(page);
-      const controls = await page.locator('.map-top > :last-child').boundingBox();
-      const listButton = await page.getByRole('button', { name: 'Списком' }).boundingBox();
+      const controls = await page.locator('.map-top').boundingBox();
+      const sheet = await page.locator('.map-sheet').boundingBox();
       const markers = await page.locator('.tile-map-marker').all();
       const boxes = await Promise.all(markers.map((marker) => marker.boundingBox()));
       const tops = boxes.map((box) => box?.y ?? 0);
       const bottoms = boxes.map((box) => (box ? box.y + box.height : Infinity));
-      expect(controls?.y).toBeGreaterThan(topInset);
+      const search = await page.getByLabel('Найти на карте').boundingBox();
+      expect(search?.y).toBeGreaterThan(topInset);
       expect(Math.min(...tops)).toBeGreaterThanOrEqual((controls?.y ?? Infinity) + (controls?.height ?? 0));
-      expect(Math.max(...bottoms)).toBeLessThanOrEqual(listButton?.y ?? 0);
+      expect(Math.max(...bottoms)).toBeLessThanOrEqual(sheet?.y ?? 0);
     });
   }
 });
 
-test('the button over the map leads to the list of places under it', async ({ page }) => {
+test('the sheet of the lists goes up over the map and back, and the map stays where the player left it', async ({
+  page,
+}) => {
+  const TOP_INSET = 74;
+  await setTopInset(page, TOP_INSET);
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+    key: SETTINGS_KEY,
+    value: buildStoredSettings('ru', 'done', 'all'),
+  });
+  for (const path of ['map', 'map/leonida-keys']) {
+    await page.goto(`./#/${path}`);
+    await waitForStillMap(page);
+    await page.locator('.leaflet-control-zoom-in').click();
+    await waitForStillMap(page);
+    const readView = async () => ({
+      box: await page.locator('.tile-map').boundingBox(),
+      pane: await page.locator('.leaflet-map-pane').evaluate((pane: HTMLElement) => pane.style.transform),
+    });
+    const view = await readView();
+    await expect(page.getByRole('list', { name: 'Места' }).getByRole('link').first()).not.toBeInViewport({ ratio: 1 });
+    await page.getByRole('button', { name: 'Списком' }).click();
+    await expect(page.getByRole('list', { name: 'Места' }).getByRole('link').first()).toBeInViewport({ ratio: 1 });
+    // It ends right under Telegram's controls, with no stripe of the map left over it.
+    await expect(page.locator('.map-sheet')).toHaveAttribute('data-place', 'full');
+    expect((await page.locator('.map-sheet').boundingBox())?.y).toBeCloseTo(TOP_INSET, 0);
+    // Down to the end of the page the map stays covered and still.
+    await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
+    await page.getByRole('button', { name: 'На карту' }).click();
+    await expect(page.getByRole('button', { name: 'Списком' })).toBeVisible();
+    expect(await readView()).toEqual(view);
+  }
+});
+
+test('no control over the map covers another, with a panel open as well', async ({ page }) => {
+  // The driver scrolls the page to reach a button of a screen that still slides in, and the sheet would come up with it.
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+    key: SETTINGS_KEY,
+    value: buildStoredSettings('ru', 'done', 'all', 'largest'),
+  });
+  for (const path of ['map', 'map?collection=meditations', 'map/leonida-keys']) {
+    await page.goto(`./#/${path}`);
+    await waitForStillMap(page);
+    for (const panel of [null, /^Фильтры карты/, 'Значки точек']) {
+      if (panel) await page.getByRole('button', { name: panel }).click();
+      const findCovered = () =>
+        page.evaluate(() => {
+          const parts = [
+            '.map-top .kit-field',
+            '.map-top .kit-fieldset',
+            '.map-collection-bar',
+            '.kit-popover:first-child > button',
+            '.kit-popover:last-child > button',
+            '.leaflet-control-zoom',
+            '.kit-popover-panel',
+            '.map-sheet',
+          ].flatMap((selector) => {
+            const element = document.querySelector(selector);
+            return element ? [{ selector, box: element.getBoundingClientRect() }] : [];
+          });
+          return parts.flatMap((first, index) =>
+            parts
+              .slice(index + 1)
+              .filter(
+                ({ box }) =>
+                  box.left < first.box.right - 1 &&
+                  box.right > first.box.left + 1 &&
+                  box.top < first.box.bottom - 1 &&
+                  box.bottom > first.box.top + 1,
+              )
+              .map(({ selector }) => `${first.selector} and ${selector}`),
+          );
+        });
+      expect(await findCovered(), `${path}, panel ${String(panel)}`).toEqual([]);
+    }
+  }
+});
+
+for (const [width, height] of [
+  [375, 667],
+  [412, 839],
+] as const) {
+  test(`the legend shows its last line over the sheet on a ${width}x${height} screen, in a search too`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height });
+    await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+      key: SETTINGS_KEY,
+      value: buildStoredSettings('ru', 'done', 'all'),
+    });
+    await page.goto('./#/map');
+    await waitForStillMap(page);
+    for (const query of ['', 'медитация']) {
+      await page.getByLabel('Найти на карте').fill(query);
+      await page.getByRole('button', { name: 'Значки точек' }).click();
+      const link = page.getByRole('link', { name: 'Откуда карта и точки' });
+      // The panel scrolls inside itself, and the page has to stay where it is.
+      await link.evaluate((element) => {
+        const panel = element.closest('.kit-popover-panel');
+        panel?.scrollTo(0, panel.scrollHeight);
+      });
+      await expect.poll(() => isOnTop(link)).toBe(true);
+      await page.getByRole('button', { name: 'Значки точек' }).click();
+    }
+  });
+}
+
+test('the card of a point picked in a search stands over the sheet', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
     key: SETTINGS_KEY,
     value: buildStoredSettings('ru', 'done', 'all'),
   });
   await page.goto('./#/map');
   await waitForStillMap(page);
-  await expect(page.getByRole('list', { name: 'Места' })).not.toBeInViewport();
-  await page.getByRole('button', { name: 'Списком' }).click();
-  await expect(page.getByRole('list', { name: 'Места' })).toBeInViewport();
+  await page.getByLabel('Найти на карте').fill('Медитация Waterfall');
+  await expect(page.locator('.tile-map-dot')).toHaveCount(1);
+  await waitForStillMap(page);
+  await page.locator('.tile-map-dot').click();
+  const card = page.getByRole('region', { name: 'Выбранная точка' });
+  await expect(card).toBeVisible();
+  await expect.poll(() => isOnTop(card)).toBe(true);
 });
 
 test('a tick that hides a point leaves the map where the player moved it', async ({ page }) => {
@@ -277,6 +397,25 @@ test.describe('without the tiles', () => {
     // The plates come from the bundle's own SVG, so a tap on one checks the scheme and the address together.
     await page.locator('[data-place="vice-dale"]').click();
     await expect(page.getByRole('heading', { level: 1, name: 'Округ Vice-Dale' })).toBeVisible();
+  });
+
+  test('the name of a place stands clear of the round buttons', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 640 });
+    await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+      key: SETTINGS_KEY,
+      value: buildStoredSettings('ru', 'done', 'all'),
+    });
+    await page.route('**/tiles/**', (route) => route.abort());
+    await page.goto('./#/map/vespucci-island');
+    await expect(page.getByRole('heading', { level: 1, name: 'Vespucci Island' })).toBeVisible();
+    await expect(page.locator('.tile-map')).toHaveCount(0);
+    const nameRight = await page.getByRole('heading', { level: 1 }).evaluate((heading) => {
+      const words = document.createRange();
+      words.selectNodeContents(heading);
+      return words.getBoundingClientRect().right;
+    });
+    const buttons = await page.getByRole('navigation', { name: 'Поиск и настройки' }).boundingBox();
+    expect(nameRight).toBeLessThanOrEqual(buttons?.x ?? 0);
   });
 });
 
@@ -332,21 +471,20 @@ test('progress fits a 320 px screen with the longest counter name', async ({ pag
   expect(await label.evaluate((element) => element.scrollWidth - element.clientWidth)).toBeLessThanOrEqual(0);
 });
 
-test('every place with an official frame shows the loaded picture with its credit', async ({ page }) => {
+test('every place with a frame shows the loaded picture on the sheet of its lists', async ({ page }) => {
   await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
     key: SETTINGS_KEY,
     value: buildStoredSettings('ru', 'done', 'all'),
   });
   for (const placeId of PLACES_WITH_FRAMES) {
     await page.goto(`./#/map/${placeId}`);
-    const frame = page.locator('figure').filter({ hasText: 'Официальный кадр, © Rockstar Games.' });
-    await expect(frame).toBeVisible();
+    const frame = page.locator('.map-place-frame');
     // A decoded picture has a natural width, a broken or missing file has none.
-    await expect.poll(() => frame.locator('img').evaluate((image: HTMLImageElement) => image.naturalWidth)).toBe(720);
+    await expect.poll(() => frame.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBe(1600);
   }
 });
 
-test('every chapter opens under its official frame with the credit, an ending one after the tap', async ({ page }) => {
+test('every chapter opens under its frame, an ending one after the tap', async ({ page }) => {
   await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
     key: SETTINGS_KEY,
     value: buildStoredSettings('ru', 'done', 'all'),
@@ -359,8 +497,8 @@ test('every chapter opens under its official frame with the credit, an ending on
     if (await spoiler.isVisible()) {
       await spoiler.click();
     }
-    const frame = page.locator('figure').filter({ hasText: 'Официальный кадр, © Rockstar Games.' });
-    await expect.poll(() => frame.locator('img').evaluate((image: HTMLImageElement) => image.naturalWidth)).toBe(720);
+    const frame = page.locator('.kit-screen-hero img');
+    await expect.poll(() => frame.evaluate((image: HTMLImageElement) => image.naturalWidth)).toBe(1600);
   }
 });
 

@@ -67,7 +67,7 @@ export function GroupScreen() {
   const links = GROUP_SCREENS[groupId] ?? [];
   return (
     <>
-      <ScreenHero picture={imageUrl ? { imageUrl } : undefined} size="short">
+      <ScreenHero imageUrl={imageUrl} size="short">
         <ScreenTitle text={title} />
       </ScreenHero>
       <BundleView language={settings.language}>

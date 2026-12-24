@@ -36,6 +36,38 @@ test('a new player who picks another language reads the questions in it at once'
   await expect(page.getByRole('heading', { level: 1, name: /^Chapter 2/ })).toBeVisible();
 });
 
+test('another language moves nothing on the first question, whose button the finger is on', async ({ page }) => {
+  // Without motion the screen stands in its place at once.
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.setViewportSize({ width: 412, height: 839 });
+  await page.goto('./#/welcome');
+  const readBoxes = async () => ({
+    language: await page.getByRole('radio').first().locator('xpath=ancestor::fieldset').boundingBox(),
+    actions: await page.locator('.kit-step-actions').boundingBox(),
+  });
+  await page.getByLabel('Русский').check();
+  const russian = await readBoxes();
+  await page.getByLabel('English').check();
+  await expect(page.getByRole('heading', { level: 1, name: 'Set up the guide' })).toBeVisible();
+  expect(await readBoxes()).toEqual(russian);
+});
+
+test('a finger turns the first questions both ways', async ({ page, browserName }) => {
+  test.skip(browserName !== 'chromium', 'Only Chromium lets a test send a real drag of the finger.');
+  await page.goto('./#/welcome');
+  await expect(page.getByText('Шаг 1 из 3')).toBeVisible();
+  const finger = await page.context().newCDPSession(page);
+  const swipe = (distance: number) =>
+    finger.send('Input.synthesizeScrollGesture', { x: 200, y: 200, xDistance: distance, speed: 2000 });
+  const title = page.getByRole('heading', { level: 1 });
+  await swipe(-260);
+  await expect(title).toHaveText('Где вы сейчас в сюжете?');
+  await swipe(-260);
+  await expect(title).toHaveText('Что делать со спойлерами?');
+  await swipe(260);
+  await expect(title).toHaveText('Где вы сейчас в сюжете?');
+});
+
 test('a mission of the chapter says when it is gone and what is known about it', async ({ page }) => {
   await page.goto('./#/welcome');
   await startGuide(page, 'ru', 'Глава 1');
@@ -92,11 +124,13 @@ for (const size of [
       for (const step of [1, 2, 3]) {
         await expect(page.getByText(new RegExp(`(Шаг|Step) ${step} `))).toBeVisible();
         if (step === 2) await expect(page.getByLabel(chapter)).toBeAttached();
-        const hiddenHeight = await page.evaluate(() => {
-          const { scrollHeight, clientHeight } = document.documentElement;
-          return scrollHeight - clientHeight;
-        });
-        expect(hiddenHeight, `step ${step}`).toBe(0);
+        const readHiddenHeight = () =>
+          page.evaluate(() => {
+            const { scrollHeight, clientHeight } = document.documentElement;
+            return scrollHeight - clientHeight;
+          });
+        // A screen that rises into its place hangs over the edge for a moment.
+        await expect.poll(readHiddenHeight, `step ${step}`).toBe(0);
         await expect(next).toBeInViewport({ ratio: 1 });
         if (step < 3) await next.click();
       }

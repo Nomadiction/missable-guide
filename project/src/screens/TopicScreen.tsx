@@ -62,7 +62,7 @@ function TopicContent({ bundle }: { bundle: ReadyBundle }) {
   const tips = selectShownTips(bundle.data.tips, new Set([topic.id]), settings);
   return (
     <>
-      <ScreenHero picture={isShown ? findTopicPicture(topic, strings) : undefined} size="short">
+      <ScreenHero imageUrl={isShown ? findTopicPicture(topic) : undefined} size="short">
         <ScreenTitle text={nameTopic(topic, settings, strings)} />
       </ScreenHero>
       {tips.length > 0 && (

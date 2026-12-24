@@ -1,21 +1,14 @@
 import { Navigate, useLocation, useNavigate } from 'react-router';
 
-import { toRockstarFrame } from '../libs/art/toRockstarFrame';
 import { BEFORE_STORY } from '../libs/bundle/constants/chapters';
 import { useLanguage } from '../libs/i18n/useLanguage';
-import { useStrings } from '../libs/i18n/useStrings';
 import { readNextPath } from '../libs/routing/readNextPath';
 import { SettingsLoadState } from '../libs/settings/SettingsLoadState';
 import type { AppSettings } from '../libs/settings/settingsTypes';
 import { useSettings } from '../libs/settings/useSettings';
-import { PLACE_ART } from '../modules/map/constants/placeArt';
 import { OnboardingSteps } from '../modules/onboarding/components/OnboardingSteps';
 
-// Frames of places the box and the trailers already show, so none of them spoils the story.
-const STEP_PLACES = { language: 'vice-city', story: 'leonida-keys', spoilers: 'grassrivers' } as const;
-
 export function WelcomeScreen() {
-  const strings = useStrings();
   const { status, settings: stored, setDraftLanguage, save, retry } = useSettings();
   const navigate = useNavigate();
   const nextPath = readNextPath(useLocation().state);
@@ -32,17 +25,5 @@ export function WelcomeScreen() {
   if (stored) {
     return <Navigate to={nextPath} replace />;
   }
-  const buildFrame = (placeId: string) => toRockstarFrame(PLACE_ART[placeId], strings.rockstarFrameCredit);
-  return (
-    <OnboardingSteps
-      initial={initial}
-      pictures={{
-        language: buildFrame(STEP_PLACES.language),
-        story: buildFrame(STEP_PLACES.story),
-        spoilers: buildFrame(STEP_PLACES.spoilers),
-      }}
-      onLanguageChange={setDraftLanguage}
-      onSubmit={startGuide}
-    />
-  );
+  return <OnboardingSteps initial={initial} onLanguageChange={setDraftLanguage} onSubmit={startGuide} />;
 }

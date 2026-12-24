@@ -5,6 +5,7 @@ import { useDocumentLanguage } from '../libs/i18n/useDocumentLanguage';
 import { useStrings } from '../libs/i18n/useStrings';
 import type { IconName } from '../libs/kit/constants/icons';
 import { Icon } from '../libs/kit/Icon';
+import { useSideSwipe } from '../libs/kit/useSideSwipe';
 import { VisuallyHidden } from '../libs/kit/VisuallyHidden';
 import { buildPath } from '../libs/routing/buildPath';
 import { ROUTES } from '../libs/routing/constants/routes';
@@ -18,6 +19,11 @@ import './appLayout.css';
 import { useKeepFocusOutOfBars } from './useKeepFocusOutOfBars';
 import { useScreenEntrance } from './useScreenEntrance';
 import { useTextSize } from './useTextSize';
+import { useTopStrip } from './useTopStrip';
+
+// The tabs a sideways move of the finger leaves for the next one. On the map it moves the map, and at home it turns the
+// chapters.
+const SWIPED_SECTIONS: readonly (AppSection | undefined)[] = ['reference', 'progress'];
 
 export function AppLayout() {
   const strings = useStrings();
@@ -25,6 +31,8 @@ export function AppLayout() {
   useTextSize();
   const navigate = useNavigate();
   const { pathname } = useLocation();
+  const layoutRef = useRef<HTMLDivElement>(null);
+  const stripRef = useRef<HTMLDivElement>(null);
   const isWelcome = pathname === ROUTES.welcome;
   const section = findSection(pathname);
   const tabs = [
@@ -33,6 +41,13 @@ export function AppLayout() {
     { section: 'reference', to: buildPath('reference'), label: strings.referenceTitle, icon: 'reference' },
     { section: 'progress', to: buildPath('progress'), label: strings.tabProgress, icon: 'progress' },
   ] satisfies { section: AppSection; to: string; label: string; icon: IconName }[];
+  const tabIndex = tabs.findIndex((tab) => tab.to === pathname);
+  useSideSwipe(SWIPED_SECTIONS.includes(tabs[tabIndex]?.section), (to) => {
+    const tab = tabs[to === 'next' ? tabIndex + 1 : tabIndex - 1];
+    if (tab) {
+      void navigate(tab.to, { state: { side: to === 'next' ? 'right' : 'left' } });
+    }
+  });
   const goBack = useCallback(
     () => void (hasHistoryBehind() ? navigate(-1) : navigate(buildPath('home'), { replace: true })),
     [navigate],
@@ -44,20 +59,26 @@ export function AppLayout() {
   const screenRef = useRef<HTMLElement>(null);
   useScreenEntrance(screenRef, pathname, section);
   useKeepFocusOutOfBars(tabsRef);
+  useTopStrip(layoutRef, stripRef);
   return (
-    <div className="app-layout" data-tabs={!isWelcome}>
+    <div className="app-layout" data-tabs={!isWelcome} ref={layoutRef}>
+      <div className="app-layout-strip" ref={stripRef} />
       {/* Before the first answers every link would only lead back here. */}
       {!isWelcome && (
         <header className="app-layout-header">
           <nav aria-label={strings.tools}>
+            {/* On the search screen itself it starts a new search. */}
             <Link to={buildPath('search')}>
               <Icon name="search" />
               <VisuallyHidden>{strings.search}</VisuallyHidden>
             </Link>
-            <Link to={buildPath('settings')}>
-              <Icon name="settings" />
-              <VisuallyHidden>{strings.settings}</VisuallyHidden>
-            </Link>
+            {/* On the settings themselves it would do nothing. */}
+            {pathname !== ROUTES.settings && (
+              <Link to={buildPath('settings')}>
+                <Icon name="settings" />
+                <VisuallyHidden>{strings.settings}</VisuallyHidden>
+              </Link>
+            )}
           </nav>
         </header>
       )}

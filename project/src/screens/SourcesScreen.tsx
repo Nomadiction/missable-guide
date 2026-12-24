@@ -67,9 +67,13 @@ function SourceCounts({ bundle }: { bundle: ReadyBundle }) {
         <p>{strings.mapTilesAttribution}</p>
         <p>
           <ExternalLink href={GTADB_URL}>gtadb.org</ExternalLink>
-          {strings.listSeparator}
+        </p>
+        <p>
           <ExternalLink href={CC_BY_URL}>{strings.licenceCcBy}</ExternalLink>
         </p>
+      </Section>
+      <Section title={strings.picturesTitle}>
+        <p>{strings.picturesAttribution}</p>
       </Section>
     </>
   );

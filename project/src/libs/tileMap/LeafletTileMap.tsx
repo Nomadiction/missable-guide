@@ -4,6 +4,7 @@ import L from 'leaflet';
 import { useEffect, useEffectEvent, useRef } from 'react';
 
 import { ICON_PATHS, ICON_VIEW_BOX } from '../kit/constants/icons';
+import { prefersReducedMotion } from '../kit/prefersReducedMotion';
 import { useHoldTelegramVerticalSwipes } from '../telegram/useHoldTelegramVerticalSwipes';
 import { GROUP_SIZE_PX, MARKER_SIZE_PX } from './constants/markers';
 import {
@@ -180,7 +181,7 @@ export default function LeafletTileMap({
     }
     map.panInside(toLatLng(picked), {
       paddingTopLeft: [GROUP_SIZE_PX, GROUP_SIZE_PX + coveredTop],
-      paddingBottomRight: [GROUP_SIZE_PX, GROUP_SIZE_PX + coveredHeight],
+      paddingBottomRight: [GROUP_SIZE_PX + readCovered(map, 'right'), GROUP_SIZE_PX + coveredHeight],
       ...readPanMotion(),
     });
     // Moves once per pick, so a player who drags the map away afterwards is not pulled back.
@@ -239,10 +240,6 @@ function readPanMotion(): L.PanOptions {
   return prefersReducedMotion() ? { animate: false } : {};
 }
 
-function prefersReducedMotion(): boolean {
-  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-}
-
 function watchTileFailures(tiles: L.TileLayer, onFail: () => void): void {
   let loaded = 0;
   let failed = 0;
@@ -257,7 +254,7 @@ function watchTileFailures(tiles: L.TileLayer, onFail: () => void): void {
   });
 }
 
-// Leaflet keeps the size it first saw, while the screen changes the height of the map for a search and a picked card.
+// Leaflet keeps the size it first saw, while the map is as tall as the window, which Telegram grows and shrinks.
 function measureAgain(map: L.Map): void {
   map.invalidateSize({ animate: false, pan: false });
 }
@@ -269,14 +266,14 @@ function fitSpots(map: L.Map, spots: TileMapSpot[], motion: L.PanOptions): void 
   }
   map.fitBounds(boundPoints(spots), {
     paddingTopLeft: [FIT_PADDING_PX, FIT_PADDING_PX + readCovered(map, 'top')],
-    paddingBottomRight: [FIT_PADDING_PX, FIT_PADDING_PX + readCovered(map, 'bottom')],
+    paddingBottomRight: [FIT_PADDING_PX + readCovered(map, 'right'), FIT_PADDING_PX + readCovered(map, 'bottom')],
     maxZoom: POINT_ZOOM,
     ...motion,
   });
 }
 
 // How much of the map's edge the screen covers with its own controls, as the screen's styles tell in pixels.
-function readCovered(map: L.Map, edge: 'top' | 'bottom'): number {
+function readCovered(map: L.Map, edge: 'top' | 'right' | 'bottom'): number {
   return Number.parseFloat(getComputedStyle(map.getContainer()).getPropertyValue(`--map-cover-${edge}`)) || 0;
 }
 

@@ -24,6 +24,15 @@ describe('screen entrance', () => {
     expect(readSides()).toEqual(['below', 'right', 'left', 'below']);
   });
 
+  it('brings a screen from the side its link names, and the way back as before', async () => {
+    const { router } = renderAppAt('/chapter/2');
+    await screen.findByRole('heading', { level: 1, name: 'Глава 2: название' });
+    await act(() => router.navigate('/chapter/1', { state: { side: 'left' } }));
+    await act(() => router.navigate('/progress', { state: { side: 'right' } }));
+    await act(() => router.navigate(-1));
+    expect(readSides()).toEqual(['below', 'left', 'right', 'below']);
+  });
+
   it('stays still when only a filter of the same screen changes', async () => {
     const { router } = renderAppAt('/topic/money-ch2');
     await screen.findByRole('heading', { level: 1 });

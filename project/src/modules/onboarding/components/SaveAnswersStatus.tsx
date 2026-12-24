@@ -13,7 +13,8 @@ export function SaveAnswersStatus({ saveState }: { saveState: AnswersSaveState }
           <p>{strings.saveFailed}</p>
         </Notice>
       )}
-      <LiveRegion>{saveState === 'saved' ? strings.saved : ''}</LiveRegion>
+      {/* The button says it too, where a line of its own would push the button from under the finger. */}
+      <LiveRegion isOnlyHeard>{saveState === 'saved' ? strings.saved : ''}</LiveRegion>
     </>
   );
 }

@@ -4,6 +4,38 @@
   box-sizing: border-box;
 }
 
+/* Android paints a blue box over whatever a finger touches, and a long press paints the words blue. The controls answer
+   a tap by themselves, and a press that lasts is a slip of the finger, as in any app of the phone. */
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  /* A finger turns the chapters and the tabs, and a browser would take the same move for its way back. */
+  overscroll-behavior-x: none;
+}
+
+/* What the player typed has to be picked and copied, such as the code that moves the marks. */
+:is(input, textarea) {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+/* Words that lead on have no plate to shrink or darken under a finger, so they pale. */
+:is(
+  .kit-segments a,
+  .kit-more-link,
+  .kit-text-button,
+  .kit-reveal,
+  .kit-disclosure-button,
+  .kit-worded-toggle,
+  .kit-toast-action,
+  .kit-expandable-head button,
+  .kit-tick-row
+):active {
+  opacity: 0.6;
+}
+
 body {
   margin: 0;
   background: var(--color-page);
@@ -836,6 +868,81 @@ button.kit-tick-row {
   background: var(--color-surface);
 }
 
+/* Two short lines beside a crossed-out eye. The words of the button come second, and its target is the whole card. */
+.kit-reveal {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: var(--space-item);
+  align-items: center;
+  margin: 0 0 var(--space-item);
+  padding: var(--space-item) var(--space-screen);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+/* Inside a card it is a plate of the card, which already has the colour of a surface. */
+.kit-card .kit-reveal {
+  border-radius: var(--radius-control);
+  background: var(--color-page);
+}
+
+.kit-reveal > .kit-icon {
+  grid-row: 1 / span 2;
+  color: var(--color-hint);
+}
+
+.kit-reveal > p {
+  margin: 0;
+}
+
+.kit-reveal > button {
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-link);
+  font: inherit;
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  text-align: start;
+}
+
+.kit-reveal > button::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.kit-empty-state {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-snug);
+  padding: var(--space-block) var(--space-screen);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.kit-empty-state > p {
+  margin: 0;
+  color: var(--color-hint);
+}
+
+.kit-empty-state > .kit-empty-state-title {
+  color: var(--color-text);
+  font-size: var(--font-size-card);
+  font-weight: 700;
+}
+
+.kit-empty-state > .kit-icon {
+  box-sizing: content-box;
+  padding: var(--space-screen);
+  border-radius: var(--radius-chip);
+  background: var(--color-accent-soft);
+  color: var(--color-link);
+}
+
 .kit-more-link {
   display: flex;
   align-items: center;
@@ -948,6 +1055,10 @@ button.kit-tick-row {
   accent-color: var(--color-accent);
 }
 
+.kit-choice-list + .kit-text-hint {
+  margin: var(--space-snug) 0 0;
+}
+
 /* A list of choices stands on one plate, a line between the rows, as in Telegram's own settings. */
 .kit-fieldset:not([data-look='chips'], [data-look='segments'], [data-look='grid']) > .kit-choice-list {
   border-radius: var(--radius-card);
@@ -1030,7 +1141,8 @@ button.kit-tick-row {
   color: var(--color-accent-text);
 }
 
-.kit-fieldset[data-look='grid'] .kit-choice input:active + label {
+.kit-fieldset:is([data-look='grid'], [data-look='segments'], [data-look='chips']) .kit-choice input:active + label,
+.kit-toggle-row .kit-checkbox-field input:active + label {
   transform: scale(var(--motion-press-scale));
 }
 
@@ -1406,6 +1518,8 @@ input:checked + label > .kit-choice-count {
   margin-block: var(--space-item);
 }
 
+/* Among the first controls of a record their stack spaces it. */
+.kit-record-actions > .kit-action-row,
 .kit-action-row > * {
   margin: 0;
 }
@@ -1574,6 +1688,24 @@ input:checked + label > .kit-choice-count {
 
 .kit-expandable-panel .kit-row-list .kit-link-row {
   padding-inline: 0;
+}
+
+/* A panel beside the round button that opens it, over whatever the button floats on. */
+.kit-popover {
+  position: relative;
+}
+
+.kit-popover-panel {
+  position: absolute;
+  top: 0;
+  right: calc(100% + var(--space-snug));
+  z-index: var(--layer-raised);
+  width: min(20rem, calc(100vw - 2 * var(--space-screen) - var(--target-row) - var(--space-snug)));
+  padding-inline: var(--space-screen);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-float);
+  animation: kit-rise var(--motion-quick) var(--motion-ease);
 }
 
 /* The name and what it does on the left, the switch on the right, and a tap anywhere on the row turns it. */
@@ -1907,7 +2039,7 @@ input:checked + label > .kit-choice-count {
 }
 
 /* The list sets the gap between its cards, and a closed item is a notice in place of a card. */
-.kit-card-list :is(.kit-card, .kit-notice) {
+.kit-card-list :is(.kit-card, .kit-notice, .kit-reveal) {
   margin: 0;
 }
 
@@ -2036,17 +2168,74 @@ input:checked + label > .kit-choice-count {
   font-weight: 700;
 }
 
-/* The frame gives its height away first, so the question under it fits a small phone. */
-.kit-screen-hero[data-size='fill'][data-picture] {
-  flex: 1 1 0;
-  min-height: 9.5rem;
+/* Questions side by side, one a screen. */
+.kit-pager {
+  position: relative;
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
 }
 
-.kit-screen-hero[data-size='fill'][data-picture] .kit-screen-hero-words {
+/* Two rows shared by every step: the frames take the height the longest question leaves, so nothing changes its place
+   from step to step. */
+.kit-pager-track {
+  display: grid;
+  flex: 1 0 auto;
+  grid-template-rows: minmax(9.5rem, 1fr) auto;
+  grid-auto-columns: 100%;
+  grid-auto-flow: column;
+  row-gap: var(--space-section);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kit-pager-track {
+    scroll-behavior: auto;
+  }
+}
+
+.kit-pager-track::-webkit-scrollbar {
+  display: none;
+}
+
+.kit-pager-step {
+  display: grid;
+  grid-row: 1 / -1;
+  grid-template-rows: subgrid;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.kit-pager-step .kit-screen-hero[data-picture] {
+  min-height: 0;
+  margin: 0;
+  border-radius: 0 0 var(--radius-card) var(--radius-card);
+}
+
+.kit-pager-step .kit-screen-hero[data-picture] .kit-screen-hero-words {
   padding-top: 3rem;
   background: linear-gradient(to top, var(--color-scrim) calc(100% - 3rem), transparent);
 }
 
+.kit-pager-question,
+.kit-pager-foot {
+  padding-inline: var(--space-screen);
+}
+
+.kit-pager-question .kit-fieldset {
+  margin-bottom: var(--space-item);
+}
+
+.kit-step-actions {
+  display: flex;
+  gap: var(--space-snug);
+}
+
+/* Over the frames and still while they turn under it. */
 .kit-step-bars {
   position: absolute;
   top: calc(var(--layout-inset-top, 0px) + var(--space-snug));
@@ -2056,50 +2245,19 @@ input:checked + label > .kit-choice-count {
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
   gap: var(--space-tight);
+  pointer-events: none;
 }
 
 .kit-step-bars > span {
   height: 0.1875rem;
   border-radius: var(--radius-chip);
   background: color-mix(in srgb, var(--color-on-scrim) 40%, transparent);
+  box-shadow: var(--shadow-marker);
+  transition: background-color var(--motion-quick) var(--motion-ease);
 }
 
 .kit-step-bars > [data-done] {
   background: var(--color-on-scrim);
-}
-
-/* No round buttons stand beside it on a screen of steps, so the credit keeps to one line. */
-.kit-step-bars + .kit-screen-hero-credit {
-  max-width: calc(100% - 2 * var(--space-item));
-  top: calc(var(--layout-inset-top, 0px) + var(--space-screen));
-}
-
-.kit-step-panel {
-  display: flex;
-  flex-direction: column;
-}
-
-.kit-step-panel .kit-fieldset {
-  margin-bottom: var(--space-screen);
-}
-
-.kit-step-actions {
-  display: flex;
-  gap: var(--space-snug);
-}
-
-/* On its own dark plate, since the sky of a frame is often as light as the words. */
-.kit-screen-hero-credit {
-  position: absolute;
-  top: calc(var(--layout-inset-top, 0px) + var(--space-item));
-  left: var(--space-item);
-  max-width: calc(100% - 8.5rem);
-  padding: var(--space-tight) var(--space-snug);
-  border-radius: var(--radius-badge);
-  background: var(--color-glass);
-  color: var(--color-on-scrim);
-  font-size: var(--font-size-tab);
-  line-height: var(--line-height-tight);
 }
 
 .kit-hero-stat {

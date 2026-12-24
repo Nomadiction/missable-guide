@@ -13,7 +13,6 @@ import { LinkRow } from '../libs/kit/LinkRow';
 import { Notice } from '../libs/kit/Notice';
 import { RowList } from '../libs/kit/RowList';
 import { ScreenHero, ScreenHeroText } from '../libs/kit/ScreenHero';
-import { toRockstarFrame } from '../libs/art/toRockstarFrame';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
 import { TipCarousel } from '../libs/kit/TipCarousel';
@@ -89,7 +88,7 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
       </>
     );
   }
-  const chapterPicture = toRockstarFrame(CHAPTER_ART[view.chapter.id], strings.rockstarFrameCredit);
+  const chapterFrame = CHAPTER_ART[view.chapter.id];
   if (view.visibility === 'ending') {
     // An ending chapter opens by a tap in every mode, and only then says its name and shows its frame.
     return (
@@ -98,8 +97,8 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
         {chapterSwitch}
         {/* The key closes the spoiler again when the chapter switch leads to another ending chapter. */}
         <EndingSpoiler key={number} number={SOLE_SPOILER_NUMBER}>
-          {chapterPicture ? (
-            <ScreenHero picture={chapterPicture}>
+          {chapterFrame ? (
+            <ScreenHero imageUrl={chapterFrame}>
               <ScreenHeroText text={view.chapter.title} />
             </ScreenHero>
           ) : (
@@ -112,7 +111,7 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
   }
   return (
     <>
-      <ScreenHero picture={chapterPicture}>
+      <ScreenHero imageUrl={chapterFrame}>
         <ScreenTitle text={view.chapter.title} />
         <GoneStat view={view} />
       </ScreenHero>

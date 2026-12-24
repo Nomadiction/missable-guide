@@ -48,7 +48,7 @@ function GuideContent({ bundle }: { bundle: ReadyBundle }) {
       settings={settings}
       title={guide.title}
       neutralTitle={strings.lockedGuideTitle}
-      picture={findTopicPicture(topic, strings)}
+      imageUrl={findTopicPicture(topic)}
       headline={<GuideBadges guide={guide} dueTitle={dueMission?.title} />}
     >
       <GuideContents bundle={bundle} guide={guide} />

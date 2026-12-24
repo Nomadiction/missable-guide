@@ -8,7 +8,6 @@ import { HintText } from '../libs/kit/HintText';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { RowList } from '../libs/kit/RowList';
 import { ScreenHero } from '../libs/kit/ScreenHero';
-import { toRockstarFrame } from '../libs/art/toRockstarFrame';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { SearchField } from '../libs/kit/SearchField';
 import { useFocusOnRemoval } from '../libs/kit/useFocusOnRemoval';
@@ -17,7 +16,6 @@ import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
 import { FLAG_ON, SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { useAddressQuery } from '../libs/routing/useAddressQuery';
-import { isQueryTooShort } from '../libs/textSearch/isQueryTooShort';
 import { useSetSearchParam } from '../libs/routing/useSetSearchParam';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
@@ -25,11 +23,14 @@ import type { DrawnLocation } from '../libs/spoilers/selectDrawnLocations';
 import { ClosedPointNotice } from '../modules/map/components/ClosedPointNotice';
 import { CollectionBar } from '../modules/map/components/CollectionBar';
 import { MapFilterFields } from '../modules/map/components/MapFilterFields';
+import { MapFilterMenu } from '../modules/map/components/MapFilterMenu';
+import { MapLegend } from '../modules/map/components/MapLegend';
 import { MapResults } from '../modules/map/components/MapResults';
 import { MapStage } from '../modules/map/components/MapStage';
 import { STATE_PLACE } from '../modules/map/constants/mapPlaces';
 import { PLACE_ART } from '../modules/map/constants/placeArt';
 import { countPointsIn } from '../modules/map/helpers/countPointsIn';
+import { useFoundPoints } from '../modules/map/hooks/useFoundPoints';
 import { useMapFilters } from '../modules/map/hooks/useMapFilters';
 import { useMapPoints } from '../modules/map/hooks/useMapPoints';
 import { useMapRoute } from '../modules/map/hooks/useMapRoute';
@@ -89,7 +90,9 @@ function PlaceWithoutPoints({ bundle, place, parent }: PlaceWithoutPointsProps) 
   const buildPlacePath = usePlacePath();
   return (
     <>
-      <PlaceHero place={place} />
+      <ScreenHero imageUrl={PLACE_ART[place.id]} size="short">
+        <ScreenTitle text={place.title} />
+      </ScreenHero>
       <HintText>{strings.placeWithoutPoints}</HintText>
       {parent && (
         <RowList label={strings.mapPlacesTitle}>
@@ -98,15 +101,6 @@ function PlaceWithoutPoints({ bundle, place, parent }: PlaceWithoutPointsProps) 
       )}
       <PlaceDetails bundle={bundle} place={place} points={NO_POINTS} />
     </>
-  );
-}
-
-function PlaceHero({ place }: { place: Region }) {
-  const strings = useStrings();
-  return (
-    <ScreenHero picture={toRockstarFrame(PLACE_ART[place.id], strings.rockstarFrameCredit)} size="short">
-      <ScreenTitle text={place.title} />
-    </ScreenHero>
   );
 }
 
@@ -137,66 +131,76 @@ function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
   // on screen, since a filter shortens the list without taking the pressed button away.
   const leftCount = onlyLeft && statuses.locations === 'ready' ? data.locations.length - doneLocations.size : null;
   useFocusOnRemoval(leftCount, listsRef, { preventScroll: true });
+  const shownAnswer = place ? '' : shownQuery;
+  const found = useFoundPoints({ data, placeId, regionsById, points: shown.points, query: shownAnswer, settings });
+  // The same object while nothing in it changes, or a key press in the search would draw every list again.
+  const details = useMemo(
+    () => place && <PlaceDetails bundle={bundle} place={place} points={shown.points} />,
+    [bundle, place, shown.points],
+  );
   const showAllPoints = () => {
     setSearchParam(SEARCH_PARAMS.collection, null);
     // The pressed button goes with its notice, so focus moves to the places it widened instead of the page.
     listsRef.current?.focus({ preventScroll: true });
   };
   return (
-    <>
-      {place && <PlaceHero place={place} />}
-      <MapStage
-        covers={place ? 'width' : 'screen'}
-        isSearching={!place && !isQueryTooShort(shownQuery)}
+    <MapStage
+      title={place?.title ?? strings.mapTitle}
+      isSearching={found.matches !== null}
+      tools={
+        <>
+          <MapFilterMenu filters={filters} shown={shown} />
+          <MapLegend drawn={found.drawn} pointCount={found.placePoints.length} />
+        </>
+      }
+      controls={
+        <>
+          {/* The field is on the map of the whole state only, since it searches all of it. */}
+          {!place && (
+            <SearchField
+              label={strings.mapSearchLabel}
+              hint={strings.mapSearchHint}
+              value={query}
+              onChange={changeQuery}
+            />
+          )}
+          <MapFilterFields filters={filters} shown={shown} />
+          <ProgressReadNotice records={['locations']} />
+          {linkedPoint && (
+            <ClosedPointNotice
+              location={linkedPoint}
+              settings={settings}
+              onDismiss={() => setSearchParam(SEARCH_PARAMS.point, null)}
+            />
+          )}
+          {collection && (
+            <CollectionBar
+              collection={collection}
+              hasRoute={stops.length > 1}
+              isRouteOn={filters.isRouteOn}
+              onRouteChange={(isOn) => setSearchParam(SEARCH_PARAMS.route, isOn ? FLAG_ON : null)}
+              onClose={showAllPoints}
+            />
+          )}
+        </>
+      }
+    >
+      {/* A new level is a new map, so a pick or a tile failure of the last level does not carry over. */}
+      <MapResults
+        key={placeId}
         listsRef={listsRef}
-        controls={
-          <>
-            {/* The field is on the map of the whole state only, since it searches all of it. */}
-            {!place && (
-              <SearchField
-                label={strings.mapSearchLabel}
-                hint={strings.mapSearchHint}
-                value={query}
-                onChange={changeQuery}
-              />
-            )}
-            <MapFilterFields filters={filters} shown={shown} />
-            <ProgressReadNotice records={['locations']} />
-            {linkedPoint && (
-              <ClosedPointNotice
-                location={linkedPoint}
-                settings={settings}
-                onDismiss={() => setSearchParam(SEARCH_PARAMS.point, null)}
-              />
-            )}
-            {collection && (
-              <CollectionBar
-                collection={collection}
-                hasRoute={stops.length > 1}
-                isRouteOn={filters.isRouteOn}
-                onRouteChange={(isOn) => setSearchParam(SEARCH_PARAMS.route, isOn ? FLAG_ON : null)}
-                onClose={showAllPoints}
-              />
-            )}
-          </>
-        }
-      >
-        {/* A new level is a new map, so a pick or a tile failure of the last level does not carry over. */}
-        <MapResults
-          key={placeId}
-          listsRef={listsRef}
-          data={data}
-          manifest={manifest}
-          placeId={placeId}
-          regionsById={regionsById}
-          points={shown.points}
-          hiddenVehicles={shown.hiddenVehicles}
-          isFiltered={filters.isFiltered}
-          route={filters.isRouteOn ? stops : NO_ROUTE}
-          query={place ? '' : shownQuery}
-        />
-      </MapStage>
-      {place && <PlaceDetails bundle={bundle} place={place} points={shown.points} />}
-    </>
+        data={data}
+        manifest={manifest}
+        placeId={placeId}
+        regionsById={regionsById}
+        points={shown.points}
+        hiddenVehicles={shown.hiddenVehicles}
+        found={found}
+        isFiltered={filters.isFiltered}
+        route={filters.isRouteOn ? stops : NO_ROUTE}
+        query={shownAnswer}
+        details={details}
+      />
+    </MapStage>
   );
 }

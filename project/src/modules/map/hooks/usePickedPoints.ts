@@ -4,6 +4,7 @@ import { useSearchParams } from 'react-router';
 
 import { SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
 import type { DrawnLocation } from '../../../libs/spoilers/selectDrawnLocations';
+import { showMapPane } from '../helpers/showMapPane';
 
 export interface PickedPoints {
   pickedIds: string[];
@@ -35,7 +36,8 @@ export function usePickedPoints(
     // Drawn at once, since the panel has to be there to take focus.
     flushSync(() => setPickedIds([id]));
     panelRef.current?.focus({ preventScroll: true });
-    panelRef.current?.scrollIntoView({ block: 'end' });
+    // The pick may come from the lists, which lie over the map by then.
+    showMapPane();
   };
   return {
     pickedIds,

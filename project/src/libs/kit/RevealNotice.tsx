@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 
-import { Button } from './Button';
-import { Notice } from './Notice';
+import { Icon } from './Icon';
 import { VisuallyHidden } from './VisuallyHidden';
 
 export interface RevealNoticeProps {
@@ -13,7 +12,8 @@ export interface RevealNoticeProps {
   children: ReactNode;
 }
 
-// Closed content behind a warning that opens by a tap on this one item only.
+// Closed content that opens by a tap on this one item only. It looks as quiet as the cards around it, since a list may
+// hold dozens of them, and nothing here is wrong or urgent.
 export function RevealNotice({ text, buttonLabel, number, children }: RevealNoticeProps) {
   const [revealed, setRevealed] = useState(false);
   const revealedRef = useRef<HTMLDivElement>(null);
@@ -31,11 +31,12 @@ export function RevealNotice({ text, buttonLabel, number, children }: RevealNoti
     );
   }
   return (
-    <Notice tone="warning">
+    <div className="kit-reveal">
+      <Icon name="hidden" />
       <p>{text}</p>
-      <Button variant="secondary" onClick={() => setRevealed(true)}>
+      <button type="button" onClick={() => setRevealed(true)}>
         {buttonLabel} <VisuallyHidden>{number}</VisuallyHidden>
-      </Button>
-    </Notice>
+      </button>
+    </div>
   );
 }

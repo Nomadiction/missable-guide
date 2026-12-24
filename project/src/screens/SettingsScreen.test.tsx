@@ -30,7 +30,7 @@ describe('settings', () => {
     expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '').language).toBe('en');
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Settings');
     // The title changed with the language, but the screen did not, so focus stays on the button just pressed.
-    expect(screen.getByRole('button', { name: 'Save' })).toHaveFocus();
+    expect(screen.getByRole('button', { name: 'Saved' })).toHaveFocus();
   });
 
   it('keeps the answers and offers a retry when saving fails', async () => {

@@ -10,7 +10,10 @@ export async function startGuide(page: Page, language: 'ru' | 'en' = 'ru', story
   const { next, start } = WORDS[language];
   await page.getByRole('button', { name: next }).click();
   if (storyAnswer) {
-    await page.getByLabel(storyAnswer, { exact: true }).check();
+    const answer = page.getByLabel(storyAnswer, { exact: true });
+    // The row of questions is still sliding, and the driver would scroll it itself to reach an answer out of sight.
+    await expect(answer).toBeInViewport({ ratio: 1 });
+    await answer.check();
   }
   await page.getByRole('button', { name: next }).click();
   await page.getByRole('button', { name: start }).click();

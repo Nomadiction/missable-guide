@@ -1,5 +1,6 @@
 import { expect, type Page, test } from '@playwright/test';
 
+import { setTopInset } from './setTopInset';
 import { buildStoredSettings, SETTINGS_KEY } from './storedSettings';
 
 // A tall Android phone: short screens leave the most empty space below their content on it.
@@ -54,6 +55,60 @@ for (const path of ['#/settings', '#/progress', '#/topic/chapter-1-money']) {
     expect(hidden).toEqual([]);
   });
 }
+
+test.describe('under the clock and the buttons of Telegram', () => {
+  const TOP_INSET = 74;
+
+  for (const path of ['#/', '#/reference', '#/progress', '#/settings', '#/topic/chapter-1-money', '#/map']) {
+    test(`no words of ${path} show there once it is scrolled`, async ({ page }) => {
+      await setTopInset(page, TOP_INSET);
+      await openAsReturningPlayer(page, path);
+      for (const scrolled of [60, 200, 500, 900]) {
+        await page.evaluate((top) => window.scrollTo(0, top), scrolled);
+        // The strip and the round buttons fade, so the look settles a moment later.
+        await expect
+          .poll(() =>
+            page.evaluate((inset) => {
+              // A finger goes through the strip, so the page does not name it among what lies at a point.
+              const strip = document.querySelector('.app-layout-strip[data-filled]');
+              if (strip && getComputedStyle(strip).opacity === '1') return [];
+              const seen = new Set<string>();
+              for (let x = 8; x < window.innerWidth; x += 12) {
+                for (let y = 4; y < inset; y += 10) {
+                  // From the top layer down to the head of the map's sheet, which hides what is under it.
+                  for (const element of document.elementsFromPoint(x, y)) {
+                    if (element.closest('.map-sheet-head')) break;
+                    const isFaded =
+                      Number(getComputedStyle(element.closest('.app-layout-header') ?? element).opacity) < 1;
+                    const hasWords = [...element.childNodes].some(
+                      (node) => node.nodeType === 3 && node.nodeValue?.trim(),
+                    );
+                    if (!isFaded && (hasWords || element.matches('svg'))) seen.add(element.textContent ?? '');
+                  }
+                }
+              }
+              return [...seen];
+            }, TOP_INSET),
+          )
+          .toEqual([]);
+      }
+    });
+  }
+});
+
+test('a saved change of language moves nothing on the settings screen', async ({ page }) => {
+  await openAsReturningPlayer(page, '#/settings');
+  const readPlaces = () =>
+    page
+      .locator('main :is(fieldset, button[type="submit"], h2)')
+      .evaluateAll((found) => found.map((element) => element.getBoundingClientRect().top + window.scrollY));
+  await expect(page.getByRole('heading', { level: 2 })).toHaveCount(2);
+  const places = await readPlaces();
+  await page.getByLabel('English').check();
+  await page.getByRole('button', { name: 'Сохранить' }).click();
+  await expect(page.getByRole('button', { name: 'Saved' })).toBeVisible();
+  expect(await readPlaces()).toEqual(places);
+});
 
 test('the round buttons over the screen stay inside the narrowest phone width', async ({ page }) => {
   await openAsReturningPlayer(page, '#/settings');

@@ -10,6 +10,11 @@ html {
   );
   /* The tabs, the gap under them, and room for the focus ring and its offset (kit.css). */
   --layout-tabs-room: calc(var(--tabs-height) + var(--space-item) + var(--space-snug) + var(--layout-inset-bottom));
+  /* The footer, the tabs under it and the gaps between: what follows a screen to the end of the page. */
+  --layout-foot-room: calc(
+    2 * var(--space-section) + 2 * var(--font-size-label) * var(--line-height) + var(--space-screen) +
+      var(--tabs-height) + var(--space-item) + var(--layout-inset-bottom)
+  );
   scroll-padding-top: calc(var(--layout-inset-top) + var(--space-snug));
   scroll-padding-bottom: var(--layout-tabs-room);
 }
@@ -26,13 +31,42 @@ html {
   overflow-x: clip;
 }
 
+/* Behind the clock of the phone and Telegram's own buttons, so the words of a screen never run under them. */
+.app-layout-strip {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: var(--layer-header);
+  height: var(--layout-inset-top);
+  background: var(--color-page);
+  opacity: 0;
+  transition: opacity var(--motion-quick) var(--motion-ease);
+  pointer-events: none;
+}
+
+.app-layout-strip[data-filled] {
+  opacity: 1;
+}
+
+/* A map stands still under those buttons, and its sheet brings a strip of its own. */
+.app-layout:has(.app-layout-stage .tile-map) .app-layout-strip {
+  display: none;
+}
+
 /* Two round buttons over the corner of the screen: a frame runs under them, a plain title leaves them room. */
 .app-layout-header {
   position: absolute;
   top: calc(var(--layout-inset-top) + var(--space-item));
   /* Lines up with the reading column on a wide screen. */
   right: max(var(--space-item), calc((100% - var(--layout-max-width)) / 2 + var(--space-item)));
-  z-index: var(--layer-header);
+  /* Over a frame and what climbs onto it, and under the strip at the top edge. */
+  z-index: calc(var(--layer-raised) + 1);
+  transition: opacity var(--motion-quick) var(--motion-ease);
+}
+
+/* Over a frame the strip stays clear, so the buttons leave before they run under Telegram's. */
+.app-layout[data-scrolled] .app-layout-header:not(:focus-within) {
+  opacity: 0;
+  pointer-events: none;
 }
 
 .app-layout-header nav {
@@ -61,9 +95,17 @@ html {
   color: var(--color-on-scrim);
 }
 
-/* A map that fills the screen brings a search field of its own to the same corner. */
-.app-layout:has(.app-layout-stage[data-covers='screen'] .tile-map) .app-layout-header {
+/* A map fills the screen, and its own controls take the same corner. */
+.app-layout:has(.app-layout-stage .tile-map) .app-layout-header {
   display: none;
+}
+
+/* The sheet of the map's lists runs under the footer to the end of the page. */
+.app-layout:has(.app-layout-stage .tile-map) .app-layout-footer {
+  position: relative;
+  z-index: calc(var(--layer-raised) + 2);
+  /* As tall as the room the sheet leaves for it, though a language may need one line of the two. */
+  min-height: calc(2 * var(--space-section) + 2 * var(--font-size-label) * var(--line-height));
 }
 
 .app-layout-main {
@@ -82,6 +124,8 @@ html {
 }
 
 .app-layout[data-tabs='false'] .app-layout-footer {
+  /* Two lines, though a language may need one, so a change of language does not move the buttons above. */
+  min-height: calc(2 * var(--font-size-label) * var(--line-height) + 2 * var(--space-item));
   padding-block: var(--space-item);
 }
 
@@ -97,10 +141,9 @@ html {
   border-radius: 0 0 var(--radius-card) var(--radius-card);
 }
 
-/* A map takes the frame's lower edge as its own upper one. */
-.app-layout-main > .kit-screen-hero[data-picture]:has(+ .app-layout-stage) {
-  margin-bottom: 0;
-  border-radius: 0;
+/* The frames of the first questions run to the edges too. */
+.app-layout-main > .kit-pager {
+  margin: calc(-1 * (var(--layout-inset-top) + var(--space-screen))) calc(-1 * var(--space-screen)) 0;
 }
 
 /* A switch climbs onto the frame, so the frame ends straight behind it. */
@@ -125,8 +168,25 @@ html {
   text-wrap: balance;
 }
 
-/* Hidden while a whole screen waits: the data would push it down the screen, a footer appearing later moves nothing. */
-.app-layout-main:has(.kit-screen-skeleton) ~ .app-layout-footer {
+/* Hidden while a whole screen waits: the data would push it down the screen, a footer appearing later moves nothing.
+   First launch fills the screen before its chapters come, and there a later footer would lift the buttons. */
+.app-layout[data-tabs='true'] > .app-layout-main:has(.kit-screen-skeleton) ~ .app-layout-footer {
+  display: none;
+}
+
+/* Around the floating tabs the screen fades out, or cut lines of it would show in the gap under them. */
+.app-layout[data-tabs='true']::after {
+  content: '';
+  position: fixed;
+  inset: auto 0 0;
+  z-index: calc(var(--layer-header) - 1);
+  height: calc(var(--layout-inset-bottom) + var(--space-item) + var(--tabs-height));
+  background: linear-gradient(transparent, var(--color-page) 75%);
+  pointer-events: none;
+}
+
+/* The card of a point takes the sheet away, and the map itself lies under the tabs. */
+.app-layout:has(.tile-map-overlay)::after {
   display: none;
 }
 

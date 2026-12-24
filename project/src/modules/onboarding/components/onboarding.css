@@ -1,0 +1,4 @@
+/* The three rows of chapter plates, held before the guide comes, so the frame above does not shrink when it does. */
+.onboarding-story {
+  min-height: calc(3 * var(--target-row) + 2 * var(--space-snug));
+}

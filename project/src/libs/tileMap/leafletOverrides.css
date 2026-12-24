@@ -6,6 +6,11 @@
   font: inherit;
 }
 
+/* Leaflet paints its links blue under a finger. */
+.tile-map-canvas.leaflet-container a {
+  -webkit-tap-highlight-color: transparent;
+}
+
 .tile-map-marker {
   border: 0;
   background: none;

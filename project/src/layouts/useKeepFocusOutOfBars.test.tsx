@@ -16,6 +16,10 @@ function Screen() {
     <>
       <div className="app-layout-notices">Отметка не сохранилась</div>
       <button type="button">Строка</button>
+      <div className="map-sheet">
+        <div className="map-sheet-head">Места и точки</div>
+        <a href="#place">Место</a>
+      </div>
       <nav ref={tabs}>Вкладки</nav>
     </>
   );
@@ -32,5 +36,15 @@ describe('useKeepFocusOutOfBars', () => {
     placeAt(screen.getByRole('button'), 50, 90);
     screen.getByRole('button').focus();
     expect(scrollBy).toHaveBeenCalledWith(0, -50);
+  });
+
+  it('scrolls a row of the map lists out from under their head', () => {
+    const scrollBy = vi.spyOn(window, 'scrollBy').mockImplementation(() => undefined);
+    render(<Screen />);
+    placeAt(screen.getByRole('navigation'), 700, 760);
+    placeAt(screen.getByText('Места и точки'), 74, 138);
+    placeAt(screen.getByRole('link'), 90, 138);
+    screen.getByRole('link').focus();
+    expect(scrollBy).toHaveBeenCalledWith(0, -48);
   });
 });

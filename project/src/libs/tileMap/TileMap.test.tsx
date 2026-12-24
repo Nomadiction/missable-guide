@@ -16,12 +16,10 @@ describe('tile map', () => {
       <TileMap
         points={[]}
         frame={[]}
-        legend={null}
         pickedIds={[]}
         onPick={vi.fn()}
         onClearPick={vi.fn()}
         onFail={onFail}
-        caption="Карта"
         overlay={null}
         overlayRef={createRef()}
         overlayTitle=""

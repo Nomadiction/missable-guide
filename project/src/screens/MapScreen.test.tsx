@@ -1,5 +1,5 @@
 import { act, cleanup, fireEvent, screen, waitFor, within } from '@testing-library/react';
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import type { Location, Region } from '../libs/bundle/bundleTypes';
 import { LOCATIONS_KEY } from '../libs/progress/constants/progressKey';
@@ -42,8 +42,14 @@ async function openFilters(user: ReturnType<typeof renderAppAt>['user']): Promis
   await user.click(await screen.findByRole('button', { name: /^Фильтры карты/ }));
 }
 
+async function openLegend(user: ReturnType<typeof renderAppAt>['user']): Promise<void> {
+  await user.click(await screen.findByRole('button', { name: 'Значки точек' }));
+}
+
 describe('map', () => {
   let server: FakeBundleServer;
+
+  afterEach(() => vi.restoreAllMocks());
 
   beforeEach(() => {
     server = installFakeBundleServer();
@@ -52,6 +58,8 @@ describe('map', () => {
 
   it('takes the keyboard and the reader from the map to the lists below it', async () => {
     stubTiles.load = true;
+    // jsdom puts every box at the top of the screen, which is where a raised sheet stands, so this one is put lower.
+    vi.spyOn(Element.prototype, 'getBoundingClientRect').mockReturnValue(new DOMRect(0, window.innerHeight - 100));
     const { user } = renderAppAt('/map');
     await user.click(await screen.findByRole('button', { name: 'Списком' }));
     const lists = document.activeElement as HTMLElement;
@@ -193,11 +201,11 @@ describe('map', () => {
     expect(screen.queryByRole('list', { name: 'Выбранная точка' })).not.toBeInTheDocument();
   });
 
-  it('draws the points with a spot on the tile map, credits gtadb and fetches no scheme', async () => {
+  it('draws the points with a spot on the tile map, says how many there are and fetches no scheme', async () => {
     stubTiles.load = true;
-    renderAppAt('/map', CHAPTER_TWO);
-    const caption = await screen.findByText(/GTA VI Map Tiles \(CC BY 4\.0\), map\.gtadb\.org/);
-    expect(caption).toHaveTextContent('Точек на карте: 1 из 5');
+    const { user } = renderAppAt('/map', CHAPTER_TWO);
+    await openLegend(user);
+    expect(screen.getByText(/^На карте 1 из 5,/)).toBeInTheDocument();
     expect(
       await screen.findByRole('button', { name: 'pier-card violet -1200.5,840', hidden: true }),
     ).toBeInTheDocument();
@@ -241,18 +249,32 @@ describe('map', () => {
 
   it('explains the numbered marker only when points can share one', async () => {
     stubTiles.load = true;
-    renderAppAt('/map', { ...CHAPTER_TWO, chapter: 3 });
-    expect(await screen.findByText(/^Кружок с числом/)).toBeInTheDocument();
+    const { user } = renderAppAt('/map', { ...CHAPTER_TWO, chapter: 3 });
+    await openLegend(user);
+    expect(screen.getByText(/^Кружок с числом/)).toBeInTheDocument();
     cleanup();
-    renderAppAt('/map', CHAPTER_TWO);
-    await screen.findByRole('list', { name: 'Значки точек', hidden: true });
+    await openLegend(renderAppAt('/map', CHAPTER_TWO).user);
+    expect(screen.getByRole('list', { name: 'Значки точек' })).toBeInTheDocument();
     expect(screen.queryByText(/^Кружок с числом/)).not.toBeInTheDocument();
   });
 
   it('draws and counts only the points inside the level on screen', async () => {
     stubTiles.load = true;
-    renderAppAt('/map/east', CHAPTER_TWO);
-    expect(await screen.findByText(/GTA VI Map Tiles/)).toHaveTextContent('Точек на карте: 1 из 4');
+    const { user } = renderAppAt('/map/east', CHAPTER_TWO);
+    await openLegend(user);
+    expect(screen.getByText(/^На карте 1 из 4,/)).toBeInTheDocument();
+  });
+
+  it('explains in the legend only the points the search leaves on the map', async () => {
+    stubTiles.load = true;
+    const { user } = renderAppAt('/map', CHAPTER_TWO);
+    await openLegend(user);
+    expect(screen.getByText(/^На карте \d+ из \d+,/)).toBeInTheDocument();
+    await user.type(screen.getByLabelText('Найти на карте'), 'пирса');
+    await openLegend(user);
+    expect(within(screen.getByRole('list', { name: 'Значки точек' })).getAllByRole('listitem')).toHaveLength(1);
+    // The one point found is on the map, so none is left to the list alone.
+    expect(screen.queryByText(/^На карте \d+ из \d+,/)).not.toBeInTheDocument();
   });
 
   describe('what the guide knows about a place', () => {
@@ -521,33 +543,43 @@ describe('map', () => {
 
   it('keeps the tile map on a layer without spots and frames the place by its other points', async () => {
     stubTiles.load = true;
-    renderAppAt('/map/east?layer=vehicle', CHAPTER_TWO);
-    expect(await screen.findByText(/GTA VI Map Tiles/)).toHaveTextContent('Точек на карте: 0 из 2');
+    const { user } = renderAppAt('/map/east?layer=vehicle', CHAPTER_TWO);
+    await openLegend(user);
+    expect(screen.getByText(/^На карте 0 из 2,/)).toBeInTheDocument();
     expect(await screen.findByText('frame -1200.5,840')).toBeInTheDocument();
     expect(screen.queryByText(/Схема своя и условная/)).not.toBeInTheDocument();
   });
 
-  it('names the icon of every drawn layer under the map', async () => {
+  it('names the icon of every drawn layer behind a button, and leads from there to whose the map is', async () => {
     stubTiles.load = true;
-    renderAppAt('/map', CHAPTER_TWO);
-    const legend = await screen.findByRole('list', { name: 'Значки точек', hidden: true });
-    expect(
-      within(legend)
-        .getAllByRole('listitem', { hidden: true })
-        .map((entry) => entry.textContent),
-    ).toEqual(['Коллекции']);
+    const { user } = renderAppAt('/map', CHAPTER_TWO);
+    await openLegend(user);
+    expect(readRows('Значки точек')).toEqual(['Коллекции']);
+    // The licence of the tiles asks for a credit the player can reach from the map.
+    await user.click(screen.getByRole('link', { name: 'Откуда карта и точки' }));
+    expect(await screen.findByText(/GTA VI Map Tiles \(CC BY 4\.0\), map\.gtadb\.org/)).toBeInTheDocument();
+  });
+
+  it('counts the points on the sheet of the lists and leads from it back to the map', async () => {
+    stubTiles.load = true;
+    const { user } = renderAppAt('/map/east', CHAPTER_TWO);
+    expect(await screen.findByText('4 точки', { selector: '.map-sheet-summary' })).toBeInTheDocument();
+    const scrollTo = vi.spyOn(window, 'scrollTo');
+    // jsdom puts every box at the top of the screen, which is where a raised sheet stands.
+    await user.click(screen.getByRole('button', { name: 'На карту' }));
+    expect(scrollTo).toHaveBeenCalledWith(expect.objectContaining({ top: 0 }));
   });
 
   it('shows the scheme instead of the map when the tiles do not load', async () => {
     renderAppAt('/map', CHAPTER_TWO);
     expect(await screen.findByText(/Схема своя и условная/)).toBeInTheDocument();
-    expect(screen.queryByText(/GTA VI Map Tiles/)).not.toBeInTheDocument();
+    expect(document.querySelector('.tile-map')).not.toBeInTheDocument();
   });
 
   it('shows the state as counties with the points in each, under our own scheme and its caption', async () => {
     renderAppAt('/map');
     expect(await screen.findByRole('heading', { level: 1, name: 'Карта' })).toBeInTheDocument();
-    expect(await screen.findByText(/Схема своя и условная/)).toHaveTextContent('gtadb.org and all contributors');
+    expect(await screen.findByText(/Схема своя и условная/)).toBeInTheDocument();
     expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 1 точка']);
   });
 
@@ -581,7 +613,8 @@ describe('map', () => {
   it('stops watching the width of the scheme once the map closes', async () => {
     const { router } = renderAppAt('/map', CHAPTER_TWO);
     await findDrawnSchemeCaption();
-    expect(FakeResizeObserver.countWatching()).toBe(1);
+    // The scheme and the controls over it.
+    expect(FakeResizeObserver.countWatching()).toBe(2);
     await act(() => router.navigate('/settings'));
     expect(FakeResizeObserver.countWatching()).toBe(0);
   });
@@ -598,13 +631,12 @@ describe('map', () => {
     expect(router.state.location.pathname).toBe('/map/east');
   });
 
-  it('shows the official frame of a place with its credit and no frame where the place has none', async () => {
+  it('shows the frame of a place and no frame where the place has none', async () => {
     const { router } = renderAppAt('/map/harbor');
-    const credit = await screen.findByText('Официальный кадр, © Rockstar Games.');
-    expect(credit.closest('figure')?.querySelector('img')).toHaveAttribute('src', '/harbor.webp');
-    await router.navigate('/map/old-town');
+    await waitFor(() => expect(document.querySelector('img[src="/harbor.webp"]')).toBeInTheDocument());
+    await act(() => router.navigate('/map/old-town'));
     expect(await screen.findByRole('heading', { level: 1, name: 'Old Town' })).toBeInTheDocument();
-    expect(screen.queryByText('Официальный кадр, © Rockstar Games.')).not.toBeInTheDocument();
+    expect(document.querySelector('img')).not.toBeInTheDocument();
   });
 
   it('lists the points of a place with their marks and keeps a later point closed', async () => {

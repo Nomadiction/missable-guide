@@ -17,6 +17,7 @@ import { ErrorState } from '../libs/kit/ErrorState';
 import { ExternalLink } from '../libs/telegram/ExternalLink';
 import { ExpandableCard } from '../libs/kit/ExpandableCard';
 import { FieldList } from '../libs/kit/FieldList';
+import { EmptyState } from '../libs/kit/EmptyState';
 import { HintText } from '../libs/kit/HintText';
 import { ICON_PATHS, ICON_TILE_TONES, type IconName, type TileIconName } from '../libs/kit/constants/icons';
 import { Icon } from '../libs/kit/Icon';
@@ -30,6 +31,7 @@ import { LinkTile } from '../libs/kit/LinkTile';
 import { LiveRegion } from '../libs/kit/LiveRegion';
 import { MoreLink } from '../libs/kit/MoreLink';
 import { Notice } from '../libs/kit/Notice';
+import { PopoverButton } from '../libs/kit/PopoverButton';
 import { ProgressRing } from '../libs/kit/ProgressRing';
 import { RingLine } from '../libs/kit/RingLine';
 import { SegmentLinks } from '../libs/kit/SegmentLinks';
@@ -46,8 +48,7 @@ import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { SearchField } from '../libs/kit/SearchField';
 import { Section } from '../libs/kit/Section';
 import { Skeleton } from '../libs/kit/Skeleton';
-import { StepBars } from '../libs/kit/StepBars';
-import { StepPanel } from '../libs/kit/StepPanel';
+import { StepPager } from '../libs/kit/StepPager';
 import { SwitchField } from '../libs/kit/SwitchField';
 import { TextAreaField } from '../libs/kit/TextAreaField';
 import { TextButton } from '../libs/kit/TextButton';
@@ -229,6 +230,15 @@ export function KitScreen() {
         <TextButton icon="place" onClick={NOOP}>
           {strings.guideOpenMap}
         </TextButton>
+        <HintText>
+          A round button with a panel holds what a player needs now and then. The panel opens to the left of the button,
+          so the button stands at the right edge.
+        </HintText>
+        <div style={{ display: 'grid', justifyItems: 'end' }}>
+          <PopoverButton icon="about" label={strings.mapLegendTitle}>
+            <p>{strings.mapGroupHint}</p>
+          </PopoverButton>
+        </div>
       </Section>
       <Section title="Rows">
         <HintText>
@@ -304,49 +314,45 @@ export function KitScreen() {
       </Section>
       <Section title="Screen hero">
         <HintText>
-          The head of a screen: the title on the page, or an official frame with its owner named on it and the title on
-          its darkened edge. Tall for a chapter, short one level deeper, with a stat of what is left under the title. A
-          screen puts its ScreenTitle inside; ScreenHeroText is the title that is not a heading.
+          The head of a screen: the title on the page, or a frame with the title on its darkened edge. Tall for a
+          chapter, short one level deeper, with a stat of what is left under the title. A screen puts its ScreenTitle
+          inside; ScreenHeroText is the title that is not a heading.
         </HintText>
         <ScreenHero>
           <ScreenHeroText text="Topics" />
         </ScreenHero>
-        <ScreenHero picture={{ imageUrl: SAMPLE_PICTURE, credit: strings.rockstarFrameCredit }}>
+        <ScreenHero imageUrl={SAMPLE_PICTURE}>
           <ScreenHeroText text="Vice City" />
           <HeroStat share={0.25} value="6 of 8 left" note="do it before Tourist Trap" />
         </ScreenHero>
-        <ScreenHero
-          picture={{ imageUrl: SAMPLE_PICTURE, credit: strings.rockstarFrameCredit }}
-          eyebrow={strings.chapter(1)}
-          size="short"
-        >
+        <ScreenHero imageUrl={SAMPLE_PICTURE} eyebrow={strings.chapter(1)} size="short">
           <ScreenHeroText text="Mission" />
         </ScreenHero>
       </Section>
       <Section title="Step of a sequence">
         <HintText>
-          One question a screen: the frame takes the height the question leaves, the bars say how far it is, and the
-          button that leads on never moves.
+          One question a screen, turned by a finger or by the buttons: the frames take the height the longest question
+          leaves, the bars say how far it is, and the button that leads on never moves.
         </HintText>
-        <ScreenHero
-          picture={{ imageUrl: SAMPLE_PICTURE, credit: strings.rockstarFrameCredit }}
-          eyebrow={strings.stepOf(2, 3)}
-          size="fill"
-          overlay={<StepBars count={3} done={2} />}
-        >
-          <ScreenHeroText text="Question" />
-        </ScreenHero>
-        <StepPanel
+        <StepPager
+          steps={[2, 3].map((number) => ({
+            id: String(number),
+            title: <ScreenHeroText text="Question" />,
+            imageUrl: SAMPLE_PICTURE,
+            eyebrow: strings.stepOf(number, 3),
+            question: <HintText>Why it is asked, in one line.</HintText>,
+          }))}
+          stepIndex={0}
+          onSwipe={NOOP}
           onSubmit={NOOP}
+          status={null}
           actions={
             <>
               <Button variant="secondary">{strings.stepBack}</Button>
               <Button wide>{strings.stepNext}</Button>
             </>
           }
-        >
-          <HintText>Why it is asked, in one line.</HintText>
-        </StepPanel>
+        />
       </Section>
       <Section title="External link">
         <HintText>
@@ -445,6 +451,12 @@ export function KitScreen() {
           {strings.revealEnding} <VisuallyHidden>2</VisuallyHidden>
         </Button>
         <HintText>A closed notice opens on a tap, and focus moves to what it opened.</HintText>
+        <EmptyState
+          icon="bookmark"
+          title={strings.bookmarksEmpty}
+          hint={strings.bookmarksEmptyHint}
+          action={<MoreLink to={buildPath('reference')}>{strings.bookmarksEmptyLink}</MoreLink>}
+        />
         <RevealNotice text={strings.hiddenTrophy} buttonLabel={strings.revealTrophy} number={1}>
           <Card>
             <p>{strings.lockedEnding}</p>

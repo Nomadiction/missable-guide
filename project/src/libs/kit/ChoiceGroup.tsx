@@ -41,6 +41,11 @@ export function ChoiceGroup<T extends string>({
   const name = useId();
   const hintId = `${name}-hint`;
   const listRef = useRef<HTMLDivElement>(null);
+  const hintText = hint && (
+    <p className="kit-text-hint" id={hintId}>
+      {hint}
+    </p>
+  );
   useSidewaysWheel(listRef);
   // A choice read from the address may stand past the edge of a row of chips, where nobody would see it is on.
   useLayoutEffect(() => {
@@ -51,11 +56,7 @@ export function ChoiceGroup<T extends string>({
   return (
     <fieldset className="kit-fieldset" data-look={look} aria-describedby={hint ? hintId : undefined}>
       <legend className={isLegendHidden ? 'kit-visually-hidden' : undefined}>{legend}</legend>
-      {hint && (
-        <p className="kit-text-hint" id={hintId}>
-          {hint}
-        </p>
-      )}
+      {look !== 'segments' && hintText}
       <div className="kit-choice-list" ref={listRef}>
         {choices.map((choice) => {
           const inputId = `${name}-${choice.value}`;
@@ -91,6 +92,8 @@ export function ChoiceGroup<T extends string>({
           );
         })}
       </div>
+      {/* The hint of segments changes with the pick, so above them it could move them from under the finger. */}
+      {look === 'segments' && hintText}
     </fieldset>
   );
 }

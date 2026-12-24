@@ -244,5 +244,6 @@ describe('bookmarks', () => {
   it('says there are no bookmarks yet', async () => {
     renderAppAt('/bookmarks', CHAPTER_TWO, buildStorage());
     expect(await screen.findByText('Закладок пока нет.')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Открыть темы' })).toHaveAttribute('href', '/reference');
   });
 });

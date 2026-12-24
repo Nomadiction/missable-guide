@@ -12,7 +12,7 @@ export function SaveAnswersButton({ label, saveState }: SaveAnswersButtonProps) 
   const labels: Record<AnswersSaveState, string> = {
     idle: label,
     saving: strings.saving,
-    saved: label,
+    saved: strings.savedShort,
     failed: strings.retry,
   };
   return (

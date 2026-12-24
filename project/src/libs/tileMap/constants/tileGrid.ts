@@ -11,14 +11,14 @@ export const DRAWN_WIDTH_M = 3 * 256 * METRES_PER_PIXEL_AT_LEVEL_ZERO;
 export const DRAWN_HEIGHT_M = 4 * 256 * METRES_PER_PIXEL_AT_LEVEL_ZERO;
 // Sea that can come into view north and south of the drawn tiles, in game metres: room to keep the northernmost points
 // below the controls over the map and to lift the Leonida Keys above the cards at its foot.
-export const PAN_ROOM_M = 12288;
+export const PAN_ROOM_M = 20480;
 // The first and the last level fetched: 32 game metres per pixel and one.
 export const MIN_NATIVE_ZOOM = 0;
 export const MAX_NATIVE_ZOOM = 5;
 // One step closer than the tiles go, drawn by scaling level 5 up.
 export const MAX_ZOOM = MAX_NATIVE_ZOOM + 1;
-// One step farther than level 0, so the whole state fits a phone held upright.
-export const MIN_ZOOM = -1;
+// Two steps farther than level 0, so the whole state fits between the controls and the lists on a small phone too.
+export const MIN_ZOOM = -2;
 // Zoom steps a fitted view rounds to, fine enough for the state to fill a phone screen.
 export const ZOOM_SNAP = 0.25;
 // Closest zoom a fitted view opens at, so a single point shows a few kilometres around it and the player sees

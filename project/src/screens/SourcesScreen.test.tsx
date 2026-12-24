@@ -34,6 +34,7 @@ describe('sources page', () => {
     );
     expect(screen.getByText(/gtadb.org and all contributors/)).toBeInTheDocument();
     expect(screen.getByText('Подложка карты: GTA VI Map Tiles (CC BY 4.0), map.gtadb.org.')).toBeInTheDocument();
+    expect(screen.getByRole('region', { name: 'Картинки' })).toHaveTextContent('© Rockstar Games');
     expect(screen.getByRole('link', { name: 'gtadb.org (откроется в браузере)' })).toHaveAttribute(
       'href',
       'https://gtadb.org',
