@@ -1,6 +1,7 @@
-"""Record the ids of the current data as released, run by the owner when a bundle goes out to players.
+"""Record the ids and guide steps of the current data as released, run by the owner when a bundle goes out to players.
 
-From then on build_bundle.py stops if one of these ids leaves data/ without a replacement in the same file.
+From then on build_bundle.py stops if one of these ids leaves data/ without a replacement in the same file, or if the
+number of a released step gets another action.
 """
 
 from __future__ import annotations
@@ -21,6 +22,11 @@ def main(data_dir: Path = PROJECT_ROOT / "data") -> int:
     errors = [*datamodel.validate_dataset(dataset), *registry_errors]
     if errors:
         datamodel.print_data_errors(errors, "Release record")
+        return EXIT_INVALID_DATA
+    # Recording would make a moved step number the released one, and the build could no longer notice it.
+    changed = id_stability.check_released_ids(registry, dataset)
+    if changed:
+        datamodel.print_data_errors(changed, "Release record")
         return EXIT_INVALID_DATA
     registry = id_stability.add_released_ids(registry, dataset)
     id_stability.write_registry(data_dir, registry)

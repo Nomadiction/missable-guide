@@ -54,14 +54,12 @@ class ContentFiles(NamedTuple):
 def main(data_dir: Path = PROJECT_ROOT / "data", out_dir: Path = PROJECT_ROOT / "build" / "bundle") -> int:
     dataset = datamodel.load_dataset(data_dir)
     registry, registry_errors = id_stability.read_registry(data_dir)
-    released_id_errors = id_stability.check_released_ids(registry, dataset)
-    errors = [
-        *datamodel.validate_dataset(dataset),
-        *registry_errors,
-        *released_id_errors,
+    errors = [*datamodel.validate_dataset(dataset), *registry_errors]
+    # These checks read fields a broken record may lack, so they wait for data that passed the rest.
+    errors = errors or [
+        *id_stability.check_released_ids(registry, dataset),
+        *id_stability.check_mark_storage(dataset),
     ]
-    # The size check reads fields a broken record may lack, so it waits for data that passed the rest.
-    errors = errors or id_stability.check_mark_storage(dataset)
     if errors:
         datamodel.print_data_errors(errors, "Bundle")
         return EXIT_INVALID_DATA

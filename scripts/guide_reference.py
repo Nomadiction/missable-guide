@@ -137,18 +137,18 @@ def _check_step_numbers(steps: object) -> list[str]:
     if not isinstance(steps, list) or not steps:
         return ["needs at least one step"]
     numbers = [step.get("n") for step in steps if isinstance(step, dict)]
-    counts = Counter(number for number in numbers if _is_step_number(number))
+    counts = Counter(number for number in numbers if is_step_number(number))
     return [
         *(
             f"step n must be a whole number {STEP_NUMBERS[0]}..{STEP_NUMBERS[-1]}, not {number!r}"
             for number in numbers
-            if not _is_step_number(number)
+            if not is_step_number(number)
         ),
         *(f"step n {number} is used {count} times" for number, count in counts.items() if count > 1),
     ]
 
 
-def _is_step_number(value: object) -> bool:
+def is_step_number(value: object) -> bool:
     return is_whole_number(value) and value in STEP_NUMBERS
 
 

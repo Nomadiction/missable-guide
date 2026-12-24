@@ -239,6 +239,14 @@ class BundleGuides(unittest.TestCase):
         )
         return data["guides"]
 
+    def test_place_carries_the_ids_of_the_shown_guides_that_name_it(self):
+        where = {"ru": "На Ocean Beach.", "en": "On Ocean Beach.", "claims": ["v"]}
+        regions = [build_region("ocean-beach", title={"ru": "Ocean Beach", "en": "Ocean Beach"}), build_region("dock")]
+        data = build_main_file(build_story_claims(), regions=regions, guides=[build_guide("sell-drugs", where=where)])
+        self.assertEqual(
+            {place["id"]: place["guides"] for place in data["regions"]}, {"ocean-beach": ["sell-drugs"], "dock": []}
+        )
+
     def test_guide_comes_out_with_every_field_the_card_reads(self):
         guide = build_guide(
             "sell-drugs",
@@ -445,6 +453,17 @@ class BundleWrite(unittest.TestCase):
 
     def test_same_data_gives_the_same_bytes(self):
         self.assertEqual(build_bundle_files(build_reference_claims()), build_bundle_files(build_reference_claims()))
+
+    def test_guide_step_without_its_text_is_a_report_line_after_a_release_too(self):
+        step = build_step(1)
+        del step["en"]
+        registry = {"guides": ["job"], "guide_steps": {"job": {1: "Step 1."}}}
+        missions = [build_mission("gone-fishing"), build_mission("clear-skies")]
+        exit_code, names, report = self.run_main(
+            build_story_claims(), registry, missions=missions, guides=[build_guide("job", steps=[step])]
+        )
+        self.assertEqual((exit_code, names), (EXIT_INVALID_DATA, []))
+        self.assertIn("guide job: step 1 needs a text in ru and en", report)
 
     def test_invalid_data_writes_nothing(self):
         exit_code, names, report = self.run_main([build_claim("v", status="maybe")])

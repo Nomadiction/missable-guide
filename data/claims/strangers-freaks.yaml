@@ -445,14 +445,20 @@ claims:
     chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-24
     sources:
       - source: keengamer-andy
-        note: "Открытие"
+        note: "Пять заданий, открытие, дом в Belville"
+      - source: pushsquare-andy-house
+        note: "Дом в Belville, только Люсия"
+      - source: powerpyx-cellerichain
+        note: "Дом в Belville, открытие"
+      - source: powerpyx-sf-list
+        note: "Те же пять заданий, только Люсия"
       - source: gamerant-strangers-freaks
-        note: "То же"
+        note: "Открытие, место не названо"
       - source: gamespot-missable-missions
-        note: "То же"
+        note: "Открытие"
 
   - id: sf-andy-reward
     statement:
@@ -2786,12 +2792,14 @@ claims:
     chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-24
     sources:
       - source: keengamer-andy
         note: "Двое, склад в Belville"
       - source: vandal-andy
         note: "Двое бродяг у фургона"
+      - source: pushsquare-andy-puff
+        note: "Тот же склад в Belville, куда отгоняли фургон"
 
   - id: sf-andy-puff-steps
     statement:

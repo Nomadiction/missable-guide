@@ -11,6 +11,7 @@ import datamodel
 import fact_chapters
 import guide_reference
 import hidden_trophies
+import place_guides
 import source_checks
 from fact_dataset import Dataset, RecordVisibility, ShownRecord, TopicGroup
 from map_layout import COLUMN, ROW
@@ -41,6 +42,8 @@ def build_main_file(dataset: Dataset, lang: str) -> dict:
     records = _select_shown_records(dataset)
     trophy_names = hidden_trophies.HiddenTrophyNames(dataset)
     badges = _collect_badges(dataset, claims, records)
+    guides = _select_shown_guides(dataset)
+    record_lists = _build_record_lists(records, lang)
     return {
         "lang": lang,
         "groups": [group.value for group in TopicGroup],
@@ -48,8 +51,9 @@ def build_main_file(dataset: Dataset, lang: str) -> dict:
         "topics": [_build_topic(topic, claims, lang) for topic in dataset.topics.values()],
         "facts": _build_facts(claims, dataset, badges, trophy_names, lang),
         "tips": [_build_tip(tip, visibility, dataset, lang) for tip, visibility in _select_shown_tips(dataset)],
-        "guides": [_build_guide(guide, visibility, lang) for guide, visibility in _select_shown_guides(dataset)],
-        **_build_record_lists(records, lang),
+        "guides": [_build_guide(guide, visibility, lang) for guide, visibility in guides],
+        **record_lists,
+        "regions": _add_place_guides(record_lists["regions"], [guide for guide, _ in guides], dataset),
         "map_layout": _select_shown_cells(dataset.map_cells, records["regions"]),
     }
 
@@ -268,6 +272,13 @@ def _build_record_lists(records: dict[str, list[ShownRecord]], lang: str) -> dic
         kind: [_build_record(record, visibility, lang) for record, visibility in shown]
         for kind, shown in records.items()
     }
+
+
+def _add_place_guides(places: list[dict], guides: list[dict], dataset: Dataset) -> list[dict]:
+    """The places of the map, each with the ids of the shown guides that name it."""
+    shown_places = [dataset.regions[place["id"]] for place in places]
+    guide_ids = place_guides.map_guides_to_places(guides, shown_places)
+    return [{**place, "guides": guide_ids[place["id"]]} for place in places]
 
 
 def _build_record(record: dict, visibility: RecordVisibility, lang: str) -> dict:

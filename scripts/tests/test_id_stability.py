@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import datamodel  # noqa: E402
 import id_stability  # noqa: E402
 import record_release  # noqa: E402
+import step_stability  # noqa: E402
 from exit_codes import EXIT_INVALID_DATA, EXIT_OK  # noqa: E402
 from test_datamodel import DataDirectory, build_claim  # noqa: E402
 from test_guide_reference import build_guide, build_step  # noqa: E402
@@ -26,6 +27,63 @@ def build_released_dataset(mission_ids=("gone-fishing",)):
     missions = [build_mission(mission_id) for mission_id in mission_ids]
     with DataDirectory([build_claim("v")], chapters=build_story_chapters(), missions=missions) as root:
         return datamodel.load_dataset(root)
+
+
+def build_guide_dataset(*guides):
+    with DataDirectory([build_claim("v")], chapters=build_story_chapters(), guides=list(guides)) as root:
+        return datamodel.load_dataset(root)
+
+
+def build_steps_dataset(texts, guide_id="job"):
+    """A dataset of one guide with the English text of each step by its number, in the order given."""
+    return build_guide_dataset(build_guide(guide_id, steps=[build_step(n, en=text) for n, text in texts.items()]))
+
+
+class ReleasedSteps(unittest.TestCase):
+    BUY = "Buy the van at the lot."
+    DRIVE = "Drive it to the pier before noon."
+    SELL = "Hand the crates to Boobie."
+
+    def setUp(self):
+        self.registry = id_stability.add_released_ids({}, build_steps_dataset({1: self.BUY, 2: self.DRIVE}))
+
+    def check(self, texts, guide_id="job"):
+        return id_stability.check_released_ids(self.registry, build_steps_dataset(texts, guide_id))
+
+    def test_new_step_with_a_free_number_may_stand_anywhere(self):
+        self.assertEqual(self.check({1: self.BUY, 3: self.SELL, 2: self.DRIVE}), [])
+
+    def test_step_put_in_the_middle_with_a_taken_number_is_reported(self):
+        self.assertEqual(
+            self.check({1: self.BUY, 2: self.SELL, 3: self.DRIVE}),
+            [f"guide job: released step n 2 is now n 3: {step_stability.HOW_TO_CHANGE_A_STEP}"],
+        )
+
+    def test_reworded_step_passes_and_another_action_does_not(self):
+        self.assertEqual(self.check({1: "Buy the red van at the lot.", 2: self.DRIVE}), [])
+        errors = self.check({1: self.SELL, 2: self.DRIVE})
+        self.assertEqual(len(errors), 1)
+        self.assertTrue(errors[0].startswith("guide job: step n 1 is no longer the released one"))
+
+    def test_number_of_a_step_gone_since_a_release_stays_taken(self):
+        self.assertEqual(self.check({1: self.BUY}), [])
+        self.registry = id_stability.add_released_ids(self.registry, build_steps_dataset({1: self.BUY}))
+        self.assertEqual(self.registry["guide_steps"], {"job": {2: None, 1: self.BUY}})
+        self.registry = id_stability.add_released_ids(self.registry, build_steps_dataset({1: self.BUY}))
+        self.assertEqual(
+            self.check({1: self.BUY, 2: self.SELL}),
+            [f"guide job: step n 2 belonged to a released step that is gone: {step_stability.HOW_TO_CHANGE_A_STEP}"],
+        )
+
+    def test_steps_follow_a_renamed_guide(self):
+        self.registry["replacements"] = [{"kind": "guides", "old": "job", "new": "big-job"}]
+        errors = self.check({1: self.DRIVE, 2: self.BUY}, "big-job")
+        self.assertEqual([error.split(":")[0] for error in errors], ["guide big-job", "guide big-job"])
+        renamed = id_stability.add_released_ids(self.registry, build_steps_dataset({1: self.BUY}, "big-job"))
+        self.assertEqual(renamed["guide_steps"], {"big-job": {1: self.BUY, 2: None}})
+
+    def test_registry_from_before_the_steps_checks_none(self):
+        self.assertEqual(id_stability.check_released_ids({"guides": ["job"]}, build_steps_dataset({1: self.SELL})), [])
 
 
 class ReleasedIds(unittest.TestCase):
@@ -70,10 +128,11 @@ class ReleasedIds(unittest.TestCase):
 
     def test_release_records_every_tracked_kind_under_its_own_key(self):
         # Only the tracked record lists are read, so a stand-in keeps the test free of region and map fixtures.
-        dataset = types.SimpleNamespace(missions={"m": {}}, collectibles={"c": {}}, locations={"l": {}}, guides={"g": {}})
+        guides = {"g": {"steps": []}}
+        dataset = types.SimpleNamespace(missions={"m": {}}, collectibles={"c": {}}, locations={"l": {}}, guides=guides)
         registry = id_stability.add_released_ids({}, dataset)
-        expected = {"missions": ["m"], "collectibles": ["c"], "locations": ["l"], "guides": ["g"], "replacements": []}
-        self.assertEqual(registry, expected)
+        expected = {"missions": ["m"], "collectibles": ["c"], "locations": ["l"], "guides": ["g"]}
+        self.assertEqual(registry, {**expected, "replacements": [], "guide_steps": {"g": {}}})
 
     def test_released_guide_gone_without_a_replacement_is_reported(self):
         errors = id_stability.check_released_ids({"guides": ["old-guide"]}, build_released_dataset())
@@ -228,6 +287,14 @@ class RegistryShape(unittest.TestCase):
             "released_ids.yaml: replacements must be a list",
         ])
 
+    def test_steps_without_numbers_or_texts_are_reported(self):
+        expected = "guide_steps must map a guide to its step numbers and texts"
+        for steps in ("[job]", "{job: [Buy it.]}", "{job: {first: Buy it.}}", "{job: {1: 5}}"):
+            with self.subTest(steps=steps):
+                _, errors = self.read_registry_text(f"guide_steps: {steps}\n")
+                self.assertEqual(errors, [f"released_ids.yaml: {expected}"])
+        self.assertEqual(self.read_registry_text("guide_steps: {job: {1: Buy it., 2: null}}\n")[1], [])
+
     def test_broken_yaml_is_a_report_line_with_its_place(self):
         _, errors = self.read_registry_text("missions: [a\n")
         self.assertEqual(len(errors), 1)
@@ -269,6 +336,19 @@ class RecordRelease(unittest.TestCase):
         self.assertEqual(first_code, EXIT_OK)
         self.assertEqual(first, second)
         self.assertEqual(yaml.safe_load(first)["missions"], ["gone-fishing"])
+
+    def test_moved_step_number_records_nothing(self):
+        guide = build_guide("job", steps=[build_step(1, en="Buy a van."), build_step(2, en="Drive it to the pier.")])
+        moved = build_guide("job", steps=[build_step(1, en="Drive it to the pier."), build_step(2, en="Buy a van.")])
+        released = id_stability.add_released_ids({}, build_guide_dataset(guide))
+        with DataDirectory([build_claim("v")], chapters=build_story_chapters(), guides=[moved]) as root:
+            id_stability.write_registry(root, released)
+            before = (root / id_stability.REGISTRY_FILE_NAME).read_text(encoding="utf-8")
+            with contextlib.redirect_stdout(io.StringIO()) as output:
+                exit_code = record_release.main(root)
+            after = (root / id_stability.REGISTRY_FILE_NAME).read_text(encoding="utf-8")
+        self.assertEqual((exit_code, after), (EXIT_INVALID_DATA, before))
+        self.assertIn("released step n 1 is now n 2", output.getvalue())
 
 
 if __name__ == "__main__":

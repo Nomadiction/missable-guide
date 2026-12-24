@@ -7,11 +7,13 @@ replacement that the app moves the marks to.
 from __future__ import annotations
 
 import json
+from collections.abc import Callable
 from pathlib import Path
 
 import yaml
 
 import datamodel
+import step_stability
 from card_badges import is_fact_missable, link_records_to_claims
 from compact_json import COMPACT_SEPARATORS
 from fact_dataset import Dataset
@@ -40,6 +42,8 @@ REGISTRY_HEADER = (
     "# scripts/record_release.py при выпуске и переписывает файл целиком, так что комментарии внутри теряются.\n"
     "# Если id пришлось переименовать или удалить, впишите замену в\n"
     "# replacements: {kind: missions, old: старый-id, new: новый-id}.\n"
+    "# В guide_steps лежат номера выпущенных шагов с их английским текстом. Если шаг переписан другими словами, а\n"
+    "# действие то же, впишите новый текст сюда. null значит, что шага больше нет и номер занимать нельзя.\n"
 )
 
 
@@ -60,7 +64,7 @@ def read_registry(data_dir: Path) -> tuple[dict, list[str]]:
 
 
 def check_released_ids(registry: dict, dataset: Dataset) -> list[str]:
-    """Return a line per released id gone without a replacement and per replacement that is not a rename.
+    """Return a line per released id gone without a replacement, per bad replacement and per step with another action.
 
     The registry must come from read_registry without errors.
     """
@@ -71,6 +75,9 @@ def check_released_ids(registry: dict, dataset: Dataset) -> list[str]:
         *_find_ids_gone_without_replacement(registry, current, replaced),
         *_find_replacements_pointing_nowhere(replacements, current),
         *_find_replacements_of_current_ids(replacements, current),
+        *step_stability.check_released_steps(
+            registry.get(step_stability.GUIDE_STEPS_KEY, {}), dataset, _build_guide_finder(replacements)
+        ),
     ]
 
 
@@ -129,8 +136,18 @@ def add_released_ids(registry: dict, dataset: Dataset) -> dict:
     for kind, ids in _collect_tracked_ids(dataset).items():
         released = list(registry.get(kind, []))
         updated[kind] = released + [record_id for record_id in ids if record_id not in released]
-    updated.setdefault(REPLACEMENTS_KEY, [])
+    replacements = updated.setdefault(REPLACEMENTS_KEY, [])
+    updated[step_stability.GUIDE_STEPS_KEY] = step_stability.add_released_steps(
+        registry.get(step_stability.GUIDE_STEPS_KEY, {}), dataset, _build_guide_finder(replacements)
+    )
     return updated
+
+
+def _build_guide_finder(replacements: list[dict]) -> Callable[[str], str]:
+    """Return a function from a guide's released id to its id now, the same one when it has no replacement."""
+    renamed = [replacement for replacement in replacements if replacement["kind"] == "guides"]
+    new_ids = {replacement["old"]: replacement["new"] for replacement in renamed}
+    return lambda guide_id: new_ids.get(guide_id, guide_id)
 
 
 def write_registry(data_dir: Path, registry: dict) -> None:
@@ -146,13 +163,21 @@ def _collect_tracked_ids(dataset: Dataset) -> dict[str, list[str]]:
 def _check_registry_shape(registry: object) -> list[str]:
     if not isinstance(registry, dict):
         return [f"{REGISTRY_FILE_NAME}: must map {', '.join(TRACKED_KINDS)} to id lists"]
-    unknown_keys = [key for key in registry if key not in (*TRACKED_KINDS, REPLACEMENTS_KEY)]
+    known_keys = (*TRACKED_KINDS, REPLACEMENTS_KEY, step_stability.GUIDE_STEPS_KEY)
+    unknown_keys = [key for key in registry if key not in known_keys]
     bad_lists = [kind for kind in TRACKED_KINDS if not is_list_of_text(registry.get(kind, []))]
     return [
         *(f"{REGISTRY_FILE_NAME}: unknown key '{key}'" for key in unknown_keys),
         *(f"{REGISTRY_FILE_NAME}: {kind} must be a list of ids" for kind in bad_lists),
         *_check_replacements(registry.get(REPLACEMENTS_KEY, [])),
+        *_check_step_registry(registry.get(step_stability.GUIDE_STEPS_KEY, {})),
     ]
+
+
+def _check_step_registry(steps: object) -> list[str]:
+    if step_stability.is_sound_step_registry(steps):
+        return []
+    return [f"{REGISTRY_FILE_NAME}: {step_stability.GUIDE_STEPS_KEY} must map a guide to its step numbers and texts"]
 
 
 def _check_replacements(replacements: object) -> list[str]:

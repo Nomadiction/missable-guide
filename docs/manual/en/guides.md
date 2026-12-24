@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-23.
+Checked on patch: 930.087.001. Date checked: 2026-12-24.
 
 ## Activities
 
@@ -305,7 +305,7 @@ Sources: [GameSpot, All Missable Missions and How to Start Them](https://www.gam
 - Where: The house and the warehouse in Belville.
 - When: From Chapter 3, after Mami Knows Best and Car Service, as Lucia only.
 
-Sources: [KeenGamer, All Andy's Cellerica Missions](https://www.keengamer.com/articles/guides/gta-6-all-andys-cellerica-missions-walkthrough/), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [PowerPyx, GTA 6 All Strangers & Freaks Side Missions](https://powerpyx.com/gta-6-all-strangers-freaks-side-missions), [FinalBoss, GTA 6 Andy Questline Walkthrough](https://finalboss.io/gta-6-andy-cellerica), [GTABase, Strangers Missions](https://www.gtabase.com/gta-6/strangers-missions/), [PowerPyx, Read the Label](https://powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough), [Vandal, Misiones de Andy](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-andy), [Push Square, Puff Puff Pass](https://www.pushsquare.com/guides/gta-6-puff-puff-pass-andy-meet-at-the-warehouse-walkthrough).
+Sources: [KeenGamer, All Andy's Cellerica Missions](https://www.keengamer.com/articles/guides/gta-6-all-andys-cellerica-missions-walkthrough/), [Push Square, Climbing the Cellerichain](https://www.pushsquare.com/guides/gta-6-climbing-the-cellerichain-andy-visit-andys-new-house-walkthrough), [PowerPyx, GTA 6 Climbing the Cellerichain Walkthrough](https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/), [PowerPyx, GTA 6 All Strangers & Freaks Side Missions](https://powerpyx.com/gta-6-all-strangers-freaks-side-missions), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [GameSpot, All Missable Missions and How to Start Them](https://www.gamespot.com/articles/all-missable-missions-in-gta-6-and-how-to-start-them/), [FinalBoss, GTA 6 Andy Questline Walkthrough](https://finalboss.io/gta-6-andy-cellerica), [GTABase, Strangers Missions](https://www.gtabase.com/gta-6/strangers-missions/), [PowerPyx, Read the Label](https://powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough), [Vandal, Misiones de Andy](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-andy), [Push Square, Puff Puff Pass](https://www.pushsquare.com/guides/gta-6-puff-puff-pass-andy-meet-at-the-warehouse-walkthrough).
 
 ### Do Papa Audacity's stunts and sell DacityCoin at the peak
 
@@ -1047,7 +1047,7 @@ Sources: [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta
 
 - Where: The work site at Lake Tallaloko, north of Millport.
 
-Sources: [VGC, Mushroom Trip](https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/), [Beebom, Mushroom Trip](https://beebom.com/gta-6-mushroom-trip-side-mission/), [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/), [Insider Gaming, All GTA 6 Permanent Stat Boosts](https://insider-gaming.com/gta-6-permanent-stat-boost/), [NiaDB, GTA 6 Permanent Stat Boosts](https://meowdb.com/gta6/stat-boosts), [VGC, GTA 6 permanent stat boosts](https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/).
+Sources: [VGC, Mushroom Trip](https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/), [Beebom, Mushroom Trip](https://beebom.com/gta-6-mushroom-trip-side-mission/), [Vice, GTA 6 permanent stat boosts](https://www.vice.com/en/article/gta-6-permanent-stat-boosts/), [NiaDB, GTA 6 Permanent Stat Boosts](https://meowdb.com/gta6/stat-boosts), [Insider Gaming, All GTA 6 Permanent Stat Boosts](https://insider-gaming.com/gta-6-permanent-stat-boost/), [VGC, GTA 6 permanent stat boosts](https://www.videogameschronicle.com/guide/gta-6-permanent-stat-boosts-all-missions-and-activities-to-increase-health-stamina-and-focus/).
 
 ### Win the iguana wager (disputed)
 
