@@ -93,6 +93,18 @@ describe('map', () => {
     expect(screen.queryByText(/на маршруте/)).not.toBeInTheDocument();
   });
 
+  it('lists what to do at the picked point under one heading, each by its own name', async () => {
+    stubTiles.load = true;
+    const where = { text: 'У пирса.', facts: [], location: 'pier-card' };
+    server.guides = [
+      buildGuide({ id: 'one', title: 'Возьмите карту', where }),
+      buildGuide({ id: 'two', title: 'Осмотрите пирс', where }),
+    ];
+    renderAppAt(`/map?${SEARCH_PARAMS.point}=pier-card`, CHAPTER_TWO);
+    const todo = within(await screen.findByRole('list', { name: 'Что здесь сделать' }));
+    expect(todo.getAllByRole('link').map((link) => link.textContent)).toEqual(['Возьмите карту', 'Осмотрите пирс']);
+  });
+
   describe('on a route', () => {
     const PATH = `/map?${SEARCH_PARAMS.collection}=cards&${SEARCH_PARAMS.route}=${FLAG_ON}`;
     const openRoute = (path: string, storage = createMemoryStorage()) => {
@@ -113,6 +125,82 @@ describe('map', () => {
       expect(screen.getByText('line 2840')).toBeInTheDocument();
       await user.click((await findCard()).getByRole('button', { name: 'Готово' }));
       expect(await screen.findByText('Все точки маршрута отмечены.')).toBeInTheDocument();
+    });
+
+    it('leaves out a stop that went away with a chapter behind the player', async () => {
+      stubTiles.load = true;
+      const pier = pickById(MAIN_FILE.locations, 'pier-card');
+      server.extraLocations = [
+        { ...pier, id: 'near-card', title: 'Карта у склада', y: 1840 },
+        { ...pier, id: 'gone-card', title: 'Карта первой главы', y: 2840, available_until: 'chapter-1' },
+      ];
+      renderAppAt(PATH, CHAPTER_TWO);
+      await findCard();
+      expect(screen.getByText('Точка 1 из 2 на маршруте')).toBeInTheDocument();
+    });
+
+    it('says how many points of the collection are not on the map and leads to how to find them', async () => {
+      stubTiles.load = true;
+      const pier = pickById(MAIN_FILE.locations, 'pier-card');
+      const unplaced = { ...pier };
+      delete unplaced.x;
+      delete unplaced.y;
+      server.extraLocations = [
+        { ...pier, id: 'near-card', title: 'Карта у склада', y: 1840 },
+        { ...unplaced, id: 'cave-card', title: 'Карта в пещере', landmark_hint: 'За водопадом.' },
+        { ...unplaced, id: 'later-card', title: 'Карта третьей главы', spoiler: 2, chapter_min: 3 },
+        { ...unplaced, id: 'ticked-card', title: 'Карта на крыше' },
+      ];
+      const storage = createMemoryStorage({
+        [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO),
+        [LOCATIONS_KEY]: '["ticked-card"]',
+      });
+      const { user } = renderAppAt(PATH, CHAPTER_TWO, storage);
+      await user.click(await screen.findByRole('button', { name: 'Нет на карте: 1' }));
+      const lists = within(document.activeElement as HTMLElement);
+      const offMap = within(lists.getByRole('list', { name: 'Нет на карте' }));
+      expect(offMap.getByText('Карта в пещере')).toBeInTheDocument();
+      expect(offMap.getByText('За водопадом.')).toBeInTheDocument();
+      // The ticked one stays in its list, where the tick can be taken back, and a closed one is not even counted.
+      expect(offMap.getByText('Карта на крыше')).toBeInTheDocument();
+      expect(screen.queryByText('Карта третьей главы')).not.toBeInTheDocument();
+    });
+
+    it('takes the button to the points without a spot away with their list while a search is answered', async () => {
+      stubTiles.load = true;
+      const pier = pickById(MAIN_FILE.locations, 'pier-card');
+      const unplaced = { ...pier };
+      delete unplaced.x;
+      delete unplaced.y;
+      server.extraLocations = [
+        { ...pier, id: 'near-card', title: 'Карта у склада', y: 1840 },
+        { ...unplaced, id: 'cave-card', title: 'Карта в пещере' },
+      ];
+      const { user } = renderAppAt(PATH, CHAPTER_TWO);
+      expect(await screen.findByText('Нет на карте: 1')).toBeInTheDocument();
+      await user.type(screen.getByLabelText('Найти на карте'), 'пирса');
+      await waitFor(() => expect(screen.queryByText('Нет на карте')).not.toBeInTheDocument());
+      expect(screen.getByText(/^Точка \d из 2 на маршруте$/)).toBeInTheDocument();
+      expect(screen.queryByText('Нет на карте: 1')).not.toBeInTheDocument();
+    });
+
+    it('leaves ticked points without a spot out of the list too when only what is left is shown', async () => {
+      const pier = pickById(MAIN_FILE.locations, 'pier-card');
+      const unplaced = { ...pier };
+      delete unplaced.x;
+      delete unplaced.y;
+      server.extraLocations = [
+        { ...unplaced, id: 'cave-card', title: 'Карта в пещере' },
+        { ...unplaced, id: 'ticked-card', title: 'Карта на крыше' },
+      ];
+      const storage = createMemoryStorage({
+        [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO),
+        [LOCATIONS_KEY]: '["ticked-card"]',
+      });
+      renderAppAt(`${PATH}&${SEARCH_PARAMS.onlyLeft}=${FLAG_ON}`, CHAPTER_TWO, storage);
+      const offMap = within(await screen.findByRole('list', { name: 'Нет на карте' }));
+      expect(offMap.getByText('Карта в пещере')).toBeInTheDocument();
+      await waitFor(() => expect(offMap.queryByText('Карта на крыше')).not.toBeInTheDocument());
     });
 
     it('goes on to the next stop when the tick hides this one', async () => {
@@ -713,7 +801,7 @@ describe('map', () => {
     await openFilters(user);
     const box = await screen.findByRole('switch', { name: 'Только доступные машины' });
     expect(box).toBeChecked();
-    expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 0 точек']);
+    expect(readRows('Места')).toEqual(['East County 4 точки', 'West County']);
     await user.click(box);
     expect(readRows('Места')).toEqual(['East County 4 точки', 'West County 1 точка']);
     expect(router.state.location.search).toBe('?takeable=0');

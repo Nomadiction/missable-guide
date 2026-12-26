@@ -34,8 +34,14 @@ class LineLink(NamedTuple):
     dataset_field: str
 
 
-# Lines that may point at a record: the point on the map and the mission that is the deadline.
-LINE_LINKS = {"where": LineLink("location", "locations"), "when": LineLink("before", "missions")}
+# The key of a mission a guide is done inside.
+INSIDE_MISSION = "during"
+# Lines that may point at a record: the point on the map, and the mission that is the deadline, the only time for it or
+# the one that opens it.
+LINE_LINKS = {
+    "where": (LineLink("location", "locations"),),
+    "when": (LineLink("before", "missions"), LineLink(INSIDE_MISSION, "missions"), LineLink("after", "missions")),
+}
 
 
 class MarkKind(NamedTuple):
@@ -158,13 +164,13 @@ def _check_line(name: str, line: object, dataset: Dataset) -> list[str]:
     problems = _find_unknown_keys(line, _list_line_keys(name), name)
     if not all(isinstance(line.get(lang), str) and line[lang] for lang in LANGUAGES):
         problems.append(f"{name} needs a text in {' and '.join(LANGUAGES)}")
-    return [*problems, *_check_line_claims(name, line, dataset.claims), *_check_line_link(name, line, dataset)]
+    return [*problems, *_check_line_claims(name, line, dataset.claims), *_check_line_links(name, line, dataset)]
 
 
 def _list_line_keys(name: str) -> tuple[str, ...]:
-    if name in LINE_LINKS:
-        return (*LINE_KEYS, LINE_LINKS[name].key)
-    return LINE_KEYS if name in OPTIONAL_LINES else STEP_KEYS
+    if name in OPTIONAL_LINES:
+        return (*LINE_KEYS, *(link.key for link in LINE_LINKS.get(name, ())))
+    return STEP_KEYS
 
 
 def _check_line_claims(name: str, line: dict, claims: dict[str, dict]) -> list[str]:
@@ -180,11 +186,21 @@ def _check_line_claims(name: str, line: dict, claims: dict[str, dict]) -> list[s
     return problems
 
 
-def _check_line_link(name: str, line: dict, dataset: Dataset) -> list[str]:
-    link = LINE_LINKS.get(name)
-    if link is None or link.key not in line:
-        return []
-    return _find_unknown_ids([line[link.key]], getattr(dataset, link.dataset_field), f"{name}.{link.key}")
+def list_named_links(name: str, line: dict) -> list[LineLink]:
+    """The links of a line that it has filled in."""
+    return [link for link in LINE_LINKS.get(name, ()) if link.key in line]
+
+
+def _check_line_links(name: str, line: dict, dataset: Dataset) -> list[str]:
+    links = list_named_links(name, line)
+    problems = []
+    others = [link.key for link in links if link.key != INSIDE_MISSION]
+    if INSIDE_MISSION in line and others:
+        problems.append(f"{name} names both {INSIDE_MISSION} and {' and '.join(others)}, the first says it all")
+    for link in links:
+        records = getattr(dataset, link.dataset_field)
+        problems.extend(_find_unknown_ids([line[link.key]], records, f"{name}.{link.key}"))
+    return problems
 
 
 def _check_mark(guide: dict, dataset: Dataset) -> list[str]:

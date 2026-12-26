@@ -80,19 +80,19 @@ claims:
 
   - id: save-autosave-icon-details
     statement:
-      ru: "Значок сохранения стоит в правом нижнем углу, но появляется не при каждом сохранении."
-      en: "The save icon sits in the bottom right corner, but it does not show for every save."
-    status: unverified
-    confidence: low
+      ru: "Значок автосохранения появляется не при каждом сохранении."
+      en: "The autosave icon does not show for every save."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-24
     sources:
-      - source: giga-save
-        note: "Правый нижний угол"
       - source: engadget-autosave
         note: "Появляется не всегда"
+      - source: pixelmorrow-save
+        note: "Время сохранения сменилось, значка не было"
 
   - id: save-autosave-patch-fix
     statement:

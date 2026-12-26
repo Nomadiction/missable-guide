@@ -6,6 +6,10 @@
   title:
     ru: "Угоните танк для скрытого трофея"
     en: "Steal a tank for a hidden trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-challenging-tank]
   steps:
     - n: 1
       ru: "Сохраните игру вручную: на базе вас сразу начнут искать минимум с 4 звёзд."
@@ -47,8 +51,12 @@
 - id: see-the-ufo
   topic: trophies
   title:
-    ru: "Увидьте НЛО для скрытого трофея"
+    ru: "Найдите НЛО для скрытого трофея"
     en: "See the UFO for a hidden trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-truth-is-out-there]
   steps:
     - n: 1
       ru: "Около 2 часов ночи приезжайте на дорогу у мотеля Starlet, без напарника."
@@ -89,6 +97,10 @@
   title:
     ru: "Ограбьте ювелирный магазин незаметно для трофея Sneakthief"
     en: "Rob a jeweler unseen for the Sneakthief trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-sneakthief]
   steps:
     - n: 1
       ru: "Получите Snap Gun: после миссии Boobie Time возьмите у Ясмани в Little Cuba первое ювелирное задание и сдайте добычу."
@@ -107,9 +119,9 @@
       en: "Inside, turn off the alarm and get rid of the camera footage. Don't let anyone see you."
       claims: [trophy-sneakthief]
     - n: 5
-      ru: "Найдите в подсобке бумажку с кодом и откройте сейф. Взрывать его нельзя: вас заметят."
-      en: "Find the note with the code in the back room and open the safe. Don't blow it open: that gives you away."
-      claims: [trophy-sneakthief-code, trophy-sneakthief]
+      ru: "Найдите в подсобке бумажку с кодом и откройте сейф: вне заданий Ясмани код каждый раз новый. Взрывать сейф нельзя: вас заметят."
+      en: "Find the note with the code in the back room and open the safe: outside Yasmani's jobs the code changes every time. Don't blow the safe open: that gives you away."
+      claims: [trophy-sneakthief-code, trophy-sneakthief, safe-codes-random]
   where:
     ru: "Richardson Jewelry & Diamonds в Downtown, вход с переулка."
     en: "Richardson Jewelry & Diamonds in Downtown, entrance from the alley."
@@ -134,6 +146,10 @@
   title:
     ru: "Ограбьте каждую банду для трофея Pest Control"
     en: "Rob every gang for the Pest Control trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-pest-control]
   steps:
     - n: 1
       ru: "Откройте на карте Robberies, затем Illegal Operations. Наведите курсор на точку: увидите, какие ценности там лежат."
@@ -159,6 +175,10 @@
     ru: "Если у банды всё ещё ноль, вернитесь к точке и проверьте на карте, какую ценность вы пропустили."
     en: "If a gang still shows zero, go back to the site and check on the map which valuable you missed."
     claims: [gang-ops-zero-count]
+  when:
+    ru: "Точки открываются по ходу сюжета: например, Kolt & Associates и Sunrise RV Park появляются в главе 2."
+    en: "Sites open as the story moves on: Kolt & Associates and Sunrise RV Park, for example, appear in Chapter 2."
+    claims: [gang-ops-gradual]
   mark:
     fact: trophy-pest-control
   covers:
@@ -175,6 +195,10 @@
   title:
     ru: "Обчистите Kingpin Bowling для скрытого трофея"
     en: "Clean out Kingpin Bowling for a hidden trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-lets-go-bowling]
   steps:
     - n: 1
       ru: "Приезжайте в Kingpin Bowling в Port Gellhorn. Это точка банды Kolt & Associates, поэтому возьмите оружие."
@@ -189,9 +213,9 @@
       en: "Open the safe in the small northeast office with 0300."
       claims: [safe-kingpin-bowling]
     - n: 4
-      ru: "Найдите третью ключевую ценность: её точное место источники не называют. Потом уйдите от полиции."
-      en: "Find the third Key Valuable: sources don't name its exact spot. Then lose the police."
-      claims: [trophy-lets-go-bowling]
+      ru: "Возьмите с бильярдного стола рядом с кабинетом дробовик Gutterball Moreland 850, это третья ценность. Потом уйдите от полиции."
+      en: "Take the Gutterball Moreland 850 shotgun from the pool table by that office: it's the third valuable. Then lose the police."
+      claims: [trophy-lets-go-bowling, gang-op-kingpin-shotgun]
   where:
     ru: "Kingpin Bowling в Port Gellhorn."
     en: "Kingpin Bowling in Port Gellhorn."
@@ -218,8 +242,12 @@
 - id: rob-payday-as-lucia
   topic: trophies
   title:
-    ru: "Ограбьте Payday Loans за Люсию для Bad Luck, I Guess"
-    en: "Rob Payday Loans as Lucia for Bad Luck, I Guess"
+    ru: "Ограбьте Payday Loans за Люсию для скрытого трофея"
+    en: "Rob Payday Loans as Lucia for a hidden trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [bad-luck-trophy]
   steps:
     - n: 1
       ru: "Пройдите Credit Check."
@@ -263,15 +291,19 @@
   title:
     ru: "Вылетите на Banshee через витрину для скрытого трофея"
     en: "Drive the Banshee through the window for a hidden trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-capital-offense]
   steps:
     - n: 1
       ru: "Получите Key Cloner в миссии Clonin' Keys, Makin' Gs в главе 3."
       en: "Get the Key Cloner in the Chapter 3 mission Clonin' Keys, Makin' Gs."
       claims: [trophy-capital-offense, ch3-randys-wish-list]
     - n: 2
-      ru: "Зайдите в Sunrise Premium Autos на El Joven Boulevard в Southside и откройте синюю Bravado Banshee."
-      en: "Go into Sunrise Premium Autos on El Joven Boulevard in Southside and unlock the blue Bravado Banshee."
-      claims: [trophy-capital-offense]
+      ru: "Зайдите в Sunrise Premium Autos на El Joven Boulevard в Southside. У водительской двери синей Bravado Banshee нажмите треугольник, выберите Clone Key и ведите правый стик, пока полоска не заполнится."
+      en: "Go into Sunrise Premium Autos on El Joven Boulevard in Southside. At the driver's door of the blue Bravado Banshee press Triangle, pick Clone Key and work the right stick until the bar fills."
+      claims: [trophy-capital-offense, crime-key-cloner-use]
     - n: 3
       ru: "Садитесь и выезжайте прямо через витрину."
       en: "Get in and drive straight out through the window."
@@ -299,6 +331,10 @@
   title:
     ru: "Выпейте коктейль на крыше для скрытого трофея"
     en: "Drink a rooftop cocktail for a hidden trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-in-the-beginning]
   steps:
     - n: 1
       ru: "Поднимитесь в бар на крыше отеля Ocean View в Ocean Beach."
@@ -323,6 +359,10 @@
   title:
     ru: "Угоните пассажирский самолёт для скрытого трофея"
     en: "Steal an airliner for a hidden trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-catch-me-if-you-can]
   steps:
     - n: 1
       ru: "Приезжайте в аэропорт VCIA и найдите самолёт у выхода на посадку, а не на полосе."
@@ -353,6 +393,10 @@
   title:
     ru: "Пните 10 прохожих с мотоцикла для скрытого трофея"
     en: "Kick 10 pedestrians from a motorcycle for a hidden trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-ten-pin]
   steps:
     - n: 1
       ru: "Сохраните игру вручную, чтобы потом можно было откатиться."
@@ -378,8 +422,12 @@
 - id: clear-the-map-fog
   topic: trophies
   title:
-    ru: "Откройте всю карту для The Goodtime State"
-    en: "Clear the whole map for The Goodtime State"
+    ru: "Откройте всю карту для трофея The Goodtime State"
+    en: "Clear the whole map for The Goodtime State trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-goodtime-state]
   steps:
     - n: 1
       ru: "Возьмите кукурузник Bottcher Duster на небольшой полосе у дома Джейсона в Key Lento, он доступен после Gone Fishing. Топлива у него больше, чем у истребителя, и за ним никто не гонится."
@@ -412,6 +460,10 @@
   title:
     ru: "Прокачайте силу обоих героев до 4 из 4"
     en: "Max out both characters' Strength"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-personal-best]
   steps:
     - n: 1
       ru: "Возьмите Джейсона и Люсию в зал вместе. Бесплатный зал Muscle Sands стоит на пляже в Ocean Beach."
@@ -443,9 +495,13 @@
     en: "Skip workouts for too long and Strength can drop a level."
     claims: [strength-cardio-decay]
   tip:
-    ru: "Сколько тренировок засчитывают в день, источники спорят. Надёжнее одна полная в день."
-    en: "Sources disagree on how many workouts count per day. One full workout a day is the safe choice."
+    ru: "Больше одной полной тренировки в игровой день не засчитают, поэтому после Workout Complete уходите из зала."
+    en: "Only one full workout counts per in-game day, so leave the gym after Workout Complete."
     claims: [workout-one-per-day]
+  when:
+    ru: "Вдвоём тренироваться можно с Coffee Break в главе 2."
+    en: "You can train as a pair from Coffee Break in Chapter 2."
+    claims: [fastest-max-route]
   mark:
     fact: trophy-personal-best
   covers:
@@ -457,30 +513,34 @@
       - strength-cardio-decay
       - gyms-nine-total
   spoiler: 2
-  chapter_min: 1
+  chapter_min: 2
 
 - id: try-nine-activities
   topic: trophies
   title:
-    ru: "Попробуйте девять занятий для Master of None"
-    en: "Try nine activities for Master of None"
+    ru: "Попробуйте девять занятий для трофея Master of None"
+    en: "Try nine activities for the Master of None trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [master-of-none]
   steps:
     - n: 1
-      ru: "Сыграйте по разу в гольф, бильярд и баскетбол."
-      en: "Play golf, pool and basketball once each."
-      claims: [trophy-master-of-none-types]
+      ru: "Сыграйте по разу в гольф, бильярд и баскетбол. Вместо гольфа подойдёт мини-гольф, например в King Gator Adventure Golf на южном краю Buckskin Swamp."
+      en: "Play golf, pool and basketball once each. Mini golf counts as golf, for example at King Gator Adventure Golf on the southern edge of Buckskin Swamp."
+      claims: [trophy-master-of-none-types, master-of-none-mini-golf, golf-mini-places]
     - n: 2
-      ru: "Запустите любую видеоигру и сходите в тир."
-      en: "Play any video game and visit a shooting range."
-      claims: [trophy-master-of-none-types]
+      ru: "Запустите любую видеоигру и постреляйте в тире: Griffin Shooting Range в Balsero или Rodgers Ranch у Port Gellhorn. Пропуск в тир стоит $5."
+      en: "Play any video game and shoot at a range: Griffin Shooting Range in Balsero or Rodgers Ranch near Port Gellhorn. A range pass costs $5."
+      claims: [trophy-master-of-none-types, range-venues, range-waiver]
     - n: 3
       ru: "Поймайте рыбу. Удочка лежит на причале за домом Джейсона."
       en: "Catch a fish. The rod is at the dock behind Jason's house."
       claims: [trophy-master-of-none-types, fishing-from-start]
     - n: 4
-      ru: "Примите участие в гонке и сделайте один трюк."
-      en: "Enter a race and do one stunt."
-      claims: [trophy-master-of-none-types]
+      ru: "Примите участие в гонке и сделайте один трюк: подойдёт прыжок с трамплина или пролёт под мостом."
+      en: "Enter a race and do one stunt: a stunt jump or a flight under a bridge will do."
+      claims: [trophy-master-of-none-types, stunts-four-types]
     - n: 5
       ru: "Поохотьтесь: охота открывается в главе 2 заданием Брета Veteran Hunted."
       en: "Go hunting: it opens in Chapter 2 with Bret's job Veteran Hunted."
@@ -504,8 +564,12 @@
 - id: rob-armored-truck
   topic: trophies
   title:
-    ru: "Ограбьте инкассаторов для A Classic Blitz Play"
-    en: "Rob an armored truck for A Classic Blitz Play"
+    ru: "Ограбьте инкассаторов для трофея A Classic Blitz Play"
+    en: "Rob an armored truck for the A Classic Blitz Play trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-classic-blitz]
   steps:
     - n: 1
       ru: "Ищите инкассаторский фургон между банками с хранилищами в Downtown и Ocean Beach."
@@ -538,19 +602,23 @@
 - id: launder-marked-bills
   topic: trophies
   title:
-    ru: "Отмойте $250 000 для Dime on the Dollar"
-    en: "Launder $250,000 for Dime on the Dollar"
+    ru: "Отмойте $250 000 для трофея Dime on the Dollar"
+    en: "Launder $250,000 for the Dime on the Dollar trophy"
+  reward:
+    ru: "Бронзовый трофей"
+    en: "Bronze trophy"
+    claims: [trophy-dime-on-the-dollar]
   steps:
     - n: 1
-      ru: "Получите Dye Pack Jammer в миссии Credit Check: без него помеченные купюры испортит краска."
+      ru: "Получите Dye Pack Jammer в миссии Credit Check: без него меченые купюры испортит краска."
       en: "Get the Dye Pack Jammer in the mission Credit Check: without it, dye ruins marked bills."
       claims: [trophy-dime-on-the-dollar, marked-bills-jammer]
     - n: 2
-      ru: "Грабьте Payday Loans и небольшие банки: в Payday Loans платят как раз помеченными купюрами."
+      ru: "Грабьте Payday Loans и небольшие банки: в Payday Loans платят как раз мечеными купюрами."
       en: "Rob Payday Loans and small banks: Payday Loans pay out in marked bills."
       claims: [payday-marked-bills, banks-open-credit-check]
     - n: 3
-      ru: "Сдавайте помеченные купюры Ясмани в Little Cuba: он платит больше всех."
+      ru: "Сдавайте меченые купюры Ясмани в Little Cuba: он платит больше всех."
       en: "Sell the marked bills to Yasmani in Little Cuba: he pays the most."
       claims: [trophy-dime-on-the-dollar, fence-tyrone-yasmani-places]
     - n: 4
@@ -573,3 +641,515 @@
       - banks-open-credit-check
   spoiler: 2
   chapter_min: 3
+
+- id: clear-every-gang-site
+  topic: gang-operations
+  title:
+    ru: "Зачистите все точки банд для 100%"
+    en: "Clear every gang operation for 100%"
+  why:
+    ru: "Для 100% нужны все 39 точек. Сороковая, Illegal Goods Store, есть только в Ultimate Edition и в 100% не входит."
+    en: "100% needs all 39 sites. The 40th, Illegal Goods Store, is only in the Ultimate Edition and doesn't count toward 100%."
+    claims: [illegal-ops-40]
+  steps:
+    - n: 1
+      ru: "Сначала заезжайте в район: точка появится на карте жёлтым значком Robbery Opportunity. Перед налётом откройте карту тачпадом, выберите Robberies, затем Illegal Operations и наведите на неё курсор: увидите ценности. Забирайте все, иначе она не засчитается. Числа в скобках ниже это коды сейфов."
+      en: "Drive into the area first: the site appears on the map as a yellow Robbery Opportunity icon. Before the raid, open the map with the touchpad, choose Robberies, then Illegal Operations, and hover over the site to see its valuables. Take them all, or it won't count. Numbers in brackets below are safe codes."
+      claims: [gang-ops-discovery, controls-default-general, gang-ops-map-filter, gang-op-key-valuables, safe-brooks-boatworks]
+    - n: 2
+      ru: "Port Gellhorn, 6 точек: Brooks Boatworks (6823), Kingpin Bowling (0300), La Cascara Motel (6969), June Warehouse, Stash House, Backroom Weed Front."
+      en: "Port Gellhorn, 6 sites: Brooks Boatworks (6823), Kingpin Bowling (0300), La Cascara Motel (6969), June Warehouse, Stash House, Backroom Weed Front."
+      claims: [gang-ops-places-port-gellhorn, safe-brooks-boatworks, safe-kingpin-bowling, safe-la-cascara]
+    - n: 3
+      ru: "Mariana County, 8 точек. Grassrivers: Sunrise RV Park (6769), Manatee Motel, Fishing Shacks, Mill Station Radar Base. Watson Bay: Watson Bay Safehouse (1819) и Palmer Fishing Warehouse на Bobcat Key (1886 или 1887, верный код на компьютере на первом этаже). Key Lento: Exotic Animals Front. North Mariana County: Industrial Weed Grow."
+      en: "Mariana County, 8 sites. Grassrivers: Sunrise RV Park (6769), Manatee Motel, Fishing Shacks, Mill Station Radar Base. Watson Bay: Watson Bay Safehouse (1819) and Palmer Fishing Warehouse on Bobcat Key (1886 or 1887, the ground-floor computer shows which). Key Lento: Exotic Animals Front. North Mariana County: Industrial Weed Grow."
+      claims: [gang-ops-places-mariana, safe-sunrise-rv-park, safe-watson-bay-house, safe-palmer-fishing]
+    - n: 4
+      ru: "Hamlet и Lummox County, 3 точки: Nova Auto Junkyard в Hamlet (7777), Weed Grow у Millport, Carter Mining Boathouse в Bonanza (код меняется, ищите записку на столе)."
+      en: "Hamlet and Lummox County, 3 sites: Nova Auto Junkyard in Hamlet (7777), Weed Grow near Millport, Carter Mining Boathouse in Bonanza (the code varies, look for a note on a table)."
+      claims: [gang-ops-places-hamlet-lummox, safe-nova-auto, safe-carter-mining]
+    - n: 5
+      ru: "Ambrosia и окрестности, 6 точек: Hog Stars Garage и Irons Building Supply в городе, Biker Hideout к востоку (1982), Farm Fix к северу от Belville (2121), Walker Farm во Frogswater, Gas Station Meth Front в Emerald Springs."
+      en: "Ambrosia and around, 6 sites: Hog Stars Garage and Irons Building Supply in town, Biker Hideout to the east (1982), Farm Fix north of Belville (2121), Walker Farm in Frogswater, Gas Station Meth Front in Emerald Springs."
+      claims: [gang-ops-places-ambrosia, safe-thirsty-wolf, safe-farm-fix]
+    - n: 6
+      ru: "La Perle и соседние районы, 6 точек: Janjak's Garage (4444), Illegal Sneaker Trade (4124), La Perle Trap House, Cigar Import Front, Parlor Apartments в Rockridge, Sound4Sound Studio в Stockyard."
+      en: "La Perle and the districts next to it, 6 sites: Janjak's Garage (4444), Illegal Sneaker Trade (4124), La Perle Trap House, Cigar Import Front, Parlor Apartments in Rockridge, Sound4Sound Studio in Stockyard."
+      claims: [gang-ops-places-la-perle, safe-janjaks-garage, safe-sneaker-trade]
+    - n: 7
+      ru: "Ещё 7 точек Vice City. Southside: Southside Trap House, Kamar Devon Community Center. Little Cuba: Casa Guardia (1965), Saber Shipping Yard (8046). Balsero: Saber Shipping Facility (1122), Leonida Carrier Warehouse (9256). Salton: Slator Towing."
+      en: "7 more sites in Vice City. Southside: Southside Trap House, Kamar Devon Community Center. Little Cuba: Casa Guardia (1965), Saber Shipping Yard (8046). Balsero: Saber Shipping Facility (1122), Leonida Carrier Warehouse (9256). Salton: Slator Towing."
+      claims: [gang-ops-places-south-vice-city, safe-casa-guardia, safe-saber-shipping, safe-leonida-carrier]
+    - n: 8
+      ru: "Последние 3 точки: Chatfield Storage & Logistics на Waxman Island (5800), Ocean Beach Lab в Ocean Beach, Vespucci Mansion на Vespucci Island."
+      en: "The last 3 sites: Chatfield Storage & Logistics on Waxman Island (5800), Ocean Beach Lab in Ocean Beach, Vespucci Mansion on Vespucci Island."
+      claims: [gang-ops-places-islands, safe-chatfield]
+    - n: 9
+      ru: "Откройте Progress > Gangs и сверьте, сколько точек у каждой банды пройдено."
+      en: "Open Progress > Gangs and check how many sites you've done for each gang."
+      claims: [gang-ops-progress-gangs]
+  when:
+    ru: "Точки открываются по ходу сюжета. Fishing Shacks можно ограбить уже в главе 1."
+    en: "Sites open as the story moves on. You can rob Fishing Shacks as early as Chapter 1."
+    claims: [gang-ops-gradual]
+  if_missed:
+    ru: "Вернитесь позже: банда снова займёт точку, и её можно будет ограбить ещё раз."
+    en: "Come back later: the gang returns to the site, and you can rob it again."
+    claims: [gang-op-disbanded]
+  mark:
+    fact: illegal-ops-40
+  covers:
+    facts:
+      - gang-op-key-valuables
+      - gang-ops-discovery
+      - gang-ops-places-port-gellhorn
+      - gang-ops-places-mariana
+      - gang-ops-places-hamlet-lummox
+      - gang-ops-places-ambrosia
+      - gang-ops-places-la-perle
+      - gang-ops-places-south-vice-city
+      - gang-ops-places-islands
+  spoiler: 2
+  chapter_min: 2
+
+- id: rob-three-stores-together
+  topic: trophies
+  title:
+    ru: "Ограбьте три магазина подряд для Retail Therapy"
+    en: "Rob three stores in a row for Retail Therapy"
+  reward:
+    ru: "Бронзовый трофей Retail Therapy"
+    en: "The bronze Retail Therapy trophy"
+    claims: [wanted-trophy-retail-therapy, trophy-grades-rest]
+  steps:
+    - n: 1
+      ru: "Позовите напарника: нажмите вправо на крестовине и треугольник."
+      en: "Call your partner: press D-pad right plus Triangle."
+      claims: [partner-meet-up]
+    - n: 2
+      ru: "Откройте карту тачпадом, зайдите в раздел Robberies и выберите три цели рядом друг с другом."
+      en: "Open the map with the touchpad, go to Robberies and pick three targets close to each other."
+      claims: [controls-default-general, robbery-map-tabs, retail-therapy-chase]
+    - n: 3
+      ru: "Ограбьте первый магазин вдвоём: прицельтесь в продавца (L2), нажмите квадрат и держите его на прицеле. Дождитесь денег и заберите их: просто навести оружие мало."
+      en: "Rob the first store together: aim at the clerk (L2), press Square and keep the gun on them. Wait for the cash and take it: just pointing a gun isn't enough."
+      claims: [stickup-threaten, stickup-cash-counts, wanted-trophy-retail-therapy]
+    - n: 4
+      ru: "Не уходите от полиции, сразу езжайте ко второму магазину и ограбьте его."
+      en: "Don't shake off the police: go straight to the second store and rob it."
+      claims: [retail-therapy-chase, wanted-trophy-retail-therapy]
+    - n: 5
+      ru: "Так же ограбьте третий магазин, пока полиция гонится за вами."
+      en: "Rob the third store the same way while the police are still after you."
+      claims: [retail-therapy-chase, wanted-trophy-retail-therapy]
+    - n: 6
+      ru: "Подождите около 30 секунд: трофей приходит с задержкой. Не пришёл? Ограбьте четвёртый магазин, пока розыск не сброшен."
+      en: "Wait about 30 seconds: the trophy comes with a delay. Nothing? Rob a fourth store while you're still wanted."
+      claims: [retail-therapy-delay, retail-therapy-fourth]
+  where:
+    ru: "С главы 3 удобны три ювелирных в Decor District, на севере Vice City: они стоят рядом. Там разбивайте витрины: сработает тревога."
+    en: "From Chapter 3, the three jewelry stores in the Decor District, in northern Vice City, work well: they stand close together. Smash the cases there: that sets off the alarm."
+    claims: [retail-therapy-jewelers, smash-n-grab]
+  when:
+    ru: "После миссии Coffee Break в главе 2: с неё герои грабят вдвоём."
+    en: "After the Chapter 2 mission Coffee Break: from then on the two can rob stores together."
+    claims: [partner-free-roam-coffee-break]
+    after: coffee-break
+  tip:
+    ru: "Напарник может ждать в машине за рулём или зайти внутрь и держать персонал на прицеле."
+    en: "Your partner can wait in the car as the driver or come in and hold the staff at gunpoint."
+    claims: [partner-robbery-roles]
+  mark:
+    fact: wanted-trophy-retail-therapy
+  covers:
+    facts:
+      - retail-therapy-chase
+      - retail-therapy-delay
+      - retail-therapy-jewelers
+      - retail-therapy-fourth
+  spoiler: 2
+  chapter_min: 2
+
+- id: escape-four-stars-together
+  topic: trophies
+  title:
+    ru: "Уйдите от 4 звёзд вдвоём для Hot Together"
+    en: "Escape 4 stars as a pair for Hot Together"
+  reward:
+    ru: "Бронзовый трофей Hot Together"
+    en: "The bronze Hot Together trophy"
+    claims: [wanted-trophy-hot-together, trophy-grades-rest]
+  steps:
+    - n: 1
+      ru: "Позовите напарника: нажмите вправо на крестовине и треугольник."
+      en: "Call your partner: press D-pad right plus Triangle."
+      claims: [partner-meet-up]
+    - n: 2
+      ru: "Наберите 4 звезды вдвоём. Устройте погром у туннеля из следующего шага и стреляйте в полицейских: розыск от этого растёт. Другой путь: на военной базе минимум 4 звезды дают сразу, свидетель там не нужен."
+      en: "Get 4 stars together. Cause mayhem near the tunnel from the next step and shoot at the police: that raises the wanted level. Another way: a military base gives you at least 4 at once, no witness needed."
+      claims: [hot-together-mayhem, hot-together-tunnel, wanted-dont-kill-cops, wanted-restricted-areas, wanted-trophy-hot-together]
+    - n: 3
+      ru: "Скройтесь от полиции из виду. Поможет железнодорожный туннель к северу от Ambrosia."
+      en: "Get out of the police's sight. The train tunnel north of Ambrosia helps."
+      claims: [wanted-escape-order, hot-together-tunnel]
+    - n: 4
+      ru: "Вместе выезжайте из красной зоны и не возвращайтесь: иначе розыск вернётся."
+      en: "Leave the red zone together and stay out, or the wanted level comes back."
+      claims: [wanted-escape-order, wanted-trophy-hot-together]
+  where:
+    ru: "Туннель к северу от Ambrosia, в Kelly County."
+    en: "The tunnel north of Ambrosia, in Kelly County."
+    claims: [hot-together-tunnel]
+  when:
+    ru: "После миссии Coffee Break в главе 2: с неё герои ходят по Леониде вдвоём."
+    en: "After the Chapter 2 mission Coffee Break: from then on the two can roam Leonida together."
+    claims: [partner-free-roam-coffee-break]
+    after: coffee-break
+  tip:
+    ru: "Как наберёте 4 звезды, больше не убивайте полицейских: розыск вырастет, а от шести звёзд уже не уйти."
+    en: "Once you have 4 stars, stop killing officers: your wanted level goes up, and you can't escape six stars."
+    claims: [wanted-six-stars-no-escape, wanted-dont-kill-cops]
+  mark:
+    fact: wanted-trophy-hot-together
+  covers:
+    facts:
+      - hot-together-tunnel
+      - hot-together-mayhem
+  spoiler: 2
+  chapter_min: 2
+
+- id: spend-100k-in-shops
+  topic: trophies
+  title:
+    ru: "Потратьте $100 000 для Treat Yo Self"
+    en: "Spend $100,000 for Treat Yo Self"
+  reward:
+    ru: "Бронзовый трофей Treat Yo Self"
+    en: "The bronze Treat Yo Self trophy"
+    claims: [trophy-treat-yo-self]
+  why:
+    ru: "Считается общая сумма за игру: оружие, тюнинг, одежда, салоны и тату."
+    en: "What counts is your total: guns, car mods, clothes, salons and tattoos."
+    claims: [trophy-treat-yo-self]
+  steps:
+    - n: 1
+      ru: "Держите деньги на счёте BuckMe: часть дорогих доработок и татуировки дороже $1 000 оплачивают только с него."
+      en: "Keep the money in your BuckMe account: some pricier mods and tattoos over $1,000 can only be paid from it."
+      claims: [modshops-bank-account, tattoo-bank-only]
+    - n: 2
+      ru: "Потратьте больше $50 000 в Ammu-Nation: заодно засчитают испытание Heavily Armed. Из дорогого там гранатомёты: Hauners H-AT за $16 000 и Deever Tech GLR40 за $15 500, их продают только в магазинах Expanded."
+      en: "Spend over $50,000 at Ammu-Nation: that also completes the Heavily Armed challenge. Launchers are among the pricey buys: the Hauners H-AT for $16,000 and the Deever Tech GLR40 for $15,500, sold only at Expanded stores."
+      claims: [challenges-shopping-sums, weapons-launchers-prices, weapons-launchers-expanded-only]
+    - n: 3
+      ru: "За один визит в мастерскую поставьте на машину доработок больше чем на $20 000: это испытание Custom Ride."
+      en: "Put more than $20,000 of mods on a car in a single mod shop visit: that's the Custom Ride challenge."
+      claims: [modding-challenges]
+    - n: 4
+      ru: "Потратьте больше $5 000 на одежду и больше $1 000 в салонах или парикмахерских: это испытания Well Dressed и Well Groomed."
+      en: "Spend over $5,000 on clothes and over $1,000 at salons or barbershops: those are the Well Dressed and Well Groomed challenges."
+      claims: [challenges-shopping-sums, well-dressed]
+    - n: 5
+      ru: "Остаток до $100 000 потратьте на тюнинг или татуировки: дорогие стоят до $13 500."
+      en: "Spend the rest of the $100,000 on mods or tattoos: the pricey ones cost up to $13,500."
+      claims: [trophy-treat-yo-self, tattoo-top-prices]
+  tip:
+    ru: "Если тюнинга наберётся больше чем на $125 000, засчитают ещё и испытание Serious Modder."
+    en: "If your mods add up to more than $125,000, you complete the Serious Modder challenge too."
+    claims: [modding-challenges]
+  mark:
+    fact: trophy-treat-yo-self
+  spoiler: 2
+  chapter_min: 1
+
+- id: take-five-in-one-focus
+  topic: trophies
+  title:
+    ru: "Уберите пятерых врагов за один Focus"
+    en: "Take out five enemies in one Focus"
+  reward:
+    ru: "Бронзовый трофей Gunslinger"
+    en: "The bronze Gunslinger trophy"
+    claims: [trophy-gunslinger]
+  steps:
+    - n: 1
+      ru: "Пройдите миссию главы 1 Down to Earth: она открывает Combat Focus."
+      en: "Finish the Chapter 1 mission Down to Earth: it unlocks Combat Focus."
+      claims: [focus-unlocks-down-to-earth]
+    - n: 2
+      ru: "Выберите точку банды (Illegal Operations), где хотя бы пятеро врагов стоят рядом."
+      en: "Pick a gang site (Illegal Operations) where at least five enemies stand close together."
+      claims: [trophy-gunslinger, gunslinger-close-group]
+    - n: 3
+      ru: "До боя сохранитесь вручную: Options, вкладка Game, Save Game."
+      en: "Save manually before the fight: Options, Game tab, Save Game."
+      claims: [gunslinger-save-first, save-menu-path]
+    - n: 4
+      ru: "Восполните шкалу Focus: выпейте кофе или чай либо примите Adrenaline из колеса снаряжения (L1)."
+      en: "Top up the Focus bar: drink coffee or tea, or use Adrenaline from the loadout wheel (L1)."
+      claims: [focus-refill, adrenaline-effect]
+    - n: 5
+      ru: "Нажмите L3 и R3 вместе и уберите пятерых, пока Focus не выключился. Убивать не обязательно: выстрел по жёлтым точкам выводит врага из боя, и он тоже идёт в счёт."
+      en: "Press L3 and R3 together and take out five before Focus ends. You don't have to kill: a shot to a yellow point takes an enemy down, and that counts too."
+      claims: [focus-l3-r3, trophy-gunslinger, gunslinger-disable-counts, focus-yellow-red-zones]
+  when:
+    ru: "После миссии Down to Earth."
+    en: "After the mission Down to Earth."
+    claims: [focus-unlocks-down-to-earth]
+    after: down-to-earth
+  if_missed:
+    ru: "Не вышло с первого раза: загрузите сохранение и повторите."
+    en: "If it doesn't work the first time, load the save and try again."
+    claims: [gunslinger-save-first]
+  tip:
+    ru: "Прокачайте стат Focus: чем он выше, тем дольше длится замедление."
+    en: "Train the Focus stat: the higher it is, the longer the slow motion lasts."
+    claims: [stats-three-per-character]
+  mark:
+    fact: trophy-gunslinger
+  covers:
+    facts:
+      - gunslinger-disable-counts
+      - gunslinger-save-first
+      - gunslinger-close-group
+  spoiler: 2
+  chapter_min: 1
+
+- id: make-500-profile-actions
+  topic: trophies
+  title:
+    ru: "Наберите 500 действий для Criminal Profile"
+    en: "Make 500 Criminal Profile actions"
+  reward:
+    ru: "Скрытый бронзовый трофей"
+    en: "A hidden bronze trophy"
+    claims: [trophy-actions-speak-louder]
+  steps:
+    - n: 1
+      ru: "Включите уведомления: Settings > UI > HUD Notifications > Criminal Profile. Так вы увидите, какие действия меняют профиль."
+      en: "Turn on notifications: Settings > UI > HUD Notifications > Criminal Profile. They show which actions change your profile."
+      claims: [profile-popups-path]
+    - n: 2
+      ru: "Найдите в списке трофеев PS5 скрытый трофей за Criminal Profile и откройте его: там видно, сколько из 500 действий засчитано."
+      en: "Find the hidden Criminal Profile trophy in the PS5 trophy list and open it: it shows how many of the 500 actions count so far."
+      claims: [profile-actions-counter]
+    - n: 3
+      ru: "Грабьте без жертв и уходите чисто: такие ограбления идут в счёт и улучшают профиль."
+      en: "Rob without casualties and get away clean: these robberies count and improve your profile."
+      claims: [profile-actions-what-counts, profile-what-improves]
+    - n: 4
+      ru: "В перестрелках стреляйте по рукам и ногам: обезвреженные враги тоже в счёте, а профиль движется к Professional."
+      en: "In shootouts, aim for arms and legs: enemies you incapacitate count too, and your profile moves toward Professional."
+      claims: [profile-actions-what-counts, weapons-nonlethal-profile]
+    - n: 5
+      ru: "Проверяйте профиль: удержите вправо на крестовине, и появится его значок. Не доводите до Irredeemable, этот уровень не исправить."
+      en: "Check your profile: hold D-pad right to see its icon. Don't let it reach Irredeemable, because you can't undo that level."
+      claims: [profile-and-stats-in-menu, irredeemable-permanent]
+  when:
+    ru: "В любое время: 500 действий набираются сами по ходу игры."
+    en: "At any time: the 500 actions add up through normal play."
+    claims: [trophy-actions-speak-louder]
+  tip:
+    ru: "Убийства тоже засчитываются, но убийства мирных и полиции портят профиль."
+    en: "Kills count too, but killing civilians and police worsens your profile."
+    claims: [profile-actions-what-counts, profile-what-worsens]
+  mark:
+    fact: trophy-actions-speak-louder
+  covers:
+    facts:
+      - profile-popups-path
+      - profile-actions-counter
+      - profile-actions-what-counts
+      - irredeemable-permanent
+      - profile-what-improves
+      - weapons-nonlethal-profile
+  spoiler: 2
+  chapter_min: 1
+
+- id: finish-eight-stranger-chains
+  topic: strangers-freaks
+  title:
+    ru: "Пройдите 8 цепочек Strangers & Freaks"
+    en: "Finish 8 Strangers & Freaks chains"
+  reward:
+    ru: "Серебряный трофей за 8 цепочек"
+    en: "A silver trophy for 8 chains"
+    claims: [sf-trophy]
+  steps:
+    - n: 1
+      ru: "Начните цепочку Кирка в главе 1: листовка висит в баре Skeeter's в Hamlet или в Rusty Anchor на севере Key Lento. Финал откроется с главы 2."
+      en: "Start Kirk's chain in Chapter 1: look for the flyer at Skeeter's bar in Hamlet or the Rusty Anchor in north Key Lento. Its finale opens from Chapter 2."
+      claims: [sf-kirk-start, sf-trophy-counts]
+    - n: 2
+      ru: "Найдите плакат STOP! DON'T FLUSH в туалетах кемпинга у Watson Bay и отсканируйте QR через WAiNK: это задание доктора Мерла."
+      en: "Find the STOP! DON'T FLUSH poster in the toilets at the campground by Watson Bay and scan the QR code with WAiNK: this is Dr. Merle's job."
+      claims: [sf-merle-sure-poster, sf-dr-merle, sf-trophy-others]
+    - n: 3
+      ru: "Проникните на базу Фредди на северном берегу Lake Leonida. Сообщение от него придёт через 2 или 3 игровых дня. После его задания в погоде навсегда появятся ураганы."
+      en: "Break into Freddie's compound on the north shore of Lake Leonida. His message comes 2 or 3 in-game days later. After his job, hurricanes become part of the weather for good."
+      claims: [sf-freddie, sf-trophy-counts]
+    - n: 4
+      ru: "Подойдите к протесту на дороге южнее аэропорта VCIA: с него начинается Dodos Rising."
+      en: "Go to the protest on the road south of VCIA airport: it starts Dodos Rising."
+      claims: [sf-dodos-rising, sf-dodos-trophy]
+    - n: 5
+      ru: "Пройдите цепочки Кайла, Papa Audacity, Алвана и пилота Пита. Они открываются в следующих главах, у каждой есть своя карточка с шагами."
+      en: "Finish the chains of Kyle, Papa Audacity, Alvan and Pilot Pete. They open in later chapters, and each has a step card of its own."
+      claims: [sf-trophy-counts, sf-trophy-others]
+    - n: 6
+      ru: "Когда Яго позовёт на гонку, не откладывайте её: время ограничено, и гонку можно упустить навсегда."
+      en: "When the race with Yago comes up, don't put it off: it's time-limited, and you can miss it for good."
+      claims: [missable-yago-race, sf-trophy-others]
+    - n: 7
+      ru: "Проверьте в списке трофеев PS5, сколько цепочек засчитано. Нужно 8."
+      en: "Check the PS5 trophy list to see how many chains count so far. You need 8."
+      claims: [sf-trophy-counter, sf-trophy]
+  when:
+    ru: "С главы 1, цепочки открываются постепенно. Кирка можно начать сразу, Фредди в любой главе."
+    en: "From Chapter 1, bit by bit. You can start Kirk's chain right there and Freddie's in any chapter."
+    claims: [sf-kirk-start, sf-freddie-any-chapter]
+  if_missed:
+    ru: "Большинство цепочек можно пройти и после финала."
+    en: "You can still play most chains after the finale."
+    claims: [strangers-after-finale]
+  tip:
+    ru: "Мозес, Ясмани, Эдди Акоста, Билли и Энди в счёт трофея не идут."
+    en: "Moses, Yasmani, Eddie Acosta, Billy and Andy don't count toward the trophy."
+    claims: [sf-trophy-excluded, sf-trophy]
+  mark:
+    fact: sf-trophy
+  covers:
+    facts:
+      - sf-trophy-counts
+      - sf-trophy-others
+      - sf-trophy-counter
+      - sf-trophy-excluded
+      - missable-yago-race
+      - strangers-after-finale
+  spoiler: 2
+  chapter_min: 1
+
+- id: finish-kenton-story
+  topic: collectibles-items
+  title:
+    ru: "Доведите историю Кентона до конца"
+    en: "See Kenton's story through"
+  reward:
+    ru: "Скрытый бронзовый трофей"
+    en: "A hidden bronze trophy"
+    claims: [kenton-finale-trophy, trophy-boat-accident-hidden]
+  steps:
+    - n: 1
+      ru: "Соберите сокровища с двух первых мест, Nuestra Señora de la Noche и Ética Laxa, и продайте их Кентону."
+      en: "Collect the treasures from the first two sites, Nuestra Señora de la Noche and Ética Laxa, and sell them to Kenton."
+      claims: [kenton-first-sites, kenton-check-in]
+    - n: 2
+      ru: "Зайдите к нему в лавку за Джейсона, это задание Check in with Kenton. На карте появятся ещё три места."
+      en: "Walk into his shop as Jason: this is the job Check in with Kenton. Three more sites appear on the map."
+      claims: [kenton-check-in]
+    - n: 3
+      ru: "Очистите хотя бы одно из них: для последнего задания нужны три места."
+      en: "Clear at least one of them: the last job needs three sites."
+      claims: [kenton-finale-unlock, kenton-check-in]
+    - n: 4
+      ru: "В главе 3 приезжайте за Джейсона к метке Stop by Kenton's Shop в Key Lento и плывите на лодке к Gambit Bay."
+      en: "In Chapter 3, go to the Stop by Kenton's Shop marker in Key Lento as Jason, then take the boat toward Gambit Bay."
+      claims: [kenton-finale-unlock, kenton-finale-start]
+    - n: 5
+      ru: "Поднимитесь на судно, наденьте акваланг и нырните. Плывите на юг за сигналом металлоискателя до самолёта и прикрепите шар к каждому отмеченному ящику."
+      en: "Board the ship, put on scuba gear and dive. Follow the metal detector south to the plane and attach a balloon to each marked crate."
+      claims: [kenton-finale-dive]
+    - n: 6
+      ru: "После взрыва нажмите кнопку из подсказки и заберите у водолаза гарпун. Застрелите ещё двоих и вплывите в судно через отверстие в корпусе."
+      en: "After the explosion, press the prompted button and take the diver's speargun. Shoot two more divers and swim into the ship through the hole in the hull."
+      claims: [kenton-finale-speargun]
+    - n: 7
+      ru: "Возьмите винтовку у лестницы, пройдите через середину судна к отсеку D, перебейте врагов и выходите за Кентоном."
+      en: "Grab the rifle by the stairs, cut through the middle of the ship to bay D, take out the enemies and follow Kenton out."
+      claims: [kenton-finale-bay-d]
+  where:
+    ru: "Лавка Кентона в Key Lento, потом Gambit Bay."
+    en: "Kenton's shop in Key Lento, then Gambit Bay."
+    claims: [kenton-finale-start]
+  when:
+    ru: "С главы 3, когда очищены три места погружений."
+    en: "From Chapter 3, once you've cleared three dive sites."
+    claims: [kenton-finale-unlock]
+  if_missed:
+    ru: "Упустить Кентона нельзя: закончить всё можно и после финала."
+    en: "You can't miss Kenton: you can finish everything after the finale too."
+    claims: [kenton-not-missable]
+  tip:
+    ru: "Все семь наборов сокровищ для этого не нужны."
+    en: "You don't need all seven treasure sets for this."
+    claims: [kenton-finale-unlock]
+  mark:
+    fact: kenton-trophy
+  covers:
+    facts:
+      - trophy-boat-accident-hidden
+      - kenton-check-in
+      - kenton-finale-unlock
+      - kenton-finale-start
+      - kenton-finale-dive
+      - kenton-finale-speargun
+      - kenton-finale-bay-d
+      - kenton-finale-trophy
+  spoiler: 2
+  chapter_min: 3
+
+- id: reach-100-percent
+  topic: completion-100
+  title:
+    ru: "Закройте 100%"
+    en: "Reach 100%"
+  reward:
+    ru: "Золотой трофей A Long Road"
+    en: "The gold A Long Road trophy"
+    claims: [completion-trophy]
+  steps:
+    - n: 1
+      ru: "Пройдите сюжет: чеклист 100% появится только после финала. Сделанное раньше засчитают задним числом."
+      en: "Finish the story: the 100% checklist appears only after the finale. What you did earlier counts retroactively."
+      claims: [completion-after-finale]
+    - n: 2
+      ru: "Откройте Progress > Stats > 100% Completion и посмотрите, каких из 35 строк не хватает."
+      en: "Open Progress > Stats > 100% Completion and see which of the 35 rows you still need."
+      claims: [completion-after-finale, completion-rows]
+    - n: 3
+      ru: "Закройте Story & Tasks: 100 необязательных заданий, 39 точек банд, ограбления, сбыт добычи и машин на $200 000."
+      en: "Finish Story & Tasks: 100 optional tasks, 39 gang operations, robberies, fencing your loot and selling $200,000 of vehicles."
+      claims: [completion-story-tasks]
+    - n: 4
+      ru: "Доберите коллекции: 5 наборов Кентона, 15 наборов карточек, 100 точек WAiNK, 33 подводные находки, 30 журналов и книг, 15 медитаций, 100 фламинго, 70 стилей и 2 плейлиста."
+      en: "Fill in the collections: 5 Kenton sets, 15 card sets, 100 WAiNK spots, 33 underwater discoveries, 30 magazines and books, 15 meditations, 100 flamingos, 70 styles and 2 playlists."
+      claims: [completion-exploration]
+    - n: 5
+      ru: "Закройте занятия: 30 гонок, 42 золота в тирах, 90 колец, 42 заезда дрона, 300 трюков и 70 испытаний. Ещё 10 золотых в гоночных испытаниях, 4 видеоигры, 5 соперников в бильярде, 2 мини-гольфа и 15 колод мишеней Брета."
+      en: "Finish the activities: 30 races, 42 shooting range golds, 90 hoops, 42 drone time trials, 300 stunts and 70 challenges. Then 10 golds in race challenges, 4 video games, 5 pool opponents, 2 mini golf courses and 15 of Bret's target decks."
+      claims: [completion-exploration]
+    - n: 6
+      ru: "Закройте Discovery: 200 моделей машин, 50 видов обычного оружия и 100 видов животных."
+      en: "Finish Discovery: 200 vehicle models, 50 standard weapons and 100 animals."
+      claims: [completion-discovery]
+  when:
+    ru: "Копить строки можно с начала игры, список откроется после финала."
+    en: "You can work on the rows from the start, and the list opens after the finale."
+    claims: [completion-after-finale]
+  if_missed:
+    ru: "Навсегда лишиться 100% нельзя: в большинстве строк нужна только часть от общего числа."
+    en: "You can't lock yourself out of 100%: most rows need only part of the total."
+    claims: [completion-nothing-missable]
+  tip:
+    ru: "Не ждите награды в самой игре: известен только трофей."
+    en: "Don't expect a reward in the game itself: only the trophy is known."
+    claims: [completion-no-ingame-reward]
+  mark:
+    fact: completion-trophy
+  covers:
+    facts:
+      - completion-after-finale
+      - completion-rows
+      - completion-nothing-missable
+      - completion-no-ingame-reward
+  spoiler: 1
+  chapter_min: 1

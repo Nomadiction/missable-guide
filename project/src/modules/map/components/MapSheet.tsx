@@ -2,8 +2,8 @@ import { type ReactNode, type RefObject, useRef } from 'react';
 
 import { useStrings } from '../../../libs/i18n/useStrings';
 import { IconButton } from '../../../libs/kit/IconButton';
-import { prefersReducedMotion } from '../../../libs/kit/prefersReducedMotion';
 import { useSheetPlace } from '../hooks/useSheetPlace';
+import { showMapLists } from '../helpers/showMapLists';
 import { showMapPane } from '../helpers/showMapPane';
 
 export interface MapSheetProps {
@@ -22,10 +22,7 @@ export function MapSheet({ title, summary, listsRef, children }: MapSheetProps) 
   const sheetRef = useRef<HTMLDivElement>(null);
   const place = useSheetPlace(sheetRef);
   const isLow = place === 'low';
-  const showLists = () => {
-    sheetRef.current?.scrollIntoView({ block: 'start', behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
-    listsRef.current?.focus({ preventScroll: true });
-  };
+  const showLists = () => showMapLists(listsRef.current);
   return (
     <div className="map-sheet" data-place={place} ref={sheetRef}>
       <div className="map-sheet-head">

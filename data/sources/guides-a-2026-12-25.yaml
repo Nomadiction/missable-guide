@@ -1,0 +1,47 @@
+# New sources for the cards of folder a. Every page was opened on 2026-12-25.
+# All the other sources of the new claims are already in data/sources/ under the ids the claims name.
+
+- id: gamesfuze-retail-therapy
+  name: "GamesFuze, Rob 3 Shops With Your Partner Guide (Retail Therapy)"
+  url: https://gamesfuze.com/guides/gta-6-rob-3-shops-with-your-partner-guide-retail-therapy-trophy/
+  tier: D
+  kind: guide
+  origin: gamesfuze
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: pushsquare-playlists
+  name: "Push Square, Unique Playlist Locations"
+  url: https://www.pushsquare.com/guides/gta-6-unique-playlist-locations
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: gtawiki-unique-playlists
+  name: "GTA Wiki, Unique Playlists"
+  url: https://gta.wiki/wiki/Unique_Playlists
+  tier: C
+  kind: fan_db
+  origin: gtawiki
+  licence: CC BY-NC-SA 3.0
+  accessed_at: 2026-12-25
+
+- id: shacknews-vault-radio
+  name: "Shacknews, How to Unlock Vault Radio"
+  url: https://www.shacknews.com/article/151443/how-to-unlock-vault-radio-gta6
+  tier: D
+  kind: guide
+  origin: shacknews
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: pushsquare-jason-car
+  name: "Push Square, How to Get Jason's Car Back After Chapter 1"
+  url: https://www.pushsquare.com/guides/gta-6-how-to-get-jasons-car-back-after-chapter-1
+  tier: B
+  kind: guide
+  origin: pushsquare
+  licence: all rights reserved
+  accessed_at: 2026-12-25

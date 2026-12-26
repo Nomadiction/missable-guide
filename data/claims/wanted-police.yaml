@@ -76,6 +76,12 @@ sections:
       - wanted-trophy-hot-together
       - wanted-trophy-retail-therapy
       - wanted-patch-fixes
+      - retail-therapy-chase
+      - retail-therapy-delay
+      - retail-therapy-jewelers
+      - retail-therapy-fourth
+      - hot-together-tunnel
+      - hot-together-mayhem
 
 claims:
   - id: wanted-six-stars
@@ -882,3 +888,107 @@ claims:
         note: "Записи от 30 ноября и 8 декабря"
       - source: screenrant-impound-fix
         note: "Пересказ"
+
+  - id: retail-therapy-chase
+    statement:
+      ru: "Для трофея Retail Therapy полиция должна гнаться за вами от первого магазина до третьего, поэтому выбирайте магазины рядом друг с другом."
+      en: "For the Retail Therapy trophy the police have to be after you from the first store to the third, so pick stores close to each other."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-trophy
+        note: "Погоня не должна прерываться все три ограбления"
+      - source: gamesfuze-retail-therapy
+        note: "Полиция преследует все три ограбления, три магазина рядом"
+      - source: thegamer-trophy-guide
+        note: "Держать розыск между ограблениями, магазины рядом"
+      - source: gamerant-trophy-list
+        note: "Три магазина совсем близко друг к другу"
+
+  - id: retail-therapy-delay
+    statement:
+      ru: "Трофей Retail Therapy приходит не сразу, а примерно через 30 секунд после третьего ограбления."
+      en: "The Retail Therapy trophy doesn't come at once: it takes about 30 seconds after the third robbery."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-trophy
+        note: "Полминуты после выхода из третьего магазина"
+      - source: gamesfuze-retail-therapy
+        note: "Около 30 секунд после третьего ограбления"
+
+  - id: retail-therapy-jewelers
+    statement:
+      ru: "Для трофея Retail Therapy удобны три ювелирных магазина в Decor District, на севере Vice City: они стоят рядом. Грабить ювелирные можно с главы 3."
+      en: "Three jewelry stores in the Decor District, in northern Vice City, work well for the Retail Therapy trophy: they stand close together. You can rob jewelry stores from Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-trophy-list
+        note: "Decor District, три магазина рядом"
+      - source: powerpyx-trophy
+        note: "Три ювелирных на севере Vice City, после ювелирных заданий главы 3"
+      - source: thegamer-trophy-guide
+        note: "Три ювелирных на севере Vice City, рядом"
+      - source: keengamer-jewelry-stores
+        note: "В Decor District три ювелирных: Blanc & Giroux, Roval Jewelry, Covgari"
+
+  - id: hot-together-tunnel
+    statement:
+      ru: "Оторваться от полиции для трофея Hot Together помогает железнодорожный туннель к северу от Ambrosia, в Kelly County."
+      en: "The train tunnel north of Ambrosia, in Kelly County, helps you shake off the police for the Hot Together trophy."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-trophy
+        note: "Проехать через туннель, полиции на путях трудно"
+      - source: thegamer-trophy-guide
+        note: "Тот же туннель, чтобы оторваться от полиции и вертолётов"
+
+  - id: hot-together-mayhem
+    statement:
+      ru: "Особого места, чтобы набрать 4 звезды для Hot Together, не нужно: хватит любого погрома вдвоём."
+      en: "You don't need a special place to get 4 stars for Hot Together: any mayhem you cause as a pair will do."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-trophy
+        note: "Устроить достаточно хаоса до 4 звёзд"
+      - source: gamerant-trophy-list
+        note: "Просто устройте погром вдвоём"
+
+  - id: retail-therapy-fourth
+    statement:
+      ru: "Если трофей Retail Therapy не пришёл после третьего магазина, грабьте четвёртый, пока розыск не сброшен."
+      en: "If Retail Therapy doesn't come after the third store, rob a fourth while you're still wanted."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-trophy
+        note: "Идти в четвёртый магазин и дальше, пока трофей не придёт"
+      - source: theclick-retail-therapy
+        note: "Если розыск ещё держится, продолжать в четвёртом магазине рядом"

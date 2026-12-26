@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-23.
+Checked on patch: 930.087.001. Date checked: 2026-12-25.
 
 ## Tips
 
@@ -63,5 +63,5 @@ Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 Sources disagree, so every variant is shown.
 
-- Variant 1: After Daily Driver, you can buy seven of the eight garages. The eighth, Store n' Bolt, appears in Chapter 3. Sources: [VGC, Can you buy houses in GTA 6? Property, garages and safehouses explained](https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/), [NiaDB, GTA 6 Garages: Prices, Locations and Safehouses](https://meowdb.com/gta6/garages), [PowerPyx, GTA 6 All Garage Locations](https://powerpyx.com/gta-6-all-garage-locations).
-- Variant 2: All eight garages can be bought right after Daily Driver. Sources: [GTABase, How to Unlock Garages in GTA 6](https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6), [KeenGamer, GTA 6 All Garage Locations and Prices](https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/), [XboxPlay, How to buy a garage](https://xboxplay.games/gta-6/gta-6-how-to-buy-a-garage-to-store-cars-locations-77521).
+- Variant 1: After Daily Driver, you can buy seven of the eight garages. The eighth, Store n' Bolt, appears in Chapter 3. Sources: [VGC, Can you buy houses in GTA 6? Property, garages and safehouses explained](https://www.videogameschronicle.com/guide/can-you-buy-houses-in-gta-6-property-garages-and-safehouses-explained/), [NiaDB, GTA 6 Garages: Prices, Locations and Safehouses](https://meowdb.com/gta6/garages), [PowerPyx, GTA 6 All Garage Locations](https://powerpyx.com/gta-6-all-garage-locations), [XboxPlay, How to buy a garage](https://xboxplay.games/gta-6/gta-6-how-to-buy-a-garage-to-store-cars-locations-77521).
+- Variant 2: All eight garages can be bought right after Daily Driver. Sources: [GTABase, How to Unlock Garages in GTA 6](https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6), [KeenGamer, GTA 6 All Garage Locations and Prices](https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/).

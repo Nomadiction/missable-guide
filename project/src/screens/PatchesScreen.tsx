@@ -34,7 +34,7 @@ function PatchFeed({ bundle }: { bundle: ReadyBundle }) {
         <Section title={strings.patchListTitle}>
           <RowList label={strings.patchListTitle}>
             {patches.map((entry) => (
-              <PairRow key={entry.id} start={<PatchName patch={entry} />} end={strings.day(entry.released_at)} />
+              <PairRow key={entry.id} start={<PatchName patch={entry} />} end={<PatchNotes patch={entry} />} />
             ))}
           </RowList>
         </Section>
@@ -43,18 +43,19 @@ function PatchFeed({ bundle }: { bundle: ReadyBundle }) {
   );
 }
 
-// The update's name, followed by a link to Rockstar's notes when the notes have a page.
+// The day stands under the name, so on a narrow phone neither of them is squeezed by the link beside them.
 function PatchName({ patch }: { patch: PatchInfo }) {
   const strings = useStrings();
   return (
     <>
-      {strings.patchName(patch.name)}
-      {patch.notes_url && (
-        <>
-          {strings.listSeparator}
-          <ExternalLink href={patch.notes_url}>{strings.patchNotesLink}</ExternalLink>
-        </>
-      )}
+      <div>{strings.patchName(patch.name)}</div>
+      <div className="kit-row-note">{strings.day(patch.released_at)}</div>
     </>
   );
+}
+
+// Some updates have no page of notes at Rockstar.
+function PatchNotes({ patch }: { patch: PatchInfo }) {
+  const strings = useStrings();
+  return patch.notes_url && <ExternalLink href={patch.notes_url}>{strings.patchNotesLink}</ExternalLink>;
 }

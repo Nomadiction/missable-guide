@@ -32,7 +32,7 @@
       en: "Open the WhatUp chat with Unknown: it has the garage code, 92665."
       claims: [ch3-laptop-login]
     - n: 5
-      ru: "Заберите журналы: Passion B.C. в ванной рядом с ванной, Two Pricks in the Bush в гостиной на столике перед телевизором."
+      ru: "Заберите журналы: Passion B.C. в ванной комнате у самой ванны, Two Pricks in the Bush в гостиной на столике перед телевизором."
       en: "Take the magazines: Passion B.C. is in the bathroom next to the bathtub, Two Pricks in the Bush is in the living room on the table in front of the TV."
       claims: [ch3-apartment-magazines]
     - n: 6
@@ -52,6 +52,7 @@
     ru: "С миссии Welcome to Vice City и до The Cartel Heist."
     en: "From the mission Welcome to Vice City until The Cartel Heist."
     claims: [story-bayside-apartment, sc3-cartel-heist]
+    after: welcome-to-vice-city
     before: the-cartel-heist
   if_missed:
     ru: "Квартира закроется вместе с ноутбуком и журналами, а гараж не открыть, даже если знаете код. На 100% это не влияет."
@@ -81,20 +82,16 @@
     claims: [story-cheetah-murals]
   steps:
     - n: 1
-      ru: "Откройте Snapmatic и прочитайте пост художника 1010 о машине Grotti. Не снимайте муралы раньше: поиск начинается с поста."
-      en: "Open Snapmatic and read the post about the Grotti car by the artist 1010. Don't photograph the murals before that: the hunt starts with the post."
-      claims: [ch3-1010-open-post-first]
+      ru: "Откройте Snapmatic и прочитайте пост художника 1010 о машине Grotti. Не снимайте муралы раньше: поиск начинается с поста. Потом у каждого мурала встаньте на чёрно-белую метку, откройте камеру телефона и нажмите R2."
+      en: "Open Snapmatic and read the post about the Grotti car by the artist 1010. Don't photograph the murals before that: the hunt starts with the post. Then, at each mural, stand on the black-and-white mark, open the phone camera and press R2."
+      claims: [ch3-1010-open-post-first, ch3-1010-how-to-shoot, camera-controls]
     - n: 2
       ru: "Rockridge: поднимитесь на лифте на крышу Parlor Apartments на Northbrook Drive и снимите круглое здание через улицу. В доме может быть банда."
       en: "Rockridge: take the elevator to the roof of Parlor Apartments on Northbrook Drive and photograph the round building across the street. There may be a gang in the building."
       claims: [ch3-1010-parlor]
-    - n: 3
-      ru: "Downtown, Piker Financial Center: поднимитесь на лифте на крышу, залезьте на самый верх антенны и снимите крышу внизу. Дверь откройте Snap Gun: его даёт Ясмани за первое ювелирное задание, после миссии Boobie Time. Если дверь выбить, сработает сигнализация."
-      en: "Downtown, Piker Financial Center: take the elevator to the roof, climb to the very top of the antenna and photograph the roof below. Open the door with the Snap Gun, which Yasmani gives you for the first jewelry job, after the mission Boobie Time. Kicking the door in sets off the alarm."
-      claims: [ch3-1010-piker, ch3-jewelry-jobs, snap-gun]
     - n: 4
-      ru: "Downtown, New Quay Plaza, к северу от Piker: из вестибюля на лифте на крышу, в северо-западный угол. Снимите соседнее здание ниже."
-      en: "Downtown, New Quay Plaza, north of Piker: take the lobby elevator to the roof and go to the northwest corner. Photograph the lower building next door."
+      ru: "Downtown, New Quay Plaza, к северу от Piker Financial Center: из вестибюля на лифте на крышу, в северо-западный угол. Снимите соседнее здание ниже."
+      en: "Downtown, New Quay Plaza, north of Piker Financial Center: take the lobby elevator to the roof and go to the northwest corner. Photograph the lower building next door."
       claims: [ch3-1010-new-quay]
     - n: 5
       ru: "Crosstown: встаньте на метку на тротуаре NE 2nd Avenue, к югу от станции. Дождитесь расписанного поезда и снимайте, когда он остановится."
@@ -104,6 +101,10 @@
       ru: "Ocean Beach: встаньте на метку на Barlow Street у бара Effluvia и снимите здание парковки на юго-востоке."
       en: "Ocean Beach: stand on the mark on Barlow Street by the Effluvia bar and photograph the parking garage to the southeast."
       claims: [ch3-1010-ocean-beach]
+    - n: 3
+      ru: "Downtown, Piker Financial Center: поднимитесь на лифте на крышу, залезьте на самый верх антенны и снимите крышу внизу. Дверь откройте Snap Gun: его даёт Ясмани за первое ювелирное задание, после миссии Boobie Time. Если дверь выбить, сработает сигнализация."
+      en: "Downtown, Piker Financial Center: take the elevator to the roof, climb to the very top of the antenna and photograph the roof below. Open the door with the Snap Gun, which Yasmani gives you for the first jewelry job, after the mission Boobie Time. Kicking the door in sets off the alarm."
+      claims: [ch3-1010-piker, ch3-jewelry-jobs, snap-gun]
     - n: 7
       ru: "Поезжайте на юг Salton. Гараж стоит сразу к северу от Slator Towing, код 1010."
       en: "Drive to the south of Salton. The garage is right north of Slator Towing, and the code is 1010."
@@ -121,6 +122,7 @@
     ru: "После Dealer's Choice, как только увидите пост. Когда он пропадёт, точно не известно, поэтому не откладывайте."
     en: "After Dealer's Choice, as soon as you see the post. Nobody knows exactly when it disappears, so don't put it off."
     claims: [story-cheetah-murals, ch3-1010-post-expires]
+    after: dealers-choice
   if_missed:
     ru: "Пост исчезнет, и машину с гаражом уже не получить."
     en: "The post disappears, and you can't get the car or the garage anymore."
@@ -187,7 +189,7 @@
       claims: [ch3-halifax-evelyn-call]
     - n: 8
       ru: "Догоните катер Галифакса на гидроцикле и рядом с ним удерживайте квадрат, чтобы запрыгнуть. Когда он угонит гольф-кар, возьмите велосипед во дворе."
-      en: "Catch Halifax's boat on the Seashark and hold Square next to it to jump aboard. When he steals a golf cart, take the bike in the yard."
+      en: "Catch Halifax's boat on the Seashark, a jet ski, and hold Square next to it to jump aboard. When he steals a golf cart, take the bike in the yard."
       claims: [ch3-halifax-chase]
     - n: 9
       ru: "За Люсию включите Focus (L3 и R3 вместе) и выстрелите ему в ногу. Подойдите и позвоните Джейсону."
@@ -205,7 +207,8 @@
   when:
     ru: "До The Cartel Heist. Начните пораньше: между частями проходит по несколько игровых дней."
     en: "Before The Cartel Heist. Start early: a few in-game days pass between the parts."
-    claims: [ch3-halifax-finish-in-chapter, ch3-halifax-shop-search, ch3-halifax-evelyn-call]
+    claims: [story-bayside-apartment, ch3-halifax-finish-in-chapter, ch3-halifax-shop-search, ch3-halifax-evelyn-call]
+    after: welcome-to-vice-city
     before: the-cartel-heist
   if_missed:
     ru: "Если отказать Галифаксу и не перезвонить ему, в конце главы пропадут части 2 и 3 вместе с деньгами и машиной."
@@ -252,8 +255,8 @@
     claims: [ch3-race-against-yago, sf-yago]
   steps:
     - n: 1
-      ru: "За Джейсона пройдите первые задания Яго, они открываются после Dealer's Choice: Join a Street Race в Salton и Bumper to Bumper в Little Cuba."
-      en: "As Jason, finish Yago's first jobs, which open after Dealer's Choice: Join a Street Race in Salton and Bumper to Bumper in Little Cuba."
+      ru: "За Джейсона пройдите первые задания Яго, они открываются после Dealer's Choice: Join a Street Race в Salton и Bumper to Bumper в Little Cuba. Если метка Bumper to Bumper закрыта, вернитесь в другое время суток."
+      en: "As Jason, finish Yago's first jobs, which open after Dealer's Choice: Join a Street Race in Salton and Bumper to Bumper in Little Cuba. If the Bumper to Bumper marker is locked, come back at another time of day."
       claims: [sf-yago, sf-yago-order, sf-yago-bumper]
     - n: 2
       ru: "Играйте дальше. Через несколько игровых дней Яго напишет Джейсону, и на карте появится метка с песочными часами."
@@ -280,6 +283,7 @@
     ru: "Пока на метке не вышло время, и до The Cartel Heist."
     en: "Before the timer on the marker runs out, and before The Cartel Heist."
     claims: [sf-yago-race-timed, sc3-cartel-heist]
+    after: dealers-choice
     before: the-cartel-heist
   if_missed:
     ru: "Гонка пропадёт навсегда. Откроется ли потом Brother to Brother, источники спорят."
@@ -321,18 +325,19 @@
       en: "Steal a car and take it to Randy at Leonida Auto World in Balsero: he buys expensive ones."
       claims: [ch3-bb1-only-missables, randy-place]
     - n: 3
-      ru: "Машину со стандартным трекером можно оставить себе: зарегистрируйте её в Pay 'n' Spray."
-      en: "You can keep a car with a standard tracker: register it at Pay 'n' Spray."
-      claims: [standard-tracker-pay-n-spray]
+      ru: "Машину со стандартным трекером можно оставить себе: зарегистрируйте её в Pay 'n' Spray. Какой трекер стоит, покажет скан в WAiNK: зажмите вверх на крестовине, наведите камеру и нажмите R1."
+      en: "You can keep a car with a standard tracker: register it at Pay 'n' Spray. A WAiNK scan shows the tracker: hold D-pad up, frame the car and press R1."
+      claims: [standard-tracker-pay-n-spray, vehicles-scan-shows, waink-how-to-scan]
   where:
     ru: "Вход в Y Hotel, Vice Beach."
     en: "The entrance of the Y Hotel, Vice Beach."
     claims: [ch3-y-hotel-cars-value]
     location: activity-y-hotel-gym
   when:
-    ru: "До конца главы 3, то есть до The Cartel Heist."
-    en: "Before Chapter 3 ends, that is, before The Cartel Heist."
-    claims: [ch3-bb1-only-missables, ch3-start-end]
+    ru: "После миссии Car Service, когда Рэнди начнёт принимать машины, и до конца главы 3, то есть до The Cartel Heist."
+    en: "After the mission Car Service, when Randy starts taking cars, and before Chapter 3 ends, that is, before The Cartel Heist."
+    claims: [ch3-bb1-only-missables, ch3-start-end, ch3-car-service-unlock-reward]
+    after: car-service
     before: the-cartel-heist
   if_missed:
     ru: "После главы 3 эти машины уже не взять."
@@ -381,6 +386,7 @@
     ru: "Только в миссии The Missing Link, пока вы не ушли со склада. Она откроется после Company Property."
     en: "Only in the mission The Missing Link, before you leave the warehouse. It opens after Company Property."
     claims: [unique-monty-missable, ch3-missing-link-start]
+    during: the-missing-link
   if_missed:
     ru: "Одни источники пишут, что пистолет пропадёт навсегда, другие, что он окажется у бассейна, где допрашивают Монти. Проверьте там, но берегитесь аллигатора."
     en: "Some sources say the pistol is gone for good, others that it turns up by the pool where Monty is questioned. Check there, but watch out for the alligator."
@@ -419,7 +425,7 @@
       en: "When you're asked about the practice, press Cross for Practice Now."
       claims: [ch3-safe-word-practice-later]
     - n: 3
-      ru: "Дрель: удерживайте L2 и R2, обе шкалы должны быть в нужной зоне. Лампа краснеет, значит ослабьте нажим."
+      ru: "Дрель: удерживайте L2 и R2, обе шкалы должны быть в нужной зоне. Если лампа покраснела, ослабьте нажим."
       en: "Drill: hold L2 and R2 and keep both gauges in the right zone. If the light turns red, ease off."
       claims: [ch3-safe-word-drill]
     - n: 4
@@ -431,7 +437,7 @@
       en: "Door: hold L2 and R2 and keep tapping Cross until Nicole opens it."
       claims: [ch3-safe-word-door]
     - n: 6
-      ru: "Заберите Kalinga .50 и деньги и только потом выходите из тренировки. Не вышло открыть, пробуйте ещё раз."
+      ru: "Заберите Kalinga .50 и деньги и только потом выходите из тренировки. Если сейф открыть не вышло, попробуйте ещё раз."
       en: "Take the Kalinga .50 and the cash, and only then quit the practice. If the safe won't open, try again."
       claims: [ch3-safe-word-kalinga, ch3-safe-word-retry]
   where:
@@ -443,13 +449,14 @@
     ru: "В конце Safe Word. Если отложили тренировку, вернитесь к ней до The Cartel Heist."
     en: "At the end of Safe Word. If you put the practice off, come back to it before The Cartel Heist."
     claims: [ch3-safe-word-kalinga, ch3-safe-word-practice-later]
+    after: company-property
     before: the-cartel-heist
   if_missed:
     ru: "Пистолета и денег из сейфа уже не будет."
     en: "The pistol and the cash from the safe are gone."
     claims: [ch3-safe-word-kalinga, unique-gil-kalinga]
   tip:
-    ru: "Не получается, включите Simplified Mini Games на вкладке Gameplay в настройках: взлом станет проще."
+    ru: "Если не получается, включите Simplified Mini Games на вкладке Gameplay в настройках: взлом станет проще."
     en: "If it's too hard, turn on Simplified Mini Games in the Gameplay tab of the settings: safecracking gets easier."
     claims: [save-simplified-minigames]
   mark:
@@ -501,6 +508,7 @@
     ru: "Только в Bricked Up, пока вы не вышли из первой комнаты. Миссия откроется после Hidden Charges."
     en: "Only in Bricked Up, before you leave the first room. The mission opens after Hidden Charges."
     claims: [ch3-bricked-up-bag, ch3-bricked-up-start]
+    during: bricked-up
   if_missed:
     ru: "Не будет ни $3 500, ни бонуса, а миссию не переиграть."
     en: "You get neither the $3,500 nor the bonus, and you can't replay the mission."

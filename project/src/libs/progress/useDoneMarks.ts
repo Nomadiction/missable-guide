@@ -1,8 +1,7 @@
 import { useCallback, useMemo } from 'react';
 
 import type { KeyValueStorage } from '../storage/keyValueStorage';
-import { useStoredRecord, type StoredRecord } from '../storage/useStoredRecord';
-import type { DoneMarkStore } from './createDoneMarkStore';
+import { useStoredRecord, type RecordRules, type StoredRecord } from '../storage/useStoredRecord';
 
 export interface DoneMarksRecord {
   record: StoredRecord<string[]>;
@@ -10,11 +9,9 @@ export interface DoneMarksRecord {
   mark: (id: string, done: boolean) => void;
 }
 
-export const NO_MARKS: string[] = [];
-
 // One stored list of ids the player has ticked off, such as missions done.
-export function useDoneMarks(storage: KeyValueStorage, { read, write }: DoneMarkStore): DoneMarksRecord {
-  const record = useStoredRecord(storage, read, write, NO_MARKS);
+export function useDoneMarks(storage: KeyValueStorage, rules: RecordRules<string[]>): DoneMarksRecord {
+  const record = useStoredRecord(storage, rules);
   const ids = useMemo(() => new Set(record.value), [record.value]);
   const mark = useCallback(
     (id: string, done: boolean) => {

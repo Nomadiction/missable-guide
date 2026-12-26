@@ -455,3 +455,131 @@ claims:
         note: "Те же четыре"
       - source: theclick-underwater
         note: "Те же четыре"
+
+  - id: underwater-key-lento-shore
+    statement:
+      ru: "У восточного берега Key Lento лежат четыре подводные находки: Sunken Yacht, Sunken Helicopter, Sunken Fighter Plane и Sailboat Wreck. Последние две у северной части острова, Sailboat Wreck возле Corsair Key, на мелководье."
+      en: "Four underwater discoveries lie off the east coast of Key Lento: Sunken Yacht, Sunken Helicopter, Sunken Fighter Plane and Sailboat Wreck. The last two are by the northern part of the island, with Sailboat Wreck near Corsair Key in shallow water."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-underwater
+        note: "Яхта, вертолёт, самолёт и парусник восточнее Key Lento, парусник на мелководье"
+      - source: allthings-underwater
+        note: "Названия, парусник у Corsair Key, около 10 м"
+      - source: neonlights-underwater
+        note: "Восточнее острова и между Key Lento и Corsair Key"
+
+  - id: underwater-key-lento-open-sea
+    statement:
+      ru: "В открытом море восточнее Key Lento лежат семь подводных находок: BURG Facility 5, Wrecked Submarine, Freighter Wreck, Submerged Fishing Boat, Old Shipwreck, Wrecked Sailing Ship и Sunken Passenger Jet."
+      en: "Seven underwater discoveries lie in open sea east of Key Lento: BURG Facility 5, Wrecked Submarine, Freighter Wreck, Submerged Fishing Boat, Old Shipwreck, Wrecked Sailing Ship and Sunken Passenger Jet."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-underwater
+        note: "Все семь далеко к востоку от Key Lento"
+      - source: allthings-underwater
+        note: "Шесть из семи в группе восточнее острова, глубина 35-65 м"
+      - source: neonlights-underwater
+        note: "BURG Facility 5 и пять рядом, подлодка юго-восточнее"
+
+  - id: underwater-abismo-key
+    statement:
+      ru: "К югу от Key Lento лежат четыре подводные находки. Sunken Fishing Vessel у южной части острова, Downed Private Jet у моста на Abismo Key, Coral Farm у самого Abismo Key, Wrecked Galleon южнее него."
+      en: "Four underwater discoveries lie south of Key Lento. Sunken Fishing Vessel is off the southern part of the island, Downed Private Jet by the bridge to Abismo Key, Coral Farm right by Abismo Key and Wrecked Galleon south of it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-underwater
+        note: "Все четыре места"
+      - source: allthings-underwater
+        note: "Самолёт, ферма и галеон у Abismo Key, судно у Key Lento"
+      - source: neonlights-underwater
+        note: "Судно южнее Key Lento, галеон далеко на юге"
+
+  - id: underwater-west-keys
+    statement:
+      ru: "Ещё четыре подводные находки лежат на западной стороне островов Keys. Underwater Hotel у западного берега Key Lento, Trolley Car Reefs севернее Maroon Key, BURG Facility 1 западнее Mile Zero Air Station, BURG Facility 4 севернее неё."
+      en: "Four more underwater discoveries lie on the west side of the Keys. Underwater Hotel is off the west coast of Key Lento, Trolley Car Reefs north of Maroon Key, BURG Facility 1 west of Mile Zero Air Station and BURG Facility 4 north of it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-underwater
+        note: "Все четыре места"
+      - source: neonlights-underwater
+        note: "Те же места"
+      - source: gamerant-burg
+        note: "Обе станции BURG"
+
+  - id: underwater-carcasses
+    statement:
+      ru: "Четыре подводные находки это останки животных. Leonida Bay Carcass лежит у Watson Bay, Bobcat Key Carcass у самого Bobcat Key, Aquatic Bones западнее Bobcat Key, Capri Sound Carcass у восточного берега Belpoint."
+      en: "Four underwater discoveries are animal remains. Leonida Bay Carcass lies by Watson Bay, Bobcat Key Carcass right by Bobcat Key, Aquatic Bones west of Bobcat Key and Capri Sound Carcass off the east coast of Belpoint."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-underwater
+        note: "Четыре туши и их места"
+      - source: allthings-underwater
+        note: "Watson Bay, Bobcat Key и Belpoint"
+      - source: neonlights-underwater
+        note: "Четыре останка животных, Aquatic Bones западнее Bobcat Key"
+
+  - id: underwater-far-places
+    statement:
+      ru: "BURG Facility 3 стоит западнее Wild Hog Point, BURG Facility 2 восточнее Little Hardin Island, Kraken Sculpture лежит юго-восточнее Dalton Island."
+      en: "BURG Facility 3 is west of Wild Hog Point, BURG Facility 2 is east of Little Hardin Island, and Kraken Sculpture lies southeast of Dalton Island."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-underwater
+        note: "Все три места"
+      - source: neonlights-underwater
+        note: "BURG 3 и BURG 2 там же"
+      - source: allthings-underwater
+        note: "Kraken Sculpture у Dalton Island"
+      - source: gamerant-burg
+        note: "BURG 3 и BURG 2"
+
+  - id: burg-yellow-platform
+    statement:
+      ru: "Каждую станцию BURG видно с лодки: над ней из воды торчит жёлтая платформа."
+      en: "You can spot every BURG station from a boat: a yellow platform sticks out of the water above it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-underwater
+        note: "Жёлтая платформа у всех пяти"
+      - source: neonlights-underwater
+        note: "Жёлтая платформа прямо над станцией"
+      - source: gamerant-burg
+        note: "Жёлтый ориентир на воде"

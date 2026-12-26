@@ -6,7 +6,7 @@ import { useStrings } from '../libs/i18n/useStrings';
 import { FieldList } from '../libs/kit/FieldList';
 import { Section } from '../libs/kit/Section';
 import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
-import { useMovedMarks } from '../libs/progress/useMovedMarks';
+import { useMovedIds } from '../libs/replacements/useMovedIds';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { GatedRecord } from '../modules/facts/components/GatedRecord';
 import { RecordFacts } from '../modules/facts/components/RecordFacts';
@@ -24,7 +24,7 @@ function VehicleContent({ bundle }: { bundle: ReadyBundle }) {
   const strings = useStrings();
   const settings = useChosenSettings();
   const { vehicleId = '' } = useParams();
-  useMovedMarks(bundle.manifest.replacements);
+  useMovedIds(bundle.manifest.replacements);
   const vehicle = bundle.data.vehicles.find((record) => record.id === vehicleId);
   if (!vehicle) {
     return <NotFoundScreen />;

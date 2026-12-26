@@ -1,4 +1,4 @@
-"""Stability of the released ids of missions, collectibles, points on the map and guides the app keeps progress under.
+"""Stability of the released ids of missions, collectibles, map points, guides and facts the app keeps progress under.
 
 Once an id is released, players have progress marks under it, so it may leave data/ only with a recorded
 replacement that the app moves the marks to.
@@ -22,8 +22,10 @@ from record_fields import is_list_of_text
 
 # File of the released ids, kept in the repository because the previous build's manifest is not.
 REGISTRY_FILE_NAME = "released_ids.yaml"
-# Record kinds whose released ids are tracked: keys of the registry and names of their Dataset fields.
-TRACKED_KINDS = ("missions", "collectibles", "locations", "guides")
+# Record kinds whose released ids are tracked, as the registry names them.
+TRACKED_KINDS = ("missions", "collectibles", "locations", "guides", "facts")
+# Kinds whose Dataset field has another name.
+DATASET_FIELDS = {"facts": "claims"}
 # Key of the list of replacements {kind, old, new} in the registry.
 REPLACEMENTS_KEY = "replacements"
 # Fields every replacement carries, all of them text.
@@ -68,7 +70,7 @@ def check_released_ids(registry: dict, dataset: Dataset) -> list[str]:
 
     The registry must come from read_registry without errors.
     """
-    current = _collect_tracked_ids(dataset)
+    current = _collect_known_ids(dataset)
     replacements = registry.get(REPLACEMENTS_KEY, [])
     replaced = {(replacement["kind"], replacement["old"]) for replacement in replacements}
     return [
@@ -133,7 +135,8 @@ def _measure_stored(value: object) -> int:
 def add_released_ids(registry: dict, dataset: Dataset) -> dict:
     """Return the registry with the current ids appended to each kind, keeping every id released before."""
     updated = dict(registry)
-    for kind, ids in _collect_tracked_ids(dataset).items():
+    # Of the facts only those with a tick in the app are recorded: the rest carry no marks and may be renamed freely.
+    for kind, ids in {**_collect_known_ids(dataset), "facts": _collect_markable_fact_ids(dataset)}.items():
         released = list(registry.get(kind, []))
         updated[kind] = released + [record_id for record_id in ids if record_id not in released]
     replacements = updated.setdefault(REPLACEMENTS_KEY, [])
@@ -156,8 +159,8 @@ def write_registry(data_dir: Path, registry: dict) -> None:
     (data_dir / REGISTRY_FILE_NAME).write_text(f"{REGISTRY_HEADER}{text}", encoding="utf-8", newline="\n")
 
 
-def _collect_tracked_ids(dataset: Dataset) -> dict[str, list[str]]:
-    return {kind: list(getattr(dataset, kind)) for kind in TRACKED_KINDS}
+def _collect_known_ids(dataset: Dataset) -> dict[str, list[str]]:
+    return {kind: list(getattr(dataset, DATASET_FIELDS.get(kind, kind))) for kind in TRACKED_KINDS}
 
 
 def _check_registry_shape(registry: object) -> list[str]:

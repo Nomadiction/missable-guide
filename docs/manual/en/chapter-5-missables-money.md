@@ -8,8 +8,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 ## Tips
 
-1. Before Sunset, decide how much to keep in checking: it's frozen at the start of Chapter 5, and Abe's $150,000 fee comes out of it.
-2. In VC Baby, get Mattia to the hospital in under four minutes: your profile gets a bonus.
+1. In VC Baby, get Mattia to the hospital in under four minutes: your profile gets a bonus.
 
 ## Facts
 

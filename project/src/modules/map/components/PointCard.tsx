@@ -44,13 +44,9 @@ export function PointCard({ location, guides, tick, onMap }: PointCardProps) {
         {location.coord_source === GTADB_ANCHOR && <Badge text={strings.approximatePlace} />}
         {location.disputed && <Badge text={strings.disputed} tone="danger" />}
       </BadgeList>
+      {tick === 'worded' && doneToggle}
+      {guides.length > 0 && <PointGuides guides={guides} />}
       <div className="map-point-actions">
-        {tick === 'worded' && doneToggle}
-        {guides.map((guide) => (
-          <MoreLink key={guide.id} to={buildPath('guide', { guideId: guide.id })}>
-            {strings.pointGuide(guide.title)}
-          </MoreLink>
-        ))}
         {typeof onMap === 'string' && <MoreLink to={onMap}>{strings.guideOpenMap}</MoreLink>}
         {typeof onMap === 'function' && (
           <TextButton icon="place" describedBy={titleId} onClick={onMap}>
@@ -60,5 +56,25 @@ export function PointCard({ location, guides, tick, onMap }: PointCardProps) {
         {tick === 'worded' && <ShareLink kind="point" id={location.id} text={location.title} describedBy={titleId} />}
       </div>
     </Card>
+  );
+}
+
+// What to do at the point, each a link of its own row, since one place may have a dozen.
+function PointGuides({ guides }: { guides: Guide[] }) {
+  const strings = useStrings();
+  const titleId = useId();
+  return (
+    <>
+      <p id={titleId} className="map-point-guides-title">
+        {strings.pointGuides}
+      </p>
+      <ul aria-labelledby={titleId} className="map-point-guides">
+        {guides.map((guide) => (
+          <li key={guide.id}>
+            <MoreLink to={buildPath('guide', { guideId: guide.id })}>{guide.title}</MoreLink>
+          </li>
+        ))}
+      </ul>
+    </>
   );
 }

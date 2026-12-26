@@ -1,0 +1,73 @@
+# file: data/sources/guides-more-2026-12-23.yaml или новый файл этой даты. Все страницы открыты 2026-12-25.
+
+- id: allthings-gangs-list
+  name: "allthings.how, GTA 6 Gangs List"
+  url: https://allthings.how/gta-6-gangs-list/
+  tier: D
+  kind: guide
+  origin: allthings
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: vgc-bulletproof
+  name: "VGC, GTA 6 All Bulletproof Car locations"
+  url: https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: comicbook-bulletproof
+  name: "ComicBook.com, Every Bulletproof Car in GTA 6"
+  url: https://comicbook.com/gaming/list/every-bulletproof-car-in-gta-6-and-where-to-find-them/
+  tier: B
+  kind: editorial
+  origin: comicbook
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: gtaboss-bulletproof
+  name: "GTABoss, The Only 4 Cars in GTA 6 With Bulletproof Tires or Windows"
+  url: https://www.gtaboss.gg/gta-6/guides/gta-6-bulletproof-cars
+  tier: D
+  kind: guide
+  origin: gtaboss
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: keengamer-sound4sound
+  name: "KeenGamer, Sound4Sound Studio Illegal Operation"
+  url: https://www.keengamer.com/articles/guides/gta-6-how-to-complete-sound4sound-studio-illegal-operation/
+  tier: B
+  kind: guide
+  origin: keengamer
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: vgc-wyman-cars
+  name: "VGC, Full Find Cars for Wyman mission walkthrough"
+  url: https://www.videogameschronicle.com/guide/gta-6-find-cars-wyman-mission-walkthrough/
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: vgc-fresh-evidence-puzzle
+  name: "VGC, GTA 6 Fresh Evidence Puzzle Solution"
+  url: https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution
+  tier: B
+  kind: guide
+  origin: vgc
+  licence: all rights reserved
+  accessed_at: 2026-12-25
+
+- id: gtaboom-fresh-evidence
+  name: "GTA BOOM, GTA 6 Fresh Evidence: Get Past the Tiger and Open the Mural"
+  url: https://www.gtaboom.com/gta-6-fresh-evidence-walkthrough-3489
+  tier: C
+  kind: fan_db
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-25

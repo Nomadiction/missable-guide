@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 1.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-25.
 
 ## Советы
 
@@ -18,6 +18,7 @@
 - Чтобы проложить маршрут, нажмите крест на любой точке карты, даже там, где вы ещё не были. На миникарте появится розовая линия и расстояние. Источники: [Beebom, How to Set and Track Waypoints in GTA 6](https://beebom.com/how-to-set-and-track-waypoints-in-gta-6/), [AllThings.How, How to Open the Map in GTA 6 and Set a Destination or Marker](https://allthings.how/gta-6-open-map-set-destination-marker/). Уверенность: средняя.
 - Кроме пункта назначения на карту можно ставить свои метки. Источники: [Beebom, GTA 6 Map: Full Interactive Map, All Locations, and Icon Meanings](https://beebom.com/gta-6-map/), [AllThings.How, How to Open the Map in GTA 6 and Set a Destination or Marker](https://allthings.how/gta-6-open-map-set-destination-marker/). Уверенность: средняя.
 - Зажмите крестовину вниз, и откроется список ближайших магазинов, меток и миссий. R3 на записи прокладывает к ней маршрут. Источники: [Push Square, Tips and Tricks](https://www.pushsquare.com/guides/gta-6-tips-and-tricks-you-need-to-know), [AllThings.How, How to Find Any Store, Gym, Bar or Bus Stop With the Map Index](https://allthings.how/?p=363555). Уверенность: средняя.
+- В меню паузы четыре вкладки: Jason & Lucia (состояние героев), Map, Brief (текущая задача и подсказки) и Progress (весь прогресс). Листаются на L1 и R1. Источники: [Beebom, How to Pause GTA 6](https://beebom.com/how-to-pause-gta-6/), [The Click, GTA 6 How to Pause on PS5 and Xbox](https://www.theclick.gg/?p=121305), [Of Zen and Computing, How to Pause GTA 6](https://www.ofzenandcomputing.com/how-to-pause-gta-6/). Уверенность: средняя.
 - Посмотреть карту целиком можно после первой миссии главы 1, но она затемнена, видны только смутные границы. По мере поездок карта проясняется. Источники: [GamesRadar+, Here's the full GTA 6 map of Leonida we've unlocked so far](https://www.gamesradar.com/gta-6-map/), [SVG, GTA 6 Map Guide: Key Locations And Secrets Across Leonida](https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/), [AllThings.How, How to Open the Map in GTA 6 and Set a Destination or Marker](https://allthings.how/gta-6-open-map-set-destination-marker/). Уверенность: средняя.
 - Названия улиц на экране по умолчанию выключены. Включить их можно в настройках, в разделе HUD Notifications. Источники: [TheGamer, GTA 6 Best Settings to Change](https://www.thegamer.com/grand-theft-auto-6-best-settings-to-change-streaming-god-mode-guide/), [AllThings.How, How to Show or Hide the Minimap, Compass and Street Names](https://allthings.how/gta-6-hud-settings-minimap-street-names/), [NiaDB, GTA 6 best settings](https://meowdb.com/gta6/best-settings). Уверенность: средняя.
 - При первом запуске игра предложит три готовых режима миникарты: Minimap (Dynamic), Minimap & Compass (Dynamic) и Always On. Источники: [Beebom, How to Set and Track Waypoints in GTA 6](https://beebom.com/how-to-set-and-track-waypoints-in-gta-6/), [AllThings.How, How to Show or Hide the Minimap, Compass and Street Names](https://allthings.how/gta-6-hud-settings-minimap-street-names/), [Red Bull, GTA 6 best settings PS5/Xbox](https://www.redbull.com/us-en/gta-6-best-settings-ps5-xbox). Уверенность: средняя.

@@ -10,8 +10,14 @@ export interface SettingsContextValue {
   settings: AppSettings | null;
   // Language picked in the first-launch questions and not stored yet, so the questions themselves switch to it.
   draftLanguage: BundleLanguage | null;
+  // True while the answers in use are newer than the ones stored.
+  saveFailed: boolean;
   setDraftLanguage: (language: BundleLanguage) => void;
-  save: (settings: AppSettings) => Promise<void>;
+  // Stores the first answers, which count only once stored.
+  save: (first: AppSettings) => Promise<void>;
+  // Applies answers picked later at once and stores them behind the screen.
+  change: (picked: Partial<AppSettings>) => void;
+  retrySave: () => Promise<void>;
   retry: () => void;
   // Deletes the stored answers. The app then shows the first-launch questions.
   clear: () => Promise<void>;

@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 1.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-24.
+Checked on patch: 930.087.001. Date checked: 2026-12-25.
 
 ## Counties
 
@@ -77,7 +77,7 @@ Sources: [Beebom, GTA 6 Map: Full Interactive Map, All Locations, and Icon Meani
 | Vespucci Island |  |  |  |
 | Starfish Island |  |  |  |
 
-Sources: [KeenGamer, GTA 6 Vice City Robberies: All Locations and Safe Codes](https://www.keengamer.com/articles/guides/gta-6-vice-city-robberies-all-locations-and-safe-codes/), [SVG, GTA 6 Map Guide: Key Locations And Secrets Across Leonida](https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/), [Game Rant, Fastest Car: Truffade Thrax](https://gamerant.com/gta-6-fastest-car-truffade-thrax-locations-bugatti-veyron-grand-theft-auto-6/), [Red Bull, Fastest Cars and Vehicles](https://www.redbull.com/ca-en/gta-6-fastest-cars-and-vehicles), [GamesRadar+, GTA 6 Cars](https://www.gamesradar.com/gta-6-cars/).
+Sources: [KeenGamer, GTA 6 Vice City Robberies: All Locations and Safe Codes](https://www.keengamer.com/articles/guides/gta-6-vice-city-robberies-all-locations-and-safe-codes/), [SVG, GTA 6 Map Guide: Key Locations And Secrets Across Leonida](https://www.svg.com/2321415/gta-6-map-guide-key-locations-leonida-secrets/), [Game Rant, Fastest Car: Truffade Thrax](https://gamerant.com/gta-6-fastest-car-truffade-thrax-locations-bugatti-veyron-grand-theft-auto-6/), [Red Bull, Fastest Cars and Vehicles](https://www.redbull.com/ca-en/gta-6-fastest-cars-and-vehicles), [GamesRadar+, GTA 6 Cars](https://www.gamesradar.com/gta-6-cars/), [KeenGamer, Truffade Thrax Location](https://www.keengamer.com/articles/guides/gta-6-truffade-thrax-location-and-andrew-node-quest/), [AllThings.How, Truffade Thrax Location](https://allthings.how/gta-6-truffade-thrax-location/).
 
 ## Districts: Leonida Keys
 

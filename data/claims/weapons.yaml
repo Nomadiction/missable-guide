@@ -55,6 +55,7 @@ sections:
       - weapons-launchers-prices
       - weapons-free-launcher-bunker
       - weapons-brass-knuckles
+      - weapons-first-suppressor
   - id: armor-ammo
     title:
       ru: "Броня и патроны"
@@ -680,3 +681,19 @@ claims:
         note: "Округ, тип"
       - source: gtadb-landmarks
         note: "Названия и места"
+
+  - id: weapons-first-suppressor
+    statement:
+      ru: "Глушитель стоит купить одним из первых: он по карману уже в начале игры и продаётся в Ammu-Nation в Key Lento."
+      en: "A suppressor is one of the best early purchases: you can afford one from the start, and the Ammu-Nation in Key Lento sells them."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-first-things
+        note: "Одна из лучших ранних покупок, магазин в Key Lento"
+      - source: redbull-beginners
+        note: "Глушитель облегчает почти любой бой, доступен по цене с начала"

@@ -31,5 +31,8 @@ describe('cheats', () => {
     expect(money).toHaveTextContent('Открывается: После финала сюжета.');
     expect(tank).toHaveTextContent('Комбинация: влево, вверх, круг');
     expect(within(tank as HTMLElement).getByRole('list', { name: 'Пометки' })).toHaveTextContent('Спорный');
+    // The mark alone says nothing of the dispute, so it leads to the fact that does.
+    const dispute = within(codes).getByRole('link', { name: 'В чём расходятся источники Танк' });
+    expect(dispute).toHaveAttribute('href', '/topic/money-ch2');
   });
 });

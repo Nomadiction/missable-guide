@@ -22,7 +22,7 @@ describe('vehicles', () => {
         .getAllByRole('listitem')
         .map((row) => row.textContent),
     ).toEqual([
-      'Declasse Runner Машина',
+      'Declasse Runner',
       'Shitzu Club Мотоцикл',
       'Машина из финала 1',
       'Машина из сюжета, откроется с главы 3.',

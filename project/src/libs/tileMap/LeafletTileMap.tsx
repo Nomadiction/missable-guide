@@ -27,6 +27,7 @@ import { findGroupZoom } from './findGroupZoom';
 import { findSoloZoom } from './findSoloZoom';
 import { groupNearPoints, type PointGroup } from './groupNearPoints';
 import { isGroupDone } from './isGroupDone';
+import { limitFitPadding } from './limitFitPadding';
 import { shouldRefit } from './shouldRefit';
 import type { LeafletTileMapProps, TileMapSpot } from './tileMapTypes';
 
@@ -204,7 +205,9 @@ function createMap(element: HTMLElement, onFail: () => void): L.Map {
     keyboard: false,
     ...readLeafletMotion(),
   });
-  L.control.zoom({ position: 'topright' }).addTo(map);
+  // No tooltips: Leaflet writes them in English. The buttons need no name either, since the picture of the map is hidden
+  // from screen readers and its places are told in the lists.
+  L.control.zoom({ position: 'topright', zoomInTitle: '', zoomOutTitle: '' }).addTo(map);
   const tiles = L.tileLayer(TILE_URL_TEMPLATE, {
     bounds: DRAWN_BOUNDS,
     minNativeZoom: MIN_NATIVE_ZOOM,
@@ -264,9 +267,14 @@ function fitSpots(map: L.Map, spots: TileMapSpot[], motion: L.PanOptions): void 
     map.fitBounds(STATE_BOUNDS, motion);
     return;
   }
+  const [paddingTop, paddingBottom] = limitFitPadding(
+    map.getSize().y,
+    FIT_PADDING_PX + readCovered(map, 'top'),
+    FIT_PADDING_PX + readCovered(map, 'bottom'),
+  );
   map.fitBounds(boundPoints(spots), {
-    paddingTopLeft: [FIT_PADDING_PX, FIT_PADDING_PX + readCovered(map, 'top')],
-    paddingBottomRight: [FIT_PADDING_PX + readCovered(map, 'right'), FIT_PADDING_PX + readCovered(map, 'bottom')],
+    paddingTopLeft: [FIT_PADDING_PX, paddingTop],
+    paddingBottomRight: [FIT_PADDING_PX + readCovered(map, 'right'), paddingBottom],
     maxZoom: POINT_ZOOM,
     ...motion,
   });

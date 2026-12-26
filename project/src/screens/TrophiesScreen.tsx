@@ -14,7 +14,14 @@ export function TrophiesScreen() {
       <HintText>{strings.trophiesHint}</HintText>
       <BundleView language={settings.language}>
         {({ data }) => (
-          <TrophyList trophies={data.trophies} missions={data.missions} topics={data.topics} settings={settings} />
+          <TrophyList
+            trophies={data.trophies}
+            missions={data.missions}
+            topics={data.topics}
+            facts={data.facts}
+            guides={data.guides}
+            settings={settings}
+          />
         )}
       </BundleView>
     </>

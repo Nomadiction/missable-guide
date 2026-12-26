@@ -305,6 +305,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -335,6 +336,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -351,6 +353,7 @@ claims:
     status: verified
     confidence: low
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -411,6 +414,7 @@ claims:
     status: verified
     confidence: low
     spoiler: 2
+    chapter_min: 5
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -525,13 +529,15 @@ claims:
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-25
     sources:
       - source: vgc-property
         note: "Открываются по ходу сюжета"
       - source: meowdb-garages
         note: "В начале главы 2 в списке семь"
       - source: powerpyx-garages
+        note: "Store n' Bolt после Dubious Provenance"
+      - source: xboxplay-buy-garage
         note: "Store n' Bolt после Dubious Provenance"
     variants:
       - statement:
@@ -541,8 +547,6 @@ claims:
           - source: gtabase-garages
             note: "Все сразу"
           - source: keengamer-garages
-            note: "Все восемь после Daily Driver"
-          - source: xboxplay-buy-garage
             note: "Все восемь после Daily Driver"
 
   - id: garage-price-list

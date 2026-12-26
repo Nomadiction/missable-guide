@@ -49,12 +49,22 @@ describe('guide', () => {
       '3Заберите дробовик.',
     ]);
     expect(within(screen.getByRole('region', { name: 'Где' })).getByText('Номер у пирса.')).toBeInTheDocument();
-    const when = within(screen.getByRole('region', { name: 'Когда успеть' }));
+    const when = within(screen.getByRole('region', { name: 'Когда' }));
     expect(when.getByRole('link', { name: 'Миссия Конец второй главы' })).toHaveAttribute('href', '/mission/finale-2');
     // The sources say nothing of a miss, so there is no empty block about it.
     expect(screen.queryByRole('region', { name: 'Если пропустить' })).not.toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'На чём основано: 1 факт' }));
     expect(screen.getByText('Дробовик в номере надо забрать до конца главы.')).toBeInTheDocument();
+  });
+
+  it('says which mission a guide is done in when it exists only there', async () => {
+    server.guides = [buildGuide({ when: { text: 'В последней миссии.', facts: ['ch2-gone'], during: 'finale-2' } })];
+    openGuide();
+    expect(await screen.findByText('Во время Конец второй главы')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Миссия Конец второй главы' })).toHaveAttribute(
+      'href',
+      '/mission/finale-2',
+    );
   });
 
   it('stores each ticked step under its lasting number, and the last one marks the fact done', async () => {

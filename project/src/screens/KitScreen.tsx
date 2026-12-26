@@ -17,6 +17,7 @@ import { ErrorState } from '../libs/kit/ErrorState';
 import { ExternalLink } from '../libs/telegram/ExternalLink';
 import { ExpandableCard } from '../libs/kit/ExpandableCard';
 import { FieldList } from '../libs/kit/FieldList';
+import { SaveFailure } from '../libs/kit/SaveFailure';
 import { EmptyState } from '../libs/kit/EmptyState';
 import { HintText } from '../libs/kit/HintText';
 import { ICON_PATHS, ICON_TILE_TONES, type IconName, type TileIconName } from '../libs/kit/constants/icons';
@@ -171,6 +172,8 @@ const SCALE_TOKENS = [
   '--focus-ring',
 ];
 const NOOP = () => undefined;
+// Long enough to see the button wait.
+const waitASecond = () => new Promise<void>((resolve) => setTimeout(resolve, 1000));
 const EXAMPLE_SCHEME =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 76" font-size="14" text-anchor="middle"><g class="place" data-place="example"><rect x="6" y="6" width="188" height="64" rx="8" fill="none" stroke="currentColor"/><text x="100" y="42" fill="currentColor">Example place</text></g></svg>';
 
@@ -200,8 +203,8 @@ export function KitScreen() {
       </Section>
       <Section title="Buttons">
         <HintText>Primary for the one action a screen exists for, secondary for retry and reveal.</HintText>
-        <Button onClick={NOOP}>{strings.save}</Button> <Button variant="secondary">{strings.retry}</Button>{' '}
-        <Button disabled>{strings.saving}</Button>{' '}
+        <Button onClick={NOOP}>{strings.start}</Button> <Button variant="secondary">{strings.retry}</Button>{' '}
+        <Button disabled>{strings.saving}</Button> <Button waiting>{strings.saving}</Button>{' '}
         <Button variant="secondary" pressed onClick={NOOP}>
           {strings.bookmarkToggle}
         </Button>
@@ -229,7 +232,8 @@ export function KitScreen() {
         <IconButton label={strings.filters} icon="filters" hasDot onClick={NOOP} />{' '}
         <TextButton icon="place" onClick={NOOP}>
           {strings.guideOpenMap}
-        </TextButton>
+        </TextButton>{' '}
+        <TextButton onClick={NOOP}>{strings.mapRouteOffMap(3)}</TextButton>
         <HintText>
           A round button with a panel holds what a player needs now and then. The panel opens to the left of the button,
           so the button stands at the right edge.
@@ -447,6 +451,14 @@ export function KitScreen() {
           <p>{strings.lockedEnding}</p>
         </Notice>
         <ErrorState message={strings.guideFailed} retryLabel={strings.retry} onRetry={NOOP} />
+        <SaveFailure
+          isFailed
+          message={strings.progressSaveFailed}
+          retryLabel={strings.retry}
+          savingLabel={strings.saving}
+          savedLabel={strings.savedShort}
+          onRetry={waitASecond}
+        />
         <Button variant="secondary" onClick={NOOP}>
           {strings.revealEnding} <VisuallyHidden>2</VisuallyHidden>
         </Button>

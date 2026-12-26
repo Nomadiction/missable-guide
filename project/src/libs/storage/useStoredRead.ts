@@ -9,8 +9,6 @@ export interface StoredRead<T> {
   setValue: (next: T) => void;
   // Reads the record again, showing the loading state until it arrives.
   retry: () => void;
-  // Reads the record again while the current value stays on screen.
-  reload: () => void;
 }
 
 // One record read from storage, again on every retry. onRead runs with the value of each read not dropped by a later
@@ -29,7 +27,6 @@ export function useStoredRead<T>(
     setStatus('loading');
     setAttempt((previous) => previous + 1);
   }, []);
-  const reload = useCallback(() => setAttempt((previous) => previous + 1), []);
 
   useEffect(() => {
     let active = true;
@@ -52,7 +49,7 @@ export function useStoredRead<T>(
     };
   }, [storage, read, attempt]);
 
-  return { status, value, setValue, retry, reload };
+  return { status, value, setValue, retry };
 }
 
 function ignoreRead(): void {}

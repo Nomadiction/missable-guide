@@ -149,19 +149,23 @@ claims:
 
   - id: shirley-rum-reward
     statement:
-      ru: "За Get Shirley's Rum Джейсон получает прибавку Focus, а за Steal the Scooter наград нет."
-      en: "Get Shirley's Rum gives Jason a Focus increase, while Steal the Scooter has no reward."
+      ru: "За Get Shirley's Rum Джейсон получает постоянную прибавку Focus, а за Steal the Scooter наград нет."
+      en: "Get Shirley's Rum gives Jason a permanent Focus increase, while Steal the Scooter has no reward."
     status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-25
     sources:
       - source: keengamer-shirley
         note: "Ром: прибавка Focus и сдвиг профиля к Professional. Скутер: прибавок нет"
       - source: metaforge-permanent-upgrades
         note: "Задание с ромом даёт постоянную прибавку Focus"
+      - source: vice-stat-boosts
+        note: "Ром стоит в списке постоянных прибавок"
+      - source: gamepro-focus-buffs
+        note: "То же: первая постоянная прибавка Focus, только в главе 1"
       - source: pushsquare-shirley-rum
         note: "Прибавка Focus, у Scooter наград нет"
       - source: screenrant-ch1-missables
@@ -169,12 +173,6 @@ claims:
       - source: powerpyx-steal-scooter
         note: "За скутер награды нет"
     variants:
-      - statement:
-          ru: "Прибавка Focus за Get Shirley's Rum временная."
-          en: "The Focus increase for Get Shirley's Rum is temporary."
-        sources:
-          - source: gamerant-stat-boosts
-            note: "Прибавка за ром временная, постоянной её называют ошибочно"
       - statement:
           ru: "После обоих заданий Джейсону достаётся машина Ширли, спорткар Penumbra."
           en: "After both of Shirley's jobs, Jason gets Shirley's car, a Penumbra sports car."
@@ -777,12 +775,14 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-25
     sources:
       - source: powerpyx-chapter-1-fences
         note: "Юг Key Lento"
       - source: libertycity-donnies-trailer
         note: "Южная часть Key Lento"
+      - source: finalboss-fences
+        note: "Юг Key Lento"
     variants:
       - statement:
           ru: "Трейлер Донни стоит в середине острова Key Lento."
@@ -792,12 +792,6 @@ claims:
             note: "Центр Key Lento"
           - source: gamingdeputy-donnies-trailer
             note: "Почти середина острова, чуть южнее подписи Gambit Bay"
-      - statement:
-          ru: "Трейлер Донни стоит на севере Key Lento, напротив магазина Nifty Threads Island Wear."
-          en: "Donnie's trailer is in the north of Key Lento, across from Nifty Threads Island Wear."
-        sources:
-          - source: beebom-fences
-            note: "Север Key Lento, напротив Nifty Threads Island Wear"
 
   - id: ch1-donnie-sell-box
     statement:
@@ -1364,12 +1358,14 @@ claims:
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-25
     sources:
       - source: powerpyx-meditation
         note: "В счёт трофея не идёт"
       - source: theclick-meditation
         note: "Трофей её не требует"
+      - source: gamerant-ch1-missables
+        note: "Похоже, трофей дают и без неё"
     variants:
       - statement:
           ru: "Если пропустить медитацию главы 1, трофей Positive Mental Attitude в этом сохранении уже не получить."
@@ -1377,10 +1373,8 @@ claims:
         sources:
           - source: keengamer-ch1-guide
             note: "Без неё трофей в этом сохранении недоступен"
-          - source: gmtreks-meditation
-            note: "Пропускаемая точка, нужна для трофея"
-          - source: gtaboom-jason-house
-            note: "Первая из 18, а трофей требует все точки"
+          - source: howtovideogame-missable-trophies
+            note: "После неё счётчик показал 1 из 18, поэтому считает её обязательной"
 
   - id: ch1-ring-the-bell-text
     statement:

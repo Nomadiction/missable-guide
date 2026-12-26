@@ -4,6 +4,7 @@ import type { BundleManifest, Location, MainFile, Region } from '../../../libs/b
 import { readSchemeFile } from '../../../libs/bundle/readSchemeFile';
 import { readSchemeHeight } from '../../../libs/bundle/readSchemeHeight';
 import { useStrings } from '../../../libs/i18n/useStrings';
+import { HintText } from '../../../libs/kit/HintText';
 import { LiveRegion } from '../../../libs/kit/LiveRegion';
 import { Section } from '../../../libs/kit/Section';
 import { useFocusOnRemoval } from '../../../libs/kit/useFocusOnRemoval';
@@ -16,8 +17,9 @@ import { buildMapIndex, findOnMap } from '../helpers/findOnMap';
 import { findLocationPlace } from '../helpers/findLocationPlace';
 import { findNextStop } from '../helpers/findNextStop';
 import { isPointInPlace } from '../helpers/isPointInPlace';
-import type { DrawnLocation } from '../../../libs/spoilers/selectDrawnLocations';
+import { showMapLists } from '../helpers/showMapLists';
 import type { FoundPoints } from '../hooks/useFoundPoints';
+import type { MapRoute } from '../hooks/useMapRoute';
 import { usePickedPoints } from '../hooks/usePickedPoints';
 import { LocationList } from './LocationList';
 import { MapPicture } from './MapPicture';
@@ -37,7 +39,7 @@ export interface MapResultsProps {
   found: FoundPoints;
   isFiltered: boolean;
   // The points to lead the player through one after another. Empty without a route.
-  route: DrawnLocation[];
+  route: MapRoute;
   query: string;
   // The lists over the picture, for the screen to move focus to.
   listsRef: RefObject<HTMLDivElement | null>;
@@ -70,15 +72,15 @@ export const MapResults = memo(function MapResults({
   // With ticked points hidden, a stop leaves the map on its tick, and the route goes on by itself.
   const pickedPoints = usePickedPoints(drawn, (goneId) => {
     const drawnIds = new Set(drawn.map(({ id }) => id));
-    const hiddenIds = new Set(route.map(({ id }) => id).filter((id) => !drawnIds.has(id)));
-    return doneLocations.has(goneId) ? findNextStop(route, goneId, hiddenIds)?.next?.location.id : undefined;
+    const hiddenIds = new Set(route.stops.map(({ id }) => id).filter((id) => !drawnIds.has(id)));
+    return doneLocations.has(goneId) ? findNextStop(route.stops, goneId, hiddenIds)?.next?.location.id : undefined;
   });
-  const [ledRoute, setLedRoute] = useState<DrawnLocation[]>();
+  const [ledRoute, setLedRoute] = useState<MapRoute>();
   // Before the marks are read every point looks unticked, and the route would start from a ticked one.
   if (route !== ledRoute && statuses.locations !== 'loading') {
     setLedRoute(route);
     // The route starts by itself, unless the player has already picked a point to start from.
-    const first = route.find(({ id }) => !doneLocations.has(id));
+    const first = route.stops.find(({ id }) => !doneLocations.has(id));
     if (first && pickedPoints.pickedIds.length === 0) {
       pickedPoints.pick([first.id]);
     }
@@ -90,7 +92,11 @@ export const MapResults = memo(function MapResults({
   const schemeFile = readSchemeFile(manifest, settings.language, placeId);
   const parentId = placeId === STATE_PLACE ? undefined : placeId;
   const listedPlaces = matches?.results.places ?? data.regions.filter((region) => region.parent === parentId);
-  const listedPoints = matches?.results.points ?? points.filter((location) => findLocationPlace(location) === placeId);
+  // Those the route leaves out stand in a list of their own.
+  const listedPoints =
+    matches?.results.points ??
+    points.filter((location) => findLocationPlace(location) === placeId && !route.offMap.includes(location));
+  const listedOffMap = isSearching ? [] : points.filter((location) => route.offMap.includes(location));
   const pointsTitle = matches ? strings.searchPoints : strings.mapPointsTitle;
   const foundCount = listedPlaces.length + listedPoints.length;
   const isAnswered = foundCount > 0 && matches?.isExact === true;
@@ -128,6 +134,7 @@ export const MapResults = memo(function MapResults({
           guides={data.guides}
           settings={settings}
           onFail={() => setTilesFailed(true)}
+          onShowOffMap={isSearching ? undefined : () => showMapLists(listsRef.current)}
         />
       )}
       <MapSheet
@@ -135,6 +142,17 @@ export const MapResults = memo(function MapResults({
         summary={strings.pointCount(placePoints.length)}
         listsRef={listsRef}
       >
+        {listedOffMap.length > 0 && (
+          <Section title={strings.mapOffMapTitle}>
+            <HintText>{strings.mapOffMapHint}</HintText>
+            <LocationList
+              label={strings.mapOffMapTitle}
+              locations={listedOffMap}
+              guides={data.guides}
+              settings={settings}
+            />
+          </Section>
+        )}
         {PLACE_ART[placeId] && <img className="map-place-frame" src={PLACE_ART[placeId]} alt="" decoding="async" />}
         <LiveRegion>{matches && describeSearch()}</LiveRegion>
         {listedPlaces.length > 0 && (

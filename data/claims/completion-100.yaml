@@ -644,8 +644,8 @@ claims:
 
   - id: trophies-activities
     statement:
-      ru: "Трофеи за активности: Cunning Stunts за 250 трюков, The Shootist за все 42 золотые медали в тирах, Top Fun за гонку дронов во всех 14 точках, Whip It Good за 100 машин, Little Boxes за все 8 гаражей, On the Spot за 10 машин через Scooter Bros."
-      en: "Activity trophies: Cunning Stunts for 250 stunts, The Shootist for all 42 gold medals at the ranges, Top Fun for drone races at all 14 spots, Whip It Good for 100 vehicles, Little Boxes for all 8 garages, and On the Spot for 10 cars through Scooter Bros."
+      ru: "Трофеи за активности: Cunning Stunts за 250 трюков, The Shootist за все 42 золотые медали в тирах, Top Fun за гонку дронов во всех 14 точках, Whip It Good за 100 машин, Little Boxes за все 8 гаражей, On the Spot за 10 машин, зарегистрированных в Scooter Bros."
+      en: "Activity trophies: Cunning Stunts for 250 stunts, The Shootist for all 42 gold medals at the ranges, Top Fun for drone races at all 14 spots, Whip It Good for 100 vehicles, Little Boxes for all 8 garages, and On the Spot for 10 vehicles registered in Scooter Bros."
     status: verified
     confidence: medium
     spoiler: 1

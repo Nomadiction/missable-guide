@@ -12,9 +12,10 @@
   layer: collectible
   collectible: meditations
   region: leonida-keys
+  available_until: chapter-1
   landmark_hint:
-    ru: Дом Джейсона в Key Lento, только глава 1; причал или балкон, источники расходятся.
-    en: Jason's house in Key Lento, Chapter 1 only; dock or balcony, sources differ.
+    ru: Дом Джейсона в Key Lento, только глава 1; балкон, часть источников называет причал.
+    en: Jason's house in Key Lento, Chapter 1 only; the balcony, though some sources say the dock.
   coord_source: gtadb-anchor
   anchor: L266
   x: -2351.5

@@ -22,18 +22,21 @@ export function PlaceList({ label, places, points, regionsById, settings }: Plac
   const buildPlacePath = usePlacePath();
   return (
     <RowList label={label}>
-      {places.map((region) =>
-        classifyFactVisibility(region, settings) === 'shown' ? (
+      {places.map((region) => {
+        if (classifyFactVisibility(region, settings) !== 'shown') {
+          return <TextRow key={region.id}>{strings.lockedPlace(region.chapter_min)}</TextRow>;
+        }
+        const pointCount = countPointsIn(region.id, points, regionsById);
+        // A place without points still opens to its facts, and "0 points" would read as nothing to see there.
+        return (
           <LinkRow
             key={region.id}
             to={buildPlacePath(region.id)}
             title={region.title}
-            meta={strings.pointCount(countPointsIn(region.id, points, regionsById))}
+            {...(pointCount > 0 ? { meta: strings.pointCount(pointCount) } : {})}
           />
-        ) : (
-          <TextRow key={region.id}>{strings.lockedPlace(region.chapter_min)}</TextRow>
-        ),
-      )}
+        );
+      })}
     </RowList>
   );
 }

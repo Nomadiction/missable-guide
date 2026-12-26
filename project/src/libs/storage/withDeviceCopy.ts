@@ -1,25 +1,26 @@
-import { CLOUD_READ_TIMEOUT_MS, DEVICE_COPY_PREFIX } from './constants/deviceCopy';
+import { CLOUD_READ_TIMEOUT_MS, CLOUD_SILENCE_MS, DEVICE_COPY_PREFIX } from './constants/deviceCopy';
 import type { KeyValueStorage } from './keyValueStorage';
+import { NotSentError } from './NotSentError';
 import { StaleCopyError } from './StaleCopyError';
 
 // The copy of a value the cloud confirmed to be empty, so an empty record still opens offline.
 const EMPTY_COPY = '';
 const TIMED_OUT = Symbol('timed out');
 
-// Keeps on the device the last value CloudStorage confirmed, so the app opens inside Telegram without a network. A
-// value read from the copy may be older than the cloud's, so its next save first checks that the cloud still holds
-// it and otherwise throws StaleCopyError, which keeps marks made on another device from being overwritten.
-export function withDeviceCopy(cloud: KeyValueStorage, copy: Storage, ownerId: string): KeyValueStorage {
+// CloudStorage made safe to rely on. The last value it confirmed is kept on the device, so the app opens inside
+// Telegram without a network. A save first checks that the cloud still holds the value the app was given and otherwise
+// throws StaleCopyError, which keeps marks made on another device from being overwritten. Telegram may never answer
+// at all, so every request has a limit. Without a device to keep copies on, only the copies are missing.
+export function withDeviceCopy(cloud: KeyValueStorage, copy: Storage | null, ownerId: string): KeyValueStorage {
   const toCopyKey = (key: string) => `${DEVICE_COPY_PREFIX}${ownerId}:${key}`;
-  // Keys last answered from the copy, with the value the app was given. A key stays here until the cloud answers a
-  // read of it, so every save in between is checked, a queued one too.
-  const servedFromCopy = new Map<string, string | null>();
+  // The value of each key the app was last given or has saved.
+  const known = new Map<string, string | null>();
   const readCopy = (key: string): string | null | undefined => {
-    const saved = guardStorage(() => copy.getItem(toCopyKey(key)));
+    const saved = guardStorage(() => copy?.getItem(toCopyKey(key)));
     return saved === null || saved === undefined ? undefined : saved || null;
   };
   const keepCopy = (key: string, value: string | null) => {
-    guardStorage(() => copy.setItem(toCopyKey(key), value ?? EMPTY_COPY));
+    guardStorage(() => copy?.setItem(toCopyKey(key), value ?? EMPTY_COPY));
   };
   // Saves per key: a read that began before a save and ends after it carries the older value, so it leaves the copy.
   const saveCounts = new Map<string, number>();
@@ -31,19 +32,12 @@ export function withDeviceCopy(cloud: KeyValueStorage, copy: Storage, ownerId: s
     }
     return value;
   };
-  const answerFresh = (key: string, value: string | null) => {
-    servedFromCopy.delete(key);
+  const give = (key: string, value: string | null) => {
+    known.set(key, value);
     return value;
   };
-  const serveCopy = (key: string, value: string | null) => {
-    servedFromCopy.set(key, value);
-    return value;
-  };
-  const checkCopyStillHeld = async (key: string) => {
-    if (!servedFromCopy.has(key)) {
-      return;
-    }
-    if ((await readCloud(key)) !== servedFromCopy.get(key)) {
+  const checkCloudStillHolds = async (key: string) => {
+    if (known.has(key) && (await waitForAnswer(readCloud(key), key)) !== known.get(key)) {
       throw new StaleCopyError(key);
     }
   };
@@ -56,41 +50,48 @@ export function withDeviceCopy(cloud: KeyValueStorage, copy: Storage, ownerId: s
           throw new Error(`No network and no device copy of "${key}"`);
         }
         // With nothing to fall back to, a slow cloud is still the only answer.
-        return answerFresh(key, await readCloud(key));
+        return give(key, await waitForAnswer(readCloud(key), key));
       }
       if (!navigator.onLine) {
-        return serveCopy(key, saved);
+        return give(key, saved);
       }
-      const answer = await raceTimeout(readCloud(key)).catch((): typeof TIMED_OUT => TIMED_OUT);
-      if (answer === TIMED_OUT) {
-        return serveCopy(key, saved);
-      }
-      return answerFresh(key, answer);
+      const answer = await raceTimeout(readCloud(key), CLOUD_READ_TIMEOUT_MS).catch((): typeof TIMED_OUT => TIMED_OUT);
+      return give(key, answer === TIMED_OUT ? saved : answer);
     },
     setItem: async (key, value) => {
       if (!navigator.onLine) {
         // Telegram does not answer without a network, so the save fails at once and the player can retry later.
-        throw new Error(`No network to save "${key}"`);
+        throw new NotSentError(key);
       }
       // Clearing a record is the player's own request, so it goes through whatever the other device wrote.
       if (value !== EMPTY_COPY) {
-        await checkCopyStillHeld(key);
+        await checkCloudStillHolds(key);
       }
-      await cloud.setItem(key, value);
+      await waitForAnswer(cloud.setItem(key, value), key);
       saveCounts.set(key, (saveCounts.get(key) ?? 0) + 1);
-      answerFresh(key, value);
+      give(key, value);
       keepCopy(key, value);
     },
   };
 }
 
-async function raceTimeout<T>(reading: Promise<T>): Promise<T | typeof TIMED_OUT> {
+// A save that got no answer may still land later. The next check then finds a value the app does not know, and the
+// record is read again.
+async function waitForAnswer<T>(request: Promise<T>, key: string): Promise<T> {
+  const answer = await raceTimeout(request, CLOUD_SILENCE_MS);
+  if (answer === TIMED_OUT) {
+    throw new Error(`No answer from CloudStorage about "${key}"`);
+  }
+  return answer;
+}
+
+async function raceTimeout<T>(request: Promise<T>, limitMs: number): Promise<T | typeof TIMED_OUT> {
   let timer: ReturnType<typeof setTimeout> | undefined;
   const timeout = new Promise<typeof TIMED_OUT>((resolve) => {
-    timer = setTimeout(() => resolve(TIMED_OUT), CLOUD_READ_TIMEOUT_MS);
+    timer = setTimeout(() => resolve(TIMED_OUT), limitMs);
   });
   try {
-    return await Promise.race([reading, timeout]);
+    return await Promise.race([request, timeout]);
   } finally {
     clearTimeout(timer);
   }

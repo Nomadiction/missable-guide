@@ -253,60 +253,66 @@ test('the sheet of the lists goes up over the map and back, and the map stays wh
     await expect(page.getByRole('list', { name: 'Места' }).getByRole('link').first()).toBeInViewport({ ratio: 1 });
     // It ends right under Telegram's controls, with no stripe of the map left over it.
     await expect(page.locator('.map-sheet')).toHaveAttribute('data-place', 'full');
-    expect((await page.locator('.map-sheet').boundingBox())?.y).toBeCloseTo(TOP_INSET, 0);
+    await expect.poll(async () => (await page.locator('.map-sheet').boundingBox())?.y).toBeCloseTo(TOP_INSET, 0);
     // Down to the end of the page the map stays covered and still.
     await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
     await page.getByRole('button', { name: 'На карту' }).click();
     await expect(page.getByRole('button', { name: 'Списком' })).toBeVisible();
-    expect(await readView()).toEqual(view);
+    await expect.poll(readView).toEqual(view);
   }
 });
 
-test('no control over the map covers another, with a panel open as well', async ({ page }) => {
-  // The driver scrolls the page to reach a button of a screen that still slides in, and the sheet would come up with it.
-  await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
-    key: SETTINGS_KEY,
-    value: buildStoredSettings('ru', 'done', 'all', 'largest'),
-  });
-  for (const path of ['map', 'map?collection=meditations', 'map/leonida-keys']) {
-    await page.goto(`./#/${path}`);
-    await waitForStillMap(page);
-    for (const panel of [null, /^Фильтры карты/, 'Значки точек']) {
-      if (panel) await page.getByRole('button', { name: panel }).click();
-      const findCovered = () =>
-        page.evaluate(() => {
-          const parts = [
-            '.map-top .kit-field',
-            '.map-top .kit-fieldset',
-            '.map-collection-bar',
-            '.kit-popover:first-child > button',
-            '.kit-popover:last-child > button',
-            '.leaflet-control-zoom',
-            '.kit-popover-panel',
-            '.map-sheet',
-          ].flatMap((selector) => {
-            const element = document.querySelector(selector);
-            return element ? [{ selector, box: element.getBoundingClientRect() }] : [];
+// The usual phone of the project, the smallest one and a phone on its side.
+for (const viewport of [null, { width: 320, height: 568 }, { width: 740, height: 360 }]) {
+  const size = viewport ? `${viewport.width}x${viewport.height}` : 'usual';
+  test(`no control over the map covers another on a ${size} screen, with a panel open as well`, async ({ page }) => {
+    if (viewport) await page.setViewportSize(viewport);
+    // The driver scrolls the page to reach a button of a screen that still slides in, and the sheet would come up with
+    // it.
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+      key: SETTINGS_KEY,
+      value: buildStoredSettings('ru', 'done', 'all', 'largest'),
+    });
+    for (const path of ['map', 'map?collection=meditations', 'map/leonida-keys']) {
+      await page.goto(`./#/${path}`);
+      await waitForStillMap(page);
+      for (const panel of [null, /^Фильтры карты/, 'Значки точек']) {
+        if (panel) await page.getByRole('button', { name: panel }).click();
+        const findCovered = () =>
+          page.evaluate(() => {
+            const parts = [
+              '.map-top .kit-field',
+              '.map-top .kit-fieldset',
+              '.map-collection-bar',
+              '.kit-popover:first-child > button',
+              '.kit-popover:last-child > button',
+              '.leaflet-control-zoom',
+              '.kit-popover-panel',
+              '.map-sheet',
+            ].flatMap((selector) => {
+              const element = document.querySelector(selector);
+              return element ? [{ selector, box: element.getBoundingClientRect() }] : [];
+            });
+            return parts.flatMap((first, index) =>
+              parts
+                .slice(index + 1)
+                .filter(
+                  ({ box }) =>
+                    box.left < first.box.right - 1 &&
+                    box.right > first.box.left + 1 &&
+                    box.top < first.box.bottom - 1 &&
+                    box.bottom > first.box.top + 1,
+                )
+                .map(({ selector }) => `${first.selector} and ${selector}`),
+            );
           });
-          return parts.flatMap((first, index) =>
-            parts
-              .slice(index + 1)
-              .filter(
-                ({ box }) =>
-                  box.left < first.box.right - 1 &&
-                  box.right > first.box.left + 1 &&
-                  box.top < first.box.bottom - 1 &&
-                  box.bottom > first.box.top + 1,
-              )
-              .map(({ selector }) => `${first.selector} and ${selector}`),
-          );
-        });
-      // The controls of another map are measured before the browser paints them, which a check may come ahead of.
-      await expect.poll(findCovered, `${path}, panel ${String(panel)}`).toEqual([]);
+        // The controls of another map are measured before the browser paints them, which a check may come ahead of.
+        await expect.poll(findCovered, `${path}, panel ${String(panel)}`).toEqual([]);
+      }
     }
-  }
-});
+  });
+}
 
 for (const [width, height] of [
   [375, 667],
@@ -561,7 +567,7 @@ test.describe('the card of a point over the map', () => {
     await walkTwoStops(page);
     const card = findCard(page);
     const bar = page.locator('.map-route-bar');
-    const controls = await card.locator('.map-point-actions :is(a, button)').all();
+    const controls = await card.locator(':is(a, button):not(.map-route-bar *)').all();
     expect(controls.length).toBeGreaterThan(1);
     for (const control of controls) {
       await control.focus();

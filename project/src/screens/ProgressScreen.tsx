@@ -1,6 +1,5 @@
 import { selectBookmarkedRecords } from '../libs/bookmarks/selectBookmarkedRecords';
 import { useBookmarks } from '../libs/bookmarks/useBookmarks';
-import { useMovedBookmarks } from '../libs/bookmarks/useMovedBookmarks';
 import type { BundleManifest, MainFile } from '../libs/bundle/bundleTypes';
 import { BundleView } from '../libs/bundle/BundleView';
 import { useStrings } from '../libs/i18n/useStrings';
@@ -14,8 +13,8 @@ import { Section } from '../libs/kit/Section';
 import { ScreenSkeleton } from '../libs/kit/ScreenSkeleton';
 import { TextRow } from '../libs/kit/TextRow';
 import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
-import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
+import { useMovedIds } from '../libs/replacements/useMovedIds';
 import { buildPath } from '../libs/routing/buildPath';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { CollectionList } from '../modules/progress/components/CollectionList';
@@ -43,8 +42,7 @@ function ProgressContent({ data, manifest }: { data: MainFile; manifest: BundleM
   const strings = useStrings();
   const settings = useChosenSettings();
   const progress = useProgress();
-  useMovedMarks(manifest.replacements);
-  useMovedBookmarks(manifest.replacements);
+  useMovedIds(manifest.replacements);
   if (progress.statuses.counts === 'loading') {
     return <ScreenSkeleton label={strings.loadingProgress} />;
   }

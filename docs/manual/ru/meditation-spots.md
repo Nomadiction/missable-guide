@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-25.
 
 ## Советы
 
@@ -42,8 +42,8 @@
 
 Источники расходятся, поэтому показаны все варианты.
 
-- Вариант 1: Медитация главы 1 проходит на причале за домом Джейсона в Key Lento. Источники: [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [Vice, How to Increase Focus in GTA 6](https://www.vice.com/en/article/gta-6-how-to-increase-focus-meditation-locations/), [NiaDB, GTA 6 Meditation Spots](https://meowdb.com/gta6/collectibles/meditation).
-- Вариант 2: Медитация главы 1 проходит на балконе дома Джейсона: после разговора на кухне Люсия уходит на балкон. Источники: [Fextralife GTA 6 Wiki, All Meditation Spot Locations](https://gta6.wiki.fextralife.com/All_Meditation_Spot_Locations), [Dexerto GTA 6 Wiki, All Meditation Spot Locations](https://www.dexerto.com/wikis/gta-6/meditation-spot-locations/), [PowerPyx, GTA 6 All Meditation Spot Locations](https://www.powerpyx.com/gta-6-all-meditation-spot-locations/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/).
+- Вариант 1: Медитация главы 1 проходит на балконе дома Джейсона в Key Lento: после разговора на кухне Люсия уходит на балкон. Источники: [Fextralife GTA 6 Wiki, All Meditation Spot Locations](https://gta6.wiki.fextralife.com/All_Meditation_Spot_Locations), [Dexerto GTA 6 Wiki, All Meditation Spot Locations](https://www.dexerto.com/wikis/gta-6/meditation-spot-locations/), [PowerPyx, GTA 6 All Meditation Spot Locations](https://www.powerpyx.com/gta-6-all-meditation-spot-locations/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/).
+- Вариант 2: Медитация главы 1 проходит на причале за домом Джейсона. Источники: [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [Vice, How to Increase Focus in GTA 6](https://www.vice.com/en/article/gta-6-how-to-increase-focus-meditation-locations/), [NiaDB, GTA 6 Meditation Spots](https://meowdb.com/gta6/collectibles/meditation).
 
 - Вариант 1: Медитация Ascent проходит в каменном круге на вершине Mount Kalaga. Источники: [GTABase, How to Meditate in GTA 6: All Meditation Locations and Rewards](https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards), [Fextralife GTA 6 Wiki, All Meditation Spot Locations](https://gta6.wiki.fextralife.com/All_Meditation_Spot_Locations), [Beebom, All GTA 6 Meditation Spots Locations](https://beebom.com/gta-6-meditation-spots-locations/), [PowerPyx, GTA 6 All Meditation Spot Locations](https://www.powerpyx.com/gta-6-all-meditation-spot-locations/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/).
 - Вариант 2: Медитация Ascent проходит внутри петли тропы, у двух прудов, которые сверху похожи на Британию и Ирландию. Источники: [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [Vice, How to Increase Focus in GTA 6](https://www.vice.com/en/article/gta-6-how-to-increase-focus-meditation-locations/).

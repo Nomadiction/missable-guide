@@ -62,6 +62,7 @@ sections:
       - accessible-combat
       - accessible-combat-anytime
       - aim-assist-options
+      - partner-ai-profile
   - id: boosts
     title:
       ru: "Постоянные улучшения"
@@ -69,6 +70,7 @@ sections:
     claims:
       - boost-circles-of-hell
       - boost-circles-of-hell-hours
+      - boost-circles-of-hell-house
       - boost-goes-to-finisher
       - boost-alien-rescue
       - boost-mushroom-course
@@ -81,6 +83,7 @@ sections:
       - boost-hell-fire
       - boost-hell-satan
       - boost-hell-shotgun
+      - boost-hell-shotgun-given
       - boost-alien-dream
       - boost-alien-orb
       - boost-alien-code
@@ -624,17 +627,17 @@ claims:
     statement:
       ru: "Герой под управлением ИИ ведёт себя по своему Criminal Profile: Люсия с профилем Violent действует жёстче."
       en: "The AI-controlled character acts by their own Criminal Profile: a Violent Lucia behaves more violently."
-    status: unverified
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-25
     sources:
       - source: redbull-beginners
-        note: "Первый источник"
+        note: "Второй герой действует по своему профилю"
       - source: respec-criminal-profiles
-        note: "Партнёр следует своему профилю"
+        note: "Без управления игрока герой действует по профилю: мирный глушит, жестокий срывается"
 
   - id: boost-circles-of-hell
     statement:
@@ -678,21 +681,44 @@ claims:
       - source: pcgames-satan
         note: "С полуночи до 5, если прийти в одиночку"
 
-  - id: boost-goes-to-finisher
+  - id: boost-circles-of-hell-house
     statement:
-      ru: "Постоянное усиление достаётся тому герою, который закончил задание."
-      en: "A permanent boost goes to the character who finished the task."
+      ru: "Гараж Circles of Hell стоит при доме чуть севернее точки банды Kolt & Associates в Port Gellhorn. На стене дома написано Welcome to the Hellhole."
+      en: "The Circles of Hell garage belongs to a house just north of the Kolt & Associates stash house in Port Gellhorn. The house has Welcome to the Hellhole on the wall."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-25
+    sources:
+      - source: pcgames-satan
+        note: "Севернее дома банды Kolt, надпись на стене"
+      - source: gtaboss-circles-of-hell
+        note: "То же"
+
+  - id: boost-goes-to-finisher
+    statement:
+      ru: "Постоянное усиление достаётся тому герою, который закончил задание."
+      en: "A permanent boost goes to the character who finished the task."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
     sources:
       - source: vice-stat-boosts
         note: "По герою"
       - source: niadb-stat-boosts
         note: "То же"
+    variants:
+      - statement:
+          ru: "Постоянное усиление получают сразу оба героя."
+          en: "Both characters get a permanent boost at once."
+        sources:
+          - source: pushsquare-stat-boosts
+            note: "Усиление действует на обоих героев"
 
   - id: boost-alien-rescue
     statement:
@@ -907,6 +933,24 @@ claims:
       - source: beebom-circles-of-hell
         note: "То же место"
 
+  - id: boost-hell-shotgun-given
+    statement:
+      ru: "Дробовик для боя с Сатаной выдают в аду, патроны к нему бесконечные."
+      en: "You are given the shotgun for the fight with Satan in Hell, with unlimited ammo."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: vgc-hell-mission
+        note: "Герой приходит в себя с дробовиком"
+      - source: gtaboom-hellspawn
+        note: "Выдают при входе, патроны бесконечные"
+      - source: beebom-circles-of-hell
+        note: "Патроны бесконечные"
+
   - id: boost-alien-dream
     statement:
       ru: "После похищения у мотеля Starlet ложитесь спать за того же героя. Ему приснится корабль пришельцев: сон показывает, где лаборатория, и даёт код от её двери."
@@ -1057,17 +1101,21 @@ claims:
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-25
     sources:
       - source: vgc-alien-questline
         note: "Награда у обоих"
+      - source: pushsquare-stat-boosts
+        note: "Любое постоянное усиление получают оба героя"
+      - source: playday-alien-quest
+        note: "Прибавка и Джейсону, и Люсии"
     variants:
       - statement:
-          ru: "За спасение пришельца здоровье, выносливость и Focus растут только у того героя, которого похитили."
-          en: "Rescuing the alien raises health, stamina and Focus only for the character who was abducted."
+          ru: "За спасение пришельца здоровье, выносливость и Focus растут у того, кем вы закончили задание. Если к концу пришёл и второй герой, то у обоих."
+          en: "Rescuing the alien raises health, stamina and Focus for the character you finish with. If the partner is there at the end, both get it."
         sources:
           - source: keengamer-alien-dreams
-            note: "Только похищенный герой"
+            note: "Один или оба, смотря с кем закончить"
 
   - id: boost-mushroom-lever
     statement:

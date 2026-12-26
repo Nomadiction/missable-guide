@@ -76,17 +76,21 @@ claims:
 
   - id: money-hud-icons
     statement:
-      ru: "Баланс BuckMe помечен фиолетовой буквой b, наличные зелёным кошельком, а у тайника под полом появляется третья строка с его суммой."
-      en: "The BuckMe balance is marked with a purple b and pocket cash with a green wallet; at the floor stash a third line shows its amount."
-    status: unverified
+      ru: "На экране баланс BuckMe помечен фиолетовой буквой b, а наличные зелёным значком."
+      en: "On screen the BuckMe balance is marked with a purple b and pocket cash with a green icon."
+    status: verified
     confidence: low
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-24
     sources:
       - source: meowdb-buckme
-        note: "Значки и строка тайника"
+        note: "Фиолетовая b, зелёный кошелёк, третья строка для тайника"
+      - source: gtaboom-die
+        note: "Фиолетовая b, зелёный значок, дом для тайника"
+      - source: allthings-stash
+        note: "Те же три значка"
 
   - id: money-cash-only-atm
     statement:
@@ -213,15 +217,19 @@ claims:
     statement:
       ru: "Если наличных при себе $0, покупку оплачивает счёт BuckMe."
       en: "With $0 in your pocket, purchases are charged to BuckMe."
-    status: unverified
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-13
+    checked_at: 2026-12-24
     sources:
       - source: beebom-deposit-buckme
-        note: "При $0 платит BuckMe. Второй источник, PowerPyx, датирован днём до выхода игры; страницы после выхода говорят только о покупках дороже $1000"
+        note: "При $0 платит BuckMe"
+      - source: gamesgg-deposit-buckme
+        note: "То же"
+      - source: theclick-deposit-cash
+        note: "Без наличных мелкие покупки тоже идут со счёта"
 
   - id: money-welcome-100
     statement:
@@ -479,3 +487,19 @@ claims:
         note: "Account Limit на экране вклада"
       - source: meowdb-buckme
         note: "Подпись Account Limit $15,000"
+
+  - id: money-buck-yourself
+    statement:
+      ru: "Чтобы перевести деньги в Family Savings, откройте в приложении BuckMe текущий счёт (Checking), выберите Buck Yourself, сумму и подтвердите перевод."
+      en: "To move money into Family Savings, open your Checking account in the BuckMe app, choose Buck Yourself, set the amount and confirm the transfer."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-buckme-guide
+        note: "Текущий счёт, Buck Yourself, сумма, подтверждение"
+      - source: beebom-buck-me-mission
+        note: "Checking Account, потом Buck Yourself"

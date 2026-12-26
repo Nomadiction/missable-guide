@@ -12,9 +12,9 @@
     claims: [re-manhunt-reward]
   steps:
     - n: 1
-      ru: "Помогите женщине в Vice City погрузить диван в пикап: вас оглушат и увезут на Hyde Island. Можно приплыть и самим, на лодке."
-      en: "Help the woman in Vice City load a couch into a pickup: you get knocked out and taken to Hyde Island. You can also sail there yourself."
-      claims: [re-manhunt-couch]
+      ru: "Помогите женщине в Vice City погрузить диван в пикап: вас оглушат и увезут на Hyde Island. Можно приплыть и самим, на лодке. На острове вы будете без оружия."
+      en: "Help the woman in Vice City load a couch into a pickup: you get knocked out and taken to Hyde Island. You can also sail there yourself. On the island you're unarmed."
+      claims: [re-manhunt-couch, re-manhunt-weapons]
     - n: 2
       ru: "Если приплыли сами, ходите по острову, пока в вас не попадёт дротик."
       en: "If you sailed there, walk around the island until a dart hits you."
@@ -36,15 +36,15 @@
       en: "Search the body and take the Island Poacher FF-50 rifle and the Hunter's Knife."
       claims: [re-manhunt-reward, re-manhunt-hunter-knife]
     - n: 7
-      ru: "Возьмите сумку в лодке у сарая на западе острова: в ней ваши вещи и деньги, и она снимет ошейник. Теперь можно уплывать."
-      en: "Take the bag in the boat at the boathouse in the west: it has your gear and the money, and it takes the collar off. Now you can leave."
+      ru: "Возьмите сумку в лодке у сарая на западе острова: в ней ваши вещи и деньги, и она снимет с вас взрывной ошейник. Только после этого можно уплывать."
+      en: "Take the bag in the boat at the boathouse in the west: it has your gear and the money, and it takes the explosive collar off you. Only then can you leave."
       claims: [re-manhunt-boathouse]
   where:
     ru: "Hyde Island на севере округа Lummox, у устья реки Moreau."
     en: "Hyde Island in northern Lummox County, near the mouth of the Moreau River."
     claims: [re-manhunt-island]
   if_missed:
-    ru: "Погибнете на острове, и очнётесь на материке: придётся плыть обратно."
+    ru: "Если погибнете на острове, очнётесь на материке: придётся плыть обратно."
     en: "Die on the island and you wake up on the mainland: you have to sail back."
     claims: [re-manhunt-death]
   mark:
@@ -68,8 +68,12 @@
     ru: "Найдите бункеры президента Руссо"
     en: "Find President Russo's bunkers"
   reward:
-    ru: "Пистолет Russo's 1922, винтовка Cold War 556 и танк"
-    en: "The Russo's 1922 pistol, the Cold War 556 rifle and a tank"
+    ru: "Пистолет, винтовка и танк"
+    en: "A pistol, a rifle and a tank"
+    claims: [re-russo-codes, re-russo-tank]
+  why:
+    ru: "В бункерах лежат пистолет Russo's 1922 и винтовка Cold War 556, там же стоит танк."
+    en: "The bunkers hold the Russo's 1922 pistol, the Cold War 556 rifle and a tank."
     claims: [re-russo-codes, re-russo-tank]
   steps:
     - n: 1
@@ -81,9 +85,9 @@
       en: "Search his apartment on NW 4th Avenue in Little Cuba."
       claims: [re-russo-start]
     - n: 3
-      ru: "Приплывите на Sharktooth Island и откройте дверь бункера кодом 010317."
-      en: "Go to Sharktooth Island and open the bunker door with 010317."
-      claims: [re-russo-codes]
+      ru: "Приплывите на Sharktooth Island, песчаный остров к северу от Waning Sands. Дверь бункера на северном берегу, код 010317."
+      en: "Sail to Sharktooth Island, a sandy island north of Waning Sands. The bunker door is on the north shore, the code is 010317."
+      claims: [re-russo-codes, re-russo-island-place]
     - n: 4
       ru: "Включите электричество рубильником и откройте сейф кодом 2975: внутри пистолет Russo's 1922."
       en: "Turn the power on at the switch and open the safe with 2975: the Russo's 1922 pistol is inside."
@@ -106,8 +110,8 @@
     claims: [re-russo-start]
     location: landmark-russo-memorial
   tip:
-    ru: "Появится ли танк в ангаре ещё раз, источники спорят. Не бросайте его зря."
-    en: "Sources disagree on whether the tank comes back to the hangar. Don't waste it."
+    ru: "Потеряете танк, возвращайтесь: в ангаре появится такой же."
+    en: "If you lose the tank, go back: another one appears in the hangar."
     claims: [re-russo-tank-respawn]
   mark:
     fact: re-russo-start
@@ -137,8 +141,8 @@
       en: "First find the second President Russo bunker near Big Pine and turn its power on."
       claims: [boost-brainwashing, re-russo-hatch-place, re-russo-power]
     - n: 2
-      ru: "Нажмите в комнате управления обе красные кнопки и сядьте в кресло перед телевизором."
-      en: "Press both red buttons in the control room and sit in the chair in front of the TV."
+      ru: "Нажмите в комнате управления обе красные кнопки: вторая откроет комнату с телевизором. Сядьте там в кресло перед экраном."
+      en: "Press both red buttons in the control room: the second one opens the room with the TV. Sit in the chair in front of the screen there."
       claims: [boost-brainwash-chair]
     - n: 3
       ru: "Дойдите до стойки и посмотрите на часы за ней, зажав L2: вы попадёте в разрушенную версию здания."
@@ -197,8 +201,12 @@
     ru: "Победите Сатану в Circles of Hell"
     en: "Beat Satan in Circles of Hell"
   reward:
-    ru: "Максимум здоровья навсегда, дробовик Hellspawn Comshot 12, кофта и тату"
-    en: "Permanently higher max health, the Hellspawn Comshot 12 shotgun, a top and tattoos"
+    ru: "Больше здоровья навсегда"
+    en: "More health for good"
+    claims: [boost-circles-of-hell]
+  why:
+    ru: "Максимум здоровья вырастет навсегда. Ещё вы получите дробовик Hellspawn Comshot 12, кофту и тату."
+    en: "Your max health goes up for good. You also get the Hellspawn Comshot 12 shotgun, a top and tattoos."
     claims: [boost-circles-of-hell]
   steps:
     - n: 1
@@ -222,17 +230,17 @@
       en: "While Satan's health bar is black, kill whatever he summons."
       claims: [boost-hell-satan]
     - n: 6
-      ru: "Когда полоса станет красной, стреляйте в него из дробовика. Повторяйте, пока он не падёт."
-      en: "When the bar turns red, hit him with the shotgun. Repeat until he falls."
-      claims: [boost-hell-satan]
+      ru: "Когда полоса станет красной, стреляйте в него из дробовика: его выдают прямо в аду, патроны бесконечные. Повторяйте, пока он не падёт."
+      en: "When the bar turns red, hit him with the shotgun you're given in Hell. Its ammo is unlimited. Repeat until he falls."
+      claims: [boost-hell-satan, boost-hell-shotgun-given]
     - n: 7
       ru: "Заберите Hellspawn Comshot 12 у деревянного трона до того, как уйдёте из лагеря."
       en: "Take the Hellspawn Comshot 12 by the wooden throne before you leave the campsite."
       claims: [boost-hell-shotgun]
   where:
-    ru: "Гараж с красным светом на севере Port Gellhorn."
-    en: "The red-lit garage in north Port Gellhorn."
-    claims: [boost-circles-of-hell]
+    ru: "Гараж с красным светом на севере Port Gellhorn, при доме чуть севернее точки банды Kolt & Associates. На стене дома написано Welcome to the Hellhole."
+    en: "The red-lit garage in north Port Gellhorn, at a house just north of the Kolt & Associates stash house. The house has Welcome to the Hellhole on the wall."
+    claims: [boost-circles-of-hell, boost-circles-of-hell-house]
     location: activity-circles-of-hell
   when:
     ru: "С главы 2, с полуночи до 04:00."
@@ -247,6 +255,7 @@
   covers:
     facts:
       - boost-circles-of-hell-hours
+      - boost-circles-of-hell-house
       - boost-hell-invite
       - boost-hell-fire
       - boost-hell-satan
@@ -265,9 +274,9 @@
     claims: [boost-alien-rescue]
   steps:
     - n: 1
-      ru: "Дождитесь похищения: с главы 2 около 02:00 приезжайте в одиночку на дорогу у мотеля Starlet. Найдите машину с мигающими фарами, помогите женщине, которую высадит НЛО, и вернитесь к её машине. Бывает не каждую ночь."
-      en: "Get abducted first: from Chapter 2, drive alone to the road near the Starlet Motel at about 2 AM. Find the car with flashing lights, help the woman the UFO drops and return to her car. It doesn't happen every night."
-      claims: [boost-alien-rescue, trophy-truth-is-out-there, trophy-ufo-alone]
+      ru: "Дождитесь похищения: с главы 2 около 02:00 приезжайте в одиночку на дорогу у мотеля Starlet. От машины с мигающими фарами идите в лес по разбросанной одежде, она выведет к НЛО. Помогите женщине, которую он высадит, и вернитесь к её машине. Бывает не каждую ночь."
+      en: "Get abducted first: from Chapter 2, drive alone to the road near the Starlet Motel at about 2 AM. From the car with flashing lights, follow the scattered clothes into the woods to the UFO. Help the woman it drops and return to her car. It doesn't happen every night."
+      claims: [boost-alien-rescue, trophy-truth-is-out-there, trophy-ufo-alone, trophy-ufo-trail]
     - n: 2
       ru: "Потом ложитесь спать за того же героя, пока ему не приснится корабль."
       en: "Then sleep as the same character until they dream of the ship."
@@ -277,8 +286,8 @@
       en: "In the dream, turn the model of the solar system to Earth: you see the building you'll have to find."
       claims: [boost-alien-orb]
     - n: 4
-      ru: "Сосчитайте горизонтальные полоски над клавишами: каждая группа это цифра. Запишите код."
-      en: "Count the horizontal bars above the keypad: each group is one digit. Write the code down."
+      ru: "Сосчитайте горизонтальные полоски над клавишами у двери: сколько полосок в группе, такая и цифра. Запишите код: он откроет настоящую лабораторию, а у других игроков может быть другим."
+      en: "Count the horizontal bars above the door keypad: the number of bars in a group is the digit. Write the code down: it opens the real lab, and other players may have a different one."
       claims: [boost-alien-code]
     - n: 5
       ru: "Нажимайте кнопки на пульте, пока все четыре лампы не станут синими."
@@ -310,8 +319,8 @@
     en: "From Chapter 2, late at night."
     claims: [boost-alien-rescue]
   tip:
-    ru: "Кому достанется прибавка, источники спорят: одни пишут про обоих героев, другие только про похищенного."
-    en: "Sources disagree on who gets the boost: some say both characters, others only the one who was abducted."
+    ru: "Приведите к концу задания и второго героя. Одни источники пишут, что прибавку всегда получают оба, другие, что второй получает её, только если пришёл."
+    en: "Bring your partner to the end of the job too. Some sources say both characters always get the boost, others say the partner only gets it if they're there."
     claims: [boost-alien-who]
   mark:
     fact: boost-alien-rescue
@@ -335,8 +344,12 @@
     ru: "Пройдите грибную полосу препятствий"
     en: "Run the mushroom obstacle course"
   reward:
-    ru: "Выносливость навсегда и тату"
-    en: "Permanent stamina and a tattoo"
+    ru: "Выносливость навсегда"
+    en: "Permanent stamina"
+    claims: [boost-mushroom-course, re-mushroom-one-hero]
+  why:
+    ru: "Кроме выносливости откроется новая тату: её набивают в тату-салоне."
+    en: "Besides the stamina you unlock a new tattoo, which you get at a tattoo parlor."
     claims: [boost-mushroom-course, re-mushroom-one-hero]
   steps:
     - n: 1
@@ -430,9 +443,9 @@
     claims: [re-ghost-ship-cursed-knife]
   steps:
     - n: 1
-      ru: "Возьмите металлоискатель и лодку со снаряжением для дайвинга, оно уже есть на лодке Кентона. Плывите ночью к Little Hardin Island."
-      en: "Take the metal detector and a boat with scuba gear: Kenton's boat already has it. Sail to Little Hardin Island at night."
-      claims: [re-ghost-ship-gear, kenton-gear]
+      ru: "Возьмите металлоискатель и лодку со снаряжением для дайвинга. Такая лодка стоит у магазина Кентона Island Dreams в Key Lento после одноимённой миссии. Плывите ночью к Little Hardin Island."
+      en: "Take the metal detector and a boat with scuba gear. Kenton's boat has it: after the mission Island Dreams it's moored at his shop of the same name in Key Lento. Sail to Little Hardin Island at night."
+      claims: [re-ghost-ship-gear, kenton-gear, kenton-scuba-at-shop]
     - n: 2
       ru: "Прочитайте журнал у камина в разрушенном доме на островке к северо-западу от маяка."
       en: "Read the journal by the fireplace in the ruined house on the islet northwest of the lighthouse."
@@ -442,9 +455,9 @@
       en: "Sail east of the lighthouse until fog rolls in and the engine dies."
       claims: [re-ghost-ship-wreck]
     - n: 4
-      ru: "Нырните, найдите по металлоискателю затонувшую лодку и заберите нож со дна."
-      en: "Dive, find the sunken boat with the metal detector and take the knife from the seabed."
-      claims: [re-ghost-ship-wreck, re-ghost-ship-cursed-knife]
+      ru: "Нырните, возьмите в колесе снаряжения (L1) металлоискатель, найдите по нему затонувшую лодку и заберите нож со дна."
+      en: "Dive, pick the metal detector from the equipment wheel (L1), follow it to the sunken boat and take the knife from the seabed."
+      claims: [re-ghost-ship-wreck, re-ghost-ship-cursed-knife, kenton-detector-wheel]
     - n: 5
       ru: "Поднимитесь до рассвета на маяк и посмотрите в бинокль на северо-восток: увидите корабль-призрак."
       en: "Climb the lighthouse before dawn and look northeast through binoculars: you see the ghost ship."
@@ -565,6 +578,10 @@
   title:
     ru: "Найдите убийцу у озера Lake Bonner"
     en: "Find the killer at Lake Bonner"
+  reward:
+    ru: "Мотоцикл убийцы"
+    en: "The killer's motorcycle"
+    claims: [re-karen-bike]
   steps:
     - n: 1
       ru: "Получите Cut-off Tool в миссии Meet the Heders: без него не открыть контейнер."
@@ -786,5 +803,76 @@
     claims: [re-vr-gamer-house-safe]
   mark:
     fact: re-vr-gamer-house-safe
+  spoiler: 2
+  chapter_min: 2
+
+- id: open-2002-portal
+  topic: random-events
+  title:
+    ru: "Откройте портал в Vice City 2002 года"
+    en: "Open the portal to the Vice City of 2002"
+  reward:
+    ru: "Гавайская рубашка Томми Версетти и его мотоцикл"
+    en: "Tommy Vercetti's Hawaiian shirt and his motorcycle"
+    claims: [re-portal-reward]
+  steps:
+    - n: 1
+      ru: "Играйте за Джейсона и до конца не переключайтесь на Люсию. В Key Lento поднимитесь на радиобашню Badger R&D, в комнату с телевизором. Включите рубильник и нажмите кнопку: на экране появится логотип Malibu Club."
+      en: "Play as Jason and don't switch to Lucia until the end. In Key Lento, climb the Badger R&D radio tower to the room with a TV. Flip the power switch and press the button: the Malibu Club logo appears on the screen."
+      claims: [re-portal-as-jason, re-portal-start]
+    - n: 2
+      ru: "Дальше обойдите 12 подстанций LPL строго по порядку. Не пользуйтесь быстрым перемещением, RydeMe и автопилотом: прогресс сбросится. Быстрее всего на вертолёте. Берегитесь смерти и ареста: по двум гайдам они тоже сбросят прогресс, ещё два пишут, что смерть не страшна."
+      en: "Now visit 12 LPL substations in this exact order. Don't use fast travel, RydeMe or auto-drive: they reset your progress. A helicopter is a quick way around. Avoid dying or getting arrested: two guides say that resets it too, while two others say dying doesn't."
+      claims: [re-portal-stations-first, re-portal-reset, re-portal-death-arrest]
+    - n: 3
+      ru: "Подстанции 1-3, буквы на стене и что нажать: Downtown (L), кнопка D. Balsero (iF), кнопка D. Key Lento (Ei), кнопка с точкой. D, A, W и точка написаны на самих кнопках и рычагах, это не кнопки геймпада."
+      en: "Substations 1 to 3, the letters on the wall and what to press: Downtown (L), button D. Balsero (iF), button D. Key Lento (Ei), the dot button. D, A, W and the dot are written on the buttons and levers themselves, they aren't controller buttons."
+      claims: [re-portal-stations-first, re-portal-wall-letters, re-portal-labels]
+    - n: 4
+      ru: "Подстанции 4-6: Penmarch Isle на севере Washington Beach (S), кнопка A. Crosstown (P), рычаг с точкой снаружи. Port Gellhorn (A), рычаг A снаружи."
+      en: "Substations 4 to 6: Penmarch Isle in northern Washington Beach (S), button A. Crosstown (P), the dot lever outside. Port Gellhorn (A), lever A outside."
+      claims: [re-portal-stations-first, re-portal-wall-letters, re-portal-levers]
+    - n: 5
+      ru: "Подстанции 7-9: восток Hamlet (Ss), кнопка A. Gloriana Key (iN), кнопка A. Запад Hamlet (G), рычаг с точкой снаружи."
+      en: "Substations 7 to 9: eastern Hamlet (Ss), button A. Gloriana Key (iN), button A. Western Hamlet (G), the dot lever outside."
+      claims: [re-portal-stations-last, re-portal-wall-letters, re-portal-levers]
+    - n: 6
+      ru: "Подстанции 10-12, везде рычаг снаружи: юг Port Gellhorn (Me), рычаг W. Юг Hamlet (B), рычаг D. Breakwater Quarry в North Mariana County (Y), рычаг W."
+      en: "Substations 10 to 12, all with a lever outside: southern Port Gellhorn (Me), lever W. Southern Hamlet (B), lever D. Breakwater Quarry in North Mariana County (Y), lever W."
+      claims: [re-portal-stations-last, re-portal-wall-letters, re-portal-levers]
+    - n: 7
+      ru: "После двенадцатой подстанции дождитесь сообщения U-235 REACTOR2 19-06."
+      en: "After the twelfth substation, wait for the text U-235 REACTOR2 19-06."
+      claims: [re-portal-reactor]
+    - n: 8
+      ru: "С 19:00 до 6:00 проберитесь на Turtle Head Power Station к востоку от Hamlet и потяните рычаг у портала возле Reactor 2."
+      en: "Between 7 PM and 6 AM, get into the Turtle Head Power Station east of Hamlet and pull the lever by the portal at Reactor 2."
+      claims: [re-portal-reactor]
+    - n: 9
+      ru: "Отвезите мотоцикл Томми в Pay 'n' Spray и зарегистрируйте, чтобы не потерять."
+      en: "Take Tommy's motorcycle to a Pay 'n' Spray and register it so you don't lose it."
+      claims: [re-portal-reward]
+  where:
+    ru: "Начало на радиобашне Badger R&D в Key Lento, портал на Turtle Head Power Station к востоку от Hamlet."
+    en: "It starts at the Badger R&D radio tower in Key Lento, and the portal is at the Turtle Head Power Station east of Hamlet."
+    claims: [re-portal-start, re-portal-reactor]
+  when:
+    ru: "Лучше с главы 3: с неё Pay 'n' Spray регистрирует машины, и мотоцикл Томми не пропадёт."
+    en: "Best from Chapter 3: that is when Pay 'n' Spray starts registering vehicles, so you won't lose Tommy's motorcycle."
+    claims: [standard-tracker-pay-n-spray, re-portal-reward]
+  mark:
+    fact: re-portal-reward
+  covers:
+    facts:
+      - re-portal-start
+      - re-portal-stations-first
+      - re-portal-stations-last
+      - re-portal-reset
+      - re-portal-reactor
+      - re-portal-wall-letters
+      - re-portal-levers
+      - re-portal-as-jason
+      - re-portal-labels
+      - re-portal-death-arrest
   spoiler: 2
   chapter_min: 2

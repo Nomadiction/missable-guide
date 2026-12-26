@@ -3,7 +3,7 @@ import type { Guide } from '../../../libs/bundle/bundleTypes';
 import { useStrings } from '../../../libs/i18n/useStrings';
 import { Section } from '../../../libs/kit/Section';
 import { ProgressReadNotice } from '../../../libs/progress/ProgressReadNotice';
-import { useMovedMarks } from '../../../libs/progress/useMovedMarks';
+import { useMovedIds } from '../../../libs/replacements/useMovedIds';
 import { useChosenSettings } from '../../../libs/settings/useChosenSettings';
 import { keepShown } from '../../../libs/spoilers/keepShown';
 import { GuideList } from './GuideList';
@@ -18,7 +18,7 @@ export interface GuideSectionProps {
 export function GuideSection({ bundle, guides }: GuideSectionProps) {
   const strings = useStrings();
   const settings = useChosenSettings();
-  useMovedMarks(bundle.manifest.replacements);
+  useMovedIds(bundle.manifest.replacements);
   const shown = keepShown(guides, settings);
   if (shown.length === 0) {
     return null;

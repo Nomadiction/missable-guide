@@ -2,10 +2,13 @@ import { screen, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 
 import { installFakeBundleServer } from '../test/fakeBundleServer';
+import { buildGuide, MAIN_FILE } from '../test/fixtures/bundleFixture';
 import { renderAppAt } from '../test/renderAppAt';
 
 const CHAPTER_ONE = { language: 'ru', chapter: 1, spoilerMode: 'my-chapter' } as const;
 const ALL_SPOILERS = { language: 'ru', chapter: 'done', spoilerMode: 'all' } as const;
+
+const readFactText = (id: string) => MAIN_FILE.facts.find((fact) => fact.id === id)?.text ?? '';
 
 describe('trophies', () => {
   beforeEach(() => {
@@ -48,6 +51,28 @@ describe('trophies', () => {
       '/mission/late-job',
       '/topic/money-ch2',
     ]);
+  });
+
+  it('says how to earn a trophy that has a fact of its own and links its steps', async () => {
+    const server = installFakeBundleServer();
+    server.guides = [buildGuide({ covers: { facts: ['ch2-fact'], missions: [] } })];
+    renderAppAt('/trophies', ALL_SPOILERS);
+    const platinum = within(await screen.findByRole('list', { name: 'Платина' }));
+    expect(platinum.getByText(readFactText('ch2-fact'))).toBeInTheDocument();
+    const steps = platinum.getByRole('link', { name: /^Как это сделать 3 шага/ });
+    expect(steps).toHaveAttribute('href', '/guide/grab-shotgun');
+    // Two trophies share this fact, so in either card it would also tell about the other one.
+    expect(screen.getByText('Первая работа')).toBeInTheDocument();
+    expect(screen.queryByText(readFactText('lost-car'))).not.toBeInTheDocument();
+  });
+
+  it('keeps how to earn a trophy closed while its fact and its steps belong to a later chapter', async () => {
+    const server = installFakeBundleServer();
+    server.guides = [buildGuide({ covers: { facts: ['ch2-fact'], missions: [] } })];
+    renderAppAt('/trophies', CHAPTER_ONE);
+    expect(await screen.findByText('Все трофеи')).toBeInTheDocument();
+    expect(screen.queryByText(readFactText('ch2-fact'))).not.toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: /^Как это сделать/ })).not.toBeInTheDocument();
   });
 
   it('keeps the place of a later chapter trophy without its name', async () => {

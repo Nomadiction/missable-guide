@@ -10,34 +10,34 @@ order: 60
 claims:
   - id: meditation-jasons-house-spot
     statement:
-      ru: "Медитация главы 1 проходит на причале за домом Джейсона в Key Lento."
-      en: "The Chapter 1 meditation takes place on the dock behind Jason's house in Key Lento."
+      ru: "Медитация главы 1 проходит на балконе дома Джейсона в Key Lento: после разговора на кухне Люсия уходит на балкон."
+      en: "The Chapter 1 meditation takes place on the balcony of Jason's house in Key Lento: after the kitchen talk Lucia moves to the balcony."
     status: disputed
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-25
     sources:
-      - source: vgc-meditation
-        note: "Причал у дома"
-      - source: vice-focus-meditation
-        note: "Причал за домом"
-      - source: meowdb-meditation
-        note: "Счётчик 1/18 на причале"
+      - source: fextralife-meditation
+        note: "Кухня, потом балкон"
+      - source: dexerto-meditation-map
+        note: "Балкон"
+      - source: powerpyx-meditation
+        note: "Балкон, только глава 1"
+      - source: keengamer-meditation
+        note: "Балкон дома Джейсона"
     variants:
       - statement:
-          ru: "Медитация главы 1 проходит на балконе дома Джейсона: после разговора на кухне Люсия уходит на балкон."
-          en: "The Chapter 1 meditation takes place on the balcony of Jason's house: after the kitchen talk Lucia moves to the balcony."
+          ru: "Медитация главы 1 проходит на причале за домом Джейсона."
+          en: "The Chapter 1 meditation takes place on the dock behind Jason's house."
         sources:
-          - source: fextralife-meditation
-            note: "Кухня, потом балкон"
-          - source: dexerto-meditation-map
-            note: "Балкон"
-          - source: powerpyx-meditation
-            note: "Балкон, только глава 1"
-          - source: keengamer-meditation
-            note: "Балкон дома Джейсона"
+          - source: vgc-meditation
+            note: "Причал у дома"
+          - source: vice-focus-meditation
+            note: "Причал за домом"
+          - source: meowdb-meditation
+            note: "Счётчик 1/18 на причале"
 
   - id: meditation-tutorial-ch2
     statement:

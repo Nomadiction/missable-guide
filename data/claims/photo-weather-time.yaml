@@ -49,6 +49,7 @@ sections:
       - photo-studio-from-prologue
       - photo-studio-lights
       - photo-studio-filters
+      - photo-studio-fov
       - photo-studio-hide
       - photo-studio-no-weather-time
       - photo-studio-cutscenes
@@ -466,8 +467,8 @@ claims:
 
   - id: photo-studio-fov-ratios
     statement:
-      ru: "Угол обзора в Photo Studio до 48,5 градуса, соотношений сторон восемь."
-      en: "Photo Studio field of view goes up to 48.5 degrees, with eight aspect ratios."
+      ru: "Соотношений сторон в Photo Studio восемь."
+      en: "Photo Studio has eight aspect ratios."
     status: unverified
     confidence: low
     spoiler: 1
@@ -477,6 +478,22 @@ claims:
     sources:
       - source: sportskeeda-photo-mode
         note: "Первый источник"
+
+  - id: photo-studio-fov
+    statement:
+      ru: "Угол обзора в Photo Studio доходит до 48,5 градуса."
+      en: "Photo Studio field of view goes up to 48.5 degrees."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: keengamer-first-person
+        note: "До 48,5 градуса"
+      - source: sportskeeda-photo-mode
+        note: "То же"
 
   - id: photo-studio-hide
     statement:

@@ -183,6 +183,7 @@
   chapter_min: 4
   claims:
   - sc4-mission-list
+  - ch4-fresh-evidence-mural
   chapter: chapter-4
   type: main
   missable: false

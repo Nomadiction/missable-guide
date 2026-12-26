@@ -1,41 +1,28 @@
-import type { FormEvent } from 'react';
-
-import { useStrings } from '../../../libs/i18n/useStrings';
 import type { AppSettings } from '../../../libs/settings/settingsTypes';
-import { useSettingsAnswers } from '../hooks/useSettingsAnswers';
 import { LanguageQuestion } from './LanguageQuestion';
-import { SaveAnswersButton } from './SaveAnswersButton';
-import { SaveAnswersStatus } from './SaveAnswersStatus';
 import { SpoilerQuestion } from './SpoilerQuestion';
 import { StoryQuestion } from './StoryQuestion';
 import { TextSizeQuestion } from './TextSizeQuestion';
 
 export interface OnboardingSettingsFormProps {
-  initial: AppSettings;
+  settings: AppSettings;
   chapterNumbers: number[];
-  onSubmit: (settings: AppSettings) => Promise<void>;
+  onChange: (picked: Partial<AppSettings>) => void;
 }
 
-// The first-launch questions on one screen, for a player who changes an answer later, and the size of the text.
-export function OnboardingSettingsForm({ initial, chapterNumbers, onSubmit }: OnboardingSettingsFormProps) {
-  const strings = useStrings();
-  const { answers, saveState, updateAnswers, saveAnswers } = useSettingsAnswers({ initial, onSubmit });
-  const submitAnswers = (event: FormEvent) => {
-    event.preventDefault();
-    void saveAnswers();
-  };
+// The first-launch questions on one screen, for a player who changes an answer later, and the size of the text. A pick
+// counts at once, as in the settings of Telegram: with a save button, leaving the screen would lose it.
+export function OnboardingSettingsForm({ settings, chapterNumbers, onChange }: OnboardingSettingsFormProps) {
   return (
-    <form onSubmit={submitAnswers}>
-      <LanguageQuestion value={answers.language} onChange={(language) => updateAnswers({ language })} />
+    <>
+      <LanguageQuestion value={settings.language} onChange={(language) => onChange({ language })} />
       <StoryQuestion
         chapterNumbers={chapterNumbers}
-        value={answers.chapter}
-        onChange={(chapter) => updateAnswers({ chapter })}
+        value={settings.chapter}
+        onChange={(chapter) => onChange({ chapter })}
       />
-      <SpoilerQuestion value={answers.spoilerMode} onChange={(spoilerMode) => updateAnswers({ spoilerMode })} />
-      <TextSizeQuestion value={answers.textSize ?? 'normal'} onChange={(textSize) => updateAnswers({ textSize })} />
-      <SaveAnswersStatus saveState={saveState} />
-      <SaveAnswersButton label={strings.save} saveState={saveState} />
-    </form>
+      <SpoilerQuestion value={settings.spoilerMode} onChange={(spoilerMode) => onChange({ spoilerMode })} />
+      <TextSizeQuestion value={settings.textSize ?? 'normal'} onChange={(textSize) => onChange({ textSize })} />
+    </>
   );
 }

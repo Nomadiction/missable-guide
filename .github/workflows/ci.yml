@@ -27,7 +27,7 @@ jobs:
       # memory and review logs carry local paths. .gitignore keeps them out; this catches a forced add.
       - name: No private working folders
         run: |
-          tracked="$(git ls-files -- prompts memory docs/review_logs .claude)"
+          tracked="$(git ls-files -- prompts memory docs/review_logs .claude evidence)"
           if [ -n "$tracked" ]; then echo "::error::Private folders are tracked, see .gitignore"; echo "$tracked"; exit 1; fi
       - uses: actions/setup-python@v6
         with:

@@ -4,9 +4,9 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { PROGRESS_KEY } from '../libs/progress/constants/progressKey';
 import { SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
-import { StaleCopyError } from '../libs/storage/StaleCopyError';
+import { makeOtherDeviceWriteFirst } from '../test/makeOtherDeviceWriteFirst';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
-import { MAIN_FILE } from '../test/fixtures/bundleFixture';
+import { buildGuide, MAIN_FILE } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { pickById } from '../test/pickById';
 import { createMemoryStorage } from '../test/memoryStorage';
@@ -105,6 +105,16 @@ describe('progress', () => {
     await user.click(screen.getByRole('link', { name: 'Точки на карте 1 точка' }));
     expect(router.state.location.pathname).toBe('/map');
     expect(router.state.location.search).toBe('?collection=cards');
+  });
+
+  it('leads from a collection to the guide on how to collect it', async () => {
+    server.guides = [
+      buildGuide({ id: 'break-birds', title: 'Разбейте фламинго', covers: { facts: ['safe-buy'], missions: [] } }),
+    ];
+    const { router, user } = renderAppAt(openAt('flamingos'), CHAPTER_TWO);
+    const help = await screen.findByRole('list', { name: 'Фламинго: как собрать' });
+    await user.click(within(help).getByRole('link', { name: 'Разбейте фламинго 3 шага' }));
+    expect(router.state.location.pathname).toBe('/guide/break-birds');
   });
 
   it('leads through the points of a collection the map draws several of', async () => {
@@ -223,69 +233,52 @@ describe('progress', () => {
     expect(await screen.findByText('Отметка не сохранилась, попробуйте ещё раз.')).toBeInTheDocument();
     expect(readFields(cards)[0]).toBe('Собрано: 1 из 48');
     writeFails = false;
+    let answerWrite = () => {};
+    const answered = new Promise<void>((resolve) => {
+      answerWrite = resolve;
+    });
+    storage.setItem = (key, value) => answered.then(() => stored.setItem(key, value));
     await user.click(screen.getByRole('button', { name: 'Повторить' }));
+    expect(screen.getByRole('button', { name: 'Сохраняем' })).toHaveAttribute('aria-disabled', 'true');
+    // A turn of the event loop, since a retry that does not wait for the storage is over by then.
+    await act(() => new Promise((resolve) => setTimeout(resolve, 0)));
+    expect(screen.getByRole('button', { name: 'Сохраняем' })).toHaveFocus();
+    answerWrite();
     await waitFor(() => expect(stored.values.get(PROGRESS_KEY)).toBe('{"cards-blue":1}'));
-    expect(screen.queryByText('Отметка не сохранилась, попробуйте ещё раз.')).not.toBeInTheDocument();
+    await waitFor(() =>
+      expect(screen.queryByText('Отметка не сохранилась, попробуйте ещё раз.')).not.toBeInTheDocument(),
+    );
+    expect(document.body).not.toHaveFocus();
   });
 
-  it('says a mark was dropped for the marks of another device and stops saying it once a mark is saved', async () => {
+  it('adds a mark to the marks another device made meanwhile and keeps the focus on the pressed button', async () => {
     const stored = buildStorage();
-    let otherDeviceWrote = false;
-    const storage = {
-      ...stored,
-      // As the device copy does: the other device wrote 5 red cards first, so the first save here is refused.
-      setItem: async (key: string, value: string) => {
-        if (key === PROGRESS_KEY && !otherDeviceWrote) {
-          otherDeviceWrote = true;
-          stored.values.set(key, '{"cards-red":5}');
-          throw new StaleCopyError(key);
-        }
-        return stored.setItem(key, value);
-      },
-    };
-    const { user } = renderAppAt(openAt('cards'), CHAPTER_TWO, storage);
-    const notice = 'Отметки изменились на другом устройстве, последнее действие не сохранено.';
+    const { user } = renderAppAt(
+      openAt('cards'),
+      CHAPTER_TWO,
+      makeOtherDeviceWriteFirst(stored, '{"cards-red":5}', PROGRESS_KEY),
+    );
     const cards = await screen.findByRole('region', { name: 'Карты' });
     const blue = within(cards).getByRole('button', { name: '+1 к счётчику "Синий набор"' });
     await user.click(blue);
-    expect(await screen.findByRole('alert')).toHaveTextContent(notice);
-    await waitFor(() => expect(readFields(cards)[0]).toBe('Собрано: 5 из 48'));
-    // The fresh marks replace the old ones in place, so the pressed button keeps its focus.
-    expect(blue).toHaveFocus();
-    await user.click(blue);
     await waitFor(() => expect(stored.values.get(PROGRESS_KEY)).toBe('{"cards-red":5,"cards-blue":1}'));
-    expect(screen.queryByText(notice)).not.toBeInTheDocument();
-  });
-
-  it('offers no undo of a mark dropped for the marks of another device', async () => {
-    const stored = buildStorage(JSON.stringify({ flamingos: 7 }));
-    const storage = {
-      ...stored,
-      setItem: async (key: string) => {
-        stored.values.set(key, '{"flamingos":20}');
-        throw new StaleCopyError(key);
-      },
-    };
-    const { user } = renderAppAt('/progress', CHAPTER_TWO, storage);
-    await user.click(await screen.findByRole('button', { name: '+1 к счётчику "Фламинго"' }));
-    expect(await screen.findByRole('alert')).toHaveTextContent('Отметки изменились на другом устройстве');
-    await waitFor(() => expect(screen.getByRole('button', { name: /^Фламинго/ })).toHaveTextContent('20 из 100'));
-    expect(screen.queryByRole('button', { name: 'Отменить' })).not.toBeInTheDocument();
-  });
-
-  it('hides the note about marks of another device once the player dismisses it', async () => {
-    const stored = buildStorage();
-    const storage = {
-      ...stored,
-      setItem: async (key: string) => {
-        throw new StaleCopyError(key);
-      },
-    };
-    const { user } = renderAppAt(openAt('cards'), CHAPTER_TWO, storage);
-    await user.click(await screen.findByRole('button', { name: '+1 к счётчику "Синий набор"' }));
-    expect(await screen.findByRole('alert')).toHaveTextContent('Отметки изменились на другом устройстве');
-    await user.click(screen.getByRole('button', { name: 'Понятно' }));
+    await waitFor(() => expect(readFields(cards)[0]).toBe('Собрано: 6 из 48'));
+    expect(blue).toHaveFocus();
     expect(screen.queryByRole('alert')).not.toBeInTheDocument();
+  });
+
+  it('leaves the larger count of another device alone when the player takes a mark back', async () => {
+    const stored = buildStorage(JSON.stringify({ flamingos: 7 }));
+    const { user } = renderAppAt(
+      '/progress',
+      CHAPTER_TWO,
+      makeOtherDeviceWriteFirst(stored, '{"flamingos":20}', PROGRESS_KEY),
+    );
+    await user.click(await screen.findByRole('button', { name: '+1 к счётчику "Фламинго"' }));
+    await waitFor(() => expect(screen.getByRole('button', { name: /^Фламинго/ })).toHaveTextContent('20 из 100'));
+    await user.click(screen.getByRole('button', { name: 'Отменить' }));
+    expect(screen.getByRole('button', { name: /^Фламинго/ })).toHaveTextContent('20 из 100');
+    expect(stored.values.get(PROGRESS_KEY)).toBe('{"flamingos":20}');
   });
 
   it('stores the newest marks when the storage answers an earlier write last', async () => {

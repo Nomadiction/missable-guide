@@ -18,21 +18,23 @@ import { Section } from '../libs/kit/Section';
 import { TipCarousel } from '../libs/kit/TipCarousel';
 import { combineStatus } from '../libs/progress/combineStatus';
 import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
-import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
 import { CardList } from '../libs/kit/CardList';
 import { LinkCard } from '../libs/kit/LinkCard';
 import { buildPath } from '../libs/routing/buildPath';
 import { BEFORE_STORY } from '../libs/bundle/constants/chapters';
+import { useMovedIds } from '../libs/replacements/useMovedIds';
 import { STORY_DONE } from '../libs/settings/constants/storyDone';
 import { readStoryChapter } from '../libs/settings/readStoryChapter';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
 import { ChapterSwitch } from '../modules/chapters/components/ChapterSwitch';
+import { MoveToChapterButton } from '../modules/chapters/components/MoveToChapterButton';
 import { NextStepSection } from '../modules/chapters/components/NextStepSection';
 import { CHAPTER_ART } from '../modules/chapters/constants/chapterArt';
 import { POSTGAME_TOPIC_IDS, PREGAME_TOPIC_GROUP } from '../modules/chapters/constants/chapterBlocks';
 import { countGoneItems } from '../modules/chapters/helpers/countGoneItems';
+import { isChapterBehind } from '../modules/chapters/helpers/isChapterBehind';
 import { leaveOutNextStep } from '../modules/chapters/helpers/leaveOutNextStep';
 import { selectNextStep } from '../modules/chapters/helpers/selectNextStep';
 import { selectChapterView } from '../modules/chapters/helpers/selectChapterView';
@@ -66,7 +68,7 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
   const strings = useStrings();
   const settings = useChosenSettings();
   const { chapterNumber } = useParams();
-  useMovedMarks(bundle.manifest.replacements);
+  useMovedIds(bundle.manifest.replacements);
   const isHome = chapterNumber === undefined;
   const number = isHome ? readStoryChapter(settings.chapter) : readChapterNumber(chapterNumber);
   const view = number === null ? null : selectChapterView(bundle.data, number, settings);
@@ -84,6 +86,8 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
         {chapterSwitch}
         <Notice>
           <p>{strings.lockedUntilChapter(view.chapter.chapter_min)}</p>
+          <p>{strings.lockedChapterHint}</p>
+          <MoveToChapterButton chapter={number}>{strings.alreadyInChapter(number)}</MoveToChapterButton>
         </Notice>
       </>
     );
@@ -112,7 +116,8 @@ function ChapterContent({ bundle }: { bundle: ReadyBundle }) {
   return (
     <>
       <ScreenHero imageUrl={chapterFrame}>
-        <ScreenTitle text={view.chapter.title} />
+        {/* The key makes a new chapter a new title, which takes the focus the pressed button leaves behind. */}
+        <ScreenTitle key={number} text={view.chapter.title} />
         <GoneStat view={view} />
       </ScreenHero>
       {chapterSwitch}
@@ -171,12 +176,20 @@ function GoneStat({ view }: { view: ChapterView }) {
     return null;
   }
   const until = view.pointOfNoReturn;
+  const left = count.total - count.done;
+  // What is done inside the closing missions has no deadline before them and is not missed after the first.
+  const goneCount = left - count.ahead;
+  const isBehind = isChapterBehind(view, settings, progress);
   return (
     <HeroStat
       share={count.done / count.total}
-      value={strings.chapterGoneLeft(count.total - count.done, count.total)}
+      value={
+        isBehind && goneCount > 0 ? strings.chapterGoneMissed(goneCount) : strings.chapterGoneLeft(left, count.total)
+      }
       note={
-        until && count.done < count.total ? strings.chapterGoneUntil(nameMission(until, settings, strings)) : undefined
+        until && goneCount > 0 && !isBehind
+          ? strings.chapterGoneUntil(nameMission(until, settings, strings))
+          : undefined
       }
     />
   );
@@ -191,8 +204,9 @@ function GoneSection({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
   if (missions.length === 0 && view.missableFacts.length === 0 && view.guides.length === 0) {
     return null;
   }
+  const title = isChapterBehind(view, settings, progress) ? strings.chapterGoneBehindTitle : strings.chapterGoneTitle;
   return (
-    <Section title={strings.chapterGoneTitle}>
+    <Section title={title}>
       <div className="kit-stack">
         {view.guides.length > 0 && (
           <GuideList
@@ -211,7 +225,7 @@ function GoneSection({ view, bundle }: { view: ChapterView; bundle: ReadyBundle 
         />
         {missions.length > 0 && (
           <MissionList
-            label={strings.chapterGoneTitle}
+            label={title}
             missions={missions}
             settings={settings}
             pointOfNoReturn={view.pointOfNoReturn}

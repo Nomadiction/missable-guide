@@ -9,15 +9,12 @@ export interface BookmarksContextValue {
   bookmarks: Bookmarks;
   // True while the bookmarks on screen are newer than the last write that reached the storage.
   saveFailed: boolean;
-  // True once a bookmark was dropped because another device changed the bookmarks first.
-  changedElsewhere: boolean;
-  dismissChangedElsewhere: () => void;
   isBookmarked: (kind: BookmarkKind, id: string) => boolean;
   // False, with nothing changed, before the read or when the record would outgrow one CloudStorage value.
   toggleBookmark: (kind: BookmarkKind, id: string) => boolean;
   forgetBookmarks: (gone: Bookmarks) => void;
   moveBookmarks: (replacements: IdReplacement[]) => void;
-  retrySave: () => void;
+  retrySave: () => Promise<void>;
   retry: () => void;
 }
 

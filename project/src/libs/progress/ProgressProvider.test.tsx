@@ -2,7 +2,6 @@ import { act, render, waitFor } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 
 import { createMemoryStorage } from '../../test/memoryStorage';
-import { StaleCopyError } from '../storage/StaleCopyError';
 import { FACTS_KEY, MISSIONS_KEY, PROGRESS_KEY, STEPS_KEY } from './constants/progressKey';
 import type { ProgressContextValue } from './ProgressContext';
 import { ProgressProvider } from './ProgressProvider';
@@ -66,6 +65,14 @@ describe('ProgressProvider', () => {
     expect(storage.values.get(STEPS_KEY)).toBe('{}');
   });
 
+  it('moves the mark of a renamed fact to its new id', async () => {
+    const { storage, seen } = renderProvider();
+    await waitFor(() => expect(seen.current?.statuses.facts).toBe('ready'));
+    act(() => seen.current?.markFact('old-fact', true));
+    act(() => seen.current?.applyReplacements([{ kind: 'facts', old: 'old-fact', new: 'new-fact' }]));
+    await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('["new-fact"]'));
+  });
+
   it('marks missions while another record could not be read', async () => {
     const { storage, seen } = renderProvider(FACTS_KEY);
     await waitFor(() => expect(seen.current?.statuses).toMatchObject({ missions: 'ready', facts: 'failed' }));
@@ -83,30 +90,11 @@ describe('ProgressProvider', () => {
     expect(storage.setItem).toHaveBeenCalledTimes(1);
   });
 
-  it('reads the counts again when a save finds them changed on another device, and shows the fresh ones', async () => {
-    const stored = createMemoryStorage({ [PROGRESS_KEY]: '{"cards":3}', [MISSIONS_KEY]: '[]' });
-    const storage = {
-      ...stored,
-      // As the device copy does: the other device wrote 7, so this save is refused.
-      setItem: vi.fn(async (key: string) => {
-        stored.values.set(key, '{"cards":7}');
-        throw new StaleCopyError(key);
-      }),
-    };
-    const seen: { current: ProgressContextValue | null } = { current: null };
-    function Probe() {
-      seen.current = useProgress();
-      return null;
-    }
-    render(
-      <ProgressProvider storage={storage}>
-        <Probe />
-      </ProgressProvider>,
-    );
-    await waitFor(() => expect(seen.current?.statuses.counts).toBe('ready'));
-    seen.current?.saveCount('cards', 4);
-    await waitFor(() => expect(seen.current?.counts).toEqual({ cards: 7 }));
-    expect(seen.current?.statuses.counts).toBe('ready');
-    expect(seen.current?.saveFailed).toBe(false);
+  it('refuses a transfer while one kind of marks is not read, so no part of it is silently left out', async () => {
+    const { storage, seen } = renderProvider(FACTS_KEY);
+    await waitFor(() => expect(seen.current?.statuses).toMatchObject({ missions: 'ready', facts: 'failed' }));
+    const marks = { counts: { cards: 1 }, missions: ['side-job'], facts: ['gun'], locations: [], steps: {} };
+    await expect(seen.current?.addMarks(marks, [])).rejects.toThrow('not read');
+    expect(storage.setItem).not.toHaveBeenCalled();
   });
 });

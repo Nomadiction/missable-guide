@@ -24,8 +24,16 @@ sections:
       - fence-dunk-place
       - fence-tyrone-yasmani-places
       - gang-op-kingpin-orca-watch
+      - gang-op-kingpin-shotgun
       - gang-ops-one-per-gang
       - gang-ops-zero-count
+      - gang-ops-places-port-gellhorn
+      - gang-ops-places-mariana
+      - gang-ops-places-hamlet-lummox
+      - gang-ops-places-ambrosia
+      - gang-ops-places-la-perle
+      - gang-ops-places-south-vice-city
+      - gang-ops-places-islands
   - id: payday
     title:
       ru: "Payday Loans"
@@ -92,6 +100,9 @@ sections:
       - safe-leonida-carrier
       - safe-black-eagle
       - safe-watson-bay-house
+      - safe-palmer-fishing
+      - safe-chatfield
+      - safe-carter-mining
       - safe-cottonmouth-trailer
       - safe-emerald-springs-house
 
@@ -751,6 +762,22 @@ claims:
       - source: gamesgg-kingpin-bowling
         note: "Та же комната"
 
+  - id: gang-op-kingpin-shotgun
+    statement:
+      ru: "Дробовик Gutterball Moreland 850 в Kingpin Bowling лежит на бильярдном столе в восточной части здания, рядом с кабинетом, где сейф."
+      en: "The Gutterball Moreland 850 shotgun at Kingpin Bowling is on a pool table on the east side of the building, by the office with the safe."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: pushsquare-lets-go-bowling
+        note: "Бильярдный стол, восточная сторона, третья ценность"
+      - source: giga-kingpin-bowling
+        note: "Бильярдный стол у кабинета с сейфом"
+
   - id: safe-sunrise-rv-park
     statement:
       ru: "Сейф в Sunrise RV Park, точке банды Kingfishers в Pelican Valley, открывается кодом 6769."
@@ -1023,3 +1050,201 @@ claims:
         note: "Проверить значок: пропущенная ценность или закрытый сейф"
       - source: powerpyx-illegal-ops
         note: "Точка засчитывается, только если забрать все ценности"
+
+  - id: gang-ops-places-port-gellhorn
+    statement:
+      ru: "В Port Gellhorn шесть точек банд: Brooks Boatworks, Kingpin Bowling, La Cascara Motel, June Warehouse, Stash House и Backroom Weed Front."
+      en: "Port Gellhorn has six gang operations: Brooks Boatworks, Kingpin Bowling, La Cascara Motel, June Warehouse, Stash House and Backroom Weed Front."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-illegal-ops
+        note: "Все шесть с районом Port Gellhorn"
+      - source: xboxplay-illegal-ops
+        note: "Все шесть, с частью города"
+      - source: allthings-gangs-list
+        note: "Port Gellhorn у Brooks Boatworks, Stash House и Backroom Weed Front"
+
+  - id: gang-ops-places-mariana
+    statement:
+      ru: "В Mariana County восемь точек банд. В Grassrivers: Sunrise RV Park, Manatee Motel, Fishing Shacks и Mill Station Radar Base. У Watson Bay: Palmer Fishing Warehouse на Bobcat Key и Watson Bay Safehouse. Ещё Exotic Animals Front в Key Lento и Industrial Weed Grow в North Mariana County."
+      en: "Mariana County has eight gang operations. In Grassrivers: Sunrise RV Park, Manatee Motel, Fishing Shacks and Mill Station Radar Base. Near Watson Bay: Palmer Fishing Warehouse on Bobcat Key and Watson Bay Safehouse. Then Exotic Animals Front in Key Lento and Industrial Weed Grow in North Mariana County."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-illegal-ops
+        note: "Район каждой из восьми"
+      - source: xboxplay-illegal-ops
+        note: "То же, Mill Station на дороге к северу от Watson Bay"
+      - source: keengamer-safe-codes
+        note: "Palmer на Bobcat Key у Watson Bay, Watson Bay Safehouse, Sunrise RV Park"
+      - source: allthings-gangs-list
+        note: "Mill Station в Grassrivers, Exotic Animals Front в Key Lento, Industrial Weed Grow в North Mariana County, Palmer в Watson Bay"
+
+  - id: gang-ops-places-hamlet-lummox
+    statement:
+      ru: "Точка M7 Nova Auto Junkyard (в части списков M7 Compound) стоит в Hamlet. Вторая точка M7, Weed Grow, у Millport на востоке Lummox County. Carter Mining Boathouse стоит в Bonanza."
+      en: "The M7 site Nova Auto Junkyard (M7 Compound in some lists) is in Hamlet. M7's second site, Weed Grow, is near Millport in eastern Lummox County. Carter Mining Boathouse is in Bonanza."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-illegal-ops
+        note: "Hamlet, восток Lummox County, Bonanza"
+      - source: xboxplay-illegal-ops
+        note: "Восток Hamlet, к западу от Millport, залив у Bonanza"
+      - source: allthings-gangs-list
+        note: "Край Hamlet, лес у Millport, Bonanza"
+      - source: powerpyx-illegal-ops
+        note: "У M7 две точки: M7 Compound и Weed Grow"
+
+  - id: gang-ops-places-ambrosia
+    statement:
+      ru: "В Ambrosia и вокруг неё шесть точек банд. В самом городе Hog Stars Garage и Irons Building Supply, к востоку Biker Hideout, к северу от Belville Farm Fix. Walker Farm стоит во Frogswater, а Gas Station Meth Front в Emerald Springs."
+      en: "Six gang operations are in and around Ambrosia. Hog Stars Garage and Irons Building Supply are in town, Biker Hideout is to the east, and Farm Fix is north of Belville. Walker Farm is in Frogswater, and Gas Station Meth Front is in Emerald Springs."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-illegal-ops
+        note: "Ambrosia, Belville, Frogswater, Emerald Springs"
+      - source: xboxplay-illegal-ops
+        note: "То же, Farm Fix к северу от Belville"
+      - source: keengamer-safe-codes
+        note: "Biker Hideout к востоку от Ambrosia, Farm Fix к северу от Belville"
+      - source: meowdb-gangs
+        note: "Biker Hideout это бар к востоку от Irons Building Supply"
+      - source: allthings-gangs-list
+        note: "Hog Stars и Irons в Ambrosia, Walker Farm во Frogswater, заправка в Emerald Springs"
+
+  - id: gang-ops-places-la-perle
+    statement:
+      ru: "В La Perle и соседних районах шесть точек банд. В La Perle: Janjak's Garage, Illegal Sneaker Trade, La Perle Trap House и Cigar Import Front. Parlor Apartments в Rockridge, Sound4Sound Studio в Stockyard."
+      en: "La Perle and the districts next to it have six gang operations. In La Perle: Janjak's Garage, Illegal Sneaker Trade, La Perle Trap House and Cigar Import Front. Parlor Apartments is in Rockridge, and Sound4Sound Studio is in Stockyard."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-illegal-ops
+        note: "Район каждой из шести"
+      - source: xboxplay-illegal-ops
+        note: "То же, часть на границе La Perle и Rockridge"
+      - source: meowdb-gangs
+        note: "Пять точек San4San: La Perle, Rockridge, Stockyard"
+      - source: allthings-gangs-list
+        note: "Cigar Import Front в задней комнате винного магазина в La Perle, Parlor Apartments в Rockridge"
+
+  - id: gang-ops-places-south-vice-city
+    statement:
+      ru: "Ещё семь точек банд Vice City: Southside Trap House и Kamar Devon Community Center в Southside, Casa Guardia и Saber Shipping Yard в Little Cuba, Saber Shipping Facility и Leonida Carrier Warehouse в Balsero, Slator Towing в Salton."
+      en: "Seven more gang operations are in Vice City: Southside Trap House and Kamar Devon Community Center in Southside, Casa Guardia and Saber Shipping Yard in Little Cuba, Saber Shipping Facility and Leonida Carrier Warehouse in Balsero, and Slator Towing in Salton."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-illegal-ops
+        note: "Southside, Little Cuba, Balsero, Salton. Две точки Saber поменяны местами"
+      - source: keengamer-safe-codes
+        note: "Casa Guardia и Saber Shipping Yard в Little Cuba, Saber Shipping Facility и Leonida Carrier в Balsero"
+      - source: xboxplay-illegal-ops
+        note: "То же, что у KeenGamer, и обе точки Southside"
+      - source: meowdb-gangs
+        note: "Yard в Little Cuba, Facility в Balsero, обе точки PTT в Southside"
+      - source: allthings-gangs-list
+        note: "Slator Towing в Salton, Facility в Balsero"
+
+  - id: gang-ops-places-islands
+    statement:
+      ru: "Ещё три точки банд: Chatfield Storage & Logistics на Waxman Island, Ocean Beach Lab в Ocean Beach и Vespucci Mansion на Vespucci Island."
+      en: "Three more gang operations: Chatfield Storage & Logistics on Waxman Island, Ocean Beach Lab in Ocean Beach and Vespucci Mansion on Vespucci Island."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-illegal-ops
+        note: "Waxman Island, Ocean Beach, Vespucci Island"
+      - source: xboxplay-illegal-ops
+        note: "То же, Vespucci Island входит в Rialto Islands"
+      - source: keengamer-safe-codes
+        note: "Chatfield на Waxman Island"
+      - source: allthings-gangs-list
+        note: "Waxman Island, гараж в Ocean Beach, особняк на Rialto Islands"
+
+  - id: safe-palmer-fishing
+    statement:
+      ru: "Сейф Palmer Fishing Warehouse на Bobcat Key открывается кодом 1886 или 1887. Верный показывает компьютер на первом этаже, сам сейф наверху."
+      en: "The safe at Palmer Fishing Warehouse on Bobcat Key opens with 1886 or 1887. The computer on the ground floor shows the right one, and the safe is upstairs."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-safe-codes
+        note: "1886 или 1887, верный на компьютере первого этажа, сейф наверху"
+      - source: theclick-safe-locations
+        note: "Записаны 1886 и 1887, код читать на компьютере внизу"
+      - source: meowdb-safe-codes
+        note: "1886"
+      - source: techwiser-safe-codes
+        note: "1886, верхний этаж"
+
+  - id: safe-chatfield
+    statement:
+      ru: "Сейф Chatfield Storage & Logistics на Waxman Island открывается кодом 5800. Он в офисе площадки."
+      en: "The safe at Chatfield Storage & Logistics on Waxman Island opens with 5800. It is in the site office."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-safe-codes
+        note: "5800 с пометкой, что может отличаться, офис наверху"
+      - source: meowdb-safe-codes
+        note: "5800, два прохождения"
+      - source: techwiser-safe-codes
+        note: "5800, сейф в офисе"
+      - source: gtaboss-safe-codes
+        note: "5800, офис площадки"
+
+  - id: safe-carter-mining
+    statement:
+      ru: "У сейфа Carter Mining Boathouse в Bonanza нет постоянного кода: он на записке, она лежит на столе на самой точке."
+      en: "The safe at Carter Mining Boathouse in Bonanza has no fixed code: it is on a note on a table at the site."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-safe-codes
+        note: "Код случайный, жёлтая записка на упаковочном столе у металлических мисок"
+      - source: theclick-safe-locations
+        note: "Код меняется, попадались 1686 и 8440, зелёная записка на столе в подвале"

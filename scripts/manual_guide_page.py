@@ -6,7 +6,7 @@ Mission and point titles come only when their own claims are published, the same
 from __future__ import annotations
 
 from fact_dataset import Dataset, RecordVisibility, ShownRecord
-from guide_reference import EXPECTED_LINES, LINE_LINKS
+from guide_reference import EXPECTED_LINES, LineLink, list_named_links
 from manual_labels import COVERAGE_LABELS, COVERAGE_LANG, REFERENCE_LABELS
 from manual_record_parts import is_record_shown, mark_caveat, render_sources_line
 
@@ -58,18 +58,19 @@ def _render_guide(guide: dict, state: RecordVisibility, dataset: Dataset, lang: 
 def _render_lines(guide: dict, names: tuple[str, ...], dataset: Dataset, lang: str) -> list[str]:
     labels = REFERENCE_LABELS[lang]["guide_lines"]
     lines = [
-        f"- {labels[name]}: {guide[name][lang]}{_name_linked_record(name, guide[name], dataset, lang)}"
+        f"- {labels[name]}: {guide[name][lang]}{_name_linked_records(name, guide[name], dataset, lang)}"
         for name in names
         if name in guide
     ]
     return [*lines, ""] if lines else []
 
 
-def _name_linked_record(name: str, line: dict, dataset: Dataset, lang: str) -> str:
-    """A sentence naming the line's point or deadline mission, nothing when it has none or the record is hidden."""
-    link = LINE_LINKS.get(name)
-    if link is None or link.key not in line:
-        return ""
+def _name_linked_records(name: str, line: dict, dataset: Dataset, lang: str) -> str:
+    return "".join(_name_linked_record(link, line, dataset, lang) for link in list_named_links(name, line))
+
+
+def _name_linked_record(link: LineLink, line: dict, dataset: Dataset, lang: str) -> str:
+    """A sentence naming the line's point or mission, nothing when the record is hidden."""
     record = getattr(dataset, link.dataset_field)[line[link.key]]
     if not is_record_shown(record, dataset):
         return ""

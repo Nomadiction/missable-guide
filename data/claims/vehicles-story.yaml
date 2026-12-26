@@ -73,6 +73,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -223,6 +224,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -241,6 +243,7 @@ claims:
     status: verified
     confidence: low
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-22
@@ -438,3 +441,250 @@ claims:
         note: "Пять машин"
       - source: keengamer-company-cars
         note: "Те же пять, первым выбирает тот, кем играешь"
+
+  - id: wyman-transgressor-wrecks
+    statement:
+      ru: "Три развалины '67 Transgressor для Уаймана стоят в Port Gellhorn: в трейлерном парке к северу от Sarena's Bargain Store, в гараже за голубым домом на Gellhorn Ave на севере города и за мастерской Dirt Merchants на юге."
+      en: "The three '67 Transgressor wrecks for Wyman are in Port Gellhorn: in the trailer park north of Sarena's Bargain Store, in the garage behind a blue house on Gellhorn Ave in the north, and behind the Dirt Merchants shop in the south."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-wyman-cars
+        note: "Все три места"
+      - source: rarethief-wyman-cars
+        note: "Все три места, магазин Sarena's и голубой дом названы"
+      - source: powerpyx-wyman-cars
+        note: "К югу от Dirt Merchants, трейлерный парк, гараж за домом напротив Stash House"
+      - source: vgc-wyman-cars
+        note: "Трейлеры, гараж на севере, юг города"
+
+  - id: wyman-riata-wrecks
+    statement:
+      ru: "Развалин '70 Riata для Уаймана тоже три: под домом на сваях у воды в Key Lento, у последнего дома на Cangrejo St в Southwind и за заброшенной заправкой к северу от Grassrivers Cafe & Deli."
+      en: "There are three '70 Riata wrecks for Wyman too: under a waterfront stilt house in Key Lento, at the last house on Cangrejo St in Southwind, and behind the abandoned gas station north of Grassrivers Cafe & Deli."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-wyman-cars
+        note: "Sunset Dr, конец Cangrejo St, заправка на Old Fort Rd"
+      - source: rarethief-wyman-cars
+        note: "Дом на сваях на Sunset Dr со стороны залива, Cangrejo St, заброшенная заправка на Old Fort Rd"
+      - source: powerpyx-wyman-cars
+        note: "Под домом в Key Lento, дом в Southwind, заправка к северу от кафе"
+      - source: vgc-wyman-cars
+        note: "Под домом у моря в Key Lento, последний дом справа в Southwind, заправка к северу от кафе"
+
+  - id: wyman-mamba-wrecks
+    statement:
+      ru: "Развалин '64 Mamba GT для Уаймана четыре: в гараже фермы к северу от Leonida State Prison, в гараже позади заправки Xero в Ambrosia, в пруду у гоночной трассы Thrillbilly Mud Club и в воде под сломанным мостом к востоку от Bonanza."
+      en: "There are four '64 Mamba GT wrecks for Wyman: in a farmhouse garage north of Leonida State Prison, in a garage behind the Xero gas station in Ambrosia, in the pond by the Thrillbilly Mud Club race track, and in the water under the broken bridge east of Bonanza."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-wyman-cars
+        note: "Ферма к северу от тюрьмы, переулок к югу от Xero, пруд, вода под мостом"
+      - source: powerpyx-wyman-cars
+        note: "Ферма, гараж к югу от Xero Gas, пруд у трассы, мост к востоку от Bonanza"
+      - source: rarethief-wyman-cars
+        note: "Гараж фермы, гараж за магазинами в Ambrosia, пруд, мост к востоку от Bonanza"
+      - source: vgc-wyman-cars
+        note: "Ферма к северу от тюрьмы, гараж в переулке Ambrosia, озеро у трассы, мост у Bonanza"
+
+  - id: wyman-kit-car-wrecks
+    statement:
+      ru: "Развалин Reynolds Kit Car для Уаймана пять: в гараже Willie's Service Center в Salton к северо-западу от Vice City Firearms, рядом с Pay 'n' Spray в Watson Bay, в гараже дома на северо-западе Capri, во дворе дома на севере Casanova Island и в контейнере SCOOP на пляже Wild Hog Point к западу от Port Gellhorn."
+      en: "There are five Reynolds Kit Car wrecks for Wyman: in the garage of Willie's Service Center in Salton, northwest of Vice City Firearms, next to the Pay 'n' Spray in Watson Bay, in a house garage in northwestern Capri, in the yard of a house in the north of Casanova Island, and in a SCOOP container on the beach at Wild Hog Point, west of Port Gellhorn."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-wyman-cars
+        note: "Все пять, Willie's Service Center назван"
+      - source: powerpyx-wyman-cars
+        note: "Все пять, гараж к северо-западу от Vice City Firearms"
+      - source: vgc-wyman-cars
+        note: "Все пять, сине-белый гараж к западу от Vice City Firearms"
+
+  - id: wyman-kit-car-cutter
+    statement:
+      ru: "Контейнер SCOOP с развалиной Reynolds Kit Car на Wild Hog Point вскрывают резаком Cut-off Tool. Его дают по сюжету в главе 3."
+      en: "The SCOOP container with the Reynolds Kit Car wreck at Wild Hog Point opens with the Cut-off Tool. You get it in the story in Chapter 3."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-wyman-cars
+        note: "Cut-off Tool из сюжетной миссии главы 3"
+      - source: vgc-wyman-cars
+        note: "Нужна болгарка из сюжетных миссий"
+
+  - id: wyman-build-prices
+    statement:
+      ru: "За сборку '67 Transgressor, '70 Riata, '64 Mamba GT и Reynolds Kit Car Уайман просит по $1 500."
+      en: "Wyman asks $1,500 each to build the '67 Transgressor, '70 Riata, '64 Mamba GT and Reynolds Kit Car."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: pushsquare-wyman-cars
+        note: "$1500 за каждую из четырёх"
+      - source: rarethief-wyman-cars
+        note: "$1500 за первые три, о Kit Car не пишет"
+      - source: powerpyx-wyman-cars
+        note: "$1500 за Transgressor"
+      - source: gamesradar-wyman-reynolds
+        note: "$1500 за Reynolds Kit Car"
+      - source: theclick-wyman-cars
+        note: "$1500 за каждую из четырёх"
+
+  - id: wyman-wait-a-day
+    statement:
+      ru: "Когда найдены все развалины машины, Уайман связывается с вами примерно через игровые сутки и просит оплату через BuckMe."
+      en: "Once you've found all of a car's wrecks, Wyman contacts you about one in-game day later and asks for payment through BuckMe."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-wyman-cars
+        note: "Около игровых суток, оплата через BuckMe"
+      - source: rarethief-wyman-cars
+        note: "Позвонил после 24 часов сна, прислал запрос в BuckMe"
+
+  - id: wyman-deviant-call
+    statement:
+      ru: "О '72 Deviant Уайман звонит сам, через несколько игровых дней после четвёртой машины."
+      en: "Wyman calls about the '72 Deviant himself, a few in-game days after the fourth car."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-wyman-cars
+        note: "Звонит через несколько игровых дней, предлагает ещё одну машину"
+      - source: pushsquare-wyman-cars
+        note: "Ждать звонка Уаймана, развалин нет"
+
+  - id: wyman-payment-bug
+    statement:
+      ru: "Если начать искать машины для Уаймана поздно, предположительно с главы 4, деньги ему могут не отправиться. Обхода нет, а в главе 3 всё работало."
+      en: "If you start finding cars for Wyman late, possibly from Chapter 4, you may be unable to send him the money. There's no workaround, but it still worked in Chapter 3."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-wyman-cars
+        note: "Оплата ломается, если начать поздно, возможно с главы 4; в главе 3 работает, обхода нет"
+    variants:
+      - statement:
+          ru: "Деньги Уайману можно отправить без сбоя, даже если искать машины после титров."
+          en: "You can pay Wyman without trouble even if you look for the cars after the credits."
+        sources:
+          - source: rarethief-wyman-cars
+            note: "Оставили машины на время после титров, сбоя не было"
+    recheck_after_patch: true
+
+  - id: story-ganado-alley
+    statement:
+      ru: "Чтобы попасть в гараж McClane, встаньте лицом ко входу в Big Shots и идите в переулок слева: там дверь гаража."
+      en: "To reach the McClane garage, face the entrance of Big Shots and take the alley on the left: the garage door is there."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-jason-car
+        note: "От входа в магазин налево по переулку до двери гаража"
+      - source: svg-ganado
+        note: "Переулок слева от магазина, дверь гаража"
+
+  - id: story-ganado-auto-owned
+    statement:
+      ru: "Пикап Ganado из гаража McClane сам попадёт в список ваших машин, регистрировать его заново не нужно."
+      en: "The Ganado from the McClane garage goes straight onto your list of vehicles, so you don't have to register it again."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: svg-ganado
+        note: "Регистрировать заново не надо, машина добавляется сама"
+      - source: vice-ganado
+        note: "Машина сама возвращается в список"
+      - source: pushsquare-jason-car
+        note: "Дверь гаража сразу добавляет машину в список своих"
+
+  - id: wyman-one-at-a-time
+    statement:
+      ru: "Машины для Уаймана идут по одной: сначала найдите все развалины текущей, потом он возьмётся за следующую. Внутри одной машины порядок любой."
+      en: "Wyman's cars come one at a time: find all the wrecks of the current one first, and then he moves on to the next. Within one car, any order works."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: vgc-wyman-cars
+        note: "Сначала все части одной машины, порядок частей любой"
+      - source: powerpyx-wyman-cars
+        note: "О следующей машине Уайман пишет, когда закончена прошлая"
+      - source: timesaver-wyman-cars
+        note: "Просит по одной модели, развалины в любом порядке"
+
+  - id: wyman-deviant-price
+    statement:
+      ru: "За '72 Deviant Уайман просит $1 000."
+      en: "Wyman asks $1,000 for the '72 Deviant."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: pushsquare-wyman-cars
+        note: "$1000"
+      - source: powerpyx-wyman-cars
+        note: "$1000"
+    variants:
+      - statement:
+          ru: "За '72 Deviant Уайман просит $1 500."
+          en: "Wyman asks $1,500 for the '72 Deviant."
+        sources:
+          - source: gamesradar-wyman-cars
+            note: "$1500"

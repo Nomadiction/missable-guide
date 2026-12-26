@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-25.
 
 ## Facts
 
@@ -33,10 +33,4 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - The more crates you save in Company Property, the more charges you get in Hidden Charges. Lose none and you get 3, lose one and you get 2, lose two and you get 1. To get charges back, you have to load a save from before Company Property. Sources: [VGC, GTA 6 Hidden Charges](https://www.videogameschronicle.com/guide/gta-6-hidden-charges-walkthrough-how-to-plant-all-three-explosives/), [KeenGamer, GTA 6 Hidden Charges](https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/). Confidence: medium.
 - Hidden Charges unlocks after Company Property and Cooties, and Karim gives it in the Stockyard planning room. Ask your partner for help: they carry their own charge bag, and the relationship goes up. Sources: [VGC, GTA 6 Hidden Charges](https://www.videogameschronicle.com/guide/gta-6-hidden-charges-walkthrough-how-to-plant-all-three-explosives/), [KeenGamer, GTA 6 Hidden Charges](https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/). Confidence: medium.
 - In Hidden Charges, workers at the West tower construction site report you for trespassing within seconds, and you get a wanted level. Sources: [VGC, GTA 6 Hidden Charges](https://www.videogameschronicle.com/guide/gta-6-hidden-charges-walkthrough-how-to-plant-all-three-explosives/), [KeenGamer, GTA 6 Hidden Charges](https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/). Confidence: medium.
-
-## Disputed
-
-Sources disagree, so every variant is shown.
-
-- Variant 1: At the end of The Missing Link, let Raul finish questioning Monty first: kill him early and you miss heist information. After that the choice changes nothing: if you spare him, Andrea shoots him. Sources: [KeenGamer, GTA 6 All Story Mission Choices and Consequences](https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/), [TechWiser, GTA 6 Should You Kill Monty](https://techwiser.com/gta-6-should-you-kill-monty/), [Dexerto.fr, GTA 6 Monty](https://www.dexerto.fr/gta/faut-il-tuer-ou-epargner-monty-gta-6-1665854/).
-- Variant 2: You can set Monty down or drop him to the alligator, but killing him costs you the Professional bonus either way. Sources: [VGC, GTA 6 Missing Link](https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/).
+- At the end of The Missing Link, let Raul finish questioning Monty first: kill him early and you miss heist information. After that the choice changes nothing: you keep the Professional bonus, and if you spare him, Andrea shoots him. Sources: [KeenGamer, GTA 6 All Story Mission Choices and Consequences](https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/), [TechWiser, GTA 6 Should You Kill Monty](https://techwiser.com/gta-6-should-you-kill-monty/), [Dexerto.fr, GTA 6 Monty](https://www.dexerto.fr/gta/faut-il-tuer-ou-epargner-monty-gta-6-1665854/), [XboxPlay, Should You Feed Monty to the Gator](https://xboxplay.games/gta-6/gta-6-should-you-feed-monty-to-the-gator-choice-77629). Confidence: low.

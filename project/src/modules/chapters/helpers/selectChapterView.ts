@@ -4,12 +4,15 @@ import { classifyFactVisibility, type FactVisibility } from '../../../libs/spoil
 import { keepShown } from '../../../libs/spoilers/keepShown';
 import { selectShownTips } from '../../../libs/spoilers/selectShownTips';
 import { MAX_CHAPTER_TIPS } from '../constants/chapterBlocks';
+import { isStoryMission } from './isStoryMission';
 
 export interface ChapterView {
   chapter: Chapter;
   // How much of the chapter the player may see: all of it, a stub until they reach it, or an ending stub.
   visibility: FactVisibility;
   pointOfNoReturn: Mission | null;
+  // The point of no return and the story missions it runs straight into, up to the end of the chapter.
+  closingMissions: Mission[];
   // What to do before the chapter ends, told by steps: guides of the chapter's topics, and those of its missions, which
   // may open a chapter earlier under a topic of their own. A guide closed by spoilers is left out, and the missions and
   // facts it covers then stand below as stubs.
@@ -61,6 +64,11 @@ export function selectChapterView(data: MainFile, chapterNumber: number, setting
     chapter,
     visibility: classifyFactVisibility(chapter, settings),
     pointOfNoReturn,
+    closingMissions: pointOfNoReturn
+      ? missions
+          .slice(missions.indexOf(pointOfNoReturn))
+          .filter((mission) => isStoryMission(mission) || mission === pointOfNoReturn)
+      : [],
     guides,
     missable: urgentMissions.filter((mission) => !guidedMissionIds.has(mission.id)),
     missableFacts,

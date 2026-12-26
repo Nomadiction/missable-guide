@@ -4,12 +4,12 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-26.
 
 ## Советы
 
 1. Первой зарегистрируйте у Мозеса машину, которую хотите оставить: это бесплатно, а за следующие придётся платить.
-2. Перед угоном просканируйте машину в WAiNK: с трекером Мозес её не возьмёт, а Pay 'n' Spray откроется только в главе 3. Совет опирается на спорный факт, см. раздел "Спорное".
+2. Перед угоном просканируйте машину в WAiNK: с трекером Мозес её не возьмёт, а Pay 'n' Spray откроется только в главе 3.
 3. Пройдите Daily Driver пораньше: за неё дают бесплатный гараж, и после неё можно покупать остальные восемь.
 4. На самый дешёвый гараж закладывайте $5 000. Дешевле он обойдётся только со скидкой 20% за цель Family Savings в $100 000.
 5. Копите $15 000 с самого начала главы 2: без них финал не откроется, а за гаражи и регистрацию вы платите из тех же денег.
@@ -21,7 +21,8 @@
 
 - Регистрировать угнанные машины можно с главы 2: этим занимается механик Мозес в Port Gellhorn. Источники: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Уверенность: средняя.
 - Угнанные машины из главы 1 сохранить нельзя: до Мозеса их негде зарегистрировать. Источники: [KeenGamer, Chapter 1 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Уверенность: средняя.
-- Первую машину Мозес зарегистрирует бесплатно. За следующие придётся платить, и цена зависит от машины. Источники: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Уверенность: средняя.
+- Первую машину Мозес регистрирует бесплатно прямо в миссии Moses. За следующие придётся платить, и цена зависит от машины. Источники: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Уверенность: средняя.
+- Мозес берёт только машины без трекера, и после главы 2 тоже. Чтобы узнать, есть ли трекер, просканируйте машину в приложении WAiNK. Источники: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/), [gta.wiki, Fences](https://gta.wiki/w/Fences), [DETONATED, GTA 6: How to Steal Cars and Keep Them](https://detonated.com/gta-6-how-to-steal-keep-cars/). Уверенность: низкая.
 - Машины со стандартным трекером регистрируйте в Pay 'n' Spray: это можно делать с начала главы 3. Источники: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Уверенность: средняя.
 - Перед регистрацией у Мозеса перекрасьте машину: без этого он её не зарегистрирует. Источники: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Уверенность: средняя.
 - За миссию Daily Driver в главе 2 дают бесплатный гараж Station в Port Gellhorn на одно место. Она же открывает приложение Vice City Real Estate. Источники: [Red Bull, Garages](https://www.redbull.com/us-en/gta-6-garages), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Уверенность: средняя.
@@ -39,10 +40,3 @@
 - За Slam Dunk Данк переведёт Люсии $1 700. Ещё примерно $1 000 можно забрать с тела доктора Билла. Источники: [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/), [GamesFuze, Slam Dunk](https://gamesfuze.com/gta-6-wiki/missions/slam-dunk/), [AllThings.How, GTA 6 ATM Withdrawals and BuckMe Transactions](https://allthings.how/?p=367557). Уверенность: средняя.
 - За первое место в гонке Thrillbillies дают до $2 500, за места ниже меньше. Источники: [Push Square, GTA 6 Thrillbillies Walkthrough](https://www.pushsquare.com/guides/gta-6-check-out-the-mud-club-billy-thrillbillies-walkthrough), [games.gg, Thrillbillies Mud Club Race Guide](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/). Уверенность: средняя.
 - В Twist Wrist, Smash, Grab доля Джейсона $2 000. Источники: [VGC, GTA 6 Twist Wrist, Smash, Grab Walkthrough](https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/), [GTABoom, GTA 6 Twist Wrist, Smash, Grab Walkthrough](https://www.gtaboom.com/gta-6-twist-wrist-smash-grab-walkthrough-billy-716d). Уверенность: средняя.
-
-## Спорное
-
-Источники расходятся, поэтому показаны все варианты.
-
-- Вариант 1: Мозес берёт только машины без трекера. Чтобы узнать, есть ли трекер, просканируйте машину в приложении WAiNK. Источники: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/).
-- Вариант 2: Мозес отказывается от машин с трекером только до главы 3. Источники: [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide).

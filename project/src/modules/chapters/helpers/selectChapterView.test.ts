@@ -122,8 +122,8 @@ describe('selectChapterView', () => {
       'side-job',
       'call-back',
       'unknown-fate',
-      'finale-2',
       'last-stand',
+      'finale-2',
     ]);
   });
 

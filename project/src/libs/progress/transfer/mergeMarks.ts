@@ -1,3 +1,4 @@
+import { joinSteps } from '../joinSteps';
 import type { SavedMarks } from './savedMarks';
 
 // Both sets of marks together. Nothing marked on either side is lost, so a wrong code cannot erase progress.
@@ -7,8 +8,7 @@ export function mergeMarks(own: SavedMarks, added: SavedMarks): SavedMarks {
     missions: joinIds(own.missions, added.missions),
     facts: joinIds(own.facts, added.facts),
     locations: joinIds(own.locations, added.locations),
-    // A bit per step, so the steps ticked on both sides are the bits of both.
-    steps: joinNumbers(own.steps, added.steps, (one, other) => one | other),
+    steps: joinNumbers(own.steps, added.steps, joinSteps),
   };
 }
 

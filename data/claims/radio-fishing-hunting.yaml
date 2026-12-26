@@ -28,6 +28,13 @@ sections:
       - radio-podcasts
       - radio-liquid-city
       - radio-sniper-poster-ch3
+      - playlist-poster-vault
+      - playlist-poster-aunt-zola
+      - playlist-poster-twa-ponya
+      - playlist-poster-drip-drops
+      - playlist-poster-jack-studio
+      - playlist-where-to-listen
+      - playlist-progress
   - id: fishing
     title:
       ru: "Рыбалка"
@@ -62,6 +69,8 @@ sections:
       - hunting-snapmatic-animals
       - hunting-secret-animals
       - hunting-legendary-hunter
+      - karkinos-island
+      - karkinos-weapon
       - hunting-other-challenges
       - hunting-fair-game-trophy
 
@@ -811,3 +820,173 @@ claims:
         note: "То же"
       - source: meowdb-trophies
         note: "Бронза"
+
+  - id: karkinos-island
+    statement:
+      ru: "После станции в Gullet Marsh краб Karkinos ждёт на островке в Wetman Bay, к югу от точки банды Fishing Shacks. Наводки Брета ждать не нужно: убейте краба и отправьте Брету фотографию туши."
+      en: "After the Gullet Marsh outpost, the Karkinos crab is on a small island in Wetman Bay, south of the Fishing Shacks gang site. You don't need a tip from Bret: kill the crab and send him a photo of the carcass."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: vgc-karkinos
+        note: "Островок к югу от Fishing Shacks после станции, Джейсон зовёт Брета забрать тушу, больше $20000"
+      - source: beebom-hunt
+        note: "Остров в Wetman Bay, сообщения Брета ждать не надо, фото туши отправить ему, до $20250"
+
+  - id: playlist-poster-vault
+    statement:
+      ru: "Постер The Vault Radio висит в клубе The Vault в Downtown, рядом с Nine1Nine. Поднимитесь по первой лестнице: на нём противогаз."
+      en: "The Vault Radio poster is in The Vault club in Downtown, near Nine1Nine. Go up the first flight of stairs: the poster shows a gas mask."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-playlists
+        note: "NW 7th St в Downtown, вверх по лестнице, противогаз"
+      - source: vgc-radio
+        note: "Квартал к западу от Nine1Nine, первый пролёт лестницы"
+      - source: thegamer-radio
+        note: "Северо-запад Downtown, первый пролёт лестницы"
+      - source: shacknews-vault-radio
+        note: "Напротив Nine1Nine, наверху лестницы, противогаз"
+
+  - id: playlist-poster-aunt-zola
+    statement:
+      ru: "Постер The Sniper of La Perle есть в закусочной Aunt Zola's Soul Food в La Perle: внутри слева от входа, на доске объявлений у банкомата."
+      en: "There's a The Sniper of La Perle poster at Aunt Zola's Soul Food in La Perle: inside, to the left of the entrance, on the bulletin board by the ATM."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-playlists
+        note: "NW 11th St, доска сразу слева от входа"
+      - source: vgc-radio
+        note: "Слева на стене внутри"
+      - source: keengamer-secret-radio
+        note: "Налево, доска объявлений у банкомата"
+      - source: thegamer-radio
+        note: "Слева от банкомата"
+      - source: gtawiki-unique-playlists
+        note: "Край доски объявлений между банкоматом и прилавком"
+
+  - id: playlist-poster-twa-ponya
+    statement:
+      ru: "Постер The Sniper of La Perle есть в тату-салоне Twa Ponya Tattoo на Del Rio Boulevard в La Perle: на столике сразу справа от входа."
+      en: "There's a The Sniper of La Perle poster at Twa Ponya Tattoo on Del Rio Boulevard in La Perle: on the small table just to the right of the entrance."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-playlists
+        note: "Del Rio Blvd, столик сразу справа"
+      - source: vgc-radio
+        note: "Справа от входа, столик у двери"
+      - source: keengamer-secret-radio
+        note: "Del Rio Boulevard, сразу направо, столик у входа"
+      - source: gtawiki-unique-playlists
+        note: "Столик у окна рядом с входом"
+
+  - id: playlist-poster-drip-drops
+    statement:
+      ru: "Постер The Sniper of La Perle есть в магазине одежды Drip Drops в La Perle: на прилавке у компьютера. Магазин стоит на той же улице, что и Twa Ponya Tattoo."
+      en: "There's a The Sniper of La Perle poster at the Drip Drops clothing store in La Perle: on the counter by the computer. The store is on the same street as Twa Ponya Tattoo."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-playlists
+        note: "Del Rio Blvd, прилавок за монитором"
+      - source: thegamer-radio
+        note: "По главной улице на север от салона, прилавок"
+      - source: keengamer-secret-radio
+        note: "Прилавок рядом с компьютером"
+      - source: vgc-radio
+        note: "На стойке у входа в магазине"
+      - source: gtawiki-unique-playlists
+        note: "Прилавок, у телефона и экрана"
+
+  - id: playlist-poster-jack-studio
+    statement:
+      ru: "В Jack of Hearts постер The Sniper of La Perle лежит наверху, в студии звукозаписи: на чёрном ящике для аппаратуры, рядом с вентилятором."
+      en: "At the Jack of Hearts the The Sniper of La Perle poster is upstairs in the recording studio: on a black equipment case next to a fan."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-playlists
+        note: "Наверху, в глубине комнаты, ящик с вентилятором"
+      - source: keengamer-secret-radio
+        note: "Второй этаж, студия, чёрный ящик у вентилятора"
+      - source: vgc-radio
+        note: "Ящик в студии наверху"
+      - source: gtawiki-unique-playlists
+        note: "Студия, чёрный ящик с белым вентилятором"
+
+  - id: playlist-where-to-listen
+    statement:
+      ru: "The Vault Radio появится среди радиостанций, а The Sniper of La Perle в разделе On Demand."
+      en: "The Vault Radio joins the radio stations, and The Sniper of La Perle appears in the On Demand section."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-playlists
+        note: "The Vault в радио, микстейп в On Demand"
+      - source: keengamer-secret-radio
+        note: "Radio и On Demand"
+      - source: gtawiki-unique-playlists
+        note: "То же"
+
+  - id: playlist-progress
+    statement:
+      ru: "Сколько плейлистов открыто, видно в Progress > Collections > Exploration, строка Unique Playlists."
+      en: "See how many playlists you've unlocked under Progress > Collections > Exploration, in the Unique Playlists row."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-secret-radio
+        note: "Полный путь, в конце 2/2"
+      - source: gtawiki-unique-playlists
+        note: "Меню Collections, раздел Exploration"
+
+  - id: karkinos-weapon
+    statement:
+      ru: "Краба Karkinos бейте из Shrewsbury SM-69. Попадание в слабое место в Focus даёт состояние Pristine, за него Брет платит больше всего."
+      en: "Shoot the Karkinos crab with the Shrewsbury SM-69. A hit on its weak point in Focus gives a Pristine carcass, which Bret pays the most for."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: vgc-karkinos
+        note: "Винтовка Shrewsbury, Focus, слабое место, тогда Pristine и больше $20000"
+      - source: beebom-hunt
+        note: "Лучшее оружие SM-69, максимум $20250 за Pristine"

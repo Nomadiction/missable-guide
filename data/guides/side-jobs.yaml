@@ -6,6 +6,10 @@
   title:
     ru: "Уйдите от полиции"
     en: "Lose the police"
+  why:
+    ru: "Если вас арестуют или убьют, сумки с добычей пропадут."
+    en: "If you get arrested or killed, you lose your loot bags."
+    claims: [arrest-stash-bags-lost]
   steps:
     - n: 1
       ru: "Скройтесь из виду. Пока звёзды белые и не мигают, полиция вас видит. На миникарте полицейских нет, ищите их через Focus (L3 и R3 вместе)."
@@ -63,8 +67,8 @@
       en: "Find a STOP! DON'T FLUSH poster in a restroom. The campground by Watson Bay always has one."
       claims: [sf-dr-merle, sf-merle-sure-poster]
     - n: 2
-      ru: "Отсканируйте QR-код через WAiNK (зажмите вверх на крестовине, наведите камеру, нажмите R1) и ответьте TRUTH."
-      en: "Scan the QR code with WAiNK (hold D-pad up, frame it, press R1) and reply TRUTH."
+      ru: "Отсканируйте QR-код приложением WAiNK на телефоне (зажмите вверх на крестовине, наведите камеру, нажмите R1) и ответьте TRUTH."
+      en: "Scan the QR code with the WAiNK app on your phone (hold D-pad up, frame it, press R1) and reply TRUTH."
       claims: [sf-dr-merle, waink-how-to-scan]
     - n: 3
       ru: "Приезжайте в Frank's Waffles в Tequesta и подойдите к пожилому мужчине в синей рубашке за столиком."
@@ -131,8 +135,8 @@
       en: "Wait 2 or 3 in-game days: Freddie texts and asks you to test the compound again."
       claims: [sf-freddie, sf-freddie-second-entry]
     - n: 4
-      ru: "Во второй раз туннель не поможет. Поднимитесь на первый ярус вышки в северо-восточном углу и прыгайте через забор."
-      en: "The tunnel won't work the second time. Climb to the first level of the tower in the northeast corner and jump the fence."
+      ru: "Во второй раз туннель не поможет, а забор под током. Поднимитесь на первый ярус вышки в северо-восточном углу и перепрыгните через него."
+      en: "The tunnel won't work the second time, and the fence is electric. Climb to the first level of the tower in the northeast corner and jump over it."
       claims: [sf-freddie-second-entry, sf-freddie-tower]
     - n: 5
       ru: "Включите Focus (L3 и R3 вместе), чтобы видеть мины, и сбейте дроны: сначала два, потом ещё три."
@@ -256,7 +260,7 @@
       en: "You wake up in a cage. Hit the door until it opens and get out."
       claims: [re-capri-cops, re-capri-cage]
     - n: 5
-      ru: "Прежде чем уезжать, откройте багажник полицейской машины снаружи: там ваше снаряжение и дробовик."
+      ru: "Прежде чем уезжать, найдите снаружи полицейскую машину и откройте её багажник: там ваше снаряжение и дробовик."
       en: "Before you drive off, open the trunk of the police car outside: it holds your gear and the shotgun."
       claims: [re-capri-cops, re-capri-cage]
   where:

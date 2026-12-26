@@ -22,6 +22,7 @@ sections:
       - sf-yago-race-trophy
       - sf-randy-no-trophy
       - sf-dodos-trophy
+      - sf-trophy-counter
   - id: chapter-1
     title:
       ru: "С главы 1"
@@ -54,6 +55,7 @@ sections:
       - sf-kyle-order
       - sf-kyle-farm-pay
       - sf-kyle-chemicals-choice
+      - sf-kyle-van-place
       - sf-kyle-hug-focus
       - sf-alvan-trophy-room
       - sf-alvan-three-spots
@@ -84,6 +86,7 @@ sections:
       - sf-andy-reward
       - sf-papa-audacity
       - sf-dacitycoin
+      - sf-dacitycoin-app
       - sf-randy
       - sf-tyrone
       - sf-papa-either-hero
@@ -114,6 +117,7 @@ sections:
       - sf-randy-order
       - sf-randy-coquette-place
       - sf-tyrone-spin-start
+      - sf-tyrone-motel-ride
       - sf-tyrone-gold-w10
       - sf-tyrone-tips
       - sf-yasmani-jewelry-pay
@@ -138,6 +142,7 @@ sections:
       - sf-shayna-chapter
       - sf-pete-five-jobs
       - sf-pete-safe-code
+      - sf-pete-safe-content
       - sf-pete-passing-torch
       - sf-pete-backseat-pilot
       - sf-pete-deliveries-unlock
@@ -506,7 +511,8 @@ claims:
       en: "Sell the 5,000 DacityCoin at the top of the ramp for the best price, about $25,250. In the elevator you get about $22,350, and after the jump the coin drops to zero."
     status: verified
     confidence: medium
-    spoiler: 1
+    spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -515,6 +521,23 @@ claims:
         note: "Цены"
       - source: conquestcapped-sf
         note: "$22000 до $25000"
+
+  - id: sf-dacitycoin-app
+    statement:
+      ru: "DacityCoin продают в приложении на телефоне. Оно открывается в лифте, на котором вы поднимаетесь на вечеринку."
+      en: "You sell DacityCoin in an app on your phone. It opens in the elevator up to the party."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: vgc-audacity-coin
+        note: "Приложение, проверять в лифте"
+      - source: vandal-papa-audacity
+        note: "Приложение на телефоне, последняя миссия"
 
   - id: sf-randy
     statement:
@@ -596,7 +619,8 @@ claims:
       en: "You meet Eddie Acosta at the hotel bar during Pool Day in Chapter 4. He has one job, and you can miss it for good."
     status: verified
     confidence: medium
-    spoiler: 1
+    spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -901,6 +925,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -919,6 +944,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -930,6 +956,23 @@ claims:
       - source: finalboss-pete
         note: "Красная дверь, 3718"
 
+  - id: sf-pete-safe-content
+    statement:
+      ru: "В сейфе Пита лежит товар, который он просит развезти на самолёте."
+      en: "Pete's safe holds the goods he wants delivered by plane."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: pushsquare-pete-torch
+        note: "Запас, который надо развезти"
+      - source: allthings-passing-the-torch
+        note: "Груз для доставки"
+
   - id: sf-pete-passing-torch
     statement:
       ru: "В Passing the Torch вы за Джейсона сбрасываете три посылки и садитесь на полосу к югу от Port Gellhorn. После посадки Пит переводит $12 000 через BuckMe."
@@ -937,6 +980,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -950,14 +994,15 @@ claims:
 
   - id: sf-pete-backseat-pilot
     statement:
-      ru: "В Backseat Pilot, которое Пит даёт на Wild Hog Airfield в округе Kelly, сделайте семь сбросов за два игровых часа, потом верните самолёт в ангар."
-      en: "In Backseat Pilot, which Pete gives you at Wild Hog Airfield in Kelly County, make seven drops within two in-game hours, then return the plane to the hangar."
-    status: disputed
-    confidence: low
+      ru: "В Backseat Pilot, которое Пит даёт на Wild Hog Airfield в округе Kelly, сделайте семь сбросов до полуночи, это около двух игровых часов, потом верните самолёт в ангар."
+      en: "In Backseat Pilot, which Pete gives you at Wild Hog Airfield in Kelly County, make seven drops before midnight, which is about two in-game hours, then return the plane to the hangar."
+    status: verified
+    confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-25
     sources:
       - source: finalboss-pete
         note: "Wild Hog, семь, два часа"
@@ -967,15 +1012,12 @@ claims:
         note: "Kelly County, 7 точек, 2 часа"
       - source: gtaboom-backseat-pilot
         note: "Wild Hog, вернуть в ангар"
-    variants:
-      - statement:
-          ru: "Семь сбросов в Backseat Pilot, задании Пита, надо закончить до полуночи, иначе заплатят меньше."
-          en: "Finish the seven drops in Pete's job Backseat Pilot before midnight, or you get paid less."
-        sources:
-          - source: pushsquare-pete-backseat
-            note: "Срок до полуночи"
-          - source: vandal-pete
-            note: "До полуночи дают бонус"
+      - source: pushsquare-pete-backseat
+        note: "Срок до полуночи"
+      - source: vandal-pete
+        note: "До полуночи дают бонус"
+      - source: gtawiki-backseat-pilot
+        note: "Пит просит успеть до полуночи"
 
   - id: sf-pete-deliveries-unlock
     statement:
@@ -984,6 +1026,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -1000,6 +1043,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -1016,6 +1060,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -1032,6 +1077,7 @@ claims:
     status: disputed
     confidence: low
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-23
@@ -1063,6 +1109,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -1079,6 +1126,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -1095,6 +1143,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -1111,6 +1160,7 @@ claims:
     status: verified
     confidence: low
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -1207,6 +1257,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -1367,10 +1418,12 @@ claims:
     chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-25
     sources:
       - source: keengamer-side-missions
         note: "Все четыре в счёт"
+      - source: beebom-ch3-missables
+        note: "Без гонки цепочку Яго для Strangers & Freaks можно не закончить"
     variants:
       - statement:
           ru: "Для трофея Strangers & Freaks гонка Race Against Yago не нужна."
@@ -1387,7 +1440,7 @@ claims:
     status: verified
     confidence: low
     spoiler: 2
-    chapter_min: 3
+    chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -1733,6 +1786,23 @@ claims:
         note: "Цена фургона выше награды $1 000"
       - source: pushsquare-kyle-chemicals
         note: "Советуют угнать, $1 000"
+
+  - id: sf-kyle-van-place
+    statement:
+      ru: "Фургон с химикатами для Кайла стоит на базе банды Final Chapter у Belville в Leonard County."
+      en: "The van of chemicals for Kyle is in the Final Chapter gang's compound by Belville, Leonard County."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: pushsquare-kyle-chemicals
+        note: "База в Belville"
+      - source: giga-kyle-chemicals
+        note: "Лаборатория Farm Fix у Belville, укрытие Final Chapter"
 
   - id: sf-kyle-hug-focus
     statement:
@@ -2355,6 +2425,23 @@ claims:
         note: "Закусочная, Джейсон, $10 000"
       - source: vandal-tyrone
         note: "Lummox County, Джейсон, $10 000"
+
+  - id: sf-tyrone-motel-ride
+    statement:
+      ru: "В Spin On This к мотелю едут вместе с Тайроном: после разговора в закусочной маршрут появится на карте."
+      en: "In Spin On This you drive to the motel with Tyrone: the route appears on the map after the talk at the diner."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: vgc-spin-on-this
+        note: "Вместе, по маршруту на карте"
+      - source: vandal-tyrone
+        note: "До мотеля с Тайроном"
 
   - id: sf-tyrone-gold-w10
     statement:
@@ -3016,3 +3103,19 @@ claims:
         note: "Дым, фургоны, граффити, колбы"
       - source: keengamer-litter-labs
         note: "То же"
+
+  - id: sf-trophy-counter
+    statement:
+      ru: "Сколько цепочек уже засчитано для трофея Strangers & Freaks, видно в списке трофеев PS5."
+      en: "The PS5 trophy list shows how many chains count so far toward the Strangers & Freaks trophy."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-trophy
+        note: "Счётчик в списке трофеев"
+      - source: thegamer-trophy-guide
+        note: "Советует следить за счётчиком трофея"

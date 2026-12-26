@@ -12,14 +12,13 @@ import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { SearchField } from '../libs/kit/SearchField';
 import { useFocusOnRemoval } from '../libs/kit/useFocusOnRemoval';
 import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
-import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
+import { useMovedIds } from '../libs/replacements/useMovedIds';
 import { FLAG_ON, SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { useAddressQuery } from '../libs/routing/useAddressQuery';
 import { useSetSearchParam } from '../libs/routing/useSetSearchParam';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
-import type { DrawnLocation } from '../libs/spoilers/selectDrawnLocations';
 import { ClosedPointNotice } from '../modules/map/components/ClosedPointNotice';
 import { CollectionBar } from '../modules/map/components/CollectionBar';
 import { MapFilterFields } from '../modules/map/components/MapFilterFields';
@@ -33,14 +32,14 @@ import { countPointsIn } from '../modules/map/helpers/countPointsIn';
 import { useFoundPoints } from '../modules/map/hooks/useFoundPoints';
 import { useMapFilters } from '../modules/map/hooks/useMapFilters';
 import { useMapPoints } from '../modules/map/hooks/useMapPoints';
-import { useMapRoute } from '../modules/map/hooks/useMapRoute';
+import { type MapRoute, useMapRoute } from '../modules/map/hooks/useMapRoute';
 import { usePlacePath } from '../modules/map/hooks/usePlacePath';
 import { NotFoundScreen } from './NotFoundScreen';
 import { PlaceDetails } from './PlaceDetails';
 
 // One list for every render without a route, since a new one would start a route again.
 const NO_POINTS: Location[] = [];
-const NO_ROUTE: DrawnLocation[] = [];
+const NO_ROUTE: MapRoute = { stops: [], offMap: [] };
 
 // Leonida by levels: the state, a county, a region, a district. Each level draws the points inside it that have
 // coordinates on the map, lists its places with the number of points in them, and the points known right there. A
@@ -56,7 +55,7 @@ function MapContent({ bundle }: { bundle: ReadyBundle }) {
   const settings = useChosenSettings();
   const { placeId = STATE_PLACE } = useParams();
   const { data, manifest } = bundle;
-  useMovedMarks(manifest.replacements);
+  useMovedIds(manifest.replacements);
   const regionsById = useMemo(() => new Map(data.regions.map((region) => [region.id, region])), [data]);
   const place = regionsById.get(placeId);
   if (placeId !== STATE_PLACE && !place) {
@@ -124,7 +123,7 @@ function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
   const placeId = place?.id ?? STATE_PLACE;
   const filters = useMapFilters(data, settings);
   const { collection, onlyLeft } = filters;
-  const stops = useMapRoute({ data, placeId, regionsById, collection, settings });
+  const route = useMapRoute({ data, placeId, regionsById, collection, settings });
   const linkedPoint = data.locations.find(({ id }) => id === filters.linkedPointId);
   const shown = useMapPoints(data, placeId, filters, settings, doneLocations);
   // With ticked points hidden, the card goes with the tick pressed on it. Points still to visit are counted, not those
@@ -176,7 +175,7 @@ function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
           {collection && (
             <CollectionBar
               collection={collection}
-              hasRoute={stops.length > 1}
+              hasRoute={route.stops.length > 1}
               isRouteOn={filters.isRouteOn}
               onRouteChange={(isOn) => setSearchParam(SEARCH_PARAMS.route, isOn ? FLAG_ON : null)}
               onClose={showAllPoints}
@@ -197,7 +196,7 @@ function MapLevel({ bundle, place, regionsById }: MapLevelProps) {
         hiddenVehicles={shown.hiddenVehicles}
         found={found}
         isFiltered={filters.isFiltered}
-        route={filters.isRouteOn ? stops : NO_ROUTE}
+        route={filters.isRouteOn ? route : NO_ROUTE}
         query={shownAnswer}
         details={details}
       />

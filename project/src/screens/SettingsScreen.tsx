@@ -1,5 +1,9 @@
+import { useState } from 'react';
+
 import { BundleView } from '../libs/bundle/BundleView';
+import { useBundle } from '../libs/bundle/useBundle';
 import { useStrings } from '../libs/i18n/useStrings';
+import { ErrorState } from '../libs/kit/ErrorState';
 import { LinkRow } from '../libs/kit/LinkRow';
 import { RowList } from '../libs/kit/RowList';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
@@ -11,39 +15,48 @@ import { OnboardingSettingsForm } from '../modules/onboarding/components/Onboard
 import { ProgressTransfer } from '../modules/progress/components/ProgressTransfer';
 import { ResetProgress } from '../modules/progress/components/ResetProgress';
 
-// The form with five chapters is about 8 bars high at any width, so the sections below it do not jump once it comes.
-// Only the height is matched: the bars do not take the form's shape.
-const FORM_SKELETON_LINES = 8;
-
 export function SettingsScreen() {
   const strings = useStrings();
   const settings = useChosenSettings();
-  const { save } = useSettings();
+  const { change } = useSettings();
+  const bundle = useBundle(settings.language);
+  // Only the chapter numbers are read from it, the same in every language. A guide that does not load in the language
+  // just picked would otherwise take away the question that leads back.
+  const [formLanguage] = useState(settings.language);
   return (
     <>
       <ScreenTitle text={strings.settings} />
-      <BundleView language={settings.language} skeletonLines={FORM_SKELETON_LINES}>
+      <BundleView language={formLanguage}>
         {({ data }) => (
           <OnboardingSettingsForm
-            initial={settings}
+            settings={settings}
             chapterNumbers={data.chapters.map((chapter) => chapter.number)}
-            onSubmit={save}
+            onChange={change}
           />
         )}
       </BundleView>
-      <Section title={strings.progressTitle}>
-        <BundleView language={settings.language} skeletonLines={1}>
-          {({ data, manifest }) => <ProgressTransfer data={data} replacements={manifest.replacements} />}
-        </BundleView>
-        <ResetProgress />
-      </Section>
-      <Section title={strings.aboutGuideTitle}>
-        <RowList label={strings.aboutGuideTitle}>
-          <LinkRow to={buildPath('sources')} title={strings.sourcesPageTitle} icon="sources" />
-          <LinkRow to={buildPath('patches')} title={strings.patchesTitle} icon="patches" />
-          <LinkRow to={buildPath('about')} title={strings.aboutTitle} icon="about" />
-        </RowList>
-      </Section>
+      {/* The form's height is unknown until its answers come, so what stands under it waits for it and never moves. */}
+      {bundle.status !== 'pending' && (
+        <>
+          <Section title={strings.progressTitle}>
+            {/* In the language the questions stand in they say it themselves. */}
+            {bundle.status === 'error' && settings.language !== formLanguage && (
+              <ErrorState message={strings.guideFailed} retryLabel={strings.retry} onRetry={bundle.retry} />
+            )}
+            {bundle.status === 'ready' && (
+              <ProgressTransfer data={bundle.data} replacements={bundle.manifest.replacements} />
+            )}
+            <ResetProgress />
+          </Section>
+          <Section title={strings.aboutGuideTitle}>
+            <RowList label={strings.aboutGuideTitle}>
+              <LinkRow to={buildPath('sources')} title={strings.sourcesPageTitle} icon="sources" />
+              <LinkRow to={buildPath('patches')} title={strings.patchesTitle} icon="patches" />
+              <LinkRow to={buildPath('about')} title={strings.aboutTitle} icon="about" />
+            </RowList>
+          </Section>
+        </>
+      )}
     </>
   );
 }

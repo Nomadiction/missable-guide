@@ -28,13 +28,17 @@
       en: "Start with the first two sites: Nuestra Señora de la Noche off the southern tip of Key Lento and Ética Laxa farther south, off Abismo Key."
       claims: [kenton-first-sites, kenton-site-noche, kenton-site-etica-laxa]
     - n: 4
-      ru: "Под водой включите металлоискатель. Чем ближе сокровище, тем чаще он пищит, а красный свет меняется на зелёный."
-      en: "Turn on the metal detector underwater. The closer the treasure, the faster it beeps, and the light goes from red to green."
-      claims: [kenton-detector]
+      ru: "Под водой откройте колесо снаряжения (L1) и выберите металлоискатель. Чем ближе сокровище, тем чаще он пищит, а красный свет меняется на зелёный."
+      en: "Underwater, open the equipment wheel (L1) and pick the metal detector. The closer the treasure, the faster it beeps, and the light goes from red to green."
+      claims: [kenton-detector, kenton-detector-wheel]
     - n: 5
       ru: "Отвезите полный набор Кентону в лавку: следующие места он открывает после сдачи."
       en: "Take the full set to Kenton at his shop: he opens the next sites once you hand it in."
       claims: [kenton-hand-in]
+    - n: 6
+      ru: "Когда сдадите наборы с двух первых мест, зайдите в лавку за Джейсона: на карте появятся ещё три места. Cinco Torres и Lujuriosa лежат среди островков у юго-востока Key Lento, Santa Sierra восточнее, в открытой воде."
+      en: "Once you've handed in the sets from the first two sites, walk into the shop as Jason: three more sites appear on the map. Cinco Torres and Lujuriosa lie among the islets off southeast Key Lento, and Santa Sierra is farther east in open water."
+      claims: [kenton-check-in, kenton-site-cinco-torres, kenton-site-lujuriosa, kenton-site-santa-sierra]
   where:
     ru: "Лавка Island Dreams в Key Lento, первые места погружений у южного берега острова."
     en: "The Island Dreams shop in Key Lento. The first dive sites are off the south of the island."
@@ -267,8 +271,8 @@
       en: "Note the spot yourself: the game shows only the total, not which flamingos you've done."
       claims: [flamingo-no-map]
   where:
-    ru: "Начните с Key Lento, там их пять: у дороги к востоку от Rusty Anchor, у камней к северу от магазина The Wonder Whale, у дома к югу от Key Lento Kahuna. Ещё по одному на Abismo Key и Corsair Key. Потом Port Gellhorn: офис Avery Inn, трейлерный парк у мотеля La Cascara, пустой бассейн на Ignatius Road, двор синего дома на Washburn Avenue."
-    en: "Start in Key Lento, which has five: by the road east of the Rusty Anchor, by the rocks north of The Wonder Whale store, by a house south of Key Lento Kahuna. Abismo Key and Corsair Key have one each. Then Port Gellhorn: the Avery Inn office, the trailer park by La Cascara Motel, the empty pool on Ignatius Road, the yard of the blue house on Washburn Avenue."
+    ru: "Начните с Key Lento: там их пять, вот три. Один у дороги к востоку от Rusty Anchor, второй у камней к северу от магазина The Wonder Whale, третий у дома к югу от Key Lento Kahuna. На Abismo Key ищите среди выброшенных пластиковых фламинго, на Corsair Key среди живых, в воде у южной оконечности. Потом Port Gellhorn: офис Avery Inn, трейлерный парк у мотеля La Cascara, пустой бассейн на Ignatius Road и двор синего дома на Washburn Avenue, где из многих засчитается один."
+    en: "Start in Key Lento: it has five, and here are three. One is by the road east of the Rusty Anchor, one by the rocks north of The Wonder Whale store, one by a house south of Key Lento Kahuna. On Abismo Key look among dumped plastic flamingos, on Corsair Key among live ones, in the water at the southern tip. Then Port Gellhorn: the Avery Inn office, the trailer park by La Cascara Motel, the empty pool on Ignatius Road and the yard of the blue house on Washburn Avenue, where only one of many counts."
     claims: [flamingo-key-lento, flamingo-lower-keys, flamingo-gellhorn-motels, flamingo-gellhorn-yards]
   when:
     ru: "В любой момент. Счёт появится после первого найденного: Progress > Collections > Exploration > Cocaine Flamingos."
@@ -313,8 +317,8 @@
       en: "A first magazine for Lucia: Port Gellhorn, the Easy Inn motel, on the ground by the pool."
       claims: [styles-lucia-smoky-blue]
     - n: 4
-      ru: "Первая татуировка: Port Gellhorn, Gellhorn Avenue, у задней двери жёлтого дома с надписью Welcome to Hellhouse."
-      en: "A first tattoo: Port Gellhorn, Gellhorn Avenue, by the back door of the yellow house with Welcome to Hellhouse on the wall."
+      ru: "Первая татуировка: Port Gellhorn, Gellhorn Avenue, у задней двери жёлтого дома с надписью Welcome to the Hellhole."
+      en: "A first tattoo: Port Gellhorn, Gellhorn Avenue, by the back door of the yellow house with Welcome to the Hellhole on the wall."
       claims: [styles-tattoo-circles-of-hell]
     - n: 5
       ru: "Найдите остальные журналы: всего их 45, из них 13 для Джейсона, 15 для Люсии и 17 с татуировками."
@@ -364,8 +368,8 @@
     en: "Focus + and a trophy"
     claims: [meditation-ascent-reward]
   why:
-    ru: "Для 100% хватит 15 медитаций, для трофея Positive Mental Attitude нужны все 18. На восьми обычных местах герои медитируют по отдельности."
-    en: "100% needs 15 meditations, and the Positive Mental Attitude trophy takes all 18. At the eight regular spots each character meditates separately."
+    ru: "Для 100% хватит 15, для трофея Positive Mental Attitude нужны все 18: одна обучающая, по две на каждом из восьми обычных мест (Джейсон и Люсия отдельно) и одна общая на Ascent."
+    en: "100% needs 15, and the Positive Mental Attitude trophy takes all 18: one tutorial, two at each of the eight regular spots (Jason and Lucia separately) and one together at Ascent."
     claims: [collect-meditations, meditation-structure]
   steps:
     - n: 1
@@ -458,9 +462,9 @@
       en: "Hold L1 and pick the binoculars from the wheel. They come with the mission Gone Fishing."
       claims: [animals-how-to-study, animals-binoculars-default, controls-default-general]
     - n: 2
-      ru: "Наведите бинокль на животное и приближайте, пока не загорится значок Study. Потом зажмите R1."
-      en: "Aim at the animal and zoom until the Study icon lights up. Then hold R1."
-      claims: [animals-how-to-study]
+      ru: "Наведите бинокль на животное и приближайте крестовиной вверх, пока не загорится значок Study. Потом зажмите R1."
+      en: "Aim at the animal and zoom in with D-pad up until the Study icon lights up. Then hold R1."
+      claims: [animals-how-to-study, animals-binoculars-zoom]
     - n: 3
       ru: "Изучайте птиц, кошек и собак по дороге: это 60 и 34 записи, почти вся нужная сотня."
       en: "Study birds, cats and dogs along the way: they make up 60 and 34 entries, almost the whole hundred."
@@ -485,5 +489,269 @@
       - animals-binoculars-default
       - animals-other-ways
       - animals-progress
+  spoiler: 1
+  chapter_min: 1
+
+- id: find-33-underwater
+  topic: collectibles-items
+  title:
+    ru: "Найдите все 33 подводные находки"
+    en: "Find all 33 underwater discoveries"
+  why:
+    ru: "Для 100% нужны все 33. На 25-й засчитают ещё и испытание Underwater Discoveries."
+    en: "100% needs all 33. The 25th also completes the Underwater Discoveries challenge."
+    claims: [collect-underwater, challenges-from-collections]
+  steps:
+    - n: 1
+      ru: "Пройдите миссию Island Dreams и возьмите акваланг у лавки Кентона в Key Lento: он лежит на причале и на лодке. С главы 3 акваланг есть и в Vice City, на причале у моста на Rialto Islands."
+      en: "Finish the mission Island Dreams and take the scuba gear at Kenton's shop in Key Lento: it is on the dock and on his boat. From Chapter 3 there is scuba gear in Vice City too, on the dock by the Rialto Islands bridge."
+      claims: [kenton-scuba-at-shop, scuba-gear-vice-city-dock]
+    - n: 2
+      ru: "Доплывите до шести кораблей Кентона у Key Lento и Abismo Key: Ocio, Noche, Ética Laxa, Cinco Torres, Lujuriosa и Santa Sierra. Сокровища для этого счёта не нужны."
+      en: "Swim to Kenton's six ships near Key Lento and Abismo Key: Ocio, Noche, Ética Laxa, Cinco Torres, Lujuriosa and Santa Sierra. This count doesn't need the treasures."
+      claims: [underwater-kenton-overlap, kenton-site-ocio, kenton-site-noche, kenton-site-etica-laxa, kenton-site-cinco-torres, kenton-site-lujuriosa, kenton-site-santa-sierra]
+    - n: 3
+      ru: "Осмотрите дно у восточного берега Key Lento: Sunken Yacht, Sunken Helicopter, Sunken Fighter Plane у северной части острова и Sailboat Wreck на мелководье у Corsair Key."
+      en: "Check the seabed off the east coast of Key Lento: Sunken Yacht, Sunken Helicopter, Sunken Fighter Plane by the northern part of the island and Sailboat Wreck in the shallows near Corsair Key."
+      claims: [underwater-key-lento-shore]
+    - n: 4
+      ru: "Плывите дальше на восток, в открытое море: BURG Facility 5, Wrecked Submarine, Freighter Wreck, Submerged Fishing Boat, Old Shipwreck, Wrecked Sailing Ship и Sunken Passenger Jet."
+      en: "Go farther east into open sea: BURG Facility 5, Wrecked Submarine, Freighter Wreck, Submerged Fishing Boat, Old Shipwreck, Wrecked Sailing Ship and Sunken Passenger Jet."
+      claims: [underwater-key-lento-open-sea]
+    - n: 5
+      ru: "Обойдите юг: Sunken Fishing Vessel у южной части Key Lento, Downed Private Jet у моста на Abismo Key, Coral Farm у Abismo Key и Wrecked Galleon южнее него."
+      en: "Cover the south: Sunken Fishing Vessel off southern Key Lento, Downed Private Jet by the bridge to Abismo Key, Coral Farm by Abismo Key and Wrecked Galleon south of it."
+      claims: [underwater-abismo-key]
+    - n: 6
+      ru: "Проверьте запад: Underwater Hotel у западного берега Key Lento, Trolley Car Reefs севернее Maroon Key, BURG Facility 1 западнее Mile Zero Air Station и BURG Facility 4 севернее неё."
+      en: "Check the west: Underwater Hotel off the west coast of Key Lento, Trolley Car Reefs north of Maroon Key, BURG Facility 1 west of Mile Zero Air Station and BURG Facility 4 north of it."
+      claims: [underwater-west-keys]
+    - n: 7
+      ru: "Найдите останки животных: Leonida Bay Carcass у Watson Bay, Bobcat Key Carcass у Bobcat Key, Aquatic Bones западнее него и Capri Sound Carcass у восточного берега Belpoint."
+      en: "Find the animal remains: Leonida Bay Carcass by Watson Bay, Bobcat Key Carcass by Bobcat Key, Aquatic Bones west of it and Capri Sound Carcass off the east coast of Belpoint."
+      claims: [underwater-carcasses]
+    - n: 8
+      ru: "Доберите четыре находки в других округах: BURG Facility 3 западнее Wild Hog Point, Selfie Circle в Kelly County, BURG Facility 2 восточнее Little Hardin Island и Kraken Sculpture юго-восточнее Dalton Island."
+      en: "Finish with the four in other counties: BURG Facility 3 west of Wild Hog Point, Selfie Circle in Kelly County, BURG Facility 2 east of Little Hardin Island and Kraken Sculpture southeast of Dalton Island."
+      claims: [underwater-far-places, underwater-four-outside-mariana]
+    - n: 9
+      ru: "Сверьте счёт в Progress > Collections > Exploration. На карте для подводных находок есть фильтр."
+      en: "Check the count in Progress > Collections > Exploration. The map has a filter for underwater discoveries."
+      claims: [underwater-progress]
+  where:
+    ru: "29 из 33 находок лежат в Mariana County, у островов Keys."
+    en: "29 of the 33 are in Mariana County, around the Keys."
+    claims: [underwater-mostly-mariana]
+  when:
+    ru: "После миссии Island Dreams: с неё доступен акваланг."
+    en: "After the mission Island Dreams, when the scuba gear becomes available."
+    claims: [kenton-scuba-at-shop]
+  tip:
+    ru: "Станции BURG видно с лодки по жёлтой платформе над водой. В BURG Facility 1 откройте сейф кодом 80085: внутри метеорит, его купит Кентон."
+    en: "You can spot BURG stations from a boat by the yellow platform above the water. In BURG Facility 1, open the safe with code 80085: it holds a meteorite that Kenton buys."
+    claims: [burg-yellow-platform, burg-facility-1-safe, underwater-no-own-reward]
+  mark:
+    fact: collect-underwater
+  covers:
+    facts:
+      - underwater-kenton-overlap
+      - underwater-beyond-kenton
+      - underwater-progress
+      - underwater-no-own-reward
+      - underwater-mostly-mariana
+      - underwater-four-outside-mariana
+      - burg-facility-1-safe
+      - burg-yellow-platform
+      - underwater-key-lento-shore
+      - underwater-key-lento-open-sea
+      - underwater-abismo-key
+      - underwater-west-keys
+      - underwater-carcasses
+      - underwater-far-places
+  spoiler: 1
+  chapter_min: 1
+
+- id: read-30-books
+  topic: collectibles-items
+  title:
+    ru: "Прочитайте 30 журналов и книг"
+    en: "Read 30 magazines and books"
+  why:
+    ru: "Для 100% нужны 30 из двух списков: 27 журналов, книг и комиксов и семь Book Swaps. Каждую вещь хватит прочитать один раз."
+    en: "100% needs 30 from two lists: 27 magazines, books and comics, and seven Book Swaps. Reading each one once is enough."
+    claims: [magazines-two-lists, book-swaps-places, magazines-read-once]
+  steps:
+    - n: 1
+      ru: "До конца главы 1 прочитайте пять журналов и книг в доме Джейсона: Orca, Lethal by Design, Body Copy, Off the Hook и Ashes of Glory."
+      en: "Before Chapter 1 ends, read the five magazines and books in Jason's house: Orca, Lethal by Design, Body Copy, Off the Hook and Ashes of Glory."
+      claims: [ch1-house-collectibles]
+    - n: 2
+      ru: "Прочитайте три Book Swaps в Mariana County: Killer Prom на полке-черепахе на Dolphin Drive в Key Lento, The Wizard's Ruin в Watson Bay и Badlands Revenge в Capri."
+      en: "Read the three Book Swaps in Mariana County: Killer Prom on the turtle-shaped shelf on Dolphin Drive in Key Lento, The Wizard's Ruin in Watson Bay and Badlands Revenge in Capri."
+      claims: [book-swaps-places, book-swap-killer-prom]
+    - n: 3
+      ru: "Найдите остальные четыре уличные полки: Thighlander в Southside, \"Goodnight, Dollface, Goodnight\" на Vespucci Island, Outback Gas Junkie в Waning Sands, Humanity vs Space в Ambrosia."
+      en: "Find the other four street shelves: Thighlander in Southside, \"Goodnight, Dollface, Goodnight\" on Vespucci Island, Outback Gas Junkie in Waning Sands and Humanity vs Space in Ambrosia."
+      claims: [book-swaps-places]
+    - n: 4
+      ru: "Обойдите Key Lento: RX Men на стойке в 247, Dicked Down in Deep Space во дворе на Surfside Drive, Pêche на кровати в доме для вечеринок на Dolphin Drive, Trigger Happy на обеденном столе в пляжном доме у воды."
+      en: "Go around Key Lento: RX Men on the rack in the 247, Dicked Down in Deep Space in a yard on Surfside Drive, Pêche on a bed in the party house on Dolphin Drive and Trigger Happy on the dining table of a beach house on the water."
+      claims: [magazines-key-lento]
+    - n: 5
+      ru: "В Southwind прочитайте Remote Strike на веранде рядом с Chicky's Tiki Bar. В Hamlet возьмите ¡Bombazo! со стойки в 247 и Law & Litigation in Leonida в квартире наверху, западнее Mariana's Cafeteria."
+      en: "In Southwind, read Remote Strike on the porch near Chicky's Tiki Bar. In Hamlet, take ¡Bombazo! from the rack in the 247 and Law & Litigation in Leonida from the upstairs apartment west of Mariana's Cafeteria."
+      claims: [magazines-southwind, magazines-hamlet]
+    - n: 6
+      ru: "Объедьте Vice City. Ratface в Xero Food Mart в La Perle. В Crosstown Special Friends Force в Xero Food Mart и Drive Shaft в прокате машин. В Stockyard Children of Wizard Wang в глубине Dr Froogal и \"Lights, Camera, Affirmative Action\" в офисе рядом с Lot 6."
+      en: "Drive around Vice City. Ratface is in the Xero Food Mart in La Perle. In Crosstown, Special Friends Force is in the Xero Food Mart and Drive Shaft in the car rental office. In Stockyard, Children of Wizard Wang is at the back of Dr Froogal and \"Lights, Camera, Affirmative Action\" in the office next to Lot 6."
+      claims: [magazines-vice-city-shops, magazines-stockyard]
+    - n: 7
+      ru: "На Vice Beach найдите Endowed на верхнем этаже богатого дома на Vespucci Island и High Rollerz в Tequesta Retreat."
+      en: "On Vice Beach, find Endowed on the top floor of a fancy house on Vespucci Island and High Rollerz in Tequesta Retreat."
+      claims: [magazines-vice-beach]
+    - n: 8
+      ru: "В Port Gellhorn прочитайте 11:59 и Foiled в Eager Beaver Express и The Johnsons в магазине Alpha: все три на стойках с журналами."
+      en: "In Port Gellhorn, read 11:59 and Foiled in Eager Beaver Express and The Johnsons in the Alpha store: all three are on the magazine racks."
+      claims: [magazines-port-gellhorn]
+    - n: 9
+      ru: "На севере залезьте сзади в комнату на ферме Farmer Scrumpy's в Manifest Canyon: Manly Gaze лежит на бочке. The Cowboy's Prayer Is to Die Young ждёт на столе в приёмной Grayson Motel."
+      en: "In the north, climb from behind into the room at Farmer Scrumpy's in Manifest Canyon: Manly Gaze is on a barrel. The Cowboy's Prayer Is to Die Young is on a table in the Grayson Motel reception."
+      claims: [magazines-north]
+    - n: 10
+      ru: "Если не прочитали их по сюжету, найдите копии трёх книг. Two Pricks in the Bush наверху на кровати в доме в Capri, Passion B.C. на втором этаже мотеля в Little Cuba, Help Me, Help You, Help Me в доме рядом с домом Энди в Belville."
+      en: "If you didn't read them during the story, find the copies of three books. Two Pricks in the Bush is upstairs on a bed in a house in Capri, Passion B.C. on the second floor of a motel in Little Cuba, and Help Me, Help You, Help Me in the house next to Andy's in Belville."
+      claims: [magazines-story-copies]
+  if_missed:
+    ru: "Если дом Джейсона уже закрыт, Off the Hook лежит в 247 в Key Lento, Orca в Chicky's Tiki Bar в Southwind, Body Copy в 247 в Hamlet, Lethal by Design в квартире на третьем этаже в Ocean Beach. Вместе с остальными шагами наберётся 33, а нужно 30."
+    en: "If Jason's house is already closed, Off the Hook is in the 247 in Key Lento, Orca in Chicky's Tiki Bar in Southwind, Body Copy in the 247 in Hamlet and Lethal by Design in a third-floor apartment in Ocean Beach. With the other steps that makes 33, and you need 30."
+    claims: [ch1-house-collectibles, magazines-key-lento, magazines-southwind, magazines-hamlet, magazines-lethal-copy, magazines-two-lists]
+  tip:
+    ru: "Записывайте прочитанное: Progress > Collections > Exploration показывает только счёт, а не названия."
+    en: "Write down what you have read: Progress > Collections > Exploration shows only the count, not the titles."
+    claims: [magazines-progress, book-swaps-no-marks]
+  mark:
+    fact: magazines-two-lists
+  covers:
+    facts:
+      - magazines-read-once
+      - magazines-progress
+      - book-swaps-places
+      - book-swap-killer-prom
+      - book-swaps-no-marks
+      - magazines-key-lento
+      - magazines-southwind
+      - magazines-hamlet
+      - magazines-vice-city-shops
+      - magazines-stockyard
+      - magazines-vice-beach
+      - magazines-port-gellhorn
+      - magazines-north
+      - magazines-story-copies
+      - magazines-lethal-copy
+  spoiler: 1
+  chapter_min: 1
+
+- id: scan-200-vehicles
+  topic: collectibles-discovery
+  title:
+    ru: "Отсканируйте 200 моделей машин"
+    en: "Scan 200 vehicle models"
+  reward:
+    ru: "Трофей Whip It Good за первые 100"
+    en: "The Whip It Good trophy for the first 100"
+    claims: [vehicles-trophy-grade]
+  why:
+    ru: "Для 100% нужны 200 моделей из 277."
+    en: "100% needs 200 models out of 277."
+    claims: [completion-discovery, completion-discovery-totals]
+  steps:
+    - n: 1
+      ru: "Пройдите в главе 1 миссию Unwanted Attention: в ней открывается WAiNK."
+      en: "Play the Chapter 1 mission Unwanted Attention: it unlocks WAiNK."
+      claims: [waink-unlock]
+    - n: 2
+      ru: "Зажмите вверх на крестовине, наведите камеру на машину и нажмите R1. Можно и просто сесть в неё, угонять для счёта не нужно."
+      en: "Hold D-pad up, frame the vehicle and press R1. Getting in works too, and you don't have to steal it for the count."
+      claims: [waink-how-to-scan, vehicles-scan-enough]
+    - n: 3
+      ru: "Встаньте у оживлённой дороги и сканируйте всё, что едет мимо."
+      en: "Stand by a busy road and scan everything that drives past."
+      claims: [vehicles-scan-by-road]
+    - n: 4
+      ru: "Меняйте районы, когда модели повторяются: спорткары ищите в Vice City, грузовики в Port Gellhorn."
+      en: "Change areas when models repeat: look for sports cars in Vice City and trucks in Port Gellhorn."
+      claims: [vehicles-by-area]
+    - n: 5
+      ru: "Отсканируйте лодки у причалов, самолёты на аэродромах и вертолёты на площадках на крышах: они тоже идут в счёт."
+      en: "Scan boats at the docks, planes at airstrips and helicopters on rooftop pads: they count too."
+      claims: [vehicles-boats-aircraft]
+    - n: 6
+      ru: "Проверяйте счёт в Progress > Vehicles, пока не наберёте 200 базовых моделей. Всего их 277."
+      en: "Check the count in Progress > Vehicles until you have 200 base models. There are 277 in all."
+      claims: [vehicles-progress, completion-discovery, completion-discovery-totals]
+  when:
+    ru: "После миссии Unwanted Attention в главе 1."
+    en: "After the Chapter 1 mission Unwanted Attention."
+    claims: [waink-unlock]
+  tip:
+    ru: "Особые машины (Standout) в эти 200 не входят, специально искать их не нужно."
+    en: "Standout vehicles don't count toward these 200, so you don't need to hunt for them."
+    claims: [vehicles-standouts-separate]
+  mark:
+    fact: vehicles-scan-enough
+  covers:
+    facts:
+      - vehicles-trophy-grade
+      - vehicles-standouts-separate
+      - vehicles-scan-by-road
+      - vehicles-by-area
+      - vehicles-boats-aircraft
+      - vehicles-progress
+  spoiler: 1
+  chapter_min: 1
+
+- id: collect-50-weapons
+  topic: collectibles-discovery
+  title:
+    ru: "Соберите 50 видов оружия"
+    en: "Collect 50 kinds of weapons"
+  why:
+    ru: "Для 100% нужны 50 видов обычного оружия из 66. Покупать всё не придётся: хватит один раз подобрать."
+    en: "100% needs 50 of the 66 standard weapons. You don't have to buy them all: picking one up once is enough."
+    claims: [completion-discovery, completion-discovery-totals, weapons-count-on-pickup]
+  steps:
+    - n: 1
+      ru: "Откройте Progress > Weapons и посмотрите, чего не хватает: оружие там разложено по категориям."
+      en: "Open Progress > Weapons and see what is missing: weapons are sorted by category there."
+      claims: [weapons-progress]
+    - n: 2
+      ru: "После каждой перестрелки подбирайте у врагов незнакомое оружие."
+      en: "After every shootout, pick up any unfamiliar weapon your enemies drop."
+      claims: [weapons-enemy-drops]
+    - n: 3
+      ru: "Соберите холодное оружие, в счёте его девять видов: бита, кастет, молоток, клюшка для гольфа, нож, тяжёлый клинок, гаечный ключ, кий и выкидной нож."
+      en: "Collect the melee weapons, nine kinds in the count: baseball bat, brass knuckles, hammer, golf club, knife, heavy-duty blade, wrench, pool cue and switchblade."
+      claims: [weapons-66-breakdown, weapons-melee-explosives-list]
+    - n: 4
+      ru: "Добавьте четыре вида взрывчатки: световую и осколочную гранаты, коктейль Молотова и липкую бомбу."
+      en: "Add the four explosives: flash grenade, frag grenade, Molotov and sticky bomb."
+      claims: [weapons-66-breakdown, weapons-melee-explosives-list]
+    - n: 5
+      ru: "Недостающее докупите в Ammu-Nation с пометкой Expanded, там самый широкий выбор: Big Shots в Hamlet, Woodhatch в Capri, Phil's Ammu-Nation в Southside, Black Eagle в Balsero, Iron & Oak в Stockyard или Prestige Firearms в North Ocean Beach."
+      en: "Buy what is missing at an Ammu-Nation marked Expanded, which has the widest choice: Big Shots in Hamlet, Woodhatch in Capri, Phil's Ammu-Nation in Southside, Black Eagle in Balsero, Iron & Oak in Stockyard or Prestige Firearms in North Ocean Beach."
+      claims: [weapons-expanded-widest, weapons-expanded-stores]
+  tip:
+    ru: "Уникальные варианты считаются отдельно и в эти 50 не входят."
+    en: "Unique variants are counted separately and don't go toward these 50."
+    claims: [weapons-progress, completion-discovery]
+  mark:
+    fact: weapons-count-on-pickup
+  covers:
+    facts:
+      - weapons-progress
+      - weapons-enemy-drops
+      - weapons-66-breakdown
+      - weapons-melee-explosives-list
+      - weapons-expanded-widest
   spoiler: 1
   chapter_min: 1

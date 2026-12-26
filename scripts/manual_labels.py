@@ -226,7 +226,9 @@ REFERENCE_LABELS = {
             "reward": "Награда", "why": "Зачем", "where": "Где", "when": "Когда успеть",
             "if_missed": "Если пропустить", "tip": "Совет",
         },
-        "guide_links": {"location": "Точка на карте: {title}.", "before": "Срок: до миссии {title}."},
+        "guide_links": {"location": "Точка на карте: {title}.", "before": "Срок: до миссии {title}.",
+                        "during": "Миссия: {title}.",
+                        "after": "Откроется после миссии {title}."},
         "directions": {
             "north": "север", "north_east": "северо-восток", "east": "восток", "south_east": "юго-восток",
             "south": "юг", "south_west": "юго-запад", "west": "запад", "north_west": "северо-запад", "center": "центр",
@@ -377,7 +379,9 @@ REFERENCE_LABELS = {
             "reward": "Reward", "why": "Why", "where": "Where", "when": "When",
             "if_missed": "If you miss it", "tip": "Tip",
         },
-        "guide_links": {"location": "Point on the map: {title}.", "before": "Deadline: before the mission {title}."},
+        "guide_links": {"location": "Point on the map: {title}.", "before": "Deadline: before the mission {title}.",
+                        "during": "Mission: {title}.",
+                        "after": "Opens after the mission {title}."},
         "directions": {
             "north": "north", "north_east": "north-east", "east": "east", "south_east": "south-east",
             "south": "south", "south_west": "south-west", "west": "west", "north_west": "north-west", "center": "center",

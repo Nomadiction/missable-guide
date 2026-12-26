@@ -2,6 +2,7 @@ import { SYNONYM_GROUPS } from './constants/searchWords';
 import { cutWordEnding } from './cutWordEnding';
 import type { StemByWord } from './indexRecords';
 import { isMisspelling } from './isMisspelling';
+import { transliterate } from './transliterate';
 
 // How close a word of the guide is to the typed one. Another name of the thing outweighs a longer word that only starts
 // the same: "авто" asks for cars before autosaves.
@@ -14,7 +15,7 @@ export type WordWeights = ReadonlyMap<string, number>;
 
 // Every word of the guide the typed one may stand for, with its weight.
 export function matchVocabulary(typed: string, stemByWord: StemByWord): WordWeights {
-  const synonymStems = collectSynonymStems(typed);
+  const synonymStems = new Set([...collectSynonymStems(typed), transliterate(typed)]);
   const typedStem = cutWordEnding(typed);
   const weights = new Map<string, number>();
   for (const [word, wordStem] of stemByWord) {
@@ -29,8 +30,10 @@ export function matchVocabulary(typed: string, stemByWord: StemByWord): WordWeig
 // Asked only for a word the guide does not know: "миссия" must not bring in "миссис".
 export function matchMisspelled(typed: string, stemByWord: StemByWord): WordWeights {
   const typedStem = cutWordEnding(typed);
+  const typedInLatin = transliterate(typed);
   const near = [...stemByWord].filter(
-    ([word, wordStem]) => isMisspelling(typed, word) || isMisspelling(typedStem, wordStem),
+    ([word, wordStem]) =>
+      isMisspelling(typed, word) || isMisspelling(typedStem, wordStem) || isMisspelling(typedInLatin, word),
   );
   return new Map(near.map(([word]) => [word, MATCH_WEIGHTS.misspelling]));
 }

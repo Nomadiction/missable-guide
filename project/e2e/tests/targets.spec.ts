@@ -74,7 +74,7 @@ test.describe('with the guide file slow to come', () => {
 
   test('settings do not jump when the form comes', async ({ page }) => {
     await page.goto('./#/settings');
-    await expect(page.getByRole('button', { name: 'Сохранить' })).toBeVisible();
+    await expect(page.getByRole('group', { name: 'Размер текста' })).toBeVisible();
     expect(await sumLayoutShifts(page)).toBeLessThan(CLS_LIMIT);
   });
 

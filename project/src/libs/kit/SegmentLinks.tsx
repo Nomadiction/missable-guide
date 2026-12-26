@@ -18,8 +18,8 @@ export interface SegmentLinksProps {
   currentIndex: number;
 }
 
-// Screens of one kind side by side on one track, with a plate that slides to the open one. A finger turns them too, with
-// a sideways move anywhere on the screen.
+// Screens of one kind side by side on one track, with a plate that slides to the open one. A finger turns them too,
+// with a sideways move anywhere on the screen.
 export function SegmentLinks({ label, links, currentIndex }: SegmentLinksProps) {
   const navigate = useNavigate();
   useSideSwipe(currentIndex >= 0, (to) => {

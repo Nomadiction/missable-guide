@@ -247,6 +247,10 @@ class BundleGuides(unittest.TestCase):
             {place["id"]: place["guides"] for place in data["regions"]}, {"ocean-beach": ["sell-drugs"], "dock": []}
         )
 
+    def test_guide_done_inside_a_mission_comes_out_with_its_id(self):
+        when = {"ru": "В миссии.", "en": "In the mission.", "claims": ["v"], "during": "clear-skies"}
+        self.assertEqual(self.build_guides(build_guide("g", when=when))[0]["when"]["during"], "clear-skies")
+
     def test_guide_comes_out_with_every_field_the_card_reads(self):
         guide = build_guide(
             "sell-drugs",

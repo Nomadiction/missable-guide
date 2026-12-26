@@ -27,6 +27,7 @@
     ru: "Только в миссии Gone Fishing, пока вы не ушли из лагеря."
     en: "Only in the mission Gone Fishing, before you leave the camp."
     claims: [ch1-gone-fishing-trailer-cash]
+    during: gone-fishing
   if_missed:
     ru: "Денег из трейлера уже не будет: миссию не переиграть."
     en: "The trailer cash is gone: you can't replay the mission."
@@ -70,6 +71,7 @@
     ru: "После Lab Fees и до Tourist Trap: потом свободной игры в главе 1 уже не будет."
     en: "After Lab Fees and before Tourist Trap: after that there's no more free roam in Chapter 1."
     claims: [ch1-lab-fees-lockup-fence, ch1-brian-fence-only-ch1, ch1-point-of-no-return]
+    after: lab-fees
     before: tourist-trap
   if_missed:
     ru: "Склад закроется навсегда."
@@ -119,6 +121,7 @@
     ru: "Только в конце миссии Pipework."
     en: "Only at the end of the mission Pipework."
     claims: [ch1-pipework-macizo-cigars]
+    during: pipework
   if_missed:
     ru: "Миссия засчитается и без них, но бесплатной коробки больше не будет."
     en: "The mission counts as done without them, but there won't be another free box."
@@ -138,9 +141,9 @@
     ru: "Принесите Ширли ром"
     en: "Bring Shirley her rum"
   reward:
-    ru: "Прибавка Focus"
-    en: "Focus boost"
-    claims: [ch1-rum-focus-boost]
+    ru: "Постоянная прибавка Focus"
+    en: "Permanent Focus boost"
+    claims: [ch1-rum-focus-boost, shirley-rum-reward]
   why:
     ru: "Ширли, соседка Джейсона, даёт два задания, и оба пропадают в конце главы."
     en: "Shirley, Jason's neighbor, has two jobs for you, and both disappear at the end of the chapter."
@@ -171,15 +174,12 @@
     ru: "Откроется примерно вместе с миссией Pipework. Успейте до Tourist Trap."
     en: "It opens at about the same time as the mission Pipework. Finish it before Tourist Trap."
     claims: [ch1-rum-start, shirley-missions-deadline]
+    after: unwanted-attention
     before: tourist-trap
   if_missed:
     ru: "Пропадут оба задания Ширли. На трофеи и 100% они не влияют."
     en: "You lose both of Shirley's jobs. They don't affect trophies or 100%."
     claims: [shirley-missions-deadline, shirley-missions-not-required]
-  tip:
-    ru: "Временная прибавка Focus или постоянная, источники спорят."
-    en: "Sources disagree on whether the Focus boost is temporary or permanent."
-    claims: [shirley-rum-reward]
   mark:
     mission: get-shirleys-rum
   covers:
@@ -229,6 +229,7 @@
     ru: "Примерно через игровой день после рома и до Tourist Trap."
     en: "About one in-game day after the rum and before Tourist Trap."
     claims: [shirley-missions-order, shirley-missions-deadline]
+    after: get-shirleys-rum
     before: tourist-trap
   if_missed:
     ru: "Задание пропадёт навсегда."
@@ -289,8 +290,8 @@
       en: "Repairs: the entrance steps, the roof, the back deck railing and the bedroom wall. The ladder to the roof is by the front door, and you fix the railing next to the workout gear."
       claims: [ch1-homecoming-repairs]
     - n: 7
-      ru: "Когда всё готово, спите в доме Джейсона, пока Люсия не позвонит, и поезжайте за ней на машине Джейсона."
-      en: "When everything is ready, sleep at Jason's house until Lucia calls, then pick her up in Jason's car."
+      ru: "Когда всё готово, спите в доме Джейсона, пока Люсия не позвонит. Если звонка нет, поспите ещё раз. Поезжайте за ней на машине Джейсона."
+      en: "When everything is ready, sleep at Jason's house until Lucia calls. If she doesn't call, sleep again. Then pick her up in Jason's car."
       claims: [ch1-homecoming-wait-call, ch1-homecoming-clothes]
   where:
     ru: "Магазины в Key Lento, ремонт в доме Джейсона."
@@ -301,6 +302,7 @@
     ru: "Поручения откроются после Feng Shui, ремонт после Gone Fishing. Всё до того, как заберёте Люсию в Coming Home."
     en: "The errands open after Feng Shui, the repairs after Gone Fishing. Do it all before you pick Lucia up in Coming Home."
     claims: [ch1-homecoming-unlock, lucia-homecoming-errands]
+    after: feng-shui
     before: coming-home
   if_missed:
     ru: "Поручения и ремонт пропадут, отношения начнутся с более низкого уровня. Сюжет это не остановит."
@@ -350,14 +352,15 @@
       en: "Hold L2 on her and press Cross to accept."
       claims: [meditation-ch1-how-to-start]
   where:
-    ru: "Снаружи дома Джейсона. Одни источники пишут про балкон, другие про причал."
-    en: "Outside Jason's house. Some sources say the balcony, others the dock."
+    ru: "Балкон дома Джейсона. Часть источников называет причал за домом."
+    en: "The balcony of Jason's house. Some sources say the dock behind it."
     claims: [meditation-jasons-house-spot]
     location: meditation-jasons-house
   when:
     ru: "Утром после Down to Earth и до Tourist Trap."
     en: "From the morning after Down to Earth until Tourist Trap."
     claims: [balcony-meditation-missable, ch1-point-of-no-return]
+    after: down-to-earth
     before: tourist-trap
   if_missed:
     ru: "Именно эту медитацию уже не вернуть. Для 100% хватит любых 15 из 18."
@@ -420,19 +423,20 @@
       en: "Take it all to Donnie's trailer in Key Lento. Put the bag in the box outside the trailer with Triangle."
       claims: [ch1-donnie-trailer-landmark, ch1-donnie-sell-box]
   where:
-    ru: "Трейлер Донни в Key Lento, рядом с вышкой Badger R&D Tower, на карте у него свой значок. В какой части острова он стоит, источники говорят по-разному: на юге, в середине или на севере."
-    en: "Donnie's trailer is in Key Lento, next to Badger R&D Tower, and has its own map icon. Sources disagree on the part of the island: south, middle or north."
-    claims: [ch1-donnie-trailer-landmark, ch1-donnie-trailer-part]
+    ru: "Трейлер Донни в Key Lento, рядом с вышкой Badger R&D Tower (вышка к югу от дома Джейсона). На карте у него свой значок."
+    en: "Donnie's trailer is in Key Lento, next to Badger R&D Tower (the tower is south of Jason's house). It has its own map icon."
+    claims: [ch1-donnie-trailer-landmark, parachute-free-badger-tower]
     location: shop-donnie-trailer
   when:
     ru: "Find the Lost Drugs откроется после Down to Earth. Надёжнее продать до миссии Clear Skies, крайний срок: до Swamped."
     en: "Find the Lost Drugs opens after Down to Earth. It's safer to sell before the mission Clear Skies. The final deadline is Swamped."
     claims: [ch1-lost-drugs-start, ch1-lost-drugs-clear-skies, find-lost-drugs-deadline]
+    after: down-to-earth
     before: swamped
   if_missed:
-    ru: "Донни перестанет скупать. Останется Брайан, он заплатит меньше."
-    en: "Donnie stops buying. That leaves Brian, who pays less."
-    claims: [find-lost-drugs-deadline, ch1-lost-drugs-donnie-vs-brian]
+    ru: "Само задание можно закончить только в главе 1. После Swamped Донни перестанет скупать, и останется Брайан, он заплатит меньше."
+    en: "You can only finish the task itself in Chapter 1. After Swamped Donnie stops buying, which leaves Brian, who pays less."
+    claims: [find-lost-drugs-deadline, ch1-lost-drugs-donnie-vs-brian, find-lost-drugs-ch1-only]
   tip:
     ru: "Деньги приходят не сразу, а переводом или в почтовый ящик у дома Джейсона."
     en: "The money doesn't come at once: it's a transfer or cash in the mailbox at Jason's house."
@@ -491,6 +495,7 @@
     ru: "Во время Day Release, до встречи с Маттиа на нижней палубе: после неё яхта заканчивается."
     en: "During Day Release, before you find Mattia on the lowest deck: the yacht part ends there."
     claims: [ch1-day-release-lucia-sunglasses, ch1-yacht-route]
+    during: day-release
   if_missed:
     ru: "Очков в этом сохранении уже не будет: миссию не переиграть."
     en: "You can't get the sunglasses on this save anymore: there's no mission replay."
@@ -538,6 +543,7 @@
     ru: "На следующий игровой день после Day Release, строго до 16:00. Время видно у миникарты и в телефоне."
     en: "The in-game day after Day Release, strictly before 4 PM. The time shows by the minimap and on the phone."
     claims: [ch1-clock-out-call, ch1-clock-out-fail]
+    after: day-release
   if_missed:
     ru: "Миссия провалится. Сюжет пойдёт дальше без неё."
     en: "The mission fails. The story goes on without it."
@@ -584,28 +590,25 @@
       ru: "Когда Кэл попросит подвезти, согласитесь и довезите его до дома."
       en: "When Cal asks for a ride, say yes and drive him all the way home."
       claims: [ch1-ring-the-bell-ride]
-    - n: 4
-      ru: "Позже вернитесь в бар и заберите белую футболку и кепку Rusty Anchor."
-      en: "Come back to the bar later and collect the white Rusty Anchor T-shirt and the cap."
-      claims: [ch1-ring-the-bell-merch]
   where:
     ru: "Бар Rusty Anchor на севере Key Lento, у воды."
     en: "The Rusty Anchor bar in the north of Key Lento, by the water."
     claims: [ch1-rusty-anchor-place]
     location: landmark-rusty-anchor
   when:
-    ru: "После Day Release и до встречи с Брайаном в миссии Swamped. Футболку и кепку заберите до Tourist Trap."
-    en: "After Day Release and before you meet Brian for the mission Swamped. Collect the T-shirt and cap before Tourist Trap."
-    claims: [ring-the-bell-missable, ch1-ring-the-bell-text, ch1-ring-the-bell-merch]
+    ru: "После Day Release и до встречи с Брайаном в миссии Swamped."
+    en: "After Day Release and before you meet Brian for the mission Swamped."
+    claims: [ring-the-bell-missable, ch1-ring-the-bell-text]
+    after: day-release
     before: swamped
   if_missed:
     ru: "Миссия пропадёт, и белая футболка с кепкой не откроются."
     en: "The mission is gone, and the white T-shirt and cap stay locked."
     claims: [ring-the-bell-missable, ch1-ring-the-bell-ride]
   tip:
-    ru: "Платить ли за футболку и кепку, источники спорят: одни пишут, что они бесплатные, другие, что их надо купить."
-    en: "Sources disagree on the price of the T-shirt and cap: some say they're free, others say you have to buy them."
-    claims: [ch1-ring-the-bell-merch-price]
+    ru: "До Tourist Trap вернитесь в бар и заберите белую футболку и кепку Rusty Anchor. Платить ли за них, источники спорят: одни пишут, что они бесплатные, другие, что их надо купить."
+    en: "Before Tourist Trap, come back to the bar and collect the white Rusty Anchor T-shirt and the cap. Sources disagree on the price: some say they're free, others say you have to buy them."
+    claims: [ch1-ring-the-bell-merch, ch1-ring-the-bell-merch-price]
   mark:
     fact: ring-the-bell-missable
   covers:
@@ -649,8 +652,8 @@
       en: "Open the trunk of the red Dinka Blista by the trailer and take the revolver."
       claims: [ch1-donnie-car, donnie-revolver-missable]
     - n: 5
-      ru: "Только потом уезжайте из Key Lento и избавляйтесь от машины."
-      en: "Only then leave Key Lento and get rid of the car."
+      ru: "Только потом уезжайте из Key Lento и избавляйтесь от машины: уничтожьте её канистрой из багажника или утопите."
+      en: "Only then leave Key Lento and get rid of the car: destroy it with the fuel can from the trunk or sink it."
       claims: [ch1-don-gone, donnie-revolver-missable]
   where:
     ru: "Багажник красной Dinka Blista у трейлера Донни в Key Lento."
@@ -661,6 +664,7 @@
     ru: "Во время Don Gone, она начинается сама после Swamped."
     en: "During Don Gone, which starts by itself after Swamped."
     claims: [ch1-don-gone]
+    during: don-gone
   if_missed:
     ru: "Ни револьвера, ни очков в этом сохранении уже не взять."
     en: "You can't get the revolver or the sunglasses on this save anymore."
@@ -680,8 +684,8 @@
 - id: get-andy-jacket
   topic: chapter-1-missables
   title:
-    ru: "Дойдите до машины Энди незамеченной"
-    en: "Reach Andy's car without being seen"
+    ru: "Получите куртку Энди: дойдите до машины незаметно"
+    en: "Get Andy's jacket: reach the car unseen"
   reward:
     ru: "Куртка Энди"
     en: "Andy's jacket"
@@ -716,6 +720,7 @@
     ru: "Во время Home Sweet Home, сразу после взрыва."
     en: "During Home Sweet Home, right after the explosion."
     claims: [ch1-hsh-backyards]
+    during: home-sweet-home
   if_missed:
     ru: "Если вас заметят или вы уедете без Энди, куртки не будет. Сюжет пойдёт дальше."
     en: "If you're spotted or leave without Andy, you don't get the jacket. The story goes on."

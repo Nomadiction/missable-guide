@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { createMemoryStorage } from '../../test/memoryStorage';
-import { CLOUD_READ_TIMEOUT_MS, DEVICE_COPY_PREFIX } from './constants/deviceCopy';
+import { CLOUD_READ_TIMEOUT_MS, CLOUD_SILENCE_MS, DEVICE_COPY_PREFIX } from './constants/deviceCopy';
 import type { KeyValueStorage } from './keyValueStorage';
 import { StaleCopyError } from './StaleCopyError';
 import { withDeviceCopy } from './withDeviceCopy';
@@ -120,6 +120,32 @@ describe('withDeviceCopy', () => {
     await vi.advanceTimersByTimeAsync(CLOUD_READ_TIMEOUT_MS * 2);
     slow.answerAll();
     await expect(read).resolves.toBe('cloud');
+  });
+
+  it('stops waiting for a cloud that never answers a read or a save', async () => {
+    vi.useFakeTimers();
+    const silent: KeyValueStorage = { getItem: () => new Promise(() => {}), setItem: () => new Promise(() => {}) };
+    const requests = Promise.allSettled([wrap(silent).getItem(KEY), wrap(silent).setItem(KEY, 'new')]);
+    await vi.advanceTimersByTimeAsync(CLOUD_SILENCE_MS);
+    expect((await requests).map(({ status }) => status)).toEqual(['rejected', 'rejected']);
+    expect(localStorage.getItem(COPY_KEY)).toBeNull();
+  });
+
+  it('refuses to save over a value another device changed after the cloud answered', async () => {
+    const cloud = createMemoryStorage({ [KEY]: 'old' });
+    const storage = wrap(cloud);
+    await storage.getItem(KEY);
+    cloud.values.set(KEY, 'from another device');
+    await expect(storage.setItem(KEY, 'old plus a mark')).rejects.toThrow(StaleCopyError);
+    expect(cloud.values.get(KEY)).toBe('from another device');
+  });
+
+  it('works without a device to keep copies on', async () => {
+    const cloud = createMemoryStorage({ [KEY]: 'cloud' });
+    const storage = withDeviceCopy(cloud, null, '');
+    expect(await storage.getItem(KEY)).toBe('cloud');
+    await storage.setItem(KEY, 'new');
+    expect(cloud.values.get(KEY)).toBe('new');
   });
 
   it('fails when neither the cloud nor the device has the value', async () => {

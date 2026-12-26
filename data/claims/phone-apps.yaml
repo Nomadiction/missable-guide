@@ -51,6 +51,10 @@ sections:
       - transit-stops
       - bus-skip-price
       - gtaplus-transit
+      - taxi-phone-path
+      - ride-skip-button
+      - rydeme-destinations
+      - transit-skip-button
   - id: fitness
     title:
       ru: "Fitness и статы"
@@ -660,3 +664,67 @@ claims:
         note: "Ускоряет окно"
       - source: gfinity-diet
         note: "Вдвое"
+
+  - id: taxi-phone-path
+    statement:
+      ru: "Чтобы вызвать такси, достаньте телефон (вверх на крестовине), откройте Contacts, потом All Contacts и позвоните в Paradise Taxi."
+      en: "To call a taxi, take out your phone (D-pad up), open Contacts, then All Contacts, and call Paradise Taxi."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: engadget-fast-travel
+        note: "Вверх, Contacts, All Contacts"
+      - source: keengamer-fast-travel
+        note: "Тот же путь"
+
+  - id: ride-skip-button
+    statement:
+      ru: "Чтобы пропустить поездку на такси или RydeMe, удерживайте L2, пока смотрите на водителя, и зажмите треугольник."
+      en: "To skip a taxi or RydeMe ride, hold L2 to face the driver, then hold Triangle."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-fast-travel
+        note: "Удерживать L2, потом треугольник"
+      - source: playerone-fast-travel
+        note: "L2, потом треугольник"
+
+  - id: rydeme-destinations
+    statement:
+      ru: "В приложении RydeMe точкой поездки можно выбрать своё убежище или метку на карте."
+      en: "In the RydeMe app you can pick your safehouse or a map marker as the destination."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-fast-travel
+        note: "Убежище, метка или новая точка"
+      - source: playerone-fast-travel
+        note: "Убежище или метка"
+
+  - id: transit-skip-button
+    statement:
+      ru: "В автобусе или поезде выберите остановку на маршруте и зажмите треугольник, чтобы пропустить дорогу."
+      en: "On a bus or train, pick a stop on the route and hold Triangle to skip the trip."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-fast-travel
+        note: "Остановка на маршруте, треугольник"
+      - source: playerone-fast-travel
+        note: "То же"

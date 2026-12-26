@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-25.
 
 ## Факты
 
@@ -33,10 +33,4 @@
 - Чем больше ящиков вы сохраните в Company Property, тем больше зарядов будет в Hidden Charges. Сохранили все ящики: будет 3 заряда. Потеряли один: 2, потеряли два: 1. Вернуть заряды можно, только если загрузить сохранение до Company Property. Источники: [VGC, GTA 6 Hidden Charges](https://www.videogameschronicle.com/guide/gta-6-hidden-charges-walkthrough-how-to-plant-all-three-explosives/), [KeenGamer, GTA 6 Hidden Charges](https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/). Уверенность: средняя.
 - Hidden Charges открывается после Company Property и Cooties, её даёт Карим в комнате планирования в Stockyard. Позовите напарника на помощь: он понесёт свою сумку с зарядами, и отношения вырастут. Источники: [VGC, GTA 6 Hidden Charges](https://www.videogameschronicle.com/guide/gta-6-hidden-charges-walkthrough-how-to-plant-all-three-explosives/), [KeenGamer, GTA 6 Hidden Charges](https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/). Уверенность: средняя.
 - В Hidden Charges рабочие на стройке у западной вышки за секунды сообщают о проникновении, и вы получаете розыск. Источники: [VGC, GTA 6 Hidden Charges](https://www.videogameschronicle.com/guide/gta-6-hidden-charges-walkthrough-how-to-plant-all-three-explosives/), [KeenGamer, GTA 6 Hidden Charges](https://www.keengamer.com/articles/guides/gta-6-hidden-charges-walkthrough-all-3-cell-tower-locations-and-routes/). Уверенность: средняя.
-
-## Спорное
-
-Источники расходятся, поэтому показаны все варианты.
-
-- Вариант 1: В конце The Missing Link сначала дайте Раулю закончить допрос: если убить Монти раньше, вы не узнаете часть сведений для ограбления. Дальше выбор ничего не меняет: если пощадить Монти, его застрелит Андреа. Источники: [KeenGamer, GTA 6 All Story Mission Choices and Consequences](https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/), [TechWiser, GTA 6 Should You Kill Monty](https://techwiser.com/gta-6-should-you-kill-monty/), [Dexerto.fr, GTA 6 Monty](https://www.dexerto.fr/gta/faut-il-tuer-ou-epargner-monty-gta-6-1665854/).
-- Вариант 2: Монти можно опустить на землю или бросить аллигатору, но за убийство вы в любом случае лишитесь бонуса Professional. Источники: [VGC, GTA 6 Missing Link](https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/).
+- В конце The Missing Link сначала дайте Раулю закончить допрос: если убить Монти раньше, вы не узнаете часть сведений для ограбления. Дальше выбор ничего не меняет: бонус Professional останется, а если пощадить Монти, его застрелит Андреа. Источники: [KeenGamer, GTA 6 All Story Mission Choices and Consequences](https://www.keengamer.com/articles/guides/gta-6-all-story-mission-choices-and-consequences/), [TechWiser, GTA 6 Should You Kill Monty](https://techwiser.com/gta-6-should-you-kill-monty/), [Dexerto.fr, GTA 6 Monty](https://www.dexerto.fr/gta/faut-il-tuer-ou-epargner-monty-gta-6-1665854/), [XboxPlay, Should You Feed Monty to the Gator](https://xboxplay.games/gta-6/gta-6-should-you-feed-monty-to-the-gator-choice-77629). Уверенность: низкая.

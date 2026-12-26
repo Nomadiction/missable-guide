@@ -423,21 +423,23 @@ claims:
 
   - id: profile-popups-setting
     statement:
-      ru: "Всплывающие уведомления профиля отключаются в настройках интерфейса (HUD Notifications), поступки при этом всё равно засчитываются."
-      en: "Profile pop-ups can be turned off in the UI settings (HUD Notifications), and actions still count."
-    status: unverified   # один источник уровня D
+      ru: "Уведомления криминального профиля можно отключить в настройках."
+      en: "You can turn Criminal Profile notifications off in the settings."
+    status: verified
     confidence: low
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-24
     sources:
       - source: meowdb-profile
-        note: "Путь в настройках и оговорка, что учёт поступков не выключается"
+        note: "Переключатель в настройках"
+      - source: libertycity-profile
+        note: "Отключённые уведомления возвращают в настройках"
       - source: theclick-profile-hud
         note: "HUD Notifications, Criminal Profile Off"
       - source: consolepulse-settings
-        note: "UI > HUD Notifications, учёт идёт"
+        note: "UI > HUD Notifications"
       - source: nerdschalk-ui
         note: "Переключатель есть"
       - source: allthings-hud

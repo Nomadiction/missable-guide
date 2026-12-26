@@ -62,8 +62,8 @@ export function createDoneMarkStore(key: string, maxParts = 1): DoneMarkStore {
       const changed = next
         .map((part, index) => ({ part, index, added: part.filter((id) => !current[index]?.includes(id)).length }))
         .filter(({ part, index, added }) => added > 0 || part.length !== current[index]?.length);
-      // Parts that gain an id go first, so an id moving to a new name is stored under it before the old one leaves. Only
-      // two such ids that swap parts in one save are not covered.
+      // Parts that gain an id go first, so an id moving to a new name is stored under it before the old one leaves.
+      // Only two such ids that swap parts in one save are not covered.
       for (const { part, index } of changed.sort((one, other) => other.added - one.added)) {
         await savePart(index, part);
       }

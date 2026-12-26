@@ -242,6 +242,8 @@ export interface Location {
   region: string;
   district?: string;
   landmark_hint: string;
+  // Id of the last chapter the point is there in.
+  available_until?: string;
   // The collection or set of a collectible point, the vehicle of a vehicle point.
   collectible?: string;
   vehicle?: string;
@@ -301,8 +303,8 @@ export interface Guide {
   why?: GuideText;
   steps: GuideStep[];
   where?: GuideText & { location?: string };
-  // `before` is the mission that ends the chance.
-  when?: GuideText & { before?: string };
+  // `after` is the mission that opens the chance, `before` the one that ends it, `during` the only one it exists in.
+  when?: GuideText & { after?: string; before?: string; during?: string };
   if_missed?: GuideText;
   tip?: GuideText;
   mark: GuideMark;

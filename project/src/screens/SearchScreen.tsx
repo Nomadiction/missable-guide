@@ -12,8 +12,8 @@ import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { SearchField } from '../libs/kit/SearchField';
 import { Section } from '../libs/kit/Section';
 import { ProgressReadNotice } from '../libs/progress/ProgressReadNotice';
-import { useMovedMarks } from '../libs/progress/useMovedMarks';
 import { useProgress } from '../libs/progress/useProgress';
+import { useMovedIds } from '../libs/replacements/useMovedIds';
 import { buildPath } from '../libs/routing/buildPath';
 import { SEARCH_PARAMS } from '../libs/routing/constants/routes';
 import { useAddressQuery } from '../libs/routing/useAddressQuery';
@@ -61,7 +61,7 @@ const SearchResults = memo(function SearchResults({ data, manifest, query }: Sea
   const strings = useStrings();
   const settings = useChosenSettings();
   const progress = useProgress();
-  useMovedMarks(manifest.replacements);
+  useMovedIds(manifest.replacements);
   const index = useMemo(() => buildSearchIndex(data, settings, strings), [data, settings, strings]);
   const { isExact, results } = useMemo(() => searchGuide(query, index), [query, index]);
   const found = Object.values(results).reduce((total, records) => total + records.length, 0);

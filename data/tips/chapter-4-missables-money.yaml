@@ -29,3 +29,11 @@
     ru: "Омара в VCIA Takedown выгоднее пощадить: деньги те же, а профиль Джейсона получит бонус."
     en: "Sparing Omar in VCIA Takedown pays off: the money is the same, and Jason's profile gets a bonus."
   based_on: [ch4-vcia-payout, ch4-omar-choice]
+
+- id: tip-ch4-plan-checking-before-sunset
+  topic: chapter-4-missables-money
+  priority: 2
+  advice:
+    ru: "До Sunset решите, сколько оставить на текущем счёте: сначала его заморозят, а в главе 5 с него придётся заплатить $150 000."
+    en: "Before the mission Sunset, decide how much to keep in Checking: it gets frozen first, and in Chapter 5 you have to pay $150,000 from it."
+  based_on: [ch4-checking-freeze, ch4-keep-150k]

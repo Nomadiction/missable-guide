@@ -16,12 +16,12 @@
       en: "Make sure you have a free garage slot. You get your first garage, Station in Port Gellhorn, for the mission Daily Driver."
       claims: [vehicles-garage-space-needed, daily-driver-free-garage]
     - n: 2
-      ru: "Просканируйте машину в WAiNK: зажмите вверх на крестовине, наведите камеру и нажмите R1. В главе 2 Мозес берёт только машины без трекера."
-      en: "Scan the car with WAiNK: hold D-pad up, frame it and press R1. In Chapter 2 Moses takes only cars with no tracker."
+      ru: "Просканируйте машину в WAiNK: зажмите вверх на крестовине, наведите камеру и нажмите R1. Мозес берёт только машины без трекера."
+      en: "Scan the car with WAiNK: hold D-pad up, frame it and press R1. Moses takes only cars with no tracker."
       claims: [waink-how-to-scan, vehicles-scan-shows, moses-no-tracker-only]
     - n: 3
-      ru: "Slim Jim даёт Мозес в главе 2. Откройте им дверь, так сигнализация не сработает: ведите правый стик к шкале и держите, пока она не заполнится розовым."
-      en: "Moses gives you the Slim Jim in Chapter 2. Open the door with it so the alarm stays quiet: move the right stick to the gauge and hold it until it fills pink."
+      ru: "Откройте дверь отмычкой Slim Jim, её в главе 2 даёт Мозес: так сигнализация не сработает. Ведите правый стик к шкале и держите, пока она не заполнится розовым."
+      en: "Open the door with the Slim Jim, which Moses gives you in Chapter 2: the alarm stays quiet. Move the right stick to the gauge and hold it until it fills pink."
       claims: [crime-slim-jim-quiet, crime-slim-jim-minigame, vehicles-slim-jim]
     - n: 4
       ru: "Пригоните машину к Мозесу, перекрасьте её там и зарегистрируйте. Без перекраски он откажет."
@@ -78,8 +78,8 @@
       en: "Drive carefully: an undamaged car sells for more."
       claims: [vehicles-condition-price]
     - n: 3
-      ru: "Машину без трекера сдайте Мозесу: такие он берёт точно. Возьмёт ли он с главы 3 и машины с трекером, источники спорят."
-      en: "Take a car with no tracker to Moses: those he takes for sure. Sources disagree on whether he also takes cars with a tracker from Chapter 3."
+      ru: "Машину без трекера сдайте Мозесу: с трекером он не берёт ни одну."
+      en: "Take a car with no tracker to Moses: he never takes one that has it."
       claims: [vehicles-buyers-moses-randy, moses-no-tracker-only]
     - n: 4
       ru: "Следующую привозите позже: после каждой продажи Мозес берёт паузу, а денег на день у него немного."
@@ -108,15 +108,19 @@
   title:
     ru: "Верните машину со штрафстоянки"
     en: "Get your car back from the impound lot"
+  why:
+    ru: "Платить Scooter Bros не обязательно: машину можно забрать со стоянки самому."
+    en: "You don't have to pay Scooter Bros: you can take the car from the lot yourself."
+    claims: [impound-how]
   steps:
     - n: 1
       ru: "На карте откройте категорию Personal, строку Impounded Vehicles, и проложите маршрут к машине."
       en: "On the map, open the Personal category and the Impounded Vehicles row, and set a route to the car."
       claims: [impound-find-on-map]
     - n: 2
-      ru: "Если готовы заплатить, выберите машину в Scooter Bros и нажмите Retrieve: обычно от $550 до $700, без розыска. Остальные шаги тогда не нужны."
-      en: "If you're ready to pay, pick the car in Scooter Bros and choose Retrieve: usually $550 to $700, no wanted level. You can skip the other steps then."
-      claims: [impound-scooter-fee]
+      ru: "Если готовы заплатить, откройте на телефоне приложение Scooter Bros (оно есть с главы 2, после миссии Moses). Выберите машину в Impounded Vehicles и нажмите Retrieve: обычно от $550 до $700, без розыска. Остальные шаги тогда не нужны."
+      en: "If you're ready to pay, open the Scooter Bros app on your phone (you have it from Chapter 2, after the mission Moses). Pick the car in Impounded Vehicles and choose Retrieve: usually $550 to $700, no wanted level. You can skip the other steps then."
+      claims: [impound-scooter-fee, vehicles-scooter-bros]
     - n: 3
       ru: "Чтобы забрать бесплатно, перелезьте через забор пешком. Ворота не тараньте: сработает тревога."
       en: "To get it for free, climb the fence on foot. Don't ram the gate: that sets off the alarm."
@@ -157,6 +161,10 @@
   title:
     ru: "Найдите первый самолёт"
     en: "Get your first plane"
+  why:
+    ru: "С самолёта удобно открывать карту, а летать можно уже в главе 1."
+    en: "A plane is a handy way to uncover the map, and you can fly as early as Chapter 1."
+    claims: [map-fog-duster-not-jet, flying-opens-after-gone-fishing]
   steps:
     - n: 1
       ru: "Пройдите Gone Fishing: после неё можно летать свободно."
@@ -196,3 +204,374 @@
       - dodo-water-landing
   spoiler: 1
   chapter_min: 1
+
+- id: get-bulletproof-car
+  topic: vehicles
+  title:
+    ru: "Раздобудьте пуленепробиваемую машину"
+    en: "Get a bulletproof car"
+  why:
+    ru: "Обычную машину в мастерской пуленепробиваемой не сделать, поэтому ищите готовую."
+    en: "A mod shop can't make an ordinary car bulletproof, so look for one that already is."
+    claims: [no-armour-upgrade]
+  steps:
+    - n: 1
+      ru: "Emancipator Stallion: найдите деревянный гараж у дома между Frogswater и Ambrosia и введите у двери код 120113. Пули держат и стёкла, и шины."
+      en: "Emancipator Stallion: find the wooden garage by a house between Frogswater and Ambrosia and enter 120113 at the door. Both the windows and the tires stop bullets."
+      claims: [bulletproof-stallion]
+    - n: 2
+      ru: "Devil's Rope Gauntlet: в Ambrosia заберитесь на крышу Hog Stars Garage за мойкой Big Joe's Car Wash и спрыгните в открытый люк. Внутри байкеры. Пули держат стёкла."
+      en: "Devil's Rope Gauntlet: in Ambrosia, climb onto the roof of Hog Stars Garage behind Big Joe's Car Wash and drop through the open skylight. There are bikers inside. The windows stop bullets."
+      claims: [bulletproof-gauntlet]
+    - n: 3
+      ru: "Bourbon Windsor: зайдите в Sound4Sound Studio в Stockyard сзади, через большую дверь. Машина в фотостудии. Поднимите крышу до выезда: без неё стёкла не закроют."
+      en: "Bourbon Windsor: enter Sound4Sound Studio in Stockyard from the back, through the large door. The car is in the photo studio. Raise the roof before you leave: without it the windows won't cover you."
+      claims: [bulletproof-windsor, sound4sound-rear-door]
+    - n: 4
+      ru: "Tsunami Zorrusso: угоняйте её в главе 4, раньше машину не зарегистрировать. Нужен Key Cloner. В гараже особняка на юге Peacock Estates нажмите у водительской двери треугольник, выберите Clone Key и ведите правый стик, пока полоска не заполнится. Пули держат только шины."
+      en: "Tsunami Zorrusso: steal it in Chapter 4, since you can't register it earlier. You need the Key Cloner. In the mansion garage in the south of Peacock Estates, press Triangle at the driver's door, pick Clone Key and work the right stick until the bar fills. Only the tires stop bullets."
+      claims: [zorrusso-advanced-tracker, bulletproof-zorrusso, crime-key-cloner-use]
+    - n: 5
+      ru: "Зарегистрируйте машину, чтобы не потерять: нужно свободное место в гараже. Stallion стоит $10 650, Gauntlet $8 500, Windsor $9 500, Zorrusso около $87 000."
+      en: "Register the car so you don't lose it: you need a free garage slot. The Stallion costs $10,650, the Gauntlet $8,500, the Windsor $9,500 and the Zorrusso about $87,000."
+      claims: [bulletproof-stallion-price, bulletproof-gauntlet, bulletproof-windsor, bulletproof-zorrusso, registered-car-recover, vehicles-garage-space-needed]
+  when:
+    ru: "Регистрировать машины можно с главы 2. Key Cloner для Zorrusso дают в главе 3, а зарегистрировать её получится в главе 4."
+    en: "You can register cars from Chapter 2. You get the Key Cloner for the Zorrusso in Chapter 3, and you can register that car in Chapter 4."
+    claims: [registration-unlocks-ch2, crime-ch1-smash-only, zorrusso-advanced-tracker]
+  if_missed:
+    ru: "Не продавайте Gauntlet и Windsor: на точках банд они второй раз не появятся."
+    en: "Don't sell the Gauntlet or the Windsor: they won't appear at the gang sites again."
+    claims: [bulletproof-dont-sell]
+  tip:
+    ru: "Не меняйте заводские стёкла и не ставьте Full Kit: защита может пропасть."
+    en: "Don't replace the factory windows or fit a Full Kit: the protection may go."
+    claims: [bulletproof-keep-parts]
+  mark:
+    fact: no-armour-upgrade
+  covers:
+    facts:
+      - bulletproof-stallion
+      - bulletproof-gauntlet
+      - bulletproof-windsor
+      - sound4sound-rear-door
+      - bulletproof-zorrusso
+      - zorrusso-advanced-tracker
+      - bulletproof-keep-parts
+      - bulletproof-dont-sell
+      - bulletproof-stallion-price
+  spoiler: 2
+  chapter_min: 2
+
+- id: find-wyman-wrecks
+  topic: vehicles-story
+  title:
+    ru: "Соберите с Уайманом пять машин (Ultimate Edition)"
+    en: "Build five cars with Wyman (Ultimate Edition)"
+  reward:
+    ru: "Пять редких машин"
+    en: "Five rare vehicles"
+    claims: [story-wyman-classic-cars]
+  why:
+    ru: "Из обломков соберут '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car и '72 Deviant."
+    en: "The wrecks turn into a '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car and '72 Deviant."
+    claims: [story-wyman-classic-cars]
+  steps:
+    - n: 1
+      ru: "Заберите Dominator Buggy из Paradise Garage на окраине Watson Bay и дождитесь сообщения Уаймана."
+      en: "Collect the Dominator Buggy from Paradise Garage on the edge of Watson Bay and wait for Wyman's text."
+      claims: [story-dominator-buggy, story-wyman-classic-cars]
+    - n: 2
+      ru: "Отсканируйте три '67 Transgressor в Port Gellhorn: зажмите вверх на крестовине, наведите камеру и нажмите R1. Они в трейлерном парке к северу от Sarena's Bargain Store, в гараже за голубым домом на Gellhorn Ave и за Dirt Merchants на юге."
+      en: "Scan three '67 Transgressors in Port Gellhorn: hold D-pad up, frame the car and press R1. They're in the trailer park north of Sarena's Bargain Store, in the garage behind a blue house on Gellhorn Ave, and behind Dirt Merchants in the south."
+      claims: [wyman-transgressor-wrecks, waink-how-to-scan]
+    - n: 3
+      ru: "Подождите примерно игровые сутки и оплатите запрос Уаймана в BuckMe: $1 500. Столько же стоят Riata, Mamba GT и Reynolds Kit Car. Машины идут по одной, поэтому сначала найдите все развалины текущей."
+      en: "Wait about one in-game day and pay Wyman's BuckMe request: $1,500. The Riata, Mamba GT and Reynolds Kit Car cost the same. Cars come one at a time, so find all the wrecks of the current one first."
+      claims: [wyman-wait-a-day, wyman-build-prices, story-wyman-classic-cars, wyman-one-at-a-time]
+    - n: 4
+      ru: "Отсканируйте три '70 Riata: под домом на сваях у воды в Key Lento, у последнего дома на Cangrejo St в Southwind и за заброшенной заправкой к северу от Grassrivers Cafe & Deli."
+      en: "Scan three '70 Riatas: under a waterfront stilt house in Key Lento, at the last house on Cangrejo St in Southwind, and behind the abandoned gas station north of Grassrivers Cafe & Deli."
+      claims: [wyman-riata-wrecks]
+    - n: 5
+      ru: "Отсканируйте четыре '64 Mamba GT: в гараже фермы к северу от Leonida State Prison, в гараже позади заправки Xero в Ambrosia, в пруду у трассы Thrillbilly Mud Club и в воде под сломанным мостом к востоку от Bonanza."
+      en: "Scan four '64 Mamba GTs: in a farmhouse garage north of Leonida State Prison, in a garage behind the Xero gas station in Ambrosia, in the pond by the Thrillbilly Mud Club track, and in the water under the broken bridge east of Bonanza."
+      claims: [wyman-mamba-wrecks]
+    - n: 6
+      ru: "Отсканируйте четыре Reynolds Kit Car: в гараже Willie's Service Center в Salton, рядом с Pay 'n' Spray в Watson Bay, в гараже дома на северо-западе Capri и во дворе дома на севере Casanova Island."
+      en: "Scan four Reynolds Kit Cars: in the garage of Willie's Service Center in Salton, next to the Pay 'n' Spray in Watson Bay, in a house garage in northwestern Capri, and in the yard of a house in the north of Casanova Island."
+      claims: [wyman-kit-car-wrecks]
+    - n: 7
+      ru: "Пятую Reynolds Kit Car отсканируйте в контейнере SCOOP на пляже Wild Hog Point, к западу от Port Gellhorn. Его вскрывают резаком Cut-off Tool, а резак дают по сюжету в главе 3."
+      en: "Scan the fifth Reynolds Kit Car in the SCOOP container on the beach at Wild Hog Point, west of Port Gellhorn. It opens with the Cut-off Tool, which you get in the story in Chapter 3."
+      claims: [wyman-kit-car-wrecks, wyman-kit-car-cutter]
+    - n: 8
+      ru: "Дождитесь звонка Уаймана и заплатите за '72 Deviant: для неё ничего сканировать не надо. По двум гайдам она стоит $1 000, по третьему $1 500."
+      en: "Wait for Wyman's call and pay for the '72 Deviant: it needs no scans. Two guides put it at $1,000, a third at $1,500."
+      claims: [wyman-deviant-price, wyman-deviant-call, story-wyman-classic-cars]
+    - n: 9
+      ru: "Заберите готовые машины на свалке Уаймана у Capri и зарегистрируйте те, что хотите вызывать через Scooter Bros."
+      en: "Collect the finished cars at Wyman's scrapyard by Capri, and register the ones you want to call via Scooter Bros."
+      claims: [story-wyman-cars-register]
+  where:
+    ru: "Начинается всё в Paradise Garage на северо-восточной окраине Watson Bay."
+    en: "It starts at Paradise Garage on the northeastern edge of Watson Bay."
+    claims: [story-dominator-buggy]
+    location: vehicle-buggy-paradise-garage
+  when:
+    ru: "С главы 2, после Thrillbillies. Только в Ultimate Edition."
+    en: "From Chapter 2, after Thrillbillies. Ultimate Edition only."
+    claims: [story-dominator-buggy, story-wyman-classic-cars]
+  tip:
+    ru: "Не откладывайте до главы 4: по одному из гайдов, тогда деньги Уайману могут не отправиться. Сбой бывает не у всех: у авторов другого гайда оплата прошла и после титров."
+    en: "Don't leave it until Chapter 4: one guide reports that you may then be unable to send Wyman the money. Not everyone gets this bug: the authors of another guide paid him even after the credits."
+    claims: [wyman-payment-bug]
+  mark:
+    fact: story-wyman-classic-cars
+  covers:
+    facts:
+      - story-wyman-cars-register
+      - wyman-transgressor-wrecks
+      - wyman-riata-wrecks
+      - wyman-mamba-wrecks
+      - wyman-kit-car-wrecks
+      - wyman-kit-car-cutter
+      - wyman-build-prices
+      - wyman-wait-a-day
+      - wyman-deviant-call
+      - wyman-payment-bug
+      - wyman-one-at-a-time
+      - wyman-deviant-price
+  spoiler: 2
+  chapter_min: 2
+
+- id: get-jason-pickup-back
+  topic: vehicles-story
+  title:
+    ru: "Верните пикап Джейсона после сюжета"
+    en: "Get Jason's pickup back after the story"
+  reward:
+    ru: "Пикап и место в гараже"
+    en: "The pickup and a garage slot"
+    claims: [story-ganado-return, story-ganado-tuning]
+  why:
+    ru: "Vapid '70 Ganado вернётся с тюнингом из главы 1, а в гараже McClane появится место ещё на одну машину."
+    en: "The Vapid '70 Ganado comes back with your Chapter 1 upgrades, and the McClane garage gives you one more slot."
+    claims: [story-ganado-return, story-ganado-tuning]
+  steps:
+    - n: 1
+      ru: "Пройдите сюжет и езжайте в Hamlet, к оружейному магазину Big Shots у Palmetto Avenue."
+      en: "Finish the story and go to Hamlet, to the Big Shots gun store off Palmetto Avenue."
+      claims: [story-ganado-return]
+    - n: 2
+      ru: "Встаньте лицом ко входу в магазин, идите в переулок слева и откройте дверь гаража."
+      en: "Face the store entrance, take the alley on the left and open the garage door."
+      claims: [story-ganado-alley]
+    - n: 3
+      ru: "Сядьте в пикап. Регистрировать его не нужно: он сам попадёт в список ваших машин."
+      en: "Get in the pickup. You don't have to register it: it goes straight onto your list of vehicles."
+      claims: [story-ganado-auto-owned]
+    - n: 4
+      ru: "Зайдите в заднюю комнату гаража и возьмите со стола пистолет Brian's 1922."
+      en: "Go to the back room of the garage and take the Brian's 1922 pistol from the desk."
+      claims: [unique-brians-1922]
+  where:
+    ru: "Гараж McClane на востоке Hamlet, рядом с Big Shots."
+    en: "The McClane garage in eastern Hamlet, next to Big Shots."
+    claims: [story-ganado-return]
+    location: vehicle-ganado-mcclane
+  when:
+    ru: "После сюжета."
+    en: "After the story."
+    claims: [story-ganado-return]
+  mark:
+    fact: story-ganado-return
+  covers:
+    facts:
+      - story-ganado-tuning
+      - story-ganado-alley
+      - story-ganado-auto-owned
+      - unique-brians-1922
+  spoiler: 2
+  chapter_min: 5
+
+- id: buy-eight-garages
+  topic: safehouses-garages
+  title:
+    ru: "Купите восемь гаражей для Little Boxes"
+    en: "Buy the eight garages for Little Boxes"
+  reward:
+    ru: "Бронзовый трофей Little Boxes"
+    en: "The bronze Little Boxes trophy"
+    claims: [garage-little-boxes, garages-for-sale-eight]
+  why:
+    ru: "Засчитывают только восемь гаражей из приложения, бесплатные из сюжета не в счёт."
+    en: "Only the eight garages from the app count, the free ones from the story don't."
+    claims: [garage-little-boxes]
+  steps:
+    - n: 1
+      ru: "Пройдите миссию Daily Driver в главе 2: она откроет приложение Vice City Real Estate."
+      en: "Finish the Chapter 2 mission Daily Driver: it unlocks the Vice City Real Estate app."
+      claims: [daily-driver-free-garage]
+    - n: 2
+      ru: "Достаньте телефон (вверх на крестовине), откройте Vice City Real Estate и купите самые дешёвые: Mitchell Auto Center за $5 000, Persistence Road за $9 500 и 7th Avenue за $15 000."
+      en: "Take out your phone (D-pad up), open Vice City Real Estate and buy the cheapest ones: Mitchell Auto Center for $5,000, Persistence Road for $9,500 and 7th Avenue for $15,000."
+      claims: [controls-default-general, garages-for-sale-eight, garage-price-list]
+    - n: 3
+      ru: "Купите Store n' Bolt за $21 000. Если в приложении его нет, вернитесь к нему в главе 3: источники расходятся, когда он появляется."
+      en: "Buy Store n' Bolt for $21,000. If the app doesn't list it, come back in Chapter 3: sources disagree on when it appears."
+      claims: [garage-price-list, garages-unlock-gradually]
+    - n: 4
+      ru: "Купите Wyatt Motors за $27 000 и Vela Rota Drive за $30 000."
+      en: "Buy Wyatt Motors for $27,000 and Vela Rota Drive for $30,000."
+      claims: [garage-price-list]
+    - n: 5
+      ru: "Купите Bonita Court за $42 500 и Atlantic Court за $50 000: с ними будет все восемь."
+      en: "Buy Bonita Court for $42,500 and Atlantic Court for $50,000: that makes all eight."
+      claims: [garage-price-list, garages-for-sale-eight]
+  where:
+    ru: "Приложение Vice City Real Estate в телефоне."
+    en: "The Vice City Real Estate app on your phone."
+    claims: [garages-for-sale-eight, phone-apps-list]
+  when:
+    ru: "С главы 2, после миссии Daily Driver."
+    en: "From Chapter 2, after the mission Daily Driver."
+    claims: [daily-driver-free-garage]
+    after: daily-driver
+  tip:
+    ru: "Если вы и так копите в Family Savings, сначала доберитесь до цели $100 000: все гаражи подешевеют на 20%, и восемь обойдутся в $160 000 вместо $200 000. Ради одной скидки копить не стоит: снять эти деньги нельзя."
+    en: "If you're saving in Family Savings anyway, reach the $100,000 goal first: garages get 20% cheaper, and all eight cost $160,000 instead of $200,000. Don't save up just for the discount: you can't withdraw that money."
+    claims: [garage-prices, ch1-family-savings-survives]
+  mark:
+    fact: garage-little-boxes
+  covers:
+    facts:
+      - garages-for-sale-eight
+      - garage-prices
+      - garage-price-list
+      - garage-gold-price
+      - garages-unlock-gradually
+      - daily-driver-free-garage
+  spoiler: 2
+  chapter_min: 2
+
+- id: register-ten-vehicles
+  topic: vehicles
+  title:
+    ru: "Зарегистрируйте 10 машин для On the Spot"
+    en: "Register 10 vehicles for On the Spot"
+  reward:
+    ru: "Бронзовый трофей On the Spot"
+    en: "The bronze On the Spot trophy"
+    claims: [trophy-on-the-spot]
+  steps:
+    - n: 1
+      ru: "Пройдите миссию Moses в главе 2: она откроет приложение Scooter Bros, а Мозес начнёт регистрировать машины. Первую он зарегистрирует бесплатно прямо в миссии, поэтому пригоните ту, которую хотите оставить."
+      en: "Finish the mission Moses in Chapter 2: it unlocks the Scooter Bros app, and Moses starts registering cars. He registers the first one for free during the mission itself, so bring a car you want to keep."
+      claims: [vehicles-scooter-bros, registration-unlocks-ch2, ch2-moses-mission, first-registration-free]
+    - n: 2
+      ru: "Освободите место: каждой машине нужно своё. Гараж Station за миссию Daily Driver даёт одно, каждый из восьми покупных ещё по одному, всего девять. Десятое место, гараж на Del Rio Boulevard, открывает ноутбук Ванессы, но только в главе 3. Не успели: продайте в Pay 'n' Spray одну из своих машин, и место освободится."
+      en: "Make room: every vehicle needs its own slot. The Station garage from the mission Daily Driver gives you one, and each of the eight you can buy adds one more: nine in all. The tenth, a garage on Del Rio Boulevard, comes with Vanessa's laptop, but only in Chapter 3. If you missed it, sell one of your cars at a Pay 'n' Spray to free a slot."
+      claims: [vehicles-garage-space-needed, daily-driver-free-garage, garages-for-sale-eight, ch3-vanessa-laptop-growler, ch3-growler-gone-after, vehicles-sell-registered]
+    - n: 3
+      ru: "Найдите машину или мотоцикл попроще: чем дешевле транспорт, тем дешевле регистрация. Просканируйте его в WAiNK (зажмите вверх на крестовине, потом R1): в главе 2 нужен транспорт без трекера."
+      en: "Find a modest car or motorcycle: the cheaper it is, the cheaper the registration. Scan it with WAiNK (hold D-pad up, then R1): in Chapter 2 you need one with no tracker."
+      claims: [vehicles-registration-price-range, vehicles-motorbikes-register, waink-how-to-scan, moses-no-tracker-only, standard-tracker-pay-n-spray]
+    - n: 4
+      ru: "Пригоните его к Мозесу в Watkins Auto Parts, перекрасьте и зарегистрируйте. После миссии это уже платно."
+      en: "Bring it to Moses at Watkins Auto Parts, respray it and register it. After the mission you pay for this."
+      claims: [moses-watkins-place, respray-before-registration, first-registration-free]
+    - n: 5
+      ru: "С главы 3 регистрируйте и машины со стандартным трекером: это делают в Pay 'n' Spray."
+      en: "From Chapter 3 you can also register cars with a standard tracker: go to a Pay 'n' Spray."
+      claims: [standard-tracker-pay-n-spray]
+    - n: 6
+      ru: "Повторяйте, пока не наберёте 10 регистраций."
+      en: "Repeat until you have 10 registrations."
+      claims: [trophy-on-the-spot]
+  where:
+    ru: "Watkins Auto Parts в Port Gellhorn, угол US-9 и Cavalry Street."
+    en: "Watkins Auto Parts in Port Gellhorn, on the corner of US-9 and Cavalry Street."
+    claims: [moses-watkins-place]
+    location: shop-moses-watkins
+  when:
+    ru: "С главы 2, после миссии Moses."
+    en: "From Chapter 2, after the mission Moses."
+    claims: [vehicles-scooter-bros]
+    after: moses
+  tip:
+    ru: "Восемь купленных гаражей заодно дают трофей Little Boxes."
+    en: "Buying all eight garages also earns the Little Boxes trophy."
+    claims: [garage-little-boxes]
+  mark:
+    fact: trophy-on-the-spot
+  spoiler: 2
+  chapter_min: 3
+
+- id: tune-your-car
+  topic: vehicle-tuning
+  title:
+    ru: "Улучшите машину в мастерской"
+    en: "Upgrade your car at a mod shop"
+  why:
+    ru: "Двигатель, коробка передач и нитро делают машину быстрее, каркас и бамперы крепче."
+    en: "The engine, transmission and nitrous make the car faster, a roll cage and bumpers make it tougher."
+    claims: [tuning-performance-first, vehicles-nitrous, tuning-roll-cage]
+  steps:
+    - n: 1
+      ru: "Зарегистрируйте машину у Мозеса: с незарегистрированной тюнинг может пропасть, а угнанную с трекером мастерская вообще не возьмёт."
+      en: "Register the car with Moses: an unregistered one can lose its upgrades, and the shop won't take a stolen one with a tracker at all."
+      claims: [registration-unlocks-ch2, vehicles-tuning-lost-unregistered, modshops-tracker-register-first]
+    - n: 2
+      ru: "Почините машину: на битую мастерская детали не поставит."
+      en: "Repair the car: the shop won't fit parts to a damaged one."
+      claims: [modshops-repair-first]
+    - n: 3
+      ru: "Найдите на карте синий гаечный ключ: в этой мастерской есть все детали для класса вашей машины."
+      en: "Find the blue wrench on the map: that shop has the full catalog for your car's class."
+      claims: [modshops-specialist-blue-wrench]
+    - n: 4
+      ru: "Начните с двигателя и коробки передач, внешность оставьте на потом. До покупки меню покажет, что изменит деталь."
+      en: "Start with the engine and transmission, and leave looks for later. Before you buy, the menu shows what a part changes."
+      claims: [tuning-performance-first, modshops-stat-preview]
+    - n: 5
+      ru: "Поставьте нитро за $5 000: Performance > Boost. На ходу его включает L3."
+      en: "Fit nitrous for $5,000 under Performance > Boost. Press L3 to use it while driving."
+      claims: [vehicles-nitrous, controls-default-vehicle]
+    - n: 6
+      ru: "Подберите шины под дорогу: трековые для асфальта, внедорожные для бездорожья."
+      en: "Match the tires to the road: track ones for asphalt, off-road ones for rough ground."
+      claims: [tuning-tyres-by-road]
+    - n: 7
+      ru: "Добавьте каркас безопасности и усиленные бамперы: с ними машина крепче при столкновениях."
+      en: "Add a roll cage and reinforced bumpers: they make the car sturdier in collisions."
+      claims: [tuning-roll-cage]
+  where:
+    ru: "В Port Gellhorn три мастерских: Whisler Motorsport, Dirt Merchants и Wasteland Off-Road. В Key Lento есть Coastal Auto Care."
+    en: "Port Gellhorn has three mod shops: Whisler Motorsport, Dirt Merchants and Wasteland Off-Road. Key Lento has Coastal Auto Care."
+    claims: [mod-shops-outside-vice-city]
+    location: shop-whisler
+  when:
+    ru: "С главы 2, после миссии Moses: до неё машину негде зарегистрировать."
+    en: "From Chapter 2, after the mission Moses: before it there is nowhere to register a car."
+    claims: [registration-unlocks-ch2, ch1-cars-not-kept]
+    after: moses
+  tip:
+    ru: "Держите деньги на счёте BuckMe: часть дорогих деталей за наличные не продают."
+    en: "Keep money in your BuckMe account: some pricier parts can't be bought with cash."
+    claims: [modshops-bank-account]
+  mark:
+    fact: tuning-performance-first
+  covers:
+    facts:
+      - modshops-repair-first
+      - modshops-tracker-register-first
+      - modshops-specialist-blue-wrench
+      - modshops-stat-preview
+      - modshops-bank-account
+      - vehicles-nitrous
+      - tuning-tyres-by-road
+      - tuning-roll-cage
+      - vehicles-tuning-lost-unregistered
+  spoiler: 2
+  chapter_min: 2

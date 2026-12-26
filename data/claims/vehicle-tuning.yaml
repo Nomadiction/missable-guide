@@ -335,12 +335,12 @@ claims:
     statement:
       ru: "Pay 'n' Spray в Леониде 19."
       en: "There are 19 Pay 'n' Spray garages in Leonida."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-25
     sources:
       - source: gtawiki-pay-n-spray
         note: "19"
@@ -348,13 +348,8 @@ claims:
         note: "19"
       - source: spawningpoint-customisation
         note: "19"
-    variants:
-      - statement:
-          ru: "Pay 'n' Spray 14."
-          en: "There are 14 Pay 'n' Spray garages."
-        sources:
-          - source: finalboss-mod-shops
-            note: "Перечислены 14"
+      - source: powerpyx-pay-n-spray
+        note: "19, пронумерованы"
 
   - id: no-armour-upgrade
     statement:
@@ -537,3 +532,67 @@ claims:
         note: "Города и места"
       - source: gtadb-landmarks
         note: "Названия и места"
+
+  - id: tuning-performance-first
+    statement:
+      ru: "Сначала тратьтесь на ходовые качества, а не на внешность. Начните с двигателя и коробки передач, их улучшают в паре."
+      en: "Spend on performance before looks. Start with the engine and the transmission, and upgrade them together."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-customization
+        note: "Сначала то, что улучшает езду, коробка вместе с двигателем"
+      - source: neonlights-customization
+        note: "Двигатель и коробка первыми, внешность потом"
+
+  - id: tuning-tyres-by-road
+    statement:
+      ru: "Шины и подвеску подбирайте под дорогу: трековые держат на асфальте, но хуже едут по бездорожью, внедорожные рассчитаны как раз на него."
+      en: "Match tires and suspension to the road: track ones grip asphalt but handle worse off-road, while off-road ones are made for it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-customization
+        note: "Трековая настройка сильно портит бездорожье"
+      - source: neonlights-customization
+        note: "Слики держат на асфальте и плохи на траве и грунте, внедорожные наоборот"
+
+  - id: tuning-roll-cage
+    statement:
+      ru: "Каркас безопасности и усиленные бамперы делают машину крепче при столкновениях."
+      en: "A roll cage and reinforced bumpers make a car sturdier in collisions."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-customization
+        note: "Каркас недорогой и поднимает Strength, бамперы для пикапов и внедорожников"
+      - source: neonlights-customization
+        note: "Советует их для машины, на которой уходят от погони"
+
+  - id: tuning-skip-ganado-ch1
+    statement:
+      ru: "В главе 1 не тратьте много на тюнинг Ganado, пикапа Джейсона: в конце главы вы его потеряете."
+      en: "Don't spend much on tuning the Ganado, Jason's pickup, in Chapter 1: you lose it when the chapter ends."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-mod-shops
+        note: "Не тратиться на Ganado в главе 1"
+      - source: neonlights-customization
+        note: "Не вкладываться в Ganado в главе 1"

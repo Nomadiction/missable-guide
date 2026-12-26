@@ -16,7 +16,7 @@ describe('patches page', () => {
     const updates = within(screen.getByRole('list', { name: 'Обновления' })).getAllByRole('listitem');
     // A date never breaks between its words.
     expect(updates.map((row) => row.textContent)).toEqual([
-      'Обновление 930.087.001, заметки Rockstar (откроется в браузере)8\u00a0декабря\u00a02026\u00a0г.',
+      'Обновление 930.087.0018\u00a0декабря\u00a02026\u00a0г.Заметки Rockstar (откроется в браузере)',
       'Обновление PS5 01.002.00230\u00a0ноября\u00a02026\u00a0г.',
     ]);
   });
@@ -25,7 +25,7 @@ describe('patches page', () => {
     renderAppAt('/settings/patches');
     const links = within(await screen.findByRole('list', { name: 'Обновления' })).getAllByRole('link');
     expect(links.map((link) => [link.textContent, link.getAttribute('href')])).toEqual([
-      ['заметки Rockstar (откроется в браузере)', PATCH_NOTES_URL],
+      ['Заметки Rockstar (откроется в браузере)', PATCH_NOTES_URL],
     ]);
   });
 });

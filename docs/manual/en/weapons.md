@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 1.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-26.
 
 ## Tips
 
@@ -47,6 +47,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - According to Rockstar's notes, the November 30 patch entry fixes weapon bugs: you couldn't take custom weapons into missions, weapons floated or failed to equip, you couldn't hand a weapon to your partner, some models couldn't be bought, and long-range shots did no damage. Sources: [Rockstar Support, Title Update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s). Confidence: high.
 - Ordinary gun stores in Vice-Dale County: Tequesta Guns & Ammo in Tequesta, Jackson Firearms in Balsero, Vice City Gun & Pawn in Rockridge and Hamlet Traders in Hamlet. They have less choice than Expanded stores. Sources: [KeenGamer, All 24 Gun Store Locations](https://www.keengamer.com/articles/guides/gta-6-all-24-gun-store-locations-and-where-to-buy-lmgs-snipers-and-launchers/), [PowerPyx, All Ammu-Nation gun stores](https://powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations), [gtadb.org, landmarks of the GTA VI map (gtadb.org and all contributors)](https://github.com/rolux/gtadb.org/blob/main/map/data/6/landmarks.json). Confidence: medium.
 - Outside Vice-Dale County, guns are sold at Barrage Gun Supply in Southwind, Guns Aplenty! in Watson Bay, Richardson Hunting Supplies on US-82, Pawn & Gun in Port Gellhorn and Rusty Willis Jr. Hunting Supplies in Lummox County. Two of them are Hunting stores: Guns Aplenty! and Rusty Willis Jr. Sources: [KeenGamer, All 24 Gun Store Locations](https://www.keengamer.com/articles/guides/gta-6-all-24-gun-store-locations-and-where-to-buy-lmgs-snipers-and-launchers/), [PowerPyx, All Ammu-Nation gun stores](https://powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations), [gtadb.org, landmarks of the GTA VI map (gtadb.org and all contributors)](https://github.com/rolux/gtadb.org/blob/main/map/data/6/landmarks.json). Confidence: medium.
+- A suppressor is one of the best early purchases: you can afford one from the start, and the Ammu-Nation in Key Lento sells them. Sources: [KeenGamer, First Things to Do When Starting GTA 6](https://www.keengamer.com/articles/guides/gta-6-first-things-to-do-when-starting-the-game/), [Red Bull, GTA 6 beginner's guide: Essential tips and hidden mechanics](https://www.redbull.com/us-en/gta-6-beginners-guide). Confidence: medium.
 
 ## Disputed
 

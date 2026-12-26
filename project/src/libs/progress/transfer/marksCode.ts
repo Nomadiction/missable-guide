@@ -20,10 +20,9 @@ export async function encodeMarks(marks: SavedMarks): Promise<string> {
 
 // The marks of a pasted code, or what is wrong with it.
 export async function decodeMarks(code: string): Promise<SavedMarks | MarksCodeProblem> {
-  // A messenger may break a long line, and a player may copy a space with it.
-  const text = code.replace(/\s+/g, '');
-  const prefix = [PACKED_PREFIX, PLAIN_PREFIX].find((candidate) => text.startsWith(candidate));
-  if (!prefix || text.length > MAX_CODE_LENGTH) {
+  const text = findCode(code);
+  const prefix = [PACKED_PREFIX, PLAIN_PREFIX].find((candidate) => text?.startsWith(candidate));
+  if (!text || !prefix || text.length > MAX_CODE_LENGTH) {
     return 'not-a-code';
   }
   const unpacker = prefix === PACKED_PREFIX ? makeStream(() => new DecompressionStream(COMPRESSION)) : null;
@@ -37,6 +36,13 @@ export async function decodeMarks(code: string): Promise<SavedMarks | MarksCodeP
   } catch {
     return 'not-a-code';
   }
+}
+
+// The code alone out of what was pasted: a copied message may bring words before it, and a messenger may break the
+// long line.
+function findCode(pasted: string): string | null {
+  const start = [PACKED_PREFIX, PLAIN_PREFIX].map((prefix) => pasted.indexOf(prefix)).find((index) => index >= 0);
+  return start === undefined ? null : pasted.slice(start).replace(/\s+/g, '');
 }
 
 // Null on an engine without the stream, or with one that does not know this format yet.

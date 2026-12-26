@@ -1,10 +1,12 @@
-import type { ReactNode, Ref } from 'react';
+import type { MouseEvent, ReactNode, Ref } from 'react';
 
 export interface ButtonProps {
   children: ReactNode;
   variant?: 'primary' | 'secondary';
   type?: 'button' | 'submit';
   disabled?: boolean;
+  // Its action is on the way: a press does nothing, but unlike a disabled button it keeps the focus.
+  waiting?: boolean;
   // As wide as the column, for the one main action of a screen.
   wide?: boolean;
   // Makes it a toggle: screen readers say whether it is on, and the label stays the same in both states.
@@ -19,11 +21,15 @@ export interface ButtonProps {
   ref?: Ref<HTMLButtonElement>;
 }
 
+// A press on a submit button would still send its form.
+const ignorePress = (event: MouseEvent) => event.preventDefault();
+
 export function Button({
   children,
   variant = 'primary',
   type = 'button',
   disabled = false,
+  waiting = false,
   wide = false,
   pressed,
   expanded,
@@ -40,11 +46,12 @@ export function Button({
       data-wide={wide ? '' : undefined}
       type={type}
       disabled={disabled}
+      aria-disabled={waiting || undefined}
       aria-pressed={pressed}
       aria-expanded={expanded}
       aria-controls={controls}
       aria-describedby={describedBy}
-      onClick={onClick}
+      onClick={waiting ? ignorePress : onClick}
     >
       {children}
     </button>

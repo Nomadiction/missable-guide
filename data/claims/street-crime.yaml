@@ -415,15 +415,19 @@ claims:
 
   - id: crime-being-mugged
     statement:
-      ru: "Героя тоже могут ограбить: незнакомец требует деньги, треугольник отдаёт сумму (GIVE MONEY), квадрат отказывает (DECLINE)."
-      en: "You can be mugged too: a stranger demands money, Triangle hands it over (GIVE MONEY), Square refuses (DECLINE)."
-    status: unverified
-    confidence: low
+      ru: "Незнакомец может потребовать у вас деньги. Можно отдать их или отказаться, но тогда вас могут попытаться ограбить."
+      en: "A stranger may demand your money. You can pay or refuse, but then they may try to rob you."
+    status: verified
+    confidence: medium
     spoiler: 0
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-24
     sources:
+      - source: gamerant-500-dollar-npc
+        note: "Отказ кончается попыткой ограбить"
+      - source: gtawiki-random-events-vi
+        note: "Заплатить, отказаться или драться"
       - source: allthings-mugging
         note: "GIVE MONEY и DECLINE"
 

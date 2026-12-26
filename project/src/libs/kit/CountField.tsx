@@ -32,6 +32,12 @@ export function CountField({ label, value, max, addOneLabel, rangeHint, onChange
     }
     setDraft(null);
   };
+  // A tap on a button leaves the focus in the field in Safari, so the typed number may still be waiting here.
+  const raised = (invalid ? value : next) + 1;
+  const addOne = () => {
+    setDraft(null);
+    onChange(raised);
+  };
   const commitOnEnter = (event: KeyboardEvent<HTMLInputElement>) => {
     if (event.key === 'Enter') {
       commit();
@@ -53,7 +59,7 @@ export function CountField({ label, value, max, addOneLabel, rangeHint, onChange
         onBlur={commit}
         onKeyDown={commitOnEnter}
       />
-      <Button variant="secondary" disabled={value >= max} onClick={() => onChange(value + 1)}>
+      <Button variant="secondary" disabled={raised > max} onClick={addOne}>
         +1 <VisuallyHidden>{addOneLabel}</VisuallyHidden>
       </Button>
       {invalid && (

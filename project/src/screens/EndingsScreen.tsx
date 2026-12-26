@@ -5,6 +5,7 @@ import { useStrings } from '../libs/i18n/useStrings';
 import { HintText } from '../libs/kit/HintText';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
+import { useMovedIds } from '../libs/replacements/useMovedIds';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { EndingCard } from '../modules/endings/components/EndingCard';
 import { EndingSpoiler } from '../modules/facts/components/EndingSpoiler';
@@ -27,6 +28,7 @@ export function EndingsScreen() {
 // several endings names the others' conditions, so it stays closed in a block of its own after them.
 function EndingsContent({ bundle }: { bundle: ReadyBundle }) {
   const strings = useStrings();
+  useMovedIds(bundle.manifest.replacements);
   const settings = useChosenSettings();
   const { endings, facts, patches } = bundle.data;
   const sharedIds = new Set(
@@ -39,7 +41,12 @@ function EndingsContent({ bundle }: { bundle: ReadyBundle }) {
   return (
     <>
       {endings.map((ending, index) => (
-        <EndingSpoiler key={ending.id} number={index + 1} label={strings.revealEndingCard}>
+        <EndingSpoiler
+          key={ending.id}
+          number={index + 1}
+          text={strings.closedEnding(index + 1)}
+          label={strings.revealEndingCard}
+        >
           <Section title={ending.title}>
             <EndingCard ending={ending} />
             <EndingFacts

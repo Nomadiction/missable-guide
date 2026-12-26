@@ -258,7 +258,8 @@ claims:
       en: "Valentina handles the money for Raul's crew and collects the marked bills after the bank jobs. She first knocks on the pair's apartment door in Chapter 3."
     status: verified
     confidence: medium
-    spoiler: 1
+    spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11

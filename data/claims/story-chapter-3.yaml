@@ -437,14 +437,14 @@ claims:
 
   - id: ch3-monty-choice
     statement:
-      ru: "В конце The Missing Link сначала дайте Раулю закончить допрос: если убить Монти раньше, вы не узнаете часть сведений для ограбления. Дальше выбор ничего не меняет: если пощадить Монти, его застрелит Андреа."
-      en: "At the end of The Missing Link, let Raul finish questioning Monty first: kill him early and you miss heist information. After that the choice changes nothing: if you spare him, Andrea shoots him."
-    status: disputed
+      ru: "В конце The Missing Link сначала дайте Раулю закончить допрос: если убить Монти раньше, вы не узнаете часть сведений для ограбления. Дальше выбор ничего не меняет: бонус Professional останется, а если пощадить Монти, его застрелит Андреа."
+      en: "At the end of The Missing Link, let Raul finish questioning Monty first: kill him early and you miss heist information. After that the choice changes nothing: you keep the Professional bonus, and if you spare him, Andrea shoots him."
+    status: verified
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-25
     sources:
       - source: keengamer-mission-choices
         note: "Допрос даёт сведения и Professional, иначе Монти стреляет Андреа"
@@ -452,10 +452,5 @@ claims:
         note: "То же, за раннее убийство ограбление принесёт меньше"
       - source: dexerto-fr-monty
         note: "Сведения о хранилище, Андреа стреляет"
-    variants:
-      - statement:
-          ru: "Монти можно опустить на землю или бросить аллигатору, но за убийство вы в любом случае лишитесь бонуса Professional."
-          en: "You can set Monty down or drop him to the alligator, but killing him costs you the Professional bonus either way."
-        sources:
-          - source: vgc-missing-link
-            note: "Оба исхода, убийство без Professional"
+      - source: xboxplay-monty
+        note: "После допроса профиль не страдает, Андреа стреляет"

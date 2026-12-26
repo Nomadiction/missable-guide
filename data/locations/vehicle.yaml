@@ -195,8 +195,8 @@
   vehicle: thrax-andrew-node
   region: starfish-island
   landmark_hint:
-    ru: В гараже особняка на Starfish Island; какого особняка, источники не уточняют.
-    en: In a mansion garage on Starfish Island; sources do not say which mansion.
+    ru: В гараже особняка на южной стороне Starfish Island.
+    en: In a mansion garage on the south side of Starfish Island.
 
 - id: vehicle-penumbra-vespucci
   title:
@@ -210,8 +210,8 @@
   vehicle: penumbra-ff
   region: vespucci-island
   landmark_hint:
-    ru: В гараже виллы на Vespucci Island; какой виллы, источники не уточняют.
-    en: In a villa garage on Vespucci Island; sources do not say which villa.
+    ru: Neptune Circle, вилла за высокой живой изгородью; гараж заперт.
+    en: Neptune Circle, the villa behind a tall hedge; the garage is locked.
 
 - id: vehicle-dodo-sherwin
   title:

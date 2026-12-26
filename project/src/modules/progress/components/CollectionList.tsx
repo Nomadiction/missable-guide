@@ -22,13 +22,14 @@ export function CollectionList({ label, categories, closedSetIds }: CollectionLi
   const openId = searchParams.get(SEARCH_PARAMS.openCollection);
   return (
     <CardList label={label}>
-      {categories.map(({ category, sets, pointCount, hasRoute }) => {
+      {categories.map(({ category, sets, guides, pointCount, hasRoute }) => {
         const isOpen = category.id === openId;
         return (
           <CollectionCard
             key={category.id}
             category={category}
             sets={sets}
+            guides={guides}
             closedSetIds={closedSetIds}
             counts={counts}
             pointCount={pointCount}

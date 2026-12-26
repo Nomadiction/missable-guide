@@ -2,9 +2,9 @@ import { useCallback, useMemo, useState, type ReactNode } from 'react';
 
 import type { BundleLanguage } from '../bundle/bundleTypes';
 import type { KeyValueStorage } from '../storage/keyValueStorage';
+import { type RecordRules, useStoredRecord } from '../storage/useStoredRecord';
+import { joinSettings } from './joinSettings';
 import { SettingsContext } from './SettingsContext';
-import { StaleCopyError } from '../storage/StaleCopyError';
-import { useStoredRead } from '../storage/useStoredRead';
 import { clearSettings, readSettings, writeSettings } from './settingsStore';
 import type { AppSettings } from './settingsTypes';
 
@@ -13,38 +13,54 @@ interface SettingsProviderProps {
   children: ReactNode;
 }
 
-// No answers stored yet: the app shows the first-launch questions.
-const NO_SETTINGS: AppSettings | null = null;
+const SETTINGS: RecordRules<AppSettings | null> = {
+  read: readSettings,
+  write: (storage, settings) => (settings ? writeSettings(storage, settings) : clearSettings(storage)),
+  join: joinSettings,
+  // No answers stored yet: the app shows the first-launch questions.
+  empty: null,
+};
 
 export function SettingsProvider({ storage, children }: SettingsProviderProps) {
-  const { status, value: settings, setValue: setSettings, retry } = useStoredRead(storage, readSettings, NO_SETTINGS);
+  const record = useStoredRecord(storage, SETTINGS);
+  const { status, value: settings, saveFailed, latest, store, storeBeforeShowing, resave, retry } = record;
   const [draftLanguage, setDraftLanguage] = useState<BundleLanguage | null>(null);
 
-  // Shown only once stored, unlike the marks: unsaved first-launch answers must keep the questions on screen.
+  // Unlike a pick, the first answers must keep the questions on screen until they are stored.
   const save = useCallback(
-    async (next: AppSettings) => {
-      await writeSettings(storage, next).catch(async (error: unknown) => {
-        if (!(error instanceof StaleCopyError)) {
-          throw error;
-        }
-        // The answers are a whole new choice made on this screen, so it wins over another device once read afresh.
-        await readSettings(storage);
-        await writeSettings(storage, next);
-      });
-      setSettings(next);
+    async (first: AppSettings) => {
+      await storeBeforeShowing(first);
       setDraftLanguage(null);
     },
-    [storage, setSettings],
+    [storeBeforeShowing],
   );
 
-  const clear = useCallback(async () => {
-    await clearSettings(storage);
-    setSettings(NO_SETTINGS);
-  }, [storage, setSettings]);
+  const change = useCallback(
+    (picked: Partial<AppSettings>) => {
+      if (latest.current) {
+        void store({ ...latest.current, ...picked }).catch(() => undefined);
+      }
+    },
+    [latest, store],
+  );
+
+  // The answers stay in use until they are deleted, or a failed reset would pass for a done one.
+  const clear = useCallback(() => storeBeforeShowing(null), [storeBeforeShowing]);
 
   const value = useMemo(
-    () => ({ status, settings, draftLanguage, setDraftLanguage, save, retry, clear }),
-    [status, settings, draftLanguage, save, retry, clear],
+    () => ({
+      status,
+      settings,
+      draftLanguage,
+      saveFailed,
+      setDraftLanguage,
+      save,
+      change,
+      retrySave: resave,
+      retry,
+      clear,
+    }),
+    [status, settings, draftLanguage, saveFailed, save, change, resave, retry, clear],
   );
   return <SettingsContext value={value}>{children}</SettingsContext>;
 }

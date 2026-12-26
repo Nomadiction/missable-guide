@@ -10,8 +10,5 @@ export function createTelegramStorage(): KeyValueStorage | null {
   const cloud = createCloudStorage();
   const device = readLocalStorage();
   const ownerId = readTelegramUserId();
-  if (!cloud || !device || !ownerId) {
-    return cloud;
-  }
-  return withDeviceCopy(cloud, device, ownerId);
+  return cloud && withDeviceCopy(cloud, ownerId ? device : null, ownerId ?? '');
 }

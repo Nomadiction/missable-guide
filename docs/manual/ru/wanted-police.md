@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 1.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-26.
 
 ## Советы
 
@@ -48,6 +48,12 @@
 - Трофей Hot Together дают, если уйти от 4 звёзд вместе с напарником. Источники: [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/). Уверенность: средняя.
 - Трофей Retail Therapy дают, если вместе с напарником ограбить 3 магазина подряд и не потерять розыск. Источники: [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/). Уверенность: средняя.
 - По заметкам Rockstar от 30 ноября исправлены ошибки с розыском без свидетелей, ростом и спадом уровня, сигнализацией штрафстоянки и уничтожением камер. Запись от 8 декабря исправляет неверно начисленный розыск. Источники: [Rockstar Support, Title Update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s), [Screen Rant, Impound Glitch Fix](https://screenrant.com/gta-6-update-impound-glitch-fix/). Уверенность: высокая.
+- Для трофея Retail Therapy полиция должна гнаться за вами от первого магазина до третьего, поэтому выбирайте магазины рядом друг с другом. Источники: [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [GamesFuze, Rob 3 Shops With Your Partner Guide (Retail Therapy)](https://gamesfuze.com/guides/gta-6-rob-3-shops-with-your-partner-guide-retail-therapy-trophy/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/). Уверенность: средняя.
+- Трофей Retail Therapy приходит не сразу, а примерно через 30 секунд после третьего ограбления. Источники: [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [GamesFuze, Rob 3 Shops With Your Partner Guide (Retail Therapy)](https://gamesfuze.com/guides/gta-6-rob-3-shops-with-your-partner-guide-retail-therapy-trophy/). Уверенность: средняя.
+- Для трофея Retail Therapy удобны три ювелирных магазина в Decor District, на севере Vice City: они стоят рядом. Грабить ювелирные можно с главы 3. Источники: [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [KeenGamer, All 20 Jewelry Store Locations in GTA 6](https://www.keengamer.com/articles/guides/all-20-jewelry-store-locations-in-gta-6/). Уверенность: средняя.
+- Оторваться от полиции для трофея Hot Together помогает железнодорожный туннель к северу от Ambrosia, в Kelly County. Источники: [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/). Уверенность: средняя.
+- Особого места, чтобы набрать 4 звезды для Hot Together, не нужно: хватит любого погрома вдвоём. Источники: [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/). Уверенность: средняя.
+- Если трофей Retail Therapy не пришёл после третьего магазина, грабьте четвёртый, пока розыск не сброшен. Источники: [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [The Click GG, GTA 6 Retail Therapy Trophy](https://www.theclick.gg/?p=128264). Уверенность: низкая.
 
 ## Спорное
 

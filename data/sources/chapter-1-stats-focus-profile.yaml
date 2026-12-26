@@ -157,7 +157,7 @@
 - id: meowdb-profile
   name: meowdb, Criminal Profile
   url: https://meowdb.com/gta6/criminal-profile
-  tier: D
+  tier: C
   kind: guide
   origin: meowdb
   licence: all rights reserved

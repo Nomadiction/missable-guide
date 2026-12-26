@@ -22,6 +22,8 @@
   advice:
     ru: "В задании Papa Audacity продайте DacityCoin на вершине трамплина: после прыжка монета ничего не стоит."
     en: "In Papa Audacity's job, sell your DacityCoin at the top of the ramp: after the jump it is worthless."
+  spoiler: 2
+  chapter_min: 3
   based_on: [sf-dacitycoin]
 
 - id: tip-sf-kirk-best-deal

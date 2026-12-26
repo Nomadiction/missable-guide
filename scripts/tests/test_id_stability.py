@@ -128,11 +128,28 @@ class ReleasedIds(unittest.TestCase):
 
     def test_release_records_every_tracked_kind_under_its_own_key(self):
         # Only the tracked record lists are read, so a stand-in keeps the test free of region and map fixtures.
-        guides = {"g": {"steps": []}}
-        dataset = types.SimpleNamespace(missions={"m": {}}, collectibles={"c": {}}, locations={"l": {}}, guides=guides)
+        guides = {"g": {"steps": [], "mark": {"fact": "guide-mark"}}}
+        claims = {"guide-mark": build_claim("guide-mark"), "plain": build_claim("plain")}
+        dataset = types.SimpleNamespace(
+            missions={"m": {"chapter": 1, "claims": []}},
+            collectibles={"c": {"claims": []}},
+            locations={"l": {}},
+            guides=guides,
+            claims=claims,
+            chapters={},
+        )
         registry = id_stability.add_released_ids({}, dataset)
-        expected = {"missions": ["m"], "collectibles": ["c"], "locations": ["l"], "guides": ["g"]}
+        ids = {"missions": ["m"], "collectibles": ["c"], "locations": ["l"], "guides": ["g"]}
+        expected = {**ids, "facts": ["guide-mark"]}
         self.assertEqual(registry, {**expected, "replacements": [], "guide_steps": {"g": {}}})
+
+    def test_fact_with_a_mark_gone_without_a_replacement_is_reported_and_one_that_lost_its_tick_is_not(self):
+        dataset = build_released_dataset()
+        self.assertEqual(id_stability.check_released_ids({"facts": ["v"]}, dataset), [])
+        self.assertEqual(
+            id_stability.check_released_ids({"facts": ["gone"]}, dataset),
+            ["released facts id 'gone' is gone from data/ and has no replacement"],
+        )
 
     def test_released_guide_gone_without_a_replacement_is_reported(self):
         errors = id_stability.check_released_ids({"guides": ["old-guide"]}, build_released_dataset())
@@ -269,7 +286,7 @@ class RegistryShape(unittest.TestCase):
         text = "replacements:\n- {kind: missions, old: a}\n- {kind: weapons, old: a, new: b}\n"
         registry, errors = self.read_registry_text(text)
         self.assertEqual(registry, {})
-        rule = "needs kind, old and new as text, kind one of missions, collectibles, locations, guides"
+        rule = "needs kind, old and new as text, kind one of missions, collectibles, locations, guides, facts"
         self.assertEqual(errors, [f"released_ids.yaml: replacement {number} {rule}" for number in (1, 2)])
 
     def test_empty_file_is_an_empty_registry(self):

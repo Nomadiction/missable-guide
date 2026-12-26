@@ -3,6 +3,7 @@ import { mapPatchTitles } from '../libs/bundle/mapPatchTitles';
 import { useStrings } from '../libs/i18n/useStrings';
 import { ScreenTitle } from '../libs/kit/ScreenTitle';
 import { Section } from '../libs/kit/Section';
+import { useMovedIds } from '../libs/replacements/useMovedIds';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { classifyFactVisibility } from '../libs/spoilers/classifyFactVisibility';
 import { CheatList } from '../modules/controls/components/CheatList';
@@ -24,6 +25,7 @@ export function CheatsScreen() {
 
 function CheatsContent({ bundle }: { bundle: ReadyBundle }) {
   const strings = useStrings();
+  useMovedIds(bundle.manifest.replacements);
   const settings = useChosenSettings();
   const { data } = bundle;
   const cheats = data.cheats.filter((cheat) => classifyFactVisibility(cheat, settings) === 'shown');
@@ -43,7 +45,7 @@ function CheatsContent({ bundle }: { bundle: ReadyBundle }) {
         </Section>
       )}
       <Section title={strings.cheatsListTitle}>
-        <CheatList label={strings.cheatsListTitle} cheats={cheats} />
+        <CheatList label={strings.cheatsListTitle} cheats={cheats} facts={data.facts} />
       </Section>
       <GroupTopicsSection data={data} group="controls" title={strings.controlsSourcesTitle} />
     </>

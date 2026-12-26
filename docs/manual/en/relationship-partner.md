@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-25.
 
 ## Tips
 
@@ -42,6 +42,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - Each character has their own pocket cash, up to $20,000. You lose it on death or arrest. Sources: [Gfinity, How Do Shared Money, Bank Accounts & Inventories Work](https://www.gfinityesports.com/article/gta-6-how-do-shared-money-bank-accounts-inventories-work), [meowdb, BuckMe](https://meowdb.com/gta6/buckme), [games.gg, GTA 6 Money System Explained](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-system-explained/). Confidence: medium.
 - Each character has their own Strength, Cardio, Focus and Criminal Profile. Sources: [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [Game Rant, How to Unlock Lucia in GTA 6](https://gamerant.com/gta-6-play-as-lucia-switch-characters/), [GTABase, How to Play as Lucia in GTA 6](https://www.gtabase.com/gta-6/articles/how-to-play-as-lucia-in-gta-6), [Red Bull, Criminal Profile Levels Explained](https://www.redbull.com/int-en/gta-6-criminal-profile-levels-explained), [SVG, Criminal Profiles Explained](https://www.svg.com/2323470/gta-6-criminal-profiles-explained/). Confidence: medium.
 - Focus works the same for both characters, but they fight differently in melee: Lucia like a kickboxer, Jason like a street brawler. Sources: [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [Game Rant, How to Unlock Lucia in GTA 6](https://gamerant.com/gta-6-play-as-lucia-switch-characters/). Confidence: medium.
+- After the Chapter 2 mission Coffee Break, Jason and Lucia can roam Leonida and rob stores together. Sources: [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [GamesFuze, Rob 3 Shops With Your Partner Guide (Retail Therapy)](https://gamesfuze.com/guides/gta-6-rob-3-shops-with-your-partner-guide-retail-therapy-trophy/). Confidence: medium.
 
 ## Disputed
 

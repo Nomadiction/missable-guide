@@ -51,10 +51,12 @@ sections:
       - unique-raul-1922-place
       - unique-raul-1922-chapter
       - unique-hunter-cabin-pair
+      - unique-hunter-cabin-together
       - unique-crabshack-vf5
       - unique-marabunta-hobo
       - unique-gang-operation-variants
       - unique-couch-potato-mustang
+      - unique-couch-shot
       - unique-lyle-revolver
       - unique-guardian-es18
       - unique-scrapper-vf5c
@@ -67,6 +69,7 @@ sections:
       - unique-killtelligence-sm69
       - unique-turnt-nipper
       - unique-ufo-snipers
+      - unique-brians-1922
 
 claims:
   - id: unique-weapons-per-store
@@ -258,6 +261,7 @@ claims:
     status: verified
     confidence: medium
     spoiler: 2
+    chapter_min: 3
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
@@ -269,20 +273,22 @@ claims:
 
   - id: unique-raul-1922-chapter
     statement:
-      ru: "Raul's 1922 появляется в кабинете Рауля с начала главы 5."
-      en: "Raul's 1922 appears in Raul's office from the start of Chapter 5."
+      ru: "Raul's 1922 появляется в кабинете Рауля в главе 5."
+      en: "Raul's 1922 appears in Raul's office in Chapter 5."
     status: disputed
     confidence: low
     spoiler: 2
     chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-25
     sources:
       - source: gamespot-unique-weapons
         note: "Глава 5"
       - source: gtabase-rauls-1922
         note: "То же"
+      - source: powerpyx-weapon-variants
+        note: "После Operation Savage Glory в главе 5"
     variants:
       - statement:
           ru: "Raul's 1922 лежит в кабинете Рауля уже после VCIA Takedown, в главе 4."
@@ -324,6 +330,22 @@ claims:
         note: "Хижина у воды и мостки охотничьей хижины"
       - source: screenrant-unique-weapons
         note: "То же"
+
+  - id: unique-hunter-cabin-together
+    statement:
+      ru: "Swamp Bait Akulus и Cruel Huntsman's SM-69 лежат рядом, у двух соседних хижин в болотах Pelican Valley."
+      en: "The Swamp Bait Akulus and the Cruel Huntsman's SM-69 are close to each other, by two neighboring cabins in the Pelican Valley swamps."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: screenrant-unique-weapons
+        note: "Оба у Hunter's Cabin"
+      - source: rankedboost-huntsman
+        note: "Две хижины рядом, оба ствола у большой"
 
   - id: unique-crabshack-vf5
     statement:
@@ -392,6 +414,22 @@ claims:
         note: "Диван на дереве"
       - source: screenrant-unique-weapons
         note: "То же"
+
+  - id: unique-couch-shot
+    statement:
+      ru: "Диван на дереве у трейлера на Tanglewood Lane можно сбить выстрелом."
+      en: "You can shoot down the couch in the tree by the trailer on Tanglewood Lane."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: screenrant-unique-weapons
+        note: "Сбить диван выстрелом"
+      - source: gtaboom-couch-mustang
+        note: "Прострелить верёвку"
 
   - id: unique-shop-variants-prices
     statement:
@@ -770,3 +808,22 @@ claims:
         note: "Aichi, Crimson Palms, Wash Haus"
       - source: xboxplay-snipers
         note: "Aichi, Crimson Palms, здание южнее"
+
+  - id: unique-brians-1922
+    statement:
+      ru: "Пистолет Brian's 1922 лежит на столе в задней комнате гаража McClane в Hamlet. Попасть туда можно после сюжета."
+      en: "Brian's 1922 pistol is on the desk in the back room of the McClane garage in Hamlet. You can get in after the story."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-jason-car
+        note: "За задними дверями, на столе"
+      - source: keengamer-jason-car
+        note: "За синими дверями позади машины, на заваленном столе"
+      - source: svg-ganado
+        note: "Задний кабинет гаража"

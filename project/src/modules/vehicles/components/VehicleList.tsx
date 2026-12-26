@@ -46,7 +46,10 @@ export function VehicleList({ label, vehicles, settings }: VehicleListProps) {
             key={vehicle.id}
             to={buildPath('vehicle', { vehicleId: vehicle.id })}
             title={vehicle.title}
-            {...(isVehicleType(vehicle.type) ? { meta: strings.vehicleTypes[vehicle.type] } : {})}
+            // Most of the list are cars, as its title says, so only what is not one is named.
+            {...(isVehicleType(vehicle.type) && vehicle.type !== 'car'
+              ? { meta: strings.vehicleTypes[vehicle.type] }
+              : {})}
           />
         );
       })}

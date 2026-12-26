@@ -68,6 +68,16 @@ class GuideLines(unittest.TestCase):
         )
         self.assertEqual(collect_guide_errors(guide), [])
 
+    def test_guide_done_inside_a_mission_names_it_and_not_a_deadline_too(self):
+        inside = build_guide("g", when=build_line(during="clear-skies"))
+        self.assertEqual(collect_guide_errors(inside), [])
+        both = build_guide("g", when=build_line(during="clear-skies", before="gone-fishing"))
+        self.assertIn("when names both during and before", " ".join(collect_guide_errors(both)))
+        opened = build_guide("g", when=build_line(after="clear-skies", before="gone-fishing"))
+        self.assertEqual(collect_guide_errors(opened), [])
+        unknown = build_guide("g", when=build_line(during="no-such-mission"))
+        self.assertIn("no-such-mission", " ".join(collect_guide_errors(unknown)))
+
     def test_guide_with_steps_and_a_mark_only_passes(self):
         self.assertEqual(collect_guide_errors(build_guide("bare")), [])
 
@@ -298,6 +308,11 @@ class GuidePage(unittest.TestCase):
         ])
         self.assertIn("Источники: [b1](https://b1.example.test/page)", card)
 
+    def test_mission_a_guide_is_done_in_is_named(self):
+        guide = build_guide("g", when=build_line(during="clear-skies"))
+        page, _ = self.build_manual_parts(guide, missions=[build_mission("clear-skies")])
+        self.assertIn(manual_labels.REFERENCE_LABELS["ru"]["guide_links"]["during"].split("{")[0], page)
+
     def test_hidden_mission_and_point_are_not_named(self):
         guide = build_guide("g", where=build_line(location="house"), when=build_line(before="clear-skies"))
         page, _ = self.build_manual_parts(
@@ -337,7 +352,7 @@ class GuidePage(unittest.TestCase):
     def test_every_line_and_link_has_a_label_and_a_place_on_the_card(self):
         placed = (*manual_guide_page.LINES_ABOVE_STEPS, *manual_guide_page.LINES_BELOW_STEPS)
         self.assertEqual(sorted(placed), sorted(guide_reference.OPTIONAL_LINES))
-        link_keys = sorted(link.key for link in guide_reference.LINE_LINKS.values())
+        link_keys = sorted(link.key for links in guide_reference.LINE_LINKS.values() for link in links)
         for lang, labels in manual_labels.REFERENCE_LABELS.items():
             with self.subTest(lang=lang):
                 self.assertEqual(sorted(labels["guide_lines"]), sorted(guide_reference.OPTIONAL_LINES))

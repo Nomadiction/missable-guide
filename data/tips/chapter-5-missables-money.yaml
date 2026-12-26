@@ -1,11 +1,3 @@
-- id: tip-ch5-plan-checking-before-sunset
-  topic: chapter-5-missables-money
-  priority: 1
-  advice:
-    ru: "До Sunset решите, сколько оставить на текущем счёте: в начале главы 5 он заморожен, а гонорар Эйба $150 000 спишут с него же."
-    en: "Before Sunset, decide how much to keep in checking: it's frozen at the start of Chapter 5, and Abe's $150,000 fee comes out of it."
-  based_on: [ch5-checking-frozen, ch5-abe-fee-150k]
-
 - id: tip-ch5-help-mattia
   topic: chapter-5-missables-money
   priority: 2

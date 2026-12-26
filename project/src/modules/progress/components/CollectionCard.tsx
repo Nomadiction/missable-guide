@@ -1,4 +1,4 @@
-import type { Collectible } from '../../../libs/bundle/bundleTypes';
+import type { Collectible, Guide } from '../../../libs/bundle/bundleTypes';
 import { joinMenuPath } from '../../../libs/bundle/joinMenuPath';
 import { useStrings } from '../../../libs/i18n/useStrings';
 import { Badge } from '../../../libs/kit/Badge';
@@ -16,6 +16,7 @@ import { buildPath } from '../../../libs/routing/buildPath';
 import { FLAG_ON, SEARCH_PARAMS } from '../../../libs/routing/constants/routes';
 import { tapFeedback } from '../../../libs/telegram/tapFeedback';
 import { countFullSets } from '../helpers/countFullSets';
+import { useProgress } from '../../../libs/progress/useProgress';
 import { useUndo } from '../../../libs/undo/useUndo';
 import { summarizeCollection } from '../helpers/summarizeCollection';
 import { sumCollected } from '../helpers/sumCollected';
@@ -27,7 +28,9 @@ export interface CollectionCardProps {
   // The sets the player's chapter does not reach yet. Each keeps its place without its name.
   closedSetIds: ReadonlySet<string>;
   counts: CollectedCounts;
-  // Points of this collection on the map. With none the link is left out.
+  // How to collect it, step by step. Without guides and points the links are left out.
+  guides: Guide[];
+  // Points of this collection on the map.
   pointCount: number;
   hasRoute: boolean;
   onCount: (collectionId: string, count: number) => void;
@@ -42,6 +45,7 @@ export function CollectionCard({
   sets,
   closedSetIds,
   counts,
+  guides,
   pointCount,
   hasRoute,
   onCount,
@@ -50,6 +54,7 @@ export function CollectionCard({
 }: CollectionCardProps) {
   const strings = useStrings();
   const { offerUndo } = useUndo();
+  const { undoCount } = useProgress();
   const summary = summarizeCollection({ category, sets }, counts);
   const count = counts[category.id] ?? 0;
   const markOne = () => {
@@ -57,7 +62,7 @@ export function CollectionCard({
     onCount(category.id, count + 1);
     offerUndo({
       text: strings.countChanged(category.title, count + 1),
-      undo: () => onCount(category.id, count),
+      undo: () => undoCount(category.id, count + 1, count),
     });
   };
   const collected = sumCollected(category, sets, counts);
@@ -109,13 +114,23 @@ export function CollectionCard({
         </BadgeList>
       )}
       <FieldList items={items} />
-      {pointCount > 0 && (
-        <RowList label={strings.collectionOnMap(category.title)}>
-          <LinkRow
-            to={buildPath('map', {}, { [SEARCH_PARAMS.collection]: category.id })}
-            title={strings.collectionOnMapLink}
-            meta={strings.pointCount(pointCount)}
-          />
+      {(guides.length > 0 || pointCount > 0) && (
+        <RowList label={strings.collectionHelp(category.title)}>
+          {guides.map((guide) => (
+            <LinkRow
+              key={guide.id}
+              to={buildPath('guide', { guideId: guide.id })}
+              title={guide.title}
+              meta={strings.guideStepCount(guide.steps.length)}
+            />
+          ))}
+          {pointCount > 0 && (
+            <LinkRow
+              to={buildPath('map', {}, { [SEARCH_PARAMS.collection]: category.id })}
+              title={strings.collectionOnMapLink}
+              meta={strings.pointCount(pointCount)}
+            />
+          )}
           {hasRoute && (
             <LinkRow
               to={buildPath('map', {}, { [SEARCH_PARAMS.collection]: category.id, [SEARCH_PARAMS.route]: FLAG_ON })}

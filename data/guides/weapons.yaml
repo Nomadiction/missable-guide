@@ -20,13 +20,13 @@
       en: "Take the Swamp Bait Akulus in the ruined cabin by the water."
       claims: [unique-hunter-cabin-pair]
     - n: 3
-      ru: "Возьмите Cruel Huntsman's SM-69 на мостках охотничьей хижины."
-      en: "Take the Cruel Huntsman's SM-69 on the walkway of the hunting cabin."
-      claims: [unique-hunter-cabin-pair]
+      ru: "Рядом, на мостках охотничьей хижины, возьмите Cruel Huntsman's SM-69."
+      en: "Close by, take the Cruel Huntsman's SM-69 on the walkway of the hunting cabin."
+      claims: [unique-hunter-cabin-pair, unique-hunter-cabin-together]
   where:
-    ru: "Болота Pelican Valley."
-    en: "The Pelican Valley swamps."
-    claims: [unique-hunter-cabin-pair]
+    ru: "Болота Pelican Valley, две хижины рядом."
+    en: "The Pelican Valley swamps, two cabins close together."
+    claims: [unique-hunter-cabin-pair, unique-hunter-cabin-together]
   when:
     ru: "С главы 1."
     en: "From Chapter 1."
@@ -42,18 +42,30 @@
     ru: "Обчистите заброшенную станцию в Gullet Marsh"
     en: "Loot the abandoned outpost in Gullet Marsh"
   reward:
-    ru: "Crabshack VF5, около $1 100 и гидроцикл"
-    en: "The Crabshack VF5, about $1,100 and a jet ski"
+    ru: "Оружие, деньги и гидроцикл"
+    en: "A weapon, cash and a jet ski"
     claims: [ch1-crab-outpost-loot]
+  why:
+    ru: "На станции лежат Crabshack VF5 и около $1 100, рядом стоит гидроцикл. За краба Брет даст ещё около $20 000."
+    en: "The outpost holds the Crabshack VF5 and about $1,100, with a jet ski next to it. Bret pays about $20,000 more for the crab."
+    claims: [ch1-crab-outpost-loot, hunting-secret-animals]
   steps:
     - n: 1
       ru: "Плывите на лодке к станции в Gullet Marsh: к юго-западу от надписи Pelican Valley на карте, к северу от островов Keys."
       en: "Take a boat to the outpost in Gullet Marsh: southwest of the Pelican Valley label on the map, north of the Keys."
       claims: [ch1-crab-outpost-loot]
+    - n: 9
+      ru: "Обойдите главное здание снаружи, найдите на стене электрощит и включите питание: без него компьютер не работает."
+      en: "Walk around the outside of the main building, find the breaker box on the wall and switch on the power: the computer is dead without it."
+      claims: [ch1-crab-outpost-power]
     - n: 2
       ru: "Введите на компьютере пароль CLEAVES."
       en: "Enter the password CLEAVES on the computer."
       claims: [ch1-crab-outpost-codes]
+    - n: 10
+      ru: "Закройте компьютер: сверху упадёт гигантский краб и прижмёт вас к полу. Стрелять не нужно, нажимайте кнопки, которые показывает экран, и краб убежит."
+      en: "Leave the computer: a giant crab drops from above and pins you down. No need to shoot, just press the buttons shown on the screen and the crab runs off."
+      claims: [ch1-crab-outpost-attack]
     - n: 3
       ru: "Откройте сейф кодом 0072: внутри около $1 100."
       en: "Open the safe with 0072: it has about $1,100."
@@ -63,9 +75,21 @@
       en: "Open the boathouse door with 0212."
       claims: [ch1-crab-outpost-codes]
     - n: 5
-      ru: "Заберите Crabshack VF5, сумку с помеченными купюрами и гидроцикл."
+      ru: "Заберите Crabshack VF5, сумку с мечеными купюрами и гидроцикл."
       en: "Take the Crabshack VF5, the bag of marked bills and the jet ski."
       claims: [ch1-crab-outpost-loot, unique-crabshack-vf5]
+    - n: 6
+      ru: "Пройдите в главе 2 миссию Брета Veteran Hunted: он даст винтовку SM-69. Потом плывите за Джейсона на островок в Wetman Bay, к югу от Fishing Shacks: краб ждёт там."
+      en: "In Chapter 2, finish Bret's mission Veteran Hunted: he gives you the SM-69 rifle. Then take a boat as Jason to the small island in Wetman Bay, south of Fishing Shacks: the crab is there."
+      claims: [hunting-veteran-hunted, hunting-weapons, karkinos-island]
+    - n: 7
+      ru: "Включите Focus (L3+R3) и убейте краба из SM-69 одним выстрелом в красную точку: за целую тушу Брет платит больше."
+      en: "Turn on Focus (L3+R3) and kill the crab with one SM-69 shot to a red spot: Bret pays more for an undamaged carcass."
+      claims: [hunting-carcass-condition, karkinos-weapon]
+    - n: 8
+      ru: "Сфотографируйте тушу и отправьте снимок Брету. За состояние Pristine он заплатит около $20 000."
+      en: "Photograph the carcass and send the picture to Bret. He pays about $20,000 if it's Pristine."
+      claims: [karkinos-island, hunting-secret-animals]
   where:
     ru: "Gullet Marsh в Pelican Valley."
     en: "Gullet Marsh in Pelican Valley."
@@ -80,6 +104,11 @@
     facts:
       - ch1-crab-outpost-loot
       - ch1-crab-outpost-codes
+      - karkinos-island
+      - hunting-secret-animals
+      - ch1-crab-outpost-power
+      - ch1-crab-outpost-attack
+      - karkinos-weapon
   spoiler: 2
   chapter_min: 1
 
@@ -126,9 +155,9 @@
       en: "Find the trailer on Tanglewood Lane in Port Gellhorn: a couch hangs in the tree next to it."
       claims: [unique-couch-potato-mustang]
     - n: 2
-      ru: "Спустите диван с дерева. Чем именно, источники не уточняют."
-      en: "Get the couch down from the tree. Sources don't say how."
-      claims: [unique-couch-potato-mustang]
+      ru: "Сбейте диван с дерева выстрелом."
+      en: "Shoot the couch down from the tree."
+      claims: [unique-couch-potato-mustang, unique-couch-shot]
     - n: 3
       ru: "Сядьте на диван и заберите Couch Potato Mustang .357."
       en: "Sit on the couch and take the Couch Potato Mustang .357."

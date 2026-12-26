@@ -228,14 +228,14 @@ claims:
 
   - id: scuba-gear-vice-city-dock
     statement:
-      ru: "После миссии Island Dreams акваланг можно взять у лавки Кентона в Key Lento, а с главы 3 ещё и бесплатно на причале в Vice City."
-      en: "After the Island Dreams mission you can get scuba gear at Kenton's shop in Key Lento, and from Chapter 3 also for free at a Vice City dock."
+      ru: "После миссии Island Dreams акваланг можно взять у лавки Кентона в Key Lento, а с главы 3 ещё и бесплатно в Vice City, на причале у моста на Rialto Islands."
+      en: "After the Island Dreams mission you can get scuba gear at Kenton's shop in Key Lento, and from Chapter 3 also for free in Vice City, on the dock by the Rialto Islands bridge."
     status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-26
     sources:
       - source: insidergaming-scuba
         note: "Причал у моста на Rialto"
@@ -245,6 +245,8 @@ claims:
         note: "В Island Dreams или на лодке Кентона"
       - source: gameriv-scuba
         note: "После главы 1 у лавки Кентона"
+      - source: gamesgg-scuba
+        note: "На лодке Кентона после Island Dreams комплект есть всегда; в Vice City маленький причал у моста на Rialto Islands"
 
 
   - id: dodo-water-landing
@@ -301,21 +303,23 @@ claims:
 
   - id: black-dragon-rewards
     statement:
-      ru: "За все полёты под мостами дают вертолёт Black Dragon Maverick, за все полёты с ножом самолёт Black Dragon Mallard."
-      en: "Completing the under-the-bridge flights awards the Black Dragon Maverick helicopter, and the knife flights the Black Dragon Mallard plane."
-    status: unverified
-    confidence: low
+      ru: "За все пролёты под мостами дают вертолёт Black Dragon Maverick, а за все пролёты на боку между зданиями самолёт Black Dragon Mallard."
+      en: "Completing every under-the-bridge flight awards the Black Dragon Maverick helicopter, and every knife flight the Black Dragon Mallard plane."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-24
     sources:
+      - source: powerpyx-standout-vehicles
+        note: "Maverick за все пролёты под мостами, Mallard за все пролёты на боку"
+      - source: gtaboss-black-dragon-maverick
+        note: "Maverick за все пролёты"
       - source: allthings-knife-flights
-        note: "Mallard за полёты с ножом"
-      - source: timesaver-stunts
-        note: "Обе награды"
+        note: "Mallard за пролёты на боку"
       - source: gtaboss-black-dragon-mallard
-        note: "Mallard в Sundown"
+        note: "Mallard за пролёты на боку"
 
   - id: patch-water-air-fixes
     statement:

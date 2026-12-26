@@ -30,6 +30,7 @@ sections:
       - safe-code-focus
       - safe-codes-random
       - threats-free-profile
+      - stickup-cash-counts
   - id: jewellers
     title:
       ru: "Ювелирные и ломбарды"
@@ -39,6 +40,7 @@ sections:
       - smash-unlock
       - snap-gun
       - jewelry-job-codes
+      - jewelry-job-first-store
       - jewelry-job-security
   - id: banks
     title:
@@ -130,12 +132,12 @@ claims:
     statement:
       ru: "Всего на карте 91 ограбление магазинов."
       en: "There are 91 Stick Ups on the map in total."
-    status: disputed
+    status: verified
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-25
     sources:
       - source: finalboss-smash
         note: "91"
@@ -143,13 +145,8 @@ claims:
         note: "91"
       - source: spawningpoint-hideouts
         note: "91"
-    variants:
-      - statement:
-          ru: "На карте до 63 ограблений магазинов."
-          en: "There are up to 63 Stick Ups on the map."
-        sources:
-          - source: meowdb-robberies
-            note: "До 63"
+      - source: powerpyx-100-checklist
+        note: "В списке 50 из 91"
 
   - id: any-store-robbable
     statement:
@@ -409,7 +406,7 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-25
     sources:
       - source: beebom-fences
         note: "Почтовый ящик"
@@ -417,9 +414,13 @@ claims:
         note: "Платёж через BuckMe"
       - source: gamesgg-fences
         note: "Сначала почтовый ящик, потом счёт"
-      - source: gtawiki-fences
-        note: "Сначала ящик, потом перевод"
     variants:
+      - statement:
+          ru: "Донни и после открытия счёта BuckMe платит наличными, с задержкой."
+          en: "Donnie keeps paying cash after a delay even once you have the BuckMe account."
+        sources:
+          - source: gtawiki-fences
+            note: "Деньги от Донни приходят позже и наличными, счёт этого не меняет"
       - statement:
           ru: "Тайрон и Ясмани платят наличными на месте."
           en: "Tyrone and Yasmani pay cash on the spot."
@@ -524,22 +525,28 @@ claims:
 
   - id: illegal-ops-40
     statement:
-      ru: "Всего точек банд (Illegal Operations) 40, но одна есть только в Ultimate Edition, поэтому для 100% нужно 39."
-      en: "There are 40 illegal gang operations, but one is only in the Ultimate Edition, so 100% needs 39."
+      ru: "Всего точек банд (Illegal Operations) 40, но одна, Illegal Goods Store банды PTT Youngin$, есть только в Ultimate Edition, поэтому для 100% нужно 39."
+      en: "There are 40 illegal gang operations, but one, the PTT Youngin$ Illegal Goods Store, is only in the Ultimate Edition, so 100% needs 39."
     status: verified
     confidence: medium
     spoiler: 2
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-25
     sources:
       - source: insidergaming-illegal-ops
         note: "40, одна в Ultimate"
       - source: gamesradar-illegal-ops
         note: "40"
       - source: meowdb-gangs
-        note: "Точка Ultimate Edition"
+        note: "Illegal Goods Store для Ultimate Edition, в чеклисте 39"
+      - source: powerpyx-illegal-ops
+        note: "39 для 100%, сверх них Illegal Goods Store из Ultimate Edition"
+      - source: keengamer-illegal-ops
+        note: "39, Illegal Goods Store в счёт не входит"
+      - source: finalboss-gang-ops
+        note: "39 хватает без Illegal Goods Store"
 
   - id: gang-op-key-valuables
     statement:
@@ -824,6 +831,23 @@ claims:
       - source: finalboss-yasmani
         note: "Те же коды"
 
+  - id: jewelry-job-first-store
+    statement:
+      ru: "Начинать ювелирные задания Ясмани проще с Casa de Empeño: Snap Gun там не нужен."
+      en: "Casa de Empeño is the easiest of Yasmani's jewelry jobs to start with: it needs no Snap Gun."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: screenrant-snap-gun
+        note: "Самый простой магазин без Snap Gun"
+      - source: giga-yasmani-jewelry
+        note: "Единственный без задней двери, грабить первым"
+
   - id: jewelry-job-security
     statement:
       ru: "В Richardson Jewelry и Donovan Banks & Co. сначала отключите сигнализацию на щитке и сотрите запись с камер, потом открывайте сейф."
@@ -857,3 +881,19 @@ claims:
         note: "Задом, лебёдка, рывок"
       - source: powerpyx-yasmani-atm
         note: "То же"
+
+  - id: stickup-cash-counts
+    statement:
+      ru: "Ограбление магазина засчитают, когда вы заберёте деньги из кассы: просто навести оружие мало."
+      en: "A store robbery counts once you take the cash from the register: just pointing a gun isn't enough."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-100-checklist
+        note: "Навести оружие на продавца, забрать деньги и уйти"
+      - source: gamesfuze-retail-therapy
+        note: "Навести оружие мало, надо забрать деньги"

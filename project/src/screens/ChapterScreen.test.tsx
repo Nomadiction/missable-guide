@@ -11,7 +11,7 @@ import { renderAppAt } from '../test/renderAppAt';
 
 // The test chapters get a frame here instead of the real files, so a chapter without one can be checked too.
 vi.mock('../modules/chapters/constants/chapterArt', () => ({
-  CHAPTER_ART: { 'chapter-2': '/chapter-2.webp', 'chapter-4': '/chapter-4.webp' },
+  CHAPTER_ART: { 'chapter-2': '/chapter-2.webp', 'chapter-3': '/chapter-3.webp', 'chapter-4': '/chapter-4.webp' },
 }));
 
 const readRows = (name: string) =>
@@ -104,7 +104,7 @@ describe('chapter home', () => {
     expect(screen.queryByRole('region', { name: 'Что дальше' })).not.toBeInTheDocument();
   });
 
-  it('moves the player on to the next chapter once the last mission is done, and says when it could not', async () => {
+  it('moves the player on to the next chapter once the last mission is done, and offers to save it again after a failure', async () => {
     const stored = buildStorage(['finale-2']);
     let writeFails = true;
     const storage = {
@@ -113,12 +113,15 @@ describe('chapter home', () => {
         key === SETTINGS_KEY && writeFails ? Promise.reject(new Error('offline')) : stored.setItem(key, value),
     };
     const { user } = renderAppAt('/', CHAPTER_TWO, storage);
-    const moveOn = await screen.findByRole('button', { name: 'Перейти к главе 3' });
-    await user.click(moveOn);
-    expect(await screen.findByText('Не удалось сохранить настройки.')).toBeInTheDocument();
-    writeFails = false;
-    await user.click(moveOn);
+    await user.click(await screen.findByRole('button', { name: 'Перейти к главе 3' }));
     expect(await screen.findByRole('heading', { level: 1, name: 'Глава 3: название' })).toBeInTheDocument();
+    // The pressed button is gone, so the focus goes to the name of the new chapter.
+    expect(screen.getByRole('heading', { level: 1 })).toHaveFocus();
+    const failure = await screen.findByRole('alert');
+    expect(failure).toHaveTextContent('Не удалось сохранить настройки.');
+    writeFails = false;
+    await user.click(within(failure).getByRole('button', { name: 'Повторить' }));
+    await waitFor(() => expect(failure).not.toBeInTheDocument());
     expect(JSON.parse(stored.values.get(SETTINGS_KEY) ?? '{}')).toMatchObject({ chapter: 3 });
   });
 
@@ -250,6 +253,22 @@ describe('chapter home', () => {
     expect(await screen.findByRole('heading', { level: 1, name: 'Глава 3' })).toBeInTheDocument();
     expect(screen.getByText('Сюжетное, откроется с главы 3.')).toBeInTheDocument();
     expect(screen.queryByText(/Поздняя работа|название/)).not.toBeInTheDocument();
+  });
+
+  it('opens a closed chapter to a player who says they are in it, and remembers that', async () => {
+    const storage = buildStorage([]);
+    const { user } = renderAppAt('/chapter/3', CHAPTER_TWO, storage);
+    await user.click(await screen.findByRole('button', { name: 'Я уже в главе 3' }));
+    expect(await screen.findByRole('heading', { level: 1, name: 'Глава 3: название' })).toHaveFocus();
+    expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '')).toMatchObject({ chapter: 3 });
+  });
+
+  it('counts what was missed once the last mission is done, with no word of being in time', async () => {
+    renderAppAt('/chapter/2', CHAPTER_TWO, buildStorage(['finale-2']));
+    const count = await screen.findByText('Не сделано: 3');
+    expect(count.closest('p')).toHaveTextContent(/^Не сделано: 3$/);
+    expect(screen.getByRole('region', { name: 'Что можно было успеть в главе' })).toBeInTheDocument();
+    expect(screen.queryByRole('region', { name: 'Успеть до конца главы' })).not.toBeInTheDocument();
   });
 
   it('links every chapter by its number and names it to a screen reader', async () => {

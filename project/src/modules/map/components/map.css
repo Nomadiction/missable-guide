@@ -179,6 +179,66 @@
   margin: 0;
 }
 
+/* On a low screen the zoom does not fit under the round buttons, so it stands beside them and makes way for their
+   panels. */
+@media (max-height: 37.5em) {
+  .map-stage > .tile-map .leaflet-top {
+    top: calc(var(--map-cover-top) + var(--space-snug));
+  }
+
+  .map-stage > .tile-map .leaflet-control-zoom {
+    margin-right: calc(var(--space-screen) + var(--target-control) + var(--space-snug));
+  }
+
+  .map-stage:has(.map-tools .kit-popover-panel) > .tile-map .leaflet-control-zoom {
+    display: none;
+  }
+}
+
+/* On a phone turned on its side nothing fits between the controls and the sheet, so the round buttons stand in the row
+   of the search. An open panel hangs under that row and takes the room of all the rest, and the points of one
+   collection need no chips of kinds. Two fingers still zoom the map. */
+@media (max-height: 30em) {
+  .map-stage:has(.tile-map):has(.map-tools .kit-popover-panel) {
+    --map-sheet-peek: 0px;
+    --map-cover-bottom: var(--layout-tabs-room, 0px);
+  }
+
+  .map-stage:has(.tile-map) .map-top:has(.kit-popover-panel) > :not(.kit-field, .map-tools),
+  .map-stage:has(.tile-map) .map-top:has(.map-collection-bar) > .kit-fieldset {
+    display: none;
+  }
+
+  .map-stage:has(.tile-map) {
+    --map-cover-right: 0px;
+  }
+
+  .map-stage:has(.tile-map) > .map-top {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .map-stage:has(.tile-map) .map-top > :not(.kit-field, .map-tools) {
+    grid-column: 1 / -1;
+  }
+
+  .map-stage:has(.tile-map) .map-top > .map-tools {
+    position: static;
+    flex-direction: row;
+    grid-row: 1;
+    grid-column: 2;
+    margin-top: 0;
+  }
+
+  .map-stage:has(.tile-map) .map-tools .kit-popover-panel {
+    top: calc(100% + var(--space-snug));
+    right: var(--space-screen);
+  }
+
+  .map-stage > .tile-map .leaflet-control-zoom {
+    display: none;
+  }
+}
+
 /* On a low screen the card of a point and the round buttons do not fit one under the other. */
 @media (max-height: 44em) {
   .map-stage:has(.tile-map-overlay) .map-top > .map-tools {
@@ -190,11 +250,10 @@
   }
 }
 
-/* On a phone turned on its side the card needs the room of the other controls too, and two fingers still zoom the map.
-   The field stays while the player types, since a keyboard on the screen makes any phone as low. */
+/* On a phone turned on its side the card needs the room of the other controls too. The field stays while the player
+   types, since a keyboard on the screen makes any phone as low. */
 @media (max-height: 30em) {
-  .map-stage:has(.tile-map-overlay) .map-top > :is(.kit-field, .kit-fieldset):not(:focus-within),
-  .map-stage > .tile-map:has(.tile-map-overlay) .leaflet-control-zoom {
+  .map-stage:has(.tile-map-overlay) .map-top > :is(.kit-field, .kit-fieldset):not(:focus-within) {
     display: none;
   }
 }
@@ -358,14 +417,29 @@
 
   /* The height of that bar, so a control reached by the keyboard stops above it. */
   .tile-map-overlay:has(.map-route-bar) {
-    scroll-padding-bottom: 7rem;
+    scroll-padding-bottom: 8.5rem;
   }
 }
 
+.map-route-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: var(--space-item);
+  margin-bottom: var(--space-snug);
+}
+
 .map-route-position {
-  margin: 0 0 var(--space-snug);
+  margin: 0;
   color: var(--color-hint);
   font-size: var(--font-size-small);
+}
+
+/* Level with the words beside it, not with the last line of a card. */
+.map-route-head .kit-text-button {
+  min-height: var(--target-chip);
+  margin-bottom: 0;
 }
 
 .map-point-actions {
@@ -373,6 +447,29 @@
   flex-wrap: wrap;
   align-items: center;
   column-gap: var(--space-screen);
+}
+
+.map-point-guides-title {
+  margin: var(--space-snug) 0 0;
+  color: var(--color-hint);
+}
+
+.map-point-guides {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.map-point-guides > li + li {
+  border-top: 1px solid var(--color-separator);
+}
+
+/* A name of two lines fills the height of the row, so the space around it is its own. */
+.map-point-guides .kit-more-link {
+  width: 100%;
+  justify-content: space-between;
+  margin-bottom: 0;
+  padding-block: var(--space-snug);
 }
 
 .map-point-actions:empty {

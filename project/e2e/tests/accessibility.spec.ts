@@ -86,6 +86,19 @@ for (const screen of SCREENS) {
   });
 }
 
+// Words of the screen's title that run over two lines. The map hides its title from view in a box of one pixel.
+function findBrokenTitleWords(): string[] {
+  const title = document.querySelector('h1');
+  const words = title?.firstChild;
+  if (!words || title.clientWidth <= 1) return [];
+  return [...(words.textContent ?? '').matchAll(/[^\s-]+/g)].flatMap(({ 0: word, index }) => {
+    const range = document.createRange();
+    range.setStart(words, index);
+    range.setEnd(words, index + word.length);
+    return new Set([...range.getClientRects()].map((box) => Math.round(box.top))).size > 1 ? [word] : [];
+  });
+}
+
 // The largest letters on the narrowest phone in the language with the longer words is the tightest case there is.
 for (const screen of SCREENS.filter(({ fresh }) => !fresh)) {
   test(`nothing on ${screen.path} sticks out sideways with the largest text`, async ({ page, browserName }) => {
@@ -95,6 +108,7 @@ for (const screen of SCREENS.filter(({ fresh }) => !fresh)) {
     await expect(page.locator('html')).toHaveCSS('font-size', '20px');
     const contentWidth = await page.evaluate(() => document.documentElement.scrollWidth);
     expect(contentWidth).toBeLessThanOrEqual(NARROWEST_PHONE.width);
+    expect(await page.evaluate(findBrokenTitleWords)).toEqual([]);
   });
 }
 
@@ -130,7 +144,7 @@ test('the keyboard alone reaches a bottom tab with a visible focus ring and open
   const focusedRing = await ringOf();
   // The focused look is compared with the same link unfocused, so a zero-width or transparent outline does not pass.
   await mapTab.blur();
-  expect(await ringOf()).not.toBe(focusedRing);
+  await expect.poll(ringOf).not.toBe(focusedRing);
   await mapTab.focus();
   await page.keyboard.press('Enter');
   await expect(page.getByRole('heading', { level: 1, name: 'Карта' })).toBeVisible();

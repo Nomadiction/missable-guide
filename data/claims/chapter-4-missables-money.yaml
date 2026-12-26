@@ -960,7 +960,7 @@ claims:
   - id: ch4-cash-before-sunset
     statement:
       ru: "Перед Sunset снимите наличные, пополните патроны и наденьте целый бронежилет: когда текущий счёт заморозят, тратить можно будет только наличные."
-      en: "Before Sunset, withdraw cash, stock up on ammo and put on fresh body armor: once Checking is frozen, cash is all you can spend."
+      en: "Before the mission Sunset, withdraw cash, stock up on ammo and put on fresh body armor: once Checking is frozen, cash is all you can spend."
     status: verified
     confidence: medium
     spoiler: 2
@@ -976,7 +976,7 @@ claims:
   - id: ch4-savings-before-sunset
     statement:
       ru: "Лишние деньги перед Sunset можно перевести в Family Savings кнопкой Buck Yourself в BuckMe. Обратно их не снять, поэтому оставьте себе на патроны и броню."
-      en: "Before Sunset, you can move spare money into Family Savings with the Buck Yourself button in BuckMe. You can't withdraw it later, so keep enough for ammo and armor."
+      en: "Before the mission Sunset, you can move spare money into Family Savings with the Buck Yourself button in BuckMe. You can't withdraw it later, so keep enough for ammo and armor."
     status: verified
     confidence: medium
     spoiler: 2
@@ -1040,3 +1040,21 @@ claims:
         note: "В отеле Doigt d'Or, Vice Beach"
       - source: gtawiki-vyb
         note: "То же"
+
+  - id: ch4-keep-150k
+    statement:
+      ru: "В главе 5 с текущего счёта придётся заплатить $150 000, без этого сюжет не пойдёт дальше."
+      en: "In Chapter 5 you have to pay $150,000 from Checking, or the story stops."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: vice-ch5-missions
+        note: "Сумма"
+      - source: powerpyx-pay-abes-fee
+        note: "Сумма и способ"
+      - source: gtaboom-pay-abes-fee
+        note: "Сюжет идёт дальше после оплаты"

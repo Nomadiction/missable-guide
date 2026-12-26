@@ -5,7 +5,7 @@ import { Icon } from './Icon';
 
 export interface TextButtonProps {
   children: ReactNode;
-  icon: IconName;
+  icon?: IconName;
   // The id of the text the button acts on, for a list where every button has the same name.
   describedBy?: string;
   onClick: () => void;
@@ -15,7 +15,7 @@ export interface TextButtonProps {
 export function TextButton({ children, icon, describedBy, onClick }: TextButtonProps) {
   return (
     <button className="kit-text-button" type="button" aria-describedby={describedBy} onClick={onClick}>
-      <Icon name={icon} />
+      {icon && <Icon name={icon} />}
       {children}
     </button>
   );

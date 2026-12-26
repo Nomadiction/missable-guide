@@ -836,8 +836,8 @@ guide_steps:
     4: 'Take out cash at an ATM with Withdraw: your Checking account is about to be
       frozen. You can carry at most $20,000.'
     5: 'Move what you don''t need into Family Savings in the BuckMe app with Buck
-      Yourself. Don''t move everything: you can''t withdraw it later, and you''ll
-      still need money, for ammo and armor at least.'
+      Yourself. Don''t move everything: you can''t withdraw it later, and
+      in Chapter 5 you have to pay $150,000 from Checking.'
     6: 'Save manually: Options, the Game tab, Save Game. Now you can take the note.'
   save-cash-before-finale:
     1: 'Put your cash into Checking: press Triangle at an ATM, choose Deposit, an
@@ -906,7 +906,7 @@ guide_steps:
     3: 'A first magazine for Lucia: Port Gellhorn, the Easy Inn motel, on the ground
       by the pool.'
     4: 'A first tattoo: Port Gellhorn, Gellhorn Avenue, by the back door of the yellow
-      house with Welcome to Hellhouse on the wall.'
+      house with Welcome to the Hellhole on the wall.'
     5: 'Find the rest of the magazines: there are 45 in all, 13 for Jason, 15 for
       Lucia and 17 with tattoos.'
     6: 'Pick up luxury watches when you rob gang hideouts: that''s where most of them
@@ -963,7 +963,7 @@ guide_steps:
     1: Go up to Jose Bermudez at the Friends of Freedom memorial in Downtown and ask
       him what really happened.
     2: Search his apartment on NW 4th Avenue in Little Cuba.
-    3: Go to Sharktooth Island and open the bunker door with 010317.
+    3: 'Sail to Sharktooth Island, a sandy island north of Waning Sands. The bunker door is on the north shore, the code is 010317.'
     4: 'Turn the power on at the switch and open the safe with 2975: the Russo''s
       1922 pistol is inside.'
     5: Find the hatch in the woods near Big Pine, north of Grassrivers. The keypad
@@ -1238,8 +1238,7 @@ guide_steps:
       with one shot: the carcass will be Pristine.'
     4: 'Bring small and medium kills to Bret in a pickup. Photograph big animals and
       send him the picture: he collects them himself.'
-    5: 'Wait for Bret''s tip about a unique animal and kill it: you get the Fair Game
-      trophy.'
+    5: 'Wait for Bret''s tip about a unique animal and kill it: you get a hidden trophy.'
   ride-with-billy:
     1: After Coffee Break, go to the Thrillbilly Mud Club and play Thrillbillies.
       You don't have to win the race.
@@ -1277,8 +1276,7 @@ guide_steps:
       Sell Your House. The Sandking is yours afterwards.
     5: 'Do the seven AudaCity stunts: five jumps first, then two harder ones.'
     6: Go to Sundown Private Airfield and play Catching a Whale.
-    7: 'At the party in the Neo Paloma Apartments, go up to the ramp and sell your
-      5,000 DacityCoin before the jump: you get about $25,250.'
+    7: 'Wait for the invitation by text and go to the party at the Neo Paloma Apartments in Tequesta. An app opens on your phone in the elevator, but don''t sell yet: you''d get about $22,350. Go up to the ramp and sell your 5,000 DacityCoin before the jump for about $25,250.'
     8: 'After the jump, lose the police and call Papa Audacity: the call closes the
       chain.'
     9: As the same character, play Trial by Tire in La Perle.
@@ -1288,8 +1286,10 @@ guide_steps:
       is locked, come at another time of day.
     3: 'Fit Yago''s car with the Custom Street Racing Build and the Nitrous Boost:
       the parts cost you nothing. Then go to the race, lose the police and meet Yago.'
-    4: 'When Race Against Yago opens, go right away and finish first: winning unlocks
-      Brother to Brother, and the race is time-limited.'
+    4: 'When Yago texts and a marker with an hourglass appears on the map, go to the
+      race meet in Salton right away: the race is time-limited. Talk to Santiago,
+      choose the second race, Freeway Run, and finish first: winning unlocks Brother
+      to Brother.'
     5: 'Go to the restaurant''s back door for Brother to Brother. The deal ends in
       a shootout: fight your way to the car and follow Yago.'
     6: Register the Elegy for $4,250.
@@ -1361,8 +1361,9 @@ guide_steps:
     5: Lose the police and sell the marked bills to Yasmani.
     6: 'Do the same at the second marked store: after two, the armored van tips open.'
   pull-yasmani-atms:
-    1: 'Fit a winch to a pickup or off-roader: at a mod shop, open Bodywork, then
-      Towing.'
+    1: 'Fit a winch at a mod shop: open Bodywork, then Towing. It fits only some pickups
+      and off-roaders. A Canis Kamacho Gunrunner that already has one is at the Leonida
+      Carrier Warehouse in Balsero.'
     2: 'Take ATM Jobs from Yasmani after the jewelry jobs and Credit Check: he marks
       three ATMs.'
     3: Back up to the ATM, hook it with the winch and drive forward.
@@ -1377,7 +1378,8 @@ guide_steps:
       you''ve delivered several cars.'
     5: 'Go to the Dalton Island Club by boat and steal the Truffade Thrax: you can
       only reach the island by water.'
-    6: Play Delivery Day.
+    6: 'Deliver every car on the list: there are 20, or 22 with the Mamba GT and the
+      Truffade Thrax. Then play Delivery Day.'
     7: Pick up the Pegassi Tempesta in the Domestic Timbers garage in Balsero.
   steal-a-tank:
     1: 'Save the game manually: on the base you get at least 4 wanted stars right
@@ -1422,8 +1424,7 @@ guide_steps:
     2: Take the Crowex Octane "Orca" watch from the small corner table in the southeast
       room.
     3: Open the safe in the small northeast office with 0300.
-    4: 'Find the third Key Valuable: sources don''t name its exact spot. Then lose
-      the police.'
+    4: 'Take the Gutterball Moreland 850 shotgun from the pool table by that office: it''s the third valuable. Then lose the police.'
   rob-payday-as-lucia:
     1: Finish Credit Check.
     2: Go to Payday Loans in Little Cuba as Lucia, without Jason.
@@ -1461,10 +1462,12 @@ guide_steps:
     4: 'Wait for Workout Complete: if you quit early, the gains are lost.'
     5: Come back every in-game day until both have Strength 4 of 4.
   try-nine-activities:
-    1: Play golf, pool and basketball once each.
-    2: Play any video game and visit a shooting range.
+    1: 'Play golf, pool and basketball once each. Mini golf counts as golf, for example at King Gator Adventure Golf on the southern edge of Buckskin Swamp.'
+    2: 'Play any video game and shoot at a range: Griffin Shooting Range in Balsero
+      or Rodgers Ranch near Port Gellhorn. A range pass costs $5.'
     3: Catch a fish. The rod is at the dock behind Jason's house.
-    4: Enter a race and do one stunt.
+    4: 'Enter a race and do one stunt: a stunt jump or a flight under a bridge will
+      do.'
     5: 'Go hunting: it opens in Chapter 2 with Bret''s job Veteran Hunted.'
   rob-armored-truck:
     1: Look for an armored truck between the vault banks in Downtown and Ocean Beach.
@@ -1489,8 +1492,7 @@ guide_steps:
     1: 'Scan the car with WAiNK before you steal it: it shows the resale value and
       the tracker.'
     2: 'Drive carefully: an undamaged car sells for more.'
-    3: 'Take a car with no tracker to Moses: those he takes for sure. Sources disagree
-      on whether he also takes cars with a tracker from Chapter 3.'
+    3: 'Take a car with no tracker to Moses: he never takes one that has it.'
     4: 'Bring the next one later: Moses takes a break after each sale and has a daily
       budget.'
   recover-impounded-car:
@@ -1527,7 +1529,7 @@ guide_steps:
   drop-couch-for-mustang:
     1: 'Find the trailer on Tanglewood Lane in Port Gellhorn: a couch hangs in the
       tree next to it.'
-    2: Get the couch down from the tree. Sources don't say how.
+    2: 'Shoot the couch down from the tree.'
     3: Sit on the couch and take the Couch Potato Mustang .357.
   take-gun-nut-rifle:
     1: 'Draw a weapon before you enter the house in southeast Key Lento: the owner

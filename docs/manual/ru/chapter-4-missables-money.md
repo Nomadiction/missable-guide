@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-23.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-25.
 
 ## Советы
 
@@ -12,6 +12,7 @@
 2. В финальной перестрелке VCIA Takedown подберите LMG 6 Франциско до посадки в фургон.
 3. Не откладывайте звонок Шейны, когда играете за Люсию: миссия с песочными часами пропадёт, если её игнорировать.
 4. Омара в VCIA Takedown выгоднее пощадить: деньги те же, а профиль Джейсона получит бонус.
+5. До Sunset решите, сколько оставить на текущем счёте: сначала его заморозят, а в главе 5 с него придётся заплатить $150 000.
 
 ## Факты
 
@@ -66,6 +67,7 @@
 - Прежде чем взять записку в Y Hotel, сохранитесь вручную. Источники: [KeenGamer, GTA 6 Chapter 4 Guide: All Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/), [games.gg, Chapter 4 missables and items](https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/). Уверенность: средняя.
 - Дом Heathcliff Heights, куда зовёт Эдди Акоста, стоит на острове Catalan Island в Vice City. Источники: [Push Square, GTA 6 Say Yes to Yield Walkthrough](https://www.pushsquare.com/guides/gta-6-say-yes-to-yield-attend-eddie-acostas-party-walkthrough), [GTA BOOM, GTA 6 Attend Eddie Acosta's Party Walkthrough](https://gtaboom.com/gta-6-attend-eddie-acostas-party-walkthrough-b28f). Уверенность: средняя.
 - Club VYB находится в отеле Doigt d'Or в Vice Beach. Источники: [KeenGamer, GTA 6 Headliners Walkthrough](https://www.keengamer.com/articles/guides/gta-6-headliners-walkthrough-best-vip-choices-and-k17-pistol/), [gta.wiki, VYB](https://gta.wiki/w/VYB). Уверенность: средняя.
+- В главе 5 с текущего счёта придётся заплатить $150 000, без этого сюжет не пойдёт дальше. Источники: [VICE, GTA 6 Chapter 5 Mission List](https://www.vice.com/en/article/gta-6-chapter-5-mission-list/), [PowerPyx, Pay Abe's Fee Walkthrough](https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/), [GTA BOOM, Pay Abe's Fee Walkthrough](https://www.gtaboom.com/gta-6-pay-abes-fee-walkthrough-1145). Уверенность: средняя.
 
 ## Спорное
 

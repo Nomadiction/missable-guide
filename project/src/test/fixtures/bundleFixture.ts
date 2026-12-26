@@ -269,7 +269,10 @@ export const MAIN_FILE: MainFile = {
   ],
   cheats: [
     buildCheat('money', ['up', 'right', 'down', 'left'], 'Деньги', 'Сразу даёт $250000.'),
-    buildCheat('tank', ['left', 'up', 'circle'], 'Танк', 'Ставит рядом танк.', { disputed: true }),
+    buildCheat('tank', ['left', 'up', 'circle'], 'Танк', 'Ставит рядом танк.', {
+      disputed: true,
+      facts: ['heist-cut'],
+    }),
   ],
   regions: [
     buildRegion('east', 'East County', 'county'),
@@ -314,7 +317,12 @@ export const MAIN_FILE: MainFile = {
     buildCollectible('cards-red', 'Красный набор', { parent: 'cards', total: 24 }),
     buildCollectible('cards-blue', 'Синий набор', { parent: 'cards', total: 24 }),
     buildCollectible('cards-gold', 'Золотой набор', { parent: 'cards', total: 4, spoiler: 2, chapter_min: 3 }),
-    buildCollectible('flamingos', 'Фламинго', { kind: 'category', total: 125, required_for_100: 100 }),
+    buildCollectible('flamingos', 'Фламинго', {
+      kind: 'category',
+      total: 125,
+      required_for_100: 100,
+      facts: ['safe-buy'],
+    }),
     buildCollectible('murals', 'Фрески третьей главы', { kind: 'category', total: 5, spoiler: 2, chapter_min: 3 }),
   ],
   chapters: [1, 2, 3, 4].map((number) => ({
@@ -339,9 +347,9 @@ export const MAIN_FILE: MainFile = {
     }),
     buildMission('call-back', 'Звонок', { type: 'optional', missable: true, closes_when: 'timed' }),
     buildMission('unknown-fate', 'Без сведений', { type: 'optional' }),
+    buildMission('last-stand', 'Последний бой Кирка', { spoiler: 3, missable: false }),
     // Missable like the others gone with the chapter, yet shown once, as the point of no return.
     buildMission('finale-2', 'Конец второй главы', { missable: true }),
-    buildMission('last-stand', 'Последний бой Кирка', { spoiler: 3, missable: false }),
     buildMission('last-word', 'Последнее слово', { spoiler: 3, missable: false, chapter: 'chapter-3', chapter_min: 3 }),
     buildMission('late-job', 'Поздняя работа', { chapter: 'chapter-3', chapter_min: 3 }),
   ],

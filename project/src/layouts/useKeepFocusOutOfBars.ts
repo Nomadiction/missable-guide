@@ -1,7 +1,7 @@
 import { useEffect, type RefObject } from 'react';
 
-// The notices of a failed save and the head of the map's lists stick to the top. They come from inside the screen, so no
-// ref reaches them.
+// The notices of a failed save and the head of the map's lists stick to the top. They come from inside the screen, so
+// no ref reaches them.
 const NOTICES_SELECTOR = '.app-layout-notices';
 const LISTS_SELECTOR = '.map-sheet';
 const LISTS_HEAD_SELECTOR = '.map-sheet-head';

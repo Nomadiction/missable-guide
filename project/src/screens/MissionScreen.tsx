@@ -2,7 +2,6 @@ import { Fragment } from 'react';
 import { Link, useParams } from 'react-router';
 
 import { BookmarkToggle } from '../libs/bookmarks/BookmarkToggle';
-import { useMovedBookmarks } from '../libs/bookmarks/useMovedBookmarks';
 import type { Mission } from '../libs/bundle/bundleTypes';
 import type { ReadyBundle } from '../libs/bundle/BundleView';
 import { BundleView } from '../libs/bundle/BundleView';
@@ -10,9 +9,11 @@ import { useStrings } from '../libs/i18n/useStrings';
 import { ActionRow } from '../libs/kit/ActionRow';
 import { FieldList } from '../libs/kit/FieldList';
 import { LinkRow } from '../libs/kit/LinkRow';
+import { MoreLink } from '../libs/kit/MoreLink';
+import { Notice } from '../libs/kit/Notice';
 import { RecordActions } from '../libs/kit/RecordActions';
 import { RowList } from '../libs/kit/RowList';
-import { useMovedMarks } from '../libs/progress/useMovedMarks';
+import { useMovedIds } from '../libs/replacements/useMovedIds';
 import { buildPath } from '../libs/routing/buildPath';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { ShareLink } from '../libs/share/ShareLink';
@@ -25,6 +26,7 @@ import { describeMission, type MissionLinePart } from '../modules/missions/helpe
 import { nameMission } from '../modules/missions/helpers/nameMission';
 import { MissionDoneField } from '../modules/progress/components/MissionDoneField';
 import { NotFoundScreen } from './NotFoundScreen';
+import { useClosingWarning } from './useClosingWarning';
 
 export function MissionScreen() {
   const settings = useChosenSettings();
@@ -35,8 +37,7 @@ function MissionContent({ bundle }: { bundle: ReadyBundle }) {
   const strings = useStrings();
   const settings = useChosenSettings();
   const { missionId = '' } = useParams();
-  useMovedMarks(bundle.manifest.replacements);
-  useMovedBookmarks(bundle.manifest.replacements);
+  useMovedIds(bundle.manifest.replacements);
   const missionsById = new Map(bundle.data.missions.map((mission) => [mission.id, mission]));
   const mission = missionsById.get(missionId);
   if (!mission) {
@@ -70,8 +71,22 @@ function MissionDetails({ bundle, mission, missionsById }: MissionDetailsProps) 
   const settings = useChosenSettings();
   const guide = keepShown(bundle.data.guides, settings).find(({ covers }) => covers.missions.includes(mission.id));
   const lines = describeMission(mission, missionsById, settings, strings);
+  const warning = useClosingWarning(mission, bundle.data);
   return (
     <>
+      {warning && (
+        <Notice tone="warning">
+          <p>
+            <strong>{strings.pointOfNoReturn}</strong>
+          </p>
+          <p>{strings.closingMissionText(warning.leftCount)}</p>
+          {warning.leftCount > 0 && (
+            <MoreLink to={buildPath('chapter', { chapterNumber: String(warning.chapterNumber) })}>
+              {strings.closingMissionLink}
+            </MoreLink>
+          )}
+        </Notice>
+      )}
       <RecordActions>
         <MissionDoneField missionId={mission.id} />
         <ActionRow>

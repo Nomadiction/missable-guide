@@ -27,7 +27,7 @@ html {
   min-height: 100vh;
   min-height: 100dvh;
   padding-bottom: var(--layout-inset-bottom);
-  /* A screen slides in from beyond the edge. Hidden would make a scroller of its own and stop the tabs from floating. */
+  /* A screen slides in from beyond the edge. Hidden would make a scroller of its own and stop the tabs floating. */
   overflow-x: clip;
 }
 
@@ -129,9 +129,12 @@ html {
   padding-block: var(--space-item);
 }
 
-/* A title without a frame stands level with the round buttons and never runs under them. */
-.app-layout[data-tabs='true'] .app-layout-main > .kit-screen-title,
-.app-layout[data-tabs='true'] .app-layout-main > .kit-screen-hero:not([data-picture]) {
+/* A title without a frame stands level with the round buttons and never runs under them. Above a
+   notice the buttons have a row of their own, and the title needs no room for them. */
+.app-layout[data-tabs='true']:not(:has(.app-layout-notices > .kit-notice)) .app-layout-main > .kit-screen-title,
+.app-layout[data-tabs='true']:not(:has(.app-layout-notices > .kit-notice))
+  .app-layout-main
+  > .kit-screen-hero:not([data-picture]) {
   padding-inline-end: calc(2 * var(--target-control) + 2 * var(--space-snug));
 }
 
@@ -155,6 +158,36 @@ html {
   position: sticky;
   top: calc(var(--layout-inset-top) + var(--space-snug));
   z-index: calc(var(--layer-header) + 1);
+}
+
+/* A notice at the top would cover the round buttons, and settings may be what it sends the player to. So they take a
+   row of their own over it. A map has none of them and keeps its edges. */
+.app-layout:has(.app-layout-notices > .kit-notice):not(:has(.tile-map)) .app-layout-header {
+  position: static;
+  align-self: flex-end;
+  margin-top: calc(var(--layout-inset-top) + var(--space-item));
+  margin-inline-end: max(var(--space-item), calc((100% - var(--layout-max-width)) / 2 + var(--space-item)));
+}
+
+/* The row stands on the page, off the frame its glass was for. */
+.app-layout:has(.app-layout-notices > .kit-notice):not(:has(.tile-map)) .app-layout-header a {
+  background: var(--color-fill);
+  color: var(--color-link);
+}
+
+/* The row has left room for Telegram's controls already. */
+.app-layout:has(.app-layout-notices > .kit-notice):not(:has(.tile-map)) .app-layout-main {
+  padding-top: var(--space-item);
+}
+
+/* A frame starts under the notice instead of climbing behind it. */
+.app-layout-notices:has(> .kit-notice) ~ .kit-screen-hero[data-picture] {
+  margin-top: 0;
+}
+
+/* Takes the focus of a notice that is gone, with nothing left in it to draw a ring around. */
+.app-layout-notices:focus {
+  outline: none;
 }
 
 .app-layout-footer {

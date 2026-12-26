@@ -38,8 +38,9 @@
     location: landmark-heathcliff
   when:
     ru: "Приглашение придёт через несколько игровых дней после Pool Day. Успейте до Sunset."
-    en: "The invitation comes a few in-game days after Pool Day. Go before Sunset."
+    en: "The invitation comes a few in-game days after Pool Day. Go before the mission Sunset."
     claims: [sf-eddie-party-trigger, ch4-finish-before-sunset]
+    after: another-life
     before: sunset
   if_missed:
     ru: "Если уйти от Эдди посреди разговора, приглашения может не быть. На трофей Strangers & Freaks это не влияет."
@@ -76,9 +77,9 @@
       en: "Don't board the plane yet: open the red door in the hangar and take the rifle from the table."
       claims: [ch4-kz59, ch4-kz59-deadline]
     - n: 3
-      ru: "В той же комнате откройте сейф, код 3718."
-      en: "Open the safe in the same room. The code is 3718."
-      claims: [sf-pete-safe-code]
+      ru: "В той же комнате откройте сейф, код 3718: внутри товар, который Пит просит развезти."
+      en: "Open the safe in the same room with 3718: it holds the goods Pete wants delivered."
+      claims: [sf-pete-safe-code, sf-pete-safe-content]
     - n: 4
       ru: "Теперь садитесь в самолёт и летите."
       en: "Now board the plane and take off."
@@ -91,7 +92,8 @@
   when:
     ru: "Только в миссии Passing the Torch, пока вы не сели в самолёт."
     en: "Only in the mission Passing the Torch, before you board the plane."
-    claims: [ch4-kz59, ch4-kz59-deadline]
+    claims: [ch4-kz59, ch4-kz59-deadline, sf-pilot-pete]
+    after: another-life
   if_missed:
     ru: "Винтовку уже не взять. Остальные задания Пита не пропадут."
     en: "You can't get the rifle anymore. Pete's other jobs stay available."
@@ -100,6 +102,10 @@
     ru: "Когда Пит звонит, источники спорят: одни пишут, что вскоре после Pool Day, другие, что ещё в главе 3."
     en: "Sources disagree on when Pete calls: some say soon after Pool Day, others as early as Chapter 3."
     claims: [sf-pilot-pete]
+  reward:
+    ru: "Винтовка KZ-59"
+    en: "The KZ-59 rifle"
+    claims: [ch4-kz59]
   mark:
     fact: ch4-kz59-deadline
   covers:
@@ -150,6 +156,7 @@
     ru: "После Party Hard и до того, как начнёте Power Play."
     en: "After Party Hard and before you start Power Play."
     claims: [ch4-bad-driver]
+    after: party-hard
     before: power-play
   if_missed:
     ru: "Задание пропадёт навсегда, вместе с ним и деньги, и машина."
@@ -199,6 +206,7 @@
     ru: "Только в миссии Watch It."
     en: "Only in the mission Watch It."
     claims: [ch4-nola-outfit]
+    during: watch-it
   if_missed:
     ru: "Второй костюм уйдёт Дре'Куану, и в гардеробе его не будет."
     en: "Dre'Quan takes the other outfit, and it never reaches your wardrobe."
@@ -217,6 +225,10 @@
   title:
     ru: "Заберите пистолет DWNPLY's K17 в клубе"
     en: "Get DWNPLY's K17 pistol at the club"
+  reward:
+    ru: "Пистолет DWNPLY's K17"
+    en: "The DWNPLY's K17 pistol"
+    claims: [ch4-sr1-only-missables]
   steps:
     - n: 1
       ru: "В конце Headliners досмотрите выступление Real Dimez. Дре'Куан спросит, уходить или остаться."
@@ -243,6 +255,7 @@
     ru: "В самом конце миссии Headliners, пока вы не ушли из клуба."
     en: "At the very end of the mission Headliners, before you leave the club."
     claims: [ch4-sr1-only-missables, ch4-k17-stay-option]
+    during: headliners
   if_missed:
     ru: "Если уйти из клуба, пистолета в этом сохранении уже не будет: миссию не переиграть."
     en: "If you leave the club, you can't get the pistol on this save: there's no mission replay."
@@ -287,6 +300,7 @@
     ru: "В последней перестрелке VCIA Takedown, пока Андреа не погрузила все сумки и не позвала вас в фургон."
     en: "In the last shootout of VCIA Takedown, until Andrea has loaded all the bags and calls you to the van."
     claims: [ch4-lmg6, ch4-lmg6-window]
+    during: vcia-takedown
   if_missed:
     ru: "Пулемёта в этом сохранении уже не будет: миссию не переиграть."
     en: "You can't get the gun on this save anymore: there's no mission replay."
@@ -338,7 +352,7 @@
     location: vehicle-toros-pegassi
   when:
     ru: "До Sunset: в главе 5 эту машину уже не взять."
-    en: "Before Sunset: in Chapter 5 you can't take this car anymore."
+    en: "Before the mission Sunset: in Chapter 5 you can't take this car anymore."
     claims: [ch4-toros-before-ch5, ch4-finish-before-sunset]
     before: sunset
   if_missed:
@@ -373,17 +387,17 @@
       en: "Collect Dre'Quan's gift, a Nagasaki SFB 1000: it's in the alley behind the Pay 'n' Spray in La Perle, and registering it costs $3,150."
       claims: [ch4-sfb1000, ch4-sfb1000-yard]
     - n: 3
-      ru: "Купите патроны и бронежилет и наденьте его."
-      en: "Buy ammo and body armor, and put the armor on."
+      ru: "Купите в Ammu-Nation патроны и бронежилет и наденьте его через снаряжение: сам он не наденется."
+      en: "Buy ammo and body armor at Ammu-Nation, and put the armor on from your gear: it doesn't go on by itself."
       claims: [ch4-cash-before-sunset, weapons-body-armor]
     - n: 4
       ru: "Снимите наличные в банкомате через Withdraw: текущий счёт скоро заморозят. С собой помещается не больше $20 000."
       en: "Take out cash at an ATM with Withdraw: your Checking account is about to be frozen. You can carry at most $20,000."
       claims: [money-atm-withdraw, ch4-cash-before-sunset, ch4-checking-freeze, arrest-cash-cap]
     - n: 5
-      ru: "Лишнее переведите в Family Savings в приложении BuckMe, кнопка Buck Yourself. Не переводите всё: снять эти деньги потом нельзя, а они ещё понадобятся, хотя бы на патроны и бронежилет."
-      en: "Move what you don't need into Family Savings in the BuckMe app with Buck Yourself. Don't move everything: you can't withdraw it later, and you'll still need money, for ammo and armor at least."
-      claims: [ch4-savings-before-sunset]
+      ru: "Лишнее переведите в Family Savings в приложении BuckMe, кнопка Buck Yourself. Не переводите всё: снять эти деньги потом нельзя, а в главе 5 с текущего счёта придётся заплатить $150 000."
+      en: "Move what you don't need into Family Savings in the BuckMe app with Buck Yourself. Don't move everything: you can't withdraw it later, and in Chapter 5 you have to pay $150,000 from Checking."
+      claims: [ch4-savings-before-sunset, ch4-keep-150k]
     - n: 6
       ru: "Сохранитесь вручную: Options, вкладка Game, Save Game. Теперь можно брать записку."
       en: "Save manually: Options, the Game tab, Save Game. Now you can take the note."
@@ -397,10 +411,11 @@
     ru: "После VCIA Takedown, когда появится цель подойти к ресепшену, и до того, как взяли записку."
     en: "After VCIA Takedown, once the goal to stop by the front desk appears, and before you take the note."
     claims: [ch4-front-desk-after-vcia, ch4-finish-before-sunset]
+    after: vcia-takedown
     before: sunset
   if_missed:
-    ru: "Свободной игры в главе 4 больше не будет, а текущий счёт заморозят."
-    en: "There's no more free roam in Chapter 4, and your Checking account is frozen."
+    ru: "Свободной игры в главе 4 больше не будет, а деньги, которые остались на текущем счёте, заморозят."
+    en: "There's no more free roam in Chapter 4, and the money left in your Checking account is frozen."
     claims: [ch4-finish-before-sunset, ch4-checking-freeze]
   mark:
     fact: ch4-finish-before-sunset

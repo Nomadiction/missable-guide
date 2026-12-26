@@ -247,7 +247,7 @@ def _build_guide(guide: dict, visibility: RecordVisibility, lang: str) -> dict:
         "chapter_min": guide["chapter_min"],
         "steps": [{"n": step["n"], **_build_guide_line(step, lang)} for step in guide["steps"]],
         **{
-            name: {**_build_guide_line(guide[name], lang), **_pick_line_link(guide[name], name)}
+            name: {**_build_guide_line(guide[name], lang), **_pick_line_links(guide[name], name)}
             for name in guide_reference.OPTIONAL_LINES
             if name in guide
         },
@@ -262,9 +262,8 @@ def _build_guide_line(line: dict, lang: str) -> dict:
     return {TEXT_KEY: line[lang], FACTS_KEY: line["claims"]}
 
 
-def _pick_line_link(line: dict, name: str) -> dict:
-    link = guide_reference.LINE_LINKS.get(name)
-    return {link.key: line[link.key]} if link and link.key in line else {}
+def _pick_line_links(line: dict, name: str) -> dict:
+    return {link.key: line[link.key] for link in guide_reference.list_named_links(name, line)}
 
 
 def _build_record_lists(records: dict[str, list[ShownRecord]], lang: str) -> dict[str, list[dict]]:

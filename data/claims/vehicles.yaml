@@ -76,6 +76,15 @@ sections:
       - vehicles-firebug-dominator
       - vehicles-caracara
       - vehicles-kamacho-gunrunner
+      - bulletproof-stallion
+      - bulletproof-gauntlet
+      - bulletproof-windsor
+      - sound4sound-rear-door
+      - bulletproof-zorrusso
+      - zorrusso-advanced-tracker
+      - bulletproof-keep-parts
+      - bulletproof-dont-sell
+      - bulletproof-stallion-price
   - id: general
     title:
       ru: "Общее"
@@ -516,14 +525,14 @@ claims:
 
   - id: vehicles-thrax-fastest
     statement:
-      ru: "Самой быстрой машиной называют Truffade Thrax. Её вариант Andrew Node's Thrax стоит в гараже особняка на Starfish Island, регистрация обойдётся в $70 000."
-      en: "The Truffade Thrax is said to be the fastest car. A variant of it, Andrew Node's Thrax, sits in a mansion garage on Starfish Island and costs $70,000 to register."
+      ru: "Самой быстрой машиной называют Truffade Thrax. Её вариант Andrew Node's Thrax стоит в гараже особняка на юге Starfish Island, регистрация обойдётся в $70 000."
+      en: "The Truffade Thrax is said to be the fastest car. A variant of it, Andrew Node's Thrax, sits in a mansion garage in the south of Starfish Island and costs $70,000 to register."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-25
     sources:
       - source: gamerant-fastest-car
         note: "Самая быстрая"
@@ -531,6 +540,10 @@ claims:
         note: "То же"
       - source: gamesradar-cars
         note: "Место и цена"
+      - source: keengamer-thrax
+        note: "Южная сторона острова"
+      - source: allthings-thrax
+        note: "Юг острова"
 
   - id: vehicles-speed-scale
     statement:
@@ -552,14 +565,14 @@ claims:
 
   - id: vehicles-penumbra-ff
     statement:
-      ru: "Maibatsu '97 Penumbra FF стоит в гараже виллы на Vespucci Island. Регистрация обойдётся в $6 750."
-      en: "The Maibatsu '97 Penumbra FF sits in a villa garage on Vespucci Island. It costs $6,750 to register."
+      ru: "Maibatsu '97 Penumbra FF стоит в запертом гараже виллы на Neptune Circle, Vespucci Island. Виллу закрывает высокая живая изгородь, гараж придётся взломать. Регистрация обойдётся в $6 750."
+      en: "The Maibatsu '97 Penumbra FF sits in a locked villa garage on Neptune Circle, Vespucci Island. The villa is behind a tall hedge, and you have to break into the garage. It costs $6,750 to register."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-25
     sources:
       - source: gamesradar-cars
         note: "Северная сторона острова"
@@ -567,6 +580,10 @@ claims:
         note: "Центр острова"
       - source: beebom-register-moses
         note: "Цена"
+      - source: keengamer-penumbra
+        note: "Neptune Circle, высокая изгородь, взлом"
+      - source: allthings-penumbra
+        note: "Neptune Cir, проём в изгороди, взлом"
 
   - id: vehicles-firebug-dominator
     statement:
@@ -857,3 +874,177 @@ claims:
         note: "После Clonin' Keys"
       - source: gtadb-landmarks
         note: "Leonida Auto World, Balsero"
+
+  - id: bulletproof-stallion
+    statement:
+      ru: "Classique Emancipator Stallion стоит в деревянном гараже у дома между Frogswater и Ambrosia. Код двери гаража 120113. Стёкла и шины машины держат пули, а крыша нет."
+      en: "The Classique Emancipator Stallion is in a wooden garage by a house between Frogswater and Ambrosia. The garage door code is 120113. Its windows and tires stop bullets, but the roof doesn't."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-bulletproof
+        note: "Деревянный гараж, код 120113, стёкла и шины держат, сверху машина открыта"
+      - source: gamesgg-bulletproof
+        note: "Гараж у дома во Frogswater западнее Ambrosia, тот же код, слабое место крыша"
+      - source: gtaboss-bulletproof
+        note: "То же место и код, стёкла и шины выдержали несколько магазинов"
+    recheck_after_patch: true
+
+  - id: bulletproof-gauntlet
+    statement:
+      ru: "Bravado Devil's Rope Gauntlet с пуленепробиваемыми стёклами стоит в Hog Stars Garage в Ambrosia, на Acacia Street за Big Joe's Car Wash. Внутрь можно попасть через открытый люк в крыше, гараж охраняют байкеры. Регистрация стоит $8 500."
+      en: "The Bravado Devil's Rope Gauntlet with bulletproof windows is in Hog Stars Garage in Ambrosia, on Acacia Street behind Big Joe's Car Wash. You can get in through the open skylight on the roof, and bikers guard the garage. Registering it costs $8,500."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-bulletproof
+        note: "Acacia Street за мойкой, мусорный бак или лестница, люк, $8500"
+      - source: comicbook-bulletproof
+        note: "Стёкла держат пули, лучший вход через люк, охрана и собаки"
+      - source: gamesgg-bulletproof
+        note: "То же место и вход, $8500"
+      - source: gtaboss-bulletproof
+        note: "То же, стёкла трескаются, но держат"
+      - source: vgc-bulletproof
+        note: "Точка Hog Stars Garage в Ambrosia"
+    recheck_after_patch: true
+
+  - id: bulletproof-windsor
+    statement:
+      ru: "Buckingham Bourbon Windsor стоит в фотостудии внутри Sound4Sound Studio в Stockyard, это точка банды San4San. Стёкла держат пули, но мягкая крыша нет, и стёкла закрывают вас, только когда она поднята. Регистрация стоит $9 500."
+      en: "The Buckingham Bourbon Windsor is in the photo studio inside Sound4Sound Studio in Stockyard, a San4San site. Its windows stop bullets but the soft top doesn't, and the windows only cover you with the roof up. Registering it costs $9,500."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-bulletproof
+        note: "Фотостудия Sound4Sound, крыша слабое место, поднять до выезда, $9500"
+      - source: comicbook-bulletproof
+        note: "Stockyard, стёкла поднимаются вместе с крышей"
+      - source: gamesgg-bulletproof
+        note: "Стёкла защищают только с поднятой крышей, ткань пули пропускает, $9500"
+      - source: gtaboss-bulletproof
+        note: "Белый фон внутри студии, мягкий верх не держит, $9500"
+      - source: vgc-bulletproof
+        note: "Точка Sound4Sound Studio в Stockyard"
+    recheck_after_patch: true
+
+  - id: sound4sound-rear-door
+    statement:
+      ru: "В Sound4Sound Studio удобнее зайти сзади: через стоянку и большую заднюю дверь вы попадёте прямо к машине."
+      en: "The easier way into Sound4Sound Studio is from the back: the parking area and the large rear door lead straight to the car."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-sound4sound
+        note: "Задняя стоянка, большая дверь, за ней фотостудия с Windsor"
+      - source: comicbook-bulletproof
+        note: "Обойти здание сзади, через ворота к боковым дверям"
+      - source: gtaboss-bulletproof
+        note: "Вход сзади или из бокового переулка"
+
+  - id: bulletproof-zorrusso
+    statement:
+      ru: "Granforma Tsunami Zorrusso стоит в гараже особняка на юге Peacock Estates. Пули держат только шины. Машину открывает Key Cloner, а регистрация стоит около $87 000."
+      en: "The Granforma Tsunami Zorrusso is in a mansion garage in the south of Peacock Estates. Only its tires stop bullets. You need the Key Cloner to open it, and registering it costs about $87,000."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: vgc-bulletproof
+        note: "Гараж у особняка в Peacock Estates, держат только шины, Key Cloner, больше $80000"
+      - source: comicbook-bulletproof
+        note: "Peacock Estates, Key Cloner, шины держат, стёкла нет, $87000"
+      - source: keengamer-bulletproof
+        note: "Palladia Lane, только шины, $87400, продвинутый трекер"
+      - source: gtaboss-bulletproof
+        note: "То же, $87400"
+    recheck_after_patch: true
+
+  - id: zorrusso-advanced-tracker
+    statement:
+      ru: "На Granforma Tsunami Zorrusso стоит продвинутый трекер, поэтому зарегистрировать её получится только в главе 4."
+      en: "The Granforma Tsunami Zorrusso has an advanced tracker, so you can only register it in Chapter 4."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-bulletproof
+        note: "Продвинутый трекер, регистрация после заданий Рэнди в главе 4"
+      - source: gtaboss-bulletproof
+        note: "Продвинутый трекер, регистрация, когда Рэнди возьмётся за такие машины"
+      - source: gamesgg-bulletproof
+        note: "То же"
+
+  - id: bulletproof-keep-parts
+    statement:
+      ru: "Не меняйте у пуленепробиваемой машины заводские стёкла и не ставьте Full Kit: защита может пропасть."
+      en: "Don't replace a bulletproof car's factory windows or fit a Full Kit: the protection may go."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-bulletproof
+        note: "Замена заводских стёкол может снять защиту"
+      - source: gtaboss-bulletproof
+        note: "После Full Kit стёкла Gauntlet перестали держать пули"
+      - source: gamesgg-bulletproof
+        note: "Сохраниться до установки Full Kit или новых стёкол"
+    recheck_after_patch: true
+
+  - id: bulletproof-dont-sell
+    statement:
+      ru: "Не продавайте Devil's Rope Gauntlet и Bourbon Windsor: на точках банд они второй раз не появятся."
+      en: "Don't sell the Devil's Rope Gauntlet or the Bourbon Windsor: they won't appear at the gang sites again."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: vgc-bulletproof
+        note: "Проданные Рэнди или в Pay 'n' Spray машины больше не появляются"
+      - source: gamesgg-robberies
+        note: "Взятая с точки банды уникальная машина не возвращается"
+
+  - id: bulletproof-stallion-price
+    statement:
+      ru: "Регистрация пуленепробиваемого Emancipator Stallion стоит $10 650."
+      en: "Registering the bulletproof Emancipator Stallion costs $10,650."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    recheck_after_patch: true
+    sources:
+      - source: keengamer-bulletproof
+        note: "$10650, трекера нет"
+      - source: ssegold-bulletproof
+        note: "$10650, источник не назван"

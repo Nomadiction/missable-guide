@@ -9,6 +9,8 @@ const TALL_PHONE = { width: 412, height: 839 };
 const TAB_PRESSES = 60;
 // The tabs float, but a wider gap would read as tabs that came loose from the edge.
 const MAX_TABS_GAP = 16;
+// Long enough for the wait of a screen to be drawn before each file of the guide comes.
+const SLOW_ANSWER_MS = 400;
 
 async function openAsReturningPlayer(page: Page, path: string) {
   await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
@@ -96,20 +98,68 @@ test.describe('under the clock and the buttons of Telegram', () => {
   }
 });
 
-test('a saved change of language moves nothing on the settings screen', async ({ page }) => {
+test('a change of language moves nothing on the settings screen', async ({ page }) => {
   // Without motion the screen stands in its place at once.
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await openAsReturningPlayer(page, '#/settings');
   const readPlaces = () =>
     page
-      .locator('main :is(fieldset, button[type="submit"], h2)')
+      .locator('main :is(fieldset, h2)')
       .evaluateAll((found) => found.map((element) => element.getBoundingClientRect().top + window.scrollY));
-  await expect(page.getByRole('button', { name: 'Сохранить' })).toBeVisible();
+  await expect(page.getByRole('group', { name: 'Размер текста' })).toBeVisible();
   const places = await readPlaces();
   await page.getByLabel('English').check();
-  await page.getByRole('button', { name: 'Сохранить' }).click();
-  await expect(page.getByRole('button', { name: 'Saved' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: 'Settings' })).toBeVisible();
   expect(await readPlaces()).toEqual(places);
+});
+
+interface JumpLog {
+  jumps: string[];
+}
+
+test.describe('on a slow network', () => {
+  // The offline worker would answer for the guide before the route below could hold it.
+  test.use({ serviceWorkers: 'block' });
+
+  const SCREENS = ['', 'reference', 'map', 'progress', 'plan', 'trophies', 'topic/completion-100', 'settings'];
+  for (const path of SCREENS) {
+    test(`nothing already on the screen moves when the guide comes to #/${path}`, async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.addInitScript(() => {
+        const log: JumpLog = { jumps: [] };
+        Object.assign(window, log);
+        const lastTops = new Map<Element, number>();
+        const compareTops = () => {
+          for (const element of document.querySelectorAll('main :is(h1, h2, a, button, fieldset), nav a, footer')) {
+            const box = element.getBoundingClientRect();
+            // Hidden from view, as the round buttons are over the map.
+            if (box.height === 0) {
+              lastTops.delete(element);
+              continue;
+            }
+            const top = Math.round(box.top + window.scrollY);
+            const last = lastTops.get(element);
+            // A pixel is rounding. What starts under the screen may move, as nobody sees it.
+            if (last !== undefined && Math.abs(last - top) > 1 && Math.min(last, top) < window.innerHeight) {
+              log.jumps.push(`${element.tagName} "${(element.textContent ?? '').slice(0, 30)}" ${last} to ${top}`);
+            }
+            lastTops.set(element, top);
+          }
+          requestAnimationFrame(compareTops);
+        };
+        requestAnimationFrame(compareTops);
+      });
+      await page.route('**/bundle/**', async (route) => {
+        await new Promise((resolve) => setTimeout(resolve, SLOW_ANSWER_MS));
+        await route.continue();
+      });
+      await openAsReturningPlayer(page, `#/${path}`);
+      await expect(page.getByRole('contentinfo')).toBeAttached();
+      // The log is written once a frame, so the last change is in it two frames later.
+      await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));
+      expect(await page.evaluate(() => (window as unknown as JumpLog).jumps)).toEqual([]);
+    });
+  }
 });
 
 test('the round buttons over the screen stay inside the narrowest phone width', async ({ page }) => {

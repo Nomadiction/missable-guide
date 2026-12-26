@@ -142,7 +142,7 @@ claims:
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-25
     sources:
       - source: gtawiki-starlet
         note: "Мотель закрыт, номера заколочены, но лобби открыто, деньги и ожерелье лежат в ящике офиса"
@@ -157,6 +157,10 @@ claims:
         sources:
           - source: leonidahub-ch2
             note: "Офис и кухня после переезда недоступны"
+          - source: powerpyx-delights-cards
+            note: "Туалет в офисе мотеля после главы 2 закрыт"
+          - source: screenrant-ch2
+            note: "Находки мотеля, в том числе в туалете офиса, после главы 2 недоступны"
 
   - id: play-nurse-visits
     statement:

@@ -5,6 +5,8 @@ html[data-text-size='large'] {
 
 html[data-text-size='largest'] {
   font-size: 125%;
+  /* The round buttons beside a title grow too and leave it less room. */
+  --screen-title-limit: 7.2vw;
 }
 
 /*
@@ -115,7 +117,7 @@ html[data-text-size='largest'] {
   --icon-tile-stroke: 2;
 
   /* The map fills a phone screen, and the tabs float over its foot. */
-  --map-height: clamp(22rem, 100svh, 60rem);
+  --map-height: min(100svh, 60rem);
   /* Frames: tall on the home screen of a chapter, short on the screens under it. */
   --hero-height: clamp(19rem, 44svh, 24rem);
   --hero-height-short: 14.5rem;

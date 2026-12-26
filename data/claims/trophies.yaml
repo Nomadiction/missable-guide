@@ -19,6 +19,7 @@ sections:
       - trophies-none-missable
       - trophies-difficulty
       - trophies-platinum-hours
+      - trophy-grades-rest
   - id: story
     title:
       ru: "За сюжет"
@@ -27,6 +28,7 @@ sections:
       - trophies-story-chapters
       - trophies-chapter-timing
       - trophies-story-missions
+      - trophy-finale-hidden
   - id: side-chains
     title:
       ru: "За побочные цепочки"
@@ -35,6 +37,8 @@ sections:
       - trophy-lone-rider
       - trophy-road-to-rehabilitation
       - trophy-spin-on-this
+      - trophy-boat-accident-hidden
+      - trophy-supply-demand-hidden
   - id: crime
     title:
       ru: "Криминал"
@@ -46,6 +50,7 @@ sections:
       - trophy-classic-blitz
       - trophy-pest-control
       - trophy-capital-offense
+      - trophy-bad-luck-hidden
       - trophy-lets-go-bowling
       - trophy-dime-on-the-dollar
       - trophy-tank-place
@@ -58,7 +63,9 @@ sections:
       en: "Activities and finds"
     claims:
       - trophy-master-of-none-types
+      - master-of-none-mini-golf
       - trophy-one-last-thing
+      - trophy-on-the-spot
       - trophy-gunslinger
       - trophy-goodtime-state
       - trophy-in-the-beginning
@@ -69,6 +76,12 @@ sections:
       - trophy-treat-yo-self
       - trophy-ufo-trail
       - trophy-ufo-alone
+      - gunslinger-disable-counts
+      - gunslinger-save-first
+      - profile-actions-counter
+      - profile-actions-what-counts
+      - gunslinger-close-group
+      - profile-popups-path
 
 claims:
   - id: trophies-grade-breakdown
@@ -260,6 +273,22 @@ claims:
         note: "Одно попадание"
       - source: powerpyx-trophy
         note: "Девять видов, по одному разу"
+
+  - id: master-of-none-mini-golf
+    statement:
+      ru: "Мини-гольф засчитывается как гольф для Master of None, подойдёт King Gator Adventure Golf."
+      en: "Mini golf counts as golf for Master of None, and King Gator Adventure Golf will do."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: vgc-master-of-none
+        note: "Мини-гольф проще всего"
+      - source: xboxplay-master-of-none
+        note: "Засчитан King Gator"
 
   - id: trophy-lone-rider
     statement:
@@ -731,3 +760,218 @@ claims:
         note: "Самолёт с телетрапом, несколько миль"
       - source: thegamer-trophy-guide
         note: "У выхода, около километра"
+
+  - id: trophy-grades-rest
+    statement:
+      ru: "Трофеи Hot Together, Retail Therapy, On the Spot и Master of None бронзовые и не скрытые."
+      en: "The trophies Hot Together, Retail Therapy, On the Spot and Master of None are bronze and not hidden."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-trophy
+        note: "Ранг"
+      - source: pushsquare-trophy
+        note: "Ранг"
+      - source: beebom-trophy-list
+        note: "Ранг, не в списке скрытых"
+
+  - id: trophy-on-the-spot
+    statement:
+      ru: "Чтобы получить On the Spot (бронза), зарегистрируйте 10 машин в приложении Scooter Bros."
+      en: "To get On the Spot (bronze), register 10 vehicles in the Scooter Bros app."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gtawiki-trophies-list
+        note: "Зарегистрировать 10 машин в приложении"
+      - source: beebom-trophy-list
+        note: "То же"
+      - source: gamesradar-trophy-list
+        note: "Условие"
+      - source: pushsquare-trophy
+        note: "То же"
+      - source: keengamer-trophy-guide
+        note: "То же"
+
+  - id: trophy-boat-accident-hidden
+    statement:
+      ru: "This Was No Boat Accident: бронзовый скрытый трофей."
+      en: "This Was No Boat Accident is a hidden bronze trophy."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: beebom-trophy-list
+        note: "Ранг, в списке скрытых"
+      - source: pushsquare-trophy
+        note: "Ранг и пометка Hidden Trophy"
+      - source: gtawiki-trophies-list
+        note: "Ранг, Hidden: Yes"
+
+  - id: trophy-bad-luck-hidden
+    statement:
+      ru: "Bad Luck, I Guess: бронзовый скрытый трофей."
+      en: "Bad Luck, I Guess is a hidden bronze trophy."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 3
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: beebom-trophy-list
+        note: "Ранг, в списке скрытых"
+      - source: pushsquare-trophy
+        note: "Ранг и пометка Hidden Trophy"
+      - source: gtawiki-trophies-list
+        note: "Ранг, Hidden: Yes"
+
+  - id: trophy-supply-demand-hidden
+    statement:
+      ru: "Supply & Demand: бронзовый скрытый трофей."
+      en: "Supply & Demand is a hidden bronze trophy."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: beebom-trophy-list
+        note: "Ранг, в списке скрытых"
+      - source: pushsquare-trophy
+        note: "Ранг и пометка Hidden Trophy"
+      - source: gtawiki-trophies-list
+        note: "Ранг, Hidden: Yes"
+
+  - id: trophy-finale-hidden
+    statement:
+      ru: "You Gotta Know When to Get Off: золотой скрытый трофей."
+      en: "You Gotta Know When to Get Off is a hidden gold trophy."
+    status: verified
+    confidence: medium
+    spoiler: 3
+    chapter_min: 5
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: beebom-trophy-list
+        note: "Ранг, в списке скрытых"
+      - source: pushsquare-trophy
+        note: "Ранг и пометка Hidden Trophy"
+      - source: gtawiki-trophies-list
+        note: "Ранг, Hidden: Yes"
+
+  - id: gunslinger-disable-counts
+    statement:
+      ru: "Для Gunslinger засчитываются и убитые противники, и выведенные из строя."
+      en: "For Gunslinger, both killed and incapacitated enemies count."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-trophy
+        note: "Убить или вывести из строя пятерых"
+      - source: gamerant-trophy-list
+        note: "Устранить или обезвредить"
+
+  - id: gunslinger-save-first
+    statement:
+      ru: "Перед попыткой взять Gunslinger сохранитесь вручную: если не выйдет, загрузите сохранение и повторите."
+      en: "Save manually before you try for Gunslinger: if it doesn't work out, load the save and try again."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-trophy
+        note: "Советует ручные сохранения, так как враги возвращаются медленно"
+      - source: patchcrazy-gunslinger
+        note: "Советует сохраниться до попытки"
+
+  - id: profile-actions-counter
+    statement:
+      ru: "Сколько действий из 500 уже засчитано для скрытого трофея за Criminal Profile, видно в списке трофеев PS5: откройте там этот трофей."
+      en: "The PS5 trophy list shows how many of the 500 actions count so far toward the hidden Criminal Profile trophy: open that trophy there."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-trophy
+        note: "Прогресс виден, если нажать на трофей в списке"
+      - source: theclick-actions-trophy
+        note: "Счёт из 500 в списке трофеев PS5"
+
+  - id: profile-actions-what-counts
+    statement:
+      ru: "В счёт 500 действий идут и хорошие, и плохие: чистый уход после ограбления, уничтоженные улики, обезвреженные и убитые враги."
+      en: "Both good and bad actions count toward the 500: a clean getaway after a robbery, destroyed evidence, enemies you incapacitate and enemies you kill."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-trophy
+        note: "Список действий по уровням профиля"
+      - source: theclick-actions-trophy
+        note: "Уход после ограбления, улики, нелетальные приёмы, убийства"
+      - source: gamerant-trophy-list
+        note: "Обезвреживание и убийства"
+
+  - id: gunslinger-close-group
+    statement:
+      ru: "Для Gunslinger ищите место, где не меньше пяти врагов стоят рядом."
+      en: "For Gunslinger, look for a spot where at least five enemies stand close together."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-trophy
+        note: "Шестеро стоят вплотную на сделке"
+      - source: patchcrazy-gunslinger
+        note: "Не меньше пяти врагов рядом"
+
+  - id: profile-popups-path
+    statement:
+      ru: "Чтобы видеть на экране каждое действие, которое меняет Criminal Profile, включите уведомления: Settings > UI > HUD Notifications > Criminal Profile."
+      en: "To see on screen every action that changes your Criminal Profile, turn on its notifications: Settings > UI > HUD Notifications > Criminal Profile."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-trophy
+        note: "Путь в настройках, значок на экране"
+      - source: theclick-actions-trophy
+        note: "Тот же путь"
+      - source: thegamer-trophy-guide
+        note: "Советует включить уведомления профиля"

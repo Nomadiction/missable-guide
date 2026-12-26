@@ -39,7 +39,7 @@ describe('controls', () => {
     const { router, user } = renderAppAt('/controls');
     await user.click(await screen.findByLabelText('Classic'));
     expect(router.state.location.search).toBe('?scheme=classic');
-    expect(screen.getByText('Здесь только кнопки, которые меняет эта схема. Остальные как в Default.')).toBeVisible();
+    expect(screen.getByText(/^Здесь проверенные кнопки, которые меняет эта схема\./)).toBeVisible();
     expect(readRows('Пешком')).toEqual(['Бегкрест']);
     expect(screen.queryByText('Прыжок')).not.toBeInTheDocument();
   });

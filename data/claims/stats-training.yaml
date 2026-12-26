@@ -66,13 +66,17 @@ claims:
     statement:
       ru: "У бассейна Starlet Motel, убежища главы 2, стоит бесплатный уличный тренажёрный уголок."
       en: "The Starlet Motel, the Chapter 2 safehouse, has free outdoor workout gear by the pool."
-    status: unverified
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-24
     sources:
+      - source: gamingbible-stat-upgrades
+        note: "Бесплатные тренажёры у бассейна"
+      - source: gtawiki-gyms
+        note: "Небольшой уличный зал у мотеля, бесплатно"
       - source: gamesgg-fitness
         note: "Бесплатный уголок у бассейна"
 
@@ -150,14 +154,14 @@ claims:
 
   - id: workout-one-per-day
     statement:
-      ru: "У силы и кардио по одному окну тренировки в игровые сутки. Полная тренировка это три упражнения, лишние в этот день не засчитываются."
-      en: "Strength and Cardio each have one workout window per in-game day. Three exercises make a full workout, and extra ones that day don't count."
-    status: disputed
+      ru: "У силы и кардио по одному окну тренировки в игровые сутки. Его закрывают три упражнения (в некоторых гайдах их называют тремя тренировками), лишние в этот день не засчитываются."
+      en: "Strength and Cardio each have one workout window per in-game day. Three exercises fill it (some guides call them three workouts), and extra ones that day don't count."
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-25
     sources:
       - source: comicbook-stats
         note: "Около суток, протеин полдня"
@@ -167,13 +171,10 @@ claims:
         note: "Сессия за игровой день"
       - source: gtawiki-weightlifting
         note: "Одно окно в день, три упражнения"
-    variants:
-      - statement:
-          ru: "За игровые сутки можно провести до трёх тренировок."
-          en: "You can do up to three workouts per in-game day."
-        sources:
-          - source: thegamer-max-health
-            note: "Up to three workouts per day, целый день в зале не провести"
+      - source: gamesgg-fitness
+        note: "Три упражнения закрывают тренировку дня, дальше ждать следующего окна"
+      - source: thegamer-max-health
+        note: "Не больше трёх подходов в день, называет их тренировками"
 
   - id: decay-not-single-miss
     statement:
@@ -243,8 +244,8 @@ claims:
 
   - id: focus-gain-per-activity
     statement:
-      ru: "Примерные прибавки Focus: медитация около 12%, мини-гольф 10%, бильярд 8%, тир от 4%, баскетбол около 3%, засчитанный выстрел в голову около 1%."
-      en: "Approximate Focus gains: meditation about 12%, mini golf 10%, pool 8%, the range from 4%, basketball about 3%, a counted headshot about 1%."
+      ru: "Примерные прибавки Focus: медитация около 12%, мини-гольф 10%, бильярд 8%, тир от 4%, баскетбол около 3%."
+      en: "Approximate Focus gains: meditation about 12%, mini golf 10%, pool 8%, the range from 4%, basketball about 3%."
     status: unverified
     confidence: low
     spoiler: 1
@@ -256,6 +257,22 @@ claims:
         note: "Таблица процентов"
       - source: ofzen-increase-stats
         note: "Те же шесть приблизительных чисел, что у Beebom: похоже на пересказ, поэтому независимым не считается"
+
+  - id: focus-gain-headshot
+    statement:
+      ru: "Засчитанный выстрел в голову прибавляет около 1% Focus."
+      en: "A counted headshot adds about 1% Focus."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: beebom-stats
+        note: "Около 1%"
+      - source: gamesgg-focus
+        note: "Около 1%"
 
   - id: focus-fishing-gain
     statement:
@@ -339,6 +356,7 @@ claims:
     status: verified
     confidence: low
     spoiler: 2
+    chapter_min: 5
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-11
@@ -438,3 +456,20 @@ claims:
         note: "Счёт от 90 только у велотренажёра"
       - source: gtawiki-weightlifting
         note: "Не меньше 90 очков для кардио"
+
+  - id: gym-partner-auto
+    statement:
+      ru: "Если прийти в зал вдвоём, напарник сам закончит свою тренировку, пока вы делаете свою. Так за один поход растут оба."
+      en: "If you go to a gym as a pair, your partner finishes their own workout while you do yours, so one visit trains both."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-stats
+        note: "Второй герой заканчивает тренировку сам, вдвоём выгоднее"
+      - source: beebom-stats
+        note: "Второй герой тренируется сам"

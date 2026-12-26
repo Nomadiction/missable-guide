@@ -443,3 +443,23 @@ claims:
         note: "После Another Life, бассейн Y Hotel"
       - source: keengamer-walkthrough
         note: "В списке главы её нет"
+
+  - id: ch4-fresh-evidence-mural
+    statement:
+      ru: "В Fresh Evidence потайную дверь открывает золотая фреска. Возьмите синий предмет справа с краю, посередине: на нём рука с микрофоном. Вставьте его в пустое гнездо фрески и держите влево, пока дверь не откроется. Делать это надо, только если Джейсон проиграл Дре'Куану в \"камень, ножницы, бумага\"."
+      en: "In Fresh Evidence, a golden mural opens the hidden door. Take the blue object in the middle on the far right, the one with a hand holding a microphone. Put it in the mural's empty slot and hold left until the door opens. You only have to do it if Jason loses to Dre'Quan at rock, paper, scissors."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-fresh-evidence
+        note: "Синий предмет посередине справа с рукой и микрофоном, вставить и держать влево, решать при проигрыше"
+      - source: vgc-fresh-evidence-puzzle
+        note: "Тот же предмет и место, вставить в пустое гнездо"
+      - source: vgc-fresh-evidence
+        note: "При победе дверью займётся Дре'Куан, при проигрыше решать самому"
+      - source: gtaboom-fresh-evidence
+        note: "Символ на основании синего предмета, повернуть крестовиной, пока панель не откроется"

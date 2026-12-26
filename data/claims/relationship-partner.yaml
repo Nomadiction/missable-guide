@@ -49,6 +49,7 @@ sections:
       - partner-robbery-roles
       - stash-bags-two
       - weapon-handover
+      - partner-free-roam-coffee-break
   - id: own-shared
     title:
       ru: "Что общее, что своё"
@@ -633,3 +634,22 @@ claims:
         note: "Стили"
       - source: gamerant-unlock-lucia
         note: "То же"
+
+  - id: partner-free-roam-coffee-break
+    statement:
+      ru: "После миссии Coffee Break в главе 2 Джейсон и Люсия могут вместе ходить по Леониде и грабить магазины."
+      en: "After the Chapter 2 mission Coffee Break, Jason and Lucia can roam Leonida and rob stores together."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-trophy-list
+        note: "Свободная игра за пару после Coffee Break"
+      - source: powerpyx-trophy
+        note: "Трофеи за дела с напарником доступны после Coffee Break"
+      - source: gamesfuze-retail-therapy
+        note: "Ограбления вдвоём открывает Coffee Break"

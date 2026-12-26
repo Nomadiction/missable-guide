@@ -9,15 +9,15 @@ import './guides.css';
 
 export interface GuideDetailsProps {
   guide: Guide;
-  // The mission that ends the chance, when the player may read its name.
-  dueMission?: Mission | undefined;
+  // The mission that ends the chance or holds it, when the player may read its name.
+  deadlineMission?: Mission | undefined;
   // Where the place is on the map, when the guide names a point the player may see. Not exact opens the area around it.
   mapLink?: { path: string; isExact: boolean } | undefined;
 }
 
 // Everything a guide says, in the order the player needs it: where to go comes before what to do there. What the
 // sources do not tell has no block.
-export function GuideDetails({ guide, dueMission, mapLink }: GuideDetailsProps) {
+export function GuideDetails({ guide, deadlineMission, mapLink }: GuideDetailsProps) {
   const strings = useStrings();
   const marks = useGuideMarks(guide);
   return (
@@ -40,9 +40,9 @@ export function GuideDetails({ guide, dueMission, mapLink }: GuideDetailsProps) 
       {guide.when && (
         <GuideBlock icon="clock" title={strings.guideWhenTitle}>
           <p>{guide.when.text}</p>
-          {dueMission && (
-            <MoreLink to={buildPath('mission', { missionId: dueMission.id })}>
-              {strings.guideDueMission(dueMission.title)}
+          {deadlineMission && (
+            <MoreLink to={buildPath('mission', { missionId: deadlineMission.id })}>
+              {strings.guideDeadlineMission(deadlineMission.title)}
             </MoreLink>
           )}
         </GuideBlock>

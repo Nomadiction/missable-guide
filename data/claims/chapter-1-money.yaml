@@ -202,15 +202,15 @@ claims:
 
   - id: rainy-day-fund-timing
     statement:
-      ru: "Rainy Day Fund можно забрать уже в главе 2, если не попасться полиции у дома Джейсона. В главе 3, после миссии Meet the Heders, полиция оттуда уйдёт."
-      en: "You can take the Rainy Day Fund as early as Chapter 2 if you avoid the police at Jason's house. In Chapter 3, after Meet the Heders, the police leave."
+      ru: "Rainy Day Fund можно забрать уже в главе 2, если не попасться полиции у дома Джейсона. По ходу главы 3 полиция оттуда уйдёт."
+      en: "You can take the Rainy Day Fund as early as Chapter 2 if you avoid the police at Jason's house. Partway through Chapter 3 the police leave."
     status: verified
     confidence: low
     spoiler: 2
-    chapter_min: 3
+    chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-25
     sources:
       - source: playerone-rainy-day
         note: "Способ быстро получить $5000 в главе 2, полицию у дома нужно обойти"
@@ -391,8 +391,8 @@ claims:
 
   - id: ch1-hamlet-warehouse-loot
     statement:
-      ru: "На складе у Hamlet банда уже мертва. Внутри лежат наличные, наркотики и бейсбольная карточка: в ломбарде за неё дают около $6 000."
-      en: "At a warehouse near Hamlet the gang is already dead. Inside are cash, drugs and a baseball card that a pawn shop buys for about $6,000."
+      ru: "На складе у Hamlet банда уже мертва. Внутри лежат наличные, наркотики и коллекционная карточка: в ломбарде за неё дают около $6 000."
+      en: "At a warehouse near Hamlet the gang is already dead. Inside are cash, drugs and a collectible card that a pawn shop buys for about $6,000."
     status: verified
     confidence: medium
     spoiler: 1
@@ -461,7 +461,7 @@ claims:
 
   - id: ch1-crab-outpost-loot
     statement:
-      ru: "На заброшенной исследовательской станции в Gullet Marsh лежат около $1 100 в сейфе и сумка меченых купюр, стоят Crabshack VF5 и гидроцикл. Она юго-западнее подписи Pelican Valley на карте, к северу от Keys. Плыть лучше на лодке: в болоте аллигаторы."
+      ru: "На заброшенной исследовательской станции в Gullet Marsh лежат около $1 100 в сейфе и сумка меченых купюр, оружие Crabshack VF5, а в лодочном сарае стоит гидроцикл. Она юго-западнее подписи Pelican Valley на карте, к северу от Keys. Плыть лучше на лодке: в болоте аллигаторы."
       en: "The abandoned research outpost in Gullet Marsh has about $1,100 in the safe, a bag of marked bills, the Crabshack VF5 and a jet ski. It's southwest of the Pelican Valley map label, north of the Keys. Go by boat: the swamp has alligators."
     status: verified
     confidence: medium
@@ -599,3 +599,153 @@ claims:
         note: "То же"
       - source: gtawiki-fences
         note: "То же"
+
+  - id: rainy-day-fund-water-route
+    statement:
+      ru: "У сгоревшего дома Джейсона полиция стоит спереди и на причале. Зайдите с воды: подплывите к лодочному спуску за домом и держитесь подальше от причала, а уходите той же дорогой."
+      en: "At Jason's burned house the police stand out front and on the dock. Come in from the water: swim to the boat ramp behind the house, stay well away from the dock, and leave the same way."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: vgc-jasons-stash
+        note: "Полиция спереди и на причале, вплавь к лодочному спуску, назад тем же путём"
+      - source: keengamer-ch2-lost-money
+        note: "Подход от лодочного спуска за домом"
+      - source: playerone-rainy-day
+        note: "Двое у причала, вплавь к спуску во дворе, назад тем же путём"
+      - source: screenrant-money-ch2
+        note: "Двое на причале, с воды, спуск на заднем дворе"
+
+  - id: rainy-day-fund-undetected
+    statement:
+      ru: "Rainy Day Fund можно взять, только пока полиция вас не заметила: во время погони тайник не открыть."
+      en: "You can take the Rainy Day Fund only while the police haven't spotted you: the stash won't open during a chase."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-ch2-lost-money
+        note: "Во время погони тайник не обчистить"
+      - source: screenrant-money-ch2
+        note: "Деньги дадут, только если вас не заметили"
+
+  - id: rainy-day-fund-photos
+    statement:
+      ru: "В ящике под полом спальни вместе с Rainy Day Fund лежат фотографии Джейсона, они тоже пережили пожар."
+      en: "The lockbox under the bedroom floor also holds Jason's photographs next to the Rainy Day Fund. They survived the fire too."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: vgc-jasons-stash
+        note: "Деньги и фотографии в ящике целы"
+      - source: pushsquare-jasons-house
+        note: "Ящик под полом спальни, коллекция фотографий"
+      - source: keengamer-ch2-lost-money
+        note: "Конверт и фотографии под полом спальни"
+      - source: screenrant-money-ch2
+        note: "Фотографии вместе с фондом"
+
+  - id: dolores-after-fire
+    statement:
+      ru: "Змея Dolores пережила пожар: она под задней лестницей дома Джейсона, рядом с кладкой яиц."
+      en: "Dolores the snake survived the fire: she's under the back stairs of Jason's house with a clutch of eggs."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: vgc-jasons-stash
+        note: "Гнездо и яйца под лестницей"
+      - source: pushsquare-jasons-house
+        note: "Под задними ступенями, отложила яйца"
+      - source: playerone-rainy-day
+        note: "Змея под наружной лестницей"
+
+  - id: ch1-crab-outpost-power
+    statement:
+      ru: "На станции в Gullet Marsh сначала нет тока, и компьютер не работает. Питание включают снаружи главного здания, в электрощите на его стене."
+      en: "The Gullet Marsh outpost has no power at first, so the computer is off. You switch it on outside the main building, at the breaker box on its wall."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-giant-crab
+        note: "Серый электрощит на наружной стене, до него компьютер без питания"
+      - source: playerone-giant-crab
+        note: "Щиток снаружи главного здания"
+      - source: vgc-karkinos
+        note: "Выключатель сзади центрального здания, включает свет и компьютер"
+
+  - id: ch1-crab-outpost-attack
+    statement:
+      ru: "Когда вы закрываете компьютер на станции в Gullet Marsh, на героя сверху падает гигантский краб и прижимает его к полу. Это сцена, а не бой: нажимайте кнопки с экрана, и краб убежит."
+      en: "When you leave the computer at the Gullet Marsh outpost, a giant crab drops onto your character and pins them to the floor. It's a scripted scene, not a fight: follow the on-screen prompts and the crab runs off."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-giant-crab
+        note: "Падает сверху после выхода из компьютера, оружие не нужно, кнопки на экране"
+      - source: playerone-giant-crab
+        note: "Сцена, не босс, подсказка на экране"
+      - source: vgc-karkinos
+        note: "Нападает при выходе из компьютера, потом убегает"
+
+  - id: ch1-three-sheets-entry
+    statement:
+      ru: "На точку банды за Three Sheets Liquor заходите не через магазин. Обойдите его справа, пролезьте через проём в задней стене и разберитесь с тремя охранниками. Сейф в задней комнате просто взломайте."
+      en: "Don't go through the store to reach the gang site behind Three Sheets Liquor. Walk around its right side, climb through the gap in the back wall and deal with the three guards. Just break open the safe in the back room."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-money-fast
+        note: "Справа к задней стене, проём, трое, взломать сейф"
+      - source: vice-money-fast
+        note: "То же, код не нужен"
+      - source: gtaboom-early-money
+        note: "Переулок справа, проём сверху в ограде"
+
+  - id: ch1-apollo-warehouse
+    statement:
+      ru: "Склад у Hamlet, где банда уже мертва, это красное здание Apollo Aggregates к востоку от города. Ищите его у шоссе, юго-восточнее трёх прямоугольных прудов. Вход через серую дверь рядом с трейлером, сейф стоит в офисе."
+      en: "The warehouse near Hamlet where the gang is already dead is the red Apollo Aggregates building east of town. Look for it by the highway, southeast of three rectangular pools. Go in through the gray door next to the trailer; the safe is in the office."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-money-fast
+        note: "Красный склад, три пруда, серая дверь, сейф в офисе"
+      - source: gtaboom-early-money
+        note: "То же"
+      - source: gamesgg-hamlet-warehouse
+        note: "К востоку от Hamlet, серая дверь, все мертвы"

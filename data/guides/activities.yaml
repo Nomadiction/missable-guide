@@ -7,8 +7,12 @@
     ru: "Соберите золото в тирах для трофея The Shootist"
     en: "Win gold at the ranges for The Shootist trophy"
   reward:
-    ru: "Трофей The Shootist за все 42 золота и три отделки оружия"
-    en: "The Shootist trophy for all 42 golds and three weapon finishes"
+    ru: "Трофей The Shootist"
+    en: "The Shootist trophy"
+    claims: [trophies-activities, range-rewards]
+  why:
+    ru: "Трофей дают за все 42 золота, а к нему три отделки оружия."
+    en: "The trophy takes all 42 golds, and three weapon finishes come with it."
     claims: [trophies-activities, range-rewards]
   steps:
     - n: 1
@@ -98,9 +102,9 @@
       en: "Take the rod at the dock behind Jason's house."
       claims: [fishing-from-start]
     - n: 2
-      ru: "После миссии Feng Shui дождитесь просьбы Кэла и плывите в Gambit Bay."
-      en: "After the mission Feng Shui, wait for Cal's request and go to Gambit Bay."
-      claims: [cal-fishing-challenge]
+      ru: "После миссии Feng Shui дождитесь просьбы Кэла, возьмите лодку и плывите в Gambit Bay, к западу от Key Lento."
+      en: "After the mission Feng Shui, wait for Cal's request, take a boat and go to Gambit Bay, west of Key Lento."
+      claims: [cal-fishing-challenge, cal-gambit-bay-place]
     - n: 3
       ru: "Выберите удочку в колесе снаряжения (L1), прицельтесь на L2, зажмите и отпустите R2 для заброса."
       en: "Pick the rod from the equipment wheel (L1), aim with L2, then hold and release R2 to cast."
@@ -114,17 +118,17 @@
       en: "Catch a Stoplight Parrotfish over 2 lb. The starting lure is enough."
       claims: [cal-fishing-challenge]
   where:
-    ru: "Gambit Bay."
-    en: "Gambit Bay."
-    claims: [cal-fishing-challenge]
+    ru: "Gambit Bay, открытая вода к западу от Key Lento."
+    en: "Gambit Bay, open water west of Key Lento."
+    claims: [cal-fishing-challenge, cal-gambit-bay-place]
   when:
     ru: "С главы 1, после Feng Shui."
     en: "From Chapter 1, after Feng Shui."
     claims: [cal-fishing-challenge]
   tip:
-    ru: "Потом Кэл попросит Atlantic Spadefish тяжелее 6 фунтов: возьмите среднюю морскую приманку и ловите к югу от Key Lento."
-    en: "Next, Cal asks for an Atlantic Spadefish over 6 lb: take the Medium Saltwater lure and fish south of Key Lento."
-    claims: [fishing-cal-chain]
+    ru: "Потом Кэл попросит Atlantic Spadefish тяжелее 6 фунтов: возьмите среднюю морскую приманку и ловите к югу от Key Lento. Она стоит $56 в Ammu-Nation со значком рыбы, ближайший Chuck's Tackle & Shot к востоку от дома Джейсона."
+    en: "Next, Cal asks for an Atlantic Spadefish over 6 lb: take the Medium Saltwater lure and fish south of Key Lento. It costs $56 at Ammu-Nation stores with a fish icon. The closest is Chuck's Tackle & Shot, east of Jason's house."
+    claims: [fishing-cal-chain, fishing-lures, fishing-lure-shops]
   mark:
     fact: baited-my-tackle
   covers:
@@ -141,6 +145,10 @@
   title:
     ru: "Поймайте Candy Fish"
     en: "Catch the Candy Fish"
+  why:
+    ru: "Candy Fish клюёт только на Candy Cane Lure, а купить эту приманку нельзя."
+    en: "Candy Fish bites only on the Candy Cane Lure, and you can't buy that lure."
+    claims: [fishing-candy-cane]
   steps:
     - n: 1
       ru: "Приезжайте к Anti Sugar Residence к юго-западу от Ambrosia и пролезьте в гараж сзади через узкий проход."
@@ -190,6 +198,10 @@
       ru: "Повторите в остальных из 14 мест."
       en: "Do the same at the rest of the 14 locations."
       claims: [drones-fee, top-fun-grade]
+  where:
+    ru: "Например, фургон у Vice Beach стоит на Washington Island. Места, мимо которых вы проезжали, видны на карте в Activities > Drones."
+    en: "For example, the van near Vice Beach is on Washington Island. Places you've passed are listed on the map under Activities > Drones."
+    claims: [drones-vice-beach-van, drones-map-list]
   mark:
     fact: top-fun-grade
   covers:
@@ -230,6 +242,10 @@
     ru: "Победы в Mud Club открывают внедорожные диски, а топ-3 во всех девяти гонках Hit 'n' Run VC неоновую подсветку."
     en: "Wins at the Mud Club unlock off-road rims, and a top-three finish in all nine Hit 'n' Run VC races unlocks neon underglow."
     claims: [race-unlock-parts]
+  where:
+    ru: "На карте гонка появляется синим значком, когда вы подъезжаете близко."
+    en: "A race shows up on the map as a blue icon once you get close."
+    claims: [races-map-icon]
   mark:
     fact: races-unique-trophy
   covers:
@@ -256,13 +272,13 @@
       en: "Choose what's easiest: stunt jumps, under-bridge flights, knife flights between buildings or BASE jumps. You need 250 stunts in any mix."
       claims: [stunts-four-types, trophies-activities]
     - n: 2
-      ru: "Для полётов между зданиями поставьте самолёт на бок: иначе не засчитают."
-      en: "For the flights between buildings, turn the plane on its side, or it won't count."
-      claims: [knife-flight-sideways]
+      ru: "Для полётов между зданиями поставьте самолёт на бок: иначе не засчитают. Биплан Duster стоит на полосе недалеко от дома Джейсона в Key Lento, взять его можно после Gone Fishing."
+      en: "For the flights between buildings, turn the plane on its side, or it won't count. A Duster biplane stands on the airstrip near Jason's house in Key Lento, yours to take after Gone Fishing."
+      claims: [knife-flight-sideways, duster-near-key-lento]
     - n: 3
-      ru: "Для BASE-прыжков возьмите парашют и летите через контрольные точки. Укладываться в норматив не нужно."
-      en: "For BASE jumps, bring a parachute and fly through the checkpoints. You don't have to beat the par time."
-      claims: [base-jump-par-not-needed]
+      ru: "Для BASE-прыжков возьмите парашют и летите через контрольные точки. Почти все прыжки в Vice City, парашют раскрывается крестом. Укладываться в норматив не нужно."
+      en: "For BASE jumps, bring a parachute and fly through the checkpoints. Nearly all the jumps are in Vice City, and Cross opens the parachute. You don't have to beat the par time."
+      claims: [base-jump-par-not-needed, base-jumps-where, controls-default-swim-parachute]
     - n: 4
       ru: "Следите за счётом в Progress > Activities > Stunts."
       en: "Check your count in Progress > Activities > Stunts."
@@ -287,10 +303,14 @@
   title:
     ru: "Поднимите отношения Джейсона и Люсии"
     en: "Raise Jason and Lucia's relationship"
+  why:
+    ru: "От уровня отношений зависят диалоги и то, как ведёт себя пара."
+    en: "The relationship level changes the dialogue and how the two behave."
+    claims: [rel-effects]
   steps:
     - n: 1
-      ru: "Проверьте уровень в меню Jason & Lucia на сенсорной панели."
-      en: "Check the level in the Jason & Lucia menu on the touchpad."
+      ru: "Проверьте уровень: зажмите вправо на крестовине, и он появится на экране. Он есть и в меню Jason & Lucia, его открывает тачпад."
+      en: "Check the level: hold D-pad right and it shows on screen. It's also in the Jason & Lucia menu, opened with the touchpad."
       claims: [rel-where-shown]
     - n: 2
       ru: "Грабьте магазины вдвоём, ходите вместе в зал и покупайте напарнику одежду."
@@ -331,5 +351,363 @@
       - rel-what-lowers
       - rel-recoverable
       - rel-level4-decays
+  spoiler: 2
+  chapter_min: 2
+
+- id: scan-playlist-posters
+  topic: radio-fishing-hunting
+  title:
+    ru: "Отсканируйте пять постеров для двух плейлистов"
+    en: "Scan five posters for the two playlists"
+  why:
+    ru: "Оба плейлиста нужны для 100%."
+    en: "You need both playlists for 100%."
+    claims: [completion-exploration]
+  steps:
+    - n: 1
+      ru: "Каждый постер сканируйте так: зажмите вверх на крестовине, наведите камеру и нажмите R1."
+      en: "Scan every poster like this: hold D-pad up, frame it and press R1."
+      claims: [waink-how-to-scan, playlists-two]
+    - n: 2
+      ru: "The Vault Radio: клуб The Vault в Downtown, рядом с Nine1Nine. Поднимитесь по первой лестнице и отсканируйте постер с противогазом."
+      en: "The Vault Radio: The Vault club in Downtown, near Nine1Nine. Go up the first flight of stairs and scan the poster with the gas mask."
+      claims: [playlist-poster-vault]
+    - n: 3
+      ru: "The Sniper of La Perle, первый: закусочная Aunt Zola's Soul Food в La Perle, доска объявлений слева от входа, у банкомата."
+      en: "The Sniper of La Perle, first: Aunt Zola's Soul Food in La Perle, the bulletin board to the left of the entrance, by the ATM."
+      claims: [playlist-poster-aunt-zola]
+    - n: 4
+      ru: "Второй: тату-салон Twa Ponya Tattoo на Del Rio Boulevard в La Perle, столик сразу справа от входа."
+      en: "Second: Twa Ponya Tattoo on Del Rio Boulevard in La Perle, the small table just to the right of the entrance."
+      claims: [playlist-poster-twa-ponya]
+    - n: 5
+      ru: "Третий: магазин одежды Drip Drops на той же улице, прилавок у компьютера."
+      en: "Third: the Drip Drops clothing store on the same street, the counter by the computer."
+      claims: [playlist-poster-drip-drops]
+    - n: 6
+      ru: "Четвёртый, с главы 3: клуб Jack of Hearts на севере Crosstown. Поднимитесь в студию звукозаписи: постер на чёрном ящике рядом с вентилятором."
+      en: "Fourth, from Chapter 3: the Jack of Hearts club in northern Crosstown. Go up to the recording studio: the poster is on a black case next to a fan."
+      claims: [radio-sniper-poster-ch3, playlist-poster-jack-studio, story-jack-of-hearts]
+    - n: 7
+      ru: "Проверьте Progress > Collections > Exploration: в строке Unique Playlists должны стоять оба плейлиста."
+      en: "Check Progress > Collections > Exploration: the Unique Playlists row should show both playlists."
+      claims: [playlist-progress, playlists-two]
+  where:
+    ru: "Downtown, La Perle и Crosstown в Vice City."
+    en: "Downtown, La Perle and Crosstown in Vice City."
+    claims: [playlist-poster-vault, playlist-poster-aunt-zola, playlist-poster-twa-ponya, story-jack-of-hearts]
+  when:
+    ru: "Четыре постера доступны с начала игры, как только появится WAiNK, постер в Jack of Hearts с главы 3."
+    en: "Four posters are there from early on, once you have WAiNK. The one at the Jack of Hearts opens in Chapter 3."
+    claims: [waink-unlock, radio-sniper-poster-ch3]
+  tip:
+    ru: "Чтобы послушать, зажмите влево на крестовине: The Vault стоит среди станций, а The Sniper of La Perle в On Demand, туда ведёт правый стик вниз."
+    en: "To listen, hold D-pad left: The Vault is among the stations, and The Sniper of La Perle is in On Demand, reached by pushing the right stick down."
+    claims: [radio-controls, playlist-where-to-listen, radio-podcasts]
+  mark:
+    fact: playlists-two
+  covers:
+    facts:
+      - radio-sniper-poster-ch3
+      - playlist-poster-vault
+      - playlist-poster-aunt-zola
+      - playlist-poster-twa-ponya
+      - playlist-poster-drip-drops
+      - playlist-poster-jack-studio
+      - playlist-where-to-listen
+      - playlist-progress
+  spoiler: 1
+  chapter_min: 1
+
+- id: do-70-challenges
+  topic: activities
+  title:
+    ru: "Выполните 70 испытаний из 80"
+    en: "Complete 70 of the 80 challenges"
+  reward:
+    ru: "Трофей One Last Thing за первые 50"
+    en: "The One Last Thing trophy for the first 50"
+    claims: [trophy-one-last-thing]
+  why:
+    ru: "Для 100% нужны 70 испытаний."
+    en: "100% needs 70 challenges."
+    claims: [completion-exploration]
+  steps:
+    - n: 1
+      ru: "Откройте Progress > Challenges и посмотрите список. Хватит любых 70 испытаний, десять можно не делать."
+      en: "Open Progress > Challenges and look through the list. Any 70 challenges are enough, so ten can stay undone."
+      claims: [challenges-menu, challenges-any-70]
+    - n: 2
+      ru: "Закройте боевые по ходу драк: 3 врага меньше чем за 30 секунд (Speed Kills) и 3 врага одним взрывом (Explosive Combat). Ограбьте 5 прохожих (Mugging) и продержите розыск 5 минут в угнанной полицейской машине (Cop Car Theft)."
+      en: "Do the combat ones during ordinary fights: 3 enemies in under 30 seconds (Speed Kills) and 3 with one explosive (Explosive Combat). Rob 5 pedestrians (Mugging) and keep a wanted level for 5 minutes in a stolen police vehicle (Cop Car Theft)."
+      claims: [challenges-fights-crime]
+    - n: 10
+      ru: "Возьмите ещё шесть боевых. Headshots: 4 убийства в голову за одно включение Focus. Melee Combat: 5 врагов подряд оружием ближнего боя, не погибнув. Drive-Bys: 5 убийств за минуту, не выходя из машины. Revolver Headshots: 6 убийств в голову из револьвера без перезарядки. Incendiary: 5 врагов огнём за 15 секунд. High Explosive: 8 врагов взрывами за 20 секунд без урона."
+      en: "Take six more combat ones. Headshots: 4 headshot kills in one use of Focus. Melee Combat: 5 enemies in a row with melee weapons without dying. Drive-Bys: 5 kills in a minute without leaving your vehicle. Revolver Headshots: 6 headshot kills with a revolver without reloading. Incendiary: 5 enemies with fire in 15 seconds. High Explosive: 8 enemies with explosives in 20 seconds without taking damage."
+      claims: [challenges-combat-weapons]
+    - n: 3
+      ru: "Отведите по игровому дню на преступления: ограбьте 3 магазина, заберите у прохожих $500 и пригоните в Pay 'n' Spray 3 машины, отобранные у водителей. День у каждого испытания свой, так что вместе их делать не обязательно. Если вас убьют или арестуют, попытка не засчитается."
+      en: "Set aside in-game days for crime: rob 3 stores, take $500 from pedestrians and bring 3 cars taken from their drivers to a Pay 'n' Spray. Each challenge has its own one-day limit, so you don't have to do them together. If you die or get arrested, the attempt doesn't count."
+      claims: [challenges-crime-in-a-day]
+    - n: 4
+      ru: "Купите абонемент в любой зал. Потом пройдите 5 миль пешком, 15 миль на велосипеде и 3 мили вплавь, каждую дистанцию за один игровой день."
+      en: "Buy a membership at any gym. Then cover 5 miles on foot, 15 miles by bicycle and 3 miles swimming, each distance within one in-game day."
+      claims: [fitness-challenges-daily]
+    - n: 5
+      ru: "Собирайте коллекции для 100%: сканы WAiNK, карточки, животных, машины, оружие, подводные находки и баскетбольные кольца. По дороге закроются восемь испытаний, у них планка ниже."
+      en: "Work on the 100% collections: WAiNK scans, cards, animals, vehicles, weapons, underwater discoveries and basketball hoops. Eight challenges with lower targets get done on the way."
+      claims: [challenges-from-collections, completion-exploration, completion-discovery]
+    - n: 6
+      ru: "Убейте 3 диких аллигаторов, поймайте рыбу от 20 фунтов и возьмите по медали в обоих тирах за один игровой день."
+      en: "Kill 3 wild alligators, catch a fish of 20 lb or more and win a medal at both shooting ranges in one in-game day."
+      claims: [hunting-other-challenges, fishing-survival-challenges, range-challenge-list]
+    - n: 7
+      ru: "Потратьте больше $250 в продуктовых за игровой день, больше $1 000 в парикмахерских и больше $5 000 на одежду. Поставьте 5 модификаций в мастерской, купите в Ammu-Nation 3 коротких ствола и 3 длинных."
+      en: "Spend over $250 at convenience stores in one in-game day, over $1,000 at barbershops and over $5,000 on clothing. Get 5 modifications at a mod shop, and buy 3 sidearms and 3 longarms at Ammu-Nation."
+      claims: [challenges-shopping-sums, well-dressed, modding-challenges]
+    - n: 11
+      ru: "Закройте пять дорожных. Wheelie: четверть мили на заднем колесе мотоцикла. Top Speed: 175 миль/ч на машине или мотоцикле. Winning Streak: по победе в гонке на маслкаре, спорткаре и суперкаре. Road Trip: все города Леониды за игровой день, из машины выходите только на заправке. Rail Tour: за игровой день по миле на поезде в каждом из 5 округов, поездку не пропускайте."
+      en: "Do the five road ones. Wheelie: a quarter mile on a motorcycle's back wheel. Top Speed: 175 mph in a car or on a motorcycle. Winning Streak: a race win each in a muscle car, a sports car and a supercar. Road Trip: every city and town in Leonida in one in-game day, leaving the vehicle only to refuel. Rail Tour: a mile by train in each of the 5 counties in one in-game day, without skipping the trip."
+      claims: [challenges-on-the-road]
+    - n: 8
+      ru: "Когда появятся большие деньги, потратьте больше $20 000 за один визит в мастерскую, больше $125 000 в мастерских всего и больше $50 000 в Ammu-Nation. Накопите $1 500 000 на текущем счёте BuckMe."
+      en: "Once you have big money, spend over $20,000 in a single mod shop visit, over $125,000 at mod shops in total and over $50,000 at Ammu-Nation. Hold $1,500,000 in your BuckMe checking account."
+      claims: [challenges-shopping-sums, modding-challenges]
+    - n: 9
+      ru: "Шаги выше закрывают 42 испытания. Доберите остаток до 70: выберите в списке ещё 28. Пропустите Helipad Flyovers, Train Jump, 8-Ball Break и Double Hole In One."
+      en: "The steps above cover 42 challenges. Fill the gap up to 70: pick 28 more from the list. Skip Helipad Flyovers, Train Jump, 8-Ball Break and Double Hole In One."
+      claims: [challenges-leave-for-last, challenges-any-70]
+  tip:
+    ru: "Для двух испытаний Fitness нужный уровень держат сразу оба героя, так что тренируйте и Джейсона, и Люсию."
+    en: "Two Fitness challenges need both characters at the required level at once, so train Jason and Lucia alike."
+    claims: [challenges-fitness-both]
+  mark:
+    fact: challenges-any-70
+  covers:
+    facts:
+      - challenges-menu
+      - challenges-categories
+      - trophy-one-last-thing
+      - challenges-fights-crime
+      - challenges-crime-in-a-day
+      - challenges-shopping-sums
+      - challenges-from-collections
+      - challenges-leave-for-last
+      - challenges-fitness-both
+      - challenges-combat-weapons
+      - challenges-on-the-road
+  spoiler: 2
+  chapter_min: 1
+
+- id: score-90-hoops
+  topic: activities
+  title:
+    ru: "Забросьте мяч в 90 колец из 100"
+    en: "Score on 90 of the 100 basketball hoops"
+  why:
+    ru: "Для 100% хватит 90 разных колец из 100. Броски ещё и прокачивают Focus."
+    en: "100% needs 90 different hoops out of 100. Shooting hoops also raises Focus."
+    claims: [hoops-total, stat-training-methods]
+  steps:
+    - n: 1
+      ru: "Начните с кольца у дома Джейсона на Peach Palm Drive в Key Lento, внизу у лестницы. Подберите мяч на L1, прицельтесь на L2 и бросьте на R2."
+      en: "Start with the hoop at Jason's house on Peach Palm Drive in Key Lento, at the bottom of the stairs. Pick up the ball with L1, aim with L2 and throw with R2."
+      claims: [hoops-jason-house, hoops-controls]
+    - n: 2
+      ru: "Проверьте карту: пройденные кольца появляются в Exploration > Basketball Hoops."
+      en: "Check the map: hoops you have scored on appear under Exploration > Basketball Hoops."
+      claims: [hoops-map-filter]
+    - n: 3
+      ru: "Соберите Mariana County, там 18 колец: девять в Key Lento, три в Watson Bay, два в Southwind и четыре в Capri и рядом, одно из них у Jackal's Track and Football Field."
+      en: "Clear Mariana County, which has 18 hoops: nine in Key Lento, three in Watson Bay, two in Southwind and four in and around Capri, one of them by the Jackal's Track and Football Field."
+      claims: [hoops-by-county, hoops-mariana-areas, hoops-capri-jackals]
+    - n: 4
+      ru: "Соберите Kelly County, там 14 колец. Шесть в Port Gellhorn, из них четыре на площадке на Gellhorn Avenue. Не меньше пяти в Ambrosia, два из них на одной площадке. Ещё одно у Avery Allen & Co. Aviation Services на аэродроме и одно во дворе Leonida State Prison."
+      en: "Clear Kelly County, which has 14 hoops. Six are in Port Gellhorn, four of them on the court on Gellhorn Avenue. At least five are in Ambrosia, two of them on one court. One more is at Avery Allen & Co. Aviation Services at the airfield and one in the yard of Leonida State Prison."
+      claims: [hoops-by-county, hoops-gellhorn-court, hoops-avery-allen, hoops-kelly-places]
+    - n: 5
+      ru: "Соберите Leonard County, там 14 колец. Семь в Belville, из них четыре на двух площадках в парке у озера. Не меньше шести в Waning Sands, одно из них у магазина Baller World."
+      en: "Clear Leonard County, which has 14 hoops. Seven of them are in Belville, four of those on two courts in the park by the lake. At least six are in Waning Sands, one of them at the Baller World store."
+      claims: [hoops-by-county, hoops-belville, hoops-leonard-places]
+    - n: 8
+      ru: "На пляжах Vice City заберите семь колец: четыре в Ocean Beach и три в Washington Beach. Пять из них на крышах, три на одной и два на другой, ещё одно в парке в Ocean Beach."
+      en: "Get seven hoops along the Vice City beaches: four in Ocean Beach and three in Washington Beach. Five of them are on rooftops, three on one and two on another, and one more is in the park in Ocean Beach."
+      claims: [hoops-beaches]
+    - n: 9
+      ru: "Объедьте районы у воды, там 12 колец: три в Leaf Links, четыре в Peacock Estates и Peacock Bay, два на Vespucci Island, по одному на Catalan Island и Catalan Key. На Gloriana Key одно, рядом с каяком у жёлтого здания."
+      en: "Go around the waterfront areas for 12 hoops: three in Leaf Links, four in Peacock Estates and Peacock Bay, two on Vespucci Island, one each on Catalan Island and Catalan Key. Gloriana Key has one, next to a kayak by a yellow building."
+      claims: [hoops-islands]
+    - n: 10
+      ru: "На западе и в центре Vice City найдите ещё десять. Четыре под эстакадой между Rockridge и Little Cuba и минимум два рядом. Два в Balsero, одно из них наверху в клубе Bare With Me. По одному в Southside и в магазине Eris в Downtown."
+      en: "Find ten more in the west and center of Vice City. Four are under the highway between Rockridge and Little Cuba, with at least two more nearby. Two are in Balsero, one of them upstairs in the Bare With Me club. There is one in Southside and one in the Eris store in Downtown."
+      claims: [hoops-city-west]
+    - n: 6
+      ru: "Закройте Vice-Dale County, там 49 колец вместе с тремя шагами выше: пять в Hamlet, из них четыре во дворах тюрьмы, по три на Starfish Island и в Port VC, семь в Salton. Ещё два ищите сами: для 100% они не обязательны."
+      en: "Clear Vice-Dale County, which has 49 hoops with the three steps above: five in Hamlet, four of them in the prison yards, three each on Starfish Island and in Port VC, and seven in Salton. The last two aren't listed here: you don't need them for 100%."
+      claims: [hoops-by-county, hoops-vice-dale-areas, hoops-total]
+    - n: 7
+      ru: "Доберите пять колец в Lummox County, среди них верфь Overkeel Boatyard, лесопилка Stone Hill Sawmill, красный сарай у дороги и дом с собаками в саду. Когда попадёте хотя бы раз в каждом округе, засчитают испытание Basketball Tour."
+      en: "Finish with the five hoops in Lummox County, among them the Overkeel Boatyard, the Stone Hill Sawmill, a red shed by the road and a house with dogs in the garden. Once you have scored in every county, the Basketball Tour challenge is done."
+      claims: [hoops-by-county, hoops-lummox-places, challenges-from-collections]
+  tip:
+    ru: "Не попадаете? Включите Simplified Mini Games в Settings, вкладка Gameplay: бросать станет проще."
+    en: "Keep missing? Turn on Simplified Mini Games in Settings, Gameplay tab: shooting gets easier."
+    claims: [save-simplified-minigames]
+  mark:
+    fact: hoops-total
+  covers:
+    facts:
+      - hoops-controls
+      - hoops-map-filter
+      - hoops-by-county
+      - hoops-jason-house
+      - hoops-mariana-areas
+      - hoops-gellhorn-court
+      - hoops-avery-allen
+      - hoops-belville
+      - hoops-vice-dale-areas
+      - hoops-capri-jackals
+      - hoops-kelly-places
+      - hoops-leonard-places
+      - hoops-beaches
+      - hoops-islands
+      - hoops-city-west
+      - hoops-lummox-places
+  spoiler: 1
+  chapter_min: 1
+
+- id: travel-faster
+  topic: map-navigation
+  title:
+    ru: "Ездите по карте быстрее"
+    en: "Get around the map faster"
+  why:
+    ru: "Телепорта по карте нет: быстро переместиться можно, только если заплатить за пропуск поездки."
+    en: "There is no map teleport: the only fast travel is paying to skip a ride."
+    claims: [no-map-teleport]
+  steps:
+    - n: 1
+      ru: "Откройте карту тачпадом и нажмите крест на любой точке: на миникарте появится маршрут."
+      en: "Open the map with the touchpad and press Cross on any point: a route appears on the minimap."
+      claims: [setting-touchpad-default-map, map-set-destination]
+    - n: 2
+      ru: "Нажмите на карте вправо на крестовине: откроется Index с миссиями и найденными местами."
+      en: "On the map, press D-pad right to open the Index with missions and places you've found."
+      claims: [map-index-dpad-right, map-index-discovered-only]
+    - n: 3
+      ru: "Чтобы не открывать карту, зажмите вниз на крестовине. В списке ближайших мест R3 прокладывает маршрут."
+      en: "To skip the map, hold D-pad down. In the list of nearby places, R3 sets a route."
+      claims: [quick-nav-hold-down]
+    - n: 4
+      ru: "Вызовите такси: телефон (вверх на крестовине), Contacts, All Contacts, Paradise Taxi. Возьмите с собой наличные."
+      en: "Call a taxi: phone (D-pad up), Contacts, All Contacts, Paradise Taxi. Carry cash for it."
+      claims: [taxi-phone-path, taxi-cash-rydeme-bank]
+    - n: 5
+      ru: "В машине удерживайте L2 и зажмите треугольник: за $100 сверх тарифа вы сразу окажетесь на месте."
+      en: "In the cab, hold L2, then hold Triangle: for $100 on top of the fare you arrive at once."
+      claims: [ride-skip-button, skip-flat-100]
+    - n: 6
+      ru: "После миссии Buck Me заказывайте RydeMe: в приложении выберите убежище или метку на карте. Деньги спишут со счёта BuckMe."
+      en: "After the mission Buck Me, book a RydeMe: pick your safehouse or a map marker in the app. It charges your BuckMe account."
+      claims: [rydeme-unlock, rydeme-destinations, taxi-cash-rydeme-bank]
+    - n: 7
+      ru: "В автобусе или поезде выберите остановку и зажмите треугольник, чтобы пропустить дорогу."
+      en: "On a bus or train, pick a stop and hold Triangle to skip the trip."
+      claims: [transit-skip-button]
+  when:
+    ru: "Такси доступно сразу после Gone Fishing, в самом начале главы 1."
+    en: "Taxis are available right after Gone Fishing, early in Chapter 1."
+    claims: [paradise-taxi]
+  tip:
+    ru: "Пропуск стоит $100 при любом расстоянии, поэтому платить за него выгоднее в дальней поездке."
+    en: "The skip costs $100 at any distance, so it pays off most on a long trip."
+    claims: [skip-flat-100]
+  mark:
+    fact: no-map-teleport
+  covers:
+    facts:
+      - map-index-dpad-right
+      - quick-nav-hold-down
+      - taxi-phone-path
+      - ride-skip-button
+      - rydeme-destinations
+      - transit-skip-button
+      - paradise-taxi
+      - skip-flat-100
+      - taxi-cash-rydeme-bank
+      - rydeme-unlock
+  spoiler: 1
+  chapter_min: 1
+
+- id: train-both-characters
+  topic: stats-training
+  title:
+    ru: "Прокачайте все статы Джейсона и Люсии"
+    en: "Train every stat for Jason and Lucia"
+  reward:
+    ru: "Больше здоровья, выносливости и Focus"
+    en: "More health, stamina and Focus"
+    claims: [stats-three-per-character]
+  steps:
+    - n: 1
+      ru: "Найдите зал: Map > Activities > Fitness. Muscle Sands в Ocean Beach бесплатный."
+      en: "Find a gym: Map > Activities > Fitness. Muscle Sands in Ocean Beach is free."
+      claims: [gyms-map-filter, gyms-nine-total]
+    - n: 2
+      ru: "Приходите вдвоём: пока один герой тренируется, второй сам закончит свою тренировку."
+      en: "Go as a pair: while one character works out, the other finishes their own workout."
+      claims: [gym-partner-auto]
+    - n: 3
+      ru: "Сделайте три силовых упражнения и дождитесь Workout Complete."
+      en: "Do three strength exercises and wait for Workout Complete."
+      claims: [strength-workout-three-exercises]
+    - n: 4
+      ru: "В то же окно потренируйте кардио: беговая дорожка, велотренажёр или груша. Подход засчитают с 90 очков."
+      en: "Train Cardio in the same window: treadmill, exercise bike or heavy bag. An exercise counts from 90 points."
+      claims: [fastest-max-route, cardio-gym-and-kayak, cardio-machine-score-90]
+    - n: 5
+      ru: "После тренировки съешьте протеин: следующее окно откроется раньше."
+      en: "Have protein after the workout: the next window opens sooner."
+      claims: [protein-recovery]
+    - n: 6
+      ru: "Пока ждёте окна, качайте Focus в Rodgers Ranch & Shooting Range. Купите пропуск за $5 и повторяйте Market Range Beginner: Focus растёт при любом счёте. Потом сделайте то же за второго героя: Focus у каждого свой."
+      en: "While you wait, train Focus at Rodgers Ranch & Shooting Range. Buy the $5 pass and repeat Market Range Beginner: Focus grows whatever your score. Then do the same as the other character: each has their own Focus."
+      claims: [focus-range-repeat, focus-no-daily-cap, stats-three-per-character]
+    - n: 7
+      ru: "Повторяйте каждый игровой день, пока у каждого стата не будет четвёртого уровня."
+      en: "Repeat every in-game day until each stat reaches level 4."
+      claims: [workout-one-per-day, stat-max-level-four]
+  where:
+    ru: "Тир Rodgers Ranch & Shooting Range и любой зал."
+    en: "Rodgers Ranch & Shooting Range and any gym."
+    claims: [focus-range-repeat, gyms-map-filter]
+    location: activity-rodgers-ranch-range
+  when:
+    ru: "С Coffee Break в главе 2: с этой миссии можно тренироваться вдвоём."
+    en: "From Coffee Break in Chapter 2: from then on you can train together."
+    claims: [fastest-max-route]
+    after: coffee-break
+  if_missed:
+    ru: "Одно пропущенное окно не страшно: уровень падает после нескольких игровых суток без тренировок."
+    en: "One missed window is fine: a level drops after several in-game days without training."
+    claims: [decay-not-single-miss]
+  tip:
+    ru: "Focus со временем не падает, а силу и кардио придётся поддерживать."
+    en: "Focus doesn't drop over time, but Strength and Cardio need upkeep."
+    claims: [strength-cardio-decay]
+  mark:
+    fact: fastest-max-route
+  covers:
+    facts:
+      - gym-partner-auto
+      - gyms-map-filter
+      - cardio-gym-and-kayak
+      - cardio-machine-score-90
+      - protein-recovery
+      - focus-range-repeat
+      - focus-no-daily-cap
+      - stats-three-per-character
+      - decay-not-single-miss
+      - stat-max-level-four
   spoiler: 2
   chapter_min: 2

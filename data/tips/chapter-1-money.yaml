@@ -33,7 +33,7 @@
 - id: tip-ch1-rainy-day
   topic: chapter-1-money
   spoiler: 2
-  chapter_min: 3
+  chapter_min: 2
   priority: 5
   advice:
     ru: "После перехода в главу 2 вернитесь в дом Джейсона: там лежит Rainy Day Fund на $5 000."

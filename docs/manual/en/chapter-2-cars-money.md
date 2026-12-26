@@ -4,12 +4,12 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-26.
 
 ## Tips
 
 1. Make your first registration with Moses a car you want to keep: it's free, and you pay for the later ones.
-2. Scan a car in WAiNK before you steal it: Moses will not take one with a tracker, and Pay 'n' Spray only opens in Chapter 3. This tip rests on a disputed fact, see "Disputed".
+2. Scan a car in WAiNK before you steal it: Moses will not take one with a tracker, and Pay 'n' Spray only opens in Chapter 3.
 3. Do Daily Driver early: it gives you a free garage and lets you buy the other eight.
 4. Budget $5,000 for the cheapest garage. It costs less only with the 20% discount for the $100,000 Family Savings goal.
 5. Start saving the $15,000 at the beginning of Chapter 2: the finale won't open without it, and garages and registration come out of the same money.
@@ -21,7 +21,8 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 
 - Starting in Chapter 2, you can register stolen cars: the mechanic Moses in Port Gellhorn does it. Sources: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Confidence: medium.
 - You can't keep stolen cars from Chapter 1: there's nowhere to register them before Moses. Sources: [KeenGamer, Chapter 1 Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-1-guide-all-missables-and-things-to-do-before-tourist-trap/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Confidence: medium.
-- Moses registers your first car for free. After that you pay a fee that depends on the car. Sources: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Confidence: medium.
+- Moses registers your first car for free during the mission Moses itself. After that you pay a fee that depends on the car. Sources: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Confidence: medium.
+- Moses only takes cars with no tracker, and that doesn't change after Chapter 2. To find out if a car has one, scan it in the WAiNK app. Sources: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/), [gta.wiki, Fences](https://gta.wiki/w/Fences), [DETONATED, GTA 6: How to Steal Cars and Keep Them](https://detonated.com/gta-6-how-to-steal-keep-cars/). Confidence: low.
 - Register cars with a standard tracker at Pay 'n' Spray: you can do that from the start of Chapter 3. Sources: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Confidence: medium.
 - Respray the car before you register it with Moses: he won't do it otherwise. Sources: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Confidence: medium.
 - The Chapter 2 mission Daily Driver gives you a free one-slot garage, Station in Port Gellhorn. It also unlocks the Vice City Real Estate app. Sources: [Red Bull, Garages](https://www.redbull.com/us-en/gta-6-garages), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/). Confidence: medium.
@@ -39,10 +40,3 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - For Slam Dunk, Dunk sends Lucia $1,700. You can take about $1,000 more from Dr. Bill's body. Sources: [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/), [GamesFuze, Slam Dunk](https://gamesfuze.com/gta-6-wiki/missions/slam-dunk/), [AllThings.How, GTA 6 ATM Withdrawals and BuckMe Transactions](https://allthings.how/?p=367557). Confidence: medium.
 - First place in the Thrillbillies race pays up to $2,500. Lower places pay less. Sources: [Push Square, GTA 6 Thrillbillies Walkthrough](https://www.pushsquare.com/guides/gta-6-check-out-the-mud-club-billy-thrillbillies-walkthrough), [games.gg, Thrillbillies Mud Club Race Guide](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-thrillbillies-mission-mud-club-race-guide/). Confidence: medium.
 - In Twist Wrist, Smash, Grab Jason's cut is $2,000. Sources: [VGC, GTA 6 Twist Wrist, Smash, Grab Walkthrough](https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/), [GTABoom, GTA 6 Twist Wrist, Smash, Grab Walkthrough](https://www.gtaboom.com/gta-6-twist-wrist-smash-grab-walkthrough-billy-716d). Confidence: medium.
-
-## Disputed
-
-Sources disagree, so every variant is shown.
-
-- Variant 1: Moses only takes cars with no tracker. To find out if a car has one, scan it in the WAiNK app. Sources: [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/).
-- Variant 2: Moses refuses cars with a tracker only until Chapter 3. Sources: [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide).

@@ -341,3 +341,226 @@
   claims:
   - trophy-treat-yo-self
   grade: bronze
+- id: a-long-road
+  title:
+    ru: "A Long Road"
+    en: "A Long Road"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - completion-trophy
+  grade: gold
+- id: you-gotta-know-when-to-get-off
+  title:
+    ru: "You Gotta Know When to Get Off"
+    en: "You Gotta Know When to Get Off"
+  spoiler: 3
+  chapter_min: 5
+  claims:
+  - finale-trophy
+  - trophy-finale-hidden
+  grade: gold
+  hidden: true
+- id: the-shootist
+  title:
+    ru: "The Shootist"
+    en: "The Shootist"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - shootist-grade
+  - trophies-activities
+  grade: silver
+- id: cunning-stunts
+  title:
+    ru: "Cunning Stunts"
+    en: "Cunning Stunts"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - cunning-stunts-grade
+  - stunts-four-types
+  - trophies-activities
+  grade: silver
+- id: strangers-and-freaks
+  title:
+    ru: "Strangers & Freaks"
+    en: "Strangers & Freaks"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - sf-trophy
+  grade: silver
+- id: dont-touch-my-deck
+  title:
+    ru: "Don't Touch My Deck"
+    en: "Don't Touch My Deck"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-cards-trophy
+  grade: silver
+- id: you-wainker
+  title:
+    ru: "You WAiNKer!"
+    en: "You WAiNKer!"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-wainK
+  grade: silver
+- id: maximum-withdrawal
+  title:
+    ru: "Maximum Withdrawal"
+    en: "Maximum Withdrawal"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - postgame-vault-trophy
+  grade: silver
+- id: positive-mental-attitude
+  title:
+    ru: "Positive Mental Attitude"
+    en: "Positive Mental Attitude"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-meditations
+  grade: bronze
+- id: hot-together
+  title:
+    ru: "Hot Together"
+    en: "Hot Together"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - wanted-trophy-hot-together
+  - trophy-grades-rest
+  grade: bronze
+- id: retail-therapy
+  title:
+    ru: "Retail Therapy"
+    en: "Retail Therapy"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - wanted-trophy-retail-therapy
+  - trophy-grades-rest
+  grade: bronze
+- id: top-fun
+  title:
+    ru: "Top Fun"
+    en: "Top Fun"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - top-fun-grade
+  grade: bronze
+- id: stick-fiddler
+  title:
+    ru: "Stick Fiddler"
+    en: "Stick Fiddler"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - stick-fiddler
+  grade: bronze
+- id: baited-my-tackle
+  title:
+    ru: "Baited My Tackle"
+    en: "Baited My Tackle"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - baited-my-tackle
+  grade: bronze
+- id: earn-cash-not-kudos
+  title:
+    ru: "Earn Cash, Not Kudos"
+    en: "Earn Cash, Not Kudos"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - races-unique-trophy
+  grade: bronze
+- id: master-of-none
+  title:
+    ru: "Master of None"
+    en: "Master of None"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - master-of-none
+  - trophy-grades-rest
+  grade: bronze
+- id: whip-it-good
+  title:
+    ru: "Whip It Good"
+    en: "Whip It Good"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - vehicles-trophy-grade
+  grade: bronze
+- id: little-boxes
+  title:
+    ru: "Little Boxes"
+    en: "Little Boxes"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - garage-little-boxes
+  grade: bronze
+- id: on-the-spot
+  title:
+    ru: "On the Spot"
+    en: "On the Spot"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - trophy-on-the-spot
+  - trophy-grades-rest
+  grade: bronze
+- id: this-was-no-boat-accident
+  title:
+    ru: "This Was No Boat Accident"
+    en: "This Was No Boat Accident"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - kenton-trophy
+  - trophy-boat-accident-hidden
+  grade: bronze
+  hidden: true
+- id: fair-game
+  title:
+    ru: "Fair Game"
+    en: "Fair Game"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - hunting-fair-game-trophy
+  grade: bronze
+  hidden: true
+- id: bad-luck-i-guess
+  title:
+    ru: "Bad Luck, I Guess"
+    en: "Bad Luck, I Guess"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - bad-luck-trophy
+  - trophy-bad-luck-hidden
+  grade: bronze
+  hidden: true
+- id: supply-and-demand
+  title:
+    ru: "Supply & Demand"
+    en: "Supply & Demand"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - postgame-randy-rewards
+  - trophy-supply-demand-hidden
+  grade: bronze
+  hidden: true

@@ -2,7 +2,6 @@ import { type RefObject, useRef } from 'react';
 
 import { selectBookmarkedRecords } from '../libs/bookmarks/selectBookmarkedRecords';
 import { useBookmarks } from '../libs/bookmarks/useBookmarks';
-import { useMovedBookmarks } from '../libs/bookmarks/useMovedBookmarks';
 import type { GuideMark } from '../libs/bundle/bundleTypes';
 import { BundleView, type ReadyBundle } from '../libs/bundle/BundleView';
 import { mapPatchTitles } from '../libs/bundle/mapPatchTitles';
@@ -17,6 +16,7 @@ import { ScreenSkeleton } from '../libs/kit/ScreenSkeleton';
 import { useFocusOnRemoval } from '../libs/kit/useFocusOnRemoval';
 import { GUIDE_MARK_RECORDS } from '../libs/progress/constants/guideMarkRecords';
 import { useProgress } from '../libs/progress/useProgress';
+import { useMovedIds } from '../libs/replacements/useMovedIds';
 import { buildPath } from '../libs/routing/buildPath';
 import { useChosenSettings } from '../libs/settings/useChosenSettings';
 import { keepShown } from '../libs/spoilers/keepShown';
@@ -52,7 +52,7 @@ function BookmarksContent({
   const settings = useChosenSettings();
   const bookmarks = useBookmarks();
   const progress = useProgress();
-  useMovedBookmarks(bundle.manifest.replacements);
+  useMovedIds(bundle.manifest.replacements);
   const marked = selectBookmarkedRecords(bookmarks.bookmarks, bundle.data);
   const { missions, facts, gone } = marked;
   useFocusOnRemoval(missions.length + facts.length, titleRef);

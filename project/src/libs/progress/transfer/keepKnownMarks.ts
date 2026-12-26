@@ -1,7 +1,8 @@
 import type { IdReplacement, MainFile } from '../../bundle/bundleTypes';
 import { applyCountReplacements } from '../applyCountReplacements';
 import { applyMarkReplacements } from '../applyMarkReplacements';
-import { COLLECTIBLE_KIND, GUIDE_KIND, LOCATION_KIND, MISSION_KIND } from '../constants/replacementKinds';
+import { COLLECTIBLE_KIND, FACT_KIND, GUIDE_KIND, LOCATION_KIND, MISSION_KIND } from '../constants/replacementKinds';
+import { joinSteps } from '../joinSteps';
 import { buildFullMask } from '../stepMask';
 import type { SavedMarks } from './savedMarks';
 
@@ -13,12 +14,16 @@ export function keepKnownMarks(marks: SavedMarks, data: KnownRecords, replacemen
   const totals = new Map(data.collectibles.map(({ id, total }) => [id, total ?? 0]));
   const fullMasks = new Map(data.guides.map(({ id, steps }) => [id, buildFullMask(steps)]));
   return {
-    counts: keepNumbers(applyCountReplacements(marks.counts, COLLECTIBLE_KIND, replacements), totals, Math.min),
+    counts: keepNumbers(
+      applyCountReplacements(marks.counts, COLLECTIBLE_KIND, replacements, Math.max),
+      totals,
+      Math.min,
+    ),
     missions: keepIds(applyMarkReplacements(marks.missions, MISSION_KIND, replacements), data.missions),
-    facts: keepIds(marks.facts, data.facts),
+    facts: keepIds(applyMarkReplacements(marks.facts, FACT_KIND, replacements), data.facts),
     locations: keepIds(applyMarkReplacements(marks.locations, LOCATION_KIND, replacements), data.locations),
     steps: keepNumbers(
-      applyCountReplacements(marks.steps, GUIDE_KIND, replacements),
+      applyCountReplacements(marks.steps, GUIDE_KIND, replacements, joinSteps),
       fullMasks,
       (mask, full) => mask & full,
     ),

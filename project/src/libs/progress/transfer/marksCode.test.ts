@@ -23,6 +23,11 @@ describe('marks code', () => {
     expect(await decodeMarks(` ${code.slice(0, 20)}\n${code.slice(20)} `)).toEqual(MARKS);
   });
 
+  it('finds the code in a copied message with words around it on their own lines', async () => {
+    const code = await encodeMarks(MARKS);
+    expect(await decodeMarks(`Мой прогресс: ${code}`)).toEqual(MARKS);
+  });
+
   it('works without compression, and any engine reads such a code', async () => {
     vi.stubGlobal('CompressionStream', undefined);
     const code = await encodeMarks(MARKS);

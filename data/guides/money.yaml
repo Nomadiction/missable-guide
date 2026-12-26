@@ -62,8 +62,8 @@
     claims: [stickups-for-100]
   steps:
     - n: 1
-      ru: "Откройте на карте вкладку Robberies и выберите магазин. Карточка покажет охрану и примерную сумму."
-      en: "Open Robberies on the map and pick a store. Its card shows the security and roughly how much you can take."
+      ru: "Откройте на карте раздел Robberies и выберите магазин из Stick Ups. Карточка покажет охрану и примерную сумму."
+      en: "On the map, open Robberies and pick a store under Stick Ups. Its card shows the security and roughly how much you can take."
       claims: [stickups-for-100, map-card-take]
     - n: 2
       ru: "Прицельтесь в продавца (L2) и нажмите квадрат. Держите его на прицеле, пока он выгребает кассу."
@@ -107,6 +107,10 @@
   title:
     ru: "Сдайте добычу скупщику, который платит больше"
     en: "Sell your loot to the fence who pays more"
+  why:
+    ru: "За один и тот же товар скупщики платят по-разному: Тайрон дорого берёт наркотики, Ясмани украшения и меченые купюры."
+    en: "Fences pay differently for the same goods: Tyrone pays well for narcotics, Yasmani for jewelry and marked bills."
+    claims: [fence-rates]
   steps:
     - n: 1
       ru: "Наведите курсор на значок скупщика на карте: там видно, сколько он платит за наркотики, украшения и меченые купюры."
@@ -121,8 +125,8 @@
       en: "Go for marked bills after the mission Credit Check: it gives you the Dye Pack Jammer, and without it the dye ruins the money."
       claims: [marked-bills-jammer]
     - n: 4
-      ru: "Не хотите ехать сами? Положите сумку в багажник своей машины, зажмите вправо на крестовине и выберите команду продажи: напарник всё отвезёт."
-      en: "Don't want to drive? Put the bag in the trunk of your own car, hold D-pad right and pick the sell command: your partner takes it there."
+      ru: "Не хотите ехать сами? Если вы вдвоём, положите сумку в багажник своей машины, зажмите вправо на крестовине и выберите команду продажи: напарник всё отвезёт."
+      en: "Don't want to drive? If your partner is with you, put the bag in the trunk of your own car, hold D-pad right and pick the sell command: your partner takes it there."
       claims: [fence-partner-command, partner-fence]
   where:
     ru: "Тайрон в квартире в La Perle, Ясмани в своей лавке в Little Cuba, Данк в трейлере в Port Gellhorn."
@@ -138,9 +142,9 @@
     en: "If you die or get arrested with the bag, the loot is gone."
     claims: [arrest-stash-bags-lost]
   tip:
-    ru: "После заданий Ясмани в главе 3 добычу можно оставить в своём гараже, и её заберёт скупщик."
-    en: "After Yasmani's jobs in Chapter 3 you can leave loot in your garage, and a fence picks it up."
-    claims: [fence-garage-pickup]
+    ru: "После ювелирных заданий Ясмани в главе 3 добычу можно оставить в гараже: её заберёт Нико, он напишет с контакта Vape & Smoke Shop. Он берёт комиссию, поэтому выйдет меньше, чем у скупщика."
+    en: "After Yasmani's jewelry jobs in Chapter 3 you can leave loot in your garage: Nico, who texts you from the Vape & Smoke Shop contact, collects it. He takes a fee, so you get less than from a fence."
+    claims: [fence-garage-pickup, char-nico-pickup]
   mark:
     fact: fence-rates
   covers:
@@ -216,3 +220,260 @@
       - vault-deposit-boxes
   spoiler: 2
   chapter_min: 4
+
+- id: take-rainy-day-fund
+  topic: chapter-2-cars-money
+  title:
+    ru: "Заберите $5 000 из дома Джейсона"
+    en: "Take the $5,000 from Jason's house"
+  why:
+    ru: "Это отдельные деньги: их ровно $5 000, сколько бы вы ни держали в тайнике в главе 1."
+    en: "It's separate money: exactly $5,000, however much you had stashed in Chapter 1."
+    claims: [rainy-day-fund-amount]
+  steps:
+    - n: 1
+      ru: "Приезжайте в Key Lento, но не подъезжайте к дому спереди: там полиция."
+      en: "Go to Key Lento, but don't drive up to the front of the house: the police are there."
+      claims: [rainy-day-fund-water-route, rainy-day-fund-timing]
+    - n: 2
+      ru: "Зайдите с воды: плывите к лодочному спуску за домом и держитесь подальше от причала, на нём тоже полиция."
+      en: "Come in from the water: swim to the boat ramp behind the house and stay well away from the dock, the police watch that too."
+      claims: [rainy-day-fund-water-route]
+    - n: 3
+      ru: "Незаметно дойдите до спальни и откройте ящик под полом. Во время погони он не откроется."
+      en: "Get to the bedroom unseen and open the lockbox under the floor. It won't open during a chase."
+      claims: [rainy-day-fund-undetected, rainy-day-fund-photos]
+    - n: 4
+      ru: "Возьмите $5 000 и фотографии Джейсона."
+      en: "Take the $5,000 and Jason's photographs."
+      claims: [rainy-day-fund-amount, rainy-day-fund-photos]
+    - n: 5
+      ru: "Уходите той же дорогой, через воду."
+      en: "Leave the same way, through the water."
+      claims: [rainy-day-fund-water-route]
+    - n: 6
+      ru: "Положите деньги на счёт: у банкомата нажмите треугольник и выберите Deposit. Наличные при аресте или смерти пропадут."
+      en: "Bank the money: press Triangle at an ATM and choose Deposit. Arrest or death takes the cash you carry."
+      claims: [money-atm-deposit, arrest-cash-lost]
+  where:
+    ru: "Сгоревший дом Джейсона в Key Lento, ящик под полом спальни."
+    en: "Jason's burned house in Key Lento, the lockbox under the bedroom floor."
+    claims: [rainy-day-fund-amount, rainy-day-fund-photos, story-ch1-house-burns]
+    location: stash-rainy-day-fund
+  when:
+    ru: "С главы 2. По ходу главы 3 полиция уйдёт, и тогда к дому можно подъехать спокойно."
+    en: "From Chapter 2. The police leave partway through Chapter 3, and then you can drive up to the house safely."
+    claims: [rainy-day-fund-timing]
+  tip:
+    ru: "Загляните под заднюю лестницу: там змея Dolores с кладкой яиц."
+    en: "Look under the back stairs: Dolores the snake is there with a clutch of eggs."
+    claims: [dolores-after-fire]
+  mark:
+    fact: rainy-day-fund-amount
+  covers:
+    facts:
+      - rainy-day-fund-timing
+      - rainy-day-fund-water-route
+      - rainy-day-fund-undetected
+      - rainy-day-fund-photos
+      - dolores-after-fire
+  spoiler: 2
+  chapter_min: 2
+
+- id: rob-everything-for-100
+  topic: robberies
+  title:
+    ru: "Ограбьте всё, что нужно для 100%"
+    en: "Rob everything 100% asks for"
+  why:
+    ru: "Для 100% нужны 50 магазинов, 34 ломбарда и ювелирных, 7 Payday Loans и 22 банка, из них 8 с хранилищем."
+    en: "100% needs 50 stores, 34 pawn shops and jewelry stores, 7 Payday Loans and 22 banks, 8 of them with a vault."
+    claims: [completion-story-tasks, smash-split, postgame-bank-jobs-count]
+  steps:
+    - n: 1
+      ru: "С начала игры грабьте разные магазины, кафе и винные: нужно 50 из 91."
+      en: "From the start, rob different stores, restaurants and liquor stores: you need 50 of 91."
+      claims: [any-store-robbable, stickups-for-100, stickups-total]
+    - n: 2
+      ru: "После Coffee Break (глава 2) возьмитесь за 15 ломбардов."
+      en: "After Coffee Break (Chapter 2), start on the 15 pawn shops."
+      claims: [smash-unlock, smash-split]
+    - n: 3
+      ru: "После ювелирных заданий Ясмани (глава 3) ограбьте 20 ювелирных. Вместе с ломбардами нужно 34 места из 35."
+      en: "After Yasmani's jewelry jobs (Chapter 3), rob the 20 jewelry stores. Together with the pawn shops you need 34 places of 35."
+      claims: [smash-unlock, smash-split]
+    - n: 4
+      ru: "В ломбардах и ювелирных каждый раз берите и сейф в подсобке: одних витрин может не хватить."
+      en: "At pawn shops and jewelry stores, empty the back-room safe every time: the display cases alone may not be enough."
+      claims: [smash-safe-required]
+    - n: 5
+      ru: "После Credit Check (глава 3) ограбьте все семь Payday Loans: заберите деньги с кассы и из сейфа в подсобке. Сначала купите у Ясмани за $1 000 наводку на две из них: добыча там вырастет примерно вдвое."
+      en: "After Credit Check (Chapter 3), rob all seven Payday Loans stores: take the money from the counter and from the back-room safe. First buy Yasmani's $1,000 tip on two of them: it roughly doubles the take there."
+      claims: [banks-open-credit-check, payday-loans-seven, yasmani-payday-job, yasmani-payday-tip]
+    - n: 6
+      ru: "Тогда же ограбьте 14 малых банков. В каждом обчистите и кассу, и сейф, иначе банк не засчитают."
+      en: "At the same point, rob the 14 small banks. Empty both the cash drawer and the safe in each, or the bank won't count."
+      claims: [banks-open-credit-check, postgame-bank-jobs-count, bank-small-drawer-safe]
+    - n: 7
+      ru: "После That's Where the Money Is… (глава 4) купите у Ясмани наводку за $10 000. Издалека проследите за инкассаторским фургоном и войдите в банк, пока охранник держит хранилище открытым. Так ограбьте все 8 хранилищ."
+      en: "After That's Where the Money Is… (Chapter 4), buy Yasmani's $10,000 tip. Tail the armored van from a distance and get into the bank while the guard has the vault open. Rob all 8 vaults this way."
+      claims: [completion-robbery-rows, postgame-bank-jobs-count, postgame-vault-unlock-alternative, postgame-vault-method]
+    - n: 8
+      ru: "Сверяйтесь с картой, раздел Robberies: пройденные Payday Loans, ломбарды и ювелирные там ярко-зелёные, остальные тёмно-зелёные."
+      en: "Check the map under Robberies: Payday Loans, pawn shops and jewelry stores you've done are bright green, the rest dark green."
+      claims: [robbery-map-tabs, smash-split]
+  when:
+    ru: "Магазины с начала игры, последними в главе 4 открываются хранилища."
+    en: "Stores from the start of the game; the vaults open last, in Chapter 4."
+    claims: [any-store-robbable, completion-robbery-rows]
+  if_missed:
+    ru: "Навсегда лишиться 100% нельзя, поэтому к пропущенным местам можно вернуться позже."
+    en: "You can't lock yourself out of 100%, so you can come back later for the places you skipped."
+    claims: [completion-nothing-missable]
+  tip:
+    ru: "Добычу везите скупщикам: для 100% нужно продать украшений на $100 000 и меченых купюр на $250 000."
+    en: "Take the loot to fences: 100% also needs $100,000 of jewelry and $250,000 of marked bills sold."
+    claims: [completion-robbery-rows]
+  mark:
+    fact: completion-robbery-rows
+  covers:
+    facts:
+      - stickups-total
+      - smash-split
+      - smash-unlock
+      - smash-safe-required
+      - bank-small-drawer-safe
+      - postgame-bank-jobs-count
+      - robbery-map-tabs
+  spoiler: 2
+  chapter_min: 4
+
+- id: earn-first-money
+  topic: chapter-1-money
+  title:
+    ru: "Соберите первые деньги в главе 1"
+    en: "Get your first money in Chapter 1"
+  reward:
+    ru: "$6 000 за карточку и наличные"
+    en: "A $6,000 card and cash"
+    claims: [ch1-hamlet-warehouse-loot]
+  steps:
+    - n: 1
+      ru: "Проверяйте почтовый ящик у дома Джейсона: пока нет счёта BuckMe, деньги за миссии приходят туда."
+      en: "Check the mailbox at Jason's house: until you have a BuckMe account, mission money arrives there."
+      claims: [ch1-mission-pay-mailbox]
+    - n: 2
+      ru: "С миссией Gear Up откроется магазин Ammu-Nation в Key Lento. Купите в нём глушитель и бронежилет, он стоит около $250: дальше будет охрана."
+      en: "The mission Gear Up opens the Ammu-Nation in Key Lento. Buy a suppressor and body armor there, which costs about $250: there are guards ahead."
+      claims: [weapons-first-shop, weapons-first-suppressor, armor-price-by-style, ch1-parrot-vent-stash]
+    - n: 3
+      ru: "Обойдите магазин Three Sheets Liquor в Key Lento справа и пролезьте через проём в задней стене. Уберите охрану и взломайте сейф в задней комнате."
+      en: "Walk around the right side of Three Sheets Liquor in Key Lento and climb through the gap in the back wall. Take out the guards and break open the safe in the back room."
+      claims: [ch1-three-sheets-entry, ch1-three-sheets-safe, ch1-parrot-vent-stash]
+    - n: 4
+      ru: "Там же найдите красного попугая и генератор: в вентиляции рядом лежит больше $1 000."
+      en: "In the same place, find the red parrot and the generator: the vent next to it holds over $1,000."
+      claims: [ch1-parrot-vent-stash]
+    - n: 5
+      ru: "Съездите на красный склад Apollo Aggregates к востоку от Hamlet. Войдите через серую дверь у трейлера, врагов внутри уже нет. В офисе взломайте сейф."
+      en: "Drive to the red Apollo Aggregates warehouse east of Hamlet. Go in through the gray door by the trailer: the gang inside is already dead. Break open the safe in the office."
+      claims: [ch1-apollo-warehouse, ch1-hamlet-warehouse-loot]
+    - n: 6
+      ru: "Отвезите карточку со склада в ломбард: за неё дают около $6 000."
+      en: "Take the card from the warehouse to a pawn shop: it pays about $6,000."
+      claims: [ch1-hamlet-warehouse-loot]
+    - n: 7
+      ru: "Обыщите самый северный дом на сваях к северо-востоку от Corsair Key. Часть денег спрятана под незакреплённой доской пола."
+      en: "Search the northernmost stilt house northeast of Corsair Key. Some of the money is under a loose floorboard."
+      claims: [ch1-stilt-house-stash]
+    - n: 8
+      ru: "Наркотики продайте Донни до миссии Swamped: он платит больше Брайана, но после неё перестанет покупать. Деньги придут не сразу."
+      en: "Sell the drugs to Donnie before the mission Swamped: he pays more than Brian but stops buying after it. The money doesn't come at once."
+      claims: [ch1-brian-lowest-price, find-lost-drugs-deadline, ch1-fence-payment-delay]
+  where:
+    ru: "Key Lento, окрестности Hamlet и Corsair Key."
+    en: "Key Lento and around Hamlet and Corsair Key."
+    claims: [ch1-parrot-vent-stash, ch1-hamlet-warehouse-loot, ch1-stilt-house-stash]
+  when:
+    ru: "В главе 1, до миссии Tourist Trap."
+    en: "In Chapter 1, before the mission Tourist Trap."
+    claims: [ch1-point-of-no-return]
+    before: tourist-trap
+  if_missed:
+    ru: "С переходом в главу 2 наличные пропадут. Сохранятся только деньги в Family Savings, до $5 000."
+    en: "Your cash is gone when Chapter 2 starts. Only money in Family Savings stays, up to $5,000."
+    claims: [ch1-money-lost, ch1-family-savings-survives, family-savings-ch1-cap]
+  tip:
+    ru: "Не вкладывайтесь в тюнинг Ganado, пикапа Джейсона: в конце главы вы его потеряете."
+    en: "Don't put money into tuning the Ganado, Jason's pickup: you lose it when the chapter ends."
+    claims: [tuning-skip-ganado-ch1]
+  mark:
+    fact: ch1-hamlet-warehouse-loot
+  covers:
+    facts:
+      - ch1-apollo-warehouse
+      - ch1-three-sheets-entry
+      - ch1-three-sheets-safe
+      - ch1-parrot-vent-stash
+      - ch1-stilt-house-stash
+      - ch1-mission-pay-mailbox
+      - weapons-first-suppressor
+  spoiler: 2
+  chapter_min: 1
+
+- id: save-5000-for-chapter-2
+  topic: chapter-1-money
+  title:
+    ru: "Отложите $5 000 до начала главы 2"
+    en: "Put away $5,000 before Chapter 2"
+  reward:
+    ru: "$2 000 процентов"
+    en: "$2,000 in interest"
+    claims: [family-savings-first-interest]
+  why:
+    ru: "В главе 2 вы останетесь без наличных, тайника под полом и текущего счёта. Family Savings сохранится."
+    en: "In Chapter 2 you lose your cash, the floor stash and your Checking account. Family Savings stays."
+    claims: [ch1-money-lost, ch1-family-savings-survives]
+  steps:
+    - n: 1
+      ru: "Пройдите миссию Buck Me, она начинается в отделении Fleeca в Key Lento."
+      en: "Finish the mission Buck Me, which starts at the Fleeca branch in Key Lento."
+      claims: [ch1-buckme-fleeca]
+    - n: 2
+      ru: "Положите наличные на текущий счёт: у банкомата нажмите треугольник, выберите Deposit, сумму и Confirm."
+      en: "Put cash into Checking: press Triangle at an ATM, then choose Deposit, an amount and Confirm."
+      claims: [money-atm-deposit]
+    - n: 3
+      ru: "Достаньте телефон (вверх на крестовине), откройте BuckMe, выберите текущий счёт и кнопкой Buck Yourself переведите деньги в Family Savings. В главе 1 туда помещается $5 000."
+      en: "Take out your phone (D-pad up), open BuckMe, select Checking and move the money to Family Savings with Buck Yourself. In Chapter 1 it holds $5,000."
+      claims: [money-app-open, money-buck-yourself, family-savings-ch1-cap]
+    - n: 4
+      ru: "Остальное потратьте до Tourist Trap: с переходом в главу 2 эти деньги пропадут."
+      en: "Spend the rest before Tourist Trap: you lose that money when you move on to Chapter 2."
+      claims: [ch1-money-lost, ch1-point-of-no-return]
+  when:
+    ru: "После Buck Me и до начала Tourist Trap."
+    en: "After Buck Me and before Tourist Trap starts."
+    claims: [ch1-buckme-fleeca, ch1-point-of-no-return]
+    after: buck-me
+    before: tourist-trap
+  if_missed:
+    ru: "Всё, что не в Family Savings, с переходом в главу 2 пропадёт."
+    en: "Everything outside Family Savings is lost when you move on to Chapter 2."
+    claims: [ch1-money-lost]
+  tip:
+    ru: "Снять деньги с Family Savings нельзя, так что сначала купите то, что нужно сейчас."
+    en: "You can't withdraw from Family Savings, so buy what you need now first."
+    claims: [ch1-family-savings-survives]
+  mark:
+    fact: ch1-family-savings-survives
+  covers:
+    facts:
+      - ch1-money-lost
+      - money-buck-yourself
+      - family-savings-ch1-cap
+      - family-savings-first-interest
+      - ch1-buckme-fleeca
+      - ch1-point-of-no-return
+  spoiler: 2
+  chapter_min: 1

@@ -65,11 +65,12 @@
   chapter_min: 2
   claims:
   - boost-circles-of-hell
+  - boost-circles-of-hell-house
   layer: activity
   region: port-gellhorn
   landmark_hint:
-    ru: "Гараж с красным светом на севере Port Gellhorn, только ночью."
-    en: "A garage with a red light in the north of Port Gellhorn, at night only."
+    ru: "Гараж с красным светом на севере Port Gellhorn, у дома с надписью Welcome to the Hellhole, чуть севернее Kolt & Associates. Только ночью."
+    en: "A red-lit garage in the north of Port Gellhorn, at the house with Welcome to the Hellhole on the wall, just north of Kolt & Associates. At night only."
   available_from: chapter-2
 
 - id: activity-grand-majestic

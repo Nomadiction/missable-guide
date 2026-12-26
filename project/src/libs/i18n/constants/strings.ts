@@ -124,7 +124,7 @@ const RU = {
   bookmarkMissionToggle: 'Миссию в закладки',
   bookmarksFull: 'Закладок слишком много, Telegram больше не вместит. Уберите старые.',
   bookmarksTitle: 'Закладки',
-  bookmarksHint: 'Факты и миссии, отмеченные кнопкой "В закладки". Хранятся в Telegram отдельно от прогресса.',
+  bookmarksHint: 'Факты, миссии и карточки, которые вы отметили закладкой. Хранятся в Telegram отдельно от прогресса.',
   bookmarksEmpty: 'Закладок пока нет.',
   bookmarksEmptyHint: 'Нажмите значок закладки на любой карточке, и она появится здесь.',
   bookmarksEmptyLink: 'Открыть темы',
@@ -135,7 +135,6 @@ const RU = {
   bookmarksReadFailed: 'Не получилось прочитать закладки. Они не потеряны, попробуйте ещё раз.',
   forgetGoneBookmarks: 'Убрать пропавшие из закладок',
   bookmarksSaveFailed: 'Закладки не сохранились, попробуйте ещё раз.',
-  bookmarksChangedElsewhere: 'Закладки изменились на другом устройстве, последнее действие не сохранено.',
   feedbackDraft: (factId: string) => `Неточность в факте ${factId}: `,
   welcomeTitle: 'Настроим справочник',
   welcomeIntro:
@@ -158,7 +157,6 @@ const RU = {
   spoilersAllHint:
     'Видны миссии и события всех глав. Концовки и судьбы героев всё равно закрыты, их открывают по одной.',
   start: 'Начать',
-  save: 'Сохранить',
   saving: 'Сохраняем',
   saved: 'Настройки сохранены.',
   savedShort: 'Сохранено',
@@ -211,6 +209,7 @@ const RU = {
   lockedEnding: 'Концовка или судьба персонажа.',
   revealEnding: 'Показать спойлер',
   hiddenTrophyFact: 'Называет скрытый трофей: игра показывает его название только после получения.',
+  closedEnding: (number: number) => `Концовка ${number}`,
   revealEndingCard: 'Открыть концовку',
   searchLabel: 'Что найти',
   searchHint:
@@ -271,7 +270,7 @@ const RU = {
   patchListTitle: 'Обновления',
   day: (isoDay: string) => formatDay(RU_DAY, isoDay),
   patchName: (patchName: string) => `Обновление ${patchName}`,
-  patchNotesLink: 'заметки Rockstar',
+  patchNotesLink: 'Заметки Rockstar',
   // Read after the name of a link to another site, so the player knows the tap leaves the guide.
   opensOutside: '(откроется в браузере)',
   // Between two links of one line.
@@ -323,7 +322,7 @@ const RU = {
   mapTitle: 'Карта',
   mapLayerLegend: 'Что показать',
   allLayers: 'Все точки',
-  collectionOnMap: (title: string) => `${title} на карте`,
+  collectionHelp: (title: string) => `${title}: как собрать`,
   collectionOnMapLink: 'Точки на карте',
   collectionRouteLink: 'Маршрут по точкам',
   mapCollectionFilter: (title: string) => `Показаны только точки коллекции "${title}".`,
@@ -331,6 +330,9 @@ const RU = {
   mapRoutePosition: (position: number, total: number) => `Точка ${position} из ${total} на маршруте`,
   mapRouteNext: (distance: string) => `Следующая точка: ${distance} по прямой`,
   mapRouteDone: 'Все точки маршрута отмечены.',
+  mapRouteOffMap: (count: number) => `Нет на карте: ${count}`,
+  mapOffMapTitle: 'Нет на карте',
+  mapOffMapHint: 'Точных координат этих мест пока нет, поэтому маршрут их обходит. Как найти, написано в карточках.',
   mapShowAllPoints: 'Показать все точки',
   hideUntakeableVehicles: 'Только доступные машины',
   hideUntakeableHint: 'Машин, которые в вашей главе не взять, на карте не будет.',
@@ -352,7 +354,7 @@ const RU = {
       ? 'Точки, которые вы отметите галочкой, уйдут с карты и из списков.'
       : `Отмечено ${done} из ${total}. Отмеченные точки уйдут с карты и из списков.`,
   mapCloseCard: 'Закрыть карточку',
-  pointGuide: (title: string) => `Что здесь сделать: ${title}`,
+  pointGuides: 'Что здесь сделать',
   mapNearTitle: 'Ближайшие точки',
   distance: (metres: number) => formatDistance(metres, DISTANCE_RU),
   mapPlacesTitle: 'Места',
@@ -383,20 +385,24 @@ const RU = {
   progressHint: 'Нашли предмет: нажмите +1. Отметки хранятся в вашем аккаунте Telegram.',
   progressReadFailed: 'Не удалось прочитать ваши отметки. Они не потеряны, попробуйте ещё раз.',
   progressSaveFailed: 'Отметка не сохранилась, попробуйте ещё раз.',
-  progressChangedElsewhere: 'Отметки изменились на другом устройстве, последнее действие не сохранено.',
   dismissNotice: 'Понятно',
   hundredRowsTitle: 'По коллекциям',
   progressMoreTitle: 'План и закладки',
   planTitle: 'План на 100% и платину',
   planCardText: 'Что осталось собрать и сделать, и какие трофеи расписаны по шагам.',
   planCardMeta: 'Открыть план',
-  planHint:
-    'Сверху то, что пропадёт вместе с главой. Совсем лишиться 100% нельзя, но часть вещей и денег потом не вернуть.',
+  planHint: (nowCount: number) =>
+    `${nowCount > 0 ? 'Сверху дела, за которые можно взяться прямо сейчас, потом' : 'Сначала'} то, что пропадёт вместе с главой. Совсем лишиться 100% нельзя, но часть вещей и денег потом не вернуть.`,
+  planHintAfterStory: (nowCount: number) =>
+    `${nowCount > 0 ? 'Сверху дела, за которые можно взяться прямо сейчас, потом' : 'Сначала'} коллекции и трофеи. Если в главах что-то не сделано, оно внизу.`,
+  planNowTitle: 'Можно сделать сейчас',
   planChaptersTitle: 'Успеть до конца главы',
+  planChaptersMissedTitle: 'Не сделано в главах',
   planChaptersLater: 'Следующие главы появятся здесь, когда вы до них дойдёте.',
   planLeft: (count: number) => `Осталось ${count}`,
   planSetsLeft: (count: number) =>
     `${count === 1 ? 'Остался' : 'Осталось'} ${formatCountRu(count, 'набор', 'набора', 'наборов')}`,
+  planNotDone: (count: number) => `Не сделано ${count}`,
   planAllDone: 'Всё сделано',
   planCollectionsTitle: 'Собрать для 100%',
   planCollectionsDone: (done: number, total: number) => `Уже собрано коллекций: ${done} из ${total}.`,
@@ -426,9 +432,11 @@ const RU = {
   controlsTitle: 'Управление',
   gameSettingsTitle: 'Настройки игры',
   cheatsTitle: 'Чит-коды',
+  cheatDispute: 'В чём расходятся источники',
   controlSchemeLegend: 'Схема управления',
   controlSchemes: { default: 'Default', classic: 'Classic' } satisfies Record<ControlScheme, string>,
-  schemeChangesOnly: 'Здесь только кнопки, которые меняет эта схема. Остальные как в Default.',
+  schemeChangesOnly:
+    'Здесь проверенные кнопки, которые меняет эта схема. Она меняет и другие: по ним источники спорят, подробности в теме ниже.',
   controlContexts: {
     on_foot: 'Пешком',
     aiming: 'С прицелом',
@@ -531,11 +539,16 @@ const RU = {
   buttonsTogether: (names: string[]) => `${names.join(' и ')} вместе`,
   chapterSwitch: 'Другие главы',
   chapterGoneTitle: 'Успеть до конца главы',
+  chapterGoneBehindTitle: 'Что можно было успеть в главе',
   chapterGoneLeft: (left: number, total: number): string =>
     left === 0 ? 'Всё из списка сделано' : `Осталось ${left} из ${total}`,
   chapterGoneUntil: (mission: string) => `успеть до миссии ${mission}`,
-  guideDue: (mission: string) => `До ${mission}`,
-  guideDueMission: (mission: string) => `Миссия ${mission}`,
+  chapterGoneMissed: (left: number): string => `Не сделано: ${left}`,
+  guideDeadline: {
+    before: (mission: string) => `До ${mission}`,
+    during: (mission: string) => `Во время ${mission}`,
+  } satisfies Record<'before' | 'during', (mission: string) => string>,
+  guideDeadlineMission: (mission: string) => `Миссия ${mission}`,
   guideStepCount: (count: number) => formatCountRu(count, 'шаг', 'шага', 'шагов'),
   guideStepsDone: (done: number, total: number) =>
     `${done} из ${total} ${RU_PLURAL.select(total) === 'one' ? 'шага' : 'шагов'}`,
@@ -544,7 +557,7 @@ const RU = {
   guideWhatNext: 'Что делать дальше',
   guideTipTitle: 'Совет',
   guideWhereTitle: 'Где',
-  guideWhenTitle: 'Когда успеть',
+  guideWhenTitle: 'Когда',
   guideMissedTitle: 'Если пропустить',
   guideOpenMap: 'Показать на карте',
   guideOpenArea: 'Открыть район на карте',
@@ -564,7 +577,7 @@ const RU = {
   nextGuideStep: (position: number, text: string) => `Шаг ${position}. ${text}`,
   nextMissionReason: {
     missable: 'Пропадёт с концом главы, поэтому лучше сделать сейчас.',
-    last: 'Последняя миссия главы: после неё вернуться и доделать остальное нельзя.',
+    last: 'Точка невозврата: как начнёте, вернуться к делам главы уже не выйдет.',
     story: 'Следующая миссия по порядку.',
   },
   nextOpenMission: 'Открыть миссию',
@@ -572,6 +585,13 @@ const RU = {
   chapterOverText: (number: number) => `Перейдите к главе ${number}: откроются её советы, миссии и точки на карте.`,
   storyOverText: 'Сюжет закончился. Откроются деньги после сюжета и путь к 100%.',
   moveToChapter: (number: number) => `Перейти к главе ${number}`,
+  lockedChapterHint: 'Если вы уже дошли до неё в игре, отметьте это: откроются её советы, миссии и точки на карте.',
+  alreadyInChapter: (number: number) => `Я уже в главе ${number}`,
+  closingMissionText: (left: number): string =>
+    left === 0
+      ? 'Как начнёте эту миссию, вернуться к делам главы уже не выйдет. Всё, что надо было успеть, вы сделали.'
+      : `Как начнёте эту миссию, вернуться к делам главы уже не выйдет. Не сделано ещё ${formatCountRu(left, 'дело', 'дела', 'дел')}.`,
+  closingMissionLink: 'Что ещё успеть',
   moveToStoryDone: 'Отметить сюжет пройденным',
   missionsDoneTitle: 'Миссии главы',
   missionsShowAll: (count: number) => `Показать все миссии: ${count}`,
@@ -642,7 +662,7 @@ const RU = {
   vehiclePlacesTitle: 'Где стоит',
   trophiesTitle: 'Трофеи',
   trophiesHint:
-    'Трофеи, о которых есть проверенный факт. Трофей, который игра прячет до получения, здесь тоже закрыт, пока вы его не откроете.',
+    'Все трофеи игры, о каждом есть проверенный факт. Трофей, который игра прячет до получения, здесь тоже закрыт, пока вы его не откроете.',
   trophyGrades: {
     platinum: 'Платина',
     gold: 'Золото',
@@ -689,7 +709,7 @@ const EN: Strings = {
   bookmarkMissionToggle: 'Bookmark the mission',
   bookmarksFull: 'Too many bookmarks for Telegram to keep. Remove some old ones.',
   bookmarksTitle: 'Bookmarks',
-  bookmarksHint: 'Facts and missions you bookmarked. Stored in Telegram separately from your progress.',
+  bookmarksHint: 'Facts, missions and cards you bookmarked. Stored in Telegram separately from your progress.',
   bookmarksEmpty: 'No bookmarks yet.',
   bookmarksEmptyHint: 'Tap the bookmark icon on any card and it will show up here.',
   bookmarksEmptyLink: 'Open topics',
@@ -700,7 +720,6 @@ const EN: Strings = {
   bookmarksReadFailed: 'Could not read the bookmarks. They are not lost, try again.',
   forgetGoneBookmarks: 'Remove missing',
   bookmarksSaveFailed: 'The bookmarks were not saved. Try again.',
-  bookmarksChangedElsewhere: 'Your bookmarks changed on another device, so your last change was not saved.',
   feedbackDraft: (factId: string) => `Inaccuracy in fact ${factId}: `,
   welcomeTitle: 'Set up the guide',
   welcomeIntro:
@@ -723,7 +742,6 @@ const EN: Strings = {
   spoilersAllHint:
     'You see missions and events of every chapter. Endings and character fates are still hidden, you reveal them one at a time.',
   start: 'Start',
-  save: 'Save',
   saving: 'Saving',
   saved: 'Settings saved.',
   savedShort: 'Saved',
@@ -776,6 +794,7 @@ const EN: Strings = {
   lockedEnding: 'An ending or a character fate.',
   revealEnding: 'Reveal spoiler',
   hiddenTrophyFact: 'Names a hidden trophy: the game shows its name only once it is earned.',
+  closedEnding: (number: number) => `Ending ${number}`,
   revealEndingCard: 'Reveal ending',
   searchLabel: 'Find',
   searchHint:
@@ -885,7 +904,7 @@ const EN: Strings = {
   mapTitle: 'Map',
   mapLayerLegend: 'Show',
   allLayers: 'All markers',
-  collectionOnMap: (title: string) => `${title} on the map`,
+  collectionHelp: (title: string) => `${title}: how to collect`,
   collectionOnMapLink: 'Show on map',
   collectionRouteLink: 'Route through the spots',
   mapCollectionFilter: (title: string) => `Only the markers of the "${title}" collection are shown.`,
@@ -893,6 +912,9 @@ const EN: Strings = {
   mapRoutePosition: (position: number, total: number) => `Stop ${position} of ${total} on the route`,
   mapRouteNext: (distance: string) => `Next stop: ${distance} in a straight line`,
   mapRouteDone: 'Every stop of the route is marked.',
+  mapRouteOffMap: (count: number) => `Not on the map: ${count}`,
+  mapOffMapTitle: 'Not on the map',
+  mapOffMapHint: 'No exact spot is known for these yet, so the route leaves them out. The cards say how to find them.',
   mapShowAllPoints: 'Show all markers',
   hideUntakeableVehicles: 'Only vehicles I can get',
   hideUntakeableHint: 'Vehicles out of reach in your chapter stay off the map.',
@@ -914,7 +936,7 @@ const EN: Strings = {
       ? 'Markers you tick leave the map and the lists.'
       : `${done} of ${total} ticked. Ticked markers leave the map and the lists.`,
   mapCloseCard: 'Close the card',
-  pointGuide: (title: string) => `What to do here: ${title}`,
+  pointGuides: 'What to do here',
   mapNearTitle: 'Nearest markers',
   distance: (metres: number) => formatDistance(metres, DISTANCE_EN),
   mapPlacesTitle: 'Places',
@@ -945,19 +967,23 @@ const EN: Strings = {
   progressHint: 'Found an item? Tap +1. Your marks are kept with your Telegram account.',
   progressReadFailed: 'Your progress could not be read. It is safe. Try again.',
   progressSaveFailed: 'Could not save that. Try again.',
-  progressChangedElsewhere: 'Your marks changed on another device, so your last change was not saved.',
   dismissNotice: 'Got it',
   hundredRowsTitle: 'By collection',
   progressMoreTitle: 'Plan and bookmarks',
   planTitle: 'Plan for 100% and the platinum',
   planCardText: 'What is left to collect and do, and the trophies laid out step by step.',
   planCardMeta: 'Open the plan',
-  planHint:
-    "First comes what goes away with a chapter. You can't lose 100% for good, but some items and money won't come back.",
+  planHint: (nowCount: number) =>
+    `First ${nowCount > 0 ? 'comes what you can do right now, then what' : 'comes what'} goes away with a chapter. You can't lose 100% for good, but some items and money won't come back.`,
+  planHintAfterStory: (nowCount: number) =>
+    `First ${nowCount > 0 ? 'comes what you can do right now, then' : 'come'} collections and trophies. Anything left behind in the chapters is at the end.`,
+  planNowTitle: 'What you can do now',
   planChaptersTitle: 'Do before the chapter ends',
+  planChaptersMissedTitle: 'Left behind in chapters',
   planChaptersLater: 'The next chapters appear here when you reach them.',
   planLeft: (count: number) => `${count} left`,
   planSetsLeft: (count: number) => `${count} ${count === 1 ? 'set' : 'sets'} left`,
+  planNotDone: (count: number) => `${count} not done`,
   planAllDone: 'All done',
   planCollectionsTitle: 'Collect for 100%',
   planCollectionsDone: (done: number, total: number) => `Collections finished: ${done} of ${total}.`,
@@ -987,9 +1013,11 @@ const EN: Strings = {
   controlsTitle: 'Controls',
   gameSettingsTitle: 'Game settings',
   cheatsTitle: 'Cheat codes',
+  cheatDispute: 'Where the sources disagree',
   controlSchemeLegend: 'Control scheme',
   controlSchemes: { default: 'Default', classic: 'Classic' },
-  schemeChangesOnly: 'Only the buttons this scheme changes. The rest are as in Default.',
+  schemeChangesOnly:
+    'The checked buttons this scheme changes. It changes others too: sources disagree on them, see the topic below.',
   controlContexts: {
     on_foot: 'On foot',
     aiming: 'Aiming',
@@ -1088,11 +1116,16 @@ const EN: Strings = {
   buttonsTogether: (names: string[]) => `${names.join(' and ')} together`,
   chapterSwitch: 'Other chapters',
   chapterGoneTitle: 'Before the chapter ends',
+  chapterGoneBehindTitle: 'What the chapter offered',
   chapterGoneLeft: (left: number, total: number): string =>
     left === 0 ? 'Everything on the list is done' : `${left} of ${total} left`,
-  chapterGoneUntil: (mission: string) => `do it before ${mission}`,
-  guideDue: (mission: string) => `Before ${mission}`,
-  guideDueMission: (mission: string) => `Mission ${mission}`,
+  chapterGoneUntil: (mission: string) => `do it before the mission ${mission}`,
+  chapterGoneMissed: (left: number): string => `${left} not done`,
+  guideDeadline: {
+    before: (mission: string) => `Before the mission ${mission}`,
+    during: (mission: string) => `During the mission ${mission}`,
+  } satisfies Record<'before' | 'during', (mission: string) => string>,
+  guideDeadlineMission: (mission: string) => `Mission ${mission}`,
   guideStepCount: (count: number) => formatCountEn(count, 'step', 'steps'),
   guideStepsDone: (done: number, total: number) => `${done} of ${formatCountEn(total, 'step', 'steps')}`,
   guideStepsTitle: 'What to do',
@@ -1100,7 +1133,7 @@ const EN: Strings = {
   guideWhatNext: 'What to do next',
   guideTipTitle: 'Tip',
   guideWhereTitle: 'Where',
-  guideWhenTitle: 'By when',
+  guideWhenTitle: 'When',
   guideMissedTitle: 'If you miss it',
   guideOpenMap: 'Show on the map',
   guideOpenArea: 'Open the area on the map',
@@ -1120,7 +1153,7 @@ const EN: Strings = {
   nextGuideStep: (position: number, text: string) => `Step ${position}. ${text}`,
   nextMissionReason: {
     missable: 'Gone when the chapter ends, so do it now.',
-    last: "The chapter's last mission: after it you can't go back for the rest.",
+    last: "The point of no return: once you start it, you can't go back to the rest of the chapter.",
     story: 'The next mission in order.',
   },
   nextOpenMission: 'Open the mission',
@@ -1128,6 +1161,13 @@ const EN: Strings = {
   chapterOverText: (number: number) => `Move on to chapter ${number} to open its tips, missions and map markers.`,
   storyOverText: 'The story is over. Money after the story and the way to 100% open next.',
   moveToChapter: (number: number) => `Go to chapter ${number}`,
+  lockedChapterHint: 'Already there in the game? Say so, and its tips, missions and map markers will open.',
+  alreadyInChapter: (number: number) => `I'm in chapter ${number}`,
+  closingMissionText: (left: number): string =>
+    left === 0
+      ? "Once you start this mission, you can't go back to the rest of the chapter. You have done all you had to do first."
+      : `Once you start this mission, you can't go back to the rest of the chapter. ${left} ${left === 1 ? 'thing is' : 'things are'} not done yet.`,
+  closingMissionLink: 'What to do first',
   moveToStoryDone: 'Mark the story as done',
   missionsDoneTitle: 'Chapter missions',
   missionsShowAll: (count: number) => `Show all missions: ${count}`,
@@ -1191,7 +1231,7 @@ const EN: Strings = {
   vehiclePlacesTitle: 'Where to find it',
   trophiesTitle: 'Trophies',
   trophiesHint:
-    'Trophies with a checked fact. A trophy the game hides until it is earned stays hidden here too until you reveal it.',
+    'All the trophies of the game, each with a checked fact. A trophy the game hides until it is earned stays hidden here too until you reveal it.',
   trophyGrades: {
     platinum: 'Platinum',
     gold: 'Gold',

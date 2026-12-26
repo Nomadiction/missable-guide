@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 3.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-23.
+Checked on patch: 930.087.001. Date checked: 2026-12-25.
 
 ## Facts
 
@@ -30,6 +30,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-23.
 - In VCIA Takedown, Jason has five minutes on the airport roof to reach the network terminal. The mission has no other timers. Sources: [VGC, VCIA Takedown Walkthrough](https://www.videogameschronicle.com/guide/gta-6-vcia-takedown-walkthrough-all-rewards-and-missable-weapons/), [GTA BOOM, GTA 6 Vcia Takedown](https://www.gtaboom.com/gta-6-vcia-takedown-walkthrough-how-to-complete-the-airport-heist-38a5). Confidence: medium.
 - In Sunset, the tortured Raul asks you to put him out of his misery. You can shoot or refuse: if you refuse, your partner fires. Raul dies whatever you choose. Sources: [Beebom, GTA 6 Raul Fate](https://beebom.com/does-raul-die-in-gta-6/), [gta.wiki, GTA 6 Sunset](https://gta.wiki/w/Sunset), [VGC, GTA 6 Sunset](https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough-psa-for-gta-6-chapter-4-point-of-no-return/). Confidence: medium.
 - Pool Day comes after Another Life in Chapter 4: Jason and Lucia relax by the pool at the Y Hotel. Some guides count it as a separate story mission, but other chapter lists leave it out. Sources: [PowerPyx, GTA 6 Pool Day Walkthrough](https://www.powerpyx.com/gta-6-pool-day-walkthrough/), [Push Square, GTA 6 Say Yes to Yield Walkthrough](https://www.pushsquare.com/guides/gta-6-say-yes-to-yield-attend-eddie-acostas-party-walkthrough), [GTA BOOM, Pool Day Walkthrough](https://www.gtaboom.com/gta-6-pool-day-walkthrough-a87b), [KeenGamer, All Chapters and Story Missions in Order](https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/). Confidence: medium.
+- In Fresh Evidence, a golden mural opens the hidden door. Take the blue object in the middle on the far right, the one with a hand holding a microphone. Put it in the mural's empty slot and hold left until the door opens. You only have to do it if Jason loses to Dre'Quan at rock, paper, scissors. Sources: [PowerPyx, GTA 6 Fresh Evidence](https://powerpyx.com/gta-6-fresh-evidence-walkthrough), [VGC, GTA 6 Fresh Evidence Puzzle Solution](https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution), [VGC, GTA 6 Fresh Evidence](https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-walkthrough-how-to-complete-the-puzzle/), [GTA BOOM, GTA 6 Fresh Evidence: Get Past the Tiger and Open the Mural](https://www.gtaboom.com/gta-6-fresh-evidence-walkthrough-3489). Confidence: medium.
 
 ## Disputed
 

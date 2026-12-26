@@ -569,6 +569,22 @@ claims:
       - source: keengamer-safe-codes
         note: "010317 и 2975"
 
+  - id: re-russo-island-place
+    statement:
+      ru: "Sharktooth Island это песчаный остров к северу от Waning Sands. Вход в бункер на северном берегу."
+      en: "Sharktooth Island is a sandy island north of Waning Sands. The bunker entrance is on its north shore."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: vgc-russo-bunker
+        note: "К северу от Waning Sands, северный берег"
+      - source: gtaboom-sharktooth
+        note: "То же, бункер за пляжем"
+
   - id: re-russo-tank
     statement:
       ru: "Во втором бункере президента Руссо кнопка в комнате управления открывает ангар. Внутри винтовка Cold War 556 и танк Hauners Ridgway."
@@ -995,22 +1011,19 @@ claims:
     statement:
       ru: "Танк Hauners Ridgway из бункера президента Руссо появляется там снова."
       en: "The Hauners Ridgway tank from the President Russo bunker respawns there."
-    status: disputed
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-25
     sources:
       - source: vgc-russo-bunker
         note: "Появляется снова"
-    variants:
-      - statement:
-          ru: "Танк Hauners Ridgway из бункера президента Руссо пропадает насовсем после первой поездки."
-          en: "The Hauners Ridgway tank from the President Russo bunker is gone for good after the first drive."
-        sources:
-          - source: powerpyx-brainwash
-            note: "Похоже, больше не появляется"
+      - source: beebom-russo-tank
+        note: "Появляется снова, если потерять"
+      - source: keengamer-russo-tank
+        note: "В ангаре будет ещё один"
 
   - id: re-ufo-snipers
     statement:
@@ -1100,14 +1113,14 @@ claims:
 
   - id: re-portal-reset
     statement:
-      ru: "Пока обходите подстанции, не пользуйтесь быстрым перемещением: прогресс портала сбросится. Быстрее всего облететь их на вертолёте."
-      en: "While you visit the substations, don't use fast travel: it resets the portal progress. A helicopter is a quick way around them."
+      ru: "Пока обходите подстанции, не пользуйтесь быстрым перемещением, такси RydeMe и автопилотом: прогресс портала сбросится. Быстрее всего облететь их на вертолёте."
+      en: "While you visit the substations, don't use fast travel, RydeMe rides or auto-drive: they reset the portal progress. A helicopter is a quick way around them."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-26
     sources:
       - source: vgc-vice-city-portal
         note: "RydeMe и автопилот сбрасывают"
@@ -1117,6 +1130,10 @@ claims:
         note: "То же, советует вертолёт"
       - source: gamerant-substations
         note: "Проходить без быстрого перемещения"
+      - source: gamesgg-vice-city-portal
+        note: "Быстрое перемещение и такси сбрасывают"
+      - source: playday-vice-city-portal
+        note: "Быстрое перемещение и автопилот сбрасывают"
 
   - id: re-portal-reactor
     statement:
@@ -1179,3 +1196,110 @@ claims:
         note: "Бросок в полную силу, наград нет"
       - source: beebom-easter-eggs
         note: "Башня к северу от Hamlet, без награды"
+
+  - id: re-portal-wall-letters
+    statement:
+      ru: "Нужную подстанцию для портала узнаете по буквам на стене. По порядку это L, iF, Ei, S, P, A, Ss, iN, G, Me, B, Y."
+      en: "You can tell the right substation for the portal by the letters on its wall. In order they are L, iF, Ei, S, P, A, Ss, iN, G, Me, B, Y."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: vgc-vice-city-portal
+        note: "Буквы всех двенадцати"
+      - source: pushsquare-vice-city-portal
+        note: "Те же буквы на стенах и у дверей"
+      - source: keengamer-vice-city-portal
+        note: "Те же буквы"
+      - source: beebom-vice-city-portal
+        note: "Те же буквы, из них складывается фраза"
+      - source: gamerant-substations
+        note: "Те же буквы на зданиях"
+
+  - id: re-portal-levers
+    statement:
+      ru: "На подстанциях портала с буквами P, A, G, Me, B и Y вместо кнопки рычаг, он на стене снаружи."
+      en: "At the portal substations marked P, A, G, Me, B and Y there's a lever instead of a button, on the outside wall."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: vgc-vice-city-portal
+        note: "Рычаги снаружи у этих шести"
+      - source: pushsquare-vice-city-portal
+        note: "Рычаги у тех же шести, сбоку или сзади здания"
+      - source: keengamer-vice-city-portal
+        note: "У тех же шести тянуть рычаг, у P он на наружной стене"
+      - source: beebom-vice-city-portal
+        note: "У тех же шести рычаг"
+
+  - id: re-portal-as-jason
+    statement:
+      ru: "Портал в Vice City 2002 года советуют проходить за Джейсона и до конца не переключаться на Люсию."
+      en: "The advice for the 2002 Vice City portal is to do it as Jason and not to switch to Lucia until the end."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-vice-city-portal
+        note: "Играть за Джейсона, не переключать героя: после переключения начинать заново"
+      - source: vgc-vice-city-portal
+        note: "Джейсоном в одиночку работает, за Люсию не ручаются"
+      - source: beebom-vice-city-portal
+        note: "Герой Джейсон"
+      - source: gamesgg-vice-city-portal
+        note: "За Джейсона, оставаться им до конца"
+
+  - id: re-portal-labels
+    statement:
+      ru: "D, A, W и точка на подстанциях портала это надписи на самих кнопках и рычагах (\"Press D\"), а не кнопки геймпада."
+      en: "D, A, W and the dot at the portal substations are labels on the buttons and levers themselves (\"Press D\"), not controller buttons."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: pushsquare-vice-city-portal
+        note: "Кнопки и рычаги подписаны Press D, Press A, Press W, Press •, кнопок геймпада не называет"
+      - source: playday-vice-city-portal
+        note: "Прямо пишет: код на геймпаде вводить не нужно, жмите подписанные кнопки и рычаги"
+      - source: gameshorizon-vice-city-portal
+        note: "Наклейки или розовая лента с Press D, A, W и точкой"
+      - source: vgc-vice-city-portal
+        note: "Круг, квадрат, треугольник и L1 даёт только как расшифровку старого кода с PS2"
+
+  - id: re-portal-death-arrest
+    statement:
+      ru: "Смерть или арест во время обхода подстанций сбросят прогресс портала."
+      en: "Dying or getting arrested while you visit the substations resets the portal progress."
+    status: disputed
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: vgc-vice-city-portal
+        note: "Арест или смерть почти наверняка сбросят"
+      - source: skycoach-vice-city-portal
+        note: "Не умирать и не попадаться полиции, иначе всё сначала"
+    variants:
+      - statement:
+          ru: "Смерть прогресс портала не сбрасывает."
+          en: "Dying doesn't reset the portal progress."
+        sources:
+          - source: gameshorizon-vice-city-portal
+            note: "Смерть не сбрасывает, про арест не пишет"
+          - source: altchar-vice-city-portal
+            note: "Автор пишет, что проверил сам: смерть не сбрасывает"

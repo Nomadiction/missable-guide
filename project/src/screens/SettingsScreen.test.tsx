@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, screen, waitFor, within } from '@testing-library/react';
+import { act, cleanup, fireEvent, screen, waitFor, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { installFakeBundleServer } from '../test/fakeBundleServer';
@@ -11,36 +11,84 @@ import {
 } from '../libs/progress/constants/progressKey';
 import { encodeMarks } from '../libs/progress/transfer/marksCode';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
-import { buildGuide } from '../test/fixtures/bundleFixture';
+import { buildGuide, MAIN_FILE_EN } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
 import { renderAppAt } from '../test/renderAppAt';
+
+// Every save waits until the test lets it through, as with a slow CloudStorage.
+function holdWrites(storage: ReturnType<typeof createMemoryStorage>) {
+  const write = storage.setItem;
+  const waiting: (() => void)[] = [];
+  storage.setItem = async (key, value) => {
+    await new Promise<void>((resolve) => waiting.push(resolve));
+    await write(key, value);
+  };
+  const answerAll = () =>
+    act(async () => {
+      // A save let through starts the next one, a few promises later.
+      for (let quietTurns = 0; quietTurns < 5; quietTurns += 1) {
+        if (waiting.length > 0) {
+          quietTurns = 0;
+          waiting.splice(0).forEach((resolve) => resolve());
+        }
+        await new Promise((resolve) => setTimeout(resolve));
+      }
+    });
+  return { answerAll };
+}
 
 describe('settings', () => {
   beforeEach(() => {
     installFakeBundleServer().guides = [buildGuide()];
   });
 
-  it('shows the saved answers and saves a change', async () => {
+  it('shows the saved answers and saves a pick at once', async () => {
     const { storage, user } = renderAppAt('/settings');
     expect(await screen.findByLabelText('Глава 2')).toBeChecked();
     await user.click(screen.getByLabelText('English'));
-    await user.click(screen.getByRole('button', { name: 'Сохранить' }));
-    expect(await screen.findByText('Settings saved.')).toHaveAttribute('role', 'status');
-    expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '').language).toBe('en');
+    await waitFor(() => expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '').language).toBe('en'));
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Settings');
-    // The title changed with the language, but the screen did not, so focus stays on the button just pressed.
-    expect(screen.getByRole('button', { name: 'Saved' })).toHaveFocus();
+    // The title changed with the language, but the screen did not, so focus stays on the answer just picked.
+    expect(screen.getByLabelText('English')).toHaveFocus();
+  });
+
+  it('brings the sections under the answers together with them, so nothing on the screen moves', async () => {
+    const server = installFakeBundleServer();
+    let release = () => {};
+    server.gate = new Promise((resolve) => (release = resolve));
+    renderAppAt('/settings');
+    expect(await screen.findByRole('status', { name: 'Загружаем справочник' })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { level: 2 })).not.toBeInTheDocument();
+    release();
+    expect(await screen.findByLabelText('Глава 2')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2, name: 'О справочнике' })).toBeInTheDocument();
+  });
+
+  it('says once that the guide did not load and keeps the sections that work without it', async () => {
+    installFakeBundleServer().failing.add('manifest.json');
+    renderAppAt('/settings');
+    expect(await screen.findAllByRole('alert')).toHaveLength(1);
+    expect(screen.getByRole('link', { name: /Источники/ })).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Сбросить прогресс' })).toBeInTheDocument();
   });
 
   it('keeps the answers and offers a retry when saving fails', async () => {
     const { storage, user } = renderAppAt('/settings');
+    const write = storage.setItem;
     storage.setItem = () => Promise.reject(new Error('offline'));
     await user.click(await screen.findByLabelText('Сюжет пройден'));
-    await user.click(screen.getByRole('button', { name: 'Сохранить' }));
     expect(await screen.findByRole('alert')).toHaveTextContent('Не удалось сохранить настройки.');
     expect(screen.getByLabelText('Сюжет пройден')).toBeChecked();
-    expect(screen.getByRole('button', { name: 'Повторить' })).toBeEnabled();
+    let answer = () => {};
+    storage.setItem = async (key, value) => {
+      await new Promise<void>((resolve) => (answer = resolve));
+      await write(key, value);
+    };
+    await user.click(screen.getByRole('button', { name: 'Повторить' }));
+    answer();
+    await waitFor(() => expect(screen.queryByRole('alert')).not.toBeInTheDocument());
+    expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '').chapter).toBe('done');
   });
 
   it('saves the text size and sets the whole app in it', async () => {
@@ -49,7 +97,6 @@ describe('settings', () => {
     expect(sizes.getByLabelText('Обычный')).toBeChecked();
     expect(document.documentElement).toHaveAttribute('data-text-size', 'normal');
     await user.click(sizes.getByLabelText('Крупный'));
-    await user.click(screen.getByRole('button', { name: 'Сохранить' }));
     await waitFor(() => expect(document.documentElement).toHaveAttribute('data-text-size', 'large'));
     expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '').textSize).toBe('large');
   });
@@ -66,7 +113,9 @@ describe('settings', () => {
     const first = renderAppAt('/settings', CHAPTER_TWO, old);
     await first.user.click(await screen.findByRole('button', { name: 'Перенести отметки на другой аккаунт' }));
     await first.user.click(screen.getByRole('button', { name: 'Скопировать код' }));
-    expect(await screen.findByText('Код скопирован, отметок в нём: 17.')).toBeInTheDocument();
+    const copied = await screen.findByText('Код скопирован, отметок в нём: 17.');
+    // Right under its button: below the field it could be off the screen.
+    expect(copied.previousElementSibling).toHaveTextContent('Скопировать код');
     const code = await navigator.clipboard.readText();
     cleanup();
 
@@ -124,12 +173,72 @@ describe('settings', () => {
     expect(((await screen.findByLabelText('Ваш код')) as HTMLTextAreaElement).value).toMatch(/^GP[01]\./);
   });
 
-  it('cannot be saved twice while a save is under way', async () => {
+  it('sends the last of quick picks after a slow save, so the older one never lands over it', async () => {
     const { storage, user } = renderAppAt('/settings');
-    storage.setItem = () => new Promise(() => {});
-    await user.click(await screen.findByLabelText('Сюжет пройден'));
-    await user.click(screen.getByRole('button', { name: 'Сохранить' }));
-    expect(screen.getByRole('button', { name: 'Сохраняем' })).toBeDisabled();
+    const write = storage.setItem;
+    const sent: string[] = [];
+    let answer = () => {};
+    storage.setItem = async (key, value) => {
+      sent.push(JSON.parse(value).chapter);
+      await new Promise<void>((resolve) => (answer = resolve));
+      await write(key, value);
+    };
+    await user.click(await screen.findByLabelText('Глава 1'));
+    await user.click(screen.getByLabelText('Глава 3'));
+    await user.click(screen.getByLabelText('Сюжет пройден'));
+    expect(sent).toEqual([1]);
+    answer();
+    await waitFor(() => expect(sent).toEqual([1, 'done']));
+    answer();
+    await waitFor(() => expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '').chapter).toBe('done'));
+  });
+
+  it('keeps a pick whose save is slow when the player leaves, comes back and picks something else', async () => {
+    const { storage, user, router } = renderAppAt('/settings');
+    const { answerAll } = holdWrites(storage);
+    await user.click(await screen.findByLabelText('Глава 3'));
+    await act(() => router.navigate('/reference'));
+    await act(() => router.navigate('/settings'));
+    expect(await screen.findByLabelText('Глава 3')).toBeChecked();
+    await user.click(screen.getByLabelText('Крупный'));
+    await answerAll();
+    expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '')).toMatchObject({ chapter: 3, textSize: 'large' });
+  });
+
+  it('says that a pick was not saved after the player has left the settings', async () => {
+    const { storage, user, router } = renderAppAt('/settings');
+    let fail = () => {};
+    storage.setItem = () => new Promise((_resolve, reject) => (fail = () => reject(new Error('timeout'))));
+    await user.click(await screen.findByLabelText('Глава 3'));
+    await act(() => router.navigate('/reference'));
+    fail();
+    expect(await screen.findByRole('alert')).toHaveTextContent('Не удалось сохранить настройки.');
+  });
+
+  it('deletes everything on a reset, whatever pick is still being saved or made meanwhile', async () => {
+    const { storage, user, router } = renderAppAt('/settings');
+    const { answerAll } = holdWrites(storage);
+    await user.click(await screen.findByLabelText('Глава 1'));
+    await user.click(screen.getByLabelText('Глава 3'));
+    await user.click(screen.getByRole('button', { name: 'Сбросить прогресс' }));
+    await user.click(screen.getByRole('button', { name: 'Да, сбросить' }));
+    await user.click(screen.getByLabelText('Сюжет пройден'));
+    await answerAll();
+    await waitFor(() => expect(router.state.location.pathname).toBe('/welcome'));
+    await answerAll();
+    expect(storage.values.get(SETTINGS_KEY)).toBe('');
+    expect(router.state.location.pathname).toBe('/welcome');
+  });
+
+  it('keeps the language question when the guide does not load in the language just picked', async () => {
+    installFakeBundleServer().failing.add(MAIN_FILE_EN);
+    const { storage, user } = renderAppAt('/settings');
+    await user.click(await screen.findByLabelText('English'));
+    expect(await screen.findByRole('heading', { level: 1, name: 'Settings' })).toBeInTheDocument();
+    expect(await screen.findByRole('alert')).toContainElement(screen.getByRole('button', { name: 'Try again' }));
+    await user.click(screen.getByLabelText('Русский'));
+    expect(await screen.findByRole('heading', { level: 1, name: 'Настройки' })).toBeInTheDocument();
+    expect(JSON.parse(storage.values.get(SETTINGS_KEY) ?? '').language).toBe('ru');
   });
 
   it('does not take a returning player for a new one when the settings cannot be read', async () => {

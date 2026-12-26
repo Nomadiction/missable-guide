@@ -25,7 +25,9 @@ export function ProgressTransfer({ data, replacements }: ProgressTransferProps) 
   const strings = useStrings();
   const { addMarks } = useProgress();
   const marksCode = useMarksCode();
-  const [status, setStatus] = useState('');
+  // Each answer stands under the button it is about: one under the field below may be off the screen.
+  const [copyStatus, setCopyStatus] = useState('');
+  const [addStatus, setAddStatus] = useState('');
   const [isCodeShown, setIsCodeShown] = useState(false);
   const [pasted, setPasted] = useState('');
   if (!marksCode) {
@@ -35,18 +37,18 @@ export function ProgressTransfer({ data, replacements }: ProgressTransferProps) 
   const copyCode = async () => {
     try {
       await navigator.clipboard.writeText(marksCode.code);
-      setStatus(strings.transferCopied(marksCode.count));
+      setCopyStatus(strings.transferCopied(marksCode.count));
     } catch {
       // Some clients keep the clipboard to themselves, so the code is shown to be copied by hand.
       setIsCodeShown(true);
-      setStatus(strings.transferCopyByHand);
+      setCopyStatus(strings.transferCopyByHand);
     }
   };
   const addPasted = async (event: FormEvent) => {
     event.preventDefault();
     const marks = await decodeMarks(pasted);
     if (typeof marks === 'string') {
-      setStatus(marks === 'cannot-unpack' ? strings.transferCannotUnpack : strings.transferNotACode);
+      setAddStatus(marks === 'cannot-unpack' ? strings.transferCannotUnpack : strings.transferNotACode);
       return;
     }
     const known = keepKnownMarks(marks, data, replacements);
@@ -54,11 +56,11 @@ export function ProgressTransfer({ data, replacements }: ProgressTransferProps) 
       await addMarks(known, data.guides);
     } catch {
       // The code stays in the field, since adding it again is safe and brings the rest.
-      setStatus(strings.transferNotSaved);
+      setAddStatus(strings.transferNotSaved);
       return;
     }
     setPasted('');
-    setStatus(strings.transferAdded(countMarks(known)));
+    setAddStatus(strings.transferAdded(countMarks(known)));
   };
   return (
     <div className="progress-transfer">
@@ -68,6 +70,7 @@ export function ProgressTransfer({ data, replacements }: ProgressTransferProps) 
           <Button variant="secondary" wide onClick={() => void copyCode()}>
             {strings.transferCopy}
           </Button>
+          <LiveRegion>{copyStatus}</LiveRegion>
           {isCodeShown && <TextAreaField label={strings.transferOwnCode} value={marksCode.code} />}
           <form className="progress-transfer-stack" onSubmit={(event) => void addPasted(event)}>
             <TextAreaField label={strings.transferPaste} value={pasted} onChange={setPasted} />
@@ -75,7 +78,7 @@ export function ProgressTransfer({ data, replacements }: ProgressTransferProps) 
               {strings.transferAdd}
             </Button>
           </form>
-          <LiveRegion>{status}</LiveRegion>
+          <LiveRegion>{addStatus}</LiveRegion>
         </div>
       </Disclosure>
     </div>

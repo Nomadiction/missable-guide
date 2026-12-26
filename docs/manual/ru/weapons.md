@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 1.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-26.
 
 ## Советы
 
@@ -47,6 +47,7 @@
 - По заметкам Rockstar, запись патча от 30 ноября исправляет ошибки с оружием: своё оружие не бралось в миссию, оружие висело в воздухе или не экипировалось, его нельзя было передать напарнику, часть моделей нельзя было купить, а дальние выстрелы не наносили урон. Источники: [Rockstar Support, Title Update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s). Уверенность: высокая.
 - Обычные оружейные в Vice-Dale County: Tequesta Guns & Ammo в Tequesta, Jackson Firearms в Balsero, Vice City Gun & Pawn в Rockridge и Hamlet Traders в Hamlet. Выбор там меньше, чем в магазинах Expanded. Источники: [KeenGamer, All 24 Gun Store Locations](https://www.keengamer.com/articles/guides/gta-6-all-24-gun-store-locations-and-where-to-buy-lmgs-snipers-and-launchers/), [PowerPyx, All Ammu-Nation gun stores](https://powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations), [gtadb.org, landmarks of the GTA VI map (gtadb.org and all contributors)](https://github.com/rolux/gtadb.org/blob/main/map/data/6/landmarks.json). Уверенность: средняя.
 - За пределами Vice-Dale County оружие продают Barrage Gun Supply в Southwind, Guns Aplenty! в Watson Bay, Richardson Hunting Supplies на US-82, Pawn & Gun в Port Gellhorn и Rusty Willis Jr. Hunting Supplies в Lummox County. Охотничьи из них два: Guns Aplenty! и Rusty Willis Jr. Источники: [KeenGamer, All 24 Gun Store Locations](https://www.keengamer.com/articles/guides/gta-6-all-24-gun-store-locations-and-where-to-buy-lmgs-snipers-and-launchers/), [PowerPyx, All Ammu-Nation gun stores](https://powerpyx.com/gta-6-all-ammu-nation-gun-stores-locations), [gtadb.org, landmarks of the GTA VI map (gtadb.org and all contributors)](https://github.com/rolux/gtadb.org/blob/main/map/data/6/landmarks.json). Уверенность: средняя.
+- Глушитель стоит купить одним из первых: он по карману уже в начале игры и продаётся в Ammu-Nation в Key Lento. Источники: [KeenGamer, First Things to Do When Starting GTA 6](https://www.keengamer.com/articles/guides/gta-6-first-things-to-do-when-starting-the-game/), [Red Bull, GTA 6 beginner's guide: Essential tips and hidden mechanics](https://www.redbull.com/us-en/gta-6-beginners-guide). Уверенность: средняя.
 
 ## Спорное
 

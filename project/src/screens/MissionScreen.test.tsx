@@ -3,8 +3,8 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { MISSIONS_KEY } from '../libs/progress/constants/progressKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
-import { StaleCopyError } from '../libs/storage/StaleCopyError';
-import { installFakeBundleServer } from '../test/fakeBundleServer';
+import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
+import { buildGuide } from '../test/fixtures/bundleFixture';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
 import { readSharedPath } from '../test/readSharedPath';
@@ -15,9 +15,11 @@ import { tapFeedback } from '../libs/telegram/tapFeedback';
 vi.mock('../libs/telegram/tapFeedback', () => ({ tapFeedback: vi.fn() }));
 
 describe('mission', () => {
+  let server: FakeBundleServer;
+
   beforeEach(() => {
     vi.clearAllMocks();
-    installFakeBundleServer();
+    server = installFakeBundleServer();
   });
 
   it('shows who gives it, what comes first, when it is gone and its facts', async () => {
@@ -59,23 +61,33 @@ describe('mission', () => {
     await waitFor(() => expect(storage.values.get(MISSIONS_KEY)).toBe('[]'));
   });
 
-  it('says a done mark was dropped for the marks of another device and shows theirs', async () => {
-    const stored = createMemoryStorage({ [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) });
-    const storage = {
-      ...stored,
-      // As the device copy does: the other device marked this mission done first, so this save is refused.
-      setItem: async (key: string) => {
-        stored.values.set(key, '["side-job"]');
-        throw new StaleCopyError(key);
-      },
-    };
-    const { user } = renderAppAt('/mission/side-job', CHAPTER_TWO, storage);
-    const done = await screen.findByRole('checkbox', { name: 'Миссия пройдена' });
-    await user.click(done);
-    expect(await screen.findByRole('alert')).toHaveTextContent(
-      'Отметки изменились на другом устройстве, последнее действие не сохранено.',
-    );
-    await waitFor(() => expect(done).toBeChecked());
+  describe('that is a point of no return', () => {
+    const findWarning = () => screen.findByText(/^Как начнёте эту миссию/);
+
+    it('says how much is left to do before it, until it is ticked', async () => {
+      const { user } = renderAppAt('/mission/finale-2', CHAPTER_TWO);
+      expect(await findWarning()).toHaveTextContent(/Не сделано ещё 3 дела\.$/);
+      expect(screen.getByRole('link', { name: 'Что ещё успеть' })).toHaveAttribute('href', '/chapter/2');
+      await user.click(screen.getByRole('checkbox', { name: 'Миссия пройдена' }));
+      expect(screen.queryByText(/^Как начнёте эту миссию/)).not.toBeInTheDocument();
+    });
+
+    it('leaves out what is done inside it, and has no link once nothing else is left', async () => {
+      server.guides = [buildGuide({ when: { text: 'В ней.', facts: ['ch2-gone'], during: 'finale-2' } })];
+      const stored = { [MISSIONS_KEY]: '["side-job","call-back"]', [SETTINGS_KEY]: JSON.stringify(CHAPTER_TWO) };
+      renderAppAt('/mission/finale-2', CHAPTER_TWO, createMemoryStorage(stored));
+      expect(await findWarning()).toHaveTextContent(/Всё, что надо было успеть, вы сделали\.$/);
+      expect(screen.queryByRole('link', { name: 'Что ещё успеть' })).not.toBeInTheDocument();
+    });
+
+    it.each([
+      { name: 'another mission', path: '/mission/side-job', chapter: 2 },
+      { name: 'a chapter the player has left', path: '/mission/finale-2', chapter: 3 },
+    ])('warns of nothing on $name', async ({ path, chapter }) => {
+      renderAppAt(path, { ...CHAPTER_TWO, chapter });
+      expect(await screen.findByRole('checkbox', { name: 'Миссия пройдена' })).toBeInTheDocument();
+      expect(screen.queryByText(/^Как начнёте эту миссию/)).not.toBeInTheDocument();
+    });
   });
 
   it('offers a retry instead of the mark when the marks could not be read', async () => {

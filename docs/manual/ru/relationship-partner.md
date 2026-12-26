@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 2.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-25.
 
 ## Советы
 
@@ -42,6 +42,7 @@
 - Наличные у каждого героя свои, до $20 000. При смерти или аресте они пропадают. Источники: [Gfinity, How Do Shared Money, Bank Accounts & Inventories Work](https://www.gfinityesports.com/article/gta-6-how-do-shared-money-bank-accounts-inventories-work), [meowdb, BuckMe](https://meowdb.com/gta6/buckme), [games.gg, GTA 6 Money System Explained](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-system-explained/). Уверенность: средняя.
 - Сила, кардио, Focus и Criminal Profile у каждого героя свои. Источники: [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [Game Rant, How to Unlock Lucia in GTA 6](https://gamerant.com/gta-6-play-as-lucia-switch-characters/), [GTABase, How to Play as Lucia in GTA 6](https://www.gtabase.com/gta-6/articles/how-to-play-as-lucia-in-gta-6), [Red Bull, Criminal Profile Levels Explained](https://www.redbull.com/int-en/gta-6-criminal-profile-levels-explained), [SVG, Criminal Profiles Explained](https://www.svg.com/2323470/gta-6-criminal-profiles-explained/). Уверенность: средняя.
 - Focus у обоих героев работает одинаково, а рукопашная разная: Люсия дерётся как кикбоксер, Джейсон как уличный боец. Источники: [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [Game Rant, How to Unlock Lucia in GTA 6](https://gamerant.com/gta-6-play-as-lucia-switch-characters/). Уверенность: средняя.
+- После миссии Coffee Break в главе 2 Джейсон и Люсия могут вместе ходить по Леониде и грабить магазины. Источники: [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [GamesFuze, Rob 3 Shops With Your Partner Guide (Retail Therapy)](https://gamesfuze.com/guides/gta-6-rob-3-shops-with-your-partner-guide-retail-therapy-trophy/). Уверенность: средняя.
 
 ## Спорное
 

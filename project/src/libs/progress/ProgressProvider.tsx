@@ -2,10 +2,12 @@ import { useCallback, useMemo, type ReactNode } from 'react';
 
 import type { Guide, IdReplacement } from '../bundle/bundleTypes';
 import type { KeyValueStorage } from '../storage/keyValueStorage';
-import { useStoredRecord, type StoredRecord } from '../storage/useStoredRecord';
+import { joinIdChanges } from '../storage/joins/joinIdChanges';
+import { joinNumberChanges } from '../storage/joins/joinNumberChanges';
+import { useStoredRecord, type RecordRules, type StoredRecord } from '../storage/useStoredRecord';
 import { applyCountReplacements } from './applyCountReplacements';
 import { applyMarkReplacements } from './applyMarkReplacements';
-import { COLLECTIBLE_KIND, GUIDE_KIND, LOCATION_KIND, MISSION_KIND } from './constants/replacementKinds';
+import { COLLECTIBLE_KIND, FACT_KIND, GUIDE_KIND, LOCATION_KIND, MISSION_KIND } from './constants/replacementKinds';
 import {
   FACTS_KEY,
   LOCATIONS_KEY,
@@ -16,39 +18,45 @@ import {
 } from './constants/progressKey';
 import { createCountStore } from './createCountStore';
 import { createDoneMarkStore } from './createDoneMarkStore';
+import { joinCount } from './joinCount';
+import { joinStepMask } from './joinStepMask';
+import { joinSteps } from './joinSteps';
 import { ProgressContext } from './ProgressContext';
 import type { CollectedCounts, ProgressStatuses, StepMasks } from './progressTypes';
 import { finishFullGuides } from './transfer/finishFullGuides';
 import { mergeMarks } from './transfer/mergeMarks';
 import type { SavedMarks } from './transfer/savedMarks';
-import { NO_MARKS, useDoneMarks } from './useDoneMarks';
+import { useDoneMarks } from './useDoneMarks';
 
 interface ProgressProviderProps {
   storage: KeyValueStorage;
   children: ReactNode;
 }
 
-const NO_COUNTS: CollectedCounts = {};
-const NO_STEPS: StepMasks = {};
-// Made once, since a new store on every render would read the storage again.
-const COUNT_STORE = createCountStore(PROGRESS_KEY);
-const STEP_STORE = createCountStore(STEPS_KEY);
-const MISSION_STORE = createDoneMarkStore(MISSIONS_KEY);
-const FACT_STORE = createDoneMarkStore(FACTS_KEY);
-const LOCATION_STORE = createDoneMarkStore(LOCATIONS_KEY, LOCATIONS_MAX_PARTS);
+const COUNTS: RecordRules<CollectedCounts> = {
+  ...createCountStore(PROGRESS_KEY),
+  join: (base, own, other) => joinNumberChanges(base, own, other, joinCount),
+  empty: {},
+};
+const STEPS: RecordRules<StepMasks> = {
+  ...createCountStore(STEPS_KEY),
+  join: (base, own, other) => joinNumberChanges(base, own, other, joinStepMask),
+  empty: {},
+};
+const DONE_MARKS = { join: joinIdChanges, empty: [] };
+const MISSIONS: RecordRules<string[]> = { ...createDoneMarkStore(MISSIONS_KEY), ...DONE_MARKS };
+const FACTS: RecordRules<string[]> = { ...createDoneMarkStore(FACTS_KEY), ...DONE_MARKS };
+const LOCATIONS: RecordRules<string[]> = { ...createDoneMarkStore(LOCATIONS_KEY, LOCATIONS_MAX_PARTS), ...DONE_MARKS };
 
 // What every record offers whatever it holds, so the notices and retries treat counts and marks alike.
-type AnyRecord = Pick<
-  StoredRecord<unknown>,
-  'status' | 'saveFailed' | 'changedElsewhere' | 'resave' | 'retry' | 'dismissChangedElsewhere'
->;
+type AnyRecord = Pick<StoredRecord<unknown>, 'status' | 'saveFailed' | 'clear' | 'resave' | 'retry'>;
 
 export function ProgressProvider({ storage, children }: ProgressProviderProps) {
-  const counts = useStoredRecord(storage, COUNT_STORE.read, COUNT_STORE.write, NO_COUNTS);
-  const missions = useDoneMarks(storage, MISSION_STORE);
-  const facts = useDoneMarks(storage, FACT_STORE);
-  const locations = useDoneMarks(storage, LOCATION_STORE);
-  const steps = useStoredRecord(storage, STEP_STORE.read, STEP_STORE.write, NO_STEPS);
+  const counts = useStoredRecord(storage, COUNTS);
+  const missions = useDoneMarks(storage, MISSIONS);
+  const facts = useDoneMarks(storage, FACTS);
+  const locations = useDoneMarks(storage, LOCATIONS);
+  const steps = useStoredRecord(storage, STEPS);
   const records = useMemo<AnyRecord[]>(
     () => [counts, missions.record, facts.record, locations.record, steps],
     [counts, missions, facts, locations, steps],
@@ -73,6 +81,14 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
     },
     [counts],
   );
+  const undoCount = useCallback(
+    (collectionId: string, saved: number, previous: number) => {
+      if (counts.latest.current[collectionId] === saved) {
+        saveCount(collectionId, previous);
+      }
+    },
+    [counts.latest, saveCount],
+  );
   const saveSteps = useCallback(
     (guideId: string, mask: number) => {
       const current = steps.latest.current;
@@ -85,21 +101,21 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
     },
     [steps],
   );
-  const retrySave = useCallback(() => {
-    records.filter((record) => record.saveFailed).forEach((record) => record.resave());
-  }, [records]);
-  const dismissChangedElsewhere = useCallback(() => {
-    records.forEach((record) => record.dismissChangedElsewhere());
+  const retrySave = useCallback(async () => {
+    await Promise.all(records.filter((record) => record.saveFailed).map((record) => record.resave()));
   }, [records]);
   const retry = useCallback(() => {
     records.filter((record) => record.status === 'failed').forEach((record) => record.retry());
   }, [records]);
   const reset = useCallback(async () => {
-    const marks = [missions, facts, locations].map(({ record }) => record.store(NO_MARKS));
-    await Promise.all([counts.store(NO_COUNTS), steps.store(NO_STEPS), ...marks]);
-  }, [counts, missions, facts, locations, steps]);
+    await Promise.all(records.map((record) => record.clear()));
+  }, [records]);
   const addMarks = useCallback(
     async (added: SavedMarks, guides: readonly Guide[]) => {
+      // A record that was not read may hold marks these lack, so nothing is written until all of them are read.
+      if (records.some((record) => record.status !== 'ready')) {
+        throw new Error('Marks not read yet');
+      }
       const own: SavedMarks = {
         counts: counts.latest.current,
         missions: missions.record.latest.current,
@@ -109,27 +125,27 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       };
       const both = finishFullGuides(mergeMarks(own, added), guides);
       await Promise.all([
-        storeRead(counts, both.counts),
-        storeRead(missions.record, both.missions),
-        storeRead(facts.record, both.facts),
-        storeRead(locations.record, both.locations),
-        storeRead(steps, both.steps),
+        counts.store(both.counts),
+        missions.record.store(both.missions),
+        facts.record.store(both.facts),
+        locations.record.store(both.locations),
+        steps.store(both.steps),
       ]);
     },
-    [counts, missions, facts, locations, steps],
+    [records, counts, missions, facts, locations, steps],
   );
   const applyReplacements = useCallback(
     (replacements: IdReplacement[]) => {
-      moveRecord(counts, (value) => applyCountReplacements(value, COLLECTIBLE_KIND, replacements));
+      moveRecord(counts, (value) => applyCountReplacements(value, COLLECTIBLE_KIND, replacements, Math.max));
       moveRecord(missions.record, (ids) => applyMarkReplacements(ids, MISSION_KIND, replacements));
+      moveRecord(facts.record, (ids) => applyMarkReplacements(ids, FACT_KIND, replacements));
       moveRecord(locations.record, (ids) => applyMarkReplacements(ids, LOCATION_KIND, replacements));
-      moveRecord(steps, (value) => applyCountReplacements(value, GUIDE_KIND, replacements));
+      moveRecord(steps, (value) => applyCountReplacements(value, GUIDE_KIND, replacements, joinSteps));
     },
-    [counts, missions, locations, steps],
+    [counts, missions, facts, locations, steps],
   );
 
   const saveFailed = records.some((record) => record.saveFailed);
-  const changedElsewhere = records.some((record) => record.changedElsewhere);
   const value = useMemo(
     () => ({
       statuses,
@@ -139,9 +155,8 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       doneLocations: locations.ids,
       stepMasks: steps.value,
       saveFailed,
-      changedElsewhere,
-      dismissChangedElsewhere,
       saveCount,
+      undoCount,
       markMission: missions.mark,
       markFact: facts.mark,
       markLocation: locations.mark,
@@ -160,9 +175,8 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
       locations,
       steps.value,
       saveFailed,
-      changedElsewhere,
-      dismissChangedElsewhere,
       saveCount,
+      undoCount,
       saveSteps,
       retrySave,
       retry,
@@ -172,13 +186,6 @@ export function ProgressProvider({ storage, children }: ProgressProviderProps) {
     ],
   );
   return <ProgressContext value={value}>{children}</ProgressContext>;
-}
-
-// A record that was not read may hold marks this value lacks, so nothing is written over it.
-async function storeRead<T>(record: StoredRecord<T>, value: T): Promise<void> {
-  if (record.status === 'ready') {
-    await record.store(value);
-  }
 }
 
 // A record that was not read holds nothing to move, so nothing is written over the stored one.

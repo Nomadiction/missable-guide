@@ -16,6 +16,9 @@ describe('endings', () => {
     await user.click(await screen.findByRole('link', { name: 'Концовки' }));
     expect(await screen.findAllByRole('button', { name: /Открыть концовку/ })).toHaveLength(2);
     expect(screen.queryByText(/Хорошая концовка|Плохая концовка|Кирк погибает/)).not.toBeInTheDocument();
+    // Closed cards tell nothing but their number, which keeps them apart.
+    expect(screen.getByText('Концовка 1')).toBeInTheDocument();
+    expect(screen.getByText('Концовка 2')).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Открыть концовку 1' }));
     expect(screen.getByRole('heading', { name: 'Хорошая концовка' })).toBeInTheDocument();
     const needs = screen.getByRole('list', { name: 'Что нужно: Хорошая концовка' });

@@ -109,10 +109,28 @@ claims:
       - source: allthings-map-index
         note: "Подсказка игры"
 
+  - id: pause-menu-tabs
+    statement:
+      ru: "В меню паузы четыре вкладки: Jason & Lucia (состояние героев), Map, Brief (текущая задача и подсказки) и Progress (весь прогресс). Листаются на L1 и R1."
+      en: "The pause menu has four tabs: Jason & Lucia (how the two are doing), Map, Brief (the current objective and hints) and Progress (everything you've done). L1 and R1 switch between them."
+    status: verified
+    confidence: medium
+    spoiler: 0
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: beebom-pause
+        note: "Четыре вкладки и что в каждой"
+      - source: theclick-pause
+        note: "Четыре вкладки, L1 и R1"
+      - source: ofzen-pause
+        note: "Четыре вкладки"
+
   - id: map-screen-controls
     statement:
-      ru: "На карте L3 возвращает к герою, R3 переключает 3D и 2D. L1 и R1 листают вкладки MAP, BRIEF и PROGRESS, а после миссии Gone Fishing перед ними появляется вкладка JASON & LUCIA."
-      en: "On the map, L3 recenters and R3 toggles 3D and 2D. L1 and R1 switch the MAP, BRIEF and PROGRESS tabs, and after the Gone Fishing mission a JASON & LUCIA tab appears before them."
+      ru: "На карте L3 возвращает к герою, R3 переключает 3D и 2D. Вкладка JASON & LUCIA появляется в меню паузы после миссии Gone Fishing."
+      en: "On the map, L3 recenters and R3 toggles 3D and 2D. The JASON & LUCIA tab appears in the pause menu after the Gone Fishing mission."
     status: unverified
     confidence: low
     spoiler: 0
@@ -124,10 +142,6 @@ claims:
         note: "Три вкладки, L3 и R3"
       - source: allthings-progress-menu
         note: "Четвёртая вкладка после Gone Fishing"
-      - source: theclick-pause
-        note: "Четыре вкладки, L1 и R1"
-      - source: ofzen-pause
-        note: "Четыре вкладки"
 
   - id: map-faint-area-labels
     statement:

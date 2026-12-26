@@ -7,8 +7,8 @@
     ru: "Помогите Кайлу с фермой и клубникой"
     en: "Help Kyle with his farm and strawberries"
   reward:
-    ru: "Выносливость навсегда, Focus или $5 000"
-    en: "Permanent stamina, plus Focus or $5,000"
+    ru: "Выносливость навсегда и на выбор Focus или $5 000"
+    en: "Permanent stamina, plus your choice of Focus or $5,000"
     claims: [boost-strawberry, sf-kyle-choice, sf-kyle-hug-focus]
   steps:
     - n: 1
@@ -20,12 +20,12 @@
       en: "Take the crop duster and spray the three marked parts of the field."
       claims: [sf-kyle-farm-pay]
     - n: 3
-      ru: "Дождитесь сообщения Кайла и привезите ему фургон с химикатами. Выгоднее угнать: Кайл заплатит только $1 000."
-      en: "Wait for Kyle's text and bring him the van of chemicals. Stealing it is the better deal: Kyle pays only $1,000."
-      claims: [sf-kyle-order, sf-kyle-chemicals-choice]
+      ru: "Дождитесь сообщения Кайла и привезите ему фургон с химикатами. Он стоит на базе банды Final Chapter у Belville. Его можно купить или угнать, но угнать выгоднее: Кайл заплатит только $1 000."
+      en: "Wait for Kyle's text and bring him the van of chemicals. It's in the Final Chapter gang's compound by Belville. You can buy it or steal it, and stealing is the better deal: Kyle pays only $1,000."
+      claims: [sf-kyle-order, sf-kyle-chemicals-choice, sf-kyle-van-place]
     - n: 4
-      ru: "Если угоняете, сначала откройте ворота базы кнопкой у будки охранника: они закроются, как только вы тронетесь."
-      en: "If you steal it, open the compound's gate with the button at the guard booth first: it closes when you take the van."
+      ru: "Если угоняете, ворота базы закроются, как только вы возьмёте фургон. Откройте их кнопкой у будки охранника и только потом выезжайте."
+      en: "If you steal it, the compound's gate closes when you take the van. Open it with the button at the guard booth, then drive out."
       claims: [sf-kyle-gate]
     - n: 5
       ru: "После второго задания выберите Eat, чтобы съесть клубнику Кайла: выносливость вырастет навсегда."
@@ -145,8 +145,8 @@
     ru: "Начните охотиться для Брета"
     en: "Start hunting for Bret"
   reward:
-    ru: "Деньги за каждую тушу и трофей Fair Game"
-    en: "Cash for every carcass and the Fair Game trophy"
+    ru: "Деньги за каждую тушу и скрытый трофей"
+    en: "Cash for every carcass and a hidden trophy"
     claims: [hunting-deck-rewards, hunting-fair-game-trophy]
   steps:
     - n: 1
@@ -154,9 +154,9 @@
       en: "After Coffee Break, wait for Bret's text and play Veteran Hunted as Jason: it gets you the SM-69 rifle."
       claims: [hunting-veteran-hunted, hunting-weapons, sf-bret-unlock]
     - n: 2
-      ru: "Возьмите оружие под зверя: SM-69 на оленя, кабана и медведя, Hawk & Little Mediator на койота и лису, Wortham W-22 на птиц и мелких."
-      en: "Match the gun to the animal: the SM-69 for deer, boar and bear, the Hawk & Little Mediator for coyote and fox, the Wortham W-22 for birds and small game."
-      claims: [hunting-weapons]
+      ru: "Возьмите оружие под зверя: SM-69 на оленя, кабана и медведя, Hawk & Little Mediator на койота и лису, Wortham W-22 на птиц и мелкую дичь. Wortham W-22 дадут за первую колоду Брета, оленя и олениху."
+      en: "Match the gun to the animal: the SM-69 for deer, boar and bear, the Hawk & Little Mediator for coyote and fox, the Wortham W-22 for birds and small game. You get the Wortham W-22 for Bret's first deck, a buck and a doe."
+      claims: [hunting-weapons, hunting-deck1-reward]
     - n: 3
       ru: "Включите Focus (L3 и R3 вместе) и попадите одним выстрелом в красную точку, в голову или сердце: туша будет Pristine."
       en: "Turn on Focus (L3 and R3 together) and hit a red spot, the head or heart, with one shot: the carcass will be Pristine."
@@ -166,8 +166,8 @@
       en: "Bring small and medium kills to Bret in a pickup. Photograph big animals and send him the picture: he collects them himself."
       claims: [hunting-delivery]
     - n: 5
-      ru: "Дождитесь наводки Брета на уникального зверя и убейте его: дадут трофей Fair Game."
-      en: "Wait for Bret's tip about a unique animal and kill it: you get the Fair Game trophy."
+      ru: "Дождитесь наводки Брета на уникального зверя и убейте его: дадут скрытый трофей."
+      en: "Wait for Bret's tip about a unique animal and kill it: you get a hidden trophy."
       claims: [hunting-snapmatic-animals, hunting-fair-game-trophy]
   where:
     ru: "Магазин Брета Killtelligence Provisions в парке Mount Kalaga."
@@ -213,11 +213,11 @@
       en: "Wait for Billy's text and go to Port Gellhorn for Twist Wrist, Smash, Grab: chase the armored van, blow its rear doors and escape the police. You keep the Sanchez dirt bike."
       claims: [sf-billy-order, sf-billy-sanchez-kept, ch2-twist-wrist-van]
     - n: 3
-      ru: "В главе 3 по его сообщению ограбьте с ним ювелирный в торговом центре в Ocean Beach: дадут $12 000."
-      en: "In Chapter 3, when he texts, rob the mall jewelry store in Ocean Beach with him: it pays $12,000."
+      ru: "В главе 3 по его сообщению пройдите Mall Rats: ограбьте с ним ювелирный в торговом центре в Ocean Beach. Дадут $12 000."
+      en: "In Chapter 3, when he texts, play Mall Rats: rob the mall jewelry store in Ocean Beach with him. It pays $12,000."
       claims: [sf-billy-mall-rats]
     - n: 4
-      ru: "Для The Impaler заберитесь по клетке с газовыми баллонами на крышу участка в Ambrosia и спуститесь на штрафстоянку."
+      ru: "Для The Impaler заберитесь по клетке с газовыми баллонами на крышу полицейского участка в Ambrosia и спуститесь на штрафстоянку."
       en: "For The Impaler, climb the gas cylinder cage to the roof of the Ambrosia police station and drop into the impound lot."
       claims: [sf-billy-impaler]
     - n: 5
@@ -225,8 +225,8 @@
       en: "Steal the black-and-white sheriff's car in the far eastern part of the lot and lose the chase to the north."
       claims: [sf-billy-impaler-car]
     - n: 6
-      ru: "Когда Билли напишет, пройдите Hometown Heroes: протараньте гоночные машины, ограбьте сейф и отбейтесь."
-      en: "When Billy texts, play Hometown Heroes: ram the race cars, rob the safe and fight your way out."
+      ru: "Когда Билли напишет, пройдите Hometown Heroes: протараньте гоночные машины, ограбьте сейф и отбейтесь. За неё дают $10 000."
+      en: "When Billy texts, play Hometown Heroes: ram the race cars, rob the safe and fight your way out. It pays $10,000."
       claims: [sf-billy-hometown-heroes]
   where:
     ru: "Thrillbilly Mud Club в округе Kelly."
@@ -323,8 +323,8 @@
     claims: [sf-dacitycoin, sf-papa-sandking]
   steps:
     - n: 1
-      ru: "Прочитайте плакат на доске у выхода из вестибюля дома в Bayside и приезжайте в парк на юге Ocean Beach."
-      en: "Read the poster on the board by the lobby exit of the Bayside building and go to the park in south Ocean Beach."
+      ru: "Прочитайте плакат на доске у выхода из вестибюля дома в Bayside, где ваша квартира главы 3, и приезжайте в парк на юге Ocean Beach."
+      en: "Read the poster on the board by the lobby exit of the Bayside building where your Chapter 3 apartment is, then go to the park in south Ocean Beach."
       claims: [sf-papa-audacity]
     - n: 2
       ru: "Решите, кем начать The Unknown Stuntman: второе задание сможет пройти только тот же герой."
@@ -351,9 +351,9 @@
       en: "Go to Sundown Private Airfield and play Catching a Whale."
       claims: [sf-papa-whale-start]
     - n: 7
-      ru: "На вечеринке в Neo Paloma Apartments поднимитесь к трамплину и продайте 5 000 DacityCoin до прыжка: выйдет около $25 250."
-      en: "At the party in the Neo Paloma Apartments, go up to the ramp and sell your 5,000 DacityCoin before the jump: you get about $25,250."
-      claims: [sf-papa-only-cash, sf-dacitycoin]
+      ru: "Дождитесь приглашения сообщением и приезжайте на вечеринку в Neo Paloma Apartments в Tequesta. В лифте на телефоне откроется приложение, но не продавайте сразу: там дадут около $22 350. Поднимитесь к трамплину и продайте 5 000 DacityCoin до прыжка, выйдет около $25 250."
+      en: "Wait for the invitation by text and go to the party at the Neo Paloma Apartments in Tequesta. An app opens on your phone in the elevator, but don't sell yet: you'd get about $22,350. Go up to the ramp and sell your 5,000 DacityCoin before the jump for about $25,250."
+      claims: [sf-papa-only-cash, sf-dacitycoin, sf-dacitycoin-app]
     - n: 8
       ru: "После прыжка уйдите от полиции и позвоните Papa Audacity: звонок закроет цепочку."
       en: "After the jump, lose the police and call Papa Audacity: the call closes the chain."
@@ -403,17 +403,17 @@
       en: "After Dealer's Choice, go to Yago's first street race in Salton as Jason."
       claims: [sf-yago, sf-yago-order]
     - n: 2
-      ru: "Через несколько дней зайдите к Яго в ресторан в Little Cuba. Метка закрыта: приезжайте в другое время суток."
-      en: "A few days later, meet Yago at the restaurant in Little Cuba. If the marker is locked, come at another time of day."
+      ru: "Через несколько дней зайдите к Яго в ресторан в Little Cuba: там начинается Bumper to Bumper. Если метка закрыта, приезжайте в другое время суток."
+      en: "A few days later, meet Yago at the restaurant in Little Cuba: Bumper to Bumper starts there. If the marker is locked, come at another time of day."
       claims: [sf-yago-order, sf-yago-bumper]
     - n: 3
       ru: "Поставьте на машину Яго Custom Street Racing Build и Nitrous Boost, детали для вас бесплатны. Потом приезжайте на гонку, уйдите от полиции и встретьтесь с Яго."
       en: "Fit Yago's car with the Custom Street Racing Build and the Nitrous Boost: the parts cost you nothing. Then go to the race, lose the police and meet Yago."
       claims: [sf-yago-build, sf-yago-bumper]
     - n: 4
-      ru: "Когда откроется Race Against Yago, сразу поезжайте на гонку и придите первым: победа открывает Brother to Brother, а время гонки ограничено."
-      en: "When Race Against Yago opens, go right away and finish first: winning unlocks Brother to Brother, and the race is time-limited."
-      claims: [sf-yago-order, sf-yago-race-timed, ch3-race-against-yago]
+      ru: "Когда Яго напишет и на карте появится метка с песочными часами, сразу поезжайте на сбор гонщиков в Salton: время ограничено. Поговорите с Сантьяго, выберите вторую гонку, Freeway Run, и придите первым: победа открывает Brother to Brother."
+      en: "When Yago texts and a marker with an hourglass appears on the map, go to the race meet in Salton right away: the race is time-limited. Talk to Santiago, choose the second race, Freeway Run, and finish first: winning unlocks Brother to Brother."
+      claims: [sf-yago-order, sf-yago-race-timed, ch3-race-against-yago, ch3-yago-race-start]
     - n: 5
       ru: "Приезжайте к задней двери ресторана на Brother to Brother. Сделка кончится стрельбой: пробейтесь к машине и езжайте за Яго."
       en: "Go to the restaurant's back door for Brother to Brother. The deal ends in a shootout: fight your way to the car and follow Yago."
@@ -432,8 +432,8 @@
     en: "From Chapter 3, after Dealer's Choice, as Jason only."
     claims: [sf-yago]
   if_missed:
-    ru: "Гонка пропадёт навсегда. Откроется ли потом Brother to Brother, источники спорят."
-    en: "The race is gone for good. Sources disagree on whether Brother to Brother still opens after that."
+    ru: "Race Against Yago пропадёт навсегда. Откроется ли потом Brother to Brother, источники спорят."
+    en: "Race Against Yago is gone for good. Sources disagree on whether Brother to Brother still opens after that."
     claims: [sf-yago-race-timed, ch3-yago-finale-after-miss]
   tip:
     ru: "От ваших решений в финале судьба Яго не зависит, так что перезагружаться незачем."
@@ -553,12 +553,12 @@
       en: "Destroy 15 of the 20 labs and wait for Tyrone's call."
       claims: [kitty-labs-count, kitty-labs-finale-15]
     - n: 5
-      ru: "Приезжайте в закусочную у Grayson в округе Lummox на Spin On This."
-      en: "Go to the diner near Grayson in Lummox County for Spin On This."
-      claims: [sf-tyrone-spin-start]
+      ru: "Приезжайте в закусочную у Grayson в округе Lummox на Spin On This. После разговора поезжайте с Тайроном к мотелю: маршрут появится на карте."
+      en: "Go to the diner near Grayson in Lummox County for Spin On This. After the talk, drive to the motel with Tyrone: the route appears on the map."
+      claims: [sf-tyrone-spin-start, sf-tyrone-motel-ride]
     - n: 6
-      ru: "Обыщите портье мотеля, откройте его ключом люк на нижнем этаже и уничтожьте лабораторию."
-      en: "Search the motel clerk, open the trapdoor on the lower level with his key and destroy the lab."
+      ru: "Обыщите портье мотеля: у него ключ от люка в комнате на нижнем этаже. Спуститесь и уничтожьте лабораторию."
+      en: "Search the motel clerk: he has the key to the trapdoor in a room on the lower level. Go down and destroy the lab."
       claims: [sf-tyrone-motel, trophy-spin-on-this]
     - n: 7
       ru: "Дождитесь сообщения Тайрона и заберите золотой W-10 в его квартире в La Perle."
@@ -593,8 +593,12 @@
     ru: "Развезите грузы Пита к сроку"
     en: "Deliver Pete's packages on time"
   reward:
-    ru: "$12 000 за первое задание и $20 000 за рейс, если доставить все семь грузов, а после цепочки самолёт Dodo и ангар на Sundown"
-    en: "$12,000 for the first job and $20,000 for a run with all seven packages, plus the Dodo plane and the Sundown hangar after the chain"
+    ru: "$20 000 за рейс"
+    en: "$20,000 a run"
+    claims: [sf-pete-passing-torch, sf-pete-deadlines, vehicles-aircraft-not-owned]
+  why:
+    ru: "Первое задание принесёт $12 000, рейс $20 000, если доставить все семь грузов. После цепочки ваши самолёт Dodo и ангар на Sundown."
+    en: "The first job pays $12,000, and a run pays $20,000 if you deliver all seven packages. After the chain the Dodo plane and the Sundown hangar are yours."
     claims: [sf-pete-passing-torch, sf-pete-deadlines, vehicles-aircraft-not-owned]
   steps:
     - n: 1
@@ -606,8 +610,8 @@
       en: "In Passing the Torch, take the KZ-59 rifle from the table behind the hangar's red door before you board: you can't get it later. Then drop three packages and land at the strip south of Port Gellhorn."
       claims: [sf-pete-passing-torch, ch4-kz59, ch4-kz59-deadline]
     - n: 3
-      ru: "На Backseat Pilot приезжайте на Wild Hog Airfield в округе Kelly, сбросьте семь грузов и верните самолёт в ангар. Срок источники называют разный: два игровых часа или до полуночи."
-      en: "For Backseat Pilot, go to Wild Hog Airfield in Kelly County, make seven drops and return the plane to the hangar. Sources disagree on the deadline: two in-game hours or midnight."
+      ru: "На Backseat Pilot приезжайте на Wild Hog Airfield в округе Kelly, сбросьте семь грузов и верните самолёт в ангар. Успейте до полуночи, это около двух игровых часов."
+      en: "For Backseat Pilot, go to Wild Hog Airfield in Kelly County, make seven drops and return the plane to the hangar. Finish before midnight, which is about two in-game hours."
       claims: [sf-pete-backseat-pilot]
     - n: 4
       ru: "Дождитесь звонка и выберите рейс: Southpoint Airfield или Avery Allen & Co. Порядок любой."
@@ -661,6 +665,10 @@
   title:
     ru: "Спасите Чейза в костюме лиса"
     en: "Rescue Chase in the fox costume"
+  reward:
+    ru: "Furry DW-9 или деньги"
+    en: "The Furry DW-9 or cash"
+    claims: [sf-no-paws-reward]
   steps:
     - n: 1
       ru: "Приезжайте ночью, с 21:00 до 04:00, на Miramar Drive в Crosstown. Чейз появляется не каждый раз, метки на карте нет."
@@ -720,9 +728,9 @@
       en: "After Boobie Time, go to Yasmani in Little Cuba and take the jewelry job."
       claims: [ch3-jewelry-jobs]
     - n: 2
-      ru: "Приезжайте в магазин, который назвал Ясмани. Коды сейфов постоянные: Casa de Empeño 1680, Richardson Jewelry 6815, Donovan Banks & Co. 0104."
-      en: "Go to the store Yasmani names. The safe codes are fixed: Casa de Empeño 1680, Richardson Jewelry 6815, Donovan Banks & Co. 0104."
-      claims: [jewelry-job-codes, safe-codes-random]
+      ru: "Начните с Casa de Empeño в Ocean Beach: Snap Gun там не нужен. Коды сейфов в этих заданиях постоянные: Casa de Empeño 1680, Richardson Jewelry 6815, Donovan Banks & Co. 0104."
+      en: "Start with Casa de Empeño in Ocean Beach: you don't need the Snap Gun there. The safe codes in these jobs are fixed: Casa de Empeño 1680, Richardson Jewelry 6815, Donovan Banks & Co. 0104."
+      claims: [jewelry-job-codes, safe-codes-random, jewelry-job-first-store]
     - n: 3
       ru: "Отвезите первую вещь Ясмани и получите Snap Gun."
       en: "Take the first piece to Yasmani and get the Snap Gun."
@@ -786,7 +794,7 @@
       en: "Take the money at the counter and from the safe in the back room. The tip's extra cash is in a small safe on a tall shelf."
       claims: [payday-loans-seven, yasmani-payday-tip]
     - n: 5
-      ru: "Уйдите от полиции и сдайте помеченные купюры Ясмани."
+      ru: "Уйдите от полиции и сдайте меченые купюры Ясмани."
       en: "Lose the police and sell the marked bills to Yasmani."
       claims: [payday-marked-bills, trophy-dime-on-the-dollar]
     - n: 6
@@ -823,9 +831,9 @@
     claims: [yasmani-atm-payout]
   steps:
     - n: 1
-      ru: "Поставьте лебёдку на пикап или внедорожник: в автомастерской откройте Bodywork, затем Towing."
-      en: "Fit a winch to a pickup or off-roader: at a mod shop, open Bodywork, then Towing."
-      claims: [winch-offroad, atm-winch]
+      ru: "Поставьте лебёдку в автомастерской: Bodywork, затем Towing. Она подходит не ко всем пикапам и внедорожникам. Готовая машина с лебёдкой, Canis Kamacho Gunrunner, стоит на складе Leonida Carrier Warehouse в Balsero."
+      en: "Fit a winch at a mod shop: open Bodywork, then Towing. It fits only some pickups and off-roaders. A Canis Kamacho Gunrunner that already has one is at the Leonida Carrier Warehouse in Balsero."
+      claims: [winch-offroad, atm-winch, vehicles-kamacho-gunrunner]
     - n: 2
       ru: "Возьмите у Ясмани ATM Jobs после ювелирных заданий и Credit Check: он отметит три банкомата."
       en: "Take ATM Jobs from Yasmani after the jewelry jobs and Credit Check: he marks three ATMs."
@@ -872,8 +880,12 @@
     ru: "Соберите машины для Рэнди и получите Tempesta"
     en: "Steal Randy's cars and get the Tempesta"
   reward:
-    ru: "Деньги за каждую машину, Pegassi Tempesta, гараж Domestic Timbers и трофей Supply & Demand"
-    en: "Cash for every car, the Pegassi Tempesta, the Domestic Timbers garage and the Supply & Demand trophy"
+    ru: "Tempesta, гараж и трофей"
+    en: "Tempesta, a garage and a trophy"
+    claims: [postgame-randy-rewards, postgame-randy-prices]
+  why:
+    ru: "За каждую машину платят, а в конце дают Pegassi Tempesta, гараж Domestic Timbers и скрытый трофей."
+    en: "Every car pays, and at the end you get the Pegassi Tempesta, the Domestic Timbers garage and a hidden trophy."
     claims: [postgame-randy-rewards, postgame-randy-prices]
   steps:
     - n: 1
@@ -897,9 +909,9 @@
       en: "Go to the Dalton Island Club by boat and steal the Truffade Thrax: you can only reach the island by water."
       claims: [sf-randy-thrax-place]
     - n: 6
-      ru: "Пройдите Delivery Day."
-      en: "Play Delivery Day."
-      claims: [postgame-randy-rewards, sf-randy-order]
+      ru: "Сдайте все машины из списка: их 20, а с Mamba GT и Truffade Thrax 22. После этого откроется Delivery Day, пройдите её."
+      en: "Deliver every car on the list: there are 20, or 22 with the Mamba GT and the Truffade Thrax. Then play Delivery Day."
+      claims: [postgame-randy-rewards, sf-randy-order, ch3-randy-car-count]
     - n: 7
       ru: "Заберите Pegassi Tempesta в гараже Domestic Timbers в Balsero."
       en: "Pick up the Pegassi Tempesta in the Domestic Timbers garage in Balsero."

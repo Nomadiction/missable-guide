@@ -3,7 +3,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { BOOKMARKS_KEY } from '../libs/bookmarks/constants/bookmarksKey';
 import { SETTINGS_KEY } from '../libs/settings/constants/settingsKey';
-import { StaleCopyError } from '../libs/storage/StaleCopyError';
+import { makeOtherDeviceWriteFirst } from '../test/makeOtherDeviceWriteFirst';
 import { installFakeBundleServer, type FakeBundleServer } from '../test/fakeBundleServer';
 import { CHAPTER_TWO } from '../test/fixtures/settingsFixture';
 import { createMemoryStorage } from '../test/memoryStorage';
@@ -99,6 +99,31 @@ describe('bookmarks', () => {
     expect(storage.values.get(BOOKMARKS_KEY)).toBe(stored);
   });
 
+  it('takes a bookmark off while the rest of them are still over the limit, as two joined lists may be', async () => {
+    const filler: string[] = ['safe-buy'];
+    while (JSON.stringify({ facts: filler, missions: [] }).length < 4200) {
+      filler.push(`f${filler.length}`);
+    }
+    const storage = buildStorage(JSON.stringify({ facts: filler, missions: [] }));
+    const { user } = renderAppAt('/topic/money-ch2', CHAPTER_TWO, storage);
+    await screen.findByText('Квартиру лучше купить до третьей главы.');
+    await user.click(
+      within(findFactCard('Квартиру лучше купить до третьей главы.')).getByRole('button', { name: 'В закладки' }),
+    );
+    const stored = JSON.parse(storage.values.get(BOOKMARKS_KEY) ?? '{}') as { facts: string[] };
+    expect(stored.facts).toEqual(filler.slice(1));
+  });
+
+  it('shows a bookmark of a renamed fact as pressed on the screen of its topic', async () => {
+    server.manifest = { ...server.manifest, replacements: [{ kind: 'facts', old: 'flat-buy', new: 'safe-buy' }] };
+    renderAppAt('/topic/money-ch2', CHAPTER_TWO, buildStorage('{"facts":["flat-buy"],"missions":[]}'));
+    await screen.findByText('Квартиру лучше купить до третьей главы.');
+    const card = findFactCard('Квартиру лучше купить до третьей главы.');
+    await waitFor(() =>
+      expect(within(card).getByRole('button', { name: 'В закладки' })).toHaveAttribute('aria-pressed', 'true'),
+    );
+  });
+
   it('offers no bookmark button while the bookmarks could not be read, and a retry on their screen', async () => {
     const stored = buildStorage();
     const storage = {
@@ -169,55 +194,21 @@ describe('bookmarks', () => {
     expect(JSON.parse(stored.values.get(BOOKMARKS_KEY) ?? '{}')).toEqual({ facts: ['safe-buy'], missions: [] });
   });
 
-  it('says a bookmark was dropped for the bookmarks of another device until the next one is saved', async () => {
+  it('adds a bookmark to those another device made meanwhile', async () => {
     const stored = buildStorage();
-    let otherDeviceWrote = false;
-    const storage = {
-      ...stored,
-      // As the device copy does: the other device bookmarked a mission first, so the first save here is refused.
-      setItem: async (key: string, value: string) => {
-        if (key === BOOKMARKS_KEY && !otherDeviceWrote) {
-          otherDeviceWrote = true;
-          stored.values.set(key, '{"facts":[],"missions":["kirk-job"]}');
-          throw new StaleCopyError(key);
-        }
-        return stored.setItem(key, value);
-      },
-    };
+    const theirs = '{"facts":[],"missions":["kirk-job"]}';
+    const storage = makeOtherDeviceWriteFirst(stored, theirs, BOOKMARKS_KEY);
     const { user } = renderAppAt('/topic/money-ch2', CHAPTER_TWO, storage);
-    const notice = 'Закладки изменились на другом устройстве, последнее действие не сохранено.';
     const fact = 'Квартиру лучше купить до третьей главы.';
     await screen.findByText(fact);
     await user.click(within(findFactCard(fact)).getByRole('button', { name: 'В закладки' }));
-    expect(await screen.findByText(notice)).toBeInTheDocument();
-    const toggle = await waitFor(() => within(findFactCard(fact)).getByRole('button', { name: 'В закладки' }));
-    expect(toggle).toHaveAttribute('aria-pressed', 'false');
-    await user.click(toggle);
     await waitFor(() =>
       expect(JSON.parse(stored.values.get(BOOKMARKS_KEY) ?? '{}')).toEqual({
         facts: ['safe-buy'],
         missions: ['kirk-job'],
       }),
     );
-    expect(screen.queryByText(notice)).not.toBeInTheDocument();
-  });
-
-  it('hides the note about bookmarks of another device once the player dismisses it', async () => {
-    const stored = buildStorage();
-    const storage = {
-      ...stored,
-      setItem: async (key: string) => {
-        throw new StaleCopyError(key);
-      },
-    };
-    const { user } = renderAppAt('/topic/money-ch2', CHAPTER_TWO, storage);
-    const fact = 'Квартиру лучше купить до третьей главы.';
-    await screen.findByText(fact);
-    await user.click(within(findFactCard(fact)).getByRole('button', { name: 'В закладки' }));
-    const notice = 'Закладки изменились на другом устройстве, последнее действие не сохранено.';
-    expect(await screen.findByText(notice)).toBeInTheDocument();
-    await user.click(screen.getByRole('button', { name: 'Понятно' }));
-    expect(screen.queryByText(notice)).not.toBeInTheDocument();
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument();
   });
 
   it('tells each bookmark button apart by the fact it marks', async () => {

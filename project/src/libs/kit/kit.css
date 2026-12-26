@@ -62,7 +62,8 @@ p {
 
 .kit-screen-title {
   margin: 0 0 var(--space-screen);
-  font-size: var(--font-size-hero);
+  /* On the narrowest phones a long word such as "Обновления" would break beside the round buttons of the screen. */
+  font-size: min(var(--font-size-hero), var(--screen-title-limit, 8.2vw));
   font-weight: 800;
   line-height: 1.13;
   letter-spacing: -0.02em;
@@ -136,7 +137,8 @@ p {
   content: '\2713\00a0' / '';
 }
 
-.kit-button:disabled {
+.kit-button:disabled,
+.kit-button[aria-disabled='true'] {
   opacity: 0.6;
   cursor: default;
 }
@@ -153,6 +155,13 @@ p {
 .kit-row-list + .kit-text-hint {
   margin-top: var(--space-item);
   padding-inline: var(--space-screen);
+}
+
+/* Blocks that carry no gap of their own. A stack spaces its children itself. */
+:not(.kit-stack, .kit-record-actions)
+  > :is(.kit-row-list, .kit-card-list)
+  + :is(.kit-row-list, .kit-card-list, .kit-card, .kit-field-list) {
+  margin-top: var(--space-item);
 }
 
 .kit-row-list > li {
@@ -220,9 +229,11 @@ p {
 .kit-link-row-title {
   flex: 1;
   min-width: 0;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
-.kit-link-row-subtitle {
+:is(.kit-link-row-subtitle, .kit-row-note) {
   display: block;
   color: var(--color-hint);
   font-size: var(--font-size-small);
@@ -530,6 +541,9 @@ p {
 
 .kit-link-row-meta {
   flex-shrink: 0;
+  /* Leaves the title room for a long word, and a longer count takes a second line. */
+  max-width: 36%;
+  text-align: end;
   color: var(--color-hint);
   font-size: var(--font-size-small);
 }
@@ -554,7 +568,14 @@ p {
   margin-bottom: 0;
 }
 
-/* A row has the card's inset of its own, so a list in a card takes the card's back and its words line up with the rest. */
+/* The words end where the card's own inset starts, so the tall target adds no empty line under them. */
+.kit-card > :is(.kit-more-link, .kit-text-button, .kit-disclosure-button):last-child,
+.kit-card-body > :is(.kit-more-link, .kit-text-button, .kit-disclosure-button):last-child {
+  margin-bottom: calc(-1 * var(--space-snug));
+}
+
+/* A row has the card's inset of its own, so a list in a card takes the card's back and its words line up with the
+   rest. */
 .kit-card .kit-row-list {
   margin-inline: calc(-1 * var(--space-screen));
 }
@@ -863,6 +884,11 @@ button.kit-tick-row {
   margin-bottom: 0;
 }
 
+/* A link is taller than its words for the finger, so under the last one the plate gives that room back. */
+.kit-notice > .kit-more-link:last-child {
+  margin-bottom: calc(-1 * var(--space-snug));
+}
+
 /* On a tinted plate the button takes the plain surface, or its own tint would melt into the plate. */
 .kit-notice .kit-button[data-variant='secondary'] {
   background: var(--color-surface);
@@ -991,6 +1017,7 @@ button.kit-tick-row {
   font: inherit;
   font-size: var(--font-size-small);
   font-weight: 600;
+  text-align: start;
   cursor: pointer;
 }
 
@@ -1198,7 +1225,8 @@ input:checked + label > .kit-choice-count {
   min-height: var(--target-chip);
 }
 
-/* The radio or checkbox lies unseen over its plate, so a tap lands on it and the keyboard and screen readers keep it. */
+/* The radio or checkbox lies unseen over its plate, so a tap lands on it and the keyboard and screen readers keep
+   it. */
 :is(
     .kit-fieldset:is([data-look='chips'], [data-look='segments'], [data-look='grid']) .kit-choice,
     .kit-toggle-row .kit-checkbox-field
@@ -1430,6 +1458,24 @@ input:checked + label > .kit-choice-count {
   background: var(--color-surface);
 }
 
+/* The same ring as every other done mark (.kit-tick), though this one is a checkbox. */
+.kit-record-actions > .kit-checkbox-field input {
+  appearance: none;
+  flex-shrink: 0;
+  width: var(--tick-size);
+  height: var(--tick-size);
+  border: 2px solid var(--color-hint);
+  border-radius: 50%;
+}
+
+.kit-record-actions > .kit-checkbox-field input:checked {
+  border-color: var(--color-accent);
+  /* The path of Tick.tsx, in white since a data address reads no tokens. */
+  background: var(--color-accent)
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 12.4l3.4 3.4L17 9'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
 /* Nothing to act on yet (marks still loading, no bookmark): no box, so no gap above the content. */
 .kit-record-actions:empty {
   display: none;
@@ -1522,6 +1568,12 @@ input:checked + label > .kit-choice-count {
 .kit-record-actions > .kit-action-row,
 .kit-action-row > * {
   margin: 0;
+}
+
+/* As small as the link beside it, so both fit one line of the narrowest phone. */
+.kit-action-row > .kit-button {
+  padding-inline: var(--space-screen);
+  font-size: var(--font-size-small);
 }
 
 .kit-share-link a {
@@ -1642,6 +1694,7 @@ input:checked + label > .kit-choice-count {
   font-weight: 600;
   line-height: var(--line-height-tight);
   overflow-wrap: anywhere;
+  hyphens: auto;
 }
 
 .kit-expandable-value {
@@ -1953,6 +2006,17 @@ input:checked + label > .kit-choice-count {
   gap: var(--space-item);
 }
 
+.kit-pair-row-start {
+  flex: 1;
+  min-width: 0;
+}
+
+.kit-pair-row-end {
+  flex-shrink: 0;
+  max-width: 60%;
+  text-align: end;
+}
+
 .kit-progress-line {
   display: grid;
   flex-grow: 1;
@@ -2002,6 +2066,7 @@ input:checked + label > .kit-choice-count {
   display: inline-flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: end;
   gap: var(--space-tight);
 }
 
@@ -2043,10 +2108,6 @@ input:checked + label > .kit-choice-count {
   margin: 0;
 }
 
-.kit-card-list + .kit-card {
-  margin-top: var(--space-item);
-}
-
 .kit-card-list {
   display: grid;
   gap: var(--space-item);
@@ -2061,6 +2122,11 @@ input:checked + label > .kit-choice-count {
   align-items: center;
   gap: var(--space-item);
   min-height: var(--target-row);
+}
+
+/* Apart by more than the lines of one name, so the names of two sets do not read as one. */
+.kit-count-field + .kit-count-field {
+  margin-top: var(--space-item);
 }
 
 /* A long one-word label such as "Достопримечательности" breaks inside the word, so the column can shrink and "+1"

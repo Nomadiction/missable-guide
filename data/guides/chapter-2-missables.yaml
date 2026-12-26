@@ -12,9 +12,9 @@
       en: "After What's in the Bag?, Ambulance Chaser opens. Go to the barn just east of the motel and take the stairs at the back."
       claims: [ch2-ambulance-barn]
     - n: 2
-      ru: "Когда скорую угонят, садитесь на квадроцикл в сарае и не отставайте: она сама врежется в дерево. Если отстаёте, стреляйте по колёсам."
-      en: "When they drive off in the ambulance, take the quad bike in the barn and keep up: it crashes into a tree by itself. If you fall behind, shoot the tires."
-      claims: [ch2-ambulance-chase-tree]
+      ru: "За Люсию: когда наркоманы угонят скорую, садитесь на квадроцикл в сарае и не отставайте, она сама врежется в дерево. Если отстаёте, стреляйте по колёсам."
+      en: "As Lucia: when the addicts drive off in the ambulance, take the quad bike in the barn and keep up, since it crashes into a tree by itself. If you fall behind, shoot the tires."
+      claims: [ch2-ambulance-chase-tree, ch2-ambulance-chaser]
     - n: 3
       ru: "Поднимите красную канистру позади скорой, облейте машину (удерживайте R1) и подожгите треугольником."
       en: "Pick up the red gas can behind the ambulance, pour gas on the vehicle (hold R1) and light it with Triangle."
@@ -32,6 +32,7 @@
     ru: "После What's in the Bag? и до Slam Dunk."
     en: "After What's in the Bag? and before Slam Dunk."
     claims: [ch2-ambulance-barn, ambulance-chaser-deadline]
+    after: whats-in-the-bag
     before: slam-dunk
   if_missed:
     ru: "Скорую найдёт полиция, и задача пропадёт."
@@ -88,6 +89,7 @@
     ru: "Лучше до Slam Dunk: потом счёт станет ещё больше. Крайний срок: до Checking Out."
     en: "Before Slam Dunk if you can: the bill goes up again after that. The final deadline is Checking Out."
     claims: [ch2-rent-before-slam-dunk, ch2-behind-on-payments-deadline]
+    after: whats-in-the-bag
     before: checking-out
   if_missed:
     ru: "Поручение пропадёт, ожерелье останется у Линды. Можно ли потом забрать его из закрытого мотеля, источники спорят."
@@ -145,9 +147,10 @@
     claims: [ch2-starlet-place]
     location: safehouse-starlet-motel
   when:
-    ru: "В любой момент главы 2, до Checking Out."
-    en: "Any time in Chapter 2, before Checking Out."
-    claims: [starlet-collectibles]
+    ru: "После What's in the Bag? и до Checking Out."
+    en: "After What's in the Bag? and before Checking Out."
+    claims: [lucia-playable-ch2, starlet-collectibles]
+    after: whats-in-the-bag
     before: checking-out
   if_missed:
     ru: "В мотеле их уже не взять. Трофеям и 100% это не мешает: многие карточки и книги есть в других местах."
@@ -168,6 +171,10 @@
   title:
     ru: "Помогите Уайману настроить машину"
     en: "Help Wyman tune his car"
+  reward:
+    ru: "Прибавка Focus для Люсии"
+    en: "A Focus boost for Lucia"
+    claims: [ch2-wyman-focus]
   steps:
     - n: 1
       ru: "За Люсию подойдите к Уайману на парковке мотеля: он возится с двигателем своего Dominator."
@@ -190,6 +197,7 @@
     ru: "Только в главе 2, до Checking Out."
     en: "Only in Chapter 2, before Checking Out."
     claims: [wyman-encounter-ch2-only]
+    after: whats-in-the-bag
     before: checking-out
   if_missed:
     ru: "Этой встречи больше не будет. Но в Mud Club Уайман всё равно позовёт вас в Coffee Break."
@@ -240,6 +248,7 @@
     ru: "Лучше в тот же игровой день, что и Girls' Trip. Крайний срок: до Afternoon Delight."
     en: "Best on the same in-game day as Girls' Trip. The final deadline is Afternoon Delight."
     claims: [ch2-vicki-same-day, vicki-performance]
+    after: girls-trip
     before: afternoon-delight
   if_missed:
     ru: "После Afternoon Delight выступления уже не будет."
@@ -281,6 +290,7 @@
     ru: "После Girls' Trip и до Checking Out. Порядок любой."
     en: "After Girls' Trip and before Checking Out. Any order works."
     claims: [ch2-errands-open, lucia-errands-before-checking-out]
+    after: girls-trip
     before: checking-out
   if_missed:
     ru: "Все невыполненные поручения пропадут."
@@ -328,6 +338,7 @@
     ru: "Только во время Slam Dunk, до отъезда с аэродрома."
     en: "Only during Slam Dunk, before you leave the airstrip."
     claims: [ch2-dr-bill-loot]
+    during: slam-dunk
   if_missed:
     ru: "Этих денег уже не взять: миссию не переиграть."
     en: "You can't get this money anymore: there's no mission replay."
@@ -379,6 +390,7 @@
     ru: "После Coffee Break и до Checking Out."
     en: "After Coffee Break and before Checking Out."
     claims: [ch2-avery-open, bowling-pawn-robberies]
+    after: coffee-break
     before: checking-out
   if_missed:
     ru: "Задание Hit Avery Pawn пропадёт."
@@ -428,6 +440,7 @@
     ru: "После Coffee Break и до Checking Out."
     en: "After Coffee Break and before Checking Out."
     claims: [ch2-impounded-vehicle-car, ch2-impounded-vehicle-deadline]
+    after: coffee-break
     before: checking-out
   if_missed:
     ru: "Задание пропадёт. Забрать машину со стоянки можно и за плату, через приложение Scooter Bros."
@@ -448,8 +461,8 @@
     ru: "Помогите танцорам в Afternoon Delight ради карточки"
     en: "Help the dancers in Afternoon Delight to get a card"
   reward:
-    ru: "Карточка Officer XXX, $350"
-    en: "Officer XXX card, $350"
+    ru: "Карточка Officer XXX, стоит $350"
+    en: "Officer XXX card, worth $350"
     claims: [ch2-officer-card-value, ch2-officer-card-place]
   why:
     ru: "Карточка из набора Delights Dancers появится, только если помочь. Плата за миссию при любом выборе одна."
@@ -457,8 +470,8 @@
     claims: [cards-delights-choice, ch2-afternoon-delight-dance]
   steps:
     - n: 1
-      ru: "В Afternoon Delight проведите Джейсона через забор за клубом в гримёрную танцоров."
-      en: "In Afternoon Delight, take Jason over the fence behind the club and into the dancers' dressing room."
+      ru: "В Afternoon Delight проведите Джейсона через забор за клубом в гримёрную танцоров. Люсия входит через главный вход, сейф открывает код 2008."
+      en: "In Afternoon Delight, take Jason over the fence behind the club and into the dancers' dressing room. Lucia goes in through the front door, and 2008 opens the safe."
       claims: [ch2-afternoon-delight-entry-safe, ch2-afternoon-delight-help]
     - n: 2
       ru: "Когда Марио позовёт на сцену, согласитесь помочь."
@@ -468,23 +481,24 @@
       ru: "Люсию поймают у сейфа: выручите её и уходите. Потом купите Джейсону одежду и отвезите деньги Вики."
       en: "Lucia gets caught at the safe: rescue her and get out. Then buy Jason clothes and take the money to Vicki."
       claims: [ch2-afternoon-delight-dance, ch2-afternoon-delight-clothes]
-    - n: 4
-      ru: "В главе 3, когда клуб снова откроется, возьмите карточку в туалете, у раковин."
-      en: "In Chapter 3, once the club reopens, pick up the card in the restroom, by the sinks."
-      claims: [ch2-officer-card-place]
   where:
     ru: "Клуб Delights Cabaret в Port Gellhorn."
     en: "The Delights Cabaret club in Port Gellhorn."
     claims: [ch2-delights-harley-card]
     location: landmark-delights
   when:
-    ru: "Выбор делают один раз, в Afternoon Delight. Карточку забирают в главе 3."
-    en: "You make the choice once, in Afternoon Delight. You pick up the card in Chapter 3."
-    claims: [ch2-afternoon-delight-help, no-mission-replay, ch2-officer-card-place]
+    ru: "Выбор делают один раз, в Afternoon Delight."
+    en: "You make the choice once, in Afternoon Delight."
+    claims: [ch2-afternoon-delight-help, no-mission-replay]
+    during: afternoon-delight
   if_missed:
     ru: "Карточка не появится. Трофеям и 100% это не мешает."
     en: "The card won't appear. It doesn't affect trophies or 100%."
     claims: [cards-delights-choice, collectibles-not-needed-for-100]
+  tip:
+    ru: "Саму карточку заберёте в главе 3, когда клуб снова откроется: она в туалете, у раковин."
+    en: "You pick up the card itself in Chapter 3, once the club reopens: it's in the restroom, by the sinks."
+    claims: [ch2-officer-card-place]
   mark:
     fact: cards-delights-choice
   covers:
@@ -531,6 +545,7 @@
     ru: "В начале Checking Out, пока вы не вышли из номера."
     en: "At the start of Checking Out, before you leave the room."
     claims: [motel-shotgun]
+    during: checking-out
   if_missed:
     ru: "В номер уже не вернуться."
     en: "You can't go back to the room."

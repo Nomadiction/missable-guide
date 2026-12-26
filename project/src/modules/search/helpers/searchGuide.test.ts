@@ -119,6 +119,18 @@ describe('searchGuide', () => {
     expect(findFactIds(data, 'вайс сити')).toEqual(['fact-2']);
   });
 
+  it('finds a name typed in Russian letters, and a mistyped one as a guess', () => {
+    const data = writeFacts('Sultan стоит у дока.', 'Зверь спит.');
+    expect(findFactIds(data, 'султан')).toEqual(['fact-1']);
+    expect(answerIn(data, 'султан').isExact).toBe(true);
+    expect(findFactIds(data, 'сулитан')).toEqual(['fact-1']);
+    expect(answerIn(data, 'сулитан').isExact).toBe(false);
+  });
+
+  it('finds a weapon by its English kind', () => {
+    expect(findFactIds(writeFacts('Дробовик лежит на кровати.'), 'shotgun')).toEqual(['fact-1']);
+  });
+
   it('looks for the words of a question in any order and leaves out the empty ones', () => {
     const data = writeFacts('Парашют можно купить у дока.', 'Где стоит лодка.', 'Купить гараж.');
     expect(findFactIds(data, 'где купить парашют')).toEqual(['fact-1']);

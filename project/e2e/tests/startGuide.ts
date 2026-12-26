@@ -11,8 +11,10 @@ export async function startGuide(page: Page, language: 'ru' | 'en' = 'ru', story
   await page.getByRole('button', { name: next }).click();
   if (storyAnswer) {
     const answer = page.getByLabel(storyAnswer, { exact: true });
-    // The row of questions is still sliding, and the driver would scroll it itself to reach an answer out of sight.
-    await expect(answer).toBeInViewport({ ratio: 1 });
+    // While the row of questions slides, the driver would scroll it itself to reach the answer and turn it back. An
+    // answer by the left edge is in sight before the row stops, so the whole question has to be in its place.
+    const question = page.locator('.kit-pager-step').filter({ has: answer });
+    await expect.poll(async () => Math.abs((await question.boundingBox())?.x ?? Infinity)).toBeLessThan(1);
     await answer.check();
   }
   await page.getByRole('button', { name: next }).click();

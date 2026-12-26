@@ -18,6 +18,6 @@
   topic: combat-health
   priority: 2
   advice:
-    ru: "Circles of Hell и спасение пришельца проходите за того героя, за которого чаще дерётесь: усиление достанется тому, кто закончит задание."
-    en: "Play Circles of Hell and the alien rescue as the character you fight with most: the boost goes to whoever finishes the task."
+    ru: "Circles of Hell и спасение пришельца проходите за того героя, за которого чаще дерётесь: по одним источникам усиление получает только тот, кто закончил задание, по другим оба."
+    en: "Play Circles of Hell and the alien rescue as the character you fight with most: some sources give the boost only to whoever finishes the task, others to both."
   based_on: [boost-goes-to-finisher, boost-circles-of-hell, boost-alien-rescue]

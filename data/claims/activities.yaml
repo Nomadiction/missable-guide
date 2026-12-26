@@ -15,6 +15,7 @@ sections:
     claims:
       - range-venues
       - range-medals
+      - range-relationship
       - range-waiver
       - range-rodgers-ch2
       - range-both-heroes
@@ -41,6 +42,22 @@ sections:
       - pool-opponents
       - pool-tables
       - hoops-total
+      - hoops-controls
+      - hoops-map-filter
+      - hoops-by-county
+      - hoops-jason-house
+      - hoops-mariana-areas
+      - hoops-gellhorn-court
+      - hoops-avery-allen
+      - hoops-belville
+      - hoops-vice-dale-areas
+      - hoops-capri-jackals
+      - hoops-kelly-places
+      - hoops-leonard-places
+      - hoops-beaches
+      - hoops-islands
+      - hoops-city-west
+      - hoops-lummox-places
   - id: video-games
     title:
       ru: "Видеоигры"
@@ -65,6 +82,7 @@ sections:
       - fishing-from-start
       - fish-not-sellable
       - cal-fishing-challenge
+      - cal-gambit-bay-place
       - baited-my-tackle
       - fishing-in-100
   - id: races
@@ -76,6 +94,7 @@ sections:
       - races-both-heroes
       - races-intro-payout
       - races-chain
+      - races-map-icon
       - races-unique-trophy
       - races-types
       - race-challenges
@@ -86,6 +105,8 @@ sections:
     claims:
       - drones-three-trials
       - drones-fee
+      - drones-map-list
+      - drones-vice-beach-van
       - drones-payouts
       - top-fun-grade
   - id: stunts
@@ -106,6 +127,14 @@ sections:
       - challenges-menu
       - challenges-fitness-both
       - master-of-none
+      - challenges-any-70
+      - challenges-fights-crime
+      - challenges-combat-weapons
+      - challenges-crime-in-a-day
+      - challenges-from-collections
+      - challenges-on-the-road
+      - challenges-shopping-sums
+      - challenges-leave-for-last
 
 claims:
   - id: range-venues
@@ -196,17 +225,19 @@ claims:
 
   - id: range-relationship
     statement:
-      ru: "Пройденное задание тира немного поднимает отношения Джейсона и Люсии."
-      en: "A finished range challenge slightly raises Jason and Lucia's relationship."
-    status: unverified
-    confidence: low
+      ru: "Стреляйте в тире по очереди: одно и то же испытание за Джейсона и за Люсию поднимает их отношения."
+      en: "Take turns at the shooting range: doing the same challenge as Jason and as Lucia raises their relationship."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-24
     sources:
       - source: gamerant-relationship-farm
-        note: "Только этот источник"
+        note: "Одно испытание обоими героями"
+      - source: spawningpoint-criminal-profile
+        note: "Стрельба по очереди даёт устойчивый рост"
 
   - id: range-rewards
     statement:
@@ -244,8 +275,8 @@ claims:
 
   - id: shootist-grade
     statement:
-      ru: "Трофей The Shootist серебряный."
-      en: "The Shootist is a silver trophy."
+      ru: "Серебряный трофей The Shootist дают за все 42 золотые медали в тирах."
+      en: "You get the silver trophy The Shootist for all 42 gold medals at the shooting ranges."
     status: verified
     confidence: medium
     spoiler: 1
@@ -579,6 +610,26 @@ claims:
       - source: redbull-fishing
         note: "Больше 2 фунтов, стартовой приманки хватает"
 
+  - id: cal-gambit-bay-place
+    statement:
+      ru: "Gambit Bay лежит к западу от Key Lento, туда нужна лодка."
+      en: "Gambit Bay is west of Key Lento, and you need a boat to get there."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: playerone-fishing
+        note: "К западу от Key Lento"
+      - source: xboxplay-parrotfish
+        note: "Открытая вода к западу от Key Lento"
+      - source: powerpyx-cal-fish
+        note: "Нужна лодка"
+      - source: redbull-fishing
+        note: "Место на воде, взять лодку"
+
   - id: baited-my-tackle
     statement:
       ru: "За задание Кэла по рыбалке дают бронзовый трофей Baited My Tackle."
@@ -693,6 +744,24 @@ claims:
       - source: thegamer-trophy-guide
         note: "Брать ещё не выигранные"
 
+  - id: races-map-icon
+    statement:
+      ru: "Гонка появляется на карте синим значком, когда вы подъезжаете близко к её месту."
+      en: "A race shows up on the map as a blue icon once you get close to its venue."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: vandal-races
+        note: "Синий значок после открытия места"
+      - source: thegamer-racing
+        note: "Появляется, когда вы рядом"
+      - source: gtawiki-unique-races
+        note: "Синий значок вблизи"
+
   - id: races-unique-trophy
     statement:
       ru: "Уникальных гонок 40. За победы в 20 разных дают бронзовый трофей Earn Cash, Not Kudos."
@@ -796,6 +865,38 @@ claims:
         note: "Взнос $250 за гонку"
       - source: allthings-drone-locations
         note: "Подсказка игры с суммой $250"
+
+  - id: drones-map-list
+    statement:
+      ru: "Места гонок дронов, мимо которых вы уже проезжали, видны на карте в Activities > Drones. Там же можно поставить метку."
+      en: "Drone race locations you have already passed are listed on the map under Activities > Drones, where you can set a waypoint."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: thegamer-drones
+        note: "Список пройденных мест, метка"
+      - source: allthings-drone-locations
+        note: "Тот же путь в меню"
+
+  - id: drones-vice-beach-van
+    statement:
+      ru: "Фургон Top Fun Drones у Vice Beach стоит на Washington Island."
+      en: "The Top Fun Drones van near Vice Beach is on Washington Island."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: gamerant-drone-races
+        note: "Северная половина Washington Island"
+      - source: allthings-drone-locations
+        note: "Washington Island, у канала"
 
   - id: drones-payouts
     statement:
@@ -904,8 +1005,8 @@ claims:
 
   - id: cunning-stunts-grade
     statement:
-      ru: "Трофей Cunning Stunts серебряный."
-      en: "Cunning Stunts is a silver trophy."
+      ru: "Серебряный трофей Cunning Stunts дают за 250 трюков любого вида."
+      en: "You get the silver trophy Cunning Stunts for 250 stunts of any type."
     status: verified
     confidence: low
     spoiler: 1
@@ -1041,3 +1142,405 @@ claims:
         note: "Места, охрана"
       - source: vandal-golf
         note: "Места, охрана"
+
+  - id: challenges-any-70
+    statement:
+      ru: "Для 100% засчитают любые 70 испытаний из 80, так что десять можно пропустить."
+      en: "Any 70 of the 80 challenges count for 100%, so you can skip ten."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-challenges
+        note: "Любые 70 из 80"
+      - source: powerpyx-challenges
+        note: "Нужно 70, десять самых трудных можно пропустить"
+
+  - id: challenges-fights-crime
+    statement:
+      ru: "В обычных драках закрываются такие испытания. Speed Kills: 3 врага меньше чем за 30 секунд. Explosive Combat: убить или ранить 3 врагов одним взрывом. Mugging: ограбить 5 прохожих. Cop Car Theft: продержать розыск 5 минут в угнанной полицейской машине."
+      en: "Ordinary fights are enough for these challenges. Speed Kills: 3 enemies in under 30 seconds. Explosive Combat: kill or injure 3 enemies with one explosive. Mugging: rob 5 pedestrians. Cop Car Theft: keep a wanted level for 5 minutes in a stolen police vehicle."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-challenges
+        note: "Условия всех четырёх"
+      - source: powerpyx-challenges
+        note: "Те же условия"
+
+  - id: challenges-crime-in-a-day
+    statement:
+      ru: "У трёх испытаний Criminal срок один игровой день, у каждого свой, и за это время нельзя погибнуть или попасть под арест. Stick Ups: ограбить 3 магазина. Mugging Spree: забрать у прохожих $500. Carjacking: отобрать 3 машины у водителей и пригнать их в Pay 'n' Spray."
+      en: "Three Criminal challenges each have their own limit of one in-game day, without dying or being arrested. Stick Ups: rob 3 stores. Mugging Spree: take $500 from pedestrians. Carjacking: take 3 cars from their drivers and bring them to a Pay 'n' Spray."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-challenges
+        note: "Условия всех трёх, срок в день стоит у каждого отдельно"
+      - source: powerpyx-challenges
+        note: "Те же условия, машины только с водителем"
+
+  - id: challenges-from-collections
+    statement:
+      ru: "Восемь испытаний требуют меньше, чем строки 100%. WAiNK Locations: 4 скана. Collectible Cards: по 3 карточки в каждом из 5 округов. Encyclopedia: 100 животных, машин и видов оружия. Underwater Discoveries: 25 находок. Vehicle Discovery: 6 машин. Zoologist: 20 видов животных. Basketball Rookie: 3 разных кольца за игровой день. Basketball Tour: мяч в кольцо в каждом округе."
+      en: "Eight challenges ask for less than the 100% rows do. WAiNK Locations: 4 scans. Collectible Cards: 3 cards in each of the 5 counties. Encyclopedia: 100 animals, vehicles and weapons. Underwater Discoveries: 25 finds. Vehicle Discovery: 6 vehicles. Zoologist: 20 animal species. Basketball Rookie: 3 different hoops in one in-game day. Basketball Tour: a basket in every county."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-challenges
+        note: "Условия и пометка, что они закроются по пути к 100%"
+      - source: gamerant-challenges
+        note: "Те же условия"
+
+  - id: challenges-shopping-sums
+    statement:
+      ru: "Для испытаний Shopping нужно потратить: больше $250 в продуктовых и винных магазинах за игровой день (Grocery Shopper), больше $1 000 в парикмахерских и салонах (Well Groomed), больше $50 000 в Ammu-Nation (Heavily Armed). Для Well Armed купите в Ammu-Nation 3 коротких ствола и 3 длинных. Для Nest Egg накопите $1 500 000 на текущем счёте BuckMe."
+      en: "The Shopping challenges ask you to spend over $250 at convenience or liquor stores in one in-game day (Grocery Shopper), over $1,000 at barbershops and salons (Well Groomed) and over $50,000 at Ammu-Nation (Heavily Armed). For Well Armed, buy 3 sidearms and 3 longarms at Ammu-Nation. For Nest Egg, hold $1,500,000 in your BuckMe checking account."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-challenges
+        note: "Все суммы и покупки"
+      - source: powerpyx-challenges
+        note: "Те же суммы"
+
+  - id: challenges-leave-for-last
+    statement:
+      ru: "Четыре испытания можно спокойно пропустить. Helipad Flyovers: пролететь не выше 100 футов над 41 вертолётной площадкой меньше чем за 10 минут. Train Jump: дважды за 20 минут прыгнуть на мотоцикле от 75 футов на идущий поезд. 8-Ball Break: выиграть партию в бильярд, забив восьмёрку с разбоя. Double Hole In One: два хоул-ин-уана подряд в одной партии."
+      en: "Four challenges are the ones to skip. Helipad Flyovers: fly over 41 helipads at 100 feet or lower in under 10 minutes. Train Jump: twice in 20 minutes, jump a motorcycle 75 feet or more onto a moving train. 8-Ball Break: win a pool game by sinking the 8-ball on the break. Double Hole In One: two holes in one in a row in a single game."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: gamerant-challenges
+        note: "Условия, в списке 70 самых лёгких этих четырёх нет"
+      - source: theclick-challenges-to-skip
+        note: "Все четыре в списке тех, что стоит пропустить"
+
+  - id: hoops-controls
+    statement:
+      ru: "Возле каждого кольца лежит мяч. Подберите его на L1, прицельтесь на L2 и бросьте на R2."
+      en: "A ball lies near every hoop. Pick it up with L1, aim with L2 and throw with R2."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-basketball
+        note: "Мяч всегда рядом, L1, L2 и R2"
+      - source: allthings-basketball
+        note: "Подсказка L1 у мяча, L2 прицел, R2 бросок"
+      - source: powerpyx-basketball-hoops
+        note: "Мяч возле каждого кольца"
+
+  - id: hoops-map-filter
+    statement:
+      ru: "Кольца, в которые вы уже попали, видны на карте в разделе Exploration > Basketball Hoops."
+      en: "The hoops you have scored on show on the map under Exploration > Basketball Hoops."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-basketball
+        note: "Карта, Exploration, Basketball Hoops: пройденные кольца"
+      - source: powerpyx-basketball-hoops
+        note: "Тот же раздел карты"
+
+  - id: hoops-by-county
+    statement:
+      ru: "Кольца по округам: 49 в Vice-Dale, 18 в Mariana, по 14 в Leonard и Kelly, 5 в Lummox."
+      en: "Hoops by county: 49 in Vice-Dale, 18 in Mariana, 14 each in Leonard and Kelly, 5 in Lummox."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-basketball-hoops
+        note: "18, 49, 14, 14 и 5"
+      - source: meowdb-basketball-hoops
+        note: "Счётчики округов в игре: те же числа"
+
+  - id: hoops-jason-house
+    statement:
+      ru: "Самое простое первое кольцо стоит у дома Джейсона на Peach Palm Drive в Key Lento, внизу у лестницы."
+      en: "The easiest first hoop is at Jason's house on Peach Palm Drive in Key Lento, at the bottom of the stairs."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-basketball
+        note: "Дом Джейсона, внизу у лестницы"
+      - source: powerpyx-basketball-hoops
+        note: "То же место, кольцо 8"
+
+  - id: hoops-mariana-areas
+    statement:
+      ru: "В Key Lento девять баскетбольных колец, в Watson Bay три, в Southwind два."
+      en: "Key Lento has nine basketball hoops, Watson Bay three and Southwind two."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: dexerto-sports-locations
+        note: "По списку: Key Lento 9, Watson Bay 3, Southwind 2"
+      - source: theclick-basketball-hoops
+        note: "Те же числа"
+
+  - id: hoops-gellhorn-court
+    statement:
+      ru: "В Port Gellhorn шесть колец, и четыре из них стоят на площадке на Gellhorn Avenue."
+      en: "Port Gellhorn has six hoops, and four of them are on the court on Gellhorn Avenue."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-basketball
+        note: "Площадка на Gellhorn Ave, четыре кольца"
+      - source: dexerto-sports-locations
+        note: "В Port Gellhorn шесть колец"
+      - source: powerpyx-basketball-hoops
+        note: "Четыре кольца на двух площадках в Kelly County"
+
+  - id: hoops-avery-allen
+    statement:
+      ru: "Одно кольцо Kelly County висит у здания Avery Allen & Co. Aviation Services на аэродроме."
+      en: "One Kelly County hoop is at the Avery Allen & Co. Aviation Services building at the airfield."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-basketball
+        note: "У главного здания, восточнее Manifest Canyon"
+      - source: powerpyx-basketball-hoops
+        note: "На аэродроме, у большой двери"
+
+  - id: hoops-belville
+    statement:
+      ru: "В Belville семь баскетбольных колец."
+      en: "Belville has seven basketball hoops."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: dexerto-sports-locations
+        note: "По списку семь колец"
+      - source: theclick-basketball-hoops
+        note: "Семь колец"
+
+  - id: hoops-vice-dale-areas
+    statement:
+      ru: "В Vice-Dale County пять колец в Hamlet, четыре из них во дворах тюрьмы. По три на Starfish Island и в Port VC, семь в Salton."
+      en: "In Vice-Dale County, Hamlet has five hoops, four of them in the prison yards. Starfish Island and Port VC have three each, and Salton has seven."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: dexerto-sports-locations
+        note: "Hamlet 5, Starfish Island 3, Port VC 3, Salton 7"
+      - source: theclick-basketball-hoops
+        note: "Hamlet 5, четыре в тюрьме, Starfish Island 3, Port Vice City 3, Salton 7: четыре под эстакадой, Westbrook Drive, SW 17th Street и Slator Towing"
+      - source: powerpyx-basketball-hoops
+        note: "Hamlet: двор и четыре кольца в тюрьме"
+
+  - id: challenges-combat-weapons
+    statement:
+      ru: "Ещё шесть испытаний Combat. Headshots: 4 убийства в голову за одно включение Focus. Melee Combat: убить или вырубить 5 врагов подряд оружием ближнего боя и не погибнуть. Drive-Bys: 5 убийств из машины меньше чем за минуту, не выходя из неё. Revolver Headshots: 6 убийств в голову из револьвера без перезарядки и смены оружия. Incendiary: убить или ранить огнём 5 врагов меньше чем за 15 секунд. High Explosive: убить или ранить взрывами 8 врагов меньше чем за 20 секунд и не получить урона."
+      en: "Six more Combat challenges. Headshots: 4 headshot kills in one use of Focus. Melee Combat: kill or knock out 5 enemies in a row with melee weapons without dying. Drive-Bys: 5 kills from a vehicle in under a minute without getting out. Revolver Headshots: 6 headshot kills with a revolver without reloading or switching weapons. Incendiary: kill or injure 5 enemies with fire in under 15 seconds. High Explosive: kill or injure 8 enemies with explosives in under 20 seconds without taking damage."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-challenges
+        note: "Условия всех шести, все в списке лёгких"
+      - source: powerpyx-challenges
+        note: "Те же условия"
+
+  - id: challenges-on-the-road
+    statement:
+      ru: "Пять испытаний на дорогах. Wheelie: проехать 0,25 мили на заднем колесе мотоцикла. Top Speed: разогнать машину или мотоцикл до 175 миль/ч. Winning Streak: победить в 3 гонках, по одной на маслкаре, спорткаре и суперкаре. Road Trip: за игровой день объехать все города Леониды, выходя из машины только на заправке. Rail Tour: за игровой день проехать на поезде по миле в каждом из 5 округов, не пропуская поездку."
+      en: "Five challenges on the road. Wheelie: ride a motorcycle on its back wheel for 0.25 miles. Top Speed: reach 175 mph in a car or on a motorcycle. Winning Streak: win 3 races, one each in a muscle car, a sports car and a supercar. Road Trip: drive to every city and town in Leonida in one in-game day, leaving the vehicle only to refuel. Rail Tour: in one in-game day, ride a train for a mile in each of the 5 counties without skipping the trip."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-challenges
+        note: "Условия всех пяти, все в списке лёгких"
+      - source: powerpyx-challenges
+        note: "Те же условия, победы в гонках не обязательно подряд"
+
+  - id: hoops-capri-jackals
+    statement:
+      ru: "Ещё четыре кольца Mariana County висят в Capri и рядом, одно из них у Jackal's Track and Football Field."
+      en: "Four more Mariana County hoops are in and around Capri, one of them by the Jackal's Track and Football Field."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: dexerto-sports-locations
+        note: "Capri 4"
+      - source: theclick-basketball-hoops
+        note: "Capri 3 и отдельно Jackal's Track 1"
+      - source: powerpyx-basketball-hoops
+        note: "Кольцо у Jackal's Track and Football Field"
+
+  - id: hoops-kelly-places
+    statement:
+      ru: "В Ambrosia не меньше пяти баскетбольных колец, два из них на одной площадке. Ещё одно кольцо Kelly County во дворе Leonida State Prison."
+      en: "Ambrosia has at least five basketball hoops, two of them on one court. Another Kelly County hoop is in the yard of Leonida State Prison."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: dexerto-sports-locations
+        note: "Ambrosia 6"
+      - source: theclick-basketball-hoops
+        note: "Ambrosia 5, два у recreation centre, двор тюрьмы"
+      - source: powerpyx-basketball-hoops
+        note: "Площадка с двумя кольцами в Kelly County, двор Leonida State Prison"
+
+  - id: hoops-leonard-places
+    statement:
+      ru: "В Belville четыре кольца стоят на двух площадках в парке у озера. В Waning Sands не меньше шести колец, одно из них у магазина Baller World."
+      en: "In Belville, four hoops are on two courts in the park by the lake. Waning Sands has at least six hoops, one of them at the Baller World store."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-basketball-hoops
+        note: "Парк с озером, две площадки, четыре кольца; Baller World, справа от входа"
+      - source: theclick-basketball-hoops
+        note: "Четыре у озера в Belville; Waning Sands с побережьем 7, одно у Baller World"
+      - source: dexerto-sports-locations
+        note: "Waning Sands 6"
+
+  - id: hoops-beaches
+    statement:
+      ru: "В Ocean Beach четыре баскетбольных кольца, в Washington Beach три. Пять из этих семи на крышах: три на одной и два на другой. Ещё одно в парке в Ocean Beach."
+      en: "Ocean Beach has four basketball hoops and Washington Beach three. Five of these seven are on rooftops: three on one and two on another. One more is in the park in Ocean Beach."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: dexerto-sports-locations
+        note: "Ocean Beach 4, Washington Beach 3"
+      - source: theclick-basketball-hoops
+        note: "Vice Beach и Washington Beach 7: крыши 3 и 2, парк, у туалетов"
+      - source: powerpyx-basketball-hoops
+        note: "Три на крыше с лестницей сбоку, два на крыше в Washington Beach, парк в Ocean Beach"
+
+  - id: hoops-islands
+    statement:
+      ru: "Двенадцать колец Vice-Dale County у воды: три в Leaf Links, четыре в Peacock Estates и Peacock Bay, два на Vespucci Island, по одному на Catalan Island и Catalan Key и одно на Gloriana Key, рядом с каяком у жёлтого здания."
+      en: "Twelve Vice-Dale County hoops near the water: three in Leaf Links, four in Peacock Estates and Peacock Bay, two on Vespucci Island, one each on Catalan Island and Catalan Key, and one on Gloriana Key, next to a kayak by a yellow building."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: dexerto-sports-locations
+        note: "Leaf Links 3, Peacock Estates 3, Peacock Bay 1, Vespucci Island 2, Catalan Island 1, Catalan Key 1, Gloriana Key 1"
+      - source: theclick-basketball-hoops
+        note: "Delamore Drive напротив Leaf Links 3, Peacock 4, Vespucci Island 2, Catalan 2, Gloriana Key 1 у каяка"
+      - source: powerpyx-basketball-hoops
+        note: "Кольцо в конце жёлтого здания у каяка"
+
+  - id: hoops-city-west
+    statement:
+      ru: "Между Rockridge и Little Cuba четыре кольца под эстакадой и рядом ещё не меньше двух. В Balsero два, одно из них наверху в клубе Bare With Me. По одному в Southside и в магазине Eris в Downtown."
+      en: "Between Rockridge and Little Cuba there are four hoops under the highway and at least two more nearby. Balsero has two, one of them upstairs in the Bare With Me club. There is one in Southside and one in the Eris store in Downtown."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: theclick-basketball-hoops
+        note: "Четыре под эстакадой и два рядом, Balsero 2 с Bare With Me, Southside 1, магазин Eris в Downtown"
+      - source: dexerto-sports-locations
+        note: "Rockridge 3, Little Cuba 4, Balsero 2, Southside 1, Downtown 2"
+      - source: powerpyx-basketball-hoops
+        note: "Площадки под эстакадой, Bare With Me через парковку, магазин Eris"
+
+  - id: hoops-lummox-places
+    statement:
+      ru: "Кольца Lummox County: на верфи Overkeel Boatyard, на лесопилке Stone Hill Sawmill, в красном сарае у дороги и у дома с собаками в саду."
+      en: "Lummox County hoops: at the Overkeel Boatyard, at the Stone Hill Sawmill, inside a red shed by the road and at a house with dogs in the garden."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: theclick-basketball-hoops
+        note: "Верфь, лесопилка, красный сарай, дом с собаками"
+      - source: powerpyx-basketball-hoops
+        note: "Те же четыре места без названий: верфь, лесопилка, красный сарай, сад с собаками"

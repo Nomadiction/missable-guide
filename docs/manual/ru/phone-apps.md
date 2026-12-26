@@ -4,7 +4,7 @@
 
 Внимание, спойлеры уровня 1.
 
-Проверено на патче: 930.087.001. Дата проверки: 2026-12-22.
+Проверено на патче: 930.087.001. Дата проверки: 2026-12-26.
 
 ## Советы
 
@@ -44,6 +44,10 @@
 - Тренировка засчитается, только если довести полосу прогресса до белой черты. Источники: [GTABase, GTA 6 Workout Guide](https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6), [Beebom, How to Increase Stats in GTA 6](https://beebom.com/how-to-increase-stats-in-gta-6/). Уверенность: средняя.
 - У Джейсона и Люсии свои уровни в Fitness. Но если тренироваться вдвоём в одном зале, тренировка засчитается обоим. Источники: [Beebom, How to Increase Stats in GTA 6](https://beebom.com/how-to-increase-stats-in-gta-6/), [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide). Уверенность: средняя.
 - Протеин после тренировки сокращает ожидание следующего окна тренировок. Источники: [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide), [Beebom, How to Increase Stats in GTA 6](https://beebom.com/how-to-increase-stats-in-gta-6/), [Gfinity, How to Eat and Drink in GTA 6](https://www.gfinityesports.com/article/how-to-eat-and-drink-in-gta-6-complete-diet-guide). Уверенность: средняя.
+- Чтобы вызвать такси, достаньте телефон (вверх на крестовине), откройте Contacts, потом All Contacts и позвоните в Paradise Taxi. Источники: [Engadget, This GTA 6 fast travel trick comes at a price](https://www.engadget.com/2323486/gta-6-fast-travel-trick-price/), [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/). Уверенность: средняя.
+- Чтобы пропустить поездку на такси или RydeMe, удерживайте L2, пока смотрите на водителя, и зажмите треугольник. Источники: [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/), [Player.One, GTA 6 Fast Travel Guide](https://www.player.one/gta-6-fast-travel-guide-how-skip-paradise-taxi-rydeme-rides-100-plus-cheaper-bus-train-option-164632). Уверенность: средняя.
+- В приложении RydeMe точкой поездки можно выбрать своё убежище или метку на карте. Источники: [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/), [Player.One, GTA 6 Fast Travel Guide](https://www.player.one/gta-6-fast-travel-guide-how-skip-paradise-taxi-rydeme-rides-100-plus-cheaper-bus-train-option-164632). Уверенность: средняя.
+- В автобусе или поезде выберите остановку на маршруте и зажмите треугольник, чтобы пропустить дорогу. Источники: [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/), [Player.One, GTA 6 Fast Travel Guide](https://www.player.one/gta-6-fast-travel-guide-how-skip-paradise-taxi-rydeme-rides-100-plus-cheaper-bus-train-option-164632). Уверенность: средняя.
 
 ## Спорное
 

@@ -47,14 +47,14 @@ claims:
 
   - id: first-registration-free
     statement:
-      ru: "Первую машину Мозес зарегистрирует бесплатно. За следующие придётся платить, и цена зависит от машины."
-      en: "Moses registers your first car for free. After that you pay a fee that depends on the car."
+      ru: "Первую машину Мозес регистрирует бесплатно прямо в миссии Moses. За следующие придётся платить, и цена зависит от машины."
+      en: "Moses registers your first car for free during the mission Moses itself. After that you pay a fee that depends on the car."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-09
+    checked_at: 2026-12-26
     owner_hypothesis: H4
     sources:
       - source: keengamer-register
@@ -64,14 +64,14 @@ claims:
 
   - id: moses-no-tracker-only
     statement:
-      ru: "Мозес берёт только машины без трекера. Чтобы узнать, есть ли трекер, просканируйте машину в приложении WAiNK."
-      en: "Moses only takes cars with no tracker. To find out if a car has one, scan it in the WAiNK app."
-    status: disputed
+      ru: "Мозес берёт только машины без трекера, и после главы 2 тоже. Чтобы узнать, есть ли трекер, просканируйте машину в приложении WAiNK."
+      en: "Moses only takes cars with no tracker, and that doesn't change after Chapter 2. To find out if a car has one, scan it in the WAiNK app."
+    status: verified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-25
     owner_hypothesis: H4
     sources:
       - source: keengamer-register
@@ -80,13 +80,10 @@ claims:
         note: "Мозес берёт машины без трекера, дорогие машины сначала сканировать в WAiNK"
       - source: outputlag-register
         note: "Скан показывает: трекера нет, стандартный или продвинутый"
-    variants:
-      - statement:
-          ru: "Мозес отказывается от машин с трекером только до главы 3."
-          en: "Moses refuses cars with a tracker only until Chapter 3."
-        sources:
-          - source: redbull-fences
-            note: "Отказ только до главы 3"
+      - source: gtawiki-fences
+        note: "Берёт только машины без трекера, доступен до конца игры, условия не меняются"
+      - source: detonated-steal-cars
+        note: "Машину с трекером Мозес не возьмёт никогда"
 
   - id: standard-tracker-pay-n-spray
     statement:

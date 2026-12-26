@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 1.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-22.
+Checked on patch: 930.087.001. Date checked: 2026-12-26.
 
 ## Tips
 
@@ -44,6 +44,10 @@ Checked on patch: 930.087.001. Date checked: 2026-12-22.
 - A workout counts only if you bring the progress bar to the white line. Sources: [GTABase, GTA 6 Workout Guide](https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6), [Beebom, How to Increase Stats in GTA 6](https://beebom.com/how-to-increase-stats-in-gta-6/). Confidence: medium.
 - Jason and Lucia have separate fitness levels. But if they train together in one gym, the workout counts for both. Sources: [Beebom, How to Increase Stats in GTA 6](https://beebom.com/how-to-increase-stats-in-gta-6/), [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide). Confidence: medium.
 - Protein after a workout shortens the wait for the next workout window. Sources: [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide), [Beebom, How to Increase Stats in GTA 6](https://beebom.com/how-to-increase-stats-in-gta-6/), [Gfinity, How to Eat and Drink in GTA 6](https://www.gfinityesports.com/article/how-to-eat-and-drink-in-gta-6-complete-diet-guide). Confidence: medium.
+- To call a taxi, take out your phone (D-pad up), open Contacts, then All Contacts, and call Paradise Taxi. Sources: [Engadget, This GTA 6 fast travel trick comes at a price](https://www.engadget.com/2323486/gta-6-fast-travel-trick-price/), [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/). Confidence: medium.
+- To skip a taxi or RydeMe ride, hold L2 to face the driver, then hold Triangle. Sources: [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/), [Player.One, GTA 6 Fast Travel Guide](https://www.player.one/gta-6-fast-travel-guide-how-skip-paradise-taxi-rydeme-rides-100-plus-cheaper-bus-train-option-164632). Confidence: medium.
+- In the RydeMe app you can pick your safehouse or a map marker as the destination. Sources: [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/), [Player.One, GTA 6 Fast Travel Guide](https://www.player.one/gta-6-fast-travel-guide-how-skip-paradise-taxi-rydeme-rides-100-plus-cheaper-bus-train-option-164632). Confidence: medium.
+- On a bus or train, pick a stop on the route and hold Triangle to skip the trip. Sources: [KeenGamer, GTA VI How to Fast Travel and Unlock RydeMe](https://www.keengamer.com/articles/guides/gta-vi-how-to-fast-travel-and-unlock-rydeme/), [Player.One, GTA 6 Fast Travel Guide](https://www.player.one/gta-6-fast-travel-guide-how-skip-paradise-taxi-rydeme-rides-100-plus-cheaper-bus-train-option-164632). Confidence: medium.
 
 ## Disputed
 

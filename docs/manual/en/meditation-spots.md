@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-23.
+Checked on patch: 930.087.001. Date checked: 2026-12-25.
 
 ## Tips
 
@@ -42,8 +42,8 @@ Checked on patch: 930.087.001. Date checked: 2026-12-23.
 
 Sources disagree, so every variant is shown.
 
-- Variant 1: The Chapter 1 meditation takes place on the dock behind Jason's house in Key Lento. Sources: [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [Vice, How to Increase Focus in GTA 6](https://www.vice.com/en/article/gta-6-how-to-increase-focus-meditation-locations/), [NiaDB, GTA 6 Meditation Spots](https://meowdb.com/gta6/collectibles/meditation).
-- Variant 2: The Chapter 1 meditation takes place on the balcony of Jason's house: after the kitchen talk Lucia moves to the balcony. Sources: [Fextralife GTA 6 Wiki, All Meditation Spot Locations](https://gta6.wiki.fextralife.com/All_Meditation_Spot_Locations), [Dexerto GTA 6 Wiki, All Meditation Spot Locations](https://www.dexerto.com/wikis/gta-6/meditation-spot-locations/), [PowerPyx, GTA 6 All Meditation Spot Locations](https://www.powerpyx.com/gta-6-all-meditation-spot-locations/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/).
+- Variant 1: The Chapter 1 meditation takes place on the balcony of Jason's house in Key Lento: after the kitchen talk Lucia moves to the balcony. Sources: [Fextralife GTA 6 Wiki, All Meditation Spot Locations](https://gta6.wiki.fextralife.com/All_Meditation_Spot_Locations), [Dexerto GTA 6 Wiki, All Meditation Spot Locations](https://www.dexerto.com/wikis/gta-6/meditation-spot-locations/), [PowerPyx, GTA 6 All Meditation Spot Locations](https://www.powerpyx.com/gta-6-all-meditation-spot-locations/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/).
+- Variant 2: The Chapter 1 meditation takes place on the dock behind Jason's house. Sources: [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [Vice, How to Increase Focus in GTA 6](https://www.vice.com/en/article/gta-6-how-to-increase-focus-meditation-locations/), [NiaDB, GTA 6 Meditation Spots](https://meowdb.com/gta6/collectibles/meditation).
 
 - Variant 1: The Ascent meditation takes place in a stone circle on the summit of Mount Kalaga. Sources: [GTABase, How to Meditate in GTA 6: All Meditation Locations and Rewards](https://www.gtabase.com/gta-6/articles/how-to-meditate-in-gta-6-all-meditation-locations-and-rewards), [Fextralife GTA 6 Wiki, All Meditation Spot Locations](https://gta6.wiki.fextralife.com/All_Meditation_Spot_Locations), [Beebom, All GTA 6 Meditation Spots Locations](https://beebom.com/gta-6-meditation-spots-locations/), [PowerPyx, GTA 6 All Meditation Spot Locations](https://www.powerpyx.com/gta-6-all-meditation-spot-locations/), [KeenGamer, Meditation Spots](https://www.keengamer.com/articles/guides/gta-6-meditation-spots-all-18-locations-and-rewards/).
 - Variant 2: The Ascent meditation takes place inside a looping path, next to two ponds that look like Britain and Ireland from above. Sources: [VGC, GTA 6: All Meditation Spot locations](https://www.videogameschronicle.com/guide/gta-6-all-meditation-spot-locations-grand-theft-auto/), [Vice, How to Increase Focus in GTA 6](https://www.vice.com/en/article/gta-6-how-to-increase-focus-meditation-locations/).

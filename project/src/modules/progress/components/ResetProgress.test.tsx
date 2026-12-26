@@ -82,4 +82,25 @@ describe('ResetProgress', () => {
     expect(stored.values.get(MISSIONS_KEY)).toBe('[]');
     expect(stored.values.get(SETTINGS_KEY)).toBe(JSON.stringify(CHAPTER_TWO));
   });
+
+  it('stays on the screen with the answers in use when they could not be deleted', async () => {
+    const stored = createStorageWithMarks();
+    let writeFails = true;
+    const storage = {
+      ...stored,
+      setItem: (key: string, value: string) =>
+        key === SETTINGS_KEY && writeFails ? Promise.reject(new Error('offline')) : stored.setItem(key, value),
+    };
+    const { user, router } = renderAppAt('/settings', CHAPTER_TWO, storage);
+    await user.click(await screen.findByRole('button', { name: 'Сбросить прогресс' }));
+    await user.click(screen.getByRole('button', { name: 'Да, сбросить' }));
+    expect(await screen.findByText('Не удалось сбросить прогресс, попробуйте ещё раз.')).toBeInTheDocument();
+    expect(router.state.location.pathname).toBe('/settings');
+    // The answers work as before, and the next pick is stored with the rest of them.
+    writeFails = false;
+    await user.click(screen.getByLabelText('Глава 3'));
+    await waitFor(() =>
+      expect(JSON.parse(stored.values.get(SETTINGS_KEY) ?? '')).toEqual({ ...CHAPTER_TWO, chapter: 3 }),
+    );
+  });
 });

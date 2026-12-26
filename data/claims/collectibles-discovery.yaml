@@ -185,8 +185,8 @@ claims:
 
   - id: vehicles-trophy-grade
     statement:
-      ru: "За 100 машин дают бронзовый трофей Whip It Good."
-      en: "You get the bronze trophy Whip It Good for 100 vehicles."
+      ru: "Чтобы получить Whip It Good (бронза), сядьте в 100 разных машин или отсканируйте их в WAiNK."
+      en: "To get Whip It Good (bronze), get in 100 different vehicles or scan them with WAiNK."
     status: verified
     confidence: medium
     spoiler: 1
@@ -194,6 +194,8 @@ claims:
     patch_checked: tu-930.087.001-2026-12-08
     checked_at: 2026-12-10
     sources:
+      - source: pushsquare-trophy
+        note: "Сесть или отсканировать"
       - source: keengamer-trophy-guide
         note: "Бронза"
       - source: gtawiki-whip-it-good
@@ -253,6 +255,22 @@ claims:
       - source: keengamer-hunting
         note: "То же"
       - source: playerone-animals
+        note: "То же"
+
+  - id: animals-binoculars-zoom
+    statement:
+      ru: "Бинокль приближают крестовиной: вверх ближе, вниз дальше."
+      en: "Zoom the binoculars with the D-pad: up to zoom in, down to zoom out."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-24
+    sources:
+      - source: gamerant-study-animals
+        note: "Крестовина вверх и вниз"
+      - source: xboxplay-study-animals
         note: "То же"
 
   - id: animals-other-ways
@@ -442,3 +460,133 @@ claims:
         note: "Фиолетовые значки"
       - source: vgc-meditation
         note: "Значок по героям"
+
+  - id: vehicles-scan-by-road
+    statement:
+      ru: "Встаньте у оживлённой дороги и сканируйте всё, что едет мимо: так новые модели набираются быстро."
+      en: "Stand by a busy road and scan everything that drives past: new models add up quickly this way."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-all-vehicles
+        note: "Встать у оживлённой дороги и сканировать каждую машину"
+      - source: finalboss-vehicle-scanning
+        note: "С открытым видом на поток моделей больше"
+
+  - id: vehicles-by-area
+    statement:
+      ru: "В разных районах ездят разные машины. Спорткары ищите в Vice City, грузовики в Port Gellhorn."
+      en: "Different areas have different vehicles. Look for sports cars in Vice City and trucks in Port Gellhorn."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-100-checklist
+        note: "Суперкары у отелей Ocean Beach, фургоны и грузовики в Port Gellhorn"
+      - source: finalboss-vehicle-scanning
+        note: "Быстрые машины в Vice City, рабочие грузовики и пикапы в Port Gellhorn"
+
+  - id: vehicles-boats-aircraft
+    statement:
+      ru: "Лодки, самолёты и вертолёты тоже идут в счёт моделей. Лодки сканируйте у причалов, самолёты на аэродромах, вертолёты на площадках на крышах."
+      en: "Boats, planes and helicopters count as models too. Scan boats at the docks, planes at airstrips and helicopters on rooftop pads."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-all-vehicles
+        note: "Лодки в гавани, самолёты на аэродромах, вертолёты на крышах"
+      - source: finalboss-vehicle-scanning
+        note: "Причалы, аэродромы и площадки на крышах"
+
+  - id: vehicles-progress
+    statement:
+      ru: "Счёт машин смотрите в Progress > Vehicles."
+      en: "Check the vehicle count in Progress > Vehicles."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: pushsquare-trophy
+        note: "Progress > Vehicles"
+      - source: powerpyx-100-checklist
+        note: "То же"
+
+  - id: weapons-enemy-drops
+    statement:
+      ru: "Оружие, которое выпало из врага, тоже засчитывается: хватит один раз его подобрать."
+      en: "A weapon dropped by an enemy counts too: picking it up once is enough."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-all-weapons
+        note: "Подобрать оружие врагов или купить"
+      - source: finalboss-weapons
+        note: "Подобрать выпавшее оружие один раз"
+
+  - id: weapons-66-breakdown
+    statement:
+      ru: "66 видов обычного оружия это 53 ствола, 9 видов холодного оружия и 4 вида взрывчатки."
+      en: "The 66 standard weapons are 53 guns, 9 melee weapons and 4 explosives."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-weapons-list
+        note: "53, 9 и 4"
+      - source: powerpyx-all-weapons
+        note: "То же"
+      - source: finalboss-weapons
+        note: "То же"
+
+  - id: weapons-melee-explosives-list
+    statement:
+      ru: "В счёт обычного оружия идут бейсбольная бита, кастет, молоток, клюшка для гольфа, нож, тяжёлый клинок, гаечный ключ, кий и выкидной нож, а ещё световая и осколочная гранаты, коктейль Молотова и липкая бомба."
+      en: "The standard weapon count includes the baseball bat, brass knuckles, hammer, golf club, knife, heavy-duty blade, wrench, pool cue and switchblade, plus the flash grenade, frag grenade, Molotov and sticky bomb."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: keengamer-weapons-list
+        note: "Девять видов холодного и четыре взрывчатки"
+      - source: powerpyx-all-weapons
+        note: "Те же списки"
+
+  - id: weapons-expanded-widest
+    statement:
+      ru: "В магазинах Ammu-Nation с пометкой Expanded самый широкий выбор: там есть модели, которых нет в обычных."
+      en: "Ammu-Nation stores marked Expanded have the widest choice, with models the standard ones lack."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-25
+    sources:
+      - source: powerpyx-all-weapons
+        note: "У Expanded самый большой выбор"
+      - source: keengamer-weapons-list
+        note: "Часть моделей продаётся только в Expanded"
