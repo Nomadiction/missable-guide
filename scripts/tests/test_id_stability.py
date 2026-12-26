@@ -230,10 +230,21 @@ class MarkStorage(unittest.TestCase):
             with self.subTest(points=points):
                 self.assertEqual(len(id_stability.check_mark_storage(dataset)), count)
 
-    def test_the_app_and_the_check_split_map_points_alike(self):
+    def test_markable_facts_may_fill_both_their_parts_and_no_more(self):
+        # As long as the ids above, and two parts are sure of 134 of them.
+        for facts, count in ((134, 0), (135, 1)):
+            claims = {f"{number:p>57}": {"missable": True} for number in range(facts)}
+            dataset = types.SimpleNamespace(
+                missions={}, collectibles={}, claims=claims, locations={}, chapters={}, guides={}
+            )
+            with self.subTest(facts=facts):
+                self.assertEqual(len(id_stability.check_mark_storage(dataset)), count)
+
+    def test_the_app_and_the_check_split_the_marks_alike(self):
         progress = Path(__file__).parents[2] / "project" / "src" / "libs" / "progress"
         for name, file_name, expected in (
             ("LOCATIONS_MAX_PARTS", "constants/progressKey.ts", id_stability.MAP_POINT_PARTS),
+            ("FACTS_MAX_PARTS", "constants/progressKey.ts", id_stability.MARKABLE_FACT_PARTS),
             ("COUNT_ROOM", "createDoneMarkStore.ts", id_stability.PART_COUNT_ROOM),
         ):
             with self.subTest(name=name):

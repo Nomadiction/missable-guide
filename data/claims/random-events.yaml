@@ -30,13 +30,15 @@ claims:
     statement:
       ru: "По словам Стивена Мессинджера из Rockstar, встреч в игре больше 1000."
       en: "Rockstar's Steven Messinger says the game has over 1,000 encounters."
-    status: unverified
-    confidence: low
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-26
     sources:
+      - source: destructoid-encounters
+        note: "Прямая речь Мессинджера"
       - source: shazoo-encounters-1000
         note: "Больше 1000, со слов Rockstar"
       - source: timesaver-random-events
@@ -44,15 +46,17 @@ claims:
 
   - id: re-repeat-rules
     statement:
-      ru: "По словам Rockstar, случайное событие, которое вы прошли до конца, больше не появится."
-      en: "According to Rockstar, a random event you complete never appears again."
+      ru: "По словам Rockstar, случайное событие, в котором вы поучаствовали, больше не появится. Если проехать мимо, оно скоро вернётся, а если постоять и уйти, вернётся нескоро и не бесконечно. Самые необычные сцены показывают один раз."
+      en: "According to Rockstar, a random event you take part in never appears again. Drive past and it comes back soon. Stop, listen and leave, and it comes back much later, but not forever. The most unusual scenes are shown only once."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-26
     sources:
+      - source: destructoid-encounters
+        note: "Четыре правила повтора от Rockstar"
       - source: shazoo-encounters-1000
         note: "Режимы повтора со слов Rockstar"
       - source: freeroam-random-events
@@ -64,13 +68,15 @@ claims:
     statement:
       ru: "Крушение самолёта с наркотиками в главе 1 по словам Rockstar показывается один раз, даже если его пропустить."
       en: "Per Rockstar, the Chapter 1 drug plane crash is shown only once, even if you ignore it."
-    status: unverified
+    status: rejected
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-26
     sources:
+      - source: destructoid-encounters
+        note: "В интервью самолёт есть только в списке встреч автора статьи, про один показ Rockstar о нём не говорит"
       - source: shazoo-encounters-1000
         note: "Пример уникальной сцены, глава 1"
 

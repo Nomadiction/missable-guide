@@ -411,8 +411,8 @@
       en: "Take the rifle next to the group and shoot a practice round."
       claims: [boost-iguana-steps]
     - n: 3
-      ru: "Примите ставку. Сколько поставят, источники спорят: называют $100 и $250."
-      en: "Accept the wager. Sources disagree on the stake: they give $100 and $250."
+      ru: "Примите ставку. Источники спорят о сумме, $100 или $250, так что держите при себе $250."
+      en: "Accept the wager. Sources disagree on the stake, $100 or $250, so carry $250."
       claims: [boost-iguana-steps, boost-iguana-wager]
     - n: 4
       ru: "Застрелите больше игуан, чем соперники: Focus вырастет только за победу."
@@ -876,3 +876,48 @@
       - re-portal-death-arrest
   spoiler: 2
   chapter_min: 2
+
+- id: take-experimental-drug
+  topic: combat-health
+  title:
+    ru: "Поднимите максимум здоровья препаратом с базы Mill Station"
+    en: "Raise your max health with the Mill Station drug"
+  reward:
+    ru: "Больше здоровья навсегда"
+    en: "More max health for good"
+    claims: [boost-experimental-drug]
+  steps:
+    - n: 1
+      ru: "Выберите героя, за которого играете чаще: здоровье вырастет только у того, кто примет препарат."
+      en: "Pick the character you play most: only the one who takes the drug gets more health."
+      claims: [boost-drug-one-hero]
+    - n: 2
+      ru: "Приготовьтесь к бою и поезжайте на Mill Station Radar Base к северу от Watson Bay: базу охраняют."
+      en: "Get ready for a fight and go to Mill Station Radar Base, north of Watson Bay: the base is guarded."
+      claims: [boost-drug-base-place]
+    - n: 3
+      ru: "Поднимитесь по лестнице на крышу главного здания и спрыгните внутрь через проём. Вы попадёте в комнату с дробовиком Hostile Super400."
+      en: "Climb the ladder to the roof of the main building and drop in through the opening. You land in a room with the Hostile Super400 shotgun."
+      claims: [boost-drug-roof-route]
+    - n: 4
+      ru: "Выйдите в дверь рядом с дробовиком и поверните направо: там кабинет с сейфом. Открывать сейф не обязательно."
+      en: "Go through the door next to the shotgun and turn right: that's the office with the safe. You don't have to open it."
+      claims: [boost-drug-roof-route]
+    - n: 5
+      ru: "Найдите процедурную с креслом для пациента. Один гайд пишет, что это угловая комната, другой, что она у восточного выхода. Препарат лежит на столике рядом с креслом."
+      en: "Find the treatment room with the patient's chair. One guide says it's a corner room, another that it's by the east exit. The drug is on the small table next to the chair."
+      claims: [boost-drug-room]
+  where:
+    ru: "Mill Station Radar Base в Grassrivers, к северу от Watson Bay."
+    en: "Mill Station Radar Base in Grassrivers, north of Watson Bay."
+    claims: [boost-drug-base-place]
+  mark:
+    fact: boost-experimental-drug
+  covers:
+    facts:
+      - boost-drug-one-hero
+      - boost-drug-base-place
+      - boost-drug-roof-route
+      - boost-drug-room
+  spoiler: 1
+  chapter_min: 1

@@ -162,9 +162,13 @@
   layer: garage
   region: vice-city
   landmark_hint:
-    ru: "Tequesta Retreat, остров восточнее Tequesta; три места, самый большой гараж в игре, бесплатно после Operation Savage Glory."
-    en: "Tequesta Retreat, the island east of Tequesta; three spaces, the largest garage in the game, free after Operation Savage Glory."
+    ru: "Pegassi Residences в Tequesta Retreat; три места, самый большой гараж в игре, бесплатно после Operation Savage Glory."
+    en: "Pegassi Residences in Tequesta Retreat; three spaces, the largest garage in the game, free after Operation Savage Glory."
   available_from: chapter-5
+  coord_source: gtadb-anchor
+  anchor: L131
+  x: -5.0
+  y: -958.3
 
 - id: garage-caledonia-boulevard
   title:
@@ -300,3 +304,23 @@
   anchor: L5920
   x: 1509.8
   y: 2053.5
+
+- id: garage-persistence-road
+  title:
+    ru: "Гараж Persistence Road"
+    en: "Persistence Road garage"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - garage-locations
+  - garage-price-list
+  layer: garage
+  region: belville
+  landmark_hint:
+    ru: "Belville, покупается в приложении за $9 500."
+    en: "Belville, bought in the app for $9,500."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L5566
+  x: -1712.0
+  y: 2638.2

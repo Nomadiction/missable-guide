@@ -4,11 +4,11 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-25.
+Checked on patch: 930.087.001. Date checked: 2026-12-26.
 
 ## Tips
 
-1. Don't leave missions without their unique guns. In Don Gone, take Donnie's H&L .38 from the trunk, and in The Missing Link take Monty's 1922 before you leave the warehouse. This tip rests on a disputed fact, see "Disputed".
+1. Don't leave missions without their unique guns. In Don Gone, take Donnie's H&L .38 from the trunk, and in The Missing Link take Monty's 1922 before you leave the warehouse.
 2. From Chapter 1 pick up the free suppressed Assassin Nipper .38 from the wrecked boat in Permit Keys.
 
 ## Facts
@@ -19,6 +19,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-25.
 - There are 130 unique weapon variants. Sources: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [NiaDB, GTA 6 Unique Weapons: Gold Variants List](https://meowdb.com/gta6/unique-weapons), [PowerPyx, GTA 6 All Weapons](https://www.powerpyx.com/gta-6-all-weapons/), [AllThings.How, How Many Weapons Are in GTA 6](https://allthings.how/?p=362989), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/), [PC Gamer, GTA 6 Unique Weapons](https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/). Confidence: medium.
 - You can get a suppressed Assassin Nipper .38 for free from Chapter 1: it lies in a wrecked boat in Permit Keys. Sources: [PC Gamer, GTA 6 Unique Weapons](https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/), [KeenGamer, 15 Best Legendary Weapons](https://www.keengamer.com/articles/guides/gta-6-15-best-legendary-weapons-and-where-to-find-them/). Confidence: medium.
 - In Don Gone (Chapter 1), take Donnie's H&L .38 from the trunk of Donnie's car before the car is destroyed. Sources: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/). Confidence: medium.
+- In The Missing Link (Chapter 3, as Lucia), take Monty's 1922 before you leave the warehouse: you can't return to that room later. Sources: [VGC, GTA 6 Missing Link](https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/), [KeenGamer, Chapter 3 Missables Before The Cartel Heist](https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/), [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/). Confidence: medium.
 - You get Gil's Kalinga .50 in Safe Word (Chapter 3) for cracking the practice safe. Don't quit the minigame, or you won't get it. Sources: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Beebom, GTA 6 Best Weapons](https://beebom.com/gta-6-best-weapons/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/), [PowerPyx, GTA 6 Gil Reynolds (Character)](https://www.powerpyx.com/gta-6-gil-reynolds-character/), [VGC, GTA 6 Safe Word Mission Walkthrough](https://www.videogameschronicle.com/guide/gta-6-safe-word-mission-walkthrough-how-to-steal-the-practice-safe/). Confidence: low.
 - In VCIA Takedown (Chapter 4), pick up Francisco's LMG 6 before you leave in the van. You can miss it for good. Sources: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/). Confidence: low.
 - Raul's 1922 lies on the desk in Raul's office above his garage in Stockyard. Sources: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [GTABase, Raul's 1922](https://www.gtabase.com/gta-6/weapons/rauls-1992). Confidence: medium.
@@ -56,9 +57,6 @@ Checked on patch: 930.087.001. Date checked: 2026-12-25.
 ## Disputed
 
 Sources disagree, so every variant is shown.
-
-- Variant 1: In The Missing Link (Chapter 3, as Lucia), take Monty's 1922 before you leave the warehouse. After that a cutscene locks the room and the gun is gone for good. Sources: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/).
-- Variant 2: If you don't take Monty's pistol at the warehouse, it turns up by the alligator pool where Raul questions Monty. Sources: [PowerPyx, GTA 6 All Weapon Variants Locations](https://www.powerpyx.com/gta-6-all-weapon-variants-locations/), [GTABoom, GTA 6 The Missing Link Walkthrough](https://www.gtaboom.com/gta-6-the-missing-link-walkthrough), [gta.wiki, The Missing Link](https://gta.wiki/w/The_Missing_Link).
 
 - Variant 1: Raul's 1922 appears in Raul's office in Chapter 5. Sources: [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [GTABase, Raul's 1922](https://www.gtabase.com/gta-6/weapons/rauls-1992), [PowerPyx, GTA 6 All Weapon Variants Locations](https://www.powerpyx.com/gta-6-all-weapon-variants-locations/).
 - Variant 2: Raul's 1922 is in Raul's office as early as Chapter 4, after VCIA Takedown. Sources: [Outputlag, Unique Weapons Locations](https://outputlag.com/guides/gta-6-unique-weapons-locations/), [GTA BOOM, Raul's 1922 pistol location](https://www.gtaboom.com/gta-6-raul-1922-pistol-location-5ef6).

@@ -4,7 +4,7 @@ This page is built by a script from `data/`. Do not edit by hand: change the dat
 
 Spoiler warning, level 2.
 
-Checked on patch: 930.087.001. Date checked: 2026-12-25.
+Checked on patch: 930.087.001. Date checked: 2026-12-26.
 
 ## Tips
 
@@ -79,7 +79,7 @@ Checked on patch: 930.087.001. Date checked: 2026-12-25.
 
 Sources disagree, so every variant is shown.
 
-- Variant 1: Later, after Checking Out, you can break into the motel office and take back the money you paid Linda, and the necklace if the debt was never paid. Sources: [gta.wiki, Starlet Motel](https://gta.wiki/w/Starlet_Motel), [Gaming Bible, What to Do Before Chapter 3](https://www.gamingbible.com/news/gta-6-chapter-2-what-to-do-before-chapter-3-316622-20261201), [XboxPlay, GTA 6 Starlet Motel Crystal Guide](https://xboxplay.games/gta-6/gta-6-starlet-motel-crystal-guide-room-location-loot-78013).
+- Variant 1: After Checking Out the motel rooms are closed, but you can get into the office and take back the money you gave Linda, plus the necklace if the debt was never paid. Sources: [gta.wiki, Starlet Motel](https://gta.wiki/w/Starlet_Motel), [Gaming Bible, What to Do Before Chapter 3](https://www.gamingbible.com/news/gta-6-chapter-2-what-to-do-before-chapter-3-316622-20261201), [XboxPlay, GTA 6 Starlet Motel Crystal Guide](https://xboxplay.games/gta-6/gta-6-starlet-motel-crystal-guide-room-location-loot-78013).
 - Variant 2: After the move the motel office and kitchen are closed. Sources: [Leonida Hub, Chapter 2 Missables](https://leonidahub.org/en/news/gta-6-chapter-2-missables-point-of-no-return-and-everything-to-do-before-leaving-the-starlet-motel), [PowerPyx, GTA 6 Delights Dancers Collectible Card Set Locations](https://powerpyx.com/gta-6-delights-dancers-collectible-card-set-locations), [Screen Rant, Chapter 2 Missable Collectibles, Quests and Items](https://screenrant.com/gta-6-missable-collectibles-quests-items-chapter-2/).
 
 - Variant 1: Helping Wyman gives Lucia a 3% Focus boost. Sources: [The Click GG, GTA 6 How to Help Wyman Fix His Car](https://www.theclick.gg/?p=126039), [GamingDeputy France, GTA 6 Aider Wyman a reparer sa voiture](https://www.gamingdeputy.com/france/gta-6-aider-wyman-reparer-voiture/), [GAMES.GG, All Chapter 2 Missables in GTA 6](https://games.gg/grand-theft-auto-vi/guides/all-chapter-2-missables-in-gta-6/).

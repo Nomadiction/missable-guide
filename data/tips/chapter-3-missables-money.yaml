@@ -10,8 +10,8 @@
   topic: chapter-3-missables-money
   priority: 2
   advice:
-    ru: "В миссиях The Missing Link, Safe Word и Bricked Up осматривайтесь: пистолет Монти, Kalinga .50 и сумку с $3 500 можно взять только во время миссии."
-    en: "Look around in The Missing Link, Safe Word and Bricked Up: Monty's pistol, the Kalinga .50 and the bag with $3,500 can only be taken during those missions."
+    ru: "В миссиях The Missing Link, Safe Word и Bricked Up осматривайтесь: пистолет Монти, Kalinga .50 и сумку с $3 500 надо взять, пока миссия не кончилась."
+    en: "Look around in The Missing Link, Safe Word and Bricked Up: take Monty's pistol, the Kalinga .50 and the bag with $3,500 before the mission ends."
   based_on: [ch3-monty-pistol, ch3-safe-word-kalinga, ch3-bricked-up-bag]
 
 - id: tip-ch3-save-before-port-gellhorn

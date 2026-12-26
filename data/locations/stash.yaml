@@ -86,3 +86,77 @@
   anchor: L1056
   x: -3189.4
   y: 3741.6
+
+- id: stash-buntosaurus-bat
+  title:
+    ru: "Buntosaurus Bat"
+    en: "Buntosaurus Bat"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - unique-buntosaurus-bat
+  layer: stash
+  region: ambrosia
+  landmark_hint:
+    ru: "Клетка для бейсбола в Dino Golf, Frogswater."
+    en: "The batting cage at Dino Golf, Frogswater."
+  coord_source: gtadb-anchor
+  anchor: L5455
+  x: -4499.6
+  y: 3836.7
+
+- id: stash-iaa-sms-01
+  title:
+    ru: "Винтовка IAA SMS-01"
+    en: "IAA SMS-01 rifle"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - unique-ufo-snipers
+  layer: stash
+  region: vice-beach
+  district: washington-beach
+  landmark_hint:
+    ru: "Крыша Aichi Condominiums, после стрельбы на парковке в Washington Beach."
+    en: "The roof of Aichi Condominiums, after the shooting at the Washington Beach parking garage."
+  coord_source: gtadb-anchor
+  anchor: L2
+  x: 1491.6
+  y: 2633.3
+
+- id: stash-internal-affairs-ff-sr
+  title:
+    ru: "Винтовка Internal Affairs FF-SR"
+    en: "Internal Affairs FF-SR rifle"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - unique-ufo-snipers
+  layer: stash
+  region: vice-beach
+  district: washington-beach
+  landmark_hint:
+    ru: "Крыша Crimson Palms Condominiums, после стрельбы на парковке в Washington Beach."
+    en: "The roof of Crimson Palms Condominiums, after the shooting at the Washington Beach parking garage."
+  coord_source: gtadb-anchor
+  anchor: L4
+  x: 1621.9
+  y: 2511.4
+
+- id: stash-brians-1922
+  title:
+    ru: "Пистолет Brian's 1922"
+    en: "Brian's 1922 pistol"
+  spoiler: 2
+  chapter_min: 5
+  claims:
+  - unique-brians-1922
+  layer: stash
+  region: hamlet
+  landmark_hint:
+    ru: "Стол в задней комнате гаража McClane в Hamlet. Попасть туда можно после сюжета."
+    en: "The desk in the back room of the McClane garage in Hamlet. You can get in after the story."
+  coord_source: gtadb-anchor
+  anchor: L6113
+  x: -2375.9
+  y: -3397.7

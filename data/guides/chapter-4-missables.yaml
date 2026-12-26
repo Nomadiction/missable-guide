@@ -49,7 +49,7 @@
   tip:
     ru: "Сколько он просит, источники спорят: $50 000 или $20 000."
     en: "Sources disagree on how much he asks for: $50,000 or $20,000."
-    claims: [sf-eddie-demand]
+    claims: [sf-eddie-sum]
   mark:
     mission: eddie-acosta-party
   covers:
@@ -92,7 +92,7 @@
   when:
     ru: "Только в миссии Passing the Torch, пока вы не сели в самолёт."
     en: "Only in the mission Passing the Torch, before you board the plane."
-    claims: [ch4-kz59, ch4-kz59-deadline, sf-pilot-pete]
+    claims: [ch4-kz59, ch4-kz59-deadline]
     after: another-life
   if_missed:
     ru: "Винтовку уже не взять. Остальные задания Пита не пропадут."
@@ -101,7 +101,7 @@
   tip:
     ru: "Когда Пит звонит, источники спорят: одни пишут, что вскоре после Pool Day, другие, что ещё в главе 3."
     en: "Sources disagree on when Pete calls: some say soon after Pool Day, others as early as Chapter 3."
-    claims: [sf-pilot-pete]
+    claims: [sf-pete-call-time]
   reward:
     ru: "Винтовка KZ-59"
     en: "The KZ-59 rifle"
@@ -152,6 +152,7 @@
     ru: "Бар Jacob's Tavern в центре Millport, Lummox County."
     en: "Jacob's Tavern in the center of Millport, Lummox County."
     claims: [ch4-bad-driver-tavern]
+    location: landmark-jacobs-tavern
   when:
     ru: "После Party Hard и до того, как начнёте Power Play."
     en: "After Party Hard and before you start Power Play."

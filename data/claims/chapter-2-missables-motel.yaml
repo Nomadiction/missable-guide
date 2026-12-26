@@ -135,14 +135,14 @@ claims:
 
   - id: motel-office-after-checking-out
     statement:
-      ru: "Позже, после Checking Out, можно вскрыть офис мотеля и забрать деньги, которые вы отдали Линде, и ожерелье, если долг остался неоплаченным."
-      en: "Later, after Checking Out, you can break into the motel office and take back the money you paid Linda, and the necklace if the debt was never paid."
+      ru: "После Checking Out номера мотеля закрыты, но в офис можно попасть и забрать деньги, которые вы отдали Линде, и ожерелье, если долг остался неоплаченным."
+      en: "After Checking Out the motel rooms are closed, but you can get into the office and take back the money you gave Linda, plus the necklace if the debt was never paid."
     status: disputed
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-25
+    checked_at: 2026-12-26
     sources:
       - source: gtawiki-starlet
         note: "Мотель закрыт, номера заколочены, но лобби открыто, деньги и ожерелье лежат в ящике офиса"

@@ -121,33 +121,57 @@ claims:
 
   - id: ch3-monty-pistol
     statement:
-      ru: "Пистолет Монти можно взять только во время The Missing Link: после первого врага вернитесь в комнату с фотографиями."
-      en: "You can only take Monty's pistol during The Missing Link: after the first enemy, go back to the room with the photos."
-    status: disputed
-    confidence: low
+      ru: "Во время The Missing Link пистолет Монти лежит на полу комнаты с фотографиями: после первого врага вернитесь за ним. Когда миссия закончится, в эту комнату не попасть."
+      en: "During The Missing Link, Monty's pistol is on the floor of the room with the photos: go back for it after the first enemy. Once the mission ends, you can't get into that room."
+    status: verified
+    confidence: medium
     spoiler: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-26
     sources:
+      - source: vgc-missing-link
+        note: "Пистолет на полу комнаты, забрать до выхода"
       - source: keengamer-ch3-missables
-        note: "Комната с фотографиями, пропадает с концом миссии"
+        note: "Комната с фотографиями, после миссии в неё не попасть, и пистолет пропадает"
       - source: beebom-ch3-missables
         note: "То же"
       - source: gameriv-monty-pistol
-        note: "Пропадает навсегда, помогает только старое сохранение"
+        note: "Забрать во время миссии"
+
+  - id: ch3-monty-pistol-later
+    statement:
+      ru: "Если не взять пистолет Монти на складе, он окажется у бассейна на Vespucci Island, где допрашивали Монти. По одному из источников, только если Монти погиб на допросе. Рядом аллигатор."
+      en: "If you leave Monty's pistol at the warehouse, it turns up by the pool on Vespucci Island where Monty was questioned. One source says only if Monty died during the questioning. There's an alligator nearby."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-weapon-variants
+        note: "У края бассейна, рядом аллигатор, если на допросе Монти погиб"
+      - source: gtaboom-missing-link
+        note: "У ступеней бассейна за домом на Vespucci Island, сначала убить аллигатора"
+      - source: gtawiki-missing-link
+        note: "Появляется у бассейна после миссии"
     variants:
       - statement:
-          ru: "Если не взять пистолет Монти на складе, он окажется у бассейна с аллигатором, где Рауль допрашивает Монти."
-          en: "If you don't take Monty's pistol at the warehouse, it turns up by the alligator pool where Raul questions Monty."
+          ru: "Если не взять пистолет Монти на складе, он пропадёт навсегда."
+          en: "If you leave Monty's pistol at the warehouse, it's gone for good."
         sources:
-          - source: powerpyx-weapon-variants
-            note: "У края бассейна, рядом аллигатор"
-          - source: gtaboom-missing-link
-            note: "У ступеней бассейна за домом на Vespucci Island"
-          - source: gtawiki-missing-link
-            note: "Появляется у бассейна после миссии"
+          - source: gameriv-monty-pistol
+            note: "Пропадает навсегда, помогает только старое сохранение"
+          - source: keengamer-ch3-missables
+            note: "Пропадает с концом миссии"
+          - source: beebom-ch3-missables
+            note: "То же"
+          - source: gamespot-unique-weapons
+            note: "Пропускается"
+          - source: outputlag-unique-weapons
+            note: "То же"
 
   - id: ch3-safe-word-kalinga
     statement:
@@ -280,34 +304,52 @@ claims:
 
   - id: ch3-trust-halifax
     statement:
-      ru: "Часть 3 линии Галифакса откроется, только если поверить ему в мотеле."
-      en: "Part 3 of Halifax's line only opens if you trust him at the motel."
+      ru: "Если поверить Галифаксу в мотеле, часть 3 откроется позже, после звонка Эвелин."
+      en: "If you trust Halifax at the motel, Part 3 opens later, after Evelyn's call."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: beebom-ch3-missables
+        note: "Доверие открывает часть 3"
+      - source: vgc-halifax
+        note: "То же"
+      - source: powerpyx-dubious-provenance
+        note: "Доверие открывает часть 3, она начинается со звонка Эвелин"
+      - source: keengamer-halifax
+        note: "Звонок Эвелин, потом часть 3"
+      - source: gtaboom-dubious-provenance
+        note: "После доверия ждал звонка больше четырёх игровых дней"
+
+  - id: ch3-halifax-refusal
+    statement:
+      ru: "Если не поверить Галифаксу в мотеле, погоня из части 3 начнётся сразу."
+      en: "If you don't trust Halifax at the motel, the Part 3 chase starts right away."
     status: disputed
     confidence: low
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-26
     sources:
-      - source: beebom-ch3-missables
-        note: "Доверие открывает часть 3"
-      - source: vgc-halifax
-        note: "Без доверия часть 3 не откроется"
-      - source: insidergaming-halifax
-        note: "Недоверие заканчивает миссию"
-      - source: powerpyx-dubious-provenance
-        note: "Доверие открывает часть 3"
+      - source: keengamer-halifax
+        note: "Оба ответа ведут к одной погоне"
+      - source: screenrant-ch3-missables
+        note: "Недоверие только ускоряет часть 3"
+      - source: gtaboom-dubious-provenance
+        note: "Без доверия миссия продолжается сразу"
     variants:
       - statement:
-          ru: "Часть 3 будет при любом ответе. Если Галифаксу не поверить, погоня начнётся сразу, без ожидания."
-          en: "Part 3 happens whichever you choose. If you don't trust Halifax, the chase starts right away, with no waiting."
+          ru: "Если не поверить Галифаксу в мотеле, часть 3 не откроется."
+          en: "If you don't trust Halifax at the motel, Part 3 never opens."
         sources:
-          - source: keengamer-halifax
-            note: "Оба ответа ведут к одной погоне"
-          - source: screenrant-ch3-missables
-            note: "Недоверие только ускоряет часть 3"
-          - source: gtaboom-dubious-provenance
-            note: "Без доверия миссия продолжается сразу"
+          - source: vgc-halifax
+            note: "Без доверия часть 3 не откроется"
+          - source: insidergaming-halifax
+            note: "Недоверие заканчивает миссию"
 
   - id: ch3-dealers-choice
     statement:

@@ -551,13 +551,70 @@
     en: "You can't go back to the room."
     claims: [motel-shotgun, checking-out-point-of-no-return]
   tip:
-    ru: "Какой это дробовик, источники спорят: обычный Moreland 850 или уникальный Gutterball Moreland 850."
-    en: "Sources disagree on which shotgun it is: a standard Moreland 850 or the unique Gutterball Moreland 850."
-    claims: [ch2-motel-shotgun-model]
+    ru: "Какой это дробовик, источники спорят: обычный Moreland 850 или уникальный Gutterball Moreland 850. Gutterball лежит ещё и в Kingpin Bowling в Port Gellhorn."
+    en: "Sources disagree on which shotgun it is: a standard Moreland 850 or the unique Gutterball Moreland 850. There is a Gutterball at Kingpin Bowling in Port Gellhorn too."
+    claims: [ch2-motel-shotgun-model, unique-gang-operation-variants]
   mark:
     fact: motel-shotgun
   covers:
     facts:
       - ch2-motel-shotgun-model
+  spoiler: 2
+  chapter_min: 2
+
+- id: get-ready-to-leave-motel
+  topic: chapter-2-cars-money
+  title:
+    ru: "Накопите $15 000 и закончите дела в мотеле"
+    en: "Save $15,000 and finish up at the motel"
+  why:
+    ru: "Без $15 000 финал главы 2 не откроется, а после него номер в мотеле закроется навсегда."
+    en: "The Chapter 2 finale won't open without $15,000, and after it the motel room is closed for good."
+    claims: [prepare-for-vice-city-15000, checking-out-point-of-no-return]
+  steps:
+    - n: 1
+      ru: "Пройдите то, что пропадёт: долг Линде в Behind on Payments, поручения Люсии Pick Up a Gun, New Look и How Do I Look?, ограбление Hit Avery Pawn и Impounded Vehicle. Заберите и пять коллекционных предметов мотеля."
+      en: "Do the jobs you would lose: Linda's bill in Behind on Payments, Lucia's errands Pick Up a Gun, New Look and How Do I Look?, the robbery Hit Avery Pawn, and Impounded Vehicle. Pick up the five motel collectibles too."
+      claims: [ch2-behind-on-payments-deadline, lucia-errands-before-checking-out, bowling-pawn-robberies, ch2-impounded-vehicle-deadline, starlet-collectibles]
+    - n: 2
+      ru: "Пройдите Afternoon Delight: после неё Вики переведёт $10 000."
+      en: "Finish Afternoon Delight: Vicki sends you $10,000 after it."
+      claims: [ch2-mission-money]
+    - n: 3
+      ru: "Держите $15 000 на счёте BuckMe: наличные не считаются. Внести их можно в банкомате: треугольник, Deposit, сумма и Confirm."
+      en: "Keep the $15,000 in your BuckMe account: cash doesn't count. Pay it in at an ATM: Triangle, Deposit, an amount and Confirm."
+      claims: [prepare-for-vice-city-banked, money-atm-deposit]
+    - n: 4
+      ru: "Сохранитесь в отдельный слот: Options, вкладка Game, Save Game."
+      en: "Save to a separate slot: Options, the Game tab, Save Game."
+      claims: [save-menu-path]
+    - n: 5
+      ru: "Начните Checking Out. Глава закончится у двери ванной в номере, до неё ещё можно передумать."
+      en: "Start Checking Out. The chapter ends at the bathroom door in the room, and until then you can still change your mind."
+      claims: [checking-out-bathroom-door]
+  where:
+    ru: "Мотель Starlet на трассе US-183, к востоку от Port Gellhorn."
+    en: "The Starlet Motel on US-183, east of Port Gellhorn."
+    claims: [ch2-starlet-place]
+  when:
+    ru: "До миссии Checking Out."
+    en: "Before the mission Checking Out."
+    claims: [checking-out-point-of-no-return]
+    before: checking-out
+  if_missed:
+    ru: "Поручения из первого шага пропадут насовсем, а номер в мотеле закроется."
+    en: "You lose the jobs from step 1 for good, and the motel room closes."
+    claims: [ch2-behind-on-payments-deadline, lucia-errands-before-checking-out, bowling-pawn-robberies, ch2-impounded-vehicle-deadline, checking-out-point-of-no-return]
+  tip:
+    ru: "Тратить деньги перед финалом не нужно: они перейдут в главу 3. Зарегистрированные машины тоже, но сначала их придётся забрать со штрафстоянки через телефон."
+    en: "You don't need to spend your money before the finale: it carries over to Chapter 3. So do registered cars, but you first have to get them out of the impound lot with your phone."
+    claims: [ch2-money-kept, ch2-registered-cars-kept]
+  mark:
+    fact: prepare-for-vice-city-15000
+  covers:
+    facts:
+      - prepare-for-vice-city-banked
+      - ch2-money-kept
+      - ch2-registered-cars-kept
   spoiler: 2
   chapter_min: 2

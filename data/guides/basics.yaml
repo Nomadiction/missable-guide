@@ -1,0 +1,255 @@
+- id: save-before-a-choice
+  topic: saves-replay
+  title:
+    ru: "Сохранитесь перед важным выбором"
+    en: "Save before a big choice"
+  why:
+    ru: "Пройденную миссию не переиграть: вернуться к ней можно только через старое сохранение."
+    en: "You can't replay a finished mission: the only way back is an older save."
+    claims: [no-mission-replay]
+  steps:
+    - n: 1
+      ru: "Сохраняйтесь до миссии, в которой будет выбор. Во время миссии, боя и погони пункт Save Game серый."
+      en: "Save before you start the mission with the choice. During a mission, a fight or a chase, Save Game is grayed out."
+      claims: [save-blocked-situations]
+    - n: 2
+      ru: "Не оставляйте добычу в багажнике незарегистрированной машины: после загрузки пропадёт и машина, и груз."
+      en: "Don't leave loot in the trunk of an unregistered car: after loading, both the car and the loot are gone."
+      claims: [save-load-unregistered-lost]
+    - n: 3
+      ru: "Нажмите Options, откройте вкладку Game, выберите Save Game и пустой слот."
+      en: "Press Options, open the Game tab, choose Save Game and pick an empty slot."
+      claims: [save-menu-path]
+    - n: 4
+      ru: "Чтобы вернуться к выбору, сначала запишите текущую игру в свободный слот. Потом откройте Load Game и загрузите старое сохранение."
+      en: "To go back to the choice, first save your current game to a spare slot. Then open Load Game and load the older save."
+      claims: [save-load-overwrites-autosave, save-menu-path]
+  when:
+    ru: "После пролога, когда Джейсон придёт в свой дом у пристани. Раньше работает только автосохранение."
+    en: "After the prologue, once Jason reaches his house by the marina. Before that, only the autosave works."
+    claims: [save-prologue-locked]
+  if_missed:
+    ru: "Останется только автосохранение, а оно перезаписывается после миссий, смерти и ареста."
+    en: "You're left with the autosave, and it's overwritten after missions, deaths and arrests."
+    claims: [save-autosave-when, save-autosave-wasted-busted]
+  tip:
+    ru: "Ручных слотов 15, так что старые сохранения можно не затирать."
+    en: "There are 15 manual slots, so you don't have to overwrite old saves."
+    claims: [save-slot-total]
+  mark:
+    fact: save-menu-path
+  covers:
+    facts:
+      - save-blocked-situations
+      - save-load-overwrites-autosave
+      - save-load-unregistered-lost
+      - save-prologue-locked
+      - save-slot-total
+  spoiler: 1
+  chapter_min: 1
+
+- id: heal-in-a-shootout
+  topic: combat-health
+  title:
+    ru: "Вылечитесь в перестрелке"
+    en: "Heal during a shootout"
+  why:
+    ru: "Само здоровье восстанавливается только частично, и то пока по вам не попадают."
+    en: "Health comes back on its own only partly, and only while you avoid damage."
+    claims: [health-regen-partial]
+  steps:
+    - n: 1
+      ru: "Перед боем поешьте то, что помечено сердцем: здоровье может подняться выше обычного максимума. В своём убежище еда из холодильника бесплатная."
+      en: "Before the fight, eat something with a heart icon: it can raise your health above the usual maximum. Food from the fridge in your own safehouse is free."
+      claims: [food-heart-icon, safehouse-free-food]
+    - n: 2
+      ru: "Наденьте бронежилет: удерживайте L1, кнопкой R1 перейдите на вкладку Items, выберите нижний левый слот и нажмите крест."
+      en: "Put on body armor: hold L1, press R1 to reach the Items tab, pick the bottom-left slot and press Cross."
+      claims: [armor-equip-steps]
+    - n: 3
+      ru: "Возьмите с собой Zombix, каждый герой носит до пяти бутылок. В магазинах он стоит, например, $15."
+      en: "Stock up on Zombix: each character can carry up to five bottles. Shops sell it for $15, for example."
+      claims: [zombix-carry-five, zombix-heal]
+    - n: 4
+      ru: "Когда здоровья мало, спрячьтесь в укрытие (R1) и только потом выпейте Zombix: L1 и квадрат. Он лечит полностью."
+      en: "When you're low, get into cover (R1) first, then take Zombix with L1 and Square. It heals you fully."
+      claims: [zombix-takes-a-second, zombix-heal, zombix-full-heal-found, controls-default-on-foot]
+    - n: 5
+      ru: "Zombix кончился? Возьмите Adrenaline из колеса снаряжения (L1): он ненадолго восполнит здоровье и снизит урон. Аптечка на месте лечит сразу."
+      en: "Out of Zombix? Take Adrenaline from the equipment wheel (L1): for a short time it restores health and cuts damage. A first-aid kit on the spot heals at once."
+      claims: [adrenaline-effect, first-aid-kits]
+    - n: 6
+      ru: "После боя доберите здоровье едой или сном в своём убежище."
+      en: "After the fight, get the rest back with food or sleep at your safehouse."
+      claims: [health-regen-partial, sleep-restores-health]
+  where:
+    ru: "Zombix продают в магазинах. Бесплатно его можно найти в аптечках, больницах и машинах скорой помощи."
+    en: "Shops sell Zombix. You can also find it for free in first-aid kits, hospitals and ambulances."
+    claims: [zombix-heal, zombix-full-heal-found]
+  tip:
+    ru: "Разбитый бронежилет замените запасным из колеса или из багажника своей машины: туда входит до трёх."
+    en: "Swap a broken vest for a spare from the wheel or from your own car's trunk, which holds up to three."
+    claims: [armor-spare-swap]
+  mark:
+    fact: zombix-full-heal-found
+  covers:
+    facts:
+      - health-regen-partial
+      - food-heart-icon
+      - zombix-carry-five
+      - zombix-takes-a-second
+      - zombix-heal
+      - adrenaline-effect
+      - first-aid-kits
+      - armor-equip-steps
+      - armor-spare-swap
+  spoiler: 1
+  chapter_min: 1
+
+- id: get-past-a-hard-mission
+  topic: saves-replay
+  title:
+    ru: "Пройдите миссию, на которой застряли"
+    en: "Get past a mission you're stuck on"
+  why:
+    ru: "Уровней сложности в игре нет, но её можно облегчить. Оценок за миссии не ставят, поэтому помощь ничего не испортит."
+    en: "There are no difficulty levels, but you can make the game easier. Missions have no ratings, so help won't spoil your score."
+    claims: [accessible-combat, save-no-medals]
+  steps:
+    - n: 1
+      ru: "После провала нажмите крест: миссия продолжится с контрольной точки, а не с начала."
+      en: "After you fail, press Cross: you go on from the checkpoint, not from the start."
+      claims: [save-fail-screen-buttons]
+    - n: 2
+      ru: "Тяжело в бою? Включите Accessible Combat в Settings > Gameplay: у врагов станет меньше здоровья, а вы будете получать меньше урона."
+      en: "Fights too hard? Turn on Accessible Combat in Settings > Gameplay: enemies have less health and you take less damage."
+      claims: [accessible-combat]
+    - n: 3
+      ru: "Не попадаете? В Gameplay > Combat > Targeting вместо Partial выберите Lock-On и настройте силу Aim Assist."
+      en: "Missing your shots? In Gameplay > Combat > Targeting, switch from Partial to Lock-On, then adjust the strength of Aim Assist."
+      claims: [setting-targeting-default-partial, aim-assist-options]
+    - n: 4
+      ru: "Не выходит замок, сейф или другая мини-игра? На вкладке Gameplay включите Simplified Mini Games."
+      en: "Stuck on a lock, a safe or another mini-game? Turn on Simplified Mini Games in the Gameplay tab."
+      claims: [save-simplified-minigames]
+    - n: 5
+      ru: "Всё равно не получается? На экране провала нажмите квадрат: Skip Checkpoint перенесёт вас к следующей контрольной точке. Она бывает ещё до трудного места, тогда нажмите ещё раз."
+      en: "Still stuck? Press Square on the fail screen: Skip Checkpoint takes you to the next checkpoint. It may still be before the hard part, so skip again if needed."
+      claims: [save-fail-screen-buttons, save-skip-checkpoint]
+  tip:
+    ru: "Skip Checkpoint есть только на экране провала, в меню паузы его не ищите. Accessible Combat потом можно выключить в любой момент."
+    en: "Skip Checkpoint is only on the fail screen, not in the pause menu. You can turn Accessible Combat off again at any time."
+    claims: [save-skip-checkpoint, accessible-combat-anytime]
+  mark:
+    fact: save-skip-checkpoint
+  covers:
+    facts:
+      - save-fail-screen-buttons
+      - save-simplified-minigames
+      - accessible-combat
+      - accessible-combat-anytime
+  spoiler: 1
+  chapter_min: 1
+
+- id: sleep-until-night
+  topic: photo-weather-time
+  title:
+    ru: "Перемотайте время до ночи или утра"
+    en: "Skip ahead to night or morning"
+  why:
+    ru: "Часть заданий идёт только ночью, например цепочка Кирка про Skunk Ape. И полиция ночью приезжает медленнее."
+    en: "Some jobs run only at night, such as Kirk's Skunk Ape chain. Police also respond more slowly at night."
+    claims: [kirk-night-meet, night-police]
+  steps:
+    - n: 1
+      ru: "Посмотрите время: достаньте телефон (вверх на крестовине)."
+      en: "Check the time: take out your phone (D-pad up)."
+      claims: [clock-on-phone]
+    - n: 2
+      ru: "Откройте карту и поищите значки с песочными часами. У этих заданий есть срок, и пока вы спите, их можно упустить."
+      en: "Open the map and look for hourglass icons. Those jobs are timed, and you can miss them while you sleep."
+      claims: [sleep-hourglass-risk]
+    - n: 3
+      ru: "Поезжайте в текущее убежище и лягте на кровать (Rest). В других местах спать нельзя."
+      en: "Go to your current safehouse and lie on the bed (Rest). You can't sleep anywhere else."
+      claims: [sleep-own-safehouse-only, sleep-how]
+    - n: 4
+      ru: "Нажмите квадрат (Sleep) и крестовиной вверх и вниз выберите время. Morning это около 7:00, Noon около 12:30, Evening около 18:00, Night полночь."
+      en: "Press Square (Sleep) and pick the time with D-pad up and down. Morning is about 7 AM, Noon about 12:30 PM, Evening about 6 PM and Night is midnight."
+      claims: [sleep-how, sleep-four-presets, sleep-preset-times]
+    - n: 5
+      ru: "Нужен другой час? Подождите: игровой час идёт 6 минут."
+      en: "Need a different hour? Wait it out: an in-game hour takes 6 minutes."
+      claims: [day-length, sleep-preset-times]
+  where:
+    ru: "Кровать в текущем убежище. С каждой главой оно меняется."
+    en: "The bed in your current safehouse, which changes with the chapter."
+    claims: [sleep-own-safehouse-only]
+  tip:
+    ru: "Заодно сон восстановит здоровье и даст бонус к выносливости."
+    en: "Sleep also restores your health and gives you a stamina bonus."
+    claims: [sleep-restores-health, sleep-stamina-effect]
+  mark:
+    fact: sleep-how
+  covers:
+    facts:
+      - sleep-four-presets
+      - sleep-preset-times
+      - sleep-own-safehouse-only
+      - sleep-hourglass-risk
+      - clock-on-phone
+      - day-length
+  spoiler: 1
+  chapter_min: 1
+
+- id: keep-spare-outfits
+  topic: shops-appearance
+  title:
+    ru: "Держите запасную одежду в багажнике"
+    en: "Keep spare outfits in your trunk"
+  why:
+    ru: "Полиция запоминает одежду. Чтобы вас перестали по ней узнавать, нужно переодеться целиком."
+    en: "The police remember what you wear. To stop them recognizing it, you have to change your whole outfit."
+    claims: [wanted-heat-icons, wanted-change-clothes]
+  steps:
+    - n: 1
+      ru: "Зарегистрируйте машину у Мозеса в Port Gellhorn: в чужой машине наряды не хранятся."
+      en: "Register a car with Moses in Port Gellhorn: outfits don't stay in a car that isn't yours."
+      claims: [registration-unlocks-ch2, trunk-registered-only]
+    - n: 2
+      ru: "Купите недорогую одежду, например в Bargain World или Dr Froogal. Купленное остаётся у вас."
+      en: "Buy some cheap clothes, for example at Bargain World or Dr Froogal. What you buy stays yours."
+      claims: [clothes-store-chains, clothes-once-hair-again]
+    - n: 3
+      ru: "Зайдите в примерочную магазина или спортзала и положите наряды в багажник. Помещается пять."
+      en: "Use the changing room in a clothing store or gym to load outfits into the trunk. It holds five."
+      claims: [store-changing-rooms, trunk-registered-only]
+    - n: 4
+      ru: "Если под звёздами появился значок одежды, скройтесь из виду и переоденьтесь из багажника целиком: одной вещи мало."
+      en: "If the clothing icon shows under the stars, get out of sight and change your whole outfit from the trunk: one item isn't enough."
+      claims: [wanted-heat-icons, wanted-change-clothes, wanted-escape-order]
+    - n: 5
+      ru: "Если появился значок лица, наденьте аксессуар или смените причёску."
+      en: "If the face icon shows, put on an accessory or change your hair."
+      claims: [wanted-face-icon]
+  when:
+    ru: "С главы 2: раньше машину не зарегистрировать."
+    en: "From Chapter 2: you can't register a car before that."
+    claims: [registration-unlocks-ch2]
+  if_missed:
+    ru: "Если машину разбили или увезли на штрафстоянку, до нарядов не добраться."
+    en: "If the car is wrecked or impounded, you can't get to the outfits."
+    claims: [trunk-registered-only]
+  tip:
+    ru: "Без запасной одежды зайдите в любой магазин одежды и пригрозите продавцу оружием: он отдаст одноразовый наряд."
+    en: "No spare outfit? Threaten the staff in any clothing store with a weapon and take a throwaway one."
+    claims: [throwaway-outfit]
+  mark:
+    fact: trunk-registered-only
+  covers:
+    facts:
+      - store-changing-rooms
+      - throwaway-outfit
+      - clothes-once-hair-again
+  spoiler: 2
+  chapter_min: 2

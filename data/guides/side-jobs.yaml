@@ -143,9 +143,9 @@
       en: "Turn on Focus (L3 and R3 together) to see the mines, and shoot down the drones: first two, then three more."
       claims: [sf-freddie-second-entry, sf-freddie-drones, focus-l3-r3]
     - n: 6
-      ru: "Останьтесь с Фредди на время урагана, и машина ваша. О деньгах источники спорят: одни пишут, что за это дают от $5 000 до $10 000, другие, что деньги, около $6 250, получит только тот, кто уйдёт."
-      en: "Stay with Freddie through the hurricane and the car is yours. Sources disagree on the money: some say staying pays $5,000 to $10,000, others that only leaving pays, about $6,250."
-      claims: [sf-freddie-money, sf-freddie-bunny-pjs]
+      ru: "Переждите ураган вместе с Фредди и заберите его Benefactor Dubsta."
+      en: "Wait out the hurricane with Freddie and take his Benefactor Dubsta."
+      claims: [sf-freddie, sf-freddie-bunny-pjs]
   where:
     ru: "Северный берег Lake Leonida."
     en: "The north shore of Lake Leonida."
@@ -155,9 +155,9 @@
     en: "In any chapter, as either character. Hurricanes then become part of the weather for good."
     claims: [sf-freddie-any-chapter, sf-freddie]
   tip:
-    ru: "Пижаму Bunny PJs получит только Люсия, поэтому ради неё играйте за неё."
-    en: "Only Lucia can get the Bunny PJs, so play as her if you want them."
-    claims: [sf-freddie-bunny-pjs]
+    ru: "Пижаму Bunny PJs получит только Люсия, поэтому ради неё играйте за неё. О деньгах источники спорят: одни пишут, что платят тому, кто остался, другие, что около $6 250 получит тот, кто уйдёт."
+    en: "Only Lucia can get the Bunny PJs, so play as her if you want them. Sources disagree on the money: some say you get paid for staying, others that leaving pays about $6,250."
+    claims: [sf-freddie-bunny-pjs, sf-freddie-money]
   mark:
     fact: sf-freddie
   covers:
@@ -201,16 +201,16 @@
     - n: 5
       ru: "Игра переключит вас на второго героя. В шахте у Dawson Dam разберите камни, освободите напарника и догоните Алвана. Осмотритесь по пути: одни источники находят там Island Poacher FF-50, Mahi Nipper .38 и Mason and Keen Longshot, другие пишут, что оружия там нет."
       en: "The game switches you to the other character. In the mine near Dawson Dam, clear the rocks, free your partner and go after Alvan. Look around on the way: some sources find the Island Poacher FF-50, Mahi Nipper .38 and Mason and Keen Longshot there, others say there are no weapons."
-      claims: [sf-alvan-mine, sf-alvan-alone-loot]
+      claims: [sf-alvan-mine, sf-alvan-mine-guns]
   where:
     ru: "Port Gellhorn и окрестности, финал в шахте в округе Lummox."
     en: "Port Gellhorn and the area around it, with the finale in a mine in Lummox County."
     claims: [sf-alvan, sf-alvan-mine]
     location: safehouse-starlet-motel
   when:
-    ru: "С главы 2. Плакат осмотрите до Checking Out: откроется ли офис мотеля потом, источники спорят."
-    en: "From Chapter 2. Look at the poster before Checking Out: sources disagree on whether you can get into the motel office later."
-    claims: [sf-alvan, motel-office-after-checking-out]
+    ru: "С главы 2. Плакат висит в офисе мотеля Starlet, поэтому осмотрите его до Checking Out, пока вы там живёте."
+    en: "From Chapter 2. The poster hangs in the Starlet Motel office, so look at it before Checking Out, while you still live there."
+    claims: [sf-alvan, sf-alvan-tip-line, checking-out-point-of-no-return]
   if_missed:
     ru: "Придёте вдвоём, и шахты не будет."
     en: "Come with your partner and there's no mine."
@@ -229,6 +229,7 @@
       - sf-alvan-three-spots
       - sf-alvan-report-body
       - sf-alvan-mine
+      - sf-alvan-mine-guns
       - sf-alvan-relationship
   spoiler: 2
   chapter_min: 2
@@ -408,3 +409,54 @@
       - ch4-shayna-leave
   spoiler: 2
   chapter_min: 3
+
+- id: clear-gang-site-quietly
+  topic: gang-operations
+  title:
+    ru: "Зачистите точку банды тихо"
+    en: "Clear a gang site quietly"
+  why:
+    ru: "Скрытность и нелетальные приёмы улучшают Criminal Profile."
+    en: "Stealth and non-lethal takedowns improve your Criminal Profile."
+    claims: [profile-what-improves]
+  steps:
+    - n: 1
+      ru: "Поставьте на оружие глушитель в Ammu-Nation. Он по карману уже в начале игры."
+      en: "Fit a suppressor to your gun at Ammu-Nation. You can afford one from the start."
+      claims: [weapons-attachments, weapons-first-suppressor]
+    - n: 2
+      ru: "На карте откройте Robberies, затем Illegal Operations, и наведите курсор на точку: увидите, какие ценности нужно забрать."
+      en: "On the map, open Robberies, then Illegal Operations, and hover over the site to see which valuables to take."
+      claims: [gang-ops-map-filter, gang-op-key-valuables]
+    - n: 3
+      ru: "Подходите пригнувшись (круг) и прячьтесь в укрытие (R1)."
+      en: "Move in crouched (Circle) and use cover (R1)."
+      claims: [stealth-takedown, controls-default-on-foot]
+    - n: 4
+      ru: "Подзовите охранника: прицельтесь в него (L2) и, когда появится Whistle, нажмите треугольник. Он может подойти проверить, что за шум."
+      en: "Lure a guard: aim at him (L2) and press Triangle when Whistle appears. He may come over to check the noise."
+      claims: [whistle-lure-guard]
+    - n: 5
+      ru: "Зайдите ему за спину, удерживайте R2 и жмите квадрат: это тихий приём."
+      en: "Get behind him, hold R2 and tap Square for a stealth takedown."
+      claims: [stealth-takedown]
+    - n: 6
+      ru: "Если вас заметили, включите Focus (L3 и R3 вместе) и стреляйте по жёлтым точкам: враг выйдет из боя живым."
+      en: "If they spot you, turn on Focus (L3 and R3 together) and shoot the yellow points: the enemy is out of the fight but alive."
+      claims: [focus-l3-r3, focus-yellow-red-zones]
+    - n: 7
+      ru: "Заберите все ценности из списка, иначе точку не засчитают."
+      en: "Take every valuable on the list, or the site won't count."
+      claims: [gang-op-key-valuables]
+  tip:
+    ru: "Глушитель даёт время, но не прячет вас совсем: если о стрельбе сообщат, полиция приедет."
+    en: "A suppressor buys you time but doesn't hide you completely: if someone reports the shots, the police come."
+    claims: [weapons-suppressor-police]
+  mark:
+    fact: stealth-takedown
+  covers:
+    facts:
+      - whistle-lure-guard
+      - focus-yellow-red-zones
+  spoiler: 2
+  chapter_min: 2

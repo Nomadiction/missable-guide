@@ -10,6 +10,7 @@ import { applyMarkReplacements } from './applyMarkReplacements';
 import { COLLECTIBLE_KIND, FACT_KIND, GUIDE_KIND, LOCATION_KIND, MISSION_KIND } from './constants/replacementKinds';
 import {
   FACTS_KEY,
+  FACTS_MAX_PARTS,
   LOCATIONS_KEY,
   LOCATIONS_MAX_PARTS,
   MISSIONS_KEY,
@@ -45,7 +46,7 @@ const STEPS: RecordRules<StepMasks> = {
 };
 const DONE_MARKS = { join: joinIdChanges, empty: [] };
 const MISSIONS: RecordRules<string[]> = { ...createDoneMarkStore(MISSIONS_KEY), ...DONE_MARKS };
-const FACTS: RecordRules<string[]> = { ...createDoneMarkStore(FACTS_KEY), ...DONE_MARKS };
+const FACTS: RecordRules<string[]> = { ...createDoneMarkStore(FACTS_KEY, FACTS_MAX_PARTS), ...DONE_MARKS };
 const LOCATIONS: RecordRules<string[]> = { ...createDoneMarkStore(LOCATIONS_KEY, LOCATIONS_MAX_PARTS), ...DONE_MARKS };
 
 // What every record offers whatever it holds, so the notices and retries treat counts and marks alike.

@@ -426,6 +426,7 @@
   claims:
   - ch3-halifax-finish-in-chapter
   - ch3-trust-halifax
+  - ch3-halifax-refusal
   chapter: chapter-3
   type: optional
   giver: Halifax

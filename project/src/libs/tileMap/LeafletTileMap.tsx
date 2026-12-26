@@ -96,7 +96,10 @@ export default function LeafletTileMap({
         }
         // The cards of the last pick would lie over the points that come into view.
         clearPick();
-        map.setView(boundPoints(group.points).getCenter(), zoom);
+        const { topLeft, bottomRight } = readFitPadding(map);
+        const openShift = bottomRight.subtract(topLeft).divideBy(2);
+        const middle = map.project(boundPoints(group.points).getCenter(), zoom).add(openShift);
+        map.setView(map.unproject(middle, zoom), zoom);
       });
       marker.addTo(markers);
     }
@@ -267,17 +270,26 @@ function fitSpots(map: L.Map, spots: TileMapSpot[], motion: L.PanOptions): void 
     map.fitBounds(STATE_BOUNDS, motion);
     return;
   }
-  const [paddingTop, paddingBottom] = limitFitPadding(
+  const { topLeft, bottomRight } = readFitPadding(map);
+  map.fitBounds(boundPoints(spots), {
+    paddingTopLeft: topLeft,
+    paddingBottomRight: bottomRight,
+    maxZoom: POINT_ZOOM,
+    ...motion,
+  });
+}
+
+// Room to leave around points, so that none of them ends up under what the screen lays over the map.
+function readFitPadding(map: L.Map): { topLeft: L.Point; bottomRight: L.Point } {
+  const [top, bottom] = limitFitPadding(
     map.getSize().y,
     FIT_PADDING_PX + readCovered(map, 'top'),
     FIT_PADDING_PX + readCovered(map, 'bottom'),
   );
-  map.fitBounds(boundPoints(spots), {
-    paddingTopLeft: [FIT_PADDING_PX, paddingTop],
-    paddingBottomRight: [FIT_PADDING_PX + readCovered(map, 'right'), paddingBottom],
-    maxZoom: POINT_ZOOM,
-    ...motion,
-  });
+  return {
+    topLeft: L.point(FIT_PADDING_PX, top),
+    bottomRight: L.point(FIT_PADDING_PX + readCovered(map, 'right'), bottom),
+  };
 }
 
 // How much of the map's edge the screen covers with its own controls, as the screen's styles tell in pixels.
@@ -294,8 +306,9 @@ function findOpeningZoom(map: L.Map, { points }: PointGroup): number | null {
   if (points.length === 1) {
     return null;
   }
-  const padding = L.point(2 * FIT_PADDING_PX, 2 * FIT_PADDING_PX);
-  return findGroupZoom(points, map.getZoom(), map.getBoundsZoom(boundPoints(points), false, padding));
+  const { topLeft, bottomRight } = readFitPadding(map);
+  const fitZoom = map.getBoundsZoom(boundPoints(points), false, topLeft.add(bottomRight));
+  return findGroupZoom(points, map.getZoom(), fitZoom);
 }
 
 function buildMarker(group: PointGroup, isPicked: boolean): L.Marker {

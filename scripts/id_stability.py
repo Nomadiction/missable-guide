@@ -30,10 +30,12 @@ DATASET_FIELDS = {"facts": "claims"}
 REPLACEMENTS_KEY = "replacements"
 # Fields every replacement carries, all of them text.
 REPLACEMENT_FIELDS = ("kind", "old", "new")
-# Characters one CloudStorage value holds. The app keeps every done id of one kind in one value, map points in up to
-# MAP_POINT_PARTS of them: LOCATIONS_MAX_PARTS of project/src/libs/progress/constants/progressKey.ts.
+# Characters one CloudStorage value holds. The app keeps every done id of one kind in one value, and those of the kinds
+# below in up to this many: LOCATIONS_MAX_PARTS and FACTS_MAX_PARTS of
+# project/src/libs/progress/constants/progressKey.ts.
 CLOUD_VALUE_LIMIT = 4096
 MAP_POINT_PARTS = 4
+MARKABLE_FACT_PARTS = 2
 # Room the app leaves in a part for the number of parts: COUNT_ROOM of project/src/libs/progress/createDoneMarkStore.ts.
 PART_COUNT_ROOM = 4
 # Two brackets of a list and a comma.
@@ -87,7 +89,7 @@ def check_mark_storage(dataset: Dataset) -> list[str]:
     """Return a line for each kind of done marks that would not fit the CloudStorage values it is kept in."""
     return [
         *_check_mark_size("missions", list(dataset.missions)),
-        *_check_mark_size("missable and guide facts", _collect_markable_fact_ids(dataset)),
+        *_check_mark_size("missable and guide facts", _collect_markable_fact_ids(dataset), MARKABLE_FACT_PARTS),
         *_check_mark_size("map points", list(dataset.locations), MAP_POINT_PARTS),
         *_check_mark_size("guide steps", _build_full_step_masks(dataset)),
     ]

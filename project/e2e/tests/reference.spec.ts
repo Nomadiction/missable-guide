@@ -84,16 +84,16 @@ test('a place without points tells what is known about it and leads on to the se
 }) => {
   const settings = buildStoredSettings('ru', 'done', 'all');
   await page.addInitScript(([key, value]) => localStorage.setItem(key, value), [SETTINGS_KEY, settings] as const);
-  await page.goto('./#/map/belville');
+  await page.goto('./#/map/decor-district');
   await expect(page.getByRole('region', { name: 'Что известно' }).getByRole('article').first()).toBeVisible();
   await expect(page.getByRole('region', { name: 'По шагам' }).getByRole('article').first()).toBeVisible();
   await expect(page.locator('.tile-map')).toHaveCount(0);
-  await page.getByRole('link', { name: 'Искать "Belville"' }).click();
+  await page.getByRole('link', { name: 'Искать "Decor District"' }).click();
   await expect(page.getByRole('heading', { level: 1, name: 'Поиск' })).toBeVisible();
-  await expect(page.getByRole('region', { name: 'Факты' }).getByText('Belville').first()).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Факты' }).getByText('Decor District').first()).toBeVisible();
   await page.goBack();
-  await page.getByRole('link', { name: 'Округ Leonard на карте' }).click();
-  await expect(page.getByRole('heading', { level: 1, name: 'Округ Leonard' })).toBeVisible();
+  await page.getByRole('link', { name: 'Vice City на карте' }).click();
+  await expect(page.getByRole('heading', { level: 1, name: 'Vice City' })).toBeVisible();
   await expect(page.locator('.tile-map-marker').first()).toBeVisible();
 });
 

@@ -306,8 +306,8 @@
       en: "Scan the fifth Reynolds Kit Car in the SCOOP container on the beach at Wild Hog Point, west of Port Gellhorn. It opens with the Cut-off Tool, which you get in the story in Chapter 3."
       claims: [wyman-kit-car-wrecks, wyman-kit-car-cutter]
     - n: 8
-      ru: "Дождитесь звонка Уаймана и заплатите за '72 Deviant: для неё ничего сканировать не надо. По двум гайдам она стоит $1 000, по третьему $1 500."
-      en: "Wait for Wyman's call and pay for the '72 Deviant: it needs no scans. Two guides put it at $1,000, a third at $1,500."
+      ru: "Дождитесь звонка Уаймана и заплатите за '72 Deviant: для неё ничего сканировать не надо. Держите на счету $1 500, хотя часть гайдов называет $1 000."
+      en: "Wait for Wyman's call and pay for the '72 Deviant: it needs no scans. Keep $1,500 in your account, though some guides say $1,000."
       claims: [wyman-deviant-price, wyman-deviant-call, story-wyman-classic-cars]
     - n: 9
       ru: "Заберите готовые машины на свалке Уаймана у Capri и зарегистрируйте те, что хотите вызывать через Scooter Bros."
@@ -418,8 +418,8 @@
       en: "Take out your phone (D-pad up), open Vice City Real Estate and buy the cheapest ones: Mitchell Auto Center for $5,000, Persistence Road for $9,500 and 7th Avenue for $15,000."
       claims: [controls-default-general, garages-for-sale-eight, garage-price-list]
     - n: 3
-      ru: "Купите Store n' Bolt за $21 000. Если в приложении его нет, вернитесь к нему в главе 3: источники расходятся, когда он появляется."
-      en: "Buy Store n' Bolt for $21,000. If the app doesn't list it, come back in Chapter 3: sources disagree on when it appears."
+      ru: "Купите Store n' Bolt за $21 000. Если в приложении его нет, вернитесь к нему в главе 3."
+      en: "Buy Store n' Bolt for $21,000. If the app doesn't list it, come back for it in Chapter 3."
       claims: [garage-price-list, garages-unlock-gradually]
     - n: 4
       ru: "Купите Wyatt Motors за $27 000 и Vela Rota Drive за $30 000."
@@ -575,3 +575,105 @@
       - vehicles-tuning-lost-unregistered
   spoiler: 2
   chapter_min: 2
+
+- id: let-the-car-drive
+  topic: map-navigation
+  title:
+    ru: "Включите автовождение"
+    en: "Let the car drive itself"
+  why:
+    ru: "Можно ехать через всю карту и не держать руль: машина сама довезёт до точки."
+    en: "You can cross the map without steering: the car takes you to the marker itself."
+    claims: [autodrive-how]
+  steps:
+    - n: 1
+      ru: "Откройте Settings > Gameplay и поставьте Auto Drive на Unrestricted."
+      en: "Open Settings > Gameplay and set Auto Drive to Unrestricted."
+      claims: [autodrive-how]
+    - n: 2
+      ru: "Откройте карту и нажмите крест на нужной точке: появится маршрут."
+      en: "Open the map and press Cross on the place you need: a route appears."
+      claims: [map-set-destination]
+    - n: 3
+      ru: "В машине включите кинокамеру: крестовина вниз и Options."
+      en: "In the vehicle, turn on the cinematic camera: D-pad down and Options."
+      claims: [autodrive-how]
+    - n: 4
+      ru: "Удерживайте круг, и машина поедет сама. Чтобы ехать быстрее, нажимайте R2."
+      en: "Hold Circle and the car drives itself. Use R2 to speed up."
+      claims: [autodrive-how]
+    - n: 5
+      ru: "Чтобы снова рулить самому, ещё раз зажмите круг."
+      en: "To take the wheel back, hold Circle again."
+      claims: [autodrive-how]
+  where:
+    ru: "В наземном транспорте и на лодках. В самолётах и вертолётах не работает."
+    en: "In land vehicles and boats. It doesn't work in planes or helicopters."
+    claims: [autodrive-vehicles]
+  tip:
+    ru: "Машина соблюдает правила, поэтому едет медленнее, чем вы сами. И проверьте топливо: в пути оно тратится."
+    en: "The car obeys traffic rules, so it's slower than driving yourself. Check your fuel too: the trip uses it."
+    claims: [autodrive-traffic-rules, autodrive-vehicles]
+  mark:
+    fact: autodrive-how
+  covers:
+    facts:
+      - autodrive-vehicles
+      - autodrive-traffic-rules
+  spoiler: 0
+  chapter_min: 1
+
+- id: steal-a-keyless-car
+  topic: street-crime
+  title:
+    ru: "Угоните дорогую машину с бесключевым доступом"
+    en: "Steal an expensive keyless car"
+  why:
+    ru: "Рэнди покупает дорогие угнанные машины, а бесключевые не открыть отмычкой Slim Jim."
+    en: "Randy buys expensive stolen cars, but the Slim Jim won't open a keyless one."
+    claims: [randy-place, crime-keyless]
+  steps:
+    - n: 1
+      ru: "Получите Key Cloner: он открывается с миссией Clonin' Keys, Makin' Gs, после Crosstown Traffic."
+      en: "Get the Key Cloner: it unlocks with the mission Clonin' Keys, Makin' Gs, after Crosstown Traffic."
+      claims: [ch3-randys-wish-list]
+    - n: 2
+      ru: "До угона просканируйте машину в WAiNK: зажмите вверх на крестовине, наведите камеру и нажмите R1. Вы увидите тип замка, трекер и цену."
+      en: "Before you steal the car, scan it with WAiNK: hold D-pad up, frame it and press R1. You see the lock type, the tracker and the price."
+      claims: [waink-how-to-scan, vehicles-scan-shows, crime-key-cloner-trackers]
+    - n: 3
+      ru: "У водительской двери нажмите треугольник и выберите Clone Key. Ведите правый стик, пока полоска не заполнится: машина откроется и заведётся."
+      en: "At the driver's door, press Triangle and pick Clone Key. Work the right stick until the bar fills: the car unlocks and starts."
+      claims: [crime-key-cloner-use]
+    - n: 4
+      ru: "Над миникартой горит красный значок? Это продвинутый трекер. Не ползите и не стойте: когда полоска заполнится, полиция узнает, где вы. Разгонитесь, чтобы её сбить."
+      en: "Red icon above the minimap? That's an advanced tracker. Don't crawl or stop: once the bar is full, the police know where you are. Speed up to cut it off."
+      claims: [crime-advanced-tracker-bar]
+    - n: 5
+      ru: "Везите машину в автосалон Рэнди. Возле него трекер не работает, и побитую машину можно спокойно починить на заправке напротив."
+      en: "Drive to Randy's showroom. The tracker doesn't work near it, so you can calmly repair a damaged car at the gas station across the street."
+      claims: [randy-place, crime-advanced-tracker-randy]
+  where:
+    ru: "Рэнди ждёт в автосалоне Leonida Auto World в Balsero."
+    en: "Randy is at Leonida Auto World in Balsero."
+    claims: [randy-place]
+    location: shop-randy-auto-world
+  when:
+    ru: "С главы 3."
+    en: "From Chapter 3."
+    claims: [crime-ch1-smash-only, randy-place]
+  tip:
+    ru: "Со стандартным трекером можно не торопиться: полиции он не сообщает, где вы. Такую машину можно и оставить себе, зарегистрировав в Pay 'n' Spray."
+    en: "With a standard tracker there's no rush: it doesn't tell the police where you are. You can also keep that car by registering it at Pay 'n' Spray."
+    claims: [crime-standard-tracker-quiet, standard-tracker-pay-n-spray]
+  mark:
+    fact: crime-keyless
+  covers:
+    facts:
+      - crime-key-cloner-use
+      - crime-key-cloner-trackers
+      - crime-advanced-tracker-bar
+      - crime-advanced-tracker-randy
+      - crime-standard-tracker-quiet
+  spoiler: 2
+  chapter_min: 3

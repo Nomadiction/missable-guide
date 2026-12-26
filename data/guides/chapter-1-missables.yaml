@@ -236,9 +236,9 @@
     en: "The job is gone for good."
     claims: [shirley-missions-deadline]
   tip:
-    ru: "Дадут ли за него награду, источники спорят: одни пишут, что ничего нет, другие, что можно брать Penumbra Ширли."
-    en: "Sources disagree on the reward: some say there is none, others say you can use Shirley's Penumbra."
-    claims: [shirley-rum-reward]
+    ru: "Денег и прибавок за скутер не дают, зато после обоих заданий можно брать Penumbra Ширли. Берегите машину: разбитая не вернётся."
+    en: "The scooter pays no money and no stats, but after both jobs you can use Shirley's Penumbra. Look after it: a wrecked one won't come back."
+    claims: [shirley-rum-reward, shirley-penumbra-use, story-shirley-penumbra]
   mark:
     mission: steal-the-scooter
   covers:
@@ -248,6 +248,7 @@
       - ch1-peggy-house
       - ch1-scooter-take
       - ch1-scooter-park
+      - shirley-penumbra-use
   spoiler: 2
   chapter_min: 1
 
@@ -352,9 +353,9 @@
       en: "Hold L2 on her and press Cross to accept."
       claims: [meditation-ch1-how-to-start]
   where:
-    ru: "Балкон дома Джейсона. Часть источников называет причал за домом."
-    en: "The balcony of Jason's house. Some sources say the dock behind it."
-    claims: [meditation-jasons-house-spot]
+    ru: "Дом Джейсона в Key Lento: Люсия ждёт на кухне, потом идите за ней."
+    en: "Jason's house in Key Lento: Lucia is in the kitchen, then follow her."
+    claims: [ch1-meditation-kitchen]
     location: meditation-jasons-house
   when:
     ru: "Утром после Down to Earth и до Tourist Trap."
@@ -606,8 +607,8 @@
     en: "The mission is gone, and the white T-shirt and cap stay locked."
     claims: [ring-the-bell-missable, ch1-ring-the-bell-ride]
   tip:
-    ru: "До Tourist Trap вернитесь в бар и заберите белую футболку и кепку Rusty Anchor. Платить ли за них, источники спорят: одни пишут, что они бесплатные, другие, что их надо купить."
-    en: "Before Tourist Trap, come back to the bar and collect the white Rusty Anchor T-shirt and the cap. Sources disagree on the price: some say they're free, others say you have to buy them."
+    ru: "До Tourist Trap вернитесь в бар и заберите белую футболку и кепку Rusty Anchor. Возьмите деньги: часть источников пишет, что вещи надо купить."
+    en: "Before Tourist Trap, come back to the bar and collect the white Rusty Anchor T-shirt and the cap. Bring cash: some sources say you have to buy them."
     claims: [ch1-ring-the-bell-merch, ch1-ring-the-bell-merch-price]
   mark:
     fact: ring-the-bell-missable

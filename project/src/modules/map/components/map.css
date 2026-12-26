@@ -415,9 +415,8 @@
     z-index: var(--layer-raised);
   }
 
-  /* The height of that bar, so a control reached by the keyboard stops above it. */
   .tile-map-overlay:has(.map-route-bar) {
-    scroll-padding-bottom: 8.5rem;
+    scroll-padding-bottom: var(--map-route-bar-height, 0px);
   }
 }
 

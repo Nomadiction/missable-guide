@@ -2,6 +2,7 @@ import { act, render, waitFor } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 
 import { createMemoryStorage } from '../../test/memoryStorage';
+import type { KeyValueStorage } from '../storage/keyValueStorage';
 import { FACTS_KEY, MISSIONS_KEY, PROGRESS_KEY, STEPS_KEY } from './constants/progressKey';
 import type { ProgressContextValue } from './ProgressContext';
 import { ProgressProvider } from './ProgressProvider';
@@ -14,6 +15,10 @@ function renderProvider(failingKey?: string) {
     getItem: (key: string) => (key === failingKey ? Promise.reject(new Error('offline')) : stored.getItem(key)),
     setItem: vi.fn(stored.setItem),
   };
+  return { storage, seen: renderOn(storage) };
+}
+
+function renderOn(storage: KeyValueStorage) {
   const seen: { current: ProgressContextValue | null } = { current: null };
   function Probe() {
     seen.current = useProgress();
@@ -24,7 +29,7 @@ function renderProvider(failingKey?: string) {
       <Probe />
     </ProgressProvider>,
   );
-  return { storage, seen };
+  return seen;
 }
 
 describe('ProgressProvider', () => {
@@ -71,6 +76,22 @@ describe('ProgressProvider', () => {
     act(() => seen.current?.markFact('old-fact', true));
     act(() => seen.current?.applyReplacements([{ kind: 'facts', old: 'old-fact', new: 'new-fact' }]));
     await waitFor(() => expect(storage.values.get(FACTS_KEY)).toBe('["new-fact"]'));
+  });
+
+  it('reads back the marks of facts that do not fit one value, and clears every part of them on a reset', async () => {
+    const { storage, seen } = renderProvider();
+    await waitFor(() => expect(seen.current?.statuses.facts).toBe('ready'));
+    // 134 ids of 57 letters take 8040 characters of the 8192 two values hold.
+    const facts = Array.from({ length: 134 }, (_, index) => String(index).padStart(57, 'f'));
+    const marks = { counts: {}, missions: [], facts, locations: [], steps: {} };
+    await act(() => seen.current?.addMarks(marks, []) ?? Promise.resolve());
+    expect(storage.values.get(FACTS_KEY)).toMatch(/,2\]$/);
+    expect(storage.values.get(`${FACTS_KEY}_2`)).toContain(facts.at(-1));
+    const reopened = renderOn(storage);
+    await waitFor(() => expect(reopened.current?.doneFacts.size).toBe(facts.length));
+    await act(() => seen.current?.reset() ?? Promise.resolve());
+    expect(storage.values.get(FACTS_KEY)).toBe('[]');
+    expect(storage.values.get(`${FACTS_KEY}_2`)).toBe('[]');
   });
 
   it('marks missions while another record could not be read', async () => {

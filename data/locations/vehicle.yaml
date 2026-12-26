@@ -161,8 +161,12 @@
   region: vice-city
   district: tequesta
   landmark_hint:
-    ru: На крыше Pegassi Residences, после главной миссии главы 5; башня в источниках не названа.
-    en: On the Pegassi Residences roof after the main Chapter 5 mission; sources do not name the tower.
+    ru: "На крыше Pegassi Residences, после главной миссии главы 5. На карте отмечена восточная башня, какая из башен нужна, источники не пишут."
+    en: "On the Pegassi Residences roof, after the main Chapter 5 mission. The map marks the east tower; sources don't say which tower it is."
+  coord_source: gtadb-anchor
+  anchor: L131
+  x: -5.0
+  y: -958.3
 
 - id: vehicle-ganado-mcclane
   title:

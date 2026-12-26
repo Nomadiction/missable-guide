@@ -9,12 +9,17 @@
   claims:
   - tattoo-shop-places
   - tattoo-shop-count
+  - playlist-poster-twa-ponya
   layer: shop
   region: vice-city
   district: la-perle
   landmark_hint:
-    ru: "La Perle; один из 11 тату-салонов."
-    en: "La Perle; one of 11 tattoo parlors."
+    ru: "Del Rio Boulevard в La Perle, чуть западнее Aline's Thrift Store; один из 11 тату-салонов."
+    en: "Del Rio Boulevard in La Perle, just west of Aline's Thrift Store; one of 11 tattoo parlors."
+  coord_source: gtadb-anchor
+  anchor: L2398
+  x: -1058.7
+  y: 1401.9
 
 - id: shop-inkomplete
   title:
@@ -29,8 +34,12 @@
   region: vice-city
   district: rockridge
   landmark_hint:
-    ru: "Rockridge; один из 11 тату-салонов."
-    en: "Rockridge; one of 11 tattoo parlors."
+    ru: "Rockridge у границы с La Perle, рядом с Fabiola's Unisex Salon; один из 11 тату-салонов."
+    en: "Rockridge by the La Perle border, near Fabiola's Unisex Salon; one of 11 tattoo parlors."
+  coord_source: gtadb-anchor
+  anchor: L2832
+  x: -1182.4
+  y: 1121.5
 
 - id: shop-hyper-ink
   title:
@@ -65,8 +74,12 @@
   region: vice-city
   district: downtown
   landmark_hint:
-    ru: "Downtown; один из 11 тату-салонов."
-    en: "Downtown; one of 11 tattoo parlors."
+    ru: "Downtown, торговый центр Shady Grove Mall, рядом с Electronick; один из 11 тату-салонов."
+    en: "Downtown, Shady Grove Mall, near Electronick; one of 11 tattoo parlors."
+  coord_source: gtadb-anchor
+  anchor: L6715
+  x: -797.4
+  y: -293.9
 
 - id: shop-blood-sugar
   title:
@@ -80,8 +93,12 @@
   layer: shop
   region: ambrosia
   landmark_hint:
-    ru: "Ambrosia; один из 11 тату-салонов."
-    en: "Ambrosia; one of 11 tattoo parlors."
+    ru: "Север Ambrosia, рядом с банком ShoreFront; один из 11 тату-салонов."
+    en: "Northern Ambrosia, near the ShoreFront bank; one of 11 tattoo parlors."
+  coord_source: gtadb-anchor
+  anchor: L3194
+  x: -2737.4
+  y: 4358.4
 
 - id: shop-electric-fang
   title:
@@ -544,8 +561,12 @@
   region: vice-beach
   district: ocean-beach
   landmark_hint:
-    ru: "Оружейный Expanded на севере Ocean Beach."
-    en: "Expanded gun store at the north end of Ocean Beach."
+    ru: "Barlow Street на севере Ocean Beach, рядом с магазином одежды Slinger; расширенный оружейный."
+    en: "Barlow Street in the north of Ocean Beach, near the Slinger clothing store; an expanded gun store."
+  coord_source: gtadb-anchor
+  anchor: L6372
+  x: 1674.8
+  y: 1371.3
 
 - id: shop-pg-pawn-gun
   title:
@@ -871,8 +892,12 @@
   layer: shop
   region: leonida-keys
   landmark_hint:
-    ru: "Key Lento, к северу от дома Джейсона."
-    en: "Key Lento, north of Jason's house."
+    ru: "Key Lento, рядом с туристическим центром."
+    en: "Key Lento, near the tourist information center."
+  coord_source: gtadb-anchor
+  anchor: L3290
+  x: -2100.7
+  y: -5467.1
 
 - id: shop-layin-ink
   title:
@@ -947,3 +972,122 @@
   anchor: L964
   x: -6390.0
   y: 3632.8
+
+- id: shop-three-sheets
+  title:
+    ru: "Three Sheets Liquor"
+    en: "Three Sheets Liquor"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - ch1-rum-shop
+  - ch1-three-sheets-safe
+  - ch1-three-sheets-entry
+  - ch1-parrot-vent-stash
+  layer: shop
+  region: leonida-keys
+  landmark_hint:
+    ru: "Key Lento, к югу от дома Джейсона. Здесь ром для Ширли, а за магазином точка банды с сейфом."
+    en: "Key Lento, south of Jason's house. Shirley's rum is here, and behind the store is a gang site with a safe."
+  coord_source: gtadb-anchor
+  anchor: L3176
+  x: -2469.9
+  y: -5978.6
+
+- id: shop-sirens-chest
+  title:
+    ru: "Ювелирный The Siren's Chest"
+    en: "The Siren's Chest jewelry store"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - ch1-homecoming-south-shops
+  - ch1-necklace-price
+  layer: shop
+  region: leonida-keys
+  landmark_hint:
+    ru: "Юг Key Lento; ожерелье для Люсии стоит $475. По соседству салон Barnacle Beauties."
+    en: "The south of Key Lento; Lucia's necklace costs $475. The Barnacle Beauties salon is next door."
+  coord_source: gtadb-anchor
+  anchor: L7203
+  x: -3175.9
+  y: -6662.4
+
+- id: shop-island-dreams
+  title:
+    ru: "Магазин Кентона Island Dreams"
+    en: "Kenton's Island Dreams shop"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - kenton-opens
+  - kenton-hand-in
+  - kenton-scuba-at-shop
+  layer: shop
+  region: leonida-keys
+  landmark_hint:
+    ru: "Восточный берег Key Lento. Кентон покупает сокровища, у причала есть акваланг."
+    en: "The east shore of Key Lento. Kenton buys treasures, and there is scuba gear by the dock."
+  coord_source: gtadb-anchor
+  anchor: L4394
+  x: -2005.8
+  y: -5709.9
+
+- id: shop-ledford
+  title:
+    ru: "Ledford Motorcycle Workshop"
+    en: "Ledford Motorcycle Workshop"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - mod-shops-outside-vice-city
+  layer: shop
+  region: moreau
+  landmark_hint:
+    ru: "Мастерская мотоциклов в Grayson, округ Lummox."
+    en: "A motorcycle workshop in Grayson, Lummox County."
+  coord_source: gtadb-anchor
+  anchor: L1602
+  x: -5521.7
+  y: 6952.3
+
+- id: shop-nola-ocean-beach
+  title:
+    ru: "Магазин Nola на юге Ocean Beach"
+    en: "Nola store in south Ocean Beach"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - ch4-nola-choice
+  layer: shop
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Южный край Ocean Beach. Наряды для Джейсона на двух манекенах."
+    en: "The south end of Ocean Beach. Jason's outfits are on two mannequins."
+  available_from: chapter-4
+  coord_source: gtadb-anchor
+  anchor: L4838
+  x: 1754.6
+  y: -147.7
+
+- id: shop-pay-n-spray-la-perle
+  title:
+    ru: "Pay 'n' Spray в La Perle: мотоцикл SFB 1000"
+    en: "Pay 'n' Spray in La Perle: the SFB 1000"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - ch4-sfb1000
+  - ch4-sfb1000-yard
+  layer: shop
+  region: vice-city
+  district: la-perle
+  landmark_hint:
+    ru: "La Perle. Подаренный мотоцикл стоит в переулке за мастерской."
+    en: "La Perle. The gift motorcycle is in the alley behind the shop."
+  available_from: chapter-4
+  coord_source: gtadb-anchor
+  anchor: L3262
+  x: -1129.6
+  y: 1199.3

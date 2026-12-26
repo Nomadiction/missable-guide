@@ -637,7 +637,7 @@
   when:
     ru: "Глава 4, только за Джейсона. Когда звонит Пит, источники спорят: вскоре после Pool Day или ещё в конце главы 3."
     en: "Chapter 4, as Jason only. Sources disagree on when Pete calls: soon after Pool Day or as early as the end of Chapter 3."
-    claims: [sf-pilot-pete]
+    claims: [sf-pilot-pete, sf-pete-call-time]
   if_missed:
     ru: "Опоздаете хоть с одним грузом, и $20 000 за рейс не заплатят."
     en: "Deliver even one package late and you don't get the $20,000 for that run."
@@ -651,6 +651,7 @@
   covers:
     facts:
       - sf-pilot-pete
+      - sf-pete-call-time
       - sf-pete-five-jobs
       - sf-pete-passing-torch
       - sf-pete-backseat-pilot
@@ -687,8 +688,8 @@
       en: "Get in the white van: it takes you to a mansion on north Starfish Island."
       claims: [sf-no-paws-route]
     - n: 5
-      ru: "Выберите награду: Furry DW-9 или деньги. Сумму источники называют разную: $12 500 или до $15 000."
-      en: "Choose your reward: the Furry DW-9 or cash. Sources disagree on the sum: $12,500 or up to $15,000."
+      ru: "Выберите награду: Furry DW-9 или деньги, до $15 000."
+      en: "Choose your reward: the Furry DW-9 or cash, up to $15,000."
       claims: [sf-no-paws-reward]
   where:
     ru: "Miramar Drive в Crosstown."
@@ -945,3 +946,63 @@
       - postgame-randy-prices
   spoiler: 2
   chapter_min: 4
+
+- id: finish-bret-decks
+  topic: radio-fishing-hunting
+  title:
+    ru: "Закройте все 15 колод Брета"
+    en: "Finish all 15 of Bret's decks"
+  reward:
+    ru: "Пикап Rebel и снайперская винтовка"
+    en: "A Rebel pickup and a sniper rifle"
+    claims: [hunting-deck-rewards]
+  steps:
+    - n: 1
+      ru: "Пройдите за Джейсона миссию Veteran Hunted: она открывает охоту и даёт винтовку SM-69."
+      en: "Play the mission Veteran Hunted as Jason: it opens hunting and gets you the SM-69 rifle."
+      claims: [hunting-veteran-hunted, hunting-weapons]
+    - n: 2
+      ru: "Добудьте зверей из первой колоды, оленя и олениху: за неё дают винтовку Wortham W-22. Она нужна на птиц и мелких зверей."
+      en: "Hunt the first deck, a buck and a doe: it gets you the Wortham W-22 rifle. You need it for birds and small game."
+      claims: [hunting-deck1-reward, hunting-weapons]
+    - n: 3
+      ru: "Закрывайте колоды до 12-й по порядку. В каждой 2 или 3 вида, а где искать, Брет отметит на карте."
+      en: "Work through the decks up to 12 in order. Each wants 2 or 3 species, and Bret marks the search areas on the map."
+      claims: [hunting-deck-structure]
+    - n: 4
+      ru: "Стреляйте один раз, в голову или сердце. SM-69 берите на крупного зверя, Hawk & Little Mediator на койота и лису, W-22 на птиц и мелочь. Туши в состоянии Ruined Брет не берёт."
+      en: "Fire once, at the head or heart. Use the SM-69 for big game, the Hawk & Little Mediator for coyotes and foxes, and the W-22 for birds and small game. Bret doesn't take Ruined carcasses."
+      claims: [hunting-carcass-condition, hunting-weapons]
+    - n: 5
+      ru: "За колоду 9 заберите снайперскую винтовку Shrewsbury SMS-01."
+      en: "Deck 9 unlocks the Shrewsbury SMS-01 sniper rifle."
+      claims: [hunting-deck-rewards]
+    - n: 6
+      ru: "Для колод 13, 14 и 15 дождитесь звонка Брета. Нужны три уникальных зверя: пантера на Belpoint Island, койот к северу от Belville и белая лиса у Howe Dairy в Emerald Springs."
+      en: "For decks 13, 14 and 15, wait for Bret to call. They want three unique animals: a panther on Belpoint Island, a coyote north of Belville and a white fox near Howe Dairy in Emerald Springs."
+      claims: [hunting-deck-structure, hunting-snapmatic-animals]
+    - n: 7
+      ru: "За колоду 15 получите зелёный Karin Rebel и зарегистрируйте его на себя."
+      en: "Deck 15 gives you a green Karin Rebel. Register it as your own."
+      claims: [hunting-deck-rewards]
+  where:
+    ru: "Магазин Брета, Killtelligence Provisions, в парке Mount Kalaga."
+    en: "Bret's shop, Killtelligence Provisions, in Mount Kalaga park."
+    claims: [hunting-veteran-hunted]
+    location: landmark-killtelligence
+  when:
+    ru: "С главы 2. Брет напишет Джейсону после Coffee Break."
+    en: "From Chapter 2. Bret texts Jason after Coffee Break."
+    claims: [sf-bret-unlock, hunting-veteran-hunted]
+  tip:
+    ru: "Мелкие и средние туши везите Брету в пикапе. Крупных зверей сфотографируйте и отправьте снимок: их он заберёт сам."
+    en: "Bring small and medium carcasses to Bret in a pickup. Photograph big animals and send him the picture: he collects those himself."
+    claims: [hunting-delivery]
+  mark:
+    fact: hunting-deck-structure
+  covers:
+    facts:
+      - hunting-deck-rewards
+      - hunting-deck1-reward
+  spoiler: 2
+  chapter_min: 2

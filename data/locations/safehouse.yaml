@@ -56,10 +56,14 @@
   region: vice-city
   district: bayside
   landmark_hint:
-    ru: "Bayside Apartments на севере Vice City, квартира 201; её покидают в первой миссии главы 4."
-    en: "Bayside Apartments in the north of Vice City, apartment 201; you leave it in the first Chapter 4 mission."
+    ru: "Bayside, дом с вывеской Vice City Heights Apartments на Catalan Boulevard, квартира 201; вы покидаете её в первой миссии главы 4."
+    en: "Bayside, the building signed Vice City Heights Apartments on Catalan Boulevard, apartment 201; you leave it in the first Chapter 4 mission."
   available_from: chapter-3
   available_until: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L475
+  x: -476.6
+  y: 1227.3
 
 - id: safehouse-y-hotel
   title:
@@ -95,6 +99,10 @@
   layer: safehouse
   region: vice-city
   landmark_hint:
-    ru: "Pegassi Residences в Tequesta Retreat, на острове восточнее Tequesta; после титров остаётся убежищем."
+    ru: "Pegassi Residences в Tequesta Retreat, на острове к востоку от Tequesta; остаётся убежищем и после титров."
     en: "Pegassi Residences in Tequesta Retreat, the island east of Tequesta; it stays a safehouse after the credits."
   available_from: chapter-5
+  coord_source: gtadb-anchor
+  anchor: L131
+  x: -5.0
+  y: -958.3

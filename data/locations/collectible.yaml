@@ -357,3 +357,222 @@
   landmark_hint:
     ru: Западная обочина US-628 на западном краю Mount Kalaga National Park, восточнее Grayson.
     en: West side of US-628 at the western edge of Mount Kalaga National Park, east of Grayson.
+
+- id: mural-1010-parlor
+  title:
+    ru: "Мурал 1010 у Parlor Apartments"
+    en: "1010 mural by Parlor Apartments"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-1010-parlor
+  layer: collectible
+  collectible: murals-1010
+  region: vice-city
+  district: rockridge
+  landmark_hint:
+    ru: "Снимайте с крыши Parlor Apartments в Rockridge, туда идёт лифт. Мурал на круглом здании через улицу."
+    en: "Shoot from the roof of Parlor Apartments in Rockridge, the elevator goes there. The mural is on the round building across the street."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L192
+  x: -1328.5
+  y: 715.8
+
+- id: mural-1010-piker
+  title:
+    ru: "Мурал 1010 у Piker Financial Center"
+    en: "1010 mural by Piker Financial Center"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-1010-piker
+  layer: collectible
+  collectible: murals-1010
+  region: vice-city
+  district: downtown
+  landmark_hint:
+    ru: "Снимайте с антенны на крыше Piker Financial Center в Downtown. Мурал на крыше ниже."
+    en: "Shoot from the antenna on the roof of Piker Financial Center in Downtown. The mural is on a roof below."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L222
+  x: -495.4
+  y: -469.9
+
+- id: mural-1010-new-quay
+  title:
+    ru: "Мурал 1010 у New Quay Plaza"
+    en: "1010 mural by New Quay Plaza"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-1010-new-quay
+  layer: collectible
+  collectible: murals-1010
+  region: vice-city
+  district: downtown
+  landmark_hint:
+    ru: "Снимайте из северо-западного угла крыши New Quay Plaza в Downtown. Мурал на соседнем здании пониже."
+    en: "Shoot from the northwest corner of the New Quay Plaza roof in Downtown. The mural is on the lower building next door."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L524
+  x: -474.7
+  y: -167.7
+
+- id: mural-1010-ocean-beach
+  title:
+    ru: "Мурал 1010 у бара Effluvia"
+    en: "1010 mural by the Effluvia bar"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - ch3-1010-ocean-beach
+  layer: collectible
+  collectible: murals-1010
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Снимайте с тротуара Barlow Street у бара Effluvia. Мурал на парковке к юго-востоку."
+    en: "Shoot from the Barlow Street sidewalk by the Effluvia bar. The mural is on the parking garage to the southeast."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L104
+  x: 1480.5
+  y: 1337.2
+
+- id: magazines-247-key-lento
+  title:
+    ru: "Журналы в магазине 247, Key Lento"
+    en: "Magazines at the 247 store, Key Lento"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - magazines-key-lento
+  layer: collectible
+  collectible: magazines
+  region: leonida-keys
+  landmark_hint:
+    ru: "RX Men и Off the Hook на стойке в магазине 247."
+    en: "RX Men and Off the Hook are on the rack in the 247 store."
+  coord_source: gtadb-anchor
+  anchor: L341
+  x: -2000.1
+  y: -5353.8
+
+- id: magazines-chickys
+  title:
+    ru: "Книга в Chicky's Tiki Bar"
+    en: "Book at Chicky's Tiki Bar"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - magazines-southwind
+  layer: collectible
+  collectible: magazines
+  region: leonida-keys
+  district: southwind
+  landmark_hint:
+    ru: "Orca на столе в баре. Вторая книга, Remote Strike, на веранде здания рядом."
+    en: "Orca is on a table in the bar. A second book, Remote Strike, is on the porch of a building nearby."
+  coord_source: gtadb-anchor
+  anchor: L4813
+  x: -6322.6
+  y: -6543.9
+
+- id: magazines-eager-beaver
+  title:
+    ru: "Журналы в Eager Beaver Express"
+    en: "Magazines at Eager Beaver Express"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - magazines-port-gellhorn
+  layer: collectible
+  collectible: magazines
+  region: port-gellhorn
+  landmark_hint:
+    ru: "11:59 и Foiled на стойке в магазине на юге Port Gellhorn."
+    en: "11:59 and Foiled are on the rack in the store in the south of Port Gellhorn."
+  coord_source: gtadb-anchor
+  anchor: L91
+  x: -6343.3
+  y: 2741.3
+
+- id: magazines-dr-froogal
+  title:
+    ru: "Книга в Dr Froogal"
+    en: "Book at Dr Froogal"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - magazines-stockyard
+  layer: collectible
+  collectible: magazines
+  region: vice-city
+  district: stockyard
+  landmark_hint:
+    ru: "Children of Wizard Wang на столе в глубине магазина одежды."
+    en: "Children of Wizard Wang is on a table at the back of the clothing store."
+  coord_source: gtadb-anchor
+  anchor: L6376
+  x: -379.1
+  y: 1813.7
+
+- id: magazines-scrumpys
+  title:
+    ru: "Журнал у Farmer Scrumpy's"
+    en: "Magazine at Farmer Scrumpy's"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - magazines-north
+  layer: collectible
+  collectible: magazines
+  region: manifest-canyon
+  landmark_hint:
+    ru: "Manly Gaze на бочке в задней комнате. Залезайте сзади."
+    en: "Manly Gaze is on a barrel in the back room. Climb in from behind."
+  coord_source: gtadb-anchor
+  anchor: L3815
+  x: -5831.1
+  y: 5269.0
+
+- id: magazines-grayson-motel
+  title:
+    ru: "Книга в Grayson Motel"
+    en: "Book at the Grayson Motel"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - magazines-north
+  layer: collectible
+  collectible: magazines
+  region: moreau
+  landmark_hint:
+    ru: "The Cowboy's Prayer Is to Die Young на столе в приёмной мотеля, округ Lummox."
+    en: "The Cowboy's Prayer Is to Die Young is on a table in the motel reception, Lummox County."
+  coord_source: gtadb-anchor
+  anchor: L1027
+  x: -4256.9
+  y: 7351.6
+
+- id: card-chrissy-deangelo
+  title:
+    ru: "Карточка Chrissy DeAngelo"
+    en: "Chrissy DeAngelo card"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - cards-wrestling-chrissy-deangelo
+  layer: collectible
+  collectible: cards-backyard-wrestling
+  region: mount-kalaga
+  landmark_hint:
+    ru: "Крыльцо Boulder Cabin в Mount Kalaga: у входной двери, рядом с рюкзаком."
+    en: "The porch of Boulder Cabin in Mount Kalaga: by the front door, next to a backpack."
+  coord_source: gtadb-anchor
+  anchor: L3905
+  x: -2817.4
+  y: 6156.4

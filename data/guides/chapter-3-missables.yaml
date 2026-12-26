@@ -180,9 +180,9 @@
       en: "Go to the Sweetbay Inn, the motel next door. Upstairs, on the west side, knock on room 111."
       claims: [ch3-halifax-motel-place, ch3-halifax-room-111]
     - n: 6
-      ru: "Выберите Trust Halifax: с этим ответом часть 3 откроется точно. Про отказ источники спорят."
-      en: "Choose Trust Halifax: with that answer part 3 opens for sure. Sources disagree on what happens if you refuse."
-      claims: [ch3-trust-halifax]
+      ru: "Выберите Trust Halifax: тогда часть 3 откроется после звонка Эвелин."
+      en: "Choose Trust Halifax: part 3 then opens after Evelyn's call."
+      claims: [ch3-trust-halifax, ch3-halifax-evelyn-call]
     - n: 7
       ru: "Играйте дальше, пока не позвонит Эвелин. Поговорите с ней в магазине и езжайте к дому на северо-западе Capri."
       en: "Keep playing until Evelyn calls. Talk to her at the shop and drive to the house in the northwest of Capri."
@@ -224,6 +224,7 @@
     facts:
       - ch3-halifax-finish-in-chapter
       - ch3-trust-halifax
+      - ch3-halifax-refusal
       - ch3-dubious-provenance-rewards
       - ch3-halifax-kill-or-spare
       - ch3-halifax-statue-shop
@@ -383,14 +384,14 @@
     claims: [ch3-monty-photo-room, ch3-missing-link-start]
     location: landmark-sloppy-mollys
   when:
-    ru: "Только в миссии The Missing Link, пока вы не ушли со склада. Она откроется после Company Property."
-    en: "Only in the mission The Missing Link, before you leave the warehouse. It opens after Company Property."
+    ru: "В миссии The Missing Link, пока вы не ушли со склада. Она откроется после Company Property."
+    en: "In the mission The Missing Link, before you leave the warehouse. It opens after Company Property."
     claims: [unique-monty-missable, ch3-missing-link-start]
     during: the-missing-link
   if_missed:
-    ru: "Одни источники пишут, что пистолет пропадёт навсегда, другие, что он окажется у бассейна, где допрашивают Монти. Проверьте там, но берегитесь аллигатора."
-    en: "Some sources say the pistol is gone for good, others that it turns up by the pool where Monty is questioned. Check there, but watch out for the alligator."
-    claims: [ch3-monty-pistol]
+    ru: "Проверьте бассейн на Vespucci Island, где допрашивали Монти, но берегитесь аллигатора. Источники спорят: одни находили пистолет там (по одному из них, только если Монти погиб на допросе), другие пишут, что он пропал навсегда."
+    en: "Check the pool on Vespucci Island where Monty was questioned, but watch out for the alligator. Sources disagree: some found the pistol there (one of them only if Monty died during the questioning), others say it's gone for good."
+    claims: [ch3-monty-pistol-later]
   tip:
     ru: "На допросе не опускайте Монти в воду целиком, иначе не получите бонус Professional."
     en: "During the questioning, don't lower Monty all the way into the water, or you lose the Professional bonus."
@@ -400,6 +401,7 @@
   covers:
     facts:
       - unique-monty-missable
+      - ch3-monty-pistol-later
       - ch3-missing-link-start
       - ch3-monty-photo-room
       - ch3-monty-interrogation-bonus

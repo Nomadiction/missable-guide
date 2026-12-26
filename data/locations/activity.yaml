@@ -368,3 +368,234 @@
   anchor: L297
   x: -6387.4
   y: 3218.0
+
+- id: activity-brooks-boatworks
+  title:
+    ru: "Точка банды: Brooks Boatworks"
+    en: "Gang operation: Brooks Boatworks"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-port-gellhorn
+  - safe-brooks-boatworks
+  - safe-kolt-wall-map
+  layer: activity
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Лодочная мастерская в Port Gellhorn. Сейф в офисе, на стене карта с кодами трёх сейфов."
+    en: "A boat workshop in Port Gellhorn. The safe is in the office, and a wall map shows the codes for three safes."
+  coord_source: gtadb-anchor
+  anchor: L943
+  x: -6559.7
+  y: 4334.6
+
+- id: activity-la-cascara
+  title:
+    ru: "Точка банды: La Cascara Motel"
+    en: "Gang operation: La Cascara Motel"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-port-gellhorn
+  - safe-la-cascara
+  layer: activity
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Мотель на Gellhorn Avenue в Port Gellhorn. Сейф на верхнем этаже."
+    en: "A motel on Gellhorn Avenue in Port Gellhorn. The safe is on the top floor."
+  coord_source: gtadb-anchor
+  anchor: L806
+  x: -6866.5
+  y: 3958.5
+
+- id: activity-sunrise-rv-park
+  title:
+    ru: "Точка банды: Sunrise RV Park"
+    en: "Gang operation: Sunrise RV Park"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-mariana
+  - safe-sunrise-rv-park
+  layer: activity
+  region: grassrivers
+  landmark_hint:
+    ru: "Парк трейлеров банды Kingfishers в Grassrivers. Здесь есть сейф."
+    en: "The Kingfishers trailer park in Grassrivers. There is a safe here."
+  coord_source: gtadb-anchor
+  anchor: L265
+  x: -3495.2
+  y: -4486.8
+
+- id: activity-manatee-motel
+  title:
+    ru: "Точка банды: Manatee Motel"
+    en: "Gang operation: Manatee Motel"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-mariana
+  layer: activity
+  region: grassrivers
+  landmark_hint:
+    ru: "Мотель на Aminita Road на востоке Grassrivers."
+    en: "A motel on Aminita Road in the east of Grassrivers."
+  coord_source: gtadb-anchor
+  anchor: L5264
+  x: -3013.3
+  y: -4116.1
+
+- id: activity-fishing-shacks
+  title:
+    ru: "Точка банды: Fishing Shacks"
+    en: "Gang operation: Fishing Shacks"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-mariana
+  - unique-gang-operation-variants
+  layer: activity
+  region: grassrivers
+  landmark_hint:
+    ru: "Рыбацкие хижины у Wetman Bay."
+    en: "Fishing shacks by Wetman Bay."
+  coord_source: gtadb-anchor
+  anchor: L5259
+  x: -4504.7
+  y: -4431.2
+
+- id: activity-nova-auto
+  title:
+    ru: "Точка банды: Nova Auto Junkyard"
+    en: "Gang operation: Nova Auto Junkyard"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-hamlet-lummox
+  - safe-nova-auto
+  layer: activity
+  region: hamlet
+  landmark_hint:
+    ru: "Автосвалка банды M7 в Hamlet. Сейф в офисе гаража."
+    en: "The M7 junkyard in Hamlet. The safe is in the garage office."
+  coord_source: gtadb-anchor
+  anchor: L6079
+  x: -2483.4
+  y: -3407.0
+
+- id: activity-thirsty-wolf
+  title:
+    ru: "Точка банды: Thirsty Wolf"
+    en: "Gang operation: Thirsty Wolf"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-ambrosia
+  - safe-thirsty-wolf
+  layer: activity
+  region: ambrosia
+  landmark_hint:
+    ru: "Логово байкеров Final Chapter к востоку от Ambrosia. Здесь есть сейф."
+    en: "The Final Chapter biker hideout east of Ambrosia. There is a safe here."
+  coord_source: gtadb-anchor
+  anchor: L2938
+  x: -2024.6
+  y: 3904.4
+
+- id: activity-walker-farm
+  title:
+    ru: "Точка банды: Walker Farm"
+    en: "Gang operation: Walker Farm"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-ambrosia
+  layer: activity
+  region: ambrosia
+  landmark_hint:
+    ru: "Ферма в Frogswater, к западу от Ambrosia."
+    en: "A farm in Frogswater, west of Ambrosia."
+  coord_source: gtadb-anchor
+  anchor: L5309
+  x: -4711.8
+  y: 4152.2
+
+- id: activity-janjaks-garage
+  title:
+    ru: "Точка банды: Janjak's Garage"
+    en: "Gang operation: Janjak's Garage"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-la-perle
+  - safe-janjaks-garage
+  layer: activity
+  region: vice-city
+  district: la-perle
+  landmark_hint:
+    ru: "Гараж на NW 7th Avenue в La Perle. Сейф в комнате рядом с офисом."
+    en: "A garage on NW 7th Avenue in La Perle. The safe is in the room next to the office."
+  coord_source: gtadb-anchor
+  anchor: L6384
+  x: -1253.1
+  y: 1196.6
+
+- id: activity-sound4sound
+  title:
+    ru: "Точка банды: Sound4Sound Studio"
+    en: "Gang operation: Sound4Sound Studio"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-la-perle
+  - bulletproof-windsor
+  - sound4sound-rear-door
+  layer: activity
+  region: vice-city
+  district: stockyard
+  landmark_hint:
+    ru: "Студия в Stockyard. Внутри Windsor с пуленепробиваемыми стёклами, удобнее зайти сзади, со стороны парковки."
+    en: "A studio in Stockyard. A Windsor with bulletproof windows is inside, and the back way from the parking area is easier."
+  coord_source: gtadb-anchor
+  anchor: L2238
+  x: -396.4
+  y: 1917.1
+
+- id: activity-chatfield
+  title:
+    ru: "Точка банды: Chatfield Storage & Logistics"
+    en: "Gang operation: Chatfield Storage & Logistics"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - gang-ops-places-islands
+  - safe-chatfield
+  layer: activity
+  region: vice-city
+  landmark_hint:
+    ru: "Склад на Waxman Island. Сейф в офисе."
+    en: "A storage site on Waxman Island. The safe is in the site office."
+  coord_source: gtadb-anchor
+  anchor: L837
+  x: 119.8
+  y: 359.7
+
+- id: activity-dino-golf
+  title:
+    ru: "Dino Golf"
+    en: "Dino Golf"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - golf-courses
+  - golf-mini-places
+  - golf-prices
+  layer: activity
+  region: ambrosia
+  landmark_hint:
+    ru: "Заброшенный парк в Frogswater у Thrillbilly Mud Club; мини-гольф здесь бесплатный."
+    en: "An abandoned park in Frogswater by the Thrillbilly Mud Club; mini golf is free here."
+  coord_source: gtadb-anchor
+  anchor: L5455
+  x: -4499.6
+  y: 3836.7

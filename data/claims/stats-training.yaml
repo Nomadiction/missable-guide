@@ -196,14 +196,14 @@ claims:
 
   - id: decay-two-windows-safe
     statement:
-      ru: "На четвёртом уровне можно пропустить два периода тренировок без потери уровня."
-      en: "At level 4 you can miss two workout windows without losing the level."
+      ru: "На максимальном уровне можно пропустить два периода тренировок без потери уровня."
+      en: "At the maximum level you can miss two workout windows without losing the level."
     status: unverified
     confidence: low
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-26
     sources:
       - source: powerpyx-challenges
         note: "Два периода без потери"

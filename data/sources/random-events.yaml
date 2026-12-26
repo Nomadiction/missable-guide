@@ -206,3 +206,12 @@
   origin: gamerant
   licence: all rights reserved
   accessed_at: 2026-12-13
+
+- id: destructoid-encounters
+  name: "Destructoid, интервью с разработчиками Rockstar о встречах в GTA 6"
+  url: https://www.destructoid.com/gta-6-setting-npc-design-rockstar-interview/
+  tier: A
+  kind: statement
+  origin: rockstar-messinger-interview
+  licence: all rights reserved
+  accessed_at: 2026-12-26

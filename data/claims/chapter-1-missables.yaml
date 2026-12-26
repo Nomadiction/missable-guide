@@ -149,46 +149,49 @@ claims:
 
   - id: shirley-rum-reward
     statement:
-      ru: "За Get Shirley's Rum Джейсон получает постоянную прибавку Focus, а за Steal the Scooter наград нет."
-      en: "Get Shirley's Rum gives Jason a permanent Focus increase, while Steal the Scooter has no reward."
-    status: disputed
-    confidence: low
+      ru: "За Get Shirley's Rum Джейсон получает постоянную прибавку Focus. За Steal the Scooter не дают ни денег, ни прибавок."
+      en: "Get Shirley's Rum gives Jason a permanent Focus boost. Steal the Scooter pays no money and raises no stats."
+    status: verified
+    confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-25
+    checked_at: 2026-12-26
     sources:
       - source: keengamer-shirley
         note: "Ром: прибавка Focus и сдвиг профиля к Professional. Скутер: прибавок нет"
-      - source: metaforge-permanent-upgrades
-        note: "Задание с ромом даёт постоянную прибавку Focus"
       - source: vice-stat-boosts
         note: "Ром стоит в списке постоянных прибавок"
       - source: gamepro-focus-buffs
-        note: "То же: первая постоянная прибавка Focus, только в главе 1"
+        note: "Первая постоянная прибавка Focus, только в главе 1"
       - source: pushsquare-shirley-rum
         note: "Прибавка Focus, у Scooter наград нет"
       - source: screenrant-ch1-missables
         note: "Ром даёт Focus, скутер ничего"
       - source: powerpyx-steal-scooter
         note: "За скутер награды нет"
-    variants:
-      - statement:
-          ru: "После обоих заданий Джейсону достаётся машина Ширли, спорткар Penumbra."
-          en: "After both of Shirley's jobs, Jason gets Shirley's car, a Penumbra sports car."
-        sources:
-          - source: keengamer-ch1-guide
-            note: "Выполнение обоих даёт Penumbra, которая не возвращается, если её разбить или бросить"
-          - source: skycoach-ch1-missables
-            note: "После скутера её машиной можно пользоваться"
-          - source: gamesgg-steal-scooter
-            note: "Penumbra у дома Ширли можно брать"
-      - statement:
-          ru: "Задания выводят на тайник примерно с $1 300."
-          en: "Shirley's jobs lead to a hidden stash of about $1,300."
-        sources:
-          - source: outputlag-missables
-            note: "Ром ведёт к тайнику примерно на $1300"
+      - source: metaforge-permanent-upgrades
+        note: "Задание с ромом даёт постоянную прибавку Focus"
+      - source: outputlag-missables
+        note: "Ром ведёт ещё и к тайнику примерно на $1300, об этом пишет один источник"
+
+  - id: shirley-penumbra-use
+    statement:
+      ru: "После обоих заданий Ширли Джейсон может брать её Penumbra."
+      en: "After both of Shirley's jobs, Jason can use her Penumbra."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: keengamer-ch1-guide
+        note: "Выполнение обоих даёт Penumbra, которая не возвращается, если её разбить или бросить"
+      - source: skycoach-ch1-missables
+        note: "После скутера её машиной можно пользоваться"
+      - source: gamesgg-steal-scooter
+        note: "Penumbra у дома Ширли можно брать"
 
   - id: balcony-meditation-missable
     statement:

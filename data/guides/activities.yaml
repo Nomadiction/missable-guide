@@ -711,3 +711,58 @@
       - stat-max-level-four
   spoiler: 2
   chapter_min: 2
+
+- id: do-fishing-challenges
+  topic: radio-fishing-hunting
+  title:
+    ru: "Пройдите четыре испытания по рыбалке"
+    en: "Finish the four fishing challenges"
+  why:
+    ru: "Испытаний по рыбалке четыре. Приманки, лодку и время лучше собрать под них заранее."
+    en: "There are four fishing challenges, and it helps to plan lures, a boat and time for them."
+    claims: [fishing-survival-challenges]
+  steps:
+    - n: 1
+      ru: "Купите приманки: среднюю пресноводную за $45, среднюю морскую за $56 и большую морскую за $125. Две малые бесплатные и есть с начала. Шестую, Candy Cane, надо найти."
+      en: "Buy lures: Medium Freshwater for $45, Medium Saltwater for $56 and Large Saltwater for $125. The two small ones are free from the start. The sixth, the Candy Cane Lure, has to be found."
+      claims: [fishing-lures]
+    - n: 2
+      ru: "Big Fish: поймайте рыбу от 20 фунтов. Рыбу в воде показывает Focus (L3 и R3 вместе)."
+      en: "Big Fish: catch a fish of 20 lb or more. Focus (L3 and R3 together) shows fish in the water."
+      claims: [fishing-survival-challenges, fishing-controls]
+    - n: 3
+      ru: "Angler: поймайте 4 разных вида меньше чем за 6 минут."
+      en: "Angler: catch 4 different species in under 6 minutes."
+      claims: [fishing-survival-challenges]
+    - n: 4
+      ru: "Catch of the Day: за один игровой день поймайте по 3 рыбы на каждую приманку. Приманки переключаются влево и вправо на крестовине, а в пресной и морской воде они разные."
+      en: "Catch of the Day: in one in-game day, catch 3 fish with each lure type. Switch lures with D-pad left and right. Freshwater and saltwater need different ones."
+      claims: [fishing-survival-challenges, fishing-lure-switch]
+    - n: 5
+      ru: "Pro Angler: поймайте все 35 видов. Список смотрите в Progress > Animals > Fishing."
+      en: "Pro Angler: catch all 35 species. The list is in Progress > Animals > Fishing."
+      claims: [fishing-survival-challenges, fishing-species-count]
+    - n: 6
+      ru: "За теми, кто живёт только на глубине, выходите на лодке. Выберите Anchor в меню транспорта или заглушите мотор и закидывайте удочку."
+      en: "Some species live only in deep water, so take a boat for them. Choose Anchor in the vehicle menu or switch the engine off, then cast."
+      claims: [fishing-boat]
+  where:
+    ru: "Приманки продают в Ammu-Nation со значком рыбы. В начале игры ближе всего Chuck's Tackle & Shot в Key Lento."
+    en: "Ammu-Nation stores with a fish icon sell lures. Early on, the closest is Chuck's Tackle & Shot in Key Lento."
+    claims: [fishing-lure-shops]
+    location: shop-chucks-tackle
+  tip:
+    ru: "Игровые сутки длятся 144 реальные минуты, так что Catch of the Day лучше не откладывать на вечер."
+    en: "A full in-game day lasts 144 real minutes, so don't leave Catch of the Day until evening."
+    claims: [day-length, fishing-survival-challenges]
+  mark:
+    fact: fishing-survival-challenges
+  covers:
+    facts:
+      - fishing-lures
+      - fishing-lure-switch
+      - fishing-lure-shops
+      - fishing-species-count
+      - fishing-boat
+  spoiler: 1
+  chapter_min: 1

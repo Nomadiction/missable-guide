@@ -53,6 +53,7 @@ sections:
       - wrestling-moves
       - throw-lethal
       - stealth-takedown
+      - whistle-lure-guard
   - id: aiming
     title:
       ru: "Прицел и помощь в бою"
@@ -77,6 +78,10 @@ sections:
       - boost-strawberry
       - boost-brainwashing
       - boost-experimental-drug
+      - boost-drug-base-place
+      - boost-drug-roof-route
+      - boost-drug-room
+      - boost-drug-one-hero
       - boost-iguana-wager
       - boost-iguana-focus
       - boost-hell-invite
@@ -491,21 +496,37 @@ claims:
 
   - id: stealth-takedown
     statement:
-      ru: "Чтобы провести тихий приём, присядьте (круг), подойдите к врагу сзади, удерживайте R2 и жмите квадрат. L2 при взгляде на врага подзывает его свистом."
-      en: "For a stealth takedown, crouch (Circle), come up behind the enemy, hold R2 and tap Square. Press L2 while looking at an enemy to whistle him over."
+      ru: "Чтобы провести тихий приём, присядьте (круг), подойдите к врагу сзади, удерживайте R2 и жмите квадрат."
+      en: "For a stealth takedown, crouch (Circle), come up behind the enemy, hold R2 and tap Square."
     status: verified
     confidence: medium
     spoiler: 1
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-11
+    checked_at: 2026-12-26
     sources:
       - source: gtabase-combat-stealth
         note: "Первый источник"
       - source: pushsquare-tips
         note: "Захват R2 оглушает врага"
       - source: allthings-stealth
-        note: "Круг, R2, квадрат, свист L2"
+        note: "Круг, R2, квадрат"
+
+  - id: whistle-lure-guard
+    statement:
+      ru: "Чтобы подозвать охранника свистом, прицельтесь в него (L2) и нажмите треугольник, когда появится подсказка Whistle. Охранник может подойти проверить, что за шум."
+      en: "To lure a guard with a whistle, aim at him (L2) and press Triangle when the Whistle prompt appears. The guard may come over to check the noise."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-whistle
+        note: "L2, подсказка, треугольник. Подходят не все"
+      - source: vice-whistle
+        note: "L2, Whistle рядом с треугольником, охранник идёт на звук"
 
   - id: hit-markers
     statement:
@@ -815,6 +836,72 @@ claims:
         note: "Здоровье"
       - source: niadb-stat-boosts
         note: "Здоровье, с главы 1"
+
+  - id: boost-drug-base-place
+    statement:
+      ru: "База Mill Station Radar Base стоит в Grassrivers, к северу от Watson Bay. Её охраняют."
+      en: "Mill Station Radar Base is in Grassrivers, north of Watson Bay. It is guarded."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-experimental-drug
+        note: "Grassrivers, севернее Watson Bay, точка банды, нужно оружие"
+      - source: gtaboom-mill-station
+        note: "Севернее Watson Bay, за забором охрана"
+
+  - id: boost-drug-roof-route
+    statement:
+      ru: "На базе Mill Station Radar Base поднимитесь по лестнице на крышу главного здания и спрыгните через проём: внизу комната с дробовиком Hostile Super400. За дверью рядом с ним, направо, кабинет с сейфом."
+      en: "At Mill Station Radar Base, climb the ladder to the roof of the main building and drop through the opening: the room below has the Hostile Super400 shotgun. Through the door next to it, on the right, is the office with the safe."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-mill-station
+        note: "Лестница за чёрным багги, люк, склад с дробовиком, кабинет направо"
+      - source: gtaboom-mill-station
+        note: "Лестница справа от здания, проём на крыше, дробовик на стойке, кабинет направо"
+
+  - id: boost-drug-room
+    statement:
+      ru: "Экспериментальный препарат на базе Mill Station Radar Base лежит в процедурной, на столике рядом с креслом для пациента. Один гайд называет эту комнату угловой, другой пишет, что она у восточного выхода."
+      en: "The Experimental Drug at Mill Station Radar Base is in the treatment room, on a small table next to the patient's chair. One guide calls it a corner room, another says it's by the east exit."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-mill-station
+        note: "Угловая комната, столик у кресла пациента"
+      - source: gtaboom-mill-station
+        note: "Боковая комната у восточного выхода, кресло и металлическая тележка"
+      - source: tposegaming-experimental-drug
+        note: "Процедурная, поднос на столике у кресла"
+
+  - id: boost-drug-one-hero
+    statement:
+      ru: "Экспериментальный препарат поднимает здоровье только тому герою, который его принял."
+      en: "The Experimental Drug raises health only for the character who takes it."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-experimental-drug
+        note: "Принять может только один герой, второму не достанется"
+      - source: tposegaming-experimental-drug
+        note: "Прибавка одному, Джейсону или Люсии"
 
   - id: boost-iguana-wager
     statement:

@@ -46,6 +46,8 @@
   chapter_min: 1
   claims:
   - story-jack-of-hearts
+  - playlist-poster-jack-studio
+  - radio-sniper-poster-ch3
   layer: landmark
   region: vice-city
   district: crosstown
@@ -249,13 +251,18 @@
   chapter_min: 3
   claims:
   - ch3-safe-word-start
+  - unique-raul-1922-place
   layer: landmark
   region: vice-city
   district: stockyard
   landmark_hint:
-    ru: "Stockyard. Здесь даёт задания Николь и стоит тренировочный сейф."
-    en: "Stockyard. Nicole gives jobs here, and the practice safe is here too."
+    ru: "Stockyard, огороженный двор за Vice Vinyl. Здесь даёт задания Николь и стоит тренировочный сейф."
+    en: "Stockyard, the walled lot behind Vice Vinyl. Nicole gives jobs here, and the practice safe is here too."
   available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L4656
+  x: -337.3
+  y: 1670.1
 
 - id: landmark-mckittrick-farm
   title:
@@ -379,6 +386,8 @@
   claims:
   - ch2-delights-harley-card
   - vicki-performance
+  - cards-delights-club-card
+  - ch2-officer-card-place
   layer: landmark
   region: port-gellhorn
   landmark_hint:
@@ -716,3 +725,213 @@
   anchor: L1186
   x: -2378.7
   y: -5861.9
+
+- id: landmark-badger-tower
+  title:
+    ru: "Башня Badger R&D"
+    en: "Badger R&D Tower"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - parachute-free-badger-tower
+  - re-portal-start
+  layer: landmark
+  region: leonida-keys
+  landmark_hint:
+    ru: "Радиовышка в Key Lento, к югу от дома Джейсона. Наверху бесплатный парашют и комната, где начинается портал."
+    en: "A radio tower in Key Lento, south of Jason's house. At the top are a free parachute and the room where the portal starts."
+  coord_source: gtadb-anchor
+  anchor: L330
+  x: -2648.0
+  y: -6032.7
+
+- id: landmark-christmas-house
+  title:
+    ru: "Рождественский дом"
+    en: "Christmas House"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - collect-christmas-house
+  layer: landmark
+  region: leonida-keys
+  landmark_hint:
+    ru: "Украшенный дом у воды в Key Lento, к юго-западу от дома Джейсона. Даёт три записи."
+    en: "A decorated house by the water in Key Lento, southwest of Jason's house. It gives three entries."
+  coord_source: gtadb-anchor
+  anchor: L871
+  x: -2786.3
+  y: -6148.6
+
+- id: landmark-manatees-rest
+  title:
+    ru: "Бар Manatee's Rest"
+    en: "Manatee's Rest bar"
+  spoiler: 2
+  chapter_min: 1
+  claims:
+  - ch1-homecoming-clothes
+  layer: landmark
+  region: leonida-keys
+  landmark_hint:
+    ru: "Dolphin Drive на севере Key Lento. Здесь Энди с вещами Люсии."
+    en: "Dolphin Drive in the north of Key Lento. Andy is here with Lucia's clothes."
+  coord_source: gtadb-anchor
+  anchor: L6296
+  x: -1900.5
+  y: -5501.6
+
+- id: landmark-apollo-aggregates
+  title:
+    ru: "Склад Apollo Aggregates"
+    en: "Apollo Aggregates warehouse"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - ch1-apollo-warehouse
+  - ch1-hamlet-warehouse-loot
+  layer: landmark
+  region: hamlet
+  landmark_hint:
+    ru: "Красное здание у шоссе к востоку от Hamlet. Вход через серую дверь у прицепа, сейф в офисе."
+    en: "A red building by the highway east of Hamlet. Go in through the gray door by the trailer, the safe is in the office."
+  coord_source: gtadb-anchor
+  anchor: L2453
+  x: -1837.4
+  y: -2876.1
+
+- id: landmark-russo-island-bunker
+  title:
+    ru: "Бункер на Sharktooth Island"
+    en: "Bunker on Sharktooth Island"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - re-russo-island-place
+  - re-russo-codes
+  layer: landmark
+  region: waning-sands
+  landmark_hint:
+    ru: "Песчаный остров к северу от Waning Sands. Вход на северном берегу."
+    en: "A sandy island north of Waning Sands. The entrance is on the north shore."
+  coord_source: gtadb-anchor
+  anchor: L445
+  x: 131.8
+  y: 5297.0
+
+- id: landmark-rita-house
+  title:
+    ru: "Дом гадалки Риты"
+    en: "Rita the psychic's house"
+  spoiler: 1
+  chapter_min: 1
+  claims:
+  - re-rita-psychic
+  layer: landmark
+  region: moreau
+  landmark_hint:
+    ru: "Grayson, округ Lummox. Приходите после 21:00 и без напарника."
+    en: "Grayson, Lummox County. Come after 9 PM and alone."
+  coord_source: gtadb-anchor
+  anchor: L4456
+  x: -5758.1
+  y: 6728.0
+
+- id: landmark-emerald-springs-house
+  title:
+    ru: "Заброшенный дом с сейфом"
+    en: "Deserted house with a safe"
+  spoiler: 1
+  chapter_min: 2
+  claims:
+  - safe-emerald-springs-house
+  layer: landmark
+  region: emerald-springs
+  landmark_hint:
+    ru: "Emerald Springs. Внутрь попадают через дыру в крыше."
+    en: "Emerald Springs. You get in through the opening in the roof."
+  coord_source: gtadb-anchor
+  anchor: L1111
+  x: -4080.9
+  y: 2034.2
+
+- id: landmark-alvan-warehouse
+  title:
+    ru: "Заброшенный склад Алвана"
+    en: "Alvan's abandoned warehouse"
+  spoiler: 2
+  chapter_min: 2
+  claims:
+  - sf-alvan-trophy-room
+  layer: landmark
+  region: port-gellhorn
+  landmark_hint:
+    ru: "Port Gellhorn, напротив мастерской Мозеса. Пролезьте через щель в боковой стене."
+    en: "Port Gellhorn, across from Moses' shop. Crawl in through the gap in the side wall."
+  available_from: chapter-2
+  coord_source: gtadb-anchor
+  anchor: L560
+  x: -6425.1
+  y: 3336.2
+
+- id: landmark-casa-de-empeno
+  title:
+    ru: "Ювелирное дело: Casa de Empeño"
+    en: "Jewelry job: Casa de Empeño"
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - jewelry-job-codes
+  - jewelry-job-first-store
+  layer: landmark
+  region: vice-beach
+  district: ocean-beach
+  landmark_hint:
+    ru: "Ломбард на Thompson Avenue в Ocean Beach. С него проще начать, Snap Gun не нужен."
+    en: "A pawn shop on Thompson Avenue in Ocean Beach. It is the easiest to start with, no Snap Gun needed."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L5073
+  x: 1774.7
+  y: 1016.1
+
+- id: landmark-donovan-banks
+  title:
+    ru: "Ювелирное дело: Donovan Banks & Co."
+    en: "Jewelry job: Donovan Banks & Co."
+  spoiler: 2
+  chapter_min: 3
+  claims:
+  - jewelry-job-codes
+  - jewelry-job-security
+  layer: landmark
+  region: vice-city
+  district: peacock-bay
+  landmark_hint:
+    ru: "SW 8th Street в Peacock Bay. Сначала отключите сигнализацию."
+    en: "SW 8th Street in Peacock Bay. Disarm the alarm first."
+  available_from: chapter-3
+  coord_source: gtadb-anchor
+  anchor: L6954
+  x: -1212.6
+  y: -1715.7
+
+- id: landmark-jacobs-tavern
+  title:
+    ru: "Бар Jacob's Tavern"
+    en: "Jacob's Tavern"
+  spoiler: 2
+  chapter_min: 4
+  claims:
+  - ch4-bad-driver-tavern
+  - ch4-bad-driver-chase
+  layer: landmark
+  region: millport
+  landmark_hint:
+    ru: "Центр Millport. Здесь прячется Фелипе, он убегает через заднюю дверь."
+    en: "The center of Millport. Felipe hides here and runs out the back door."
+  available_from: chapter-4
+  coord_source: gtadb-anchor
+  anchor: L3398
+  x: -1103.4
+  y: 6481.4

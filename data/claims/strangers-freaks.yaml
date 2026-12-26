@@ -60,6 +60,7 @@ sections:
       - sf-alvan-trophy-room
       - sf-alvan-three-spots
       - sf-alvan-alone-loot
+      - sf-alvan-mine-guns
       - sf-moses-yosemite-futo
       - sf-moses-hellion-bandito
       - sf-moses-vamos-code
@@ -137,6 +138,7 @@ sections:
       en: "From Chapter 4"
     claims:
       - sf-pilot-pete
+      - sf-pete-call-time
       - sf-eddie-acosta
       - sf-shayna
       - sf-shayna-chapter
@@ -149,6 +151,7 @@ sections:
       - sf-pete-deadlines
       - sf-eddie-party-trigger
       - sf-eddie-demand
+      - sf-eddie-sum
       - sf-eddie-no-followup
       - sf-shayna-route
       - sf-shayna-raph
@@ -585,22 +588,45 @@ claims:
 
   - id: sf-pilot-pete
     statement:
-      ru: "Цепочка пилота Пита доступна только за Джейсона, на аэродроме Sundown Private Airfield в Leonard County. Она начинается в главе 4 со звонка вскоре после Pool Day."
-      en: "Pilot Pete's chain is for Jason only, at Sundown Private Airfield in Leonard County. It starts in Chapter 4 with a call soon after Pool Day."
+      ru: "Цепочка пилота Пита доступна только за Джейсона. Она начинается со звонка Пита, потом надо приехать на аэродром Sundown Private Airfield в Leonard County."
+      en: "Pilot Pete's chain is for Jason only. It starts with a call from Pete, then you go to Sundown Private Airfield in Leonard County."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-strangers-freaks
+        note: "Джейсон, звонок, аэродром"
+      - source: gamespot-missable-missions
+        note: "То же"
+      - source: conquestcapped-sf
+        note: "То же"
+      - source: pushsquare-pete-torch
+        note: "Джейсон, звонок, потом аэродром"
+
+  - id: sf-pete-call-time
+    statement:
+      ru: "Пилот Пит звонит Джейсону в главе 4, вскоре после Pool Day."
+      en: "Pilot Pete calls Jason in Chapter 4, soon after Pool Day."
     status: disputed
     confidence: low
     spoiler: 2
     chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-22
+    checked_at: 2026-12-26
     sources:
       - source: gamerant-strangers-freaks
-        note: "Звонок"
+        note: "После Pool Day"
       - source: gamespot-missable-missions
         note: "То же"
       - source: conquestcapped-sf
         note: "То же"
+      - source: keengamer-sf-list
+        note: "Глава 4"
     variants:
       - statement:
           ru: "Пилот Пит звонит Джейсону ещё в конце главы 3."
@@ -1072,35 +1098,58 @@ claims:
 
   - id: sf-eddie-demand
     statement:
-      ru: "На крыше Эдди требует вложить $50 000 в его криптовалюту. Если заплатить, вы получите только картинку NFT. С крыши уходят на велосипеде по солнечным панелям."
-      en: "On the roof Eddie demands that you invest $50,000 in his crypto. If you pay, all you get is an NFT image. You leave the roof on a bicycle over the solar panels."
+      ru: "На крыше Эдди требует вложить деньги в его криптовалюту. Если заплатить, вы получите только картинку NFT. С крыши уходят на велосипеде по солнечным панелям."
+      en: "On the roof Eddie demands that you invest in his crypto. If you pay, all you get is an NFT image. You leave the roof on a bicycle over the solar panels."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    chapter_min: 4
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-eddie
+        note: "NFT, панели"
+      - source: gamepro-eddie
+        note: "NFT"
+      - source: screenrant-eddie
+        note: "NFT"
+      - source: gamerant-eddie
+        note: "Уход с крыши на велосипеде"
+      - source: gtawiki-eddie
+        note: "То же"
+
+  - id: sf-eddie-sum
+    statement:
+      ru: "На вечеринке Эдди требует вложить $50 000 в его криптовалюту."
+      en: "At his party Eddie demands that you invest $50,000 in his crypto."
     status: disputed
     confidence: low
     spoiler: 2
     chapter_min: 4
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-26
     sources:
       - source: powerpyx-eddie
-        note: "$50000, NFT, панели"
+        note: "$50000"
       - source: gamepro-eddie
-        note: "$50000, NFT"
+        note: "$50000, у части игроков $20000, автор предполагает связь со сбережениями"
       - source: gtawiki-eddie
-        note: "$50 000"
+        note: "$50000"
     variants:
       - statement:
-          ru: "Эдди требует $20 000."
-          en: "Eddie demands $20,000."
+          ru: "На вечеринке Эдди требует вложить $20 000 в его криптовалюту."
+          en: "At his party Eddie demands that you invest $20,000 in his crypto."
         sources:
           - source: ppe-eddie
             note: "$20000"
           - source: xboxplay-eddie
             note: "$20000"
           - source: screenrant-eddie
-            note: "$20 000"
+            note: "$20000"
           - source: gamerant-eddie
-            note: "$20 000"
+            note: "$20000"
 
   - id: sf-eddie-no-followup
     statement:
@@ -1492,36 +1541,27 @@ claims:
 
   - id: sf-no-paws-reward
     statement:
-      ru: "В конце No Paws Clause выберите награду: уникальный пистолет-пулемёт Furry DW-9 или $12 500 наличными."
-      en: "At the end of No Paws Clause you choose your reward: the unique Furry DW-9 SMG or $12,500 in cash."
-    status: disputed
-    confidence: low
+      ru: "В конце No Paws Clause выберите награду: уникальный пистолет-пулемёт Furry DW-9 или деньги, до $15 000."
+      en: "At the end of No Paws Clause you choose your reward: the unique Furry DW-9 SMG or cash, up to $15,000."
+    status: verified
+    confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-26
     sources:
+      - source: powerpyx-no-paws
+        note: "До $15000, зависит от времени прохождения"
+      - source: svg-no-paws
+        note: "$15000 или Furry DW-9"
       - source: beebom-no-paws
         note: "DW-9 или $12500"
       - source: powerup-no-paws
         note: "DW-9 или $12500"
-    variants:
-      - statement:
-          ru: "Если взять награду за No Paws Clause деньгами, дадут $15 000."
-          en: "If you take the No Paws Clause reward in cash, you get $15,000."
-        sources:
-          - source: theclick-no-paws
-            note: "Встречается и $15000"
-          - source: gtarocks-random-events
-            note: "$12500 или $15000"
-          - source: svg-no-paws
-            note: "$15000 или Furry DW-9"
-      - statement:
-          ru: "Сумма за No Paws Clause зависит от того, когда вы его прошли: до $15 000."
-          en: "The No Paws Clause cash depends on when you do the mission: up to $15,000."
-        sources:
-          - source: powerpyx-no-paws
-            note: "Зависит от времени прохождения, до $15 000"
+      - source: theclick-no-paws
+        note: "$12500 или $15000"
+      - source: gtarocks-random-events
+        note: "$12500 или $15000"
 
   - id: sf-no-paws-missable
     statement:
@@ -1862,23 +1902,42 @@ claims:
 
   - id: sf-alvan-alone-loot
     statement:
-      ru: "На финал цепочки Алвана, Missing Person, идите в одиночку: тогда вы попадёте в заброшенную шахту, где лежат Island Poacher FF-50, Mahi Nipper .38 и Mason and Keen Longshot. Вдвоём задание закончится на складе, и шахты не будет."
-      en: "Go to Missing Person, the finale of Alvan's chain, alone: then you reach the abandoned mine with the Island Poacher FF-50, Mahi Nipper .38 and Mason and Keen Longshot. As a pair, the job ends in the warehouse and you never see the mine."
-    status: disputed
-    confidence: low
+      ru: "На финал цепочки Алвана, Missing Person, идите в одиночку: тогда вы попадёте в заброшенную шахту. Вдвоём задание закончится на складе."
+      en: "Go to Missing Person, the finale of Alvan's chain, alone: then you reach an abandoned mine. As a pair, the job ends in the warehouse."
+    status: verified
+    confidence: medium
     spoiler: 2
     chapter_min: 2
     missable: true
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-23
+    checked_at: 2026-12-26
     sources:
       - source: vgc-missing-persons
-        note: "Шахта и оружие, если прийти одному"
+        note: "Шахта, если прийти одному"
       - source: beebom-missing-persons
+        note: "То же"
+      - source: keengamer-missing-persons-alvan
         note: "То же"
       - source: pushsquare-alvan
         note: "В одиночку задание длиннее"
+
+  - id: sf-alvan-mine-guns
+    statement:
+      ru: "В шахте Алвана лежат Island Poacher FF-50, Mahi Nipper .38 и Mason and Keen Longshot."
+      en: "Alvan's mine holds the Island Poacher FF-50, Mahi Nipper .38 and Mason and Keen Longshot."
+    status: disputed
+    confidence: low
+    spoiler: 2
+    chapter_min: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: vgc-missing-persons
+        note: "Три ствола в шахте"
+      - source: beebom-missing-persons
+        note: "Те же три ствола"
     variants:
       - statement:
           ru: "В шахте нет ничего интересного, кроме очков Алвана."

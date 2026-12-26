@@ -521,33 +521,28 @@ claims:
 
   - id: garages-unlock-gradually
     statement:
-      ru: "После Daily Driver можно купить семь гаражей из восьми. Восьмой, Store n' Bolt, появится в главе 3."
-      en: "After Daily Driver, you can buy seven of the eight garages. The eighth, Store n' Bolt, appears in Chapter 3."
-    status: disputed
-    confidence: low
+      ru: "После Daily Driver в Vice City Real Estate продаются как минимум семь гаражей из восьми. Если Store n' Bolt там нет, он появится в главе 3."
+      en: "After Daily Driver, at least seven of the eight garages are for sale in Vice City Real Estate. If Store n' Bolt isn't there, it appears in Chapter 3."
+    status: verified
+    confidence: medium
     spoiler: 2
     chapter_min: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-25
+    checked_at: 2026-12-26
     sources:
-      - source: vgc-property
-        note: "Открываются по ходу сюжета"
-      - source: meowdb-garages
-        note: "В начале главы 2 в списке семь"
       - source: powerpyx-garages
         note: "Store n' Bolt после Dubious Provenance"
       - source: xboxplay-buy-garage
         note: "Store n' Bolt после Dubious Provenance"
-    variants:
-      - statement:
-          ru: "Все восемь гаражей можно купить сразу после Daily Driver."
-          en: "All eight garages can be bought right after Daily Driver."
-        sources:
-          - source: gtabase-garages
-            note: "Все сразу"
-          - source: keengamer-garages
-            note: "Все восемь после Daily Driver"
+      - source: meowdb-garages
+        note: "В начале главы 2 в списке семь"
+      - source: keengamer-garages
+        note: "Все восемь после Daily Driver"
+      - source: gtabase-garages
+        note: "Все сразу"
+      - source: vgc-property
+        note: "Открываются по ходу сюжета"
 
   - id: garage-price-list
     statement:

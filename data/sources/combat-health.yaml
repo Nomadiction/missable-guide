@@ -161,3 +161,57 @@
   origin: finalboss
   licence: all rights reserved
   accessed_at: 2026-12-11
+
+- id: gamerant-experimental-drug
+  name: "Game Rant, Experimental Drug Location & Consequences in GTA 6"
+  url: https://gamerant.com/gta-6-experimental-drug-location/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-26
+
+- id: gamerant-mill-station
+  name: "Game Rant, Mill Station Radar Base Key Valuable Locations"
+  url: https://gamerant.com/gta-6-mill-station-radar-base-key-valuable-locations/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-26
+
+- id: gtaboom-mill-station
+  name: "GTA BOOM, Mill Station Radar Base robbery"
+  url: https://www.gtaboom.com/gta-6-mill-station-radar-base-robbery-67f4
+  tier: C
+  kind: guide
+  origin: gtaboom
+  licence: all rights reserved
+  accessed_at: 2026-12-26
+
+- id: tposegaming-experimental-drug
+  name: "Tpose Gaming, GTA 6 Experimental Drug Guide"
+  url: https://tposegaming.com/gta-6-experimental-drug/
+  tier: D
+  kind: guide
+  origin: tposegaming
+  licence: all rights reserved
+  accessed_at: 2026-12-26
+
+- id: gamerant-whistle
+  name: "Game Rant, How to Whistle in GTA 6"
+  url: https://gamerant.com/gta-6-how-to-whistle-distract-enemies-grand-theft-auto-6/
+  tier: B
+  kind: guide
+  origin: gamerant
+  licence: all rights reserved
+  accessed_at: 2026-12-26
+
+- id: vice-whistle
+  name: "Vice, How to Whistle in GTA 6 and Distract Guards"
+  url: https://www.vice.com/en/article/how-to-whistle-in-gta-6/
+  tier: B
+  kind: guide
+  origin: vice
+  licence: all rights reserved
+  accessed_at: 2026-12-26

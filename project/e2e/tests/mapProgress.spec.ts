@@ -36,17 +36,16 @@ async function findGroups(page: Page, count?: number): Promise<Locator[]> {
   return placed.sort((first, second) => first.top - second.top).map(({ group }) => group);
 }
 
-// Markers of single points inside the map's frame, from the left. Leaflet keeps those past the edge in the page too.
+// Markers of single points a finger can reach, from the left. Leaflet keeps those past the edge in the page too, and the
+// controls or the sheet may cover others.
 async function findDotsInSight(page: Page): Promise<Locator[]> {
-  const map = await page.locator('.tile-map').boundingBox();
   const dots = await page.locator('.tile-map-dot').all();
-  const placed = await Promise.all(dots.map(async (dot) => ({ dot, box: await dot.boundingBox() })));
+  const placed = await Promise.all(
+    dots.map(async (dot) => ({ dot, left: (await dot.boundingBox())?.x ?? 0, isFree: await isOnTop(dot) })),
+  );
   return placed
-    .flatMap(({ dot, box }) => (box ? [{ dot, box }] : []))
-    .filter(
-      ({ box }) => map && box.x >= map.x && box.x < map.x + map.width && box.y >= map.y && box.y < map.y + map.height,
-    )
-    .sort((first, second) => first.box.x - second.box.x)
+    .filter(({ isFree }) => isFree)
+    .sort((first, second) => first.left - second.left)
     .map(({ dot }) => dot);
 }
 
@@ -65,7 +64,12 @@ test('the map draws the tiles with our points, opens a point and a place, and fi
   await expect(page.getByRole('heading', { level: 1, name: 'Карта' })).toBeVisible();
   // A tile Leaflet marks loaded came from public/tiles, so the copy and the address template are both right.
   await expect(page.locator('.leaflet-tile-loaded').first()).toBeVisible();
-  await page.locator('.tile-map-dot').first().click();
+  // All points of the state may stand in groups on a small screen, and a tap on a group parts it.
+  await waitForStillMap(page);
+  await pickMarker(await findGroups(page), 0).click();
+  await expect.poll(async () => (await findDotsInSight(page)).length).toBeGreaterThan(0);
+  await waitForStillMap(page);
+  await pickMarker(await findDotsInSight(page), 0).click();
   await expect(page.getByRole('list', { name: 'Выбранная точка' }).getByRole('article')).toBeVisible();
   await page.screenshot({ path: 'e2e/screenshots/10-map.png', fullPage: true });
   await page
@@ -143,8 +147,14 @@ test.describe('numbered markers', () => {
     await waitForStillMap(page);
     const markers = page.locator('.tile-map-marker');
     const farCount = await markers.count();
-    // The cards of the first pick lie over the bottom of the map, so the topmost group is the one free to tap.
-    await pickMarker(await findGroups(page), 0).click();
+    // The cards of the first pick lie over the bottom of the map and the search over its top, so the topmost group
+    // between them is the one free to tap.
+    const groups = await findGroups(page);
+    const onTop = await Promise.all(groups.map(isOnTop));
+    await pickMarker(
+      groups.filter((_, index) => onTop[index]),
+      0,
+    ).click();
     await expect.poll(() => markers.count()).toBeGreaterThan(farCount);
     await waitForStillMap(page);
     const map = await page.locator('.tile-map').boundingBox();
@@ -154,20 +164,22 @@ test.describe('numbered markers', () => {
     await expect(page.getByRole('region', { name: 'Выбранная точка' })).toHaveCount(0);
   });
 
-  // Points recorded at one spot: two aircraft in the far south of the state, where the state map has the least room to
-  // lift them over the cards, and three records of Jason's house. The layer and the query leave out the points nearby,
-  // which would join their marker.
-  for (const { path, count } of [
-    { path: 'map?layer=vehicle', count: 2 },
-    { path: 'map/southwind?layer=vehicle', count: 2 },
-    { path: `map?q=${encodeURIComponent('дом джейсона')}`, count: 3 },
+  // Two aircraft recorded at one spot in the far south of the state, where the state map has the least room to lift them
+  // over the cards. Then two groups of one search: three records of Jason's house, and three places south of it, which a
+  // tap parts right above the sheet. The layer and the query leave out the points nearby, which would join their marker.
+  for (const { path, count, position, group } of [
+    { path: 'map?layer=vehicle', count: 2, position: -1, group: 'two aircraft' },
+    { path: 'map/southwind?layer=vehicle', count: 2, position: -1, group: 'two aircraft' },
+    { path: `map?q=${encodeURIComponent('дом джейсона')}`, count: 3, position: 0, group: 'one house' },
+    { path: `map?q=${encodeURIComponent('дом джейсона')}`, count: 3, position: -1, group: 'three places' },
   ]) {
-    test(`a tap parts ${count} points of one spot, and each shows its card under it on #/${path}`, async ({ page }) => {
+    test(`a tap parts ${group}, and each point shows its card under it on #/${path}`, async ({ page }) => {
       await page.goto(`./#/${path}`);
       await waitForStillMap(page);
-      await pickMarker(await findGroups(page, count), -1).click();
-      await expect.poll(async () => (await findDotsInSight(page)).length).toBe(count);
+      await pickMarker(await findGroups(page, count), position).click();
       await waitForStillMap(page);
+      // A neighbour of the group may come into view beside its points.
+      await expect.poll(async () => (await findDotsInSight(page)).length).toBeGreaterThanOrEqual(count);
       const panel = page.getByRole('region', { name: 'Выбранная точка' });
       for (let index = 0; index < count; index += 1) {
         await pickMarker(await findDotsInSight(page), index).click();
@@ -186,7 +198,9 @@ test.describe('numbered markers', () => {
         await page.locator('.tile-map').click({ position: { x: 6, y: 300 } });
         await expect(panel).toHaveCount(0);
       }
-      await page.screenshot({ path: `e2e/screenshots/16-group-${count}-${path.split('?')[0]?.replace('/', '-')}.png` });
+      await page.screenshot({
+        path: `e2e/screenshots/16-${group.replace(' ', '-')}-${path.split('?')[0]?.replace('/', '-')}.png`,
+      });
       const { violations } = await new AxeBuilder({ page }).include('.tile-map').analyze();
       expect(violations).toEqual([]);
     });
@@ -567,6 +581,8 @@ test.describe('the card of a point over the map', () => {
     await walkTwoStops(page);
     const card = findCard(page);
     const bar = page.locator('.map-route-bar');
+    // As tall as a font that wraps its words sooner makes it.
+    await page.addStyleTag({ content: '.map-route-bar { padding-top: 3rem; }' });
     const controls = await card.locator(':is(a, button):not(.map-route-bar *)').all();
     expect(controls.length).toBeGreaterThan(1);
     for (const control of controls) {
