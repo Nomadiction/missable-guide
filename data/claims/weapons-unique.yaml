@@ -69,6 +69,7 @@ sections:
       - unique-killtelligence-sm69
       - unique-turnt-nipper
       - unique-ufo-snipers
+      - unique-ufo-snipers-lifts
       - unique-brians-1922
 
 claims:
@@ -801,6 +802,24 @@ claims:
         note: "Aichi, Crimson Palms, Wash Haus"
       - source: xboxplay-snipers
         note: "Aichi, Crimson Palms, здание южнее"
+
+  - id: unique-ufo-snipers-lifts
+    statement:
+      ru: "На три крыши с винтовками ведут лифты. На Aichi Condominiums после лифта поднимитесь по лестнице, а в конце по приставной. На Crimson Palms винтовка лежит у ограждения на северо-западе крыши, на башне южнее в северном углу."
+      en: "Elevators go up to all three rifle rooftops. At Aichi Condominiums, take the stairs after the elevator, then the ladder at the top. On Crimson Palms the rifle is by the railing in the northwest, on the tower further south it's in the north corner."
+    status: verified
+    confidence: medium
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: powerpyx-snipers
+        note: "Лифты на все три крыши, на Aichi ещё лестница и приставная, северо-запад"
+      - source: gtaboom-snipers
+        note: "FF-SR на севере крыши, SM-69 у северного края"
+      - source: gamesgg-snipers
+        note: "Лифты, приставная лестница на Aichi, северо-запад и северный угол"
 
   - id: unique-brians-1922
     statement:

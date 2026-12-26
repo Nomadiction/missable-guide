@@ -921,3 +921,257 @@
       - boost-drug-room
   spoiler: 1
   chapter_min: 1
+
+- id: return-tootsie
+  topic: random-events
+  title:
+    ru: "Верните фермеру корову Tootsie"
+    en: "Bring Tootsie the cow back to the farmer"
+  reward:
+    ru: "$1 000"
+    en: "$1,000"
+    claims: [re-tootsie-cow]
+  steps:
+    - n: 1
+      ru: "Между заданиями заезжайте к ферме Howe Dairy и ищите фермера с прицепом. Это случайная встреча, поэтому значка на карте нет. Если его нет, загляните позже."
+      en: "Between jobs, drop by the Howe Dairy farm and look for a farmer with a trailer. It's a random encounter, so there's no map icon. If he isn't there, come back later."
+      claims: [re-no-map-icon, re-tootsie-cow, re-tootsie-place]
+    - n: 2
+      ru: "Согласитесь помочь, найдите корову поблизости, успокойте её и погладьте."
+      en: "Agree to help, find the cow nearby, calm her and pet her."
+      claims: [re-tootsie-catch]
+    - n: 3
+      ru: "Приведите корову к фермеру и выберите Load Tootsie: он заплатит $1 000."
+      en: "Lead the cow to the farmer and pick Load Tootsie: he pays $1,000."
+      claims: [re-tootsie-catch, re-tootsie-cow]
+  where:
+    ru: "Ферма Howe Dairy в Emerald Springs, к западу от Ambrosia."
+    en: "The Howe Dairy farm in Emerald Springs, west of Ambrosia."
+    claims: [re-tootsie-place]
+  if_missed:
+    ru: "Если выбрать Free Tootsie, денег не будет."
+    en: "Pick Free Tootsie and you get no money."
+    claims: [re-tootsie-cow, re-tootsie-catch]
+  mark:
+    fact: re-tootsie-cow
+  covers:
+    facts:
+      - re-tootsie-catch
+      - re-tootsie-place
+  spoiler: 1
+  chapter_min: 1
+
+- id: meet-lucky-dog
+  topic: random-events
+  title:
+    ru: "Встретьте пса на гидроцикле и заберите его тайник"
+    en: "Meet the jet ski dog and take his stash"
+  reward:
+    ru: "Около $1 200"
+    en: "About $1,200"
+    claims: [re-lucky-dog]
+  steps:
+    - n: 1
+      ru: "Уплывите на лодке в открытое море, подальше от других лодок и островов."
+      en: "Take a boat out to open sea, away from other boats and islands."
+      claims: [re-lucky-dog]
+    - n: 2
+      ru: "Спрыгните в воду, отплывите подальше от своей лодки и плавайте минут пять, пока не появится пёс на гидроцикле."
+      en: "Jump in, swim well away from your own boat and keep swimming for about five minutes until a dog on a jet ski shows up."
+      claims: [re-lucky-dog]
+    - n: 3
+      ru: "Отправляйтесь с ним на его остров и подождите, пока он выкопает тайник."
+      en: "Ride with him to his island and wait while he digs up a stash."
+      claims: [re-lucky-dog]
+  when:
+    ru: "В любой главе: от сюжета встреча не зависит."
+    en: "In any chapter: story progress doesn't matter."
+    claims: [re-lucky-dog]
+  tip:
+    ru: "В главе 1 возьмите лодку Джейсона в Key Lento, потом её не будет."
+    en: "In Chapter 1, use Jason's boat in Key Lento: it's gone later."
+    claims: [jasons-boat-ch1-only]
+  mark:
+    fact: re-lucky-dog
+  spoiler: 1
+  chapter_min: 1
+
+- id: help-dumpster-lawyer
+  topic: random-events
+  title:
+    ru: "Получите пистолет у адвоката из мусорного бака"
+    en: "Get a pistol from the dumpster lawyer"
+  reward:
+    ru: "Пистолет Dumpster K17 MCD"
+    en: "The Dumpster K17 MCD pistol"
+    claims: [re-dumpster-k17]
+  steps:
+    - n: 1
+      ru: "Возьмите с собой Zombix и заглядывайте в переулки Vice City: адвокат вылезает из мусорных баков, часто прямо во время погони."
+      en: "Carry Zombix and check the alleys of Vice City: the lawyer pops out of dumpsters, often in the middle of a chase."
+      claims: [re-dumpster-lawyer]
+    - n: 2
+      ru: "Отдайте ему Zombix: в обмен он даст совет."
+      en: "Give him Zombix: he gives you advice in return."
+      claims: [re-dumpster-lawyer]
+    - n: 3
+      ru: "Встретьтесь с ним три раза, порядок не важен. На последней встрече отдайте часть своих наркотиков, и он отдаст пистолет."
+      en: "Meet him three times, in any order. At the last meeting, give him a share of your narcotics and he hands over the pistol."
+      claims: [re-dumpster-k17]
+  where:
+    ru: "Переулки Vice City. Значка на карте нет."
+    en: "The alleys of Vice City. There's no map icon."
+    claims: [re-dumpster-lawyer, re-no-map-icon]
+  tip:
+    ru: "Купите Zombix заранее: в магазинах он стоит, например, $15. Каждый герой носит до пяти бутылок."
+    en: "Buy Zombix ahead of time: stores sell it, for example for $15. Each hero can carry up to five bottles."
+    claims: [zombix-carry-five, zombix-heal]
+  mark:
+    fact: re-dumpster-k17
+  covers:
+    facts:
+      - re-dumpster-lawyer
+  spoiler: 1
+  chapter_min: 1
+
+- id: find-cocaine-yacht
+  topic: random-events
+  title:
+    ru: "Найдите разбившийся самолёт и яхту с кокаином"
+    en: "Find the crashed plane and the cocaine yacht"
+  reward:
+    ru: "Кокаин в самолёте и на яхте"
+    en: "Cocaine in the plane and on the yacht"
+    claims: [re-plane-crash-yacht]
+  steps:
+    - n: 1
+      ru: "Ищите в болотах разбившийся самолёт. На карте он не отмечен."
+      en: "Look for a crashed plane in the swamps. It isn't marked on the map."
+      claims: [re-plane-crash-yacht]
+    - n: 2
+      ru: "Заберите из него кокаин и прочитайте записку пилота: она ведёт к яхте."
+      en: "Take the cocaine from it and read the pilot's note: it leads to a yacht."
+      claims: [re-plane-crash-yacht]
+    - n: 3
+      ru: "Доберитесь до яхты Undaunted и заберите кокаин там."
+      en: "Get to the yacht Undaunted and take the cocaine there."
+      claims: [re-plane-crash-yacht]
+  where:
+    ru: "Самолёт лежит в болотах, а к яхте ведёт записка пилота. На карте не отмечены ни самолёт, ни яхта."
+    en: "The plane is in the swamps, and the pilot's note leads to the yacht. Neither is marked on the map."
+    claims: [re-plane-crash-yacht]
+  mark:
+    fact: re-plane-crash-yacht
+  spoiler: 1
+  chapter_min: 1
+
+- id: take-rooftop-snipers
+  topic: random-events
+  title:
+    ru: "Заберите три винтовки с крыш Washington Beach"
+    en: "Take three rifles from the Washington Beach rooftops"
+  reward:
+    ru: "Три уникальные снайперские винтовки"
+    en: "Three unique sniper rifles"
+    claims: [unique-ufo-snipers]
+  steps:
+    - n: 1
+      ru: "Расстаньтесь с напарником и ближе к полуночи поднимитесь на верхний этаж парковки на севере Washington Beach."
+      en: "Leave your partner and go up to the top floor of the parking garage in northern Washington Beach close to midnight."
+      claims: [re-ufo-snipers]
+    - n: 2
+      ru: "Снайпер застрелит мужчину в синем кабриолете. После этого обыщите багажник: там наркотики."
+      en: "A sniper shoots a man in a blue convertible. Then search the trunk: there are drugs in it."
+      claims: [re-ufo-snipers]
+    - n: 3
+      ru: "Aichi Condominiums: поднимитесь на лифте, потом по лестнице и по приставной в конце. Там лежит IAA SMS-01."
+      en: "Aichi Condominiums: take the elevator, then the stairs and the ladder at the top. The IAA SMS-01 is there."
+      claims: [unique-ufo-snipers, unique-ufo-snipers-lifts]
+    - n: 4
+      ru: "Crimson Palms Condominiums: поднимитесь на лифте. Internal Affairs FF-SR с глушителем лежит у ограждения на северо-западе крыши."
+      en: "Crimson Palms Condominiums: take the elevator. The suppressed Internal Affairs FF-SR is by the railing in the northwest of the roof."
+      claims: [unique-ufo-snipers, unique-ufo-snipers-lifts]
+    - n: 5
+      ru: "Башня южнее Crimson Palms: поднимитесь на лифте. FIB SM-69 лежит в северном углу крыши."
+      en: "The tower south of Crimson Palms: take the elevator. The FIB SM-69 is in the north corner of the roof."
+      claims: [unique-ufo-snipers, unique-ufo-snipers-lifts]
+  where:
+    ru: "Север Washington Beach. На карте отмечена крыша Aichi Condominiums с первой винтовкой."
+    en: "Northern Washington Beach. The map shows the roof of Aichi Condominiums with the first rifle."
+    claims: [unique-ufo-snipers, re-ufo-snipers]
+    location: stash-iaa-sms-01
+  tip:
+    ru: "С собой помещается только два длинных ствола. Остальное оружие берите из коллекции: в багажнике своей машины или в Ammu-Nation."
+    en: "You can carry only two long guns. Get the rest from your collection: in your own car's trunk or at Ammu-Nation."
+    claims: [weapons-loadout-slots, weapons-collection-access]
+  mark:
+    fact: unique-ufo-snipers
+  covers:
+    facts:
+      - re-ufo-snipers
+      - unique-ufo-snipers-lifts
+  spoiler: 2
+  chapter_min: 1
+
+- id: visit-rita
+  topic: random-events
+  title:
+    ru: "Сходите к гадалке Рите"
+    en: "Visit Rita the psychic"
+  steps:
+    - n: 1
+      ru: "Расстаньтесь с напарником: Рита принимает только тех, кто пришёл в одиночку."
+      en: "Leave your partner: Rita only sees you if you come alone."
+      claims: [re-rita-psychic]
+    - n: 2
+      ru: "Приезжайте в Grayson после 21:00. Последний отрезок проедьте сами: если переместиться прямо к дому, дверь может не открыться."
+      en: "Come to Grayson after 9 PM. Drive the last stretch yourself: if you fast travel straight to the house, the door may stay shut."
+      claims: [re-rita-psychic]
+    - n: 3
+      ru: "Заплатите за сеанс $50."
+      en: "Pay $50 for the reading."
+      claims: [re-rita-psychic]
+  where:
+    ru: "Дом Риты в Grayson."
+    en: "Rita's house in Grayson."
+    claims: [re-rita-psychic]
+    location: landmark-rita-house
+  when:
+    ru: "После 21:00."
+    en: "After 9 PM."
+    claims: [re-rita-psychic]
+  tip:
+    ru: "Награды за сеанс нет, идите сюда ради самой сцены."
+    en: "There's no reward for the reading, so go for the scene itself."
+    claims: [re-rita-psychic]
+  mark:
+    fact: re-rita-psychic
+  spoiler: 1
+  chapter_min: 1
+
+- id: throw-tower-egg
+  topic: random-events
+  title:
+    ru: "Бросьте яйцо с самой высокой радиобашни"
+    en: "Throw an egg off the tallest radio tower"
+  steps:
+    - n: 1
+      ru: "Поднимитесь на вершину самой высокой радиобашни к северу от Hamlet: там гнездо с яйцами."
+      en: "Climb to the top of the tallest radio tower north of Hamlet: there's a nest with eggs."
+      claims: [re-tower-egg]
+    - n: 2
+      ru: "Возьмите яйцо и бросьте вниз со всей силы: увидите секретную сценку."
+      en: "Take an egg and throw it down as hard as you can: you see a secret scene."
+      claims: [re-tower-egg]
+  where:
+    ru: "Радиобашня к северу от Hamlet."
+    en: "The radio tower north of Hamlet."
+    claims: [re-tower-egg]
+  tip:
+    ru: "Возьмите с собой парашют из Ammu-Nation, чтобы спрыгнуть. Он раскрывается крестом. Награды за сценку нет."
+    en: "Bring a parachute from Ammu-Nation so you can jump down. Cross opens it. The scene gives no reward."
+    claims: [parachute-ammu-nation, controls-default-swim-parachute, re-tower-egg]
+  mark:
+    fact: re-tower-egg
+  spoiler: 1
+  chapter_min: 1

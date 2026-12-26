@@ -253,3 +253,131 @@
       - clothes-once-hair-again
   spoiler: 2
   chapter_min: 2
+
+- id: use-cheats-safely
+  topic: cheat-codes
+  title:
+    ru: "Введите чит-код и не потеряйте прогресс"
+    en: "Use a cheat code without losing progress"
+  steps:
+    - n: 1
+      ru: "Пройдите сюжет: до титров коды не работают."
+      en: "Finish the story: codes don't work before the credits."
+      claims: [cheats-unlock-after-story]
+    - n: 2
+      ru: "Откройте меню паузы, Progress, вкладку Cheats. У закрытых кодов написано, какое испытание их откроет."
+      en: "Open the pause menu, Progress, the Cheats tab. Locked codes show which challenge unlocks them."
+      claims: [cheats-tab-path, cheats-tab-lists-locked]
+    - n: 3
+      ru: "Сохранитесь вручную до первого кода: с кодом трофеи и сохранение отключены до конца сессии."
+      en: "Save manually before the first code: with a code on, trophies and saving are off until the session ends."
+      claims: [cheats-session-trophies-saves, save-anywhere-free-roam]
+    - n: 4
+      ru: "Нажмите вверх на крестовине, зажмите L1, нажмите R1 и, удерживая обе кнопки, наберите код на крестовине."
+      en: "Press D-pad up, hold L1, press R1 and, holding both, enter the code on the D-pad."
+      claims: [cheats-entry-method]
+    - n: 5
+      ru: "Когда наиграетесь, перезапустите игру и загрузите сохранение, сделанное без кодов. Всё, что было с кодом, пропадёт."
+      en: "When you're done, restart the game and load the save you made without codes. Everything from the session with a code is lost."
+      claims: [cheats-session-trophies-saves]
+  when:
+    ru: "После титров."
+    en: "After the credits."
+    claims: [cheats-unlock-after-story]
+  tip:
+    ru: "Чтобы выключить эффект, введите тот же код ещё раз. Трофеи и сохранение от этого не вернутся, их вернёт только перезапуск."
+    en: "To turn an effect off, enter the same code again. That doesn't bring trophies and saving back, only a restart does."
+    claims: [cheats-toggle-off, cheats-session-trophies-saves]
+  mark:
+    fact: cheats-unlock-after-story
+  covers:
+    facts:
+      - cheats-tab-path
+      - cheats-tab-lists-locked
+      - cheats-entry-method
+      - cheats-session-trophies-saves
+      - cheats-toggle-off
+  spoiler: 2
+  chapter_min: 5
+
+- id: take-studio-photo
+  topic: photo-weather-time
+  title:
+    ru: "Сделайте красивый кадр в Photo Studio"
+    en: "Take a great shot in Photo Studio"
+  steps:
+    - n: 1
+      ru: "Дождитесь нужной погоды и времени суток: в самой студии их не поменять."
+      en: "Wait for the weather and time of day you want: you can't change them in the studio."
+      claims: [photo-studio-no-weather-time]
+    - n: 2
+      ru: "Поставьте игру на паузу кнопкой Options и нажмите квадрат."
+      en: "Pause the game with Options and press Square."
+      claims: [photo-studio-open]
+    - n: 3
+      ru: "Выберите соотношение сторон, глубину резкости, экспозицию и фильтр. Лишнего героя можно убрать из кадра."
+      en: "Set the aspect ratio, depth of field, exposure and filter. You can hide a character you don't want in the shot."
+      claims: [photo-studio-tools, photo-studio-hide]
+    - n: 4
+      ru: "Добавьте свет: можно поставить до пяти источников, у каждого свой цвет и яркость."
+      en: "Add light: you can place up to five sources, each with its own color and brightness."
+      claims: [photo-studio-lights]
+    - n: 5
+      ru: "Нажмите крест (Save Photo), а если не сработало, удерживайте его. Снимок попадёт в медиагалерею PS5."
+      en: "Press Cross (Save Photo), and hold it if that doesn't work. The shot goes to the PS5 media gallery."
+      claims: [photo-studio-save]
+  when:
+    ru: "С пролога, как только вы управляете Люсией."
+    en: "From the prologue, as soon as you control Lucia."
+    claims: [photo-studio-from-prologue]
+  tip:
+    ru: "Нужна поза или выражение лица, снимайте селфи-камерой телефона: в студии их не поменять."
+    en: "For a pose or an expression, use the phone's selfie camera: the studio can't change them."
+    claims: [photo-studio-poses]
+  mark:
+    fact: photo-studio-open
+  covers:
+    facts:
+      - photo-studio-no-weather-time
+      - photo-studio-tools
+      - photo-studio-hide
+      - photo-studio-lights
+      - photo-studio-save
+  spoiler: 1
+  chapter_min: 1
+
+- id: switch-heroes
+  topic: relationship-partner
+  title:
+    ru: "Меняйте Джейсона и Люсию"
+    en: "Switch between Jason and Lucia"
+  steps:
+    - n: 1
+      ru: "Пройдите Coffee Break: в этой миссии открывается свободная смена героя."
+      en: "Finish Coffee Break: free switching opens in this mission."
+      claims: [switch-unlock-coffee-break]
+    - n: 2
+      ru: "Удерживайте крестовину вправо и нажмите R1."
+      en: "Hold D-pad right and press R1."
+      claims: [control-default-switch-character]
+    - n: 3
+      ru: "Если не вышло, посмотрите на портрет. Серый значит, что напарник занят. В миссиях с меткой J или L и часто внутри убежища смены тоже нет."
+      en: "If it didn't work, look at the portrait. Gray means your partner is busy. You also can't switch in missions marked J or L, and often not inside a safehouse."
+      claims: [switch-blocked]
+  when:
+    ru: "С главы 2, с миссии Coffee Break."
+    en: "From Chapter 2, from the mission Coffee Break."
+    claims: [switch-unlock-coffee-break]
+    after: coffee-break
+  tip:
+    ru: "Держите напарника рядом: тогда смена мгновенная. Если он далеко, она займёт несколько секунд."
+    en: "Keep your partner close: then switching is instant. If they're far away, it takes a few seconds."
+    claims: [switch-distance]
+  mark:
+    fact: switch-unlock-coffee-break
+  covers:
+    facts:
+      - switch-blocked
+      - switch-distance
+  spoiler: 2
+  chapter_min: 2

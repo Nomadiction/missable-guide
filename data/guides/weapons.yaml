@@ -201,3 +201,162 @@
     fact: crime-gun-nut-house
   spoiler: 1
   chapter_min: 1
+
+- id: take-free-launcher
+  topic: weapons
+  title:
+    ru: "Заберите бесплатный гранатомёт из бункера"
+    en: "Take the free launcher from the bunker"
+  reward:
+    ru: "Гранатомёт Hauners H-AT, в магазине он стоит $16 000"
+    en: "The Hauners H-AT launcher, worth $16,000 in a store"
+    claims: [weapons-free-launcher-bunker, weapons-launchers-prices]
+  steps:
+    - n: 1
+      ru: "Дойдите по сюжету главы 1 до конца шага Building a Life: после него бункер открыт."
+      en: "Play the Chapter 1 story past the step Building a Life: the bunker is open after it."
+      claims: [weapons-free-launcher-entry]
+    - n: 2
+      ru: "Поезжайте к стрельбищу Griffin в Balsero. К юго-западу от него найдите дом на колёсах, весь в антеннах."
+      en: "Drive to the Griffin range in Balsero. Southwest of it, find the RV covered in antennas."
+      claims: [weapons-free-launcher-bunker, weapons-free-launcher-entry]
+    - n: 3
+      ru: "Спуститесь в люк в полу и заберите Hauners H-AT и четыре ракеты."
+      en: "Climb down the hatch in its floor and take the Hauners H-AT and four rockets."
+      claims: [weapons-free-launcher-entry]
+  where:
+    ru: "К юго-западу от стрельбища Griffin в Balsero. На карте отмечено само стрельбище."
+    en: "Southwest of the Griffin range in Balsero. The map shows the range itself."
+    claims: [weapons-free-launcher-entry, weapons-free-launcher-bunker]
+    location: activity-griffin-shooting-range
+  when:
+    ru: "С главы 1, после шага сюжета Building a Life."
+    en: "From Chapter 1, after the story step Building a Life."
+    claims: [weapons-free-launcher-entry]
+  tip:
+    ru: "Берите его перед делом, где он нужен: подобранное оружие пропадёт, если вас убьют, арестуют или вы загрузите сохранение."
+    en: "Pick it up right before you need it: weapons you find vanish if you die, get arrested or load a save."
+    claims: [weapons-picked-up-lost]
+  mark:
+    fact: weapons-free-launcher-bunker
+  covers:
+    facts:
+      - weapons-free-launcher-entry
+  spoiler: 1
+  chapter_min: 1
+
+- id: take-keys-unique-guns
+  topic: weapons-unique
+  title:
+    ru: "Соберите три бесплатных уникальных ствола на островах"
+    en: "Collect three free unique guns on the islands"
+  steps:
+    - n: 1
+      ru: "Unpacked Comshot 12: в доме на северо-западном берегу Key Lento поднимитесь на второй этаж и загляните за дверь ванной."
+      en: "Unpacked Comshot 12: in the house on the northwest shore of Key Lento, go upstairs and look behind the bathroom door."
+      claims: [unique-unpacked-comshot]
+    - n: 2
+      ru: "Assassin Nipper .38 с глушителем: доплывите до Permit Keys и обыщите разбитую лодку."
+      en: "Suppressed Assassin Nipper .38: sail to Permit Keys and search the wrecked boat."
+      claims: [unique-nipper-free]
+    - n: 3
+      ru: "Turnt Nipper .38: на краю Bobcat Key, у Bobcat Bight, найдите параплан на сосне. Отстрелите стропы, чтобы он упал, и заберите пистолет."
+      en: "Turnt Nipper .38: at the tip of Bobcat Key, by Bobcat Bight, find the paraglider in a pine. Shoot the lines so it drops and take the pistol."
+      claims: [unique-turnt-nipper]
+  where:
+    ru: "Key Lento, Permit Keys и Bobcat Key. На карте отмечен Turnt Nipper .38."
+    en: "Key Lento, Permit Keys and Bobcat Key. The map shows the Turnt Nipper .38."
+    claims: [unique-unpacked-comshot, unique-nipper-free, unique-turnt-nipper]
+    location: stash-turnt-nipper
+  tip:
+    ru: "Уникальное оружие остаётся у обоих героев навсегда, даже после смерти или ареста."
+    en: "Unique weapons stay with both heroes for good, even after death or arrest."
+    claims: [unique-weapons-permanent]
+  mark:
+    fact: unique-nipper-free
+  covers:
+    facts:
+      - unique-unpacked-comshot
+      - unique-turnt-nipper
+  spoiler: 2
+  chapter_min: 1
+
+- id: take-gellhorn-guns
+  topic: weapons-unique
+  title:
+    ru: "Заберите два уникальных ствола в Port Gellhorn"
+    en: "Take two unique guns in Port Gellhorn"
+  steps:
+    - n: 1
+      ru: "Проберитесь в Brooks Boatworks и возьмите из кейса Clunker 556. Это точка банды, её охраняют."
+      en: "Get into Brooks Boatworks and take the Clunker 556 from its case. It's a guarded gang site."
+      claims: [unique-clunker-556, gang-ops-places-port-gellhorn, gang-ops-what]
+    - n: 2
+      ru: "Посмотрите карту на стене: на ней коды от сейфов верфи, Kingpin Bowling и La Cascara Motel."
+      en: "Look at the wall map: it has the safe codes for the boatworks, Kingpin Bowling and La Cascara Motel."
+      claims: [safe-kolt-wall-map]
+    - n: 3
+      ru: "Откройте сейф в офисе верфи кодом 6823."
+      en: "Open the safe in the boatworks office with 6823."
+      claims: [safe-brooks-boatworks]
+    - n: 4
+      ru: "Поднимитесь на верхний этаж La Cascara Motel и заберите Scrapper VF5C. Мотель охраняют бандиты."
+      en: "Go up to the top floor of La Cascara Motel and take the Scrapper VF5C. Gang members guard the motel."
+      claims: [unique-scrapper-vf5c, safe-la-cascara]
+  where:
+    ru: "Brooks Boatworks в Port Gellhorn."
+    en: "Brooks Boatworks in Port Gellhorn."
+    claims: [unique-clunker-556]
+    location: activity-brooks-boatworks
+  tip:
+    ru: "Уникальное оружие остаётся у обоих героев навсегда, даже после смерти или ареста."
+    en: "Unique weapons stay with both heroes for good, even after death or arrest."
+    claims: [unique-weapons-permanent]
+  mark:
+    fact: unique-clunker-556
+  covers:
+    facts:
+      - unique-scrapper-vf5c
+      - safe-kolt-wall-map
+  spoiler: 2
+  chapter_min: 2
+
+- id: take-mainland-unique-guns
+  topic: weapons-unique
+  title:
+    ru: "Соберите четыре уникальных ствола в Vice City и Bonanza"
+    en: "Collect four unique guns in Vice City and Bonanza"
+  steps:
+    - n: 1
+      ru: "The Guardian ES18: зачистите точку банды Saber Shipping Yard в порту Little Cuba."
+      en: "The Guardian ES18: clear the gang operation at Saber Shipping Yard, the docks in Little Cuba."
+      claims: [unique-guardian-es18, gang-ops-places-south-vice-city]
+    - n: 2
+      ru: "Cargo H&L .38: найдите жёлтый контейнер в порту Port Vice City."
+      en: "Cargo H&L .38: find the yellow container at the Port Vice City docks."
+      claims: [unique-cargo-hl38]
+    - n: 3
+      ru: "GRX 556: заберите её на охраняемой точке банды Leonida Carrier Warehouse в Balsero."
+      en: "GRX 556: take it at the guarded Leonida Carrier Warehouse gang operation in Balsero."
+      claims: [unique-grx-556, gang-ops-what]
+    - n: 4
+      ru: "Lyle's H&L .38: в заброшенном амбаре в районе Bonanza откройте багажник машины."
+      en: "Lyle's H&L .38: in the abandoned barn in the Bonanza area, open the trunk of the car."
+      claims: [unique-lyle-revolver]
+  where:
+    ru: "Little Cuba, Port Vice City, Balsero и Bonanza."
+    en: "Little Cuba, Port Vice City, Balsero and Bonanza."
+    claims: [unique-guardian-es18, unique-cargo-hl38, unique-grx-556, unique-lyle-revolver]
+  tip:
+    ru: "Заодно откройте сейфы: код 8046 в Saber Shipping Yard и 9256 в Leonida Carrier Warehouse."
+    en: "Open the safes while you're there: 8046 at Saber Shipping Yard and 9256 at Leonida Carrier Warehouse."
+    claims: [safe-saber-shipping, safe-leonida-carrier]
+  mark:
+    fact: unique-guardian-es18
+  covers:
+    facts:
+      - unique-cargo-hl38
+      - unique-grx-556
+      - unique-lyle-revolver
+  spoiler: 2
+  chapter_min: 2

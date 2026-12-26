@@ -1006,3 +1006,37 @@
       - hunting-deck1-reward
   spoiler: 2
   chapter_min: 2
+
+- id: finish-scarlet-sun
+  topic: strangers-freaks
+  title:
+    ru: "Пройдите оба сеанса Скарлет"
+    en: "Finish both of Scarlet's sessions"
+  steps:
+    - n: 1
+      ru: "Подойдите к Скарлет у дороги в Grayson и согласитесь, чтобы она прочитала ауру."
+      en: "Go up to Scarlet by the road in Grayson and agree to an aura reading."
+      claims: [sf-scarlet-sun]
+    - n: 2
+      ru: "Занимайтесь другими делами, пока от неё не придёт сообщение."
+      en: "Do other things until she texts you."
+      claims: [sf-scarlet-sun]
+    - n: 3
+      ru: "Вернитесь к ней, согласитесь на гадание и сядьте на пустой стул. После сценки она уйдёт."
+      en: "Go back to her, agree to the reading and sit in the empty chair. She leaves after the scene."
+      claims: [sf-scarlet-sun, sf-scarlet-second-session]
+  where:
+    ru: "У дороги в Grayson."
+    en: "By the road in Grayson."
+    claims: [sf-scarlet-sun]
+  tip:
+    ru: "Награды за это задание нет."
+    en: "This job gives no reward."
+    claims: [sf-scarlet-sun]
+  mark:
+    fact: sf-scarlet-sun
+  covers:
+    facts:
+      - sf-scarlet-second-session
+  spoiler: 1
+  chapter_min: 1

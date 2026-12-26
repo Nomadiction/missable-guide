@@ -501,6 +501,24 @@ claims:
       - source: beebom-softlock
         note: "72%, звонок Валентины, адвокат"
 
+  - id: ch4-raul-workaround
+    statement:
+      ru: "Если Рауль не звонит, закончите доступные задания Ясмани вместе с платными наводками, просмотрите все уведомления и напоминания в телефоне Люсии, разойдитесь с Джейсоном и сохранитесь за Люсию в номере отеля. Потом полностью выключите консоль, загрузите это сохранение и выйдите из номера одной Люсией: должна позвонить Валентина. Помогает не всем."
+      en: "If Raul doesn't call, finish Yasmani's available jobs along with the paid tips, clear every notification and reminder on Lucia's phone, part ways with Jason and save as Lucia in the hotel room. Then shut the console down completely, load that save and leave the room as Lucia alone: Valentina should call. It doesn't help everyone."
+    status: verified
+    confidence: low
+    spoiler: 2
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-raul-plan
+        note: "Автор проверил на своём сохранении"
+      - source: playerone-softlock
+        note: "Те же шаги, со ссылкой на пост игрока"
+      - source: beebom-softlock
+        note: "Те же шаги, помогает не всем"
+
   - id: ch4-raul-softlock-fixed
     statement:
       ru: "Исправлен ли баг, когда Рауль не звонит, не подтверждено. В заметках к патчу 930.087.001 есть общая для всех глав правка ошибок, которые не давали пройти дальше, но Рауль в них не назван."

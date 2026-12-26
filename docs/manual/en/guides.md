@@ -133,6 +133,19 @@ Sources: [Push Square, GTA 6 Basketball Hoop Locations](https://www.pushsquare.c
 
 ## 100%: checklist, collectibles, trophies
 
+### Get three entries at the Christmas House
+
+- Reward: Three collection entries from one place
+
+1. By the water in Key Lento, find the house with Christmas decorations, southwest of Jason's first home.
+2. Scan the house and the Nagasaki Rudolph Tao boat next to it with WAiNK: hold D-pad up, frame it and press R1.
+3. Study the festive poodle in the yard: take out the binoculars, zoom until the Study icon lights up and hold R1.
+
+- Where: By the water in Key Lento. Point on the map: Christmas House.
+- When: Any time once you have WAiNK: the house is decorated all year.
+
+Sources: [KeenGamer, Christmas House easter egg](https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-christmas-house-easter-egg/), [games.gg, Where to find Christmas House](https://games.gg/grand-theft-auto-vi/guides/where-to-find-christmas-house-in-gta-6/), [Push Square, GTA 6 WAiNK Sculpture Locations](https://www.pushsquare.com/guides/guides/gta-6-waink-sculpture-locations), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [FinalBoss, GTA 6 WAiNK Scan Locations](https://finalboss.io/gta-6-waink-scan-locations), [Game Rant, How to Study Animals in GTA 6](https://gamerant.com/gta-6-how-to-study-animals/), [KeenGamer, GTA 6 Hunting Guide: All 61 Hunting Animals](https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/), [Player.One, GTA 6 Has 255 Animal Entries but Players Only Need to Study 100](https://www.player.one/gta-6-has-255-animal-entries-players-only-need-study-100-100-completion-checklist-164655), [gta.wiki, WAiNK Scans](https://gta.wiki/w/WAiNK_Scans), [KeenGamer, GTA 6 Unwanted Attention Walkthrough](https://www.keengamer.com/articles/guides/gta-6-unwanted-attention-walkthrough/).
+
 ### Reach 100%
 
 - Reward: The gold A Long Road trophy
@@ -263,6 +276,45 @@ Sources: [KeenGamer, All Bulletproof Car Locations](https://www.keengamer.com/ar
 
 Sources: [TheGamer, Scooter Bros Complete Guide](https://www.thegamer.com/gta-6-scooter-bros-delivery-vehicle-complete-guide-how-to-unlock/), [Game Rant, Is Scooter Bros Premium Worth It](https://gamerant.com/gta-6-scooter-bros-premium-worth-it/), [Beebom, Get Your Car Back from Impound](https://beebom.com/gta-6-get-car-back-from-impound/), [GamesRadar+, Personal Vehicles: Register, Switch, Recover](https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/), [Game Rant, How to Swap Plates](https://gamerant.com/gta-6-how-swap-plates/), [NiaDB, GTA 6 Garages: Prices, Locations and Safehouses](https://meowdb.com/gta6/garages), [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/), [VGC, GTA 6 Moses Mission Walkthrough](https://www.videogameschronicle.com/guide/gta-6-moses-mission-walkthrough/), [gta.wiki, Moses (mission)](https://gta.wiki/wiki/Moses_(mission)), [Screen Rant, How to Keep Stolen Cars](https://screenrant.com/gta-6-how-to-keep-stolen-cars-register-where/), [Red Bull, Garages](https://www.redbull.com/us-en/gta-6-garages), [KeenGamer, Chapter 3 Missables Before The Cartel Heist](https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/), [Beebom, GTA 6 Chapter 3 Missables](https://beebom.com/gta-6-chapter-3-missables-items/), [Screen Rant, GTA 6: All Missables In Chapter 3](https://screenrant.com/gta-6-chapter-3-missable-items-quests-weapons/), [Player.One, Free Sports Car and Secret Garage From a Chapter 3 Laptop Puzzle](https://www.player.one/gta-6-players-can-unlock-free-sports-car-secret-garage-solving-chapter-3-laptop-puzzle-164688), [GamesRadar+, How to Sell Cars and Bikes](https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/), [GTABase, Can You Buy Cars in GTA 6](https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles), [NiaDB, GTA 6 owning cars](https://meowdb.com/gta6/owning-cars), [Gfinity, GTA 6: How to Register Stolen Cars and Keep Them Permanently](https://www.gfinityesports.com/article/gta-6-how-to-register-stolen-cars-and-keep-them-permanently), [Red Bull, GTA 6 beginner's guide: Essential tips and hidden mechanics](https://www.redbull.com/us-en/gta-6-beginners-guide), [Push Square, GTA 6 WAiNK Sculpture Locations](https://www.pushsquare.com/guides/guides/gta-6-waink-sculpture-locations), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [FinalBoss, GTA 6 WAiNK Scan Locations](https://finalboss.io/gta-6-waink-scan-locations), [gta.wiki, Fences](https://gta.wiki/w/Fences), [DETONATED, GTA 6: How to Steal Cars and Keep Them](https://detonated.com/gta-6-how-to-steal-keep-cars/), [gta.wiki, Watkins Auto Parts](https://gta.wiki/Watkins_Auto_Parts), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [gta.wiki, Achievements and Trophies in GTA VI](https://gta.wiki/w/Achievements_and_Trophies_in_GTA_VI), [Beebom, GTA 6 Trophy & Achievements List](https://beebom.com/gta-6-trophy-achievements-list/), [GamesRadar+, Trophy and Achievement List](https://www.gamesradar.com/games/grand-theft-auto/gta-6-trophy-achievement-list/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [KeenGamer, Trophy Guide: All 55 Trophies](https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/), [GTABase, How to Unlock Garages in GTA 6](https://www.gtabase.com/gta-6/articles/how-to-unlock-garages-in-gta-6).
 
+### Steal the Penumbra FF from the Vespucci Island villa
+
+1. Go to Neptune Circle and find the villa behind the tall hedge.
+2. Break into the garage and turn off the alarm on its wall, or the police will come.
+3. Open the car: Square smashes the window, Triangle picks the lock with a Slim Jim if you have one.
+4. Hotwire it: move both sticks until the markers line up and both half-circles fill.
+5. Take the car to Moses in Port Gellhorn, respray it there and register it for $6,750. He won't do it without a respray.
+
+- Where: The villa on Neptune Circle, Vespucci Island. Point on the map: Penumbra FF at a Vespucci Island villa.
+- When: From Chapter 2: you can't register a car before that.
+- Tip: Free up a garage slot first: you can't register a car without one.
+
+Sources: [GamesRadar+, GTA 6 Cars](https://www.gamesradar.com/gta-6-cars/), [Red Bull, Best Early Game Cars](https://www.redbull.com/us-en/gta-6-best-early-game-cars-locations), [Beebom, Best Cars to Register with Moses](https://beebom.com/gta-6-best-cars-to-register-with-moses/), [KeenGamer, Fast and Furious Secret Car Location](https://www.keengamer.com/articles/guides/gta-6-fast-and-furious-secret-car-location/), [AllThings.How, Paul Walker Car Location](https://allthings.how/gta-6-paul-walker-car-location/), [allthings.how, GTA 6 Smash Window or Slim Jim](https://allthings.how/?p=362735), [KeenGamer, GTA 6: How to Steal Any Car (Key Cloner, Slim Jim, Trackers)](https://www.keengamer.com/articles/guides/gta-6-how-to-steal-any-car-key-cloner-slim-jim-trackers/), [Beebom, How to Steal Any Car in GTA 6](https://beebom.com/gta-6-steal-cars/), [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/), [gta.wiki, Watkins Auto Parts](https://gta.wiki/Watkins_Auto_Parts), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Screen Rant, How to Keep Stolen Cars](https://screenrant.com/gta-6-how-to-keep-stolen-cars-register-where/), [Game Rant, How to Swap Plates](https://gamerant.com/gta-6-how-swap-plates/), [GamesRadar+, Personal Vehicles: Register, Switch, Recover](https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/).
+
+### Take the Caracara 4x4 that holds six bags
+
+- Why: The trunk holds six bags.
+
+1. Go to June Warehouse in Port Gellhorn. The truck stands in a fenced yard. It's a guarded gang site, so bring a gun.
+2. Steal it: press Triangle at the driver's door.
+3. Take it to Moses, whose shop is also in Port Gellhorn, respray it there and register it. He won't do it without a respray.
+
+- Where: The yard by June Warehouse in Port Gellhorn. Point on the map: Caracara 4x4 by June Warehouse.
+- When: From Chapter 2: you can't register a car before that.
+- Tip: Free up a garage slot first: you can't register a car without one.
+
+Sources: [Red Bull, Best Early Game Cars](https://www.redbull.com/us-en/gta-6-best-early-game-cars-locations), [Gfinity, Best Vehicles to Register First](https://www.gfinityesports.com/article/gta-6-best-vehicles-to-register-first), [Game Rant, All Illegal Operations in GTA 6](https://gamerant.com/gta-6-all-illegal-gang-operations-locations-key-valuables/), [xboxplay.games, GTA 6 Illegal Operation Locations: All 40 Spots & Payouts](https://xboxplay.games/gta-6/gta-6-illegal-operation-locations-all-40-spots-payouts-77760), [allthings.how, GTA 6 Gangs List](https://allthings.how/gta-6-gangs-list/), [Insider Gaming, All Illegal Operations Locations & Key Valuables](https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/), [PowerPyx, GTA 6 All Illegal Gang Operations Locations](https://powerpyx.com/gta-6-all-illegal-gang-operations-locations), [KeenGamer, How to Rob Illegal Operations in GTA 6: All 9 Gangs](https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/), [KeenGamer, GTA 6: How to Steal Any Car (Key Cloner, Slim Jim, Trackers)](https://www.keengamer.com/articles/guides/gta-6-how-to-steal-any-car-key-cloner-slim-jim-trackers/), [Beebom, How to Get Slim Jim in GTA 6](https://beebom.com/gta-6-slim-jim-how-to-get/), [Beebom, How to Get the Key Cloner in GTA 6 and Steal Any Car](https://beebom.com/gta-6-key-cloner/), [gta.wiki, Watkins Auto Parts](https://gta.wiki/Watkins_Auto_Parts), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Screen Rant, How to Keep Stolen Cars](https://screenrant.com/gta-6-how-to-keep-stolen-cars-register-where/), [Game Rant, How to Swap Plates](https://gamerant.com/gta-6-how-swap-plates/), [GamesRadar+, Personal Vehicles: Register, Switch, Recover](https://www.gamesradar.com/games/grand-theft-auto/gta-6-personal-vehicles-how-to-register-switch-recover-car/).
+
+### Refuel and repair your car
+
+1. Press D-pad down: the fuel level shows above the minimap.
+2. Fill a regular car at a gas station, charge an electric one at a charging station.
+3. Repair the car at the gas station too. The price depends on the damage. It won't get the car to 100% or fix critical damage.
+
+- Where: Any gas station.
+- Tip: Repair a car before you sell it: an undamaged one pays more.
+
+Sources: [GamesRadar+, How to Refuel a Car or Bike](https://www.gamesradar.com/games/grand-theft-auto/gta-6-refuel-car-bike-how-to/), [PC Gamer, How to Refuel and Repair Cars](https://www.pcgamer.com/games/grand-theft-auto/gta-6-refuel-repair-cars/), [GamesRadar+, How to Repair a Car or Bike](https://www.gamesradar.com/games/grand-theft-auto/gta-6-repair-car-bike-how-to/), [GTABase, GTA 6 Mod Shops & Repairs](https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide), [ClutchPoints, How to repair your vehicle in GTA 6](https://clutchpoints.com/gaming/how-to-repair-your-vehicle-in-gta-6), [KeenGamer, GTA VI Car Damage Explained](https://www.keengamer.com/articles/guides/gta-vi-car-damage-explained-and-how-to-fix-cars/), [GamesRadar+, How to Sell Cars and Bikes](https://www.gamesradar.com/games/grand-theft-auto/gta-6-sell-cars-bikes-how-to/), [GTABase, How to Sell Cars and Other Vehicles](https://www.gtabase.com/gta-6/articles/how-to-sell-cars-and-other-vehicles-in-gta-6).
+
 ## Weapons: shops, loadout, losses
 
 ### Take the sniper rifle in Key Lento
@@ -276,6 +328,20 @@ Sources: [TheGamer, Scooter Bros Complete Guide](https://www.thegamer.com/gta-6-
 - When: From Chapter 1.
 
 Sources: [KeenGamer, How to Get the Gun Nut SMS-01 Sniper Rifle Early in GTA 6](https://www.keengamer.com/articles/guides/how-to-get-the-gun-nut-sms-01-sniper-rifle-early-in-gta-6/), [Bloxodes, GTA 6 How to Break Into Houses](https://bloxodes.com/articles/gta-6-how-to-break-into-houses), [Critical Hits, GTA 6: Como Fazer Roubos a Casas](https://criticalhits.com.br/dicas/gta-6-como-fazer-roubos-a-casas).
+
+### Take the free launcher from the bunker
+
+- Reward: The Hauners H-AT launcher, worth $16,000 in a store
+
+1. Play the Chapter 1 story past the step Building a Life: the bunker is open after it.
+2. Drive to the Griffin range in Balsero. Southwest of it, find the RV covered in antennas.
+3. Climb down the hatch in its floor and take the Hauners H-AT and four rockets.
+
+- Where: Southwest of the Griffin range in Balsero. The map shows the range itself. Point on the map: Griffin Shooting Range.
+- When: From Chapter 1, after the story step Building a Life.
+- Tip: Pick it up right before you need it: weapons you find vanish if you die, get arrested or load a save.
+
+Sources: [Beebom, GTA 6 Best Weapons](https://beebom.com/gta-6-best-weapons/), [KeenGamer, Best early game unique weapons](https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/), [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [KeenGamer, Trunk Storage Guide](https://www.keengamer.com/articles/guides/gta-6-trunk-storage-guide-move-weapons-bags-and-gear-between-cars/), [GTABase, Weapons Loadout Guide](https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide).
 
 ## Chapter 1: money and what carries over to Chapter 2
 
@@ -314,6 +380,21 @@ Sources: [VGC, GTA 6 Gear Up walkthrough](https://www.videogameschronicle.com/gu
 - Tip: You can't withdraw from Family Savings, so buy what you need now first.
 
 Sources: [Beebom, GTA 6 Buck Me Mission Guide](https://beebom.com/gta-6-buck-me-mission/), [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [Beebom, GTA 6 Deposit Cash Into BuckMe Mission Guide](https://beebom.com/gta-6-deposit-cash-into-buckme-mission/), [meowdb, BuckMe](https://meowdb.com/gta6/buckme), [KeenGamer, BuckMe Guide](https://www.keengamer.com/articles/guides/gta-6-buckme-guide-all-tiers-and-how-to-raise-your-limit/), [Game Rant, BuckMe Family Savings](https://gamerant.com/gta-6-deposit-5000-buckme-family-savings-account/), [GTABase, How to Keep Your Money Safe](https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6), [KeenGamer, Chapter 2 Lost Money](https://www.keengamer.com/articles/guides/gta-6-chapter-2-lost-money-what-carries-over-and-how-to-get-it-back/), [Rare Thief, Money After Chapter 1](https://rarethief.com/do-you-lose-your-money-after-chapter-1-in-gta-vi/), [allthings.how, Money After Chapter 1](https://allthings.how/gta-6-lose-money-after-chapter-1/), [Output Lag, Missables](https://outputlag.com/guides/gta-6-missables/), [gta6guides.cc, Save for the Future](https://gta6guides.cc/missions/save-for-the-future/), [HowToVideoGame, What Happens When You Reach the Family Savings Goal in GTA 6](https://howtovideogame.com/gta-6-savings-goal/), [Rare Thief, GTA VI BuckMe Limit](https://rarethief.com/how-to-increase-your-buckme-limit-in-gta-vi/), [The Click, GTA 6 BuckMe interest not working](https://www.theclick.gg/gta-6-buckme-interest-not-working/), [Rockstar Support, Title Update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s).
+
+## Cheat codes
+
+### Use a cheat code without losing progress
+
+1. Finish the story: codes don't work before the credits.
+2. Open the pause menu, Progress, the Cheats tab. Locked codes show which challenge unlocks them.
+3. Save manually before the first code: with a code on, trophies and saving are off until the session ends.
+4. Press D-pad up, hold L1, press R1 and, holding both, enter the code on the D-pad.
+5. When you're done, restart the game and load the save you made without codes. Everything from the session with a code is lost.
+
+- When: After the credits.
+- Tip: To turn an effect off, enter the same code again. That doesn't bring trophies and saving back, only a restart does.
+
+Sources: [Red Bull, GTA 6 Cheat Codes](https://www.redbull.com/us-en/gta-6-cheat-codes), [VGC, GTA 6 Cheats and How to Unlock Them](https://www.videogameschronicle.com/guide/gta-6-cheats-how-to-unlock/), [Game Rant, All GTA 6 Cheat Codes](https://gamerant.com/all-grand-theft-auto-vi-gta-6-cheat-codes-list/), [GTABase, GTA 6 Cheats PS5](https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes), [Beebom, GTA 6 Cheat Codes](https://beebom.com/gta-6-cheat-codes/), [GTA BOOM, GTA 6 Cheats](https://gtaboom.com/gta-6-cheats-9nd6), [Insider Gaming, All GTA 6 Cheats](https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/), [NiaDB, GTA 6 Cheat Codes](https://meowdb.com/gta6/cheats), [KeenGamer, How to Save](https://www.keengamer.com/articles/guides/how-to-save-in-gta-6-manual-saves-autosave-and-safehouses/), [Output Lag, How to Save](https://outputlag.com/guides/gta-6-how-to-save/), [Of Zen and Computing, All GTA 6 Cheat Codes and How to Unlock Them](https://www.ofzenandcomputing.com/all-gta-6-cheat-codes-and-how-to-unlock-them/), [Beat Cop Game, All GTA 6 cheat codes and how to unlock them](https://beatcopgame.com/all-gta-6-cheat-codes-and-how-to-unlock-them/).
 
 ## Strangers & Freaks: side chains
 
@@ -600,6 +681,17 @@ Sources: [Beebom, GTA 6 Furry Mission](https://beebom.com/gta-6-furry-mission-lo
 - Tip: The Tempesta itself is free, but registering it costs $11,600.
 
 Sources: [KeenGamer, All Randy's Wish List Car Locations](https://www.keengamer.com/articles/guides/gta-6-all-randys-wish-list-car-locations-and-rewards/), [Player.One, Randy's Wish List Guide](https://www.player.one/gta-6-randys-wish-list-guide-reveals-how-earn-over-190000-unlock-supply-demand-trophy-164690), [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [AllThings.How, Randy's Wish List: Every Car Location and What Randy Pays](https://allthings.how/?p=370147), [GTA Boss, Randy's Wish List: Car Locations, Payouts, and Rewards](https://www.gtaboss.gg/gta-6/guides/gta-6-randys-wish-list), [Push Square, Randy's Wish List Vehicle Locations](https://pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations), [Vandal, Misiones de Randy](https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/misiones-de-randy), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_&_Freaks_in_GTA_VI), [KeenGamer, GTA 6 All Strangers and Freaks Missions List](https://www.keengamer.com/articles/guides/gta-6-all-strangers-and-freaks-missions-list/), [VGC, All Randy's Wish List car locations](https://www.videogameschronicle.com/guide/gta-6-randys-wish-list-car-locations/), [Game Rant, Advanced Trackers Guide](https://gamerant.com/gta-6-advanced-trackers-guide/), [Insider Gaming, Where to Find All of Randy's Wishlist Supercars](https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6/), [PowerPyx, GTA 6 Collect the Tempesta Walkthrough](https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/), [KeenGamer, GTA 6 All Garage Locations and Prices](https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/), [PowerPyx, Randy's Wish List](https://www.powerpyx.com/?p=380576), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [gtadb.org, landmarks of the GTA VI map (gtadb.org and all contributors)](https://github.com/rolux/gtadb.org/blob/main/map/data/6/landmarks.json), [PowerPyx, GTA 6 Collect the Tempesta Walkthrough](https://www.powerpyx.com/?p=380708).
+
+### Finish both of Scarlet's sessions
+
+1. Go up to Scarlet by the road in Grayson and agree to an aura reading.
+2. Do other things until she texts you.
+3. Go back to her, agree to the reading and sit in the empty chair. She leaves after the scene.
+
+- Where: By the road in Grayson.
+- Tip: This job gives no reward.
+
+Sources: [Game Rant, All Strangers and Freaks Missions](https://gamerant.com/gta-6-all-strangers-freaks-missions-locations/), [GTABoom, Scarlet Sun](https://www.gtaboom.com/gta-6-scarlet-sun-both-encounters-db7f), [gta.wiki, Strangers & Freaks in GTA VI](https://gta.wiki/w/Strangers_&_Freaks_in_GTA_VI), [PowerPyx, Scarlet Sun and Return to Scarlet](https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/).
 
 ### Finish 8 Strangers & Freaks chains
 
@@ -1002,6 +1094,41 @@ Sources: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides
 - Where: Tanglewood Lane in Port Gellhorn.
 
 Sources: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/), [GTA BOOM, Couch Potato Mustang .357 location](https://gtaboom.com/gta-6-couch-potato-mustang-357-revolver-location-2178).
+
+### Collect three free unique guns on the islands
+
+1. Unpacked Comshot 12: in the house on the northwest shore of Key Lento, go upstairs and look behind the bathroom door.
+2. Suppressed Assassin Nipper .38: sail to Permit Keys and search the wrecked boat.
+3. Turnt Nipper .38: at the tip of Bobcat Key, by Bobcat Bight, find the paraglider in a pine. Shoot the lines so it drops and take the pistol.
+
+- Where: Key Lento, Permit Keys and Bobcat Key. The map shows the Turnt Nipper .38. Point on the map: Turnt Nipper .38.
+- Tip: Unique weapons stay with both heroes for good, even after death or arrest.
+
+Sources: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [RankedBoost, Unpacked Comshot 12](https://rankedboost.com/gta/weapon/unpacked-comshot-12/), [PC Gamer, GTA 6 Unique Weapons](https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/), [KeenGamer, 15 Best Legendary Weapons](https://www.keengamer.com/articles/guides/gta-6-15-best-legendary-weapons-and-where-to-find-them/), [KeenGamer, Best early game unique weapons](https://www.keengamer.com/articles/guides/gta-6-best-early-game-unique-weapon-locations/), [Beebom, GTA 6 easter eggs](https://beebom.com/gta-6-easter-eggs/), [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [GTABase, Weapons Loadout Guide](https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide), [KeenGamer, Trunk Storage Guide](https://www.keengamer.com/articles/guides/gta-6-trunk-storage-guide-move-weapons-bags-and-gear-between-cars/).
+
+### Take two unique guns in Port Gellhorn
+
+1. Get into Brooks Boatworks and take the Clunker 556 from its case. It's a guarded gang site.
+2. Look at the wall map: it has the safe codes for the boatworks, Kingpin Bowling and La Cascara Motel.
+3. Open the safe in the boatworks office with 6823.
+4. Go up to the top floor of La Cascara Motel and take the Scrapper VF5C. Gang members guard the motel.
+
+- Where: Brooks Boatworks in Port Gellhorn. Point on the map: Gang operation: Brooks Boatworks.
+- Tip: Unique weapons stay with both heroes for good, even after death or arrest.
+
+Sources: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [NiaDB, GTA 6 Unique Weapons: Gold Variants List](https://meowdb.com/gta6/unique-weapons), [Game Rant, All Illegal Operations in GTA 6](https://gamerant.com/gta-6-all-illegal-gang-operations-locations-key-valuables/), [xboxplay.games, GTA 6 Illegal Operation Locations: All 40 Spots & Payouts](https://xboxplay.games/gta-6/gta-6-illegal-operation-locations-all-40-spots-payouts-77760), [allthings.how, GTA 6 Gangs List](https://allthings.how/gta-6-gangs-list/), [Insider Gaming, All Illegal Operations Locations & Key Valuables](https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/), [PowerPyx, GTA 6 All Illegal Gang Operations Locations](https://powerpyx.com/gta-6-all-illegal-gang-operations-locations), [KeenGamer, How to Rob Illegal Operations in GTA 6: All 9 Gangs](https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/), [VGC, Brooks Boatworks safe](https://www.videogameschronicle.com/guide/gta-6-brooks-boatworks-safe-code-and-location-how-to-find-and-open-the-safe/), [KeenGamer, GTA 6 All Safe Codes and Locations](https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/), [Beebom, La Cascara Motel safe code](https://beebom.com/gta-6-la-cascara-motel-safe-code/), [KeenGamer, Port Gellhorn Robberies](https://www.keengamer.com/articles/guides/gta-6-port-gellhorn-robberies-all-locations-and-safe-codes/), [meowdb, Safe codes](https://meowdb.com/gta6/safe-codes), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/), [VGC, La Cascara Motel safe](https://www.videogameschronicle.com/guide/gta-6-la-cascara-motel-safe-code-how-to-find-and-open-the-safe/), [GameSpot, Standout Weapons: Legendary, Missable, Unique](https://www.gamespot.com/articles/gta-6-standout-weapons-legendary-missable-unique/), [GTABase, Weapons Loadout Guide](https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide), [KeenGamer, Trunk Storage Guide](https://www.keengamer.com/articles/guides/gta-6-trunk-storage-guide-move-weapons-bags-and-gear-between-cars/), [PC Gamer, GTA 6 Unique Weapons](https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-weapons/).
+
+### Collect four unique guns in Vice City and Bonanza
+
+1. The Guardian ES18: clear the gang operation at Saber Shipping Yard, the docks in Little Cuba.
+2. Cargo H&L .38: find the yellow container at the Port Vice City docks.
+3. GRX 556: take it at the guarded Leonida Carrier Warehouse gang operation in Balsero.
+4. Lyle's H&L .38: in the abandoned barn in the Bonanza area, open the trunk of the car.
+
+- Where: Little Cuba, Port Vice City, Balsero and Bonanza.
+- Tip: Open the safes while you're there: 8046 at Saber Shipping Yard and 9256 at Leonida Carrier Warehouse.
+
+Sources: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/), [Screen Rant, Unique Weapons Locations](https://screenrant.com/gta-6-unique-weapons-locations/), [Game Rant, All Illegal Operations in GTA 6](https://gamerant.com/gta-6-all-illegal-gang-operations-locations-key-valuables/), [KeenGamer, GTA 6 All Safe Codes and Locations](https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/), [xboxplay.games, GTA 6 Illegal Operation Locations: All 40 Spots & Payouts](https://xboxplay.games/gta-6/gta-6-illegal-operation-locations-all-40-spots-payouts-77760), [NiaDB, GTA 6 Gangs and Illegal Operations](https://meowdb.com/gta6/gangs), [allthings.how, GTA 6 Gangs List](https://allthings.how/gta-6-gangs-list/), [NiaDB, GTA 6 Unique Weapons: Gold Variants List](https://meowdb.com/gta6/unique-weapons), [Insider Gaming, All Illegal Operations Locations & Key Valuables](https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/), [PowerPyx, GTA 6 All Illegal Gang Operations Locations](https://powerpyx.com/gta-6-all-illegal-gang-operations-locations), [KeenGamer, How to Rob Illegal Operations in GTA 6: All 9 Gangs](https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/), [meowdb, Safe codes](https://meowdb.com/gta6/safe-codes).
 
 ## Chapter 1: what not to miss before Tourist Trap
 
@@ -1730,6 +1857,94 @@ Sources: [KeenGamer, All 34 Luxury Watches](https://www.keengamer.com/articles/g
 
 Sources: [KeenGamer, How to open the Vice City portal](https://www.keengamer.com/articles/guides/how-to-open-the-vice-city-portal-in-gta-6-and-get-tommy-vercettis-shirt/), [VGC, Vice City retro easter egg walkthrough](https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/), [Beebom, How to find the secret 2002 Vice City portal](https://beebom.com/gta-6-old-vice-city-portal-easter-egg/), [GAMES.GG, How to Find the Secret 2002 Vice City Portal](https://games.gg/grand-theft-auto-vi/guides/how-to-find-secret-2002-vice-city-portal-gta-6/), [Push Square, Vice City easter egg walkthrough](https://www.pushsquare.com/guides/gta-6-vice-city-easter-egg-walkthrough), [Game Rant, Substation locations and button presses](https://gamerant.com/gta-6-substation-locations-button-presses-tommy-vice-city/), [playday.one, GTA 6 Tommy Vercetti Easter Egg](https://playday.one/2026/11/25/gta-6-tommy-vercetti-easter-egg/), [Skycoach, How to Unlock the Secret Vice City Portal in GTA 6](https://skycoach.gg/blog/gta-6/articles/how-to-get-tommy-vercetti-shirt-and-bike), [Games Horizon, How to Unlock the Vice City Easter Egg in GTA 6](https://gameshorizon.com/guides/how-to-unlock-the-vice-city-easter-egg-in-gta-6/), [KeenGamer, How to Register Cars](https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/), [VICE, How Many Cars Can You Own](https://www.vice.com/en/article/gta-6-how-many-cars-can-you-own-garage-locations/), [Output Lag, Keep and Register Cars](https://outputlag.com/guides/gta-6-keep-register-cars/).
 
+### Bring Tootsie the cow back to the farmer
+
+- Reward: $1,000
+
+1. Between jobs, drop by the Howe Dairy farm and look for a farmer with a trailer. It's a random encounter, so there's no map icon. If he isn't there, come back later.
+2. Agree to help, find the cow nearby, calm her and pet her.
+3. Lead the cow to the farmer and pick Load Tootsie: he pays $1,000.
+
+- Where: The Howe Dairy farm in Emerald Springs, west of Ambrosia.
+- If you miss it: Pick Free Tootsie and you get no money.
+
+Sources: [Screen Rant, GTA 6's Best Missions Aren't Even On The Map](https://screenrant.com/gta-6-best-missions-exploration-map-unmarked/), [GTA Rocks, GTA 6 Random Events: 41 Locations](https://gtarocks.com/en/random-events), [Free Roam FYI, GTA VI Random Events and Encounters](https://freeroam.fyi/guides/gta-vi-random-events-encounters-guide), [Game Rant, All Tootsie the Talking Cow Locations in GTA 6](https://gamerant.com/gta-6-tootsie-talking-cow-locations/), [FinalBoss, GTA 6 Free or Load Tootsie? Best Choice & $1,500 Reward](https://finalboss.io/gta-6-free-or-load-tootsie).
+
+### Meet the jet ski dog and take his stash
+
+- Reward: About $1,200
+
+1. Take a boat out to open sea, away from other boats and islands.
+2. Jump in, swim well away from your own boat and keep swimming for about five minutes until a dog on a jet ski shows up.
+3. Ride with him to his island and wait while he digs up a stash.
+
+- When: In any chapter: story progress doesn't matter.
+- Tip: In Chapter 1, use Jason's boat in Key Lento: it's gone later.
+
+Sources: [Insider Gaming, How to find Lucky Dog in GTA 6](https://insider-gaming.com/how-to-find-lucky-dog-in-gta-6-secret-jet-ski-dog-location/), [GTA Rocks, GTA 6 Random Events: 41 Locations](https://gtarocks.com/en/random-events), [games.gg, How to find Lucky Dog](https://games.gg/grand-theft-auto-vi/guides/how-to-find-lucky-dog-grand-theft-auto-6/), [Insider Gaming, GTA 6 scuba gear location](https://insider-gaming.com/gta-6-scuba-gear-location/), [games.gg, GTA 6 boat sinking](https://games.gg/grand-theft-auto-vi/guides/gta-6-boat-sinking-why-it-happens-and-how-to-get-your-boat-back/), [DTG Reviews, Scuba Gear Disappeared After Island Dreams?](https://www.dtgre.com/2026/11/gta-6-scuba-gear-missing-jasons-boat-kenton-fix.html).
+
+### Get a pistol from the dumpster lawyer
+
+- Reward: The Dumpster K17 MCD pistol
+
+1. Carry Zombix and check the alleys of Vice City: the lawyer pops out of dumpsters, often in the middle of a chase.
+2. Give him Zombix: he gives you advice in return.
+3. Meet him three times, in any order. At the last meeting, give him a share of your narcotics and he hands over the pistol.
+
+- Where: The alleys of Vice City. There's no map icon.
+- Tip: Buy Zombix ahead of time: stores sell it, for example for $15. Each hero can carry up to five bottles.
+
+Sources: [PowerPyx, GTA 6 Dumpster Man (Dumpster Lawyer)](https://www.powerpyx.com/?p=376389), [gta.wiki, Random Events in GTA VI](https://gta.wiki/w/Random_Events_in_GTA_VI), [GamesHorizon, GTA 6 Dumpster Lawyer Encounter](https://gameshorizon.com/guides/gta-6-dumpster-lawyer-encounter/), [Screen Rant, GTA 6: Should You Pay The Dumpster Lawyer Or Refuse?](https://screenrant.com/gta-6-pay-refuse-dumpster-lawyer/), [Screen Rant, GTA 6's Best Missions Aren't Even On The Map](https://screenrant.com/gta-6-best-missions-exploration-map-unmarked/), [GTA Rocks, GTA 6 Random Events: 41 Locations](https://gtarocks.com/en/random-events), [Free Roam FYI, GTA VI Random Events and Encounters](https://freeroam.fyi/guides/gta-vi-random-events-encounters-guide), [DayOne, GTA 6 Zombix and Adrenaline locations](https://playday.one/2026/11/19/gta-6-zombix-adrenaline-locations/), [Game Rant, How To Get More Zombix And Adrenaline in GTA 6](https://gamerant.com/gta-6-how-get-more-zombix-adrenaline/), [Beebom, How to Heal in GTA 6](https://beebom.com/how-to-heal-in-gta-6/), [AllThings.How, GTA 6 Alpha Store in Port Gellhorn: Zombix and Food Prices](https://allthings.how/gta-6-alpha-store-port-gellhorn-prices/), [NiaDB, GTA 6 Body: Weight, Muscle and Gyms](https://meowdb.com/gta6/body).
+
+### Find the crashed plane and the cocaine yacht
+
+- Reward: Cocaine in the plane and on the yacht
+
+1. Look for a crashed plane in the swamps. It isn't marked on the map.
+2. Take the cocaine from it and read the pilot's note: it leads to a yacht.
+3. Get to the yacht Undaunted and take the cocaine there.
+
+- Where: The plane is in the swamps, and the pilot's note leads to the yacht. Neither is marked on the map.
+
+Sources: [Screen Rant, GTA 6's Best Missions Aren't Even On The Map](https://screenrant.com/gta-6-best-missions-exploration-map-unmarked/), [gta.wiki, Random Events in GTA VI](https://gta.wiki/w/Random_Events_in_GTA_VI), [Free Roam FYI, GTA VI Random Events and Encounters](https://freeroam.fyi/guides/gta-vi-random-events-encounters-guide).
+
+### Take three rifles from the Washington Beach rooftops
+
+- Reward: Three unique sniper rifles
+
+1. Leave your partner and go up to the top floor of the parking garage in northern Washington Beach close to midnight.
+2. A sniper shoots a man in a blue convertible. Then search the trunk: there are drugs in it.
+3. Aichi Condominiums: take the elevator, then the stairs and the ladder at the top. The IAA SMS-01 is there.
+4. Crimson Palms Condominiums: take the elevator. The suppressed Internal Affairs FF-SR is by the railing in the northwest of the roof.
+5. The tower south of Crimson Palms: take the elevator. The FIB SM-69 is in the north corner of the roof.
+
+- Where: Northern Washington Beach. The map shows the roof of Aichi Condominiums with the first rifle. Point on the map: IAA SMS-01 rifle.
+- Tip: You can carry only two long guns. Get the rest from your collection: in your own car's trunk or at Ammu-Nation.
+
+Sources: [PowerPyx, Drug deal sniper random encounter](https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough), [GTA BOOM, Sniper alien abduction easter egg](https://www.gtaboom.com/gta-6-sniper-alien-abduction-easter-egg-cc23), [games.gg, Alien abduction and three sniper rifles](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-alien-abduction-get-three-sniper-rifles/), [XboxPlay, How to find the Vice Beach snipers](https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896), [ComicBook.com, GTA 6 Loadout System](https://comicbook.com/gaming/feature/gta-6s-loadout-system-fixes-one-of-my-biggest-problems-with-gta-5-and-its-a-massive-upgrade/), [GTABase, Weapons Loadout Guide](https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide), [KeenGamer, Trunk Storage Guide](https://www.keengamer.com/articles/guides/gta-6-trunk-storage-guide-move-weapons-bags-and-gear-between-cars/), [GameSpot, Best Guns in GTA 6](https://www.gamespot.com/articles/best-guns-in-gta-6-and-all-guns-to-buy/), [KeenGamer, All 24 Gun Store Locations](https://www.keengamer.com/articles/guides/gta-6-all-24-gun-store-locations-and-where-to-buy-lmgs-snipers-and-launchers/), [GamesRadar+, Chapter 1 Walkthrough](https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/5/).
+
+### Visit Rita the psychic
+
+1. Leave your partner: Rita only sees you if you come alone.
+2. Come to Grayson after 9 PM. Drive the last stretch yourself: if you fast travel straight to the house, the door may stay shut.
+3. Pay $50 for the reading.
+
+- Where: Rita's house in Grayson. Point on the map: Rita the psychic's house.
+- When: After 9 PM.
+- Tip: There's no reward for the reading, so go for the scene itself.
+
+Sources: [KeenGamer, Rita the Fortune Teller](https://www.keengamer.com/articles/guides/gta-6-how-to-find-rita-the-fortune-teller/), [Neon Lights Media, GTA 6 random encounters](https://www.neonlightsmedia.com/blog/gta-6-random-encounters).
+
+### Throw an egg off the tallest radio tower
+
+1. Climb to the top of the tallest radio tower north of Hamlet: there's a nest with eggs.
+2. Take an egg and throw it down as hard as you can: you see a secret scene.
+
+- Where: The radio tower north of Hamlet.
+- Tip: Bring a parachute from Ammu-Nation so you can jump down. Cross opens it. The scene gives no reward.
+
+Sources: [Player.One, Radio tower easter egg](https://www.player.one/gta-6-hides-secret-easter-egg-radio-tower-that-unlocks-hidden-cutscene-164776), [Red Bull, GTA 6 easter eggs](https://www.redbull.com/us-en/gta-6-easter-eggs), [Beebom, GTA 6 easter eggs](https://beebom.com/gta-6-easter-eggs/), [PowerPyx, GTA 6 How to Get Parachute](https://powerpyx.com/gta-6-how-to-get-parachute), [Beebom, How to Get a Parachute in GTA 6](https://beebom.com/gta-6-parachute-guide/), [Shacknews, How to get a parachute in GTA 6](https://www.shacknews.com/article/151460/how-to-get-a-parachute-in-gta-6), [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout).
+
 ### Escape the crooked cops in Capri
 
 - Reward: CPD Moreland 850 shotgun
@@ -1835,6 +2050,20 @@ Sources: [VICE, Jason's Vapid Ganado After Chapter 1](https://www.vice.com/en/ar
 
 Sources: [Beebom, How to Get Jets in GTA 6](https://beebom.com/how-to-get-jets-in-gta-6/), [Spawning Point, GTA 6 planes, helicopters, boats guide](https://spawningpoint.com/article/gta-6-planes-helicopters-boats-military-base-guide-2026), [KeenGamer, GTA 6: How to Get a Fighter Jet, Plane and Helicopter](https://www.keengamer.com/articles/guides/gta-6-how-to-get-a-fighter-jet-plane-and-helicopter/), [Beebom, How to Get a Plane Early in GTA 6](https://beebom.com/how-to-get-plane-in-gta-6/), [GamesFuze, Best early plane location](https://gamesfuze.com/locations/best-early-plane-location-in-gta-6-unlock-map-fast/), [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Output Lag, GTA 6 Controls](https://outputlag.com/guides/gta-6-controls/), [ConsolePulse, GTA 6 Controls](https://consolepulse.com/multiplatform/gta/guides/gta-6-controls-ps5-xbox), [Beebom, GTA 6 Best Controller Settings](https://beebom.com/gta-6-best-controller-settings/), [Beebom, How to Unfog GTA 6 Map and Reveal It](https://beebom.com/how-to-remove-map-fog-in-gta-6/), [PC Gamer, First Plane and Helicopter](https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/), [TheGamer, Planes and Helicopters Early Game](https://www.thegamer.com/gta-6-planes-helicopters-easy-locations-early-game/), [AllThings.How, GTA 6 Sea Plane Controls](https://allthings.how/gta-6-sea-plane-controls-how-to-take-off-steer-and-land-gone-fishing/).
 
+### Steal a fighter jet from Mile Zero (disputed)
+
+1. Finish Gone Fishing: after it the base is open and you can fly.
+2. Save manually: at the base you're wanted right away, with at least 4 stars.
+3. Get to the air base on Goose Key, jump the fence in a car from the ramp by the southeast entrance and climb into a Hauners P-996 Lazer.
+4. Take off at once: R2 throttles up, L3 raises the landing gear, R1 fires. The theft gives you 4 or 5 stars, sources disagree.
+5. Fly away from the base: the military sends fighter jets with missiles after you.
+
+- Where: Mile Zero air base on Goose Key. Point on the map: Mile Zero Air Station.
+- When: From Chapter 1, right after Gone Fishing.
+- Tip: You can't keep the jet: planes can't be registered. To uncover the map, use a Bottcher Duster, it carries more fuel.
+
+Sources: [Beebom, How to Get Jets in GTA 6](https://beebom.com/how-to-get-jets-in-gta-6/), [Spawning Point, GTA 6 planes, helicopters, boats guide](https://spawningpoint.com/article/gta-6-planes-helicopters-boats-military-base-guide-2026), [KeenGamer, GTA 6: How to Get a Fighter Jet, Plane and Helicopter](https://www.keengamer.com/articles/guides/gta-6-how-to-get-a-fighter-jet-plane-and-helicopter/), [Beebom, How to Get a Plane Early in GTA 6](https://beebom.com/how-to-get-plane-in-gta-6/), [Dexerto, How to Replay Missions](https://www.dexerto.com/wikis/gta-6/how-to-replay-missions/), [Gfinity, Can You Replay Story Missions](https://www.gfinityesports.com/article/gta-6-can-you-replay-story-missions), [GTABase, Missions List](https://www.gtabase.com/gta-6/missions/), [GameRiv, All Points of No Return](https://gameriv.com/gta-6-all-points-of-no-return/), [Screen Rant, Escape Cops and Clear Heat](https://screenrant.com/gta-6-escape-cops-clear-heat-wanted-system/), [Red Bull, Wanted and Heat Levels](https://www.redbull.com/us-en/gta-6-wanted-heat-levels), [Push Square, Wanted Level and Heat Explained](https://www.pushsquare.com/guides/gta-6-wanted-level-and-heat-explained), [Beebom, How to Get Six Star Wanted Level in GTA 6](https://beebom.com/how-to-get-six-star-wanted-level-in-gta-6-quickly/), [games.gg, GTA 6 Fighter Jet Location](https://games.gg/grand-theft-auto-vi/guides/gta-6-fighter-jet-location/), [Insider Gaming, jet in GTA 6](https://insider-gaming.com/jet-gta-6/), [PowerPyx, Trophy Guide and Roadmap](https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/), [Push Square, Trophy Guide and Roadmap](https://www.pushsquare.com/guides/gta-6-trophy-guide-and-roadmap), [Beebom, GTA 6 Controls](https://beebom.com/gta-6-controls/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Output Lag, GTA 6 Controls](https://outputlag.com/guides/gta-6-controls/), [GTABase, Can You Buy Cars in GTA 6](https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles), [Xbox Play, GTA 6 How to Keep Planes: Hangars and Storage](https://xboxplay.games/gta-6/gta-6-how-to-keep-planes-hangars-pegasus-storage-guide-77756), [Game Rant, How to Keep Planes in GTA 6](https://gamerant.com/gta-6-keep-planes-hangar-location/), [GTA BOOM, GTA 6 Over and Out walkthrough](https://www.gtaboom.com/gta-6-over-and-out-walkthrough-b9e5), [Beebom, How to Unfog GTA 6 Map and Reveal It](https://beebom.com/how-to-remove-map-fog-in-gta-6/), [GamesFuze, Best early plane location](https://gamesfuze.com/locations/best-early-plane-location-in-gta-6-unlock-map-fast/).
+
 ## Collections: WAiNK, vehicles, animals, weapons, meditation
 
 ### Scan 100 WAiNK spots
@@ -1915,6 +2144,16 @@ Sources: [KeenGamer, All Weapons List](https://www.keengamer.com/articles/guides
 - Tip: A Vapid Firebug Dominator is parked at the motel, with nitrous and a supercharger already fitted.
 
 Sources: [PowerPyx, GTA 6 All Illegal Gang Operations Locations](https://powerpyx.com/gta-6-all-illegal-gang-operations-locations), [KeenGamer, How to Rob Illegal Operations in GTA 6: All 9 Gangs](https://www.keengamer.com/articles/guides/how-to-rob-illegal-operations-in-gta-6-all-9-gangs-and-the-pest-control-trophy/), [FinalBoss, GTA 6 Gang Operations: 39 Locations](https://finalboss.io/gta-6-gang-operations), [Game Rant, All Illegal Operations in GTA 6](https://gamerant.com/gta-6-all-illegal-gang-operations-locations-key-valuables/), [xboxplay.games, GTA 6 Illegal Operation Locations: All 40 Spots & Payouts](https://xboxplay.games/gta-6/gta-6-illegal-operation-locations-all-40-spots-payouts-77760), [allthings.how, GTA 6 Gangs List](https://allthings.how/gta-6-gangs-list/), [Red Bull, GTA 6 100% Checklist](https://www.redbull.com/us-en/gta-6-100-percent-checklist), [GamesRadar+, All GTA 6 illegal operations](https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/), [Beebom, GTA 6 Body Armor](https://beebom.com/gta-6-body-armor/), [Insider Gaming, How to equip armor in GTA 6](https://insider-gaming.com/armor-equip-gta-6/), [GTABase, How to Heal in GTA 6: Health, Zombix, Adrenaline & Body Armor](https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6), [FinalBoss, How to Equip Body Armor and a Parachute](https://finalboss.io/gta-6-body-armor-weapon-wheel), [VGC, La Cascara Motel safe](https://www.videogameschronicle.com/guide/gta-6-la-cascara-motel-safe-code-how-to-find-and-open-the-safe/), [Beebom, La Cascara Motel safe code](https://beebom.com/gta-6-la-cascara-motel-safe-code/), [meowdb, Safe codes](https://meowdb.com/gta6/safe-codes), [Insider Gaming, All Illegal Operations Locations & Key Valuables](https://insider-gaming.com/all-illegal-operations-locations-key-valuables-in-gta-6/), [Red Bull, GTA 6 Fence Locations](https://www.redbull.com/us-en/gta-6-fence-locations-guide), [Beebom, All GTA 6 Fence Locations](https://beebom.com/gta-6-fence-locations/), [NiaDB, GTA 6 Gangs and Illegal Operations](https://meowdb.com/gta6/gangs), [Insider Gaming, Can You Repeat Robberies](https://insider-gaming.com/can-you-repeat-robberies-in-gta-6-make-more-money-fast/), [Red Bull, Make Money Fast in Single Player](https://www.redbull.com/au-en/gta-6-make-money-fast-single-player-guide), [Red Bull, Best Early Game Cars](https://www.redbull.com/us-en/gta-6-best-early-game-cars-locations), [Gfinity, Best Vehicles to Register First](https://www.gfinityesports.com/article/gta-6-best-vehicles-to-register-first), [Beebom, Best Cars to Register with Moses](https://beebom.com/gta-6-best-cars-to-register-with-moses/).
+
+### Open three safes with known codes
+
+1. Emerald Springs: get into the deserted house through the hole in the roof and enter 23554.
+2. Grassrivers: southwest of Cottonmouth Lake, find the abandoned trailer. The safe is under the microwave, the code is 44017.
+3. Balsero: at Black Eagle Warehouse, enter 789987 at the office door and 031462 on the safe.
+
+- Where: Emerald Springs, Grassrivers and Balsero. The map shows the house in Emerald Springs. Point on the map: Deserted house with a safe.
+
+Sources: [KeenGamer, GTA 6 All Safe Codes and Locations](https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/), [meowdb, Safe codes](https://meowdb.com/gta6/safe-codes).
 
 ### Clear a gang site quietly
 
@@ -1998,6 +2237,21 @@ Sources: [Push Square, GTA 6 WAiNK Sculpture Locations](https://www.pushsquare.c
 - Tip: A full in-game day lasts 144 real minutes, so don't leave Catch of the Day until evening.
 
 Sources: [Screen Rant, GTA 6 Complete Fishing Guide](https://screenrant.com/gta-6-complete-fishing-guide-all-lures-fish-locations/), [Player.One, GTA 6 Fishing Guide](https://www.player.one/gta-6-fishing-guide-shows-how-permanently-increase-focus-unlock-baited-my-tackle-trophy-164687), [Game Rant, Atlantic Spadefish larger than 6 pounds for Cal](https://gamerant.com/gta-6-atlantic-spadefish-cal-6-pounds-get-medium-saltwater/), [PowerPyx, GTA 6 All Challenges Guide](https://powerpyx.com/gta-6-all-challenges-guide), [Red Bull, GTA 6 fishing guide: Bait, spots and tips](https://www.redbull.com/us-en/gta-6-fishing-guide), [FinalBoss, How to Fish in GTA 6](https://finalboss.io/gta-6-fishing-guide), [PowerPyx, GTA 6 All Fish (Fishing)](https://www.powerpyx.com/gta-6-all-fish-fishing/), [NiaDB, GTA 6 Fishing](https://meowdb.com/gta6/wildlife/fishing), [PowerPyx, Catch A Bigger Fish Walkthrough](https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/), [GTABase, GTA 6 Time Guide](https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game), [games.gg, Grand Theft Auto 6 How to Skip Time](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-skip-time-sleep-day-length/), [FinalBoss, How to Skip Time in GTA 6](https://finalboss.io/gta-6-skip-time), [KeenGamer, How to Skip Time and Sleep in GTA 6](https://www.keengamer.com/articles/guides/how-to-skip-time-and-sleep-in-gta-6-day-length-and-best-time-for-crimes/), [Tech4Gamers, Time of Day and Sleeping in GTA 6](https://gta.tech4gamers.com/gta-6/gameplay/time-of-day-and-sleeping/).
+
+### Kill the eight unique animals for Legendary Hunter
+
+- Reward: The Legendary Hunter challenge and roughly $6,400 to $28,250 per animal
+
+1. Finish Veteran Hunted as Jason: it starts hunting for Bret.
+2. Work through Bret's decks and wait for his tips: without them the unique animals don't appear. The last three decks ask for the panther, coyote and white fox.
+3. Use the SM-69 for big animals (buck, boar, bear, alligator, crocodile, panther) and the Hawk & Little Mediator for the coyote and fox.
+4. Turn on Focus (L3 and R3 together) and take one shot at a red spot, the head or heart, so the carcass stays Pristine: Bret pays more.
+5. Kill all eight: the buck, black bear, crocodile, swamp alligator, wild boar, panther, coyote and white fox.
+6. Take the coyote and fox to Bret in a pickup. Photograph the boar, bear, alligator, crocodile and panther and send him the picture: he collects those himself.
+
+- Tip: Sell Bret the golf course alligator too, but don't count on it for the challenge: that isn't confirmed.
+
+Sources: [PowerPyx, GTA 6 All Bret's Target Decks Locations](https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/), [gta.wiki, Bret's Hunting Decks](https://gta.wiki/wiki/Bret%27s_Hunting_Decks), [Red Bull, GTA 6 wildlife](https://www.redbull.com/int-en/gta-6-wildlife), [Game Rant, Best Hunting Weapons in GTA 6](https://gamerant.com/gta-6-best-hunting-weapons-animal-conditions/), [KeenGamer, GTA 6 Hunting Guide: All 61 Hunting Animals](https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/), [TheGamer, Achievement and Trophy Guide](https://www.thegamer.com/grand-theft-auto-6-gta-6-achievement-trophy-guide/), [PowerPyx, All Unique Snapmatic Animal Locations](https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/), [Insider Gaming, Every Snapmatic Animal Location In GTA 6](https://insider-gaming.com/every-snapmatic-animal-location-gta-6-hunting-legendary-animals/), [VGC, All Unique Snapmatic Animal locations for Bret](https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/), [Game Rant, GTA 6 Trophy Guide & Achievements List](https://gamerant.com/gta-6-trophy-guide-achievements-list/), [Game Rant, All Bret's Target Decks Locations](https://gamerant.com/gta-6-bret-target-decks-animals-locations/), [PowerPyx, GTA 6 All Challenges Guide](https://powerpyx.com/gta-6-all-challenges-guide), [TheClick, GTA 6 Legendary Hunter challenge](https://www.theclick.gg/gta-6-legendary-hunter-challenge/).
 
 ### Start hunting for Bret
 
@@ -2215,6 +2469,19 @@ Sources: [VGC, Checking Out Walkthrough](https://www.videogameschronicle.com/gui
 
 Sources: [Red Bull, GTA 6 beginner's guide: Essential tips and hidden mechanics](https://www.redbull.com/us-en/gta-6-beginners-guide), [games.gg, Grand Theft Auto 6 How to Skip Time](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-skip-time-sleep-day-length/), [GamesRadar+, How to skip and pass time in GTA 6](https://www.gamesradar.com/games/grand-theft-auto/gta-6-skip-time-pass/), [FinalBoss, How to Skip Time in GTA 6](https://finalboss.io/gta-6-skip-time), [GTABase, GTA 6 Time Guide](https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game), [KeenGamer, How to Skip Time and Sleep in GTA 6](https://www.keengamer.com/articles/guides/how-to-skip-time-and-sleep-in-gta-6-day-length-and-best-time-for-crimes/), [Tech4Gamers, Time of Day and Sleeping in GTA 6](https://gta.tech4gamers.com/gta-6/gameplay/time-of-day-and-sleeping/), [GamesRadar+, How to change the time of day in GTA 6](https://www.gamesradar.com/games/grand-theft-auto/how-to-change-the-time-of-day-in-gta-6/), [TheGamer, What Is The Day/Night Cycle Length In GTA 6?](https://www.thegamer.com/grand-theft-auto-6-how-long-each-day-guide/), [GTA Vibes, GTA 6: How to Skip Time](https://www.gtavibes.com/guides/gta-6-how-to-skip-time-sleep-day-length), [VGC, Skunk Ape Questline Walkthrough](https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/), [GTABase, How to Heal in GTA 6: Health, Zombix, Adrenaline & Body Armor](https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6), [Gfinity, GTA 6: How to Heal](https://www.gfinityesports.com/article/gta-6-how-to-heal), [Red Bull, Daily Routine Guide](https://www.redbull.com/int-en/gta-6-daily-routine-guide).
 
+### Take a great shot in Photo Studio
+
+1. Wait for the weather and time of day you want: you can't change them in the studio.
+2. Pause the game with Options and press Square.
+3. Set the aspect ratio, depth of field, exposure and filter. You can hide a character you don't want in the shot.
+4. Add light: you can place up to five sources, each with its own color and brightness.
+5. Press Cross (Save Photo), and hold it if that doesn't work. The shot goes to the PS5 media gallery.
+
+- When: From the prologue, as soon as you control Lucia.
+- Tip: For a pose or an expression, use the phone's selfie camera: the studio can't change them.
+
+Sources: [Beebom, How to Use Photo Mode in GTA 6](https://beebom.com/gta-6-photo-mode/), [Insider Gaming, Does GTA 6 Have Photomode? Photo Studio and Snapmatic](https://insider-gaming.com/does-gta-6-have-photomode-photo-studio-how-to/), [StealthyGaming, GTA 6 Photo Mode](https://stealthygaming.com/gta-6-photo-mode/), [TechRadar, GTA 6 players hail the game's photo mode](https://www.techradar.com/gaming/gta-6-players-hail-the-games-photo-mode-as-a-cinematography-simulator-pro-lighting-tools-help-capture-its-graphically-beautiful-world), [Insider Gaming, Where Do Photo Studio Pictures Get Saved](https://insider-gaming.com/photo-studio-pictures-gta-6/), [games.gg, Where to Find Saved Photo Studio Pictures](https://games.gg/grand-theft-auto-vi/guides/where-photo-studio-pictures-are-saved-grand-theft-auto-6/), [GTABase, How to Take Photos With Your Phone](https://www.gtabase.com/gta-6/articles/how-to-take-photos-with-your-phone-in-gta-6), [Sportskeeda, GTA 6 photo mode guide](https://www.sportskeeda.com/esports/gta-6-photo-mode-guide-how-use-features-save-location), [Gfinity, GTA 6: How to Access & Use Photo Mode](https://www.gfinityesports.com/article/gta-6-how-to-access-use-photo-mode), [Gaming-st, GTA VI Photo Studio Guide](https://gaming-st.com/pc-games/gta-vi-photo-studio-guide/), [Game Rant, How to Use Photo Mode in GTA 6](https://gamerant.com/gta-6-photo-mode-selfie-camera/), [allthings.how, GTA 6 Phone Camera: How to Take a Selfie](https://allthings.how/gta-6-phone-camera-how-to-take-selfie/).
+
 ## Robberies and fences
 
 ### Rob a store
@@ -2431,6 +2698,17 @@ Sources: [GamesRadar+, GTA 6 Vaults](https://www.gamesradar.com/games/grand-thef
 
 Sources: [GTABase, GTA 6 Relationship Guide](https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained), [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [NiaDB, Jason and Lucia's Relationship in GTA 6](https://meowdb.com/gta6/relationship), [VGC, GTA 6 Jason & Lucia Relationship Levels explained](https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/), [GamesRadar+, GTA 6 romance guide](https://www.gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance/), [Insider Gaming, How to Get Jason & Lucia's Relationship to Max Level](https://insider-gaming.com/jason-lucia-relationship-max-gta-6/), [GamesRadar+, How to change between Jason and Lucia](https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/).
 
+### Switch between Jason and Lucia
+
+1. Finish Coffee Break: free switching opens in this mission.
+2. Hold D-pad right and press R1.
+3. If it didn't work, look at the portrait. Gray means your partner is busy. You also can't switch in missions marked J or L, and often not inside a safehouse.
+
+- When: From Chapter 2, from the mission Coffee Break. Opens after the mission Coffee Break.
+- Tip: Keep your partner close: then switching is instant. If they're far away, it takes a few seconds.
+
+Sources: [TheGamer, How To Unlock Character Switching In GTA 6](https://www.thegamer.com/gta-6-character-swapping-jason-lucia-switch-how-to-unlock-story-progression/), [GTABase, How to Play as Lucia in GTA 6](https://www.gtabase.com/gta-6/articles/how-to-play-as-lucia-in-gta-6), [Beebom, How to Switch Between Jason and Lucia](https://beebom.com/gta-6-dual-protagonists-switching-system-guide/), [Game Rant, How to Unlock Lucia in GTA 6](https://gamerant.com/gta-6-play-as-lucia-switch-characters/), [KeenGamer, GTA 6 All Hidden Controls and Features](https://www.keengamer.com/articles/guides/gta-6-all-hidden-controls-and-features-ps5-xbox/), [GTABase, GTA 6 Controls Guide](https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout), [Output Lag, GTA 6 Controls](https://outputlag.com/guides/gta-6-controls/), [GamesRadar+, How to change between Jason and Lucia](https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/), [Red Bull, Jason and Lucia's unique abilities explained](https://www.redbull.com/gb-en/gta-6-jason-lucia-abilities-teamwork), [Gfinity, How to Switch Between Jason & Lucia in GTA 6](https://www.gfinityesports.com/article/how-to-switch-between-jason-lucia-in-gta-6), [games.gg, GTA 6 Controls and Classic Scheme](https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-controls-button-layout-classic-scheme/).
+
 ## Shops and appearance
 
 ### Keep spare outfits in your trunk
@@ -2593,6 +2871,34 @@ Sources: [VGC, GTA 6 Safe Word Mission Walkthrough](https://www.videogameschroni
 
 Sources: [VGC, GTA 6 Bricked Up Walkthrough](https://www.videogameschronicle.com/guide/gta-6-bricked-up-walkthrough-how-to-get-the-bonus-reward-in-bricked-up/), [PowerPyx, GTA 6 Bricked Up Walkthrough](https://www.powerpyx.com/?p=369817), [gta.wiki, Bricked Up](https://gta.wiki/w/Bricked_Up), [KeenGamer, Chapter 3 Missables Before The Cartel Heist](https://www.keengamer.com/articles/guides/gta-6-chapter-3-guide-all-missables-and-things-to-do-before-the-cartel-heist/), [The Click, GTA 6 Bricked Up Walkthrough](https://www.theclick.gg/?p=119738), [Beebom, GTA 6 Chapter 3 Missables](https://beebom.com/gta-6-chapter-3-missables-items/), [VGC, Can You Replay Missions](https://www.videogameschronicle.com/guide/can-you-replay-missions-in-gta-6/), [Beebom, Mission Replay](https://beebom.com/gta-6-replay-missions/amp/), [Gfinity, Can You Replay Story Missions](https://www.gfinityesports.com/article/gta-6-can-you-replay-story-missions), [Output Lag, Missables](https://outputlag.com/guides/gta-6-missables/).
 
+### Don't get stuck in the Missing Persons case
+
+- Why: A bug can leave you without Jason, and the story won't move on.
+
+1. If you can only play as Jason early in Chapter 3, put this case off until you can switch again.
+2. Before the warehouse meeting, save manually to a separate slot. There are 15 slots.
+3. If the game then switches you to the other hero and sends you to the mine for your partner, that's how it should go: keep playing.
+4. If you weren't sent to the mine, Jason is gray in the wheel and Lucia has no story mission, that's the bug: load the save you made before the meeting.
+
+- When: Early in Chapter 3, before the warehouse meeting.
+- Tip: Patch 930.087.001 fixes a similar bug after the mission Missing Tourists, but its notes don't name this case. Save even if you have it.
+
+Sources: [Gaming Bible, Missing Persons Softlock Glitch](https://www.gamingbible.com/news/gta-6-missing-persons-softlock-glitch-838670-20261123), [Game Rant, Jason Grayed Out Bug](https://gamerant.com/gta-6-patch-jason-grayed-out-cant-switch-bug/), [IBTimes UK, Chapter 3 Softlock](https://www.ibtimes.co.uk/gta-6-patch-chapter-3-softlock-red-barn-exploit-1834362), [Dexerto, How to Replay Missions](https://www.dexerto.com/wikis/gta-6/how-to-replay-missions/), [Gfinity, Can You Replay Story Missions](https://www.gfinityesports.com/article/gta-6-can-you-replay-story-missions), [GTABase, Missions List](https://www.gtabase.com/gta-6/missions/), [GameRiv, All Points of No Return](https://gameriv.com/gta-6-all-points-of-no-return/), [KeenGamer, Missing Persons Locations](https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/), [Push Square, Missing Person Alvan](https://www.pushsquare.com/guides/gta-6-missing-person-alvan-return-to-the-trophy-room-walkthrough), [Rockstar Support, Title Update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s), [KeenGamer, Title Update 930.087.001 Fixes Progress Blockers](https://www.keengamer.com/articles/news/gta-6-title-update-930-087-001-fixes-progress-blockers-and-missing-story-missions/), [Shacknews, GTA 6 Title Update Patch Notes 11/30/26](https://shacknews.com/article/151506/gta-6-title-update-patch-notes-11-30-26).
+
+## Phone and apps
+
+### Find stashes through Snapmatic posts
+
+1. Open Snapmatic on your phone and go to the Explore tab.
+2. Find a post with guns, cash or drugs and choose Set Destination: the place shows up on the map.
+3. Come armed: the stash is usually guarded.
+4. Take the loot and sell it to a fence.
+
+- Where: The post itself gives the place away, and each post has its own.
+- Tip: Check Explore every few missions: new targets appear.
+
+Sources: [Insider Gaming, How to Perform Robberies through Snapmatic](https://insider-gaming.com/robberies-snapmatic-gta-6/), [Game Rant, How to Rob Houses With Snapmatic in GTA 6](https://gamerant.com/gta-6-snapmatic-robberies-guide/).
+
 ## Chapter 4: missables and money
 
 ### Go to Eddie Acosta's party (disputed)
@@ -2720,6 +3026,20 @@ Sources: [VICE, Pegassi Toros Location](https://www.vice.com/en/article/gta-6-pe
 - If you miss it: There's no more free roam in Chapter 4, and the money left in your Checking account is frozen.
 
 Sources: [KeenGamer, GTA 6 Chapter 4 Guide: All Missables](https://www.keengamer.com/articles/guides/gta-6-chapter-4-guide-all-missables-and-things-to-do-before-sunset/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/), [Game Rant, Missables and Points of No Return](https://gamerant.com/gta-6-missables-points-of-no-return-grand-theft-auto-6/), [VGC, GTA 6 Sunset](https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough-psa-for-gta-6-chapter-4-point-of-no-return/), [ComicBook.com, Every Major Missable Mission Reward by Chapter](https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/), [Screen Rant, Chapter 4 Missable Weapons, Vehicles and Missions](https://screenrant.com/gta-6-chapter-4-missable-weapons-vehicles-missions-collectibles/), [PowerPyx, GTA 6 Dre'Quan's Gift Walkthrough](https://powerpyx.com/gta-6-drequans-gift-walkthrough), [games.gg, Chapter 4 missables and items](https://games.gg/grand-theft-auto-vi/guides/chapter-4-missables-and-items-gta-6/), [Dexerto, Body Armor](https://www.dexerto.com/wikis/gta-6/equipment/body-armor/), [Beebom, GTA 6 Body Armor](https://beebom.com/gta-6-body-armor/), [GITM, GTA 6 Ammo Types](https://gitm.gg/guides/gta-6-ammo-types/), [GameSteed, Ammu-Nation Locations](https://www.gamesteed.org/guide/gta-6-ammu-nation-locations), [Beebom, GTA 6 Deposit Cash Into BuckMe Mission Guide](https://beebom.com/gta-6-deposit-cash-into-buckme-mission/), [meowdb, BuckMe](https://meowdb.com/gta6/buckme), [VGC, Starting From Zero Walkthrough](https://www.videogameschronicle.com/guide/gta-6-starting-from-zero-walkthrough/), [NiaDB, GTA 6 Missables](https://meowdb.com/gta6/missables), [PC Gamer, Bank and Cash](https://www.pcgamer.com/games/grand-theft-auto/gta-6-bank-cash/), [Game Rant, Die or Surrender: Wasted and Busted](https://gamerant.com/gta-6-should-you-die-surrender-wasted-busted-difference/), [games.gg, What Happens When You Die or Get Arrested](https://games.gg/grand-theft-auto-vi/guides/what-happens-when-you-die-or-get-arrested-in-gta-6/), [VICE, GTA 6 Chapter 5 Mission List](https://www.vice.com/en/article/gta-6-chapter-5-mission-list/), [PowerPyx, Pay Abe's Fee Walkthrough](https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/), [GTA BOOM, Pay Abe's Fee Walkthrough](https://www.gtaboom.com/gta-6-pay-abes-fee-walkthrough-1145), [KeenGamer, How to Save](https://www.keengamer.com/articles/guides/how-to-save-in-gta-6-manual-saves-autosave-and-safehouses/), [PowerPyx, GTA 6 How to Save](https://www.powerpyx.com/?p=370484), [IBTimes AU, How to Save in GTA 6: 15 Manual Slots, Autosave Rules](https://www.ibtimes.com.au/gta-6-how-save-game-manual-autosave-1878933), [Engadget, Why you shouldn't depend on GTA 6 to auto-save](https://engadget.com/2323929/why-you-shouldnt-rely-on-gta-6-auto-save), [VGC, GTA 6 Chapter 4 Mission List](https://www.videogameschronicle.com/guide/gta-6-chapter-4-mission-list/), [GameRiv, All Points of No Return](https://gameriv.com/gta-6-all-points-of-no-return/).
+
+### Get the story moving if Raul doesn't call
+
+1. Finish all of Yasmani's jobs that are open now, including the ones where he sells you tips.
+2. Clear every notification and reminder on Lucia's phone.
+3. Part ways with Jason and save manually as Lucia in the hotel room.
+4. Shut the console down completely, turn it back on, load that save and leave the room as Lucia alone.
+5. Wait for Valentina's call and do her mission.
+6. Pay the $75,000 lawyer's bill through BuckMe if you haven't yet. After that Raul should call.
+
+- When: In Chapter 4, when the story is stuck at Raul's Plan, around 72%.
+- Tip: Install the latest update first. Its notes list a general fix for such bugs but don't name Raul, and this workaround doesn't help everyone.
+
+Sources: [Game Rant, Raul's Plan Glitch Fix](https://gamerant.com/gta-6-raul-plan-glitch-not-calling-lucia-fix-how-ps5-xbox/), [Player.One, Softlock Bug Prevents Finishing the Story](https://www.player.one/gta-6-softlock-bug-prevents-players-finishing-games-main-story-164649), [Beebom, GTA 6 Softlock Bug Blocks Players from Finishing the Story](https://beebom.com/gta-6-story-softlock-bug-how-to-fix/), [Beebom, GTA 6 Chapter 4 Missables](https://beebom.com/gta-6-chapter-4-missables-items/), [KeenGamer, All Known Phone Contacts](https://www.keengamer.com/articles/guides/gta-6-all-known-phone-contacts-and-what-they-do/), [Rockstar Support, Title Update 930.087.001](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s), [KeenGamer, Title Update 930.087.001 Fixes Progress Blockers](https://www.keengamer.com/articles/news/gta-6-title-update-930-087-001-fixes-progress-blockers-and-missing-story-missions/).
 
 ## Chapter 5: missables and money
 

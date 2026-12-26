@@ -677,3 +677,172 @@
       - crime-standard-tracker-quiet
   spoiler: 2
   chapter_min: 3
+
+- id: steal-fighter-jet
+  topic: aviation-water
+  title:
+    ru: "Угоните истребитель с авиабазы Mile Zero"
+    en: "Steal a fighter jet from Mile Zero"
+  steps:
+    - n: 1
+      ru: "Пройдите Gone Fishing: после неё открыта база и можно летать."
+      en: "Finish Gone Fishing: after it the base is open and you can fly."
+      claims: [flying-opens-after-gone-fishing]
+    - n: 2
+      ru: "Сохранитесь вручную: на базе вас сразу начнут искать, минимум с 4 звёзд."
+      en: "Save manually: at the base you're wanted right away, with at least 4 stars."
+      claims: [manual-save-slots, wanted-restricted-areas]
+    - n: 3
+      ru: "Доберитесь до авиабазы на Goose Key, перелетите на машине через забор с трамплина у юго-восточного въезда и садитесь в Hauners P-996 Lazer."
+      en: "Get to the air base on Goose Key, jump the fence in a car from the ramp by the southeast entrance and climb into a Hauners P-996 Lazer."
+      claims: [mile-zero-jet-from-ch1, trophy-tank-place]
+    - n: 4
+      ru: "Сразу взлетайте: R2 прибавляет тягу, L3 убирает шасси, R1 стреляет. За угон дают 4 или 5 звёзд, источники расходятся."
+      en: "Take off at once: R2 throttles up, L3 raises the landing gear, R1 fires. The theft gives you 4 or 5 stars, sources disagree."
+      claims: [controls-default-aircraft, mile-zero-jet-wanted]
+    - n: 5
+      ru: "Уходите от базы: армия вышлет за вами истребители с ракетами."
+      en: "Fly away from the base: the military sends fighter jets with missiles after you."
+      claims: [stolen-jet-interceptors]
+  where:
+    ru: "Авиабаза Mile Zero на Goose Key."
+    en: "Mile Zero air base on Goose Key."
+    claims: [mile-zero-jet-from-ch1]
+    location: landmark-mile-zero
+  when:
+    ru: "С главы 1, сразу после Gone Fishing."
+    en: "From Chapter 1, right after Gone Fishing."
+    claims: [flying-opens-after-gone-fishing]
+  tip:
+    ru: "Оставить истребитель себе нельзя: самолёты не регистрируются. А карту открывайте на Bottcher Duster, у него больше топлива."
+    en: "You can't keep the jet: planes can't be registered. To uncover the map, use a Bottcher Duster, it carries more fuel."
+    claims: [vehicles-aircraft-not-owned, map-fog-duster-not-jet]
+  mark:
+    fact: mile-zero-jet-from-ch1
+  covers:
+    facts:
+      - stolen-jet-interceptors
+  spoiler: 2
+  chapter_min: 1
+
+- id: steal-penumbra-ff
+  topic: vehicles
+  title:
+    ru: "Угоните Penumbra FF с виллы на Vespucci Island"
+    en: "Steal the Penumbra FF from the Vespucci Island villa"
+  steps:
+    - n: 1
+      ru: "Приезжайте на Neptune Circle и найдите виллу за высокой живой изгородью."
+      en: "Go to Neptune Circle and find the villa behind the tall hedge."
+      claims: [vehicles-penumbra-ff]
+    - n: 2
+      ru: "Взломайте гараж и отключите сигнализацию на его стене, иначе приедет полиция."
+      en: "Break into the garage and turn off the alarm on its wall, or the police will come."
+      claims: [vehicles-penumbra-ff, vehicles-penumbra-alarm]
+    - n: 3
+      ru: "Откройте машину: квадрат разбивает стекло, треугольник вскрывает замок через Slim Jim, если он у вас есть."
+      en: "Open the car: Square smashes the window, Triangle picks the lock with a Slim Jim if you have one."
+      claims: [crime-smash-button]
+    - n: 4
+      ru: "Заведите её без ключа: ведите оба стика, пока метки не совпадут и обе полуокружности не заполнятся."
+      en: "Hotwire it: move both sticks until the markers line up and both half-circles fill."
+      claims: [crime-hotwire, vehicles-penumbra-alarm]
+    - n: 5
+      ru: "Отвезите машину Мозесу в Port Gellhorn, перекрасьте её там и зарегистрируйте за $6 750. Без перекраски он откажет."
+      en: "Take the car to Moses in Port Gellhorn, respray it there and register it for $6,750. He won't do it without a respray."
+      claims: [vehicles-penumbra-ff, respray-before-registration, moses-watkins-place]
+  where:
+    ru: "Вилла на Neptune Circle, Vespucci Island."
+    en: "The villa on Neptune Circle, Vespucci Island."
+    claims: [vehicles-penumbra-ff]
+    location: vehicle-penumbra-vespucci
+  when:
+    ru: "С главы 2: раньше машину не зарегистрировать."
+    en: "From Chapter 2: you can't register a car before that."
+    claims: [registration-unlocks-ch2]
+  tip:
+    ru: "Заранее освободите место в гараже: без него машину не зарегистрировать."
+    en: "Free up a garage slot first: you can't register a car without one."
+    claims: [vehicles-garage-space-needed]
+  mark:
+    fact: vehicles-penumbra-ff
+  covers:
+    facts:
+      - vehicles-penumbra-alarm
+  spoiler: 2
+  chapter_min: 2
+
+- id: take-caracara
+  topic: vehicles
+  title:
+    ru: "Заберите Caracara 4x4 с багажником на шесть сумок"
+    en: "Take the Caracara 4x4 that holds six bags"
+  why:
+    ru: "В багажник входит шесть сумок."
+    en: "The trunk holds six bags."
+    claims: [vehicles-caracara]
+  steps:
+    - n: 1
+      ru: "Приезжайте к June Warehouse в Port Gellhorn. Машина стоит в огороженном дворе. Это точка банды, её охраняют, поэтому возьмите оружие."
+      en: "Go to June Warehouse in Port Gellhorn. The truck stands in a fenced yard. It's a guarded gang site, so bring a gun."
+      claims: [vehicles-caracara, gang-ops-places-port-gellhorn, gang-ops-what]
+    - n: 2
+      ru: "Угоните её: у водительской двери нажмите треугольник."
+      en: "Steal it: press Triangle at the driver's door."
+      claims: [vehicles-caracara, crime-door-triangle]
+    - n: 3
+      ru: "Отвезите её Мозесу, его мастерская тоже в Port Gellhorn, перекрасьте там и зарегистрируйте. Без перекраски он откажет."
+      en: "Take it to Moses, whose shop is also in Port Gellhorn, respray it there and register it. He won't do it without a respray."
+      claims: [moses-watkins-place, respray-before-registration]
+  where:
+    ru: "Двор у June Warehouse в Port Gellhorn."
+    en: "The yard by June Warehouse in Port Gellhorn."
+    claims: [vehicles-caracara]
+    location: vehicle-caracara-june-warehouse
+  when:
+    ru: "С главы 2: раньше машину не зарегистрировать."
+    en: "From Chapter 2: you can't register a car before that."
+    claims: [registration-unlocks-ch2]
+  tip:
+    ru: "Заранее освободите место в гараже: без него машину не зарегистрировать."
+    en: "Free up a garage slot first: you can't register a car without one."
+    claims: [vehicles-garage-space-needed]
+  mark:
+    fact: vehicles-caracara
+  spoiler: 2
+  chapter_min: 2
+
+- id: refuel-and-repair
+  topic: vehicles
+  title:
+    ru: "Заправьте и почините машину"
+    en: "Refuel and repair your car"
+  steps:
+    - n: 1
+      ru: "Нажмите ↓ на крестовине: над миникартой появится уровень топлива."
+      en: "Press D-pad down: the fuel level shows above the minimap."
+      claims: [vehicles-fuel]
+    - n: 2
+      ru: "Обычную машину заправьте на АЗС, электромобиль зарядите на станции."
+      en: "Fill a regular car at a gas station, charge an electric one at a charging station."
+      claims: [vehicles-fuel]
+    - n: 3
+      ru: "Там же, на АЗС, почините машину. Цена зависит от того, насколько она побита. До 100% там не чинят, и критические поломки останутся."
+      en: "Repair the car at the gas station too. The price depends on the damage. It won't get the car to 100% or fix critical damage."
+      claims: [vehicles-gas-station-repair, vehicles-gas-station-repair-extent]
+  where:
+    ru: "Любая АЗС."
+    en: "Any gas station."
+    claims: [vehicles-gas-station-repair]
+  tip:
+    ru: "Перед продажей почините машину: за целую дают больше."
+    en: "Repair a car before you sell it: an undamaged one pays more."
+    claims: [vehicles-condition-price]
+  mark:
+    fact: vehicles-fuel
+  covers:
+    facts:
+      - vehicles-gas-station-repair
+      - vehicles-gas-station-repair-extent
+  spoiler: 1
+  chapter_min: 1

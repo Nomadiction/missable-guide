@@ -18,8 +18,8 @@
   topic: chapter-3-missables-money
   priority: 1
   advice:
-    ru: "Перед последней встречей дела Missing Persons в Port Gellhorn сохранитесь вручную в отдельный слот: из-за бага Джейсон может стать недоступен."
-    en: "Before the final Missing Persons meeting in Port Gellhorn, save manually to a separate slot: a bug can lock Jason out."
+    ru: "Перед встречей на складе в деле Missing Persons сохранитесь вручную в отдельный слот: из-за бага Джейсон может стать недоступен."
+    en: "Before the warehouse meeting in the Missing Persons case, save manually to a separate slot: a bug can lock Jason out."
   based_on: [ch3-missing-persons-bug]
 
 - id: tip-ch3-heist-prep

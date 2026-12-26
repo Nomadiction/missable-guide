@@ -557,6 +557,31 @@ guides:
 - tune-your-car
 - let-the-car-drive
 - steal-a-keyless-car
+- use-cheats-safely
+- take-studio-photo
+- switch-heroes
+- protect-missing-persons
+- unblock-rauls-plan
+- scan-christmas-house
+- return-tootsie
+- meet-lucky-dog
+- help-dumpster-lawyer
+- find-cocaine-yacht
+- take-rooftop-snipers
+- visit-rita
+- throw-tower-egg
+- rob-snapmatic-stashes
+- open-ready-code-safes
+- kill-eight-legends
+- finish-scarlet-sun
+- steal-fighter-jet
+- steal-penumbra-ff
+- take-caracara
+- refuel-and-repair
+- take-free-launcher
+- take-keys-unique-guns
+- take-gellhorn-guns
+- take-mainland-unique-guns
 guide_steps:
   win-all-range-golds:
     1: Buy a $5 pass from the clerk at the Griffin range in Balsero. Renting a weapon
@@ -783,6 +808,30 @@ guide_steps:
     4: 'If the clothing icon shows under the stars, get out of sight and change your
       whole outfit from the trunk: one item isn''t enough.'
     5: If the face icon shows, put on an accessory or change your hair.
+  use-cheats-safely:
+    1: 'Finish the story: codes don''t work before the credits.'
+    2: Open the pause menu, Progress, the Cheats tab. Locked codes show which challenge
+      unlocks them.
+    3: 'Save manually before the first code: with a code on, trophies and saving are
+      off until the session ends.'
+    4: Press D-pad up, hold L1, press R1 and, holding both, enter the code on the
+      D-pad.
+    5: When you're done, restart the game and load the save you made without codes.
+      Everything from the session with a code is lost.
+  take-studio-photo:
+    1: 'Wait for the weather and time of day you want: you can''t change them in the
+      studio.'
+    2: Pause the game with Options and press Square.
+    3: Set the aspect ratio, depth of field, exposure and filter. You can hide a character
+      you don't want in the shot.
+    4: 'Add light: you can place up to five sources, each with its own color and brightness.'
+    5: Press Cross (Save Photo), and hold it if that doesn't work. The shot goes to
+      the PS5 media gallery.
+  switch-heroes:
+    1: 'Finish Coffee Break: free switching opens in this mission.'
+    2: Hold D-pad right and press R1.
+    3: If it didn't work, look at the portrait. Gray means your partner is busy. You
+      also can't switch in missions marked J or L, and often not inside a safehouse.
   grab-trailer-cash:
     1: In Gone Fishing, free Donnie and head for the plane. Look for the white and
       red trailer on the way.
@@ -1053,6 +1102,15 @@ guide_steps:
       it before you leave the room.
     4: 'Get out of the building, lose the police and drive to the Jack of Hearts:
       Boobie is waiting outside.'
+  protect-missing-persons:
+    1: If you can only play as Jason early in Chapter 3, put this case off until you
+      can switch again.
+    2: Before the warehouse meeting, save manually to a separate slot. There are 15
+      slots.
+    3: 'If the game then switches you to the other hero and sends you to the mine
+      for your partner, that''s how it should go: keep playing.'
+    4: 'If you weren''t sent to the mine, Jason is gray in the wheel and Lucia has
+      no story mission, that''s the bug: load the save you made before the meeting.'
   go-to-eddie-party:
     1: 'In Pool Day, by the pool bar at the Y Hotel, Eddie starts talking to you.
       Hear him out: it doesn''t matter whether you accept or decline.'
@@ -1120,6 +1178,16 @@ guide_steps:
       Yourself. Don''t move everything: you can''t withdraw it later, and in Chapter
       5 you have to pay $150,000 from Checking.'
     6: 'Save manually: Options, the Game tab, Save Game. Now you can take the note.'
+  unblock-rauls-plan:
+    1: Finish all of Yasmani's jobs that are open now, including the ones where he
+      sells you tips.
+    2: Clear every notification and reminder on Lucia's phone.
+    3: Part ways with Jason and save manually as Lucia in the hotel room.
+    4: Shut the console down completely, turn it back on, load that save and leave
+      the room as Lucia alone.
+    5: Wait for Valentina's call and do her mission.
+    6: Pay the $75,000 lawyer's bill through BuckMe if you haven't yet. After that
+      Raul should call.
   save-cash-before-finale:
     1: 'Put your cash into Checking: press Triangle at an ATM, choose Deposit, an
       amount and Confirm.'
@@ -1314,6 +1382,13 @@ guide_steps:
       choice: Big Shots in Hamlet, Woodhatch in Capri, Phil''s Ammu-Nation in Southside,
       Black Eagle in Balsero, Iron & Oak in Stockyard or Prestige Firearms in North
       Ocean Beach.'
+  scan-christmas-house:
+    1: By the water in Key Lento, find the house with Christmas decorations, southwest
+      of Jason's first home.
+    2: 'Scan the house and the Nagasaki Rudolph Tao boat next to it with WAiNK: hold
+      D-pad up, frame it and press R1.'
+    3: 'Study the festive poodle in the yard: take out the binoculars, zoom until
+      the Study icon lights up and hold R1.'
   survive-manhunt:
     1: 'Help the woman in Vice City load a couch into a pickup: you get knocked out
       and taken to Hyde Island. You can also sail there yourself. On the island you''re
@@ -1499,6 +1574,47 @@ guide_steps:
     5: Find the treatment room with the patient's chair. One guide says it's a corner
       room, another that it's by the east exit. The drug is on the small table next
       to the chair.
+  return-tootsie:
+    1: Between jobs, drop by the Howe Dairy farm and look for a farmer with a trailer.
+      It's a random encounter, so there's no map icon. If he isn't there, come back
+      later.
+    2: Agree to help, find the cow nearby, calm her and pet her.
+    3: 'Lead the cow to the farmer and pick Load Tootsie: he pays $1,000.'
+  meet-lucky-dog:
+    1: Take a boat out to open sea, away from other boats and islands.
+    2: Jump in, swim well away from your own boat and keep swimming for about five
+      minutes until a dog on a jet ski shows up.
+    3: Ride with him to his island and wait while he digs up a stash.
+  help-dumpster-lawyer:
+    1: 'Carry Zombix and check the alleys of Vice City: the lawyer pops out of dumpsters,
+      often in the middle of a chase.'
+    2: 'Give him Zombix: he gives you advice in return.'
+    3: Meet him three times, in any order. At the last meeting, give him a share of
+      your narcotics and he hands over the pistol.
+  find-cocaine-yacht:
+    1: Look for a crashed plane in the swamps. It isn't marked on the map.
+    2: 'Take the cocaine from it and read the pilot''s note: it leads to a yacht.'
+    3: Get to the yacht Undaunted and take the cocaine there.
+  take-rooftop-snipers:
+    1: Leave your partner and go up to the top floor of the parking garage in northern
+      Washington Beach close to midnight.
+    2: 'A sniper shoots a man in a blue convertible. Then search the trunk: there
+      are drugs in it.'
+    3: 'Aichi Condominiums: take the elevator, then the stairs and the ladder at the
+      top. The IAA SMS-01 is there.'
+    4: 'Crimson Palms Condominiums: take the elevator. The suppressed Internal Affairs
+      FF-SR is by the railing in the northwest of the roof.'
+    5: 'The tower south of Crimson Palms: take the elevator. The FIB SM-69 is in the
+      north corner of the roof.'
+  visit-rita:
+    1: 'Leave your partner: Rita only sees you if you come alone.'
+    2: 'Come to Grayson after 9 PM. Drive the last stretch yourself: if you fast travel
+      straight to the house, the door may stay shut.'
+    3: Pay $50 for the reading.
+  throw-tower-egg:
+    1: 'Climb to the top of the tallest radio tower north of Hamlet: there''s a nest
+      with eggs.'
+    2: 'Take an egg and throw it down as hard as you can: you see a secret scene.'
   bank-your-cash:
     1: 'Finish the mission Buck Me in Chapter 1: ATMs don''t work before it.'
     2: 'Open the BuckMe app on your phone and pick ATM Finder: it sets a route to
@@ -1602,6 +1718,19 @@ guide_steps:
     4: Go up to the top floor and open the safe with 6969.
     5: Take the other valuables, and any narcotics you find.
     6: 'Take the narcotics to the fence Dunk: his trailer is in Port Gellhorn too.'
+  rob-snapmatic-stashes:
+    1: Open Snapmatic on your phone and go to the Explore tab.
+    2: 'Find a post with guns, cash or drugs and choose Set Destination: the place
+      shows up on the map.'
+    3: 'Come armed: the stash is usually guarded.'
+    4: Take the loot and sell it to a fence.
+  open-ready-code-safes:
+    1: 'Emerald Springs: get into the deserted house through the hole in the roof
+      and enter 23554.'
+    2: 'Grassrivers: southwest of Cottonmouth Lake, find the abandoned trailer. The
+      safe is under the microwave, the code is 44017.'
+    3: 'Balsero: at Black Eagle Warehouse, enter 789987 at the office door and 031462
+      on the safe.'
   lose-the-police:
     1: Break line of sight. While the stars are solid white, the police can see you.
       Officers aren't on the minimap, so look for them with Focus (L3 and R3 together).
@@ -1689,6 +1818,19 @@ guide_steps:
     6: 'If they spot you, turn on Focus (L3 and R3 together) and shoot the yellow
       points: the enemy is out of the fight but alive.'
     7: Take every valuable on the list, or the site won't count.
+  kill-eight-legends:
+    1: 'Finish Veteran Hunted as Jason: it starts hunting for Bret.'
+    2: 'Work through Bret''s decks and wait for his tips: without them the unique
+      animals don''t appear. The last three decks ask for the panther, coyote and
+      white fox.'
+    3: Use the SM-69 for big animals (buck, boar, bear, alligator, crocodile, panther)
+      and the Hawk & Little Mediator for the coyote and fox.
+    4: 'Turn on Focus (L3 and R3 together) and take one shot at a red spot, the head
+      or heart, so the carcass stays Pristine: Bret pays more.'
+    5: 'Kill all eight: the buck, black bear, crocodile, swamp alligator, wild boar,
+      panther, coyote and white fox.'
+    6: 'Take the coyote and fox to Bret in a pickup. Photograph the boar, bear, alligator,
+      crocodile and panther and send him the picture: he collects those himself.'
   fly-for-kyle:
     1: In Chapter 2, read the Pilot Wanted flyer at the reception of the Starlet Motel
       and drive to Kyle's farm.
@@ -1891,6 +2033,11 @@ guide_steps:
       a panther on Belpoint Island, a coyote north of Belville and a white fox near
       Howe Dairy in Emerald Springs.'
     7: Deck 15 gives you a green Karin Rebel. Register it as your own.
+  finish-scarlet-sun:
+    1: Go up to Scarlet by the road in Grayson and agree to an aura reading.
+    2: Do other things until she texts you.
+    3: Go back to her, agree to the reading and sit in the empty chair. She leaves
+      after the scene.
   steal-a-tank:
     1: 'Save the game manually: on the base you get at least 4 wanted stars right
       away.'
@@ -2258,6 +2405,36 @@ guide_steps:
       once the bar is full, the police know where you are. Speed up to cut it off.'
     5: Drive to Randy's showroom. The tracker doesn't work near it, so you can calmly
       repair a damaged car at the gas station across the street.
+  steal-fighter-jet:
+    1: 'Finish Gone Fishing: after it the base is open and you can fly.'
+    2: 'Save manually: at the base you''re wanted right away, with at least 4 stars.'
+    3: Get to the air base on Goose Key, jump the fence in a car from the ramp by
+      the southeast entrance and climb into a Hauners P-996 Lazer.
+    4: 'Take off at once: R2 throttles up, L3 raises the landing gear, R1 fires. The
+      theft gives you 4 or 5 stars, sources disagree.'
+    5: 'Fly away from the base: the military sends fighter jets with missiles after
+      you.'
+  steal-penumbra-ff:
+    1: Go to Neptune Circle and find the villa behind the tall hedge.
+    2: Break into the garage and turn off the alarm on its wall, or the police will
+      come.
+    3: 'Open the car: Square smashes the window, Triangle picks the lock with a Slim
+      Jim if you have one.'
+    4: 'Hotwire it: move both sticks until the markers line up and both half-circles
+      fill.'
+    5: Take the car to Moses in Port Gellhorn, respray it there and register it for
+      $6,750. He won't do it without a respray.
+  take-caracara:
+    1: Go to June Warehouse in Port Gellhorn. The truck stands in a fenced yard. It's
+      a guarded gang site, so bring a gun.
+    2: 'Steal it: press Triangle at the driver''s door.'
+    3: Take it to Moses, whose shop is also in Port Gellhorn, respray it there and
+      register it. He won't do it without a respray.
+  refuel-and-repair:
+    1: 'Press D-pad down: the fuel level shows above the minimap.'
+    2: Fill a regular car at a gas station, charge an electric one at a charging station.
+    3: Repair the car at the gas station too. The price depends on the damage. It
+      won't get the car to 100% or fix critical damage.
   take-swamp-guns:
     1: 'Go to the Pelican Valley swamps by boat: there are alligators in the water.'
     2: Take the Swamp Bait Akulus in the ruined cabin by the water.
@@ -2292,6 +2469,35 @@ guide_steps:
     1: 'Draw a weapon before you enter the house in southeast Key Lento: the owner
       is armed and attacks.'
     2: Deal with the owner and take the Gun Nut SMS-01.
+  take-free-launcher:
+    1: 'Play the Chapter 1 story past the step Building a Life: the bunker is open
+      after it.'
+    2: Drive to the Griffin range in Balsero. Southwest of it, find the RV covered
+      in antennas.
+    3: Climb down the hatch in its floor and take the Hauners H-AT and four rockets.
+  take-keys-unique-guns:
+    1: 'Unpacked Comshot 12: in the house on the northwest shore of Key Lento, go
+      upstairs and look behind the bathroom door.'
+    2: 'Suppressed Assassin Nipper .38: sail to Permit Keys and search the wrecked
+      boat.'
+    3: 'Turnt Nipper .38: at the tip of Bobcat Key, by Bobcat Bight, find the paraglider
+      in a pine. Shoot the lines so it drops and take the pistol.'
+  take-gellhorn-guns:
+    1: Get into Brooks Boatworks and take the Clunker 556 from its case. It's a guarded
+      gang site.
+    2: 'Look at the wall map: it has the safe codes for the boatworks, Kingpin Bowling
+      and La Cascara Motel.'
+    3: Open the safe in the boatworks office with 6823.
+    4: Go up to the top floor of La Cascara Motel and take the Scrapper VF5C. Gang
+      members guard the motel.
+  take-mainland-unique-guns:
+    1: 'The Guardian ES18: clear the gang operation at Saber Shipping Yard, the docks
+      in Little Cuba.'
+    2: 'Cargo H&L .38: find the yellow container at the Port Vice City docks.'
+    3: 'GRX 556: take it at the guarded Leonida Carrier Warehouse gang operation in
+      Balsero.'
+    4: 'Lyle''s H&L .38: in the abandoned barn in the Bonanza area, open the trunk
+      of the car.'
 facts:
 - collect-cards
 - collect-cards-missable
@@ -2483,3 +2689,28 @@ facts:
 - unique-marabunta-hobo
 - unique-couch-potato-mustang
 - crime-gun-nut-house
+- cheats-unlock-after-story
+- photo-studio-open
+- switch-unlock-coffee-break
+- ch3-missing-persons-bug
+- ch4-raul-softlock
+- collect-christmas-house
+- re-tootsie-cow
+- re-lucky-dog
+- re-dumpster-k17
+- re-plane-crash-yacht
+- unique-ufo-snipers
+- re-rita-psychic
+- re-tower-egg
+- snapmatic-stash-posts
+- safe-emerald-springs-house
+- hunting-legendary-hunter
+- sf-scarlet-sun
+- mile-zero-jet-from-ch1
+- vehicles-penumbra-ff
+- vehicles-caracara
+- vehicles-fuel
+- weapons-free-launcher-bunker
+- unique-nipper-free
+- unique-clunker-556
+- unique-guardian-es18

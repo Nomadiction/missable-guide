@@ -431,3 +431,50 @@
       - ch4-save-before-note
   spoiler: 2
   chapter_min: 4
+
+- id: unblock-rauls-plan
+  topic: chapter-4-missables-money
+  title:
+    ru: "Сдвиньте сюжет, если Рауль не звонит"
+    en: "Get the story moving if Raul doesn't call"
+  steps:
+    - n: 1
+      ru: "Закончите все задания Ясмани, которые сейчас доступны, в том числе те, где он продаёт наводки."
+      en: "Finish all of Yasmani's jobs that are open now, including the ones where he sells you tips."
+      claims: [ch4-raul-workaround]
+    - n: 2
+      ru: "Просмотрите в телефоне Люсии все уведомления и напоминания, чтобы ни одного не осталось."
+      en: "Clear every notification and reminder on Lucia's phone."
+      claims: [ch4-raul-workaround]
+    - n: 3
+      ru: "Расстаньтесь с Джейсоном и сохранитесь вручную за Люсию в номере отеля."
+      en: "Part ways with Jason and save manually as Lucia in the hotel room."
+      claims: [ch4-raul-workaround]
+    - n: 4
+      ru: "Полностью выключите консоль, включите снова, загрузите это сохранение и выйдите из номера одной Люсией."
+      en: "Shut the console down completely, turn it back on, load that save and leave the room as Lucia alone."
+      claims: [ch4-raul-workaround]
+    - n: 5
+      ru: "Дождитесь звонка Валентины и пройдите её задание."
+      en: "Wait for Valentina's call and do her mission."
+      claims: [ch4-raul-softlock, ch4-raul-workaround]
+    - n: 6
+      ru: "Оплатите через BuckMe счёт на $75 000 за адвоката, если ещё не оплатили. После этого должен позвонить Рауль."
+      en: "Pay the $75,000 lawyer's bill through BuckMe if you haven't yet. After that Raul should call."
+      claims: [ch4-raul-softlock, ch4-lawyer-fee]
+  when:
+    ru: "В главе 4, когда сюжет встал на Raul's Plan, около 72%."
+    en: "In Chapter 4, when the story is stuck at Raul's Plan, around 72%."
+    claims: [ch4-raul-softlock]
+  tip:
+    ru: "Сначала поставьте последнее обновление. В заметках к нему есть общая правка таких ошибок, но Рауль не назван, и помогает этот способ не всем."
+    en: "Install the latest update first. Its notes list a general fix for such bugs but don't name Raul, and this workaround doesn't help everyone."
+    claims: [ch4-raul-softlock-fixed, ch4-raul-workaround]
+  mark:
+    fact: ch4-raul-softlock
+  covers:
+    facts:
+      - ch4-raul-softlock-fixed
+      - ch4-raul-workaround
+  spoiler: 2
+  chapter_min: 4

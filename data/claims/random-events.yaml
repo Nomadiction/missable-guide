@@ -489,6 +489,38 @@ claims:
       - source: finalboss-tootsie
         note: "Погрузить $1 000, отпустить без оплаты"
 
+  - id: re-tootsie-catch
+    statement:
+      ru: "Фермер попросит вернуть корову Tootsie. Найдите её поблизости, успокойте и погладьте, потом приведите к фермеру и выберите Load Tootsie или Free Tootsie."
+      en: "The farmer asks you to bring Tootsie the cow back. Find her nearby, calm her and pet her, then lead her to the farmer and pick Load Tootsie or Free Tootsie."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-tootsie
+        note: "Успокоить, погладить, вернуться к фермеру и выбрать"
+      - source: finalboss-tootsie
+        note: "Calm Tootsie, погладить, привести к прицепу"
+
+  - id: re-tootsie-place
+    statement:
+      ru: "Фермера, у которого сбежала корова Tootsie, обычно встречают у фермы Howe Dairy в Emerald Springs, к западу от Ambrosia."
+      en: "The farmer who lost Tootsie usually shows up by the Howe Dairy farm in Emerald Springs, west of Ambrosia."
+    status: verified
+    confidence: low
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gamerant-tootsie
+        note: "Обычно у фермы в Emerald Springs, название фермы не дано"
+      - source: finalboss-tootsie
+        note: "Обочина у Howe Dairy, к западу от Ambrosia"
+
   - id: re-manhunt-hunter-knife
     statement:
       ru: "С тела Охотника на Hyde Island можно снять не только винтовку, но и его нож, Hunter's Knife."

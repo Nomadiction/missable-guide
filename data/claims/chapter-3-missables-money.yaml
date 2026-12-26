@@ -540,21 +540,21 @@ claims:
 
   - id: ch3-missing-persons-bug
     statement:
-      ru: "Дело Missing Persons в Kelly County может оставить вас без Джейсона. После встречи на складе игра переключает на Люсию, Джейсон в колесе серый, а у Люсии нет сюжетной миссии. Помогает ручное сохранение до встречи в Port Gellhorn."
-      en: "The Missing Persons case in Kelly County can lock you out of Jason. After the warehouse meeting the game switches to Lucia, Jason is grayed out in the wheel and Lucia has no story mission. A manual save before the Port Gellhorn meeting helps."
+      ru: "В начале главы 3, пока играть можно только за Джейсона, дело Missing Persons может остановить сюжет, поэтому отложите его. После встречи на складе игра переключает на Люсию, Джейсон в колесе серый, а сюжетной миссии у Люсии нет. Помогает ручное сохранение, сделанное до этой встречи."
+      en: "Early in Chapter 3, while you can only play as Jason, the Missing Persons case can stop the story, so put it off. After the warehouse meeting the game switches to Lucia, Jason is grayed out in the wheel and Lucia has no story mission. A manual save made before that meeting helps."
     status: verified
     confidence: medium
     spoiler: 2
     platforms: [ps5]
     patch_checked: tu-930.087.001-2026-12-08
-    checked_at: 2026-12-10
+    checked_at: 2026-12-26
     sources:
       - source: gamingbible-missing-persons
-        note: "Описание бага"
+        note: "Начало главы 3, игрок заперт за Джейсона, советует не брать дело"
       - source: gamerant-jason-grayed-out
         note: "Обходы"
       - source: ibtimes-ch3-softlock
-        note: "То же"
+        note: "То же, помогает сохранение до встречи на складе"
 
   - id: ch3-patch-switch-fix
     statement:

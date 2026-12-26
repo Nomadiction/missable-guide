@@ -526,3 +526,45 @@
       - ch3-bricked-up-delivery
   spoiler: 2
   chapter_min: 3
+
+- id: protect-missing-persons
+  topic: chapter-3-missables-money
+  title:
+    ru: "Не застряньте в деле Missing Persons"
+    en: "Don't get stuck in the Missing Persons case"
+  why:
+    ru: "Из-за ошибки вы можете остаться без Джейсона, и сюжет не пойдёт дальше."
+    en: "A bug can leave you without Jason, and the story won't move on."
+    claims: [ch3-missing-persons-bug]
+  steps:
+    - n: 1
+      ru: "Если в начале главы 3 играть можно только за Джейсона, отложите это дело, пока смена героя не вернётся."
+      en: "If you can only play as Jason early in Chapter 3, put this case off until you can switch again."
+      claims: [ch3-missing-persons-bug]
+    - n: 2
+      ru: "Перед встречей на складе сохранитесь вручную в отдельный слот. Всего слотов 15."
+      en: "Before the warehouse meeting, save manually to a separate slot. There are 15 slots."
+      claims: [ch3-missing-persons-bug, manual-save-slots]
+    - n: 3
+      ru: "Если после встречи игра переключила вас на второго героя и отправила в шахту за напарником, всё идёт как надо: играйте дальше."
+      en: "If the game then switches you to the other hero and sends you to the mine for your partner, that's how it should go: keep playing."
+      claims: [sf-alvan-mine]
+    - n: 4
+      ru: "Если в шахту вас не отправили, Джейсон в колесе серый, а сюжетной миссии у Люсии нет, это ошибка: загрузите сохранение, сделанное до встречи."
+      en: "If you weren't sent to the mine, Jason is gray in the wheel and Lucia has no story mission, that's the bug: load the save you made before the meeting."
+      claims: [ch3-missing-persons-bug]
+  when:
+    ru: "В начале главы 3, до встречи на складе."
+    en: "Early in Chapter 3, before the warehouse meeting."
+    claims: [ch3-missing-persons-bug]
+  tip:
+    ru: "Патч 930.087.001 чинит похожую ошибку после миссии Missing Tourists, но это дело в заметках не названо. Сохраняйтесь и с ним."
+    en: "Patch 930.087.001 fixes a similar bug after the mission Missing Tourists, but its notes don't name this case. Save even if you have it."
+    claims: [ch3-patch-switch-fix]
+  mark:
+    fact: ch3-missing-persons-bug
+  covers:
+    facts:
+      - ch3-patch-switch-fix
+  spoiler: 2
+  chapter_min: 3

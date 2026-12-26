@@ -184,6 +184,7 @@ sections:
       - sf-dodos-wait-text
       - sf-dodos-finale-start
       - sf-scarlet-sun
+      - sf-scarlet-second-session
       - sf-merle-meeting
       - sf-merle-route
       - sf-merle-worker
@@ -2589,6 +2590,22 @@ claims:
         note: "Второй сеанс после сообщения"
       - source: gtawiki-strangers-freaks
         note: "Награды нет"
+
+  - id: sf-scarlet-second-session
+    statement:
+      ru: "На втором сеансе Скарлет согласитесь на гадание и сядьте на пустой стул. После сценки она уходит."
+      en: "At Scarlet's second session, agree to the reading and sit in the empty chair. She leaves after the scene."
+    status: verified
+    confidence: medium
+    spoiler: 1
+    platforms: [ps5]
+    patch_checked: tu-930.087.001-2026-12-08
+    checked_at: 2026-12-26
+    sources:
+      - source: gtaboom-scarlet-sun
+        note: "Согласиться, сесть на стул, уезжает"
+      - source: powerpyx-scarlet-sun
+        note: "Согласиться, сесть, потом уходит"
 
   - id: sf-kirk-first-pay
     statement:

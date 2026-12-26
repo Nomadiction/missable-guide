@@ -581,3 +581,70 @@
       - vehicles-firebug-dominator
   spoiler: 2
   chapter_min: 2
+
+- id: rob-snapmatic-stashes
+  topic: phone-apps
+  title:
+    ru: "Найдите тайники по постам в Snapmatic"
+    en: "Find stashes through Snapmatic posts"
+  steps:
+    - n: 1
+      ru: "Откройте в телефоне Snapmatic и вкладку Explore."
+      en: "Open Snapmatic on your phone and go to the Explore tab."
+      claims: [snapmatic-stash-posts]
+    - n: 2
+      ru: "Найдите пост с оружием, деньгами или наркотиками и выберите Set Destination: место появится на карте."
+      en: "Find a post with guns, cash or drugs and choose Set Destination: the place shows up on the map."
+      claims: [snapmatic-stash-posts]
+    - n: 3
+      ru: "Приезжайте с оружием: тайник обычно охраняют."
+      en: "Come armed: the stash is usually guarded."
+      claims: [snapmatic-stash-posts]
+    - n: 4
+      ru: "Заберите добычу и продайте её скупщику."
+      en: "Take the loot and sell it to a fence."
+      claims: [snapmatic-stash-posts]
+  where:
+    ru: "Место выдаёт сам пост, у каждого оно своё."
+    en: "The post itself gives the place away, and each post has its own."
+    claims: [snapmatic-stash-posts]
+  tip:
+    ru: "Заглядывайте в Explore раз в несколько миссий: появляются новые цели."
+    en: "Check Explore every few missions: new targets appear."
+    claims: [snapmatic-stash-posts]
+  mark:
+    fact: snapmatic-stash-posts
+  spoiler: 1
+  chapter_min: 1
+
+- id: open-ready-code-safes
+  topic: gang-operations
+  title:
+    ru: "Откройте три сейфа, коды к которым известны"
+    en: "Open three safes with known codes"
+  steps:
+    - n: 1
+      ru: "Emerald Springs: залезьте в заброшенный дом через дыру в крыше и введите 23554."
+      en: "Emerald Springs: get into the deserted house through the hole in the roof and enter 23554."
+      claims: [safe-emerald-springs-house]
+    - n: 2
+      ru: "Grassrivers: к юго-западу от Cottonmouth Lake найдите заброшенный трейлер. Сейф под микроволновкой, код 44017."
+      en: "Grassrivers: southwest of Cottonmouth Lake, find the abandoned trailer. The safe is under the microwave, the code is 44017."
+      claims: [safe-cottonmouth-trailer]
+    - n: 3
+      ru: "Balsero: на складе Black Eagle Warehouse введите 789987 у двери офиса и 031462 на сейфе."
+      en: "Balsero: at Black Eagle Warehouse, enter 789987 at the office door and 031462 on the safe."
+      claims: [safe-black-eagle]
+  where:
+    ru: "Emerald Springs, Grassrivers и Balsero. На карте отмечен дом в Emerald Springs."
+    en: "Emerald Springs, Grassrivers and Balsero. The map shows the house in Emerald Springs."
+    claims: [safe-emerald-springs-house, safe-cottonmouth-trailer, safe-black-eagle]
+    location: landmark-emerald-springs-house
+  mark:
+    fact: safe-emerald-springs-house
+  covers:
+    facts:
+      - safe-cottonmouth-trailer
+      - safe-black-eagle
+  spoiler: 1
+  chapter_min: 2

@@ -755,3 +755,39 @@
       - weapons-expanded-widest
   spoiler: 1
   chapter_min: 1
+
+- id: scan-christmas-house
+  topic: completion-100
+  title:
+    ru: "Соберите три записи у Christmas House"
+    en: "Get three entries at the Christmas House"
+  reward:
+    ru: "Три записи в коллекции из одного места"
+    en: "Three collection entries from one place"
+    claims: [collect-christmas-house]
+  steps:
+    - n: 1
+      ru: "Найдите у воды в Key Lento дом с рождественскими украшениями, к юго-западу от первого дома Джейсона."
+      en: "By the water in Key Lento, find the house with Christmas decorations, southwest of Jason's first home."
+      claims: [collect-christmas-house]
+    - n: 2
+      ru: "Отсканируйте в WAiNK дом и катер Nagasaki Rudolph Tao рядом: зажмите вверх на крестовине, наведите камеру и нажмите R1."
+      en: "Scan the house and the Nagasaki Rudolph Tao boat next to it with WAiNK: hold D-pad up, frame it and press R1."
+      claims: [collect-christmas-house, waink-how-to-scan]
+    - n: 3
+      ru: "Изучите праздничного пуделя во дворе: достаньте бинокль, приблизьте, пока не загорится значок Study, и зажмите R1."
+      en: "Study the festive poodle in the yard: take out the binoculars, zoom until the Study icon lights up and hold R1."
+      claims: [collect-christmas-house, animals-how-to-study]
+  where:
+    ru: "У воды в Key Lento."
+    en: "By the water in Key Lento."
+    claims: [collect-christmas-house]
+    location: landmark-christmas-house
+  when:
+    ru: "В любое время, как только у вас появится WAiNK: дом украшен круглый год."
+    en: "Any time once you have WAiNK: the house is decorated all year."
+    claims: [collect-christmas-house, waink-unlock]
+  mark:
+    fact: collect-christmas-house
+  spoiler: 1
+  chapter_min: 1

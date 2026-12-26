@@ -460,3 +460,46 @@
       - focus-yellow-red-zones
   spoiler: 2
   chapter_min: 2
+
+- id: kill-eight-legends
+  topic: radio-fishing-hunting
+  title:
+    ru: "Убейте восемь уникальных зверей для Legendary Hunter"
+    en: "Kill the eight unique animals for Legendary Hunter"
+  reward:
+    ru: "Испытание Legendary Hunter и примерно от $6 400 до $28 250 за зверя"
+    en: "The Legendary Hunter challenge and roughly $6,400 to $28,250 per animal"
+    claims: [hunting-legendary-hunter, hunting-snapmatic-animals]
+  steps:
+    - n: 1
+      ru: "Пройдите за Джейсона Veteran Hunted: с неё начинается охота для Брета."
+      en: "Finish Veteran Hunted as Jason: it starts hunting for Bret."
+      claims: [hunting-veteran-hunted]
+    - n: 2
+      ru: "Закрывайте колоды Брета и ждите его наводок: без них уникальные звери не появятся. Пантеру, койота и белую лису просят последние три колоды."
+      en: "Work through Bret's decks and wait for his tips: without them the unique animals don't appear. The last three decks ask for the panther, coyote and white fox."
+      claims: [hunting-snapmatic-animals, hunting-deck-structure]
+    - n: 3
+      ru: "На крупных зверей (олень, кабан, медведь, аллигатор, крокодил, пантера) берите SM-69, на койота и лису Hawk & Little Mediator."
+      en: "Use the SM-69 for big animals (buck, boar, bear, alligator, crocodile, panther) and the Hawk & Little Mediator for the coyote and fox."
+      claims: [hunting-weapons, hunting-delivery]
+    - n: 4
+      ru: "Включите Focus (L3 и R3 вместе) и стреляйте один раз в красную точку, голову или сердце, чтобы туша осталась Pristine: Брет заплатит больше."
+      en: "Turn on Focus (L3 and R3 together) and take one shot at a red spot, the head or heart, so the carcass stays Pristine: Bret pays more."
+      claims: [hunting-carcass-condition]
+    - n: 5
+      ru: "Убейте восемь зверей: оленя, чёрного медведя, крокодила, болотного аллигатора, кабана, пантеру, койота и белую лису."
+      en: "Kill all eight: the buck, black bear, crocodile, swamp alligator, wild boar, panther, coyote and white fox."
+      claims: [hunting-legendary-hunter]
+    - n: 6
+      ru: "Койота и лису отвезите Брету в пикапе. Кабана, медведя, аллигатора, крокодила и пантеру сфотографируйте и отправьте ему снимок: их он заберёт сам."
+      en: "Take the coyote and fox to Bret in a pickup. Photograph the boar, bear, alligator, crocodile and panther and send him the picture: he collects those himself."
+      claims: [hunting-delivery]
+  tip:
+    ru: "Аллигатора с гольф-поля тоже сдайте Брету, но на счёт для испытания не рассчитывайте: это не подтверждено."
+    en: "Sell Bret the golf course alligator too, but don't count on it for the challenge: that isn't confirmed."
+    claims: [hunting-snapmatic-animals, hunting-legendary-hunter]
+  mark:
+    fact: hunting-legendary-hunter
+  spoiler: 2
+  chapter_min: 2
