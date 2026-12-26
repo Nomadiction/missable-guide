@@ -344,6 +344,51 @@ locations:
 - landmark-hamlet-pawn
 - landmark-billies-gifts
 - stash-candy-lure
+- activity-brooks-boatworks
+- activity-la-cascara
+- activity-sunrise-rv-park
+- activity-manatee-motel
+- activity-fishing-shacks
+- activity-nova-auto
+- activity-thirsty-wolf
+- activity-walker-farm
+- activity-janjaks-garage
+- activity-sound4sound
+- activity-chatfield
+- activity-dino-golf
+- mural-1010-parlor
+- mural-1010-piker
+- mural-1010-new-quay
+- mural-1010-ocean-beach
+- magazines-247-key-lento
+- magazines-chickys
+- magazines-eager-beaver
+- magazines-dr-froogal
+- magazines-scrumpys
+- magazines-grayson-motel
+- card-chrissy-deangelo
+- garage-persistence-road
+- landmark-badger-tower
+- landmark-christmas-house
+- landmark-manatees-rest
+- landmark-apollo-aggregates
+- landmark-russo-island-bunker
+- landmark-rita-house
+- landmark-emerald-springs-house
+- landmark-alvan-warehouse
+- landmark-casa-de-empeno
+- landmark-donovan-banks
+- landmark-jacobs-tavern
+- shop-three-sheets
+- shop-sirens-chest
+- shop-island-dreams
+- shop-ledford
+- shop-nola-ocean-beach
+- shop-pay-n-spray-la-perle
+- stash-buntosaurus-bat
+- stash-iaa-sms-01
+- stash-internal-affairs-ff-sr
+- stash-brians-1922
 replacements: []
 guides:
 - grab-trailer-cash
@@ -469,6 +514,49 @@ guides:
 - pick-free-hamlet-shotgun
 - drop-couch-for-mustang
 - take-gun-nut-rifle
+- scan-playlist-posters
+- do-70-challenges
+- score-90-hoops
+- travel-faster
+- train-both-characters
+- do-fishing-challenges
+- save-before-a-choice
+- heal-in-a-shootout
+- get-past-a-hard-mission
+- sleep-until-night
+- keep-spare-outfits
+- get-ready-to-leave-motel
+- find-33-underwater
+- read-30-books
+- scan-200-vehicles
+- collect-50-weapons
+- open-2002-portal
+- take-experimental-drug
+- take-rainy-day-fund
+- rob-everything-for-100
+- earn-first-money
+- save-5000-for-chapter-2
+- rob-a-house
+- rob-la-cascara
+- clear-gang-site-quietly
+- finish-bret-decks
+- clear-every-gang-site
+- rob-three-stores-together
+- escape-four-stars-together
+- spend-100k-in-shops
+- take-five-in-one-focus
+- make-500-profile-actions
+- finish-eight-stranger-chains
+- finish-kenton-story
+- reach-100-percent
+- get-bulletproof-car
+- find-wyman-wrecks
+- get-jason-pickup-back
+- buy-eight-garages
+- register-ten-vehicles
+- tune-your-car
+- let-the-car-drive
+- steal-a-keyless-car
 guide_steps:
   win-all-range-golds:
     1: Buy a $5 pass from the clerk at the Griffin range in Balsero. Renting a weapon
@@ -481,7 +569,8 @@ guide_steps:
     2: 'Finish every level of Bang For Your Buck: it takes 10 to 15 minutes.'
   catch-cal-fish:
     1: Take the rod at the dock behind Jason's house.
-    2: After the mission Feng Shui, wait for Cal's request and go to Gambit Bay.
+    2: After the mission Feng Shui, wait for Cal's request, take a boat and go to
+      Gambit Bay, west of Key Lento.
     3: Pick the rod from the equipment wheel (L1), aim with L2, then hold and release
       R2 to cast.
     4: Press R2 at Hook Fish. Pull against the fish with the left stick, and once
@@ -508,16 +597,192 @@ guide_steps:
     1: 'Choose what''s easiest: stunt jumps, under-bridge flights, knife flights between
       buildings or BASE jumps. You need 250 stunts in any mix.'
     2: For the flights between buildings, turn the plane on its side, or it won't
-      count.
-    3: For BASE jumps, bring a parachute and fly through the checkpoints. You don't
-      have to beat the par time.
+      count. A Duster biplane stands on the airstrip near Jason's house in Key Lento,
+      yours to take after Gone Fishing.
+    3: For BASE jumps, bring a parachute and fly through the checkpoints. Nearly all
+      the jumps are in Vice City, and Cross opens the parachute. You don't have to
+      beat the par time.
     4: Check your count in Progress > Activities > Stunts.
   raise-relationship:
-    1: Check the level in the Jason & Lucia menu on the touchpad.
+    1: 'Check the level: hold D-pad right and it shows on screen. It''s also in the
+      Jason & Lucia menu, opened with the touchpad.'
     2: Rob stores together, go to the gym as a pair and buy your partner clothes.
     3: Hold hands (R2), hand over food and sleep side by side at the safehouse.
     4: Switch between Jason and Lucia.
     5: When you're apart, hold D-pad right and send your partner a quick message.
+  scan-playlist-posters:
+    1: 'Scan every poster like this: hold D-pad up, frame it and press R1.'
+    2: 'The Vault Radio: The Vault club in Downtown, near Nine1Nine. Go up the first
+      flight of stairs and scan the poster with the gas mask.'
+    3: 'The Sniper of La Perle, first: Aunt Zola''s Soul Food in La Perle, the bulletin
+      board to the left of the entrance, by the ATM.'
+    4: 'Second: Twa Ponya Tattoo on Del Rio Boulevard in La Perle, the small table
+      just to the right of the entrance.'
+    5: 'Third: the Drip Drops clothing store on the same street, the counter by the
+      computer.'
+    6: 'Fourth, from Chapter 3: the Jack of Hearts club in northern Crosstown. Go
+      up to the recording studio: the poster is on a black case next to a fan.'
+    7: 'Check Progress > Collections > Exploration: the Unique Playlists row should
+      show both playlists.'
+  do-70-challenges:
+    1: Open Progress > Challenges and look through the list. Any 70 challenges are
+      enough, so ten can stay undone.
+    2: 'Do the combat ones during ordinary fights: 3 enemies in under 30 seconds (Speed
+      Kills) and 3 with one explosive (Explosive Combat). Rob 5 pedestrians (Mugging)
+      and keep a wanted level for 5 minutes in a stolen police vehicle (Cop Car Theft).'
+    3: 'Set aside in-game days for crime: rob 3 stores, take $500 from pedestrians
+      and bring 3 cars taken from their drivers to a Pay ''n'' Spray. Each challenge
+      has its own one-day limit, so you don''t have to do them together. If you die
+      or get arrested, the attempt doesn''t count.'
+    4: Buy a membership at any gym. Then cover 5 miles on foot, 15 miles by bicycle
+      and 3 miles swimming, each distance within one in-game day.
+    5: 'Work on the 100% collections: WAiNK scans, cards, animals, vehicles, weapons,
+      underwater discoveries and basketball hoops. Eight challenges with lower targets
+      get done on the way.'
+    6: Kill 3 wild alligators, catch a fish of 20 lb or more and win a medal at both
+      shooting ranges in one in-game day.
+    7: Spend over $250 at convenience stores in one in-game day, over $1,000 at barbershops
+      and over $5,000 on clothing. Get 5 modifications at a mod shop, and buy 3 sidearms
+      and 3 longarms at Ammu-Nation.
+    8: Once you have big money, spend over $20,000 in a single mod shop visit, over
+      $125,000 at mod shops in total and over $50,000 at Ammu-Nation. Hold $1,500,000
+      in your BuckMe checking account.
+    9: 'The steps above cover 42 challenges. Fill the gap up to 70: pick 28 more from
+      the list. Skip Helipad Flyovers, Train Jump, 8-Ball Break and Double Hole In
+      One.'
+    10: 'Take six more combat ones. Headshots: 4 headshot kills in one use of Focus.
+      Melee Combat: 5 enemies in a row with melee weapons without dying. Drive-Bys:
+      5 kills in a minute without leaving your vehicle. Revolver Headshots: 6 headshot
+      kills with a revolver without reloading. Incendiary: 5 enemies with fire in
+      15 seconds. High Explosive: 8 enemies with explosives in 20 seconds without
+      taking damage.'
+    11: 'Do the five road ones. Wheelie: a quarter mile on a motorcycle''s back wheel.
+      Top Speed: 175 mph in a car or on a motorcycle. Winning Streak: a race win each
+      in a muscle car, a sports car and a supercar. Road Trip: every city and town
+      in Leonida in one in-game day, leaving the vehicle only to refuel. Rail Tour:
+      a mile by train in each of the 5 counties in one in-game day, without skipping
+      the trip.'
+  score-90-hoops:
+    1: Start with the hoop at Jason's house on Peach Palm Drive in Key Lento, at the
+      bottom of the stairs. Pick up the ball with L1, aim with L2 and throw with R2.
+    2: 'Check the map: hoops you have scored on appear under Exploration > Basketball
+      Hoops.'
+    3: 'Clear Mariana County, which has 18 hoops: nine in Key Lento, three in Watson
+      Bay, two in Southwind and four in and around Capri, one of them by the Jackal''s
+      Track and Football Field.'
+    4: Clear Kelly County, which has 14 hoops. Six are in Port Gellhorn, four of them
+      on the court on Gellhorn Avenue. At least five are in Ambrosia, two of them
+      on one court. One more is at Avery Allen & Co. Aviation Services at the airfield
+      and one in the yard of Leonida State Prison.
+    5: Clear Leonard County, which has 14 hoops. Seven of them are in Belville, four
+      of those on two courts in the park by the lake. At least six are in Waning Sands,
+      one of them at the Baller World store.
+    6: 'Clear Vice-Dale County, which has 49 hoops with the three steps above: five
+      in Hamlet, four of them in the prison yards, three each on Starfish Island and
+      in Port VC, and seven in Salton. The last two aren''t listed here: you don''t
+      need them for 100%.'
+    7: Finish with the five hoops in Lummox County, among them the Overkeel Boatyard,
+      the Stone Hill Sawmill, a red shed by the road and a house with dogs in the
+      garden. Once you have scored in every county, the Basketball Tour challenge
+      is done.
+    8: 'Get seven hoops along the Vice City beaches: four in Ocean Beach and three
+      in Washington Beach. Five of them are on rooftops, three on one and two on another,
+      and one more is in the park in Ocean Beach.'
+    9: 'Go around the waterfront areas for 12 hoops: three in Leaf Links, four in
+      Peacock Estates and Peacock Bay, two on Vespucci Island, one each on Catalan
+      Island and Catalan Key. Gloriana Key has one, next to a kayak by a yellow building.'
+    10: Find ten more in the west and center of Vice City. Four are under the highway
+      between Rockridge and Little Cuba, with at least two more nearby. Two are in
+      Balsero, one of them upstairs in the Bare With Me club. There is one in Southside
+      and one in the Eris store in Downtown.
+  travel-faster:
+    1: 'Open the map with the touchpad and press Cross on any point: a route appears
+      on the minimap.'
+    2: On the map, press D-pad right to open the Index with missions and places you've
+      found.
+    3: To skip the map, hold D-pad down. In the list of nearby places, R3 sets a route.
+    4: 'Call a taxi: phone (D-pad up), Contacts, All Contacts, Paradise Taxi. Carry
+      cash for it.'
+    5: 'In the cab, hold L2, then hold Triangle: for $100 on top of the fare you arrive
+      at once.'
+    6: 'After the mission Buck Me, book a RydeMe: pick your safehouse or a map marker
+      in the app. It charges your BuckMe account.'
+    7: On a bus or train, pick a stop and hold Triangle to skip the trip.
+  train-both-characters:
+    1: 'Find a gym: Map > Activities > Fitness. Muscle Sands in Ocean Beach is free.'
+    2: 'Go as a pair: while one character works out, the other finishes their own
+      workout.'
+    3: Do three strength exercises and wait for Workout Complete.
+    4: 'Train Cardio in the same window: treadmill, exercise bike or heavy bag. An
+      exercise counts from 90 points.'
+    5: 'Have protein after the workout: the next window opens sooner.'
+    6: 'While you wait, train Focus at Rodgers Ranch & Shooting Range. Buy the $5
+      pass and repeat Market Range Beginner: Focus grows whatever your score. Then
+      do the same as the other character: each has their own Focus.'
+    7: Repeat every in-game day until each stat reaches level 4.
+  do-fishing-challenges:
+    1: 'Buy lures: Medium Freshwater for $45, Medium Saltwater for $56 and Large Saltwater
+      for $125. The two small ones are free from the start. The sixth, the Candy Cane
+      Lure, has to be found.'
+    2: 'Big Fish: catch a fish of 20 lb or more. Focus (L3 and R3 together) shows
+      fish in the water.'
+    3: 'Angler: catch 4 different species in under 6 minutes.'
+    4: 'Catch of the Day: in one in-game day, catch 3 fish with each lure type. Switch
+      lures with D-pad left and right. Freshwater and saltwater need different ones.'
+    5: 'Pro Angler: catch all 35 species. The list is in Progress > Animals > Fishing.'
+    6: Some species live only in deep water, so take a boat for them. Choose Anchor
+      in the vehicle menu or switch the engine off, then cast.
+  save-before-a-choice:
+    1: Save before you start the mission with the choice. During a mission, a fight
+      or a chase, Save Game is grayed out.
+    2: 'Don''t leave loot in the trunk of an unregistered car: after loading, both
+      the car and the loot are gone.'
+    3: Press Options, open the Game tab, choose Save Game and pick an empty slot.
+    4: To go back to the choice, first save your current game to a spare slot. Then
+      open Load Game and load the older save.
+  heal-in-a-shootout:
+    1: 'Before the fight, eat something with a heart icon: it can raise your health
+      above the usual maximum. Food from the fridge in your own safehouse is free.'
+    2: 'Put on body armor: hold L1, press R1 to reach the Items tab, pick the bottom-left
+      slot and press Cross.'
+    3: 'Stock up on Zombix: each character can carry up to five bottles. Shops sell
+      it for $15, for example.'
+    4: When you're low, get into cover (R1) first, then take Zombix with L1 and Square.
+      It heals you fully.
+    5: 'Out of Zombix? Take Adrenaline from the equipment wheel (L1): for a short
+      time it restores health and cuts damage. A first-aid kit on the spot heals at
+      once.'
+    6: After the fight, get the rest back with food or sleep at your safehouse.
+  get-past-a-hard-mission:
+    1: 'After you fail, press Cross: you go on from the checkpoint, not from the start.'
+    2: 'Fights too hard? Turn on Accessible Combat in Settings > Gameplay: enemies
+      have less health and you take less damage.'
+    3: Missing your shots? In Gameplay > Combat > Targeting, switch from Partial to
+      Lock-On, then adjust the strength of Aim Assist.
+    4: Stuck on a lock, a safe or another mini-game? Turn on Simplified Mini Games
+      in the Gameplay tab.
+    5: 'Still stuck? Press Square on the fail screen: Skip Checkpoint takes you to
+      the next checkpoint. It may still be before the hard part, so skip again if
+      needed.'
+  sleep-until-night:
+    1: 'Check the time: take out your phone (D-pad up).'
+    2: Open the map and look for hourglass icons. Those jobs are timed, and you can
+      miss them while you sleep.
+    3: Go to your current safehouse and lie on the bed (Rest). You can't sleep anywhere
+      else.
+    4: Press Square (Sleep) and pick the time with D-pad up and down. Morning is about
+      7 AM, Noon about 12:30 PM, Evening about 6 PM and Night is midnight.
+    5: 'Need a different hour? Wait it out: an in-game hour takes 6 minutes.'
+  keep-spare-outfits:
+    1: 'Register a car with Moses in Port Gellhorn: outfits don''t stay in a car that
+      isn''t yours.'
+    2: Buy some cheap clothes, for example at Bargain World or Dr Froogal. What you
+      buy stays yours.
+    3: Use the changing room in a clothing store or gym to load outfits into the trunk.
+      It holds five.
+    4: 'If the clothing icon shows under the stars, get out of sight and change your
+      whole outfit from the trunk: one item isn''t enough.'
+    5: If the face icon shows, put on an accessory or change your hair.
   grab-trailer-cash:
     1: In Gone Fishing, free Donnie and head for the plane. Look for the white and
       red trailer on the way.
@@ -561,8 +826,8 @@ guide_steps:
     6: 'Repairs: the entrance steps, the roof, the back deck railing and the bedroom
       wall. The ladder to the roof is by the front door, and you fix the railing next
       to the workout gear.'
-    7: When everything is ready, sleep at Jason's house until Lucia calls, then pick
-      her up in Jason's car.
+    7: When everything is ready, sleep at Jason's house until Lucia calls. If she
+      doesn't call, sleep again. Then pick her up in Jason's car.
   meditate-with-lucia:
     1: On the morning after Down to Earth, talk to Lucia in the kitchen until she
       says she's going to meditate.
@@ -599,14 +864,14 @@ guide_steps:
     1: 'After Day Release, wait for Cal''s text: he invites you for drinks.'
     2: Drive to the Rusty Anchor bar instead of meeting Brian, and find Cal.
     3: When Cal asks for a ride, say yes and drive him all the way home.
-    4: Come back to the bar later and collect the white Rusty Anchor T-shirt and the
-      cap.
+    4: null
   take-donnie-revolver:
     1: Collect Donnie's things in the trailer. L3 and R3 together highlight them.
     2: 'Before you leave, check the bathroom: there are aviator sunglasses for Jason.'
     3: Three men are waiting outside. Fight them or run for the car.
     4: Open the trunk of the red Dinka Blista by the trailer and take the revolver.
-    5: Only then leave Key Lento and get rid of the car.
+    5: 'Only then leave Key Lento and get rid of the car: destroy it with the fuel
+      can from the trunk or sink it.'
   get-andy-jacket:
     1: After the explosion, crouch (Circle) and leave through the neighbors' yards,
       not the street.
@@ -616,8 +881,9 @@ guide_steps:
   burn-stolen-ambulance:
     1: After What's in the Bag?, Ambulance Chaser opens. Go to the barn just east
       of the motel and take the stairs at the back.
-    2: 'When they drive off in the ambulance, take the quad bike in the barn and keep
-      up: it crashes into a tree by itself. If you fall behind, shoot the tires.'
+    2: 'As Lucia: when the addicts drive off in the ambulance, take the quad bike
+      in the barn and keep up, since it crashes into a tree by itself. If you fall
+      behind, shoot the tires.'
     3: Pick up the red gas can behind the ambulance, pour gas on the vehicle (hold
       R1) and light it with Triangle.
     4: 'Leave right away: the explosion brings the police.'
@@ -673,17 +939,27 @@ guide_steps:
     3: Switch to Lucia's car right away and lose the police.
   help-dancers-for-card:
     1: In Afternoon Delight, take Jason over the fence behind the club and into the
-      dancers' dressing room.
+      dancers' dressing room. Lucia goes in through the front door, and 2008 opens
+      the safe.
     2: When Mario asks you to go on stage, agree to help.
     3: 'Lucia gets caught at the safe: rescue her and get out. Then buy Jason clothes
       and take the money to Vicki.'
-    4: In Chapter 3, once the club reopens, pick up the card in the restroom, by the
-      sinks.
+    4: null
   grab-motel-shotgun:
     1: Finish everything you want in the chapter and save manually to a separate slot.
     2: 'Go to the bathroom door in the room: that''s where Checking Out starts.'
     3: After the scene, take the shotgun from the bed right away.
     4: Only then go outside and fight your way to Lucia in the cafeteria.
+  get-ready-to-leave-motel:
+    1: 'Do the jobs you would lose: Linda''s bill in Behind on Payments, Lucia''s
+      errands Pick Up a Gun, New Look and How Do I Look?, the robbery Hit Avery Pawn,
+      and Impounded Vehicle. Pick up the five motel collectibles too.'
+    2: 'Finish Afternoon Delight: Vicki sends you $10,000 after it.'
+    3: 'Keep the $15,000 in your BuckMe account: cash doesn''t count. Pay it in at
+      an ATM: Triangle, Deposit, an amount and Confirm.'
+    4: 'Save to a separate slot: Options, the Game tab, Save Game.'
+    5: Start Checking Out. The chapter ends at the bathroom door in the room, and
+      until then you can still change your mind.
   clear-bayside-apartment:
     1: Look at the framed dog photo on the small table by the kitchen. Her name was
       Muffins, the first word of the password.
@@ -698,7 +974,9 @@ guide_steps:
     7: 'Drive the Growler out of the garage: it registers for free.'
   photograph-1010-murals:
     1: 'Open Snapmatic and read the post about the Grotti car by the artist 1010.
-      Don''t photograph the murals before that: the hunt starts with the post.'
+      Don''t photograph the murals before that: the hunt starts with the post. Then,
+      at each mural, stand on the black-and-white mark, open the phone camera and
+      press R2.'
     2: 'Rockridge: take the elevator to the roof of Parlor Apartments on Northbrook
       Drive and photograph the round building across the street. There may be a gang
       in the building.'
@@ -706,8 +984,9 @@ guide_steps:
       the very top of the antenna and photograph the roof below. Open the door with
       the Snap Gun, which Yasmani gives you for the first jewelry job, after the mission
       Boobie Time. Kicking the door in sets off the alarm.'
-    4: 'Downtown, New Quay Plaza, north of Piker: take the lobby elevator to the roof
-      and go to the northwest corner. Photograph the lower building next door.'
+    4: 'Downtown, New Quay Plaza, north of Piker Financial Center: take the lobby
+      elevator to the roof and go to the northwest corner. Photograph the lower building
+      next door.'
     5: 'Crosstown: stand on the mark on the NE 2nd Avenue sidewalk, south of the station.
       Wait for the painted train and take the photo once it stops.'
     6: 'Ocean Beach: stand on the mark on Barlow Street by the Effluvia bar and photograph
@@ -729,15 +1008,16 @@ guide_steps:
     6: 'Choose Trust Halifax: part 3 then opens after Evelyn''s call.'
     7: Keep playing until Evelyn calls. Talk to her at the shop and drive to the house
       in the northwest of Capri.
-    8: Catch Halifax's boat on the Seashark and hold Square next to it to jump aboard.
-      When he steals a golf cart, take the bike in the yard.
+    8: Catch Halifax's boat on the Seashark, a jet ski, and hold Square next to it
+      to jump aboard. When he steals a golf cart, take the bike in the yard.
     9: As Lucia, turn on Focus (L3 and R3 together) and shoot him in the leg. Walk
       up to him and call Jason.
     10: In Halifax's storage unit, take the cash and jewelry and drive away in the
       '32 Hustler.
   win-race-against-yago:
     1: 'As Jason, finish Yago''s first jobs, which open after Dealer''s Choice: Join
-      a Street Race in Salton and Bumper to Bumper in Little Cuba.'
+      a Street Race in Salton and Bumper to Bumper in Little Cuba. If the Bumper to
+      Bumper marker is locked, come back at another time of day.'
     2: Keep playing. A few in-game days later Yago texts Jason, and a marker with
       an hourglass appears on the map.
     3: Go to the race meet in Salton right away and talk to Santiago.
@@ -747,7 +1027,8 @@ guide_steps:
     1: Go to the Y Hotel in Vice Beach and see what's parked at the entrance.
     2: 'Steal a car and take it to Randy at Leonida Auto World in Balsero: he buys
       expensive ones.'
-    3: 'You can keep a car with a standard tracker: register it at Pay ''n'' Spray.'
+    3: 'You can keep a car with a standard tracker: register it at Pay ''n'' Spray.
+      A WAiNK scan shows the tracker: hold D-pad up, frame the car and press R1.'
   take-monty-pistol:
     1: As Lucia, go to Sloppy Molly's in Watson Bay and follow Andrea to the warehouse.
     2: 'Take the pictures in Monty''s room. A fight breaks out: knock him out.'
@@ -786,7 +1067,7 @@ guide_steps:
     1: Playing as Jason, wait for Pilot Pete's call and drive to Sundown Private Airfield.
     2: 'Don''t board the plane yet: open the red door in the hangar and take the rifle
       from the table.'
-    3: Open the safe in the same room. The code is 3718.
+    3: 'Open the safe in the same room with 3718: it holds the goods Pete wants delivered.'
     4: Now board the plane and take off.
   find-felipe:
     1: After Party Hard, wait for Andrea to contact you and for Find Felipe to appear
@@ -831,22 +1112,25 @@ guide_steps:
     1: Finish the chapter's optional jobs.
     2: 'Collect Dre''Quan''s gift, a Nagasaki SFB 1000: it''s in the alley behind
       the Pay ''n'' Spray in La Perle, and registering it costs $3,150.'
-    3: Buy ammo and body armor, and put the armor on.
+    3: 'Buy ammo and body armor at Ammu-Nation, and put the armor on from your gear:
+      it doesn''t go on by itself.'
     4: 'Take out cash at an ATM with Withdraw: your Checking account is about to be
       frozen. You can carry at most $20,000.'
     5: 'Move what you don''t need into Family Savings in the BuckMe app with Buck
-      Yourself. Don''t move everything: you can''t withdraw it later, and
-      in Chapter 5 you have to pay $150,000 from Checking.'
+      Yourself. Don''t move everything: you can''t withdraw it later, and in Chapter
+      5 you have to pay $150,000 from Checking.'
     6: 'Save manually: Options, the Game tab, Save Game. Now you can take the note.'
   save-cash-before-finale:
     1: 'Put your cash into Checking: press Triangle at an ATM, choose Deposit, an
       amount and Confirm.'
-    2: 'Pay Abe''s $150,000 fee from this account through BuckMe. Do it before you
-      move money into savings: you can''t withdraw it.'
+    2: 'Take the penthouse elevator down: Honest Abe starts. Drive to Abe''s office
+      in Downtown. After the scene there, Pay Abe''s Fee appears. Pay the $150,000
+      from Checking through BuckMe. Do it before you move money into savings: you
+      can''t withdraw it.'
     3: Move the rest into Family Savings in the BuckMe app with Buck Yourself.
     4: 'Make a separate manual save: Options, the Game tab, Save Game.'
-    5: 'Go to Abe''s office. At the door the game asks you: Proceed runs the final
-      missions back to back, Postpone returns you to free roam.'
+    5: 'When Abe calls, go to his office. At the door the game asks you: Proceed runs
+      the final missions back to back, Postpone returns you to free roam.'
   collect-kenton-treasures:
     1: 'Finish the Chapter 1 mission Island Dreams: purple chests then mark the dive
       sites on the map.'
@@ -854,10 +1138,14 @@ guide_steps:
       at Kenton's shop and on his boat moored there.
     3: 'Start with the first two sites: Nuestra Señora de la Noche off the southern
       tip of Key Lento and Ética Laxa farther south, off Abismo Key.'
-    4: Turn on the metal detector underwater. The closer the treasure, the faster
-      it beeps, and the light goes from red to green.
+    4: Underwater, open the equipment wheel (L1) and pick the metal detector. The
+      closer the treasure, the faster it beeps, and the light goes from red to green.
     5: 'Take the full set to Kenton at his shop: he opens the next sites once you
       hand it in.'
+    6: 'Once you''ve handed in the sets from the first two sites, walk into the shop
+      as Jason: three more sites appear on the map. Cinco Torres and Lujuriosa lie
+      among the islets off southeast Key Lento, and Santa Sierra is farther east in
+      open water.'
   complete-three-card-sets:
     1: 'Start with the Backyard Wrestling set: it''s the smallest, 12 cards. The spots
       of six of them are below.'
@@ -940,15 +1228,96 @@ guide_steps:
   study-100-animals:
     1: Hold L1 and pick the binoculars from the wheel. They come with the mission
       Gone Fishing.
-    2: Aim at the animal and zoom until the Study icon lights up. Then hold R1.
+    2: Aim at the animal and zoom in with D-pad up until the Study icon lights up.
+      Then hold R1.
     3: 'Study birds, cats and dogs along the way: they make up 60 and 34 entries,
       almost the whole hundred.'
     4: 'Go fishing: a fish you catch is logged too, and the compendium has 35 of those
       entries.'
     5: Check the count in Progress > Animals. Animals from the story count too.
+  find-33-underwater:
+    1: 'Finish the mission Island Dreams and take the scuba gear at Kenton''s shop
+      in Key Lento: it is on the dock and on his boat. From Chapter 3 there is scuba
+      gear in Vice City too, on the dock by the Rialto Islands bridge.'
+    2: 'Swim to Kenton''s six ships near Key Lento and Abismo Key: Ocio, Noche, Ética
+      Laxa, Cinco Torres, Lujuriosa and Santa Sierra. This count doesn''t need the
+      treasures.'
+    3: 'Check the seabed off the east coast of Key Lento: Sunken Yacht, Sunken Helicopter,
+      Sunken Fighter Plane by the northern part of the island and Sailboat Wreck in
+      the shallows near Corsair Key.'
+    4: 'Go farther east into open sea: BURG Facility 5, Wrecked Submarine, Freighter
+      Wreck, Submerged Fishing Boat, Old Shipwreck, Wrecked Sailing Ship and Sunken
+      Passenger Jet.'
+    5: 'Cover the south: Sunken Fishing Vessel off southern Key Lento, Downed Private
+      Jet by the bridge to Abismo Key, Coral Farm by Abismo Key and Wrecked Galleon
+      south of it.'
+    6: 'Check the west: Underwater Hotel off the west coast of Key Lento, Trolley
+      Car Reefs north of Maroon Key, BURG Facility 1 west of Mile Zero Air Station
+      and BURG Facility 4 north of it.'
+    7: 'Find the animal remains: Leonida Bay Carcass by Watson Bay, Bobcat Key Carcass
+      by Bobcat Key, Aquatic Bones west of it and Capri Sound Carcass off the east
+      coast of Belpoint.'
+    8: 'Finish with the four in other counties: BURG Facility 3 west of Wild Hog Point,
+      Selfie Circle in Kelly County, BURG Facility 2 east of Little Hardin Island
+      and Kraken Sculpture southeast of Dalton Island.'
+    9: Check the count in Progress > Collections > Exploration. The map has a filter
+      for underwater discoveries.
+  read-30-books:
+    1: 'Before Chapter 1 ends, read the five magazines and books in Jason''s house:
+      Orca, Lethal by Design, Body Copy, Off the Hook and Ashes of Glory.'
+    2: 'Read the three Book Swaps in Mariana County: Killer Prom on the turtle-shaped
+      shelf on Dolphin Drive in Key Lento, The Wizard''s Ruin in Watson Bay and Badlands
+      Revenge in Capri.'
+    3: 'Find the other four street shelves: Thighlander in Southside, "Goodnight,
+      Dollface, Goodnight" on Vespucci Island, Outback Gas Junkie in Waning Sands
+      and Humanity vs Space in Ambrosia.'
+    4: 'Go around Key Lento: RX Men on the rack in the 247, Dicked Down in Deep Space
+      in a yard on Surfside Drive, Pêche on a bed in the party house on Dolphin Drive
+      and Trigger Happy on the dining table of a beach house on the water.'
+    5: In Southwind, read Remote Strike on the porch near Chicky's Tiki Bar. In Hamlet,
+      take ¡Bombazo! from the rack in the 247 and Law & Litigation in Leonida from
+      the upstairs apartment west of Mariana's Cafeteria.
+    6: Drive around Vice City. Ratface is in the Xero Food Mart in La Perle. In Crosstown,
+      Special Friends Force is in the Xero Food Mart and Drive Shaft in the car rental
+      office. In Stockyard, Children of Wizard Wang is at the back of Dr Froogal and
+      "Lights, Camera, Affirmative Action" in the office next to Lot 6.
+    7: On Vice Beach, find Endowed on the top floor of a fancy house on Vespucci Island
+      and High Rollerz in Tequesta Retreat.
+    8: 'In Port Gellhorn, read 11:59 and Foiled in Eager Beaver Express and The Johnsons
+      in the Alpha store: all three are on the magazine racks.'
+    9: 'In the north, climb from behind into the room at Farmer Scrumpy''s in Manifest
+      Canyon: Manly Gaze is on a barrel. The Cowboy''s Prayer Is to Die Young is on
+      a table in the Grayson Motel reception.'
+    10: If you didn't read them during the story, find the copies of three books.
+      Two Pricks in the Bush is upstairs on a bed in a house in Capri, Passion B.C.
+      on the second floor of a motel in Little Cuba, and Help Me, Help You, Help Me
+      in the house next to Andy's in Belville.
+  scan-200-vehicles:
+    1: 'Play the Chapter 1 mission Unwanted Attention: it unlocks WAiNK.'
+    2: Hold D-pad up, frame the vehicle and press R1. Getting in works too, and you
+      don't have to steal it for the count.
+    3: Stand by a busy road and scan everything that drives past.
+    4: 'Change areas when models repeat: look for sports cars in Vice City and trucks
+      in Port Gellhorn.'
+    5: 'Scan boats at the docks, planes at airstrips and helicopters on rooftop pads:
+      they count too.'
+    6: Check the count in Progress > Vehicles until you have 200 base models. There
+      are 277 in all.
+  collect-50-weapons:
+    1: 'Open Progress > Weapons and see what is missing: weapons are sorted by category
+      there.'
+    2: After every shootout, pick up any unfamiliar weapon your enemies drop.
+    3: 'Collect the melee weapons, nine kinds in the count: baseball bat, brass knuckles,
+      hammer, golf club, knife, heavy-duty blade, wrench, pool cue and switchblade.'
+    4: 'Add the four explosives: flash grenade, frag grenade, Molotov and sticky bomb.'
+    5: 'Buy what is missing at an Ammu-Nation marked Expanded, which has the widest
+      choice: Big Shots in Hamlet, Woodhatch in Capri, Phil''s Ammu-Nation in Southside,
+      Black Eagle in Balsero, Iron & Oak in Stockyard or Prestige Firearms in North
+      Ocean Beach.'
   survive-manhunt:
     1: 'Help the woman in Vice City load a couch into a pickup: you get knocked out
-      and taken to Hyde Island. You can also sail there yourself.'
+      and taken to Hyde Island. You can also sail there yourself. On the island you''re
+      unarmed.'
     2: If you sailed there, walk around the island until a dart hits you.
     3: Take the pistol with two bullets in the lit shelter, then climb the stacked
       containers for the shotgun.
@@ -957,12 +1326,13 @@ guide_steps:
       up close, and have at least five or six shells.'
     6: Search the body and take the Island Poacher FF-50 rifle and the Hunter's Knife.
     7: 'Take the bag in the boat at the boathouse in the west: it has your gear and
-      the money, and it takes the collar off. Now you can leave.'
+      the money, and it takes the explosive collar off you. Only then can you leave.'
   find-russo-bunkers:
     1: Go up to Jose Bermudez at the Friends of Freedom memorial in Downtown and ask
       him what really happened.
     2: Search his apartment on NW 4th Avenue in Little Cuba.
-    3: 'Sail to Sharktooth Island, a sandy island north of Waning Sands. The bunker door is on the north shore, the code is 010317.'
+    3: Sail to Sharktooth Island, a sandy island north of Waning Sands. The bunker
+      door is on the north shore, the code is 010317.
     4: 'Turn the power on at the switch and open the safe with 2975: the Russo''s
       1922 pistol is inside.'
     5: Find the hatch in the woods near Big Pine, north of Grassrivers. The keypad
@@ -973,8 +1343,8 @@ guide_steps:
   break-brainwash-loop:
     1: First find the second President Russo bunker near Big Pine and turn its power
       on.
-    2: Press both red buttons in the control room and sit in the chair in front of
-      the TV.
+    2: 'Press both red buttons in the control room: the second one opens the room
+      with the TV. Sit in the chair in front of the screen there.'
     3: 'Walk to the reception desk and hold L2 to look at the clock behind it: you
       move to the ruined version of the building.'
     4: Climb through the broken window there and answer the phone.
@@ -992,17 +1362,20 @@ guide_steps:
     3: When the van arrives, choose Get In.
     4: At the campsite, go up to the bonfire and hold L2 to stare into it.
     5: While Satan's health bar is black, kill whatever he summons.
-    6: When the bar turns red, hit him with the shotgun. Repeat until he falls.
+    6: When the bar turns red, hit him with the shotgun you're given in Hell. Its
+      ammo is unlimited. Repeat until he falls.
     7: Take the Hellspawn Comshot 12 by the wooden throne before you leave the campsite.
   rescue-alien:
     1: 'Get abducted first: from Chapter 2, drive alone to the road near the Starlet
-      Motel at about 2 AM. Find the car with flashing lights, help the woman the UFO
-      drops and return to her car. It doesn''t happen every night.'
+      Motel at about 2 AM. From the car with flashing lights, follow the scattered
+      clothes into the woods to the UFO. Help the woman it drops and return to her
+      car. It doesn''t happen every night.'
     2: Then sleep as the same character until they dream of the ship.
     3: 'In the dream, turn the model of the solar system to Earth: you see the building
       you''ll have to find.'
-    4: 'Count the horizontal bars above the keypad: each group is one digit. Write
-      the code down.'
+    4: 'Count the horizontal bars above the door keypad: the number of bars in a group
+      is the digit. Write the code down: it opens the real lab, and other players
+      may have a different one.'
     5: Press the buttons on the panel until all four lights are blue.
     6: Take the milk from the left room and put it in the machine in the right one.
       Stay out of the middle room.
@@ -1025,16 +1398,17 @@ guide_steps:
     1: Follow the voices and gunshots in the woods east of Port Gellhorn, near the
       road works.
     2: Take the rifle next to the group and shoot a practice round.
-    3: 'Accept the wager. Sources disagree on the stake: they give $100 and $250.'
+    3: Accept the wager. Sources disagree on the stake, $100 or $250, so carry $250.
     4: 'Shoot more iguanas than they do: only a win raises Focus.'
   take-cursed-knife:
-    1: 'Take the metal detector and a boat with scuba gear: Kenton''s boat already
-      has it. Sail to Little Hardin Island at night.'
+    1: 'Take the metal detector and a boat with scuba gear. Kenton''s boat has it:
+      after the mission Island Dreams it''s moored at his shop of the same name in
+      Key Lento. Sail to Little Hardin Island at night.'
     2: Read the journal by the fireplace in the ruined house on the islet northwest
       of the lighthouse.
     3: Sail east of the lighthouse until fog rolls in and the engine dies.
-    4: Dive, find the sunken boat with the metal detector and take the knife from
-      the seabed.
+    4: Dive, pick the metal detector from the equipment wheel (L1), follow it to the
+      sunken boat and take the knife from the seabed.
     5: 'Climb the lighthouse before dawn and look northeast through binoculars: you
       see the ghost ship.'
   open-marbelle-safe:
@@ -1089,6 +1463,42 @@ guide_steps:
       save.
     3: Once the gamer is there, open the safe and take the watch. Sources don't give
       the code.
+  open-2002-portal:
+    1: 'Play as Jason and don''t switch to Lucia until the end. In Key Lento, climb
+      the Badger R&D radio tower to the room with a TV. Flip the power switch and
+      press the button: the Malibu Club logo appears on the screen.'
+    2: 'Now visit 12 LPL substations in this exact order. Don''t use fast travel,
+      RydeMe or auto-drive: they reset your progress. A helicopter is a quick way
+      around. Avoid dying or getting arrested: two guides say that resets it too,
+      while two others say dying doesn''t.'
+    3: 'Substations 1 to 3, the letters on the wall and what to press: Downtown (L),
+      button D. Balsero (iF), button D. Key Lento (Ei), the dot button. D, A, W and
+      the dot are written on the buttons and levers themselves, they aren''t controller
+      buttons.'
+    4: 'Substations 4 to 6: Penmarch Isle in northern Washington Beach (S), button
+      A. Crosstown (P), the dot lever outside. Port Gellhorn (A), lever A outside.'
+    5: 'Substations 7 to 9: eastern Hamlet (Ss), button A. Gloriana Key (iN), button
+      A. Western Hamlet (G), the dot lever outside.'
+    6: 'Substations 10 to 12, all with a lever outside: southern Port Gellhorn (Me),
+      lever W. Southern Hamlet (B), lever D. Breakwater Quarry in North Mariana County
+      (Y), lever W.'
+    7: After the twelfth substation, wait for the text U-235 REACTOR2 19-06.
+    8: Between 7 PM and 6 AM, get into the Turtle Head Power Station east of Hamlet
+      and pull the lever by the portal at Reactor 2.
+    9: Take Tommy's motorcycle to a Pay 'n' Spray and register it so you don't lose
+      it.
+  take-experimental-drug:
+    1: 'Pick the character you play most: only the one who takes the drug gets more
+      health.'
+    2: 'Get ready for a fight and go to Mill Station Radar Base, north of Watson Bay:
+      the base is guarded.'
+    3: Climb the ladder to the roof of the main building and drop in through the opening.
+      You land in a room with the Hostile Super400 shotgun.
+    4: 'Go through the door next to the shotgun and turn right: that''s the office
+      with the safe. You don''t have to open it.'
+    5: Find the treatment room with the patient's chair. One guide says it's a corner
+      room, another that it's by the east exit. The drug is on the small table next
+      to the chair.
   bank-your-cash:
     1: 'Finish the mission Buck Me in Chapter 1: ATMs don''t work before it.'
     2: 'Open the BuckMe app on your phone and pick ATM Finder: it sets a route to
@@ -1096,8 +1506,8 @@ guide_steps:
     3: Press Triangle at the ATM, then choose Deposit, an amount and Confirm. You
       can't deposit in the app itself.
   rob-a-store:
-    1: Open Robberies on the map and pick a store. Its card shows the security and
-      roughly how much you can take.
+    1: On the map, open Robberies and pick a store under Stick Ups. Its card shows
+      the security and roughly how much you can take.
     2: Aim at the clerk (L2) and press Square. Keep the gun on them while they empty
       the register.
     3: If there's a safe, turn on Focus (L3 and R3 together) to find who on the staff
@@ -1110,8 +1520,9 @@ guide_steps:
       than either.
     3: 'Go for marked bills after the mission Credit Check: it gives you the Dye Pack
       Jammer, and without it the dye ruins the money.'
-    4: 'Don''t want to drive? Put the bag in the trunk of your own car, hold D-pad
-      right and pick the sell command: your partner takes it there.'
+    4: 'Don''t want to drive? If your partner is with you, put the bag in the trunk
+      of your own car, hold D-pad right and pick the sell command: your partner takes
+      it there.'
   rob-a-bank-vault:
     1: After VCIA Takedown, do the Wait at the Cafe goal and finish the mission That's
       Where the Money Is…
@@ -1122,6 +1533,75 @@ guide_steps:
     5: Take the money, then shoot or blow open the deposit boxes in the walls. There's
       enough for four bags.
     6: 'Shake off 4 wanted stars: get out of sight and leave the red zone.'
+  take-rainy-day-fund:
+    1: 'Go to Key Lento, but don''t drive up to the front of the house: the police
+      are there.'
+    2: 'Come in from the water: swim to the boat ramp behind the house and stay well
+      away from the dock, the police watch that too.'
+    3: Get to the bedroom unseen and open the lockbox under the floor. It won't open
+      during a chase.
+    4: Take the $5,000 and Jason's photographs.
+    5: Leave the same way, through the water.
+    6: 'Bank the money: press Triangle at an ATM and choose Deposit. Arrest or death
+      takes the cash you carry.'
+  rob-everything-for-100:
+    1: 'From the start, rob different stores, restaurants and liquor stores: you need
+      50 of 91.'
+    2: After Coffee Break (Chapter 2), start on the 15 pawn shops.
+    3: After Yasmani's jewelry jobs (Chapter 3), rob the 20 jewelry stores. Together
+      with the pawn shops you need 34 places of 35.
+    4: 'At pawn shops and jewelry stores, empty the back-room safe every time: the
+      display cases alone may not be enough.'
+    5: 'After Credit Check (Chapter 3), rob all seven Payday Loans stores: take the
+      money from the counter and from the back-room safe. First buy Yasmani''s $1,000
+      tip on two of them: it roughly doubles the take there.'
+    6: At the same point, rob the 14 small banks. Empty both the cash drawer and the
+      safe in each, or the bank won't count.
+    7: 'Check the map under Robberies: Payday Loans, pawn shops and jewelry stores
+      you''ve done are bright green, the rest dark green.'
+  earn-first-money:
+    1: 'Check the mailbox at Jason''s house: until you have a BuckMe account, mission
+      money arrives there.'
+    2: 'The mission Gear Up opens the Ammu-Nation in Key Lento. Buy a suppressor and
+      body armor there, which costs about $250: there are guards ahead.'
+    3: Walk around the right side of Three Sheets Liquor in Key Lento and climb through
+      the gap in the back wall. Take out the guards and break open the safe in the
+      back room.
+    4: 'In the same place, find the red parrot and the generator: the vent next to
+      it holds over $1,000.'
+    5: 'Drive to the red Apollo Aggregates warehouse east of Hamlet. Go in through
+      the gray door by the trailer: the gang inside is already dead. Break open the
+      safe in the office.'
+    6: 'Take the card from the warehouse to a pawn shop: it pays about $6,000.'
+    7: Search the northernmost stilt house northeast of Corsair Key. Some of the money
+      is under a loose floorboard.
+    8: 'Sell the drugs to Donnie before the mission Swamped: he pays more than Brian
+      but stops buying after it. The money doesn''t come at once.'
+  save-5000-for-chapter-2:
+    1: Finish the mission Buck Me, which starts at the Fleeca branch in Key Lento.
+    2: 'Put cash into Checking: press Triangle at an ATM, then choose Deposit, an
+      amount and Confirm.'
+    3: Take out your phone (D-pad up), open BuckMe, select Checking and move the money
+      to Family Savings with Buck Yourself. In Chapter 1 it holds $5,000.
+    4: 'Spend the rest before Tourist Trap: you lose that money when you move on to
+      Chapter 2.'
+  rob-a-house:
+    1: 'Find a house shaded darker on the map: it has a way in. Pale ones don''t.'
+    2: At the house, turn on Focus (L3 and R3 together) to find the door you can use.
+    3: Is the door locked? Force it with Break Open. It's loud and trips any alarm.
+    4: 'Be ready: the owner may be home, sometimes with a gun.'
+    5: 'Grab the loot and leave right away: a resident or an alarm can call the police.'
+    6: If you get stars, break line of sight, then leave the red zone.
+  rob-la-cascara:
+    1: 'Drive into the motel''s area in Port Gellhorn: the site appears on the map
+      as a yellow icon.'
+    2: 'On the map, open Robberies, then Illegal Operations, and hover over the motel.
+      Note its valuables: the site doesn''t count until you take them all.'
+    3: 'Put on body armor (L1, then R1 to the Items tab) and deal with the gang members:
+      they guard the building.'
+    4: Go up to the top floor and open the safe with 6969.
+    5: Take the other valuables, and any narcotics you find.
+    6: 'Take the narcotics to the fence Dunk: his trailer is in Port Gellhorn too.'
   lose-the-police:
     1: Break line of sight. While the stars are solid white, the police can see you.
       Officers aren't on the minimap, so look for them with Focus (L3 and R3 together).
@@ -1133,7 +1613,8 @@ guide_steps:
   help-dr-merle:
     1: Find a STOP! DON'T FLUSH poster in a restroom. The campground by Watson Bay
       always has one.
-    2: Scan the QR code with WAiNK (hold D-pad up, frame it, press R1) and reply TRUTH.
+    2: Scan the QR code with the WAiNK app on your phone (hold D-pad up, frame it,
+      press R1) and reply TRUTH.
     3: Go to Frank's Waffles in Tequesta and walk up to the older man in a blue shirt
       in a booth.
     4: 'Drive Merle to the sewage plant on Gloriana Key. There''s no marker: follow
@@ -1150,8 +1631,8 @@ guide_steps:
     2: Shoot down two drones from a distance and reach the bunker.
     3: 'Wait 2 or 3 in-game days: Freddie texts and asks you to test the compound
       again.'
-    4: The tunnel won't work the second time. Climb to the first level of the tower
-      in the northeast corner and jump the fence.
+    4: The tunnel won't work the second time, and the fence is electric. Climb to
+      the first level of the tower in the northeast corner and jump over it.
     5: 'Turn on Focus (L3 and R3 together) to see the mines, and shoot down the drones:
       first two, then three more.'
     6: Wait out the hurricane with Freddie and take his Benefactor Dubsta.
@@ -1197,14 +1678,26 @@ guide_steps:
       in narcotics. Talk them down and you get only $1,200 worth.
     6: Split the bag with Shayna and leave Southside right away, before the police
       show up.
+  clear-gang-site-quietly:
+    1: Fit a suppressor to your gun at Ammu-Nation. You can afford one from the start.
+    2: On the map, open Robberies, then Illegal Operations, and hover over the site
+      to see which valuables to take.
+    3: Move in crouched (Circle) and use cover (R1).
+    4: 'Lure a guard: aim at him (L2) and press Triangle when Whistle appears. He
+      may come over to check the noise.'
+    5: Get behind him, hold R2 and tap Square for a stealth takedown.
+    6: 'If they spot you, turn on Focus (L3 and R3 together) and shoot the yellow
+      points: the enemy is out of the fight but alive.'
+    7: Take every valuable on the list, or the site won't count.
   fly-for-kyle:
     1: In Chapter 2, read the Pilot Wanted flyer at the reception of the Starlet Motel
       and drive to Kyle's farm.
     2: Take the crop duster and spray the three marked parts of the field.
-    3: 'Wait for Kyle''s text and bring him the van of chemicals. Stealing it is the
-      better deal: Kyle pays only $1,000.'
-    4: 'If you steal it, open the compound''s gate with the button at the guard booth
-      first: it closes when you take the van.'
+    3: 'Wait for Kyle''s text and bring him the van of chemicals. It''s in the Final
+      Chapter gang''s compound by Belville. You can buy it or steal it, and stealing
+      is the better deal: Kyle pays only $1,000.'
+    4: If you steal it, the compound's gate closes when you take the van. Open it
+      with the button at the guard booth, then drive out.
     5: 'After the second job, choose Eat to eat Kyle''s strawberry: your stamina goes
       up for good.'
     6: When Kyle texts again, come for Buddy?. Tell the police you're his friend,
@@ -1230,7 +1723,8 @@ guide_steps:
     1: 'After Coffee Break, wait for Bret''s text and play Veteran Hunted as Jason:
       it gets you the SM-69 rifle.'
     2: 'Match the gun to the animal: the SM-69 for deer, boar and bear, the Hawk &
-      Little Mediator for coyote and fox, the Wortham W-22 for birds and small game.'
+      Little Mediator for coyote and fox, the Wortham W-22 for birds and small game.
+      You get the Wortham W-22 for Bret''s first deck, a buck and a doe.'
     3: 'Turn on Focus (L3 and R3 together) and hit a red spot, the head or heart,
       with one shot: the carcass will be Pristine.'
     4: 'Bring small and medium kills to Bret in a pickup. Photograph big animals and
@@ -1242,14 +1736,14 @@ guide_steps:
     2: 'Wait for Billy''s text and go to Port Gellhorn for Twist Wrist, Smash, Grab:
       chase the armored van, blow its rear doors and escape the police. You keep the
       Sanchez dirt bike.'
-    3: 'In Chapter 3, when he texts, rob the mall jewelry store in Ocean Beach with
-      him: it pays $12,000.'
+    3: 'In Chapter 3, when he texts, play Mall Rats: rob the mall jewelry store in
+      Ocean Beach with him. It pays $12,000.'
     4: For The Impaler, climb the gas cylinder cage to the roof of the Ambrosia police
       station and drop into the impound lot.
     5: Steal the black-and-white sheriff's car in the far eastern part of the lot
       and lose the chase to the north.
     6: 'When Billy texts, play Hometown Heroes: ram the race cars, rob the safe and
-      fight your way out.'
+      fight your way out. It pays $10,000.'
   finish-andy-chain:
     1: As Lucia, go to Andy at the house in Belville and make three deliveries in
       Climbing the Cellerichain.
@@ -1263,8 +1757,8 @@ guide_steps:
     6: Follow Felix through the warehouse, fight your way out and drive to Cecilia's
       mansion.
   finish-papa-audacity:
-    1: Read the poster on the board by the lobby exit of the Bayside building and
-      go to the park in south Ocean Beach.
+    1: Read the poster on the board by the lobby exit of the Bayside building where
+      your Chapter 3 apartment is, then go to the park in south Ocean Beach.
     2: 'Decide who starts The Unknown Stuntman: only that character can do the second
       job.'
     3: Check the gas canister on the ramp, light the fuse on the motorcycle and ask
@@ -1273,14 +1767,17 @@ guide_steps:
       Sell Your House. The Sandking is yours afterwards.
     5: 'Do the seven AudaCity stunts: five jumps first, then two harder ones.'
     6: Go to Sundown Private Airfield and play Catching a Whale.
-    7: 'Wait for the invitation by text and go to the party at the Neo Paloma Apartments in Tequesta. An app opens on your phone in the elevator, but don''t sell yet: you''d get about $22,350. Go up to the ramp and sell your 5,000 DacityCoin before the jump for about $25,250.'
+    7: 'Wait for the invitation by text and go to the party at the Neo Paloma Apartments
+      in Tequesta. An app opens on your phone in the elevator, but don''t sell yet:
+      you''d get about $22,350. Go up to the ramp and sell your 5,000 DacityCoin before
+      the jump for about $25,250.'
     8: 'After the jump, lose the police and call Papa Audacity: the call closes the
       chain.'
     9: As the same character, play Trial by Tire in La Perle.
   finish-yago-chain:
     1: After Dealer's Choice, go to Yago's first street race in Salton as Jason.
-    2: A few days later, meet Yago at the restaurant in Little Cuba. If the marker
-      is locked, come at another time of day.
+    2: 'A few days later, meet Yago at the restaurant in Little Cuba: Bumper to Bumper
+      starts there. If the marker is locked, come at another time of day.'
     3: 'Fit Yago''s car with the Custom Street Racing Build and the Nitrous Boost:
       the parts cost you nothing. Then go to the race, lose the police and meet Yago.'
     4: 'When Yago texts and a marker with an hourglass appears on the map, go to the
@@ -1311,18 +1808,19 @@ guide_steps:
       and cat graffiti give a lab away.
     3: Shoot the flasks and leave at once. Tyrone pays for each lab via BuckMe.
     4: Destroy 15 of the 20 labs and wait for Tyrone's call.
-    5: Go to the diner near Grayson in Lummox County for Spin On This.
-    6: Search the motel clerk, open the trapdoor on the lower level with his key and
-      destroy the lab.
+    5: 'Go to the diner near Grayson in Lummox County for Spin On This. After the
+      talk, drive to the motel with Tyrone: the route appears on the map.'
+    6: 'Search the motel clerk: he has the key to the trapdoor in a room on the lower
+      level. Go down and destroy the lab.'
     7: Wait for Tyrone's text and pick up the gold W-10 at his apartment in La Perle.
   fly-for-pete:
     1: Wait for Pete's call and go to Sundown Private Airfield as Jason.
     2: 'In Passing the Torch, take the KZ-59 rifle from the table behind the hangar''s
       red door before you board: you can''t get it later. Then drop three packages
       and land at the strip south of Port Gellhorn.'
-    3: 'For Backseat Pilot, go to Wild Hog Airfield in Kelly County, make seven drops
-      and return the plane to the hangar. Sources disagree on the deadline: two in-game
-      hours or midnight.'
+    3: For Backseat Pilot, go to Wild Hog Airfield in Kelly County, make seven drops
+      and return the plane to the hangar. Finish before midnight, which is about two
+      in-game hours.
     4: 'Wait for the call and pick a run: Southpoint Airfield or Avery Allen & Co.
       Any order works.'
     5: Deliver seven packages to Southpoint by 8 PM.
@@ -1335,12 +1833,12 @@ guide_steps:
     3: 'You get three stars. Drive to the parking garage Chase leads you to: the wanted
       level clears there.'
     4: 'Get in the white van: it takes you to a mansion on north Starfish Island.'
-    5: 'Choose your reward: the Furry DW-9 or cash. Sources disagree on the sum: $12,500
-      or up to $15,000.'
+    5: 'Choose your reward: the Furry DW-9 or cash, up to $15,000.'
   do-jewelry-jobs:
     1: After Boobie Time, go to Yasmani in Little Cuba and take the jewelry job.
-    2: 'Go to the store Yasmani names. The safe codes are fixed: Casa de Empeño 1680,
-      Richardson Jewelry 6815, Donovan Banks & Co. 0104.'
+    2: 'Start with Casa de Empeño in Ocean Beach: you don''t need the Snap Gun there.
+      The safe codes in these jobs are fixed: Casa de Empeño 1680, Richardson Jewelry
+      6815, Donovan Banks & Co. 0104.'
     3: Take the first piece to Yasmani and get the Snap Gun.
     4: 'At the other stores, open the back door with the Snap Gun: the alarm stays
       quiet.'
@@ -1378,6 +1876,21 @@ guide_steps:
     6: 'Deliver every car on the list: there are 20, or 22 with the Mamba GT and the
       Truffade Thrax. Then play Delivery Day.'
     7: Pick up the Pegassi Tempesta in the Domestic Timbers garage in Balsero.
+  finish-bret-decks:
+    1: 'Play the mission Veteran Hunted as Jason: it opens hunting and gets you the
+      SM-69 rifle.'
+    2: 'Hunt the first deck, a buck and a doe: it gets you the Wortham W-22 rifle.
+      You need it for birds and small game.'
+    3: Work through the decks up to 12 in order. Each wants 2 or 3 species, and Bret
+      marks the search areas on the map.
+    4: Fire once, at the head or heart. Use the SM-69 for big game, the Hawk & Little
+      Mediator for coyotes and foxes, and the W-22 for birds and small game. Bret
+      doesn't take Ruined carcasses.
+    5: Deck 9 unlocks the Shrewsbury SMS-01 sniper rifle.
+    6: 'For decks 13, 14 and 15, wait for Bret to call. They want three unique animals:
+      a panther on Belpoint Island, a coyote north of Belville and a white fox near
+      Howe Dairy in Emerald Springs.'
+    7: Deck 15 gives you a green Karin Rebel. Register it as your own.
   steal-a-tank:
     1: 'Save the game manually: on the base you get at least 4 wanted stars right
       away.'
@@ -1402,8 +1915,9 @@ guide_steps:
       tap R2.'
     4: Inside, turn off the alarm and get rid of the camera footage. Don't let anyone
       see you.
-    5: 'Find the note with the code in the back room and open the safe. Don''t blow
-      it open: that gives you away.'
+    5: 'Find the note with the code in the back room and open the safe: outside Yasmani''s
+      jobs the code changes every time. Don''t blow the safe open: that gives you
+      away.'
   rob-every-gang:
     1: On the map, open Robberies, then Illegal Operations. Hover over a site to see
       which valuables are there.
@@ -1421,7 +1935,8 @@ guide_steps:
     2: Take the Crowex Octane "Orca" watch from the small corner table in the southeast
       room.
     3: Open the safe in the small northeast office with 0300.
-    4: 'Take the Gutterball Moreland 850 shotgun from the pool table by that office: it''s the third valuable. Then lose the police.'
+    4: 'Take the Gutterball Moreland 850 shotgun from the pool table by that office:
+      it''s the third valuable. Then lose the police.'
   rob-payday-as-lucia:
     1: Finish Credit Check.
     2: Go to Payday Loans in Little Cuba as Lucia, without Jason.
@@ -1430,8 +1945,9 @@ guide_steps:
     5: 'Lose the police on foot: don''t get into a car.'
   drive-banshee-through-window:
     1: Get the Key Cloner in the Chapter 3 mission Clonin' Keys, Makin' Gs.
-    2: Go into Sunrise Premium Autos on El Joven Boulevard in Southside and unlock
-      the blue Bravado Banshee.
+    2: Go into Sunrise Premium Autos on El Joven Boulevard in Southside. At the driver's
+      door of the blue Bravado Banshee press Triangle, pick Clone Key and work the
+      right stick until the bar fills.
     3: Get in and drive straight out through the window.
   drink-rooftop-cocktail:
     1: Go up to the rooftop bar of the Ocean View hotel in Ocean Beach.
@@ -1459,7 +1975,8 @@ guide_steps:
     4: 'Wait for Workout Complete: if you quit early, the gains are lost.'
     5: Come back every in-game day until both have Strength 4 of 4.
   try-nine-activities:
-    1: 'Play golf, pool and basketball once each. Mini golf counts as golf, for example at King Gator Adventure Golf on the southern edge of Buckskin Swamp.'
+    1: Play golf, pool and basketball once each. Mini golf counts as golf, for example
+      at King Gator Adventure Golf on the southern edge of Buckskin Swamp.
     2: 'Play any video game and shoot at a range: Griffin Shooting Range in Balsero
       or Rodgers Ranch near Port Gellhorn. A range pass costs $5.'
     3: Catch a fish. The rod is at the dock behind Jason's house.
@@ -1476,13 +1993,134 @@ guide_steps:
     2: 'Rob Payday Loans and small banks: Payday Loans pay out in marked bills.'
     3: 'Sell the marked bills to Yasmani in Little Cuba: he pays the most.'
     4: 'Keep going until you reach $250,000: all robberies count together.'
+  clear-every-gang-site:
+    1: 'Drive into the area first: the site appears on the map as a yellow Robbery
+      Opportunity icon. Before the raid, open the map with the touchpad, choose Robberies,
+      then Illegal Operations, and hover over the site to see its valuables. Take
+      them all, or it won''t count. Numbers in brackets below are safe codes.'
+    2: 'Port Gellhorn, 6 sites: Brooks Boatworks (6823), Kingpin Bowling (0300), La
+      Cascara Motel (6969), June Warehouse, Stash House, Backroom Weed Front.'
+    3: 'Mariana County, 8 sites. Grassrivers: Sunrise RV Park (6769), Manatee Motel,
+      Fishing Shacks, Mill Station Radar Base. Watson Bay: Watson Bay Safehouse (1819)
+      and Palmer Fishing Warehouse on Bobcat Key (1886 or 1887, the ground-floor computer
+      shows which). Key Lento: Exotic Animals Front. North Mariana County: Industrial
+      Weed Grow.'
+    4: 'Hamlet and Lummox County, 3 sites: Nova Auto Junkyard in Hamlet (7777), Weed
+      Grow near Millport, Carter Mining Boathouse in Bonanza (the code varies, look
+      for a note on a table).'
+    5: 'Ambrosia and around, 6 sites: Hog Stars Garage and Irons Building Supply in
+      town, Biker Hideout to the east (1982), Farm Fix north of Belville (2121), Walker
+      Farm in Frogswater, Gas Station Meth Front in Emerald Springs.'
+    6: 'La Perle and the districts next to it, 6 sites: Janjak''s Garage (4444), Illegal
+      Sneaker Trade (4124), La Perle Trap House, Cigar Import Front, Parlor Apartments
+      in Rockridge, Sound4Sound Studio in Stockyard.'
+    7: '7 more sites in Vice City. Southside: Southside Trap House, Kamar Devon Community
+      Center. Little Cuba: Casa Guardia (1965), Saber Shipping Yard (8046). Balsero:
+      Saber Shipping Facility (1122), Leonida Carrier Warehouse (9256). Salton: Slator
+      Towing.'
+    8: 'The last 3 sites: Chatfield Storage & Logistics on Waxman Island (5800), Ocean
+      Beach Lab in Ocean Beach, Vespucci Mansion on Vespucci Island.'
+    9: Open Progress > Gangs and check how many sites you've done for each gang.
+  rob-three-stores-together:
+    1: 'Call your partner: press D-pad right plus Triangle.'
+    2: Open the map with the touchpad, go to Robberies and pick three targets close
+      to each other.
+    3: 'Rob the first store together: aim at the clerk (L2), press Square and keep
+      the gun on them. Wait for the cash and take it: just pointing a gun isn''t enough.'
+    4: 'Don''t shake off the police: go straight to the second store and rob it.'
+    5: Rob the third store the same way while the police are still after you.
+    6: 'Wait about 30 seconds: the trophy comes with a delay. Nothing? Rob a fourth
+      store while you''re still wanted.'
+  escape-four-stars-together:
+    1: 'Call your partner: press D-pad right plus Triangle.'
+    2: 'Get 4 stars together. Cause mayhem near the tunnel from the next step and
+      shoot at the police: that raises the wanted level. Another way: a military base
+      gives you at least 4 at once, no witness needed.'
+    3: Get out of the police's sight. The train tunnel north of Ambrosia helps.
+    4: Leave the red zone together and stay out, or the wanted level comes back.
+  spend-100k-in-shops:
+    1: 'Keep the money in your BuckMe account: some pricier mods and tattoos over
+      $1,000 can only be paid from it.'
+    2: 'Spend over $50,000 at Ammu-Nation: that also completes the Heavily Armed challenge.
+      Launchers are among the pricey buys: the Hauners H-AT for $16,000 and the Deever
+      Tech GLR40 for $15,500, sold only at Expanded stores.'
+    3: 'Put more than $20,000 of mods on a car in a single mod shop visit: that''s
+      the Custom Ride challenge.'
+    4: 'Spend over $5,000 on clothes and over $1,000 at salons or barbershops: those
+      are the Well Dressed and Well Groomed challenges.'
+    5: 'Spend the rest of the $100,000 on mods or tattoos: the pricey ones cost up
+      to $13,500.'
+  take-five-in-one-focus:
+    1: 'Finish the Chapter 1 mission Down to Earth: it unlocks Combat Focus.'
+    2: Pick a gang site (Illegal Operations) where at least five enemies stand close
+      together.
+    3: 'Save manually before the fight: Options, Game tab, Save Game.'
+    4: 'Top up the Focus bar: drink coffee or tea, or use Adrenaline from the loadout
+      wheel (L1).'
+    5: 'Press L3 and R3 together and take out five before Focus ends. You don''t have
+      to kill: a shot to a yellow point takes an enemy down, and that counts too.'
+  make-500-profile-actions:
+    1: 'Turn on notifications: Settings > UI > HUD Notifications > Criminal Profile.
+      They show which actions change your profile.'
+    2: 'Find the hidden Criminal Profile trophy in the PS5 trophy list and open it:
+      it shows how many of the 500 actions count so far.'
+    3: 'Rob without casualties and get away clean: these robberies count and improve
+      your profile.'
+    4: 'In shootouts, aim for arms and legs: enemies you incapacitate count too, and
+      your profile moves toward Professional.'
+    5: 'Check your profile: hold D-pad right to see its icon. Don''t let it reach
+      Irredeemable, because you can''t undo that level.'
+  finish-eight-stranger-chains:
+    1: 'Start Kirk''s chain in Chapter 1: look for the flyer at Skeeter''s bar in
+      Hamlet or the Rusty Anchor in north Key Lento. Its finale opens from Chapter
+      2.'
+    2: 'Find the STOP! DON''T FLUSH poster in the toilets at the campground by Watson
+      Bay and scan the QR code with WAiNK: this is Dr. Merle''s job.'
+    3: Break into Freddie's compound on the north shore of Lake Leonida. His message
+      comes 2 or 3 in-game days later. After his job, hurricanes become part of the
+      weather for good.
+    4: 'Go to the protest on the road south of VCIA airport: it starts Dodos Rising.'
+    5: Finish the chains of Kyle, Papa Audacity, Alvan and Pilot Pete. They open in
+      later chapters, and each has a step card of its own.
+    6: 'When the race with Yago comes up, don''t put it off: it''s time-limited, and
+      you can miss it for good.'
+    7: Check the PS5 trophy list to see how many chains count so far. You need 8.
+  finish-kenton-story:
+    1: Collect the treasures from the first two sites, Nuestra Señora de la Noche
+      and Ética Laxa, and sell them to Kenton.
+    2: 'Walk into his shop as Jason: this is the job Check in with Kenton. Three more
+      sites appear on the map.'
+    3: 'Clear at least one of them: the last job needs three sites.'
+    4: In Chapter 3, go to the Stop by Kenton's Shop marker in Key Lento as Jason,
+      then take the boat toward Gambit Bay.
+    5: Board the ship, put on scuba gear and dive. Follow the metal detector south
+      to the plane and attach a balloon to each marked crate.
+    6: After the explosion, press the prompted button and take the diver's speargun.
+      Shoot two more divers and swim into the ship through the hole in the hull.
+    7: Grab the rifle by the stairs, cut through the middle of the ship to bay D,
+      take out the enemies and follow Kenton out.
+  reach-100-percent:
+    1: 'Finish the story: the 100% checklist appears only after the finale. What you
+      did earlier counts retroactively.'
+    2: Open Progress > Stats > 100% Completion and see which of the 35 rows you still
+      need.
+    3: 'Finish Story & Tasks: 100 optional tasks, 39 gang operations, robberies, fencing
+      your loot and selling $200,000 of vehicles.'
+    4: 'Fill in the collections: 5 Kenton sets, 15 card sets, 100 WAiNK spots, 33
+      underwater discoveries, 30 magazines and books, 15 meditations, 100 flamingos,
+      70 styles and 2 playlists.'
+    5: 'Finish the activities: 30 races, 42 shooting range golds, 90 hoops, 42 drone
+      time trials, 300 stunts and 70 challenges. Then 10 golds in race challenges,
+      4 video games, 5 pool opponents, 2 mini golf courses and 15 of Bret''s target
+      decks.'
+    6: 'Finish Discovery: 200 vehicle models, 50 standard weapons and 100 animals.'
   keep-a-stolen-car:
     1: Make sure you have a free garage slot. You get your first garage, Station in
       Port Gellhorn, for the mission Daily Driver.
-    2: 'Scan the car with WAiNK: hold D-pad up, frame it and press R1. In Chapter
-      2 Moses takes only cars with no tracker.'
-    3: 'Moses gives you the Slim Jim in Chapter 2. Open the door with it so the alarm
-      stays quiet: move the right stick to the gauge and hold it until it fills pink.'
+    2: 'Scan the car with WAiNK: hold D-pad up, frame it and press R1. Moses takes
+      only cars with no tracker.'
+    3: 'Open the door with the Slim Jim, which Moses gives you in Chapter 2: the alarm
+      stays quiet. Move the right stick to the gauge and hold it until it fills pink.'
     4: Drive the car to Moses, respray it there and register it. He won't do it without
       a respray.
   sell-a-stolen-car:
@@ -1495,8 +2133,10 @@ guide_steps:
   recover-impounded-car:
     1: On the map, open the Personal category and the Impounded Vehicles row, and
       set a route to the car.
-    2: 'If you''re ready to pay, pick the car in Scooter Bros and choose Retrieve:
-      usually $550 to $700, no wanted level. You can skip the other steps then.'
+    2: 'If you''re ready to pay, open the Scooter Bros app on your phone (you have
+      it from Chapter 2, after the mission Moses). Pick the car in Impounded Vehicles
+      and choose Retrieve: usually $550 to $700, no wanted level. You can skip the
+      other steps then.'
     3: 'To get it for free, climb the fence on foot. Don''t ram the gate: that sets
       off the alarm.'
     4: 'Check the trunks of the patrol cars nearby: your loot bags may be there.'
@@ -1509,10 +2149,119 @@ guide_steps:
       gear.'
     4: 'Watch the fuel. When the gauge turns yellow, land at the nearest airstrip:
       with an empty tank the plane crashes.'
+  get-bulletproof-car:
+    1: 'Emancipator Stallion: find the wooden garage by a house between Frogswater
+      and Ambrosia and enter 120113 at the door. Both the windows and the tires stop
+      bullets.'
+    2: 'Devil''s Rope Gauntlet: in Ambrosia, climb onto the roof of Hog Stars Garage
+      behind Big Joe''s Car Wash and drop through the open skylight. There are bikers
+      inside. The windows stop bullets.'
+    3: 'Bourbon Windsor: enter Sound4Sound Studio in Stockyard from the back, through
+      the large door. The car is in the photo studio. Raise the roof before you leave:
+      without it the windows won''t cover you.'
+    4: 'Tsunami Zorrusso: steal it in Chapter 4, since you can''t register it earlier.
+      You need the Key Cloner. In the mansion garage in the south of Peacock Estates,
+      press Triangle at the driver''s door, pick Clone Key and work the right stick
+      until the bar fills. Only the tires stop bullets.'
+    5: 'Register the car so you don''t lose it: you need a free garage slot. The Stallion
+      costs $10,650, the Gauntlet $8,500, the Windsor $9,500 and the Zorrusso about
+      $87,000.'
+  find-wyman-wrecks:
+    1: Collect the Dominator Buggy from Paradise Garage on the edge of Watson Bay
+      and wait for Wyman's text.
+    2: 'Scan three ''67 Transgressors in Port Gellhorn: hold D-pad up, frame the car
+      and press R1. They''re in the trailer park north of Sarena''s Bargain Store,
+      in the garage behind a blue house on Gellhorn Ave, and behind Dirt Merchants
+      in the south.'
+    3: 'Wait about one in-game day and pay Wyman''s BuckMe request: $1,500. The Riata,
+      Mamba GT and Reynolds Kit Car cost the same. Cars come one at a time, so find
+      all the wrecks of the current one first.'
+    4: 'Scan three ''70 Riatas: under a waterfront stilt house in Key Lento, at the
+      last house on Cangrejo St in Southwind, and behind the abandoned gas station
+      north of Grassrivers Cafe & Deli.'
+    5: 'Scan four ''64 Mamba GTs: in a farmhouse garage north of Leonida State Prison,
+      in a garage behind the Xero gas station in Ambrosia, in the pond by the Thrillbilly
+      Mud Club track, and in the water under the broken bridge east of Bonanza.'
+    6: 'Scan four Reynolds Kit Cars: in the garage of Willie''s Service Center in
+      Salton, next to the Pay ''n'' Spray in Watson Bay, in a house garage in northwestern
+      Capri, and in the yard of a house in the north of Casanova Island.'
+    7: Scan the fifth Reynolds Kit Car in the SCOOP container on the beach at Wild
+      Hog Point, west of Port Gellhorn. It opens with the Cut-off Tool, which you
+      get in the story in Chapter 3.
+    8: 'Wait for Wyman''s call and pay for the ''72 Deviant: it needs no scans. Keep
+      $1,500 in your account, though some guides say $1,000.'
+    9: Collect the finished cars at Wyman's scrapyard by Capri, and register the ones
+      you want to call via Scooter Bros.
+  get-jason-pickup-back:
+    1: Finish the story and go to Hamlet, to the Big Shots gun store off Palmetto
+      Avenue.
+    2: Face the store entrance, take the alley on the left and open the garage door.
+    3: 'Get in the pickup. You don''t have to register it: it goes straight onto your
+      list of vehicles.'
+    4: Go to the back room of the garage and take the Brian's 1922 pistol from the
+      desk.
+  buy-eight-garages:
+    1: 'Finish the Chapter 2 mission Daily Driver: it unlocks the Vice City Real Estate
+      app.'
+    2: 'Take out your phone (D-pad up), open Vice City Real Estate and buy the cheapest
+      ones: Mitchell Auto Center for $5,000, Persistence Road for $9,500 and 7th Avenue
+      for $15,000.'
+    3: Buy Store n' Bolt for $21,000. If the app doesn't list it, come back for it
+      in Chapter 3.
+    4: Buy Wyatt Motors for $27,000 and Vela Rota Drive for $30,000.
+    5: 'Buy Bonita Court for $42,500 and Atlantic Court for $50,000: that makes all
+      eight.'
+  register-ten-vehicles:
+    1: 'Finish the mission Moses in Chapter 2: it unlocks the Scooter Bros app, and
+      Moses starts registering cars. He registers the first one for free during the
+      mission itself, so bring a car you want to keep.'
+    2: 'Make room: every vehicle needs its own slot. The Station garage from the mission
+      Daily Driver gives you one, and each of the eight you can buy adds one more:
+      nine in all. The tenth, a garage on Del Rio Boulevard, comes with Vanessa''s
+      laptop, but only in Chapter 3. If you missed it, sell one of your cars at a
+      Pay ''n'' Spray to free a slot.'
+    3: 'Find a modest car or motorcycle: the cheaper it is, the cheaper the registration.
+      Scan it with WAiNK (hold D-pad up, then R1): in Chapter 2 you need one with
+      no tracker.'
+    4: Bring it to Moses at Watkins Auto Parts, respray it and register it. After
+      the mission you pay for this.
+    5: 'From Chapter 3 you can also register cars with a standard tracker: go to a
+      Pay ''n'' Spray.'
+    6: Repeat until you have 10 registrations.
+  tune-your-car:
+    1: 'Register the car with Moses: an unregistered one can lose its upgrades, and
+      the shop won''t take a stolen one with a tracker at all.'
+    2: 'Repair the car: the shop won''t fit parts to a damaged one.'
+    3: 'Find the blue wrench on the map: that shop has the full catalog for your car''s
+      class.'
+    4: Start with the engine and transmission, and leave looks for later. Before you
+      buy, the menu shows what a part changes.
+    5: Fit nitrous for $5,000 under Performance > Boost. Press L3 to use it while
+      driving.
+    6: 'Match the tires to the road: track ones for asphalt, off-road ones for rough
+      ground.'
+    7: 'Add a roll cage and reinforced bumpers: they make the car sturdier in collisions.'
+  let-the-car-drive:
+    1: Open Settings > Gameplay and set Auto Drive to Unrestricted.
+    2: 'Open the map and press Cross on the place you need: a route appears.'
+    3: 'In the vehicle, turn on the cinematic camera: D-pad down and Options.'
+    4: Hold Circle and the car drives itself. Use R2 to speed up.
+    5: To take the wheel back, hold Circle again.
+  steal-a-keyless-car:
+    1: 'Get the Key Cloner: it unlocks with the mission Clonin'' Keys, Makin'' Gs,
+      after Crosstown Traffic.'
+    2: 'Before you steal the car, scan it with WAiNK: hold D-pad up, frame it and
+      press R1. You see the lock type, the tracker and the price.'
+    3: 'At the driver''s door, press Triangle and pick Clone Key. Work the right stick
+      until the bar fills: the car unlocks and starts.'
+    4: 'Red icon above the minimap? That''s an advanced tracker. Don''t crawl or stop:
+      once the bar is full, the police know where you are. Speed up to cut it off.'
+    5: Drive to Randy's showroom. The tracker doesn't work near it, so you can calmly
+      repair a damaged car at the gas station across the street.
   take-swamp-guns:
     1: 'Go to the Pelican Valley swamps by boat: there are alligators in the water.'
     2: Take the Swamp Bait Akulus in the ruined cabin by the water.
-    3: Take the Cruel Huntsman's SM-69 on the walkway of the hunting cabin.
+    3: Close by, take the Cruel Huntsman's SM-69 on the walkway of the hunting cabin.
   loot-crab-outpost:
     1: 'Take a boat to the outpost in Gullet Marsh: southwest of the Pelican Valley
       label on the map, north of the Keys.'
@@ -1520,15 +2269,217 @@ guide_steps:
     3: 'Open the safe with 0072: it has about $1,100.'
     4: Open the boathouse door with 0212.
     5: Take the Crabshack VF5, the bag of marked bills and the jet ski.
+    6: 'In Chapter 2, finish Bret''s mission Veteran Hunted: he gives you the SM-69
+      rifle. Then take a boat as Jason to the small island in Wetman Bay, south of
+      Fishing Shacks: the crab is there.'
+    7: 'Turn on Focus (L3+R3) and kill the crab with one SM-69 shot to a red spot:
+      Bret pays more for an undamaged carcass.'
+    8: Photograph the carcass and send the picture to Bret. He pays about $20,000
+      if it's Pristine.
+    9: 'Walk around the outside of the main building, find the breaker box on the
+      wall and switch on the power: the computer is dead without it.'
+    10: 'Leave the computer: a giant crab drops from above and pins you down. No need
+      to shoot, just press the buttons shown on the screen and the crab runs off.'
   pick-free-hamlet-shotgun:
     1: Go around the pawn shop in Hamlet and into the warehouse behind it.
     2: Find the Marabunta Grande Hobo in the warehouse and take it for free.
   drop-couch-for-mustang:
     1: 'Find the trailer on Tanglewood Lane in Port Gellhorn: a couch hangs in the
       tree next to it.'
-    2: 'Shoot the couch down from the tree.'
+    2: Shoot the couch down from the tree.
     3: Sit on the couch and take the Couch Potato Mustang .357.
   take-gun-nut-rifle:
     1: 'Draw a weapon before you enter the house in southeast Key Lento: the owner
       is armed and attacks.'
     2: Deal with the owner and take the Gun Nut SMS-01.
+facts:
+- collect-cards
+- collect-cards-missable
+- collect-cards-trophy
+- collect-styles
+- collect-magazine-styles
+- ch1-brian-fence-only-ch1
+- ch1-gone-fishing-trailer-cash
+- sf-yago
+- sf-yago-race-timed
+- sf-eddie-acosta
+- sf-shayna
+- sf-shayna-chapter
+- sf-shirley
+- sf-trophy-excluded
+- sf-kyle-hug-focus
+- sf-alvan-alone-loot
+- sf-freddie-bunny-pjs
+- shirley-missions-deadline
+- balcony-meditation-missable
+- ring-the-bell-missable
+- find-lost-drugs-ch1-only
+- find-lost-drugs-deadline
+- donnie-revolver-missable
+- ultimate-edition-vehicles-lost
+- lucia-homecoming-errands
+- ch1-day-release-lucia-sunglasses
+- ch1-don-gone-aviators
+- ch1-home-sweet-home-andy-jacket
+- ch1-clock-out
+- ch1-pipework-macizo-cigars
+- cards-set-names
+- cards-set-sizes
+- cards-progress-menu
+- cards-delights-choice
+- styles-watches
+- watches-missable
+- styles-progress
+- re-capri-cops
+- lucia-errands-before-checking-out
+- wyman-encounter-ch2-only
+- motel-shotgun
+- vicki-performance
+- ambulance-chaser-deadline
+- bowling-pawn-robberies
+- starlet-collectibles
+- motel-cards-three
+- motel-books-two
+- ch2-behind-on-payments-deadline
+- ch2-impounded-vehicle-deadline
+- ch2-dr-bill-loot
+- meditation-ch1-how-to-start
+- ch3-bayside-items-lost
+- ch3-monty-pistol
+- ch3-safe-word-kalinga
+- ch3-bricked-up-bag
+- ch3-race-against-yago
+- ch3-halifax-finish-in-chapter
+- ch3-bb1-only-missables
+- ch3-trust-halifax
+- ch3-halifax-refusal
+- ch3-growler-gone-after
+- ch3-1010-post-expires
+- ch4-bad-driver
+- ch4-free-call
+- ch4-lmg6
+- ch4-kz59-deadline
+- ch4-sr1-only-missables
+- ch4-eddie-walk-away
+- ch4-nola-outfit
+- ch4-toros-before-ch5
+- ch4-finish-before-sunset
+- ch5-vice-small-missables
+- shootist-grade
+- stick-fiddler
+- baited-my-tackle
+- fishing-candy-cane
+- top-fun-grade
+- races-unique-trophy
+- cunning-stunts-grade
+- rel-shared-activities
+- playlists-two
+- challenges-any-70
+- hoops-total
+- no-map-teleport
+- fastest-max-route
+- fishing-survival-challenges
+- save-menu-path
+- zombix-full-heal-found
+- save-skip-checkpoint
+- sleep-how
+- trunk-registered-only
+- prepare-for-vice-city-15000
+- collect-kenton
+- collect-wainK
+- collect-flamingos
+- collect-meditations
+- animals-total
+- collect-underwater
+- magazines-two-lists
+- vehicles-scan-enough
+- weapons-count-on-pickup
+- re-manhunt-reward
+- re-russo-start
+- boost-brainwashing
+- boost-circles-of-hell
+- boost-alien-rescue
+- boost-mushroom-course
+- boost-iguana-focus
+- re-ghost-ship-cursed-knife
+- re-marbelle-hotel-safe
+- re-evergreen-cabin
+- re-karen-start
+- re-burned-man
+- re-naked-gene-watch
+- re-hunter-laird
+- re-alan-janet
+- re-vr-gamer-house-safe
+- re-portal-reward
+- boost-experimental-drug
+- money-atm-deposit
+- stickups-for-100
+- fence-rates
+- postgame-vault-trophy
+- rainy-day-fund-amount
+- smash-split
+- ch1-hamlet-warehouse-loot
+- ch1-family-savings-survives
+- crime-burglary-anytime
+- safe-la-cascara
+- wanted-escape-order
+- sf-dr-merle
+- sf-freddie
+- sf-kirk-rewards
+- stealth-takedown
+- sf-kyle
+- moses-six-deliveries
+- hunting-fair-game-trophy
+- trophy-lone-rider
+- trophy-road-to-rehabilitation
+- sf-papa-audacity
+- sf-dodos-rising
+- trophy-spin-on-this
+- sf-pete-deadlines
+- sf-no-paws-route
+- ch3-jewelry-jobs
+- yasmani-payday-job
+- yasmani-atm-one-day
+- postgame-randy-rewards
+- hunting-deck-structure
+- trophy-challenging-tank
+- trophy-truth-is-out-there
+- trophy-sneakthief
+- trophy-pest-control
+- trophy-lets-go-bowling
+- bad-luck-trophy
+- trophy-capital-offense
+- trophy-in-the-beginning
+- trophy-catch-me-if-you-can
+- trophy-ten-pin
+- trophy-goodtime-state
+- trophy-personal-best
+- master-of-none
+- trophy-classic-blitz
+- trophy-dime-on-the-dollar
+- illegal-ops-40
+- wanted-trophy-retail-therapy
+- wanted-trophy-hot-together
+- trophy-treat-yo-self
+- trophy-gunslinger
+- trophy-actions-speak-louder
+- sf-trophy
+- kenton-trophy
+- completion-trophy
+- vehicles-no-buying
+- vehicles-buyers-moses-randy
+- impound-how
+- duster-near-key-lento
+- no-armour-upgrade
+- story-wyman-classic-cars
+- story-ganado-return
+- garage-little-boxes
+- trophy-on-the-spot
+- tuning-performance-first
+- autodrive-how
+- crime-keyless
+- unique-hunter-cabin-pair
+- unique-crabshack-vf5
+- unique-marabunta-hobo
+- unique-couch-potato-mustang
+- crime-gun-nut-house
