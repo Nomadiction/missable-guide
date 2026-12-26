@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type RefObject } from 'react';
 
+import { buildOrderFreeText } from './buildOrderFreeText';
 import type { KeyValueStorage } from './keyValueStorage';
 import { NotSentError } from './NotSentError';
 import type { RecordStatus } from './recordStatus';
@@ -69,7 +70,7 @@ export function useStoredRecord<T>(storage: KeyValueStorage, rules: RecordRules<
     isBehindRef.current = true;
     const stored = await read(storage);
     isBehindRef.current = false;
-    const storedText = JSON.stringify(stored);
+    const storedText = buildOrderFreeText(stored);
     const common = unansweredRef.current.includes(storedText) ? stored : base.current;
     unansweredRef.current = unansweredRef.current.filter((text) => text !== storedText);
     latest.current = isClearingRef.current ? latest.current : join(common, latest.current, stored);
@@ -91,7 +92,7 @@ export function useStoredRecord<T>(storage: KeyValueStorage, rules: RecordRules<
       } catch (error) {
         if (!(error instanceof StaleCopyError)) {
           if (!(error instanceof NotSentError)) {
-            unansweredRef.current.push(JSON.stringify(sent));
+            unansweredRef.current.push(buildOrderFreeText(sent));
           }
           throw error;
         }
@@ -180,7 +181,7 @@ export function useStoredRecord<T>(storage: KeyValueStorage, rules: RecordRules<
       if (document.visibilityState === 'visible' && status === 'ready') {
         const caughtUp = queueRef.current.then(catchUp).then(() => {
           // Marks of this device the storage does not hold: their save failed, or an older one landed after it.
-          if (JSON.stringify(latest.current) !== JSON.stringify(base.current)) {
+          if (buildOrderFreeText(latest.current) !== buildOrderFreeText(base.current)) {
             void resave();
           }
         });

@@ -31,13 +31,15 @@ REPLACEMENTS_KEY = "replacements"
 # Fields every replacement carries, all of them text.
 REPLACEMENT_FIELDS = ("kind", "old", "new")
 # Characters one CloudStorage value holds. The app keeps every done id of one kind in one value, and those of the kinds
-# below in up to this many: LOCATIONS_MAX_PARTS and FACTS_MAX_PARTS of
+# below in up to this many: LOCATIONS_MAX_PARTS, FACTS_MAX_PARTS and STEPS_MAX_PARTS of
 # project/src/libs/progress/constants/progressKey.ts.
 CLOUD_VALUE_LIMIT = 4096
 MAP_POINT_PARTS = 4
 MARKABLE_FACT_PARTS = 2
-# Room the app leaves in a part for the number of parts: COUNT_ROOM of project/src/libs/progress/createDoneMarkStore.ts.
-PART_COUNT_ROOM = 4
+GUIDE_STEP_PARTS = 2
+# The number of parts as the app adds it to the steps, PART_COUNT_KEY of project/src/libs/progress/createCountStore.ts.
+# In a list of ids it is shorter.
+PART_COUNT_ENTRY = ',"_parts":2'
 # Two brackets of a list and a comma.
 PART_PUNCTUATION = 3
 # Header of the registry, so whoever opens it knows the file is rewritten by a script and what to add by hand.
@@ -91,7 +93,7 @@ def check_mark_storage(dataset: Dataset) -> list[str]:
         *_check_mark_size("missions", list(dataset.missions)),
         *_check_mark_size("missable and guide facts", _collect_markable_fact_ids(dataset), MARKABLE_FACT_PARTS),
         *_check_mark_size("map points", list(dataset.locations), MAP_POINT_PARTS),
-        *_check_mark_size("guide steps", _build_full_step_masks(dataset)),
+        *_check_mark_size("guide steps", _build_full_step_masks(dataset), GUIDE_STEP_PARTS),
     ]
 
 
@@ -118,15 +120,23 @@ def _check_mark_size(subject: str, marks: list[str] | dict[str, int], parts: int
     size = _measure_stored(marks)
     capacity = CLOUD_VALUE_LIMIT
     if parts > 1:
-        # An id stays whole in its part, so a part may end short by the longest id with its comma and the brackets.
-        longest = max((_measure_stored(mark) for mark in marks), default=0)
-        capacity = max(capacity, parts * (CLOUD_VALUE_LIMIT - PART_COUNT_ROOM - longest - PART_PUNCTUATION))
+        # A mark stays whole in its part, so a part may end short by the longest mark with its comma and the brackets.
+        longest = max(_measure_each_mark(marks), default=0)
+        capacity = max(capacity, parts * (CLOUD_VALUE_LIMIT - len(PART_COUNT_ENTRY) - longest - PART_PUNCTUATION))
     if size <= capacity:
         return []
     return [
         f"done marks of all {subject} take {size} characters, more than the app keeps for them ({capacity}): "
         "it must split them over more CloudStorage values first"
     ]
+
+
+def _measure_each_mark(marks: list[str] | dict[str, int]) -> list[int]:
+    """Characters of every mark without the brackets: an id, or an id with its colon and number."""
+    brackets = 2
+    is_numbered = isinstance(marks, dict)
+    singles = [{mark: marks[mark]} if is_numbered else [mark] for mark in marks]
+    return [_measure_stored(single) - brackets for single in singles]
 
 
 def _measure_stored(value: object) -> int:

@@ -16,6 +16,7 @@ import {
   MISSIONS_KEY,
   PROGRESS_KEY,
   STEPS_KEY,
+  STEPS_MAX_PARTS,
 } from './constants/progressKey';
 import { createCountStore } from './createCountStore';
 import { createDoneMarkStore } from './createDoneMarkStore';
@@ -40,7 +41,7 @@ const COUNTS: RecordRules<CollectedCounts> = {
   empty: {},
 };
 const STEPS: RecordRules<StepMasks> = {
-  ...createCountStore(STEPS_KEY),
+  ...createCountStore(STEPS_KEY, { maxParts: STEPS_MAX_PARTS, join: joinSteps }),
   join: (base, own, other) => joinNumberChanges(base, own, other, joinStepMask),
   empty: {},
 };

@@ -1,5 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
+import { closeAfter } from '../../test/closeAfter';
 import { createMemoryStorage } from '../../test/memoryStorage';
 import type { KeyValueStorage } from '../storage/keyValueStorage';
 import { StaleCopyError } from '../storage/StaleCopyError';
@@ -40,17 +41,6 @@ describe('createDoneMarkStore with parts', () => {
   const buildIds = (from: number, to: number) =>
     Array.from({ length: to - from + 1 }, (_, index) => `${from + index}`.padStart(57, 'p'));
   const readAfresh = (storage: KeyValueStorage) => createDoneMarkStore(KEY, PARTS.length).read(storage);
-  // Lets the given number of writes through and refuses the rest, as when the app closes in the middle of a save.
-  const closeAfter = (storage: KeyValueStorage, allowed: number): KeyValueStorage => {
-    let left = allowed;
-    return {
-      getItem: storage.getItem,
-      setItem: (key, value) => {
-        left -= 1;
-        return left < 0 ? Promise.reject(new Error('closed')) : storage.setItem(key, value);
-      },
-    };
-  };
 
   it('keeps marks that fit one value just as a store without parts does', async () => {
     const storage = createMemoryStorage();

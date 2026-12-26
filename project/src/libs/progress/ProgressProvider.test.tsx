@@ -94,6 +94,27 @@ describe('ProgressProvider', () => {
     expect(storage.values.get(`${FACTS_KEY}_2`)).toBe('[]');
   });
 
+  it('reads back the steps of guides that do not fit one value, and clears every part of them on a reset', async () => {
+    const { storage, seen } = renderProvider();
+    await waitFor(() => expect(seen.current?.statuses.steps).toBe('ready'));
+    // 100 ids of 55 letters take 6000 characters with their masks.
+    const steps = Object.fromEntries(Array.from({ length: 100 }, (_, index) => [String(index).padStart(55, 'g'), 5]));
+    const marks = { counts: {}, missions: [], facts: [], locations: [], steps };
+    await act(() => seen.current?.addMarks(marks, []) ?? Promise.resolve());
+    const reopened = renderOn(storage);
+    await waitFor(() => expect(reopened.current?.stepMasks).toEqual(steps));
+    await act(() => seen.current?.reset() ?? Promise.resolve());
+    expect(storage.values.get(STEPS_KEY)).toBe('{}');
+    expect(storage.values.get(`${STEPS_KEY}_2`)).toBe('{}');
+  });
+
+  it('keeps the steps ticked in either copy of a guide that both parts hold', async () => {
+    const storage = createMemoryStorage({ [STEPS_KEY]: '{"guide":5,"_parts":2}', [`${STEPS_KEY}_2`]: '{"guide":18}' });
+    const seen = renderOn(storage);
+    // Steps 1 and 3 from one copy, 2 and 5 from the other.
+    await waitFor(() => expect(seen.current?.stepMasks).toEqual({ guide: 23 }));
+  });
+
   it('marks missions while another record could not be read', async () => {
     const { storage, seen } = renderProvider(FACTS_KEY);
     await waitFor(() => expect(seen.current?.statuses).toMatchObject({ missions: 'ready', facts: 'failed' }));

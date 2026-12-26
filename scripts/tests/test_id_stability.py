@@ -221,7 +221,7 @@ class MarkStorage(unittest.TestCase):
         self.assertIn(f"map points take {size} characters", errors[0])
 
     def test_map_points_may_fill_all_their_parts_and_no_more(self):
-        # 59 characters with the quotes and 60 with the comma, so a part of 4096 is sure of 4030.
+        # 59 characters with the quotes and 60 with the comma, so a part of 4096 is sure of 4023.
         for points, count in ((268, 0), (269, 1)):
             locations = {f"{number:p>57}": {} for number in range(points)}
             dataset = types.SimpleNamespace(
@@ -240,15 +240,34 @@ class MarkStorage(unittest.TestCase):
             with self.subTest(facts=facts):
                 self.assertEqual(len(id_stability.check_mark_storage(dataset)), count)
 
+    def test_guide_steps_may_fill_both_their_parts_and_no_more(self):
+        # 59 characters with the quotes, the colon and the mask 7, 60 with the comma, so two parts are sure of 134.
+        steps = [build_step(1), build_step(2), build_step(3)]
+        for count, errors in ((134, 0), (135, 1)):
+            ids = [f"{number:g>55}" for number in range(count)]
+            mark = {"mission": "gone-fishing"}
+            guides = {guide_id: build_guide(guide_id, steps=steps, mark=mark) for guide_id in ids}
+            dataset = types.SimpleNamespace(
+                missions={}, collectibles={}, claims={}, locations={}, chapters={}, guides=guides
+            )
+            with self.subTest(guides=count):
+                self.assertEqual(len(id_stability.check_mark_storage(dataset)), errors)
+
+    def test_the_app_and_the_check_name_the_number_of_parts_alike(self):
+        store = Path(__file__).parents[2] / "project" / "src" / "libs" / "progress" / "createCountStore.ts"
+        found = re.search(r"const PART_COUNT_KEY = '(\w+)';", store.read_text(encoding="utf-8"))
+        self.assertEqual(id_stability.PART_COUNT_ENTRY, f',"{found.group(1)}":2')
+
     def test_the_app_and_the_check_split_the_marks_alike(self):
         progress = Path(__file__).parents[2] / "project" / "src" / "libs" / "progress"
-        for name, file_name, expected in (
-            ("LOCATIONS_MAX_PARTS", "constants/progressKey.ts", id_stability.MAP_POINT_PARTS),
-            ("FACTS_MAX_PARTS", "constants/progressKey.ts", id_stability.MARKABLE_FACT_PARTS),
-            ("COUNT_ROOM", "createDoneMarkStore.ts", id_stability.PART_COUNT_ROOM),
+        keys = (progress / "constants" / "progressKey.ts").read_text(encoding="utf-8")
+        for name, expected in (
+            ("LOCATIONS_MAX_PARTS", id_stability.MAP_POINT_PARTS),
+            ("FACTS_MAX_PARTS", id_stability.MARKABLE_FACT_PARTS),
+            ("STEPS_MAX_PARTS", id_stability.GUIDE_STEP_PARTS),
         ):
             with self.subTest(name=name):
-                found = re.search(rf"const {name} = (\d+);", (progress / file_name).read_text(encoding="utf-8"))
+                found = re.search(rf"const {name} = (\d+);", keys)
                 self.assertEqual(int(found.group(1)), expected)
 
     def test_fact_that_marks_a_guide_is_counted_with_the_missable_ones_once(self):

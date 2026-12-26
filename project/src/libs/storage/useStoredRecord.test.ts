@@ -20,9 +20,9 @@ const MARKS: RecordRules<string[]> = {
 const readCloud = (cloud: { values: Map<string, string> }) => JSON.parse(cloud.values.get(KEY) ?? '[]') as string[];
 
 // One device of the player over the cloud all of them share.
-async function openDevice(cloud: KeyValueStorage) {
+async function openDevice(cloud: KeyValueStorage, rules = MARKS) {
   const storage = withDeviceCopy(cloud, null, '');
-  const { result } = renderHook(() => useStoredRecord(storage, MARKS));
+  const { result } = renderHook(() => useStoredRecord(storage, rules));
   await waitFor(() => expect(result.current.status).toBe('ready'));
   const mark = (id: string) => act(() => result.current.store([...result.current.latest.current, id]));
   return { result, mark };
@@ -124,6 +124,18 @@ describe('useStoredRecord', () => {
     state.isLost = false;
     await act(() => phone.result.current.store([]));
     expect(readCloud(cloud)).toEqual([]);
+  });
+
+  it('knows its own marks in the cloud also when they come back in another order', async () => {
+    const cloud = createMemoryStorage({ [KEY]: '["b"]' });
+    const { state, storage } = loseAnswers(cloud);
+    const sorting = { ...MARKS, read: async (from: KeyValueStorage) => (await MARKS.read(from)).sort() };
+    const phone = await openDevice(storage, sorting);
+    state.isLost = true;
+    await act(() => phone.result.current.store(['b', 'a']).catch(() => undefined));
+    state.isLost = false;
+    await act(() => phone.result.current.store(['b']));
+    expect(readCloud(cloud)).toEqual(['b']);
   });
 
   it('puts back a mark that an older save of its own erased by landing late, once the player returns', async () => {
