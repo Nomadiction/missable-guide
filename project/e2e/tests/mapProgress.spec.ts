@@ -576,20 +576,42 @@ test.describe('the card of a point over the map', () => {
     await expect(page.locator('html')).toHaveAttribute('data-text-size', 'largest');
   });
 
-  test('the keyboard finds no control of a route card under the button that stays in sight', async ({ page }) => {
-    await page.setViewportSize({ width: 320, height: 568 });
-    await walkTwoStops(page);
+  // Checks that the bar at the foot of a route card lies over no control the keyboard reaches.
+  async function expectBarClearOfFocus(page: Page): Promise<void> {
     const card = findCard(page);
     const bar = page.locator('.map-route-bar');
-    // As tall as a font that wraps its words sooner makes it.
-    await page.addStyleTag({ content: '.map-route-bar { padding-top: 3rem; }' });
     const controls = await card.locator(':is(a, button):not(.map-route-bar *)').all();
     expect(controls.length).toBeGreaterThan(1);
     for (const control of controls) {
       await control.focus();
-      const { bottom } = await readBox(control);
-      expect(bottom).toBeLessThanOrEqual((await readBox(bar)).top + 1);
+      // WebKit scrolls to the control a frame after it takes the focus.
+      await expect.poll(async () => (await readBox(control)).bottom - (await readBox(bar)).top).toBeLessThanOrEqual(1);
     }
+  }
+
+  test('the keyboard finds no control of a route card under the button that stays in sight', async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await walkTwoStops(page);
+    // Taller than any font here makes it, and the same on every system, so the card keeps room for a control over it.
+    await page.addStyleTag({ content: '.map-route-bar { box-sizing: border-box; height: 10rem; }' });
+    await expectBarClearOfFocus(page);
+    await expect(page.locator('.map-route-bar')).toHaveCSS('position', 'sticky');
+  });
+
+  test('the button of a route card leaves its place in sight to the card where the largest text needs it', async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 320, height: 568 });
+    await page.addInitScript(({ key, value }) => localStorage.setItem(key, value), {
+      key: SETTINGS_KEY,
+      value: buildStoredSettings('ru', 'done', 'all', 'largest'),
+    });
+    await page.goto('./#/map?collection=meditations&route=1');
+    await waitForStillMap(page);
+    await expect(findCard(page)).toContainText('Точка 1 из');
+    await expect(page.locator('html')).toHaveAttribute('data-text-size', 'largest');
+    await expectBarClearOfFocus(page);
+    await expect(page.locator('.map-route-bar')).toHaveCSS('position', 'static');
   });
 
   test('a low screen leaves the card its height, and nothing covers the button that closes it', async ({ page }) => {

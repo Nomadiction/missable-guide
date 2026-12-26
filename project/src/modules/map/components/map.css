@@ -407,15 +407,16 @@
   background: var(--color-surface);
 }
 
-/* The way on stays in sight while a long card scrolls under it, where the panel has the height for both. */
+/* The way on stays in sight while a long card scrolls under it. data-pinned says the panel has the height for both.
+   On a low screen it would still leave the card a line or two at a time, so there the card keeps the whole panel. */
 @media (min-height: 35em) {
-  .map-route-bar {
+  .map-route-bar[data-pinned] {
     position: sticky;
     bottom: 0;
     z-index: var(--layer-raised);
   }
 
-  .tile-map-overlay:has(.map-route-bar) {
+  .tile-map-overlay:has(.map-route-bar[data-pinned]) {
     scroll-padding-bottom: var(--map-route-bar-height, 0px);
   }
 }
